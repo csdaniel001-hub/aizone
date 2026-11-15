@@ -1,0 +1,74 @@
+title: Felkészülés a kérdésekre az előadás után
+summary: "Az előadásod anyagából megjósolja a legvalószínűbb és a legkellemetlenebb kérdéseket, rövid válaszvázlatot ad, és megmutatja, mit mondj, ha valamire nem tudod a választ."
+category: prezentaciok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, kérdések, felkészülés, előadás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts fel az előadásom utáni kérdésekre.
+
+  Az előadás lényege és a fő állításaim: [ELŐADÁS]
+  Kik ülnek a közönségben, és mi a szempontjuk: [KÖZÖNSÉG]
+  Amit kérek vagy el szeretnék érni: [CÉL]
+  A gyenge pontok, amikről tudok: [GYENGE PONTOK]
+  Amit nem mondhatok el vagy nem ígérhetek meg: [KORLÁTOK]
+
+  Kérem:
+  1. Tizenkét kérdést három csoportban: négy tisztázó (nem értették), négy kételkedő (nem hiszik el), négy kellemetlen (a gyenge pontra megy). Mindegyiknél írd oda, a közönségből ki teheti fel, és mi áll a kérdés mögött.
+  2. Mindegyikhez válaszvázlatot: az első mondat maga a válasz, utána legfeljebb két alátámasztó mondat. Csak a megadott tényekből.
+  3. Ahol a megadott anyagból nincs jó válasz, mondd meg, mit kell előre kiderítenem.
+  4. Három mondatot arra, ha valamit nem tudok: tisztességes, nem kitérő megfogalmazásban.
+  5. Egy mondatot arra, ha valaki eltereli a beszélgetést, és vissza kell hoznom a témához.
+
+  Ne írj kitérő, semmitmondó választ. Ha egy kérdésre az őszinte válasz kellemetlen, azt írd meg, a legjobb megfogalmazásban.
+example_input:
+  - field: ELŐADÁS
+    value: "Javaslat: a cég jövőre heti két nap távmunkát vezessen be. Érvek: a felmérésben a kollégák 78%-a kérte, két versenytárs már adja, az irodabérlet egy szintje felmondható."
+  - field: KÖZÖNSÉG
+    value: "Ügyvezető (költséget néz), HR-vezető (támogatja), két csoportvezető (félnek, hogy nem látják a csapatot)"
+  - field: CÉL
+    value: "Három hónapos próbaidőszak jóváhagyása"
+  - field: GYENGE PONTOK
+    value: "Nincs adatunk arról, hogyan hat a teljesítményre; az ügyfélszolgálat nem tud otthonról dolgozni"
+  - field: KORLÁTOK
+    value: "Nem ígérhetek eszköztámogatást"
+example_tool: Claude
+example_output: |
+  **Kételkedő kérdések (részlet)**
+
+  **„Honnan tudjuk, hogy nem esik vissza a teljesítmény?”** *(csoportvezető; valójában: hogyan fogom látni, mit csinál a csapatom)*
+  Nem tudjuk előre, ezért kérek próbaidőszakot, nem végleges döntést. A három hónap alatt ugyanazokat a mutatókat nézzük, mint most, és ha romlanak, visszaállunk. *Előre derítsd ki:* melyik két-három mutatót fogadnák el a csoportvezetők.
+
+  **„Mennyit spórolunk valójában?”** *(ügyvezető)*
+  Ha az egyik szintet felmondjuk, annak a bérleti díját. A pontos összeget és a felmondási időt hozd magaddal; e nélkül ez az érv gyenge.
+
+  **Kellemetlen kérdések (részlet)**
+
+  **„És az ügyfélszolgálat? Ők miért nem?”** *(HR-vezető vagy csoportvezető; méltányossági kérdés)*
+  Ők most valóban nem tudnak otthonról dolgozni, és ezt nem akarom elkenni. A próbaidőszak alatt megnézzük, mi kellene hozzá, addig más kedvezményt javaslok nekik. *Előre derítsd ki:* mit lehet nekik felajánlani.
+
+  **„Kapnak a kollégák széket, monitort?”**
+  Erre most nem tudok ígéretet tenni. A próbaidőszak végén visszahozom, mennyien kérték és mibe kerülne.
+
+  **Ha nem tudod a választ**
+  - „Ezt nem tudom fejből, holnap délig megküldöm a pontos számot.”
+  - „Erre nincs adatunk, és nem szeretnék találgatni.”
+  - „Jó kérdés, ezt a próbaidőszak egyik mérőpontjává tenném.”
+
+  **Ha elterelik:** „Ez fontos, és szívesen visszatérek rá. Most a próbaidőszakról kérnék döntést.”
+why: |
+  Az előadások ritkán a diákon dőlnek el, inkább a kérdéseknél. A prompt a közönség tagjainak szempontjából gondolja végig, ki mit fog kérdezni és miért, mert ugyanarra a kérdésre más a jó válasz az ügyvezetőnek és a csoportvezetőnek.
+
+  A „mit kell előre kiderítenem” sorok a legértékesebbek: megmutatják, milyen adat nélkül nem érdemes bemenni a terembe.
+pitfalls:
+  - "A válaszvázlatot ne magold be. Az első mondatot jegyezd meg, a többit mondd a saját szavaiddal."
+  - "A modell nem ismeri a kollégáidat. A „ki teheti fel” találgatás, igazítsd ahhoz, amit róluk tudsz."
+  - "Olyat ne ígérj a nyomás alatt, amit a korlátok között megadtál. Erre való a „nem tudok ígéretet tenni” mondat."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Kérd meg, hogy játssza el a közönséget, és egyesével, hangosan tegye fel a kérdéseket. A válaszaidra kérj visszajelzést."
+follow_ups:
+  - "Játszd el az ügyvezetőt: tedd fel a három legkeményebb kérdésedet egyesével, és értékeld a válaszaimat."
+  - "Melyik kérdést érdemes megelőznöm azzal, hogy már az előadásban megválaszolom?"

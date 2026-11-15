@@ -1,0 +1,80 @@
+title: Honlap felépítése és menüje
+summary: "Mielőtt bármit építenél: milyen oldalak kellenek a honlapodra, mi kerüljön a menübe, és melyik oldalnak mi a dolga. Kis vállalkozásra szabott oldaltérkép, fölösleges aloldalak nélkül."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [honlapkészítés, weboldal, oldaltérkép, menü, vállalkozás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megtervezni a honlapom felépítését. Először csinálok honlapot, és nem szeretnék fölösleges oldalakat.
+
+  A vállalkozás vagy a projekt: [VÁLLALKOZÁS]
+  Kik a látogatók, és mit akarnak megtudni vagy elintézni: [LÁTOGATÓK]
+  Mit szeretnék, hogy tegyenek az oldalon (hívás, ajánlatkérés, foglalás, vásárlás): [CÉL]
+  Mivel készül a honlap (WordPress, Wix, Webnode, AI-eszköz, fejlesztő): [ESZKÖZ]
+  Mennyi tartalmat tudok megírni és frissen tartani: [KAPACITÁS]
+  Honlapok, amelyek tetszenek, és miért: [MINTÁK]
+
+  Kérem:
+  1. Az oldalak listáját, mindegyiknél egy mondattal arról, mi a dolga, és milyen kérdésre felel a látogatónak.
+  2. A menüt: legfeljebb öt-hat pont, a látogató szavaival elnevezve. Írd meg, mi kerüljön a láblécbe.
+  3. A kezdőlap blokkjait felülről lefelé.
+  4. Mi az, amit most NE csináljak meg, mert nem tudom fenntartani (például blog, ha nincs időm írni).
+  5. A kötelező oldalakat, amelyekről egy magyar vállalkozásnak gondoskodnia kell (impresszum, adatkezelési tájékoztató, webshopnál ÁSZF); ezek pontos tartalmát jogásszal vagy sablonnal ellenőrizzem.
+  6. A látogató útját: honnan érkezik, mit lát, és hány kattintással jut el a célig.
+
+  Ha egyetlen hosszú oldal is elég lenne, mondd meg. Ne tervezz olyan funkciót, amit nem kértem.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Egyszemélyes villanyszerelő vállalkozás Debrecenben és környékén"
+  - field: LÁTOGATÓK
+    value: "Lakástulajdonosok, akiknek most van gondjuk; tudni akarják, kijövök-e, mikor, és nagyjából mennyiért"
+  - field: CÉL
+    value: "Hívjanak fel, vagy küldjenek üzenetet a hiba leírásával"
+  - field: ESZKÖZ
+    value: "Webnode vagy Wix, magam csinálnám"
+  - field: KAPACITÁS
+    value: "Egyszer megírom, utána évente frissítem; blogot nem fogok írni"
+  - field: MINTÁK
+    value: "Egy vízszerelő oldala, ahol rögtön látszott a telefonszám és a kiszállási terület"
+example_tool: Claude
+example_output: |
+  **Javaslat:** négy oldal elég, és a kezdőlap viszi a munka nagy részét. A látogatód siet, ezért a telefonszámnak minden oldal tetején látszania kell.
+
+  | Oldal | Mi a dolga | Milyen kérdésre felel |
+  |---|---|---|
+  | Kezdőlap | azonnal megmondja, mit csinálsz, hol, és hogyan érnek el | „Jó helyen járok? Kijön hozzám?” |
+  | Szolgáltatások és árak | felsorolja a munkákat, tájékoztató árakkal | „Ezt is vállalja? Mire számítsak?” |
+  | Rólam és referenciák | arc, végzettség, néhány elvégzett munka | „Megbízhatok benne?” |
+  | Kapcsolat | telefon, űrlap, kiszállási terület, munkaidő | „Hogyan érem el, és mikor?” |
+
+  **Menü:** Szolgáltatások, Árak, Rólam, Kapcsolat, és külön kiemelt gombként a telefonszám. **Lábléc:** impresszum, adatkezelési tájékoztató, kiszállási terület települései.
+
+  **Kezdőlap felülről lefelé**
+  1. Egy mondat: „Villanyszerelés Debrecenben és 30 kilométeres körzetében”, alatta a hívás gomb.
+  2. Három leggyakoribb munka ikonnal.
+  3. Hogyan zajlik: hívás, időpont, kiszállás, számla.
+  4. Két-három vélemény.
+  5. Kiszállási terület térképpel.
+  6. Kapcsolat újra.
+
+  **Ne csináld meg most:** blog, hírlevél, online időpontfoglaló. Egy elhagyott blog rosszabb, mint ha nincs.
+
+  **Kötelező:** impresszum (a vállalkozás adataival) és adatkezelési tájékoztató (az űrlap miatt). A pontos tartalmat sablonból vagy szakemberrel ellenőrizd.
+
+  **A látogató útja:** keresőből vagy térképről érkezik, telefonon nézi. A hívás gombig nulla kattintás, az árakig egy.
+why: |
+  A legtöbb kis honlap ott romlik el, hogy valaki egy sablon tíz menüpontját próbálja megtölteni. A látogatónak viszont kérdései vannak, nem menüpontjai. A prompt ezért minden oldalhoz hozzárendeli, mire felel, és ami semmire, az kimarad.
+
+  A „mit ne csináljak meg” lista a kapacitásodhoz méri a tervet: a félkész, elavult aloldal bizalmat rombol.
+pitfalls:
+  - "A kötelező jogi oldalak tartalma a tevékenységedtől függ. A modell felsorolása kiindulópont, nem jogi tanács."
+  - "A mintaként megadott honlapot ne másold le; csak azt vedd át, amit megneveztél belőle."
+  - "Tájékoztató árat csak akkor írj ki, ha tartani tudod, vagy egyértelműen jelzed, mitől függ."
+tool_tips:
+  - tool: Wix, Webnode, WordPress
+    tip: "Előbb az oldalakat és a menüt hozd létre üresen, a terv szerint, és csak utána válassz sablont. Így a sablon igazodik hozzád, nem fordítva."
+follow_ups:
+  - "Írd meg a kezdőlap szövegét blokkonként, a fenti sorrendben."
+  - "Mit írjak a Szolgáltatások és árak oldalra, ha az ár munkánként változik?"

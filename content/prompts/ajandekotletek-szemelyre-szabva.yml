@@ -1,0 +1,62 @@
+title: Ajándékötletek személyre szabva
+summary: "Nem általános lista, hanem ötletek ahhoz az emberhez, akit megajándékozol: az érdeklődése, a kapcsolatotok és a kereted alapján."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ajándék, karácsony, születésnap]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Adj ajándékötleteket. Olyan barátként gondolkodj, aki jól ismeri az embereket, és nem a legelső kézenfekvő dolgot mondja.
+
+  Kinek lesz, és milyen alkalomra: [KINEK]
+  Amit róla tudok (hobbi, munka, mit szeret, mi bosszantja): [RÓLA]
+  Amije már van, vagy amit biztosan nem szeretne: [KIZÁRVA]
+  Keret: [KERET]
+  Mennyi időm van beszerezni: [IDŐ]
+
+  Kérem:
+  1. Nyolc ötletet három csoportban: tárgy, élmény, személyes vagy saját készítésű.
+  2. Mindegyiknél egy mondatot arról, miért éppen neki való, a megadott részletekre hivatkozva.
+  3. A két legjobb jelölését, indoklással.
+  4. Egy ötletet arra, hogyan tegyem személyesebbé az átadást.
+
+  Kerüld a közhelyes ajándékokat (bögre, illatgyertya, zokni), hacsak a megadott részletek nem indokolják. Konkrét márkát, boltot és árat ne írj; típust és árkategóriát adj meg.
+example_input:
+  - field: KINEK
+    value: "Az édesapámnak, 62. születésnapjára."
+  - field: RÓLA
+    value: "Nyugdíj előtt áll, horgászik, szereti a történelmi dokumentumfilmeket, mindig azt mondja, hogy semmire nincs szüksége."
+  - field: KIZÁRVA
+    value: "Horgászbotja és orsója bőven van; alkoholt nem iszik."
+  - field: KERET
+    value: "Legfeljebb 25 000 Ft."
+  - field: IDŐ
+    value: "Két hét."
+example_tool: Claude
+example_output: |
+  **Tárgy**
+  - Vízálló, kézre álló fejlámpa hajnali horgászathoz: gyakorlati dolog, amit magának nem venne meg.
+  - Nagy alakú, képes történelmi atlasz a kedvenc korszakáról: a dokumentumfilmek mellé lapozgatnivaló.
+
+  **Élmény**
+  - Közös egynapos horgászat egy olyan tavon, ahol még nem járt, te szervezed és te vezetsz: aki „semmire nem vágyik”, annak az idő a legjobb ajándék.
+  - Vezetett séta egy várban vagy hadtörténeti kiállításon, kettesben.
+
+  **Személyes**
+  - Fotókönyv a régi horgászképeiből, a helyszínekkel és évszámokkal.
+  [...]
+
+  **A két legjobb:** a közös horgásznap és a fotókönyv. Mindkettő arra válaszol, hogy tárgyból már mindene megvan.
+
+  **Átadás:** a horgásznapot egy kézzel írt „meghívón” add át, a dátum helyét hagyd üresen, hogy ő válasszon.
+why: |
+  A jó ajándék a megajándékozottról szól, ezért a prompt legnagyobb mezője az, amit róla tudsz. Minél több apró részletet írsz ide, annál kevésbé lesz sablonos a lista; a „mi bosszantja” különösen hasznos, mert problémát megoldó ajándékhoz vezet.
+
+  A három csoport azért kell, mert a modell magától szinte csak tárgyakat javasol.
+pitfalls:
+  - "A modell nem tudja, mi kapható és mennyibe kerül. Az ötletet vidd tovább, a konkrét terméket te keresd meg."
+  - "Ha a megajándékozott egészségi állapotát vagy más érzékeny adatát is beírnád, elég általánosan fogalmazni."
+follow_ups:
+  - "Adj öt ötletet 5 000 forint alatt, ugyanerre az emberre."
+  - "Írj két sort a képeslapra, ami nem közhelyes."

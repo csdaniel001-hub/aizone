@@ -1,0 +1,63 @@
+title: Motivációs levél
+summary: "Rövid, konkrét motivációs levél egy adott álláshoz: miért ez a cég, mit hozol, és mi a bizonyíték rá. Sablonmondatok nélkül, a saját tapasztalataidból."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [motivációs levél, álláskeresés, jelentkezés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj motivációs levelet az alábbi jelentkezéshez.
+
+  A pozíció és a cég: [POZÍCIÓ ÉS CÉG]
+  A hirdetés három legfontosabb elvárása: [ELVÁRÁSOK]
+  Amit a cégről tudok, és ami miatt hozzájuk jelentkezem: [MIÉRT EZ A CÉG]
+  Két-három konkrét eredményem vagy helyzetem, ami az elvárásokhoz kapcsolódik: [EREDMÉNYEIM]
+  Amit érdemes megmagyaráznom (pályaváltás, kihagyás, hiányzó tapasztalat): [MAGYARÁZAT]
+
+  Szerkezet, legfeljebb 220 szó:
+  1. Első bekezdés: mire jelentkezem, és egy mondatban miért pont ide. Ne kezdődjön úgy, hogy „Alulírott” vagy „Nagy örömmel olvastam”.
+  2. Második bekezdés: a legerősebb eredményem történetként: helyzet, mit tettem, mi lett belőle.
+  3. Harmadik bekezdés: egy második példa röviden, vagy a megmagyarázandó pont egyenesen, mentegetőzés nélkül.
+  4. Zárás: mit kérek (beszélgetést), egy mondatban.
+
+  Szabályok: csak a megadott tényeket használd, ne találj ki eredményt vagy a cégről szóló állítást. Ne ismételd meg az önéletrajzot. Ne legyenek benne üres jelzők és közhelyek („kihívásokat kereső”, „csapatjátékos”). Magázódva, természetes hangon írj.
+
+  A levél után jelöld meg azt az egy mondatot, amelyik a leggyengébb, és írd meg, milyen információval lehetne erősebb.
+example_input:
+  - field: POZÍCIÓ ÉS CÉG
+    value: "Ügyfélszolgálati csoportvezető egy energiaszolgáltatónál"
+  - field: ELVÁRÁSOK
+    value: "5-8 fős csapat irányítása, panaszkezelési tapasztalat, folyamatok javítása"
+  - field: MIÉRT EZ A CÉG
+    value: "Az elmúlt évben átálltak online ügyintézésre, és az ügyfélként tapasztalt változás jó irányba mutat"
+  - field: EREDMÉNYEIM
+    value: "Négy éve dolgozom telekom ügyfélszolgálaton, két éve mentorálok új kollégákat (eddig kilencet). Egy általam javasolt válaszsablon-gyűjteményt bevezettek, azóta az írásbeli panaszok átlagos válaszideje 3 napról 1 napra csökkent."
+  - field: MAGYARÁZAT
+    value: "Hivatalosan még nem voltam vezető"
+example_tool: Claude
+example_output: |
+  Tisztelt Kiválasztási Csapat!
+
+  Az ügyfélszolgálati csoportvezetői pozícióra jelentkezem. Ügyfélként láttam, mennyit egyszerűsödött Önöknél az ügyintézés az online átállás óta, és szívesen dolgoznék azon, hogy ez a változás a panaszkezelésben is érezhető legyen.
+
+  Négy éve dolgozom telekommunikációs ügyfélszolgálaton. Azt tapasztaltam, hogy az írásbeli panaszokra azért válaszolunk lassan, mert mindenki nulláról fogalmaz. Összeállítottam egy válaszsablon-gyűjteményt a leggyakoribb esetekre; a csoport bevezette, és az átlagos válaszidő három napról egy napra csökkent.
+
+  Hivatalos vezetői címem még nem volt. Két éve viszont én tanítom be az új kollégákat, eddig kilencet, és az ő első hónapjaikban én vagyok az, akihez a nehéz esetekkel fordulnak.
+
+  Szívesen elmondanám egy személyes beszélgetésen, hogyan látom a csoportvezető szerepét.
+
+  Üdvözlettel:
+  [név]
+
+  **A leggyengébb mondat:** „szívesen dolgoznék azon, hogy ez a változás a panaszkezelésben is érezhető legyen”. Általános. Erősebb lenne, ha tudnál egy konkrét dolgot mondani, amit ügyfélként a panaszkezelésükben tapasztaltál.
+why: |
+  A motivációs levelek azért egyformák, mert tulajdonságokat sorolnak fel bizonyíték nélkül. Ez a prompt történetet kér: helyzet, tett, eredmény, és csak a megadott tényekből.
+
+  A megmagyarázandó pontot egyenesen kezeli, ahogy a példában a hiányzó vezetői címet: kimondja, és mellé teszi, ami helyette megvan. A záró önkritika megmutatja, hol érdemes még dolgozni a szövegen.
+pitfalls:
+  - "A cégről csak olyat írj, amit tényleg tudsz. A kitalált dicséret azonnal feltűnik annak, aki ott dolgozik."
+  - "Olvasd fel hangosan. Ha egy mondatot nem mondanál ki élőszóban, írd át a saját szavaidra."
+follow_ups:
+  - "Rövidítsd le 120 szóra, e-mail törzsszövegnek."
+  - "Írd meg angolul is, ugyanezzel a tartalommal és természetes üzleti hangnemben."

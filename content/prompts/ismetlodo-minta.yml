@@ -1,0 +1,107 @@
+title: Ismétlődő minta csomagolásra, textilre
+summary: "Végtelenített minta csomagolópapírra, textilre vagy háttérnek: motívumok, sűrűség, stílus és paletta, illesztési szabályokkal."
+category: kepgeneralas
+ratio: "1:1"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [minta, csomagolás, textil, háttér]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Ismétlődő, végtelenített minta (seamless pattern).
+
+  FELHASZNÁLÁS: [FELHASZNÁLÁS]
+  MOTÍVUMOK (legfeljebb négyféle): [MOTÍVUMOK]
+  ELRENDEZÉS ÉS SŰRŰSÉG: [ELRENDEZÉS]
+
+  STÍLUS: [STÍLUS]
+  PALETTA (motívumszínek és háttérszín): [PALETTA]
+
+  ILLESZTÉSI SZABÁLYOK
+  - A minta egy négyzetes csempe, amely mind a négy oldalán hézag és törés nélkül folytatható.
+  - A motívumok egyenletesen oszlanak el, nincs középső főmotívum, nincs keret és nincs színátmenet a háttérben.
+  - A motívumok két-három méretben és többféle elforgatásban ismétlődnek, de nem takarják egymást.
+  - A szélekre eső motívumok úgy vannak levágva, hogy a szemközti oldalon folytatódnak.
+
+  NE LEGYEN A KÉPEN: felirat, logó, árnyék a háttéren, perspektíva, fotószerű tárgy.
+prompt_en: |
+  Repeating seamless pattern.
+
+  USE: [FELHASZNÁLÁS]
+  MOTIFS (four kinds at most): [MOTÍVUMOK]
+  ARRANGEMENT AND DENSITY: [ELRENDEZÉS]
+
+  STYLE: [STÍLUS]
+  PALETTE (motif colors and background color): [PALETTA]
+
+  TILING RULES
+  - The pattern is a square tile that continues on all four sides without gaps or breaks.
+  - Motifs are evenly distributed, with no central focal motif, no border and no gradient in the background.
+  - Motifs repeat in two or three sizes and several rotations, without overlapping.
+  - Motifs that fall on an edge are cut so that they continue on the opposite side.
+
+  DO NOT INCLUDE: text, logos, shadows on the background, perspective, photographic objects.
+fields_en:
+  - field: "FELHASZNÁLÁS"
+    label: "Use"
+    value: "wrapping paper for the gift boxes of an artisan beekeeper"
+  - field: "MOTÍVUMOK"
+    label: "Motifs"
+    value: "lavender sprigs, bees, tiny honey jars"
+  - field: "ELRENDEZÉS"
+    label: "Arrangement"
+    value: "scattered, loose arrangement, medium density, the background shows between the motifs"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "hand-painted gouache illustration"
+  - field: "PALETTA"
+    label: "Palette"
+    value: "lavender purple, honey yellow, sage green; cream background"
+example_input:
+  - field: FELHASZNÁLÁS
+    value: "csomagolópapír egy kézműves méhészet ajándékcsomagjaihoz"
+  - field: MOTÍVUMOK
+    value: "levendulaágak, méhek, apró mézesüvegek"
+  - field: ELRENDEZÉS
+    value: "szórt, laza elrendezés, közepes sűrűség, a motívumok között látszik a háttér"
+  - field: STÍLUS
+    value: "kézzel festett gouache illusztráció"
+  - field: PALETTA
+    value: "levendulalila, mézsárga, zsályazöld; krémszínű háttér"
+why: |
+  A minta attól minta, hogy illeszkedik. A legtöbb „pattern” kérésre a modell egy szép, de nem ismételhető képet ad, középen főmotívummal. Az illesztési szabályok blokkja ezt a négy tipikus hibát zárja ki: törés a széleken, főmotívum, keret, háttérátmenet.
+
+  A motívumok számának korlátozása azért kell, mert négyféle elem fölött a minta zsúfolt és nyugtalan lesz.
+pitfalls:
+  - "A modell ígérete ellenére a csempe nem mindig illeszkedik hibátlanul. Nyomtatás előtt rakd egymás mellé négyszer egy képszerkesztőben, és nézd meg az illesztést."
+  - "Nyomdai felhasználáshoz a generált kép felbontása kevés lehet. Kérj nagyobb méretet, vagy vektorizáld."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat, a végére írd még: --tile. Ez a kapcsoló kifejezetten illeszthető csempét készít, a ChatGPT és a Gemini eredményénél megbízhatóbban."
+  - tool: ChatGPT és Gemini
+    tip: "Kérd meg, hogy a kész csempét mutassa meg kétszer kettes elrendezésben is, így azonnal látod, hol törik a minta."
+follow_ups:
+  - "Készíts ebből sötét változatot: a háttér mély padlizsánlila, a motívumok világosak."
+  - "Ugyanez a minta ritkább elrendezésben, kisebb motívumokkal, webes háttérnek."
+images:
+  - src: /assets/samples/ismetlodo-minta.webp
+    thumb: /assets/samples/ismetlodo-minta-s.webp
+    alt: "Ismétlődő akvarellminta mézesüvegekkel, méhekkel és levendulaágakkal krémszínű háttéren"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 1280
+  - src: /assets/samples/ismetlodo-minta-v1.webp
+    thumb: /assets/samples/ismetlodo-minta-v1-s.webp
+    alt: "Ismétlődő minta: kézzel festett hatású levendulaágak és apró méhek egyenletesen elszórva krémszínű háttéren"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: levendula és méhek"
+    width: 1254
+    height: 1254
+  - src: /assets/samples/ismetlodo-minta-v2.webp
+    thumb: /assets/samples/ismetlodo-minta-v2-s.webp
+    alt: "Ismétlődő geometrikus minta hetvenes évekbeli retró stílusban: egymást átfedő ívek és körök mustársárga, égetett narancs, olajzöld és törtfehér színben"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: geometrikus retró"
+    width: 1280
+    height: 1280

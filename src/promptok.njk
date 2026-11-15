@@ -1,0 +1,30 @@
+---
+layout: base.njk
+permalink: /promptok/
+pageType: library
+title: "Promptkönyvtár: kereshető magyar AI promptok"
+description: "Az összes magyar AI prompt egy helyen. Keress feladatra, szűrj témára, szintre és AI eszközre. Minden prompt kitölthető és példakimenettel érkezik."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Promptkönyvtár', url: '/promptok/' }], site.url) }}
+<h1>Promptkönyvtár</h1>
+<p class="lead">{{ library.prompts.length }} magyar AI prompt. Mindegyiket kitöltheted a saját adataiddal, és mindegyik mellett ott egy valós példa.</p>
+
+{{ ui.adslot('list_top', library.ads, site.url, 'library', '') }}
+
+<form class="filters" data-filters role="search" onsubmit="return false">
+  <label class="f-search"><span>Keresés</span><input type="search" name="q" placeholder="pl. e-mail, képlet, vizsga" autocomplete="off"></label>
+  <label><span>Téma</span><select name="cat"><option value="">Minden téma</option>{% for c in library.categories %}<option value="{{ c.slug }}">{{ c.title }}</option>{% endfor %}</select></label>
+  <label><span>Szint</span><select name="level"><option value="">Minden szint</option>{% for k, v in site.levels %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>
+  <label><span>AI eszköz</span><select name="tool"><option value="">Minden eszköz</option>{% for t in library.tools %}<option value="{{ t.slug }}">{{ t.name }}</option>{% endfor %}</select></label>
+  <label class="f-check"><input type="checkbox" name="fav"> <span>Csak a mentettek</span></label>
+</form>
+<p class="muted" data-count aria-live="polite">{{ library.prompts.length }} prompt</p>
+
+<h2 class="sr-only">Találatok</h2>
+<div class="cards" data-cards>
+{% for p in library.prompts %}{{ ui.card(p) }}{% if loop.index == 6 %}{{ ui.adslot('list_inline', library.ads, site.url, 'library', '') }}{% endif %}{% endfor %}
+</div>
+<p class="empty" data-empty hidden>Erre nincs találat. Próbálj rövidebb keresőszót, vagy vedd ki az egyik szűrőt.</p>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Promptkönyvtár","url":"{{ site.url }}/promptok/","inLanguage":"hu","mainEntity":{"@type":"ItemList","numberOfItems":{{ library.prompts.length }},"itemListElement":[{% for p in library.prompts %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

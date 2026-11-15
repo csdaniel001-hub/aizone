@@ -1,0 +1,24 @@
+title: "AI promptok játékosoknak"
+short: "Játékosoknak"
+seo_title: "AI promptok gamereknek és szerepjátékosoknak"
+description: "Válogatott AI promptok játékosoknak: játékajánló, segítség spoiler nélkül, build, gamer PC, beállítások, szerepjáték, Discord, stream, indexkép és saját játék."
+order: 9
+updated: "2026-11-15"
+prompts: [jatekajanlo-az-izlesed-alapjan, elakadtam-a-jatekban-spoiler-nelkul, karakterbuild-tervezese, grafikai-beallitasok-hangolasa, gamer-pc-osszeallitasa-keretbol, szerepjatek-kaland-egy-estere, karakter-hattertortenete, discord-szerver-felepitese, stream-es-videocim-jatekos-tartalomhoz, youtube-indexkep, karakter-illusztracio, sajat-jatekotlet-egyoldalas-terve, valo-ez-a-jatek-a-gyerekemnek]
+intro: |
+  Az AI a játékban nem csalás és nem végigjátszás-pótló, inkább egy türelmes haver, aki visszakérdez. Ebben a válogatásban azok a minták vannak, amelyeket játék előtt, közben és utána használhatsz.
+
+  ## Mire jó?
+
+  - **Mit játsszak?** Ajánló abból, amit eddig szerettél és amit abbahagytál.
+  - **Elakadtam.** Fokozatos tippek; a megoldást csak akkor kapod meg, ha kéred.
+  - **Karakter és gép:** build a képességleírásokból, grafikai beállítások a saját gépedhez, új PC a keretedből.
+  - **Asztali szerepjáték:** egyestés kaland a csapatodra szabva, játszható háttértörténet.
+  - **Közösség és tartalom:** Discord-szerver szabályokkal, stream- és videócímek, indexkép, karakterrajz.
+  - **Saját játék:** az ötleted egyoldalas terve, őszinte kockázatlistával.
+outro: |
+  ## Amiben ne bízz benne vakon
+
+  A modellek nem ismerik megbízhatóan a legutóbbi frissítéseket, az aktuális árakat és a kevésbé ismert játékok részleteit. Ezért a mintáink tőled kérik el, ami változik: a képességek leírását, az árlistát, azt, hogy hol tartasz. Ha a válasz nem illik arra, amit a képernyőn látsz, a játéknak higgy, ne az AI-nak.
+
+  Ha a saját játékötletedet meg is építenéd, a [Vibe coding](/temak/vibe-coding/) téma promptjai segítenek a kódolásban.

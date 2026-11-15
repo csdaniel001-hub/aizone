@@ -1,0 +1,84 @@
+title: Döntés előkészítése opciókkal és premortemmel
+summary: 'Nagy tétű döntés előtt szétszedi a kérdést: valódi opciók, szempontok súlyozva, mi kell ahhoz, hogy egy opció bejöjjön, és mibe bukhat bele. A döntést nem hozza meg helyetted, de megmutatja, min múlik.'
+category: vezetes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vezetés
+- döntés
+- elemzés
+- kockázat
+- premortem
+published: '2026-11-15'
+published_at: "2026-11-15T17:56:06"
+updated: '2026-11-15'
+prompt: |
+  Segíts előkészíteni egy döntést tapasztalt stratégiai tanácsadóként. Ne mondd meg, mit válasszak, amíg az elemzés nincs kész.
+
+  A döntés, egy mondatban: [DÖNTÉS]
+  Miért most kell dönteni, és mi történik, ha nem döntünk: [HELYZET]
+  Az opciók, amelyeket látok: [OPCIÓK]
+  Amit tudunk (tények, számok): [TÉNYEK]
+  Amit nem tudunk: [BIZONYTALANSÁGOK]
+  Kiket érint, és ki mit szeretne: [ÉRINTETTEK]
+  Mennyire visszafordítható: [VISSZAFORDÍTHATÓSÁG]
+
+  1. Fogalmazd újra a kérdést: jól van-e feltéve? Van-e mögötte egy másik, valódi döntés?
+  2. Hiányzó opciók: legalább kettő, amelyet nem említettem (a halasztás, a kis léptékű kísérlet és a kombináció is opció).
+  3. Szempontok: legfeljebb hat, súlyozva. Kérdezd meg, egyetértek-e a súlyokkal, mielőtt pontozol.
+  4. Opciók értékelése szempontonként, táblázatban, indoklással. Jelöld, melyik pontszám tény és melyik becslés.
+  5. Minden opciónál: minek kell igaznak lennie, hogy ez legyen a jó választás?
+  6. Premortem a két legerősebb opcióra: egy év múlva kudarc lett belőle. Mi a három legvalószínűbb ok, és melyiknek volt korai jele?
+  7. Mi döntené el a kérdést: az az egy-két információ, amelyet megszerezve világossá válna a helyzet, és mennyibe kerül megszerezni.
+  8. Ajánlás, a bizonytalanság kimondásával, és annak a megjelölése, mikor vizsgáljuk felül.
+
+  Ne simítsd el az ellentmondásokat. Ha az adataim nem támasztják alá azt az opciót, amely felé láthatóan hajlok, mondd ki.
+example_input:
+- field: DÖNTÉS
+  value: Nyissunk-e második üzletet a szomszéd városban
+- field: HELYZET
+  value: Kiadó lett egy jó helyen lévő üzlethelyiség, két héten belül nyilatkozni kell
+- field: OPCIÓK
+  value: Megnyitjuk; nem nyitjuk meg
+- field: TÉNYEK
+  value: A mostani üzlet havi 1,1 millió Ft nyereséget hoz; a bérleti díj ott 650 ezer Ft; a nyitás kb. 9 millió Ft
+- field: BIZONYTALANSÁGOK
+  value: Mekkora ott a kereslet; találunk-e üzletvezetőt
+- field: ÉRINTETTEK
+  value: Társam nyitna; én tartok tőle; két alkalmazott szívesen átmenne
+- field: VISSZAFORDÍTHATÓSÁG
+  value: A bérleti szerződés három évre szól
+example_tool: Claude
+example_output: |
+  **1. A kérdés újrafogalmazva:** a valódi döntés nem az, hogy nyissatok-e, hanem hogy vállaltok-e hároméves kötelezettséget úgy, hogy a keresletről nincs adatotok. A kéthetes határidő a helyiségé, nem a tiétek.
+
+  **2. Hiányzó opciók**
+  - Rövidebb vagy felmondható bérleti idő kialkudása.
+  - Kísérlet: három hónap ideiglenes jelenlét (piac, átmeneti üzlet) a szomszéd városban.
+  - A 9 millió Ft a mostani üzlet bővítésére.
+
+  **5. Minek kell igaznak lennie a nyitáshoz?**
+  - Az új üzlet 12 hónapon belül eléri a mostani forgalmának legalább 70%-át. *(becslés, nincs rá adat)*
+  - Találtok üzletvezetőt, aki nélkületek is viszi.
+  - A mostani üzlet nem gyengül attól, hogy megoszlik a figyelmetek.
+
+  **6. Premortem (nyitás):** 1. Az üzletvezető fél év után elment, és egyikőtök ingázott. Korai jel: már most sincs jelölt. 2. A kereslet a feltételezett fele lett.
+
+  **7. Ami eldöntené:** hány mostani vevőtök jár át a szomszéd városból (a törzsvásárlói adatokból egy délután alatt kiderül), és hajlandó-e a bérbeadó egyéves felmondási lehetőségre (egy telefon).
+
+  **Megjegyzés:** a tények a nyereségről szólnak, a keresletről egy sem. A „nyissunk” mellett jelenleg a helyiség és a társad lelkesedése áll.
+why: |
+  A legtöbb döntés azért rossz, mert két opció között választunk, amikor öt van. A prompt előbb a kérdést vizsgálja meg, aztán opciókat tesz hozzá, és csak utána értékel.
+
+  A „minek kell igaznak lennie” kérdés a vitát érvekről feltételekre tereli, a premortem pedig megengedi, hogy a kockázatokról úgy beszélj, hogy senki sem érzi ellenkezésnek.
+pitfalls:
+- A pontozás a te súlyaidon múlik. Ha a súlyokat addig állítod, amíg a kedvenc opciód nyer, az elemzés díszlet.
+- A modell nem ismeri a piacodat; a becsléseit kezeld kérdésként, ne válaszként.
+- Bizalmas üzleti és pénzügyi adatot csak a cég által engedélyezett eszközbe írj.
+follow_ups:
+- Írd meg egyoldalas döntési memóként a társamnak, az ő szempontjait is tisztességesen bemutatva.
+- 'Tervezd meg a háromhónapos kísérletet: mit mérünk, és milyen eredménynél nyitunk.'

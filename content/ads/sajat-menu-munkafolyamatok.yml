@@ -1,0 +1,17 @@
+title: "Saját ajánló, bal menü: munkafolyamatok"
+active: true
+slot: sidebar_bottom
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Több lépésből áll a feladatod?"
+text: "Egymásra épülő promptok visznek végig egy teljes feladaton."
+url: /munkafolyamatok/
+cta: "Megnézem"
+image: ""
+html: ""
+requires_consent: false

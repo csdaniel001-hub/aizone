@@ -1,0 +1,56 @@
+title: Angol gyakorlás a saját hibáidból
+summary: "Beírod, amit angolul fogalmaztál, és a modell a visszatérő hibáidból készít rövid magyarázatot és célzott gyakorlófeladatokat."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [angol, nyelvtanulás, nyelvtan]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts fejleszteni az angolomat a saját hibáim alapján. Nyelvtanárként dolgozz, magyarul magyarázz.
+
+  Az angol szövegem: [SZÖVEGEM]
+  A szintem és a célom: [SZINT]
+  Mire használnám ezt a szöveget: [HELYZET]
+
+  Lépések:
+  1. Javítsd ki a szöveget, de csak annyira, hogy helyes és természetes legyen; a mondanivalómat és a szintemet ne lépd túl.
+  2. Táblázat a hibákról: amit írtam, a helyes forma, a szabály egy mondatban, magyarul.
+  3. Válaszd ki a két leggyakoribb vagy legfontosabb hibatípust. Mindegyikhez adj rövid magyarázatot két-két saját példával, és azt is, miért hibázzuk el magyarként.
+  4. Készíts hat gyakorlómondatot ezekre a hibatípusokra (kiegészítés vagy fordítás magyarról), megoldás nélkül. A megoldásokat csak akkor mutasd, ha beírtam a válaszaimat.
+  5. Mondj egy dolgot, amit jól csináltam.
+example_input:
+  - field: SZÖVEGEM
+    value: "I am working in this company since 2021. Yesterday I have sent the report to my boss but he didn't answered yet. I look forward to hear from you."
+  - field: SZINT
+    value: "Középfok körül, munkahelyi e-mailekhez kell."
+  - field: HELYZET
+    value: "E-mail egy külföldi partnernek."
+example_tool: Claude
+example_output: |
+  **Javítva:** I have been working at this company since 2021. Yesterday I sent the report to my boss, but he hasn't answered yet. I look forward to hearing from you.
+
+  | Amit írtál | Helyesen | Szabály |
+  |---|---|---|
+  | I am working ... since 2021 | I have been working | A múltban kezdődött és most is tart: present perfect. |
+  | Yesterday I have sent | Yesterday I sent | Befejezett múltbeli időpont (yesterday) mellett egyszerű múlt. |
+  | he didn't answered | he hasn't answered / didn't answer | Segédige után az ige alapalakja áll. |
+  | look forward to hear | to hearing | A „look forward to” után -ing alak következik. |
+
+  **Fő hibatípus: present perfect vagy egyszerű múlt?** Magyarul egyetlen múlt idő van, ezért nehéz. Ha kimondod az időpontot (yesterday, in 2021, last week), egyszerű múlt kell. Ha a mostig tartó időszak számít (since, for, yet), present perfect.
+
+  **Gyakorlás (megoldás nélkül)**
+  1. I ___ (live) here for five years.
+  2. We ___ (meet) the client last Monday. [...]
+
+  **Amit jól csináltál:** a mondatok felépítése világos, és a hivatalos zárófordulatot jól választottad meg.
+why: |
+  A nyelvtanulás akkor a leghatékonyabb, ha a saját hibáidból indul. Egy általános nyelvtani összefoglaló helyett itt azt a két szabályt gyakorlod, amelyet tényleg elrontasz. A magyar anyanyelvűekre jellemző magyarázat azért hasznos, mert megmutatja, honnan jön a hiba.
+
+  A megoldások visszatartása kényszerít arra, hogy előbb magad próbáld meg.
+pitfalls:
+  - "A modell néha „túljavít”, és helyes mondatot is átír szebbre. Kérdezz rá: „ez hiba volt, vagy csak stílus?”"
+  - "Nyelvvizsgára készülve a feladattípusokat a vizsga hivatalos mintafeladataiból gyakorold; a modell nem ismeri pontosan a követelményeket."
+follow_ups:
+  - "Itt vannak a válaszaim a hat mondatra, javítsd ki, és magyarázd el, ahol tévedtem."
+  - "Adj tíz gyakori munkahelyi e-mail-fordulatot angolul, magyar megfelelővel."

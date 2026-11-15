@@ -1,0 +1,77 @@
+title: KPI-rendszer tervezése egy csapatnak
+summary: 'A célokból kevés, de használható mutatót vezet le: mit mérj, hogyan számold, mi a célérték, ki felel érte. Minden mutatónál megnézi, hogyan lehet kijátszani, és mivel ellensúlyozd.'
+category: vezetes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vezetés
+- KPI
+- mutatók
+- célok
+- mérés
+published: '2026-11-15'
+published_at: "2026-11-15T17:56:04"
+updated: '2026-11-15'
+prompt: |
+  Tervezz mutatószámrendszert tapasztalt vezetési tanácsadóként.
+
+  A csapat vagy terület, és mit állít elő: [CSAPAT]
+  A szervezet céljai, amelyekhez hozzá kell járulnia: [CÉLOK]
+  Amit most mérünk: [JELENLEGI MUTATÓK]
+  Elérhető adatok és rendszerek: [ADATFORRÁSOK]
+  Ami az utóbbi időben rosszul ment vagy vitát okozott: [PROBLÉMÁK]
+
+  Ezt kérem:
+  1. A célok lebontása: mi a csapat hozzájárulása, és miből látszik, hogy teljesült.
+  2. Legfeljebb hat mutató. Legyen köztük eredményt mutató és előrejelző is, valamint mennyiségi és minőségi.
+  3. Minden mutatóhoz adatlap: név, pontos képlet, adatforrás, mérési gyakoriság, felelős, kiinduló érték, célérték és hogyan jött ki.
+  4. Minden mutatónál: hogyan lehetne kijátszani vagy rossz irányba tolni a viselkedést, és melyik másik mutató ellensúlyozza.
+  5. Amit ne mérjünk, pedig kézenfekvő volna, és miért.
+  6. Hogyan nézzük: melyik mutató kerül heti, havi, negyedéves áttekintésre, és milyen eltérésnél kell lépni.
+  7. Bevezetés: mivel kezdjük, és mit mondjunk a csapatnak arról, mire használjuk a számokat, és mire nem.
+
+  Egyéni teljesítményt csak olyan mutatóval mérj, amelyre az egyénnek valódi ráhatása van. Ha egy célhoz nincs jó mérőszám, mondd ki, és javasolj minőségi értékelést.
+example_input:
+- field: CSAPAT
+  value: Hatfős ügyfélszolgálat egy szoftvercégnél, e-mail és csevegés
+- field: CÉLOK
+  value: Az előfizetők megtartása; kevesebb ismétlődő megkeresés
+- field: JELENLEGI MUTATÓK
+  value: Lezárt jegyek száma fejenként, átlagos válaszidő
+- field: ADATFORRÁSOK
+  value: Jegykezelő rendszer exportja, elégedettségi kérdés a lezárás után
+- field: PROBLÉMÁK
+  value: A kollégák gyorsan lezárják a jegyeket, az ügyfelek újra írnak ugyanazzal
+example_tool: Claude
+example_output: |
+  **2-4. Mutatók (részlet)**
+
+  **Első megkeresésre megoldott ügyek aránya**
+  - *Képlet:* azon jegyek száma, amelyeknél 7 napon belül nem nyílt új jegy ugyanarra a témára / összes lezárt jegy.
+  - *Forrás:* jegykezelő export. *Gyakoriság:* heti. *Szint:* csapat.
+  - *Kijátszás:* a jegy nyitva tartása, hogy ne számítson újranyitásnak. *Ellensúly:* megoldási idő.
+
+  **Megoldási idő (medián)**
+  - *Kijátszás:* a nehéz jegyek továbbpasszolása. *Ellensúly:* első megkeresésre megoldott arány.
+
+  **Ismétlődő témák száma**
+  - Előrejelző mutató: a tíz leggyakoribb megkeresési ok és a hozzájuk tartozó jegyszám. *Felelős:* csapatvezető, havonta átadva a termékcsapatnak.
+
+  **5. Ne mérjük:** lezárt jegyek száma fejenként. Ez okozta a mostani problémát: a gyors lezárást jutalmazza, nem a megoldást.
+
+  **7. Mit mondjunk a csapatnak:** a mutatók a csapat munkáját mutatják, egyéni rangsor nem készül belőlük.
+why: |
+  Amit mérsz, azt kapod. A prompt ezért minden mutatónál megkérdezi, hogyan lehet kijátszani, és párba állítja egy ellensúllyal. A példában a „lezárt jegyek száma” pont azt a viselkedést termelte ki, amely a problémát okozta.
+
+  A hat mutatós korlát szándékos: húsz számot senki nem néz, hatot igen.
+pitfalls:
+- A célértékeket a saját kiinduló adataidból állapítsd meg; a modell iparági átlagai becslések.
+- Egyéni teljesítménymérés bevezetésénél munkajogi és adatvédelmi szabályok is érvényesek; egyeztess a HR-rel.
+- A mutató a beszélgetés kezdete. Ha a szám romlik, előbb az okot keresd, ne a felelőst.
+follow_ups:
+- Készíts egyoldalas havi jelentéssablont ezekkel a mutatókkal.
+- Írd meg, hogyan mutassam be a változást a csapatnak tíz percben.

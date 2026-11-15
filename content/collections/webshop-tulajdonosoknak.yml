@@ -1,0 +1,23 @@
+title: "AI promptok webshop-tulajdonosoknak"
+short: "Webshoposoknak"
+seo_title: "AI promptok webshopoknak: termékleírás, hírlevél"
+description: "Termékleírás, termékfotó, hírlevél, hirdetés, GYIK és ügyfélszolgálati válaszok: válogatott AI promptok webáruház-tulajdonosoknak."
+order: 4
+updated: "2026-11-15"
+prompts: [termekleiras-webshopba, termekfoto-webshopba, title-es-meta-description-valtozatok, kulcsszavak-csoportositasa, gyik-blokk-valodi-kerdesekbol, hirlevel-targysorok, hirdetesszoveg-harom-szogbol, instagram-poszt-szovege, vevoi-velemenyek-elemzese, valaszsablonok-gyakori-kerdesekre, negativ-ertekeles-megvalaszolasa, nemet-mondani-az-ugyfelnek, ikonkeszlet-egyseges-stilusban]
+intro: |
+  Egy webshopban egyetlen ember gyakran egyszerre szövegíró, marketinges, fotós és ügyfélszolgálatos. Az AI nem veszi át ezeket a szerepeket, de mindegyikben ad egy jó első változatot, amelyet neked már csak ellenőrizned és a saját hangodra igazítanod kell.
+
+  ## Hol spórol a legtöbbet?
+
+  - **Terméklap:** leírás a vevő szemével, kereshető címmel és meta leírással.
+  - **Képek:** stúdióhatású termékfotó hangulatképnek, egységes ikonok a szállítási és garanciális információkhoz.
+  - **Forgalom:** hírlevéltárgyak, hirdetésszövegek, közösségi posztok.
+  - **Vevők megértése:** vélemények elemzése, valódi kérdésekből épített GYIK.
+  - **Ügyfélszolgálat:** válaszsablonok, reakció negatív értékelésre, elutasítás alternatívával.
+
+  A legfontosabb szabály webshopnál: a modell csak azt állítsa a termékről, ami az adatlapon szerepel. A promptok ezt a kikötést már tartalmazzák.
+outro: |
+  ## Amit ne bízz az AI-ra
+
+  Az árakat, a készletet, a szállítási határidőket és a jogi szövegeket (ÁSZF, elállás, szavatosság) mindig te add meg és te ellenőrizd. A megtévesztő termékállítás és a kitalált vevői vélemény nemcsak a bizalmat rontja, hanem jogi következménye is lehet.

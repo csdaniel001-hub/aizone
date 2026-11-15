@@ -1,0 +1,75 @@
+title: Erős nyitás és zárás az előadáshoz
+summary: "Az első és az utolsó perc dönti el, mire emlékeznek. Öt nyitás és három zárás a témádra, különböző megközelítésben, kimondható mondatokkal, közhelyek nélkül."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, előadás, nyitás, zárás, beszéd]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj nyitást és zárást az előadásomhoz. Olyat, amit természetesen ki tudok mondani.
+
+  Az előadás témája és a fő üzenete egy mondatban: [ÜZENET]
+  Közönség: kik, hányan, miért vannak ott: [KÖZÖNSÉG]
+  Helyzet (konferencia, belső megbeszélés, óra, ünnepség): [HELYZET]
+  Mit tegyenek vagy gondoljanak a végén: [CÉL]
+  Egy valódi történet, adat vagy élmény, amit felhasználhatsz: [SAJÁT ANYAG]
+  Ahogy beszélni szoktam: [STÍLUSOM]
+
+  Kérem:
+  1. Öt nyitást, mindegyiket más megközelítésben: meglepő tény, rövid történet, kérdés a közönséghez, közös tapasztalat, merész állítás. Mindegyik legfeljebb négy mondat, és rögtön a témához vezet.
+  2. Mindegyik mellé: milyen közönségnél működik, és mi a kockázata.
+  3. Három zárást: összefoglaló felhívás, visszautalás a nyitásra, egyetlen megjegyezhető mondat. Mindegyikben szerepeljen, mit kérek a közönségtől.
+  4. Mondd meg, melyik nyitás melyik zárással ad keretet.
+  5. Egy mondatot arra, mit mondjak, ha technikai hiba miatt csúszik a kezdés.
+
+  Ne használd ezeket: „Köszönöm a lehetőséget”, „Mindannyian tudjuk”, szótári meghatározás, idézet híres embertől. Tényt és történetet csak abból írj, amit megadtam; ha nincs elég anyag, kérdezz, ne találj ki.
+example_input:
+  - field: ÜZENET
+    value: "A kis webshopok nem a hirdetésen, hanem a visszatérő vevőkön keresnek"
+  - field: KÖZÖNSÉG
+    value: "Kb. 60 webshop-tulajdonos egy szakmai napon"
+  - field: HELYZET
+    value: "Konferencia, 20 perces előadás, ebéd után"
+  - field: CÉL
+    value: "Hétfőn nézzék meg, a bevételük hány százaléka jön visszatérő vevőtől"
+  - field: SAJÁT ANYAG
+    value: "A saját boltomban a vevők 22%-a adja a bevétel 61%-át; két évig ezt nem tudtam, és a hirdetési keretet emeltem"
+  - field: STÍLUSOM
+    value: "Közvetlen, tegező, kicsit önironikus"
+example_tool: Claude
+example_output: |
+  **Nyitások**
+
+  **1. Meglepő tény:** „A vevőim 22 százaléka hozza a bevételem 61 százalékát. Két évig nem tudtam róla. Közben szorgalmasan emeltem a hirdetési keretet, hogy új embereket hozzak.” *Működik:* számokban gondolkodó közönségnél. *Kockázat:* ha gyorsan mondod, a két szám összefolyik; tarts szünetet közöttük.
+
+  **2. Történet:** „Tavaly januárban ültem a konyhában a havi számok fölött, és nem értettem, miért nem marad semmi, pedig soha nem volt még ennyi rendelés.” *Működik:* ebéd után, amikor figyelmet kell szerezni. *Kockázat:* ne nyújtsd fél percnél tovább.
+
+  **3. Kérdés:** „Ki tudja fejből, a múlt havi bevételének hány százaléka jött olyan vevőtől, aki már vásárolt nála? Tegye fel a kezét.” *Működik:* ha kevés kéz megy fel, márpedig kevés fog. *Kockázat:* ha sok, készülj egy második mondattal.
+
+  **4. Közös tapasztalat:** „Mindannyian néztük már úgy a hirdetéskezelőt, mint egy játékgépet: még egy kicsit beleteszek, hátha most.” *Kockázat:* a humor nem mindenkinél ül.
+
+  **5. Merész állítás:** „A következő húsz percben arról foglak meggyőzni, hogy a legjobb marketinged a már meglévő vevőid e-mail-címe.”
+
+  **Zárások**
+  - **Felhívás:** „Hétfőn nyisd meg a rendeléseidet, és nézd meg egyetlen számot: a bevétel hány százaléka jön visszatérő vevőtől. Csak ennyit kérek.”
+  - **Visszautalás (az 1. vagy 2. nyitáshoz):** „Nekem két év kellett ehhez a számhoz. Neked hétfőn tíz perc.”
+  - **Egy mondat:** „Az új vevő drága, a régi már megvan.”
+
+  **Keret:** a 2. nyitás a visszautaló zárással a legerősebb.
+
+  **Ha csúszik a kezdés:** „Amíg a technika összeszedi magát, egy kérdés: ki nézte ma már meg a rendeléseit?”
+why: |
+  Az előadás elején dől el, figyelnek-e rád, a végén pedig az, mit visznek haza. A legtöbben mégis bemutatkozással kezdenek és „köszönöm a figyelmet” mondattal zárnak. A prompt öt különböző megközelítést ad, a kockázatokkal együtt, hogy a helyzethez választhass.
+
+  A saját anyag kötelező: a kitalált statisztika és a híres idézet rosszabb, mint egy egyszerű, igaz mondat.
+pitfalls:
+  - "A nyitást és a zárást tanuld meg szó szerint, a többit elég vázlatból. Ez a két rész az, ahol nem érdemes rögtönözni."
+  - "A közönségnek feltett kérdésnél legyen terved arra is, ha nem azt a választ kapod, amire számítasz."
+  - "Az önirónia jó, az önlebecsülés nem: ne kezdd azzal, hogy nem vagy jó előadó."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Mondd el hangosan a kiválasztott nyitást, és kérj visszajelzést a tempóra és a szünetekre."
+follow_ups:
+  - "Írd át a 2. nyitást úgy, hogy még személyesebb legyen, de ne hosszabb."
+  - "Adj három átkötő mondatot, amellyel a nyitásból az első diára lépek."

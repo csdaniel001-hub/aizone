@@ -1,0 +1,60 @@
+title: GYIK-blokk valódi kérdésekből
+summary: "Gyakori kérdések szakasz egy oldalhoz a tényleges vevői és keresői kérdések alapján: rövid, egyenes válaszok, csak abból a tényanyagból, amit megadsz."
+category: seo
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [gyik, seo, tartalom, ügyfélszolgálat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj Gyakori kérdések (GYIK) szakaszt egy weboldalhoz.
+
+  Az oldal témája és célja: [OLDAL]
+  A valódi kérdések (ügyfélszolgálatról, a keresőben látott kapcsolódó kérdésekből, értékesítési beszélgetésekből): [KÉRDÉSEK]
+  A tények, amikből a válaszok készülhetnek (árak, határidők, feltételek, szabályok): [TÉNYEK]
+  Hangnem: [HANGNEM]
+
+  Feladat:
+  1. Vond össze az azonos tartalmú kérdéseket, és fogalmazd meg őket úgy, ahogy egy vevő kérdezné.
+  2. Rendezd őket a vásárlási döntés sorrendjében: előbb az alapok, aztán a feltételek, végül a gondok kezelése.
+  3. Minden válasz az első mondatban feleljen a kérdésre (igen, nem, mennyi, mikor), és legfeljebb 60 szó legyen.
+  4. Jelöld meg azokat a kérdéseket, amelyekre a megadott tényekből nem tudsz válaszolni. Ezekhez ne írj választ, csak azt, milyen információ hiányzik.
+
+  Szabályok: ne találj ki árat, határidőt, garanciát vagy szabályt. Ne írj olyan kérdést, amit senki nem tett fel, csak hogy kulcsszó kerüljön bele. Ne ismételd a kérdést a válasz elején.
+example_input:
+  - field: OLDAL
+    value: "Egyedi fotókönyv-készítő szolgáltatás termékoldala"
+  - field: KÉRDÉSEK
+    value: "mennyi idő alatt készül el; karácsonyra megjön-e még; mi van ha rossz a képek minősége; lehet-e módosítani rendelés után; mennyi a szállítás; meddig kell leadni karácsony előtt; külföldre szállítotok?"
+  - field: TÉNYEK
+    value: "Gyártás 5 munkanap, szállítás 1-2 munkanap futárral. Szállítási díj 1990 Ft, 20 000 Ft felett ingyenes. Karácsonyi leadási határidő: december 12. Módosítás a rendelés utáni 2 órában kérhető. A feltöltő jelzi, ha egy kép felbontása alacsony."
+  - field: HANGNEM
+    value: "Barátságos, tegező, tömör"
+example_tool: Claude
+example_output: |
+  **Mennyi idő alatt készül el a fotókönyv?**
+  Öt munkanap alatt gyártjuk le, a futár ezután 1-2 munkanap alatt viszi ki. A rendeléstől számítva nagyjából 6-7 munkanappal számolj.
+
+  **Meddig rendelhetek, hogy karácsonyra megérkezzen?**
+  December 12-ig. Az eddig leadott rendelések biztosan odaérnek az ünnepre.
+
+  **Mennyibe kerül a szállítás?**
+  1990 Ft, 20 000 Ft feletti rendelésnél ingyenes.
+
+  **Módosíthatom a könyvet rendelés után?**
+  Igen, a rendelés leadása utáni két órában. Utána már gyártásba kerül.
+
+  **Mi történik, ha gyenge minőségű képet töltök fel?**
+  A feltöltő jelzi, ha egy kép felbontása alacsony, így még rendelés előtt kicserélheted.
+
+  **Válasz nélkül maradt:** „Külföldre szállítotok?” A megadott tények között nincs információ a külföldi szállításról. Ha van, add meg az országokat és a díjat.
+why: |
+  A kitalált GYIK-ot a látogató és a kereső is átlátja. Ez a prompt a valódi kérdésekből indul ki, összevonja az ismétlődéseket (a példában a két karácsonyi kérdést), és a vásárlási döntés sorrendjébe rendezi őket.
+
+  A 4. pont ellenőrzésként is működik: megmutatja, mire kérdeznek rá a vevők, amire az oldalad még nem ad választ.
+pitfalls:
+  - "A GYIK-jelölés (strukturált adat) megjelenését a keresők korlátozzák; ne ettől várj látványos találati megjelenést. A szakasz elsősorban a látogatónak szól."
+  - "Ha változik egy ár vagy határidő, a GYIK-ban is frissítsd, különben ellentmond az oldal többi részének."
+follow_ups:
+  - "Írj a karácsonyi határidőről egy egymondatos kiemelést az oldal tetejére."
+  - "A kérdések alapján mi hiányzik a termékoldal fő szövegéből?"

@@ -1,0 +1,30 @@
+title: "Honlap egy hétvége alatt"
+topic: "Honlapkészítés"
+icon: globe
+time: "60–90 perc"
+summary: "Kis vállalkozás bemutatkozó honlapja: felépítés, kezdőlap, szolgáltatások, bemutatkozás és az indulás előtti ellenőrzés."
+need: "A vállalkozásod adatai, a szolgáltatásaid árakkal, két-három vevői vélemény, és az eszköz, amivel a honlapot építed."
+result: "Oldaltérkép, a fő oldalak kész szövege, kereső-beállítások és egy ellenőrzőlista az induláshoz."
+related: [honlap-felepitese-es-menuje, kezdolap-szovege-vallalkozasnak, szolgaltatasoldal-megirasa, rolunk-oldal-megirasa, honlap-atnezese-indulas-elott]
+order: 8
+steps:
+  - phase: "Felépítés"
+    title: "Milyen oldalak kellenek?"
+    prompt: |
+      Segíts megtervezni egy kis vállalkozás honlapját. A megadott adatok alapján mondd meg, milyen oldalak kellenek, mi kerüljön a menübe (legfeljebb öt-hat pont), és mi a dolga az egyes oldalaknak. Mondd meg azt is, mit ne csináljak meg, mert nem tudnám fenntartani. Sorold fel a kötelező oldalakat (impresszum, adatkezelési tájékoztató), a pontos tartalmuk nélkül. A vállalkozásom, a látogatóim és a célom:
+  - phase: "Kezdőlap"
+    title: "A kezdőlap szövege"
+    prompt: |
+      Írd meg a kezdőlap szövegét blokkonként, a terv szerint: fő címsor három változatban, rövid bevezető, három-négy blokk a szolgáltatásokról, „hogyan működik” rész, bizonyítékok, záró felhívás. A látogató szemszögéből írj, és csak a megadott tényeket használd. Hagyd ki az üres szavakat (minőség, megbízhatóság). A gomb felirata azt mondja, ami a kattintás után történik.
+  - phase: "Szolgáltatások"
+    title: "Szolgáltatások és árak"
+    prompt: |
+      Írd meg a szolgáltatások oldalát. Minden szolgáltatásnál: kinek való, mit kap az ügyfél, hogyan zajlik, mennyibe kerül vagy mitől függ az ár. Írd oda azt is, kinek nem való. A végére tegyél öt gyakori kérdést rövid válasszal, a megadott információkból. Ahol szakmai vagy jogi válasz kellene, amit nem adtam meg, kérdezz rá.
+  - phase: "Bemutatkozás"
+    title: "Rólunk és kapcsolat"
+    prompt: |
+      Kérdezz ötöt, amelyből személyes részletek derülnek ki rólam és a vállalkozásról, majd írd meg a Rólunk oldalt 150-200 szóban, első személyben. A látogatóval kezdd, ne velem. Írd meg a Kapcsolat oldal szövegét is: elérhetőség, kiszolgált terület, mikor és hogyan válaszolok. Ne találj ki díjat, évszámot vagy történetet.
+  - phase: "Indulás"
+    title: "Ellenőrzés és kereső"
+    prompt: |
+      Adj minden oldalhoz oldalcímet (legfeljebb 60 karakter) és leírást (legfeljebb 155 karakter) a keresőnek. Utána készíts ellenőrzőlistát az induláshoz három csoportban: kötelező, első héten, ráér. Minden pontnál írd meg, hogyan nézzem meg, és mi a jó eredmény. Térj ki az űrlapra, a mobilnézetre, a jogi oldalakra és az indexelésre.

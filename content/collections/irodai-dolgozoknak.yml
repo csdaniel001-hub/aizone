@@ -1,0 +1,23 @@
+title: "AI promptok irodai dolgozóknak"
+short: "Irodai dolgozóknak"
+seo_title: "AI promptok irodai munkához: e-mail, Excel, jegyzet"
+description: "E-mailek, megbeszélések, összefoglalók, Excel és fordítás: válogatott AI promptok asszisztenseknek, ügyintézőknek és irodai dolgozóknak."
+order: 7
+updated: "2026-11-15"
+prompts: [kenyes-email-megirasa, sajat-szoveg-javitasa, email-lanc-osszefoglalasa, meeting-jegyzetbol-teendok, heti-statuszjelentes, onertekeles-megirasa, hosszu-dokumentum-osszefoglalasa, forditas-termeszetes-magyarra, hivatalos-level-kozertheten, prezentacio-vazlata, excel-keplet-magyar-excelre, excel-hibauzenet-megfejtese, kimutatas-pivot-terv]
+intro: |
+  Az irodai munka nagy része szöveg: e-mailek, jegyzetek, összefoglalók, jelentések. Ezek külön-külön aprók, együtt viszont a nap felét elviszik. Itt azokat a promptokat gyűjtöttük össze, amelyek ezekből a mindennapos feladatokból vesznek le terhet.
+
+  ## Tipikus helyzetek
+
+  - **Levelezés:** kényes e-mail megírása, hosszú levelezési lánc összefoglalása, a saját szöveged kijavítása.
+  - **Megbeszélések:** jegyzetből teendőlista felelősökkel, heti státuszjelentés.
+  - **Dokumentumok:** hosszú anyag tömörítése döntéshez, fordítás természetes magyarra, hivatalos levél értelmezése.
+  - **Excel:** képlet magyar függvénynevekkel, hibaüzenet megfejtése, kimutatás megtervezése.
+  - **Év vége:** önértékelés megírása konkrét eredményekkel.
+
+  A legtöbb időt ott nyered, ahol a nyersanyag már megvan: jegyzetből, levelezésből vagy táblázatból dolgoztatsz, nem a semmiből.
+outro: |
+  ## Céges adatok
+
+  Mielőtt belső dokumentumot illesztesz be, nézd meg, mit enged a munkahelyed. Sok cég megszabja, melyik AI-eszköz használható és milyen adatokkal. Ha nincs szabály, a józan mérce: csak azt írd be, amit egy külső tanácsadónak is elküldenél. A neveket és az összegeket többnyire nyugodtan kihagyhatod.

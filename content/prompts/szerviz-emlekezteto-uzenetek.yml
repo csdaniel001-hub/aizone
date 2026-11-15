@@ -1,0 +1,86 @@
+title: Szervizemlékeztető és időpont-egyeztető üzenetek
+seo_title: "Szervizemlékeztető üzenetek autószerviznek"
+summary: "Esedékes olajcsere, műszaki vizsga, gumicsere: rövid, személyes üzenetek, amelyek megmondják, mi esedékes és miért, és egy kattintással vagy válasszal időpont lesz belőlük."
+category: autokereskedes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, szerviz, emlékeztető, SMS, ügyfélmegtartás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj szervizemlékeztető üzeneteket az ügyfeleinknek.
+
+  Milyen alkalomra szól (időszakos szerviz, műszaki vizsga, gumicsere, visszahívás): [ALKALOM]
+  Amit az ügyfélről és az autóról tudunk, általánosan: [ÜGYFÉLKÖR]
+  Csatorna és terjedelem: [CSATORNA]
+  Hogyan lehet időpontot foglalni: [FOGLALÁS]
+  Aktuális ajánlat vagy kedvezmény, ha van: [AJÁNLAT]
+  A szerviz hangneme: [HANGNEM]
+
+  Kérem:
+  1. Egy üzenetsort: első emlékeztető, egy hét múlva második azoknak, akik nem reagáltak, és visszaigazolás annak, aki foglalt (dátummal, tennivalóval).
+  2. Minden üzenetben: mi esedékes, miért fontos az ügyfélnek (egy mondat, ijesztgetés nélkül), és hogyan foglalhat.
+  3. Kitöltendő helyeket kapcsos zárójellel jelöld, például {név}, {típus}, {dátum}, hogy a küldőrendszer be tudja illeszteni.
+  4. SMS esetén egy üzenet férjen el 160 karakterben, ékezetekkel számolva; írd oda a karakterszámot.
+  5. Legyen benne leiratkozási lehetőség, ahol ez szükséges.
+  6. Adj egy változatot arra, ha az ügyfél régóta nem járt nálunk.
+
+  Ne ijesztgess („életveszélyes”), és ne ígérj árat vagy időtartamot, amit nem adtam meg. Műszaki állítást csak általánosan tegyél; az autó tényleges állapotát nem ismered.
+example_input:
+  - field: ALKALOM
+    value: "Műszaki vizsga lejárata a következő hónapban"
+  - field: ÜGYFÉLKÖR
+    value: "Akik nálunk vették az autót vagy nálunk szervizeltek az elmúlt három évben"
+  - field: CSATORNA
+    value: "SMS, és akinek van e-mail-címe, annak e-mail is"
+  - field: FOGLALÁS
+    value: "Online időpontfoglaló a weboldalon, vagy telefon munkaidőben"
+  - field: AJÁNLAT
+    value: "Vizsga előtti átvizsgálás ingyenes, ha nálunk vizsgáztat"
+  - field: HANGNEM
+    value: "Barátságos, magázó, rövid"
+example_tool: Claude
+example_output: |
+  **1. SMS, első emlékeztető** *(152 karakter a kitöltendő részekkel együtt, becsülve)*
+  „Kedves {név}! A {típus} műszaki vizsgája {dátum}-án lejár. Nálunk a vizsga előtti átvizsgálás ingyenes. Időpont: {link} vagy {telefon}. {szerviz neve}”
+
+  **2. SMS, egy hét múlva**
+  „Kedves {név}! Még van szabad időpontunk a {típus} műszaki vizsgájára a lejárat ({dátum}) előtt. Foglalás: {link}. Leiratkozás: {leiratkozás}”
+
+  **3. Visszaigazolás**
+  „Köszönjük a foglalást! Várjuk {dátum}-án {időpont}-kor. Kérjük, hozza el a forgalmi engedélyt. Ha módosítana: {telefon}. {szerviz neve}”
+
+  **E-mail változat**
+  *Tárgy:* A {típus} műszaki vizsgája {dátum}-án lejár
+
+  „Kedves {név}!
+
+  A nyilvántartásunk szerint a {típus} műszaki vizsgája {dátum}-án lejár. Lejárt vizsgával az autó nem vehet részt a forgalomban, ezért érdemes néhány héttel előbb időpontot foglalni.
+
+  Ha nálunk vizsgáztat, a vizsga előtti átvizsgálást díjmentesen elvégezzük, így előre tudni fogja, van-e javítanivaló.
+
+  Időpontot itt foglalhat: {link}, vagy munkaidőben telefonon: {telefon}.
+
+  Üdvözlettel:
+  {szerviz neve}
+
+  Ha nem szeretne több emlékeztetőt kapni, itt iratkozhat le: {leiratkozás}”
+
+  **Ha régóta nem járt nálunk**
+  „Kedves {név}! Régen találkoztunk. A {típus} műszaki vizsgája {dátum}-án lejár; ha szeretné, nálunk a vizsga előtti átvizsgálás ingyenes. Időpont: {link}”
+
+  **Megjegyzés:** a karakterszám a behelyettesített nevektől függ; hosszú típusnévnél a küldőrendszerben ellenőrizd, hogy egy SMS-be fér-e.
+why: |
+  A szervizemlékeztető a legolcsóbb ügyfélmegtartás, mégis sok helyen egyetlen rideg mondat. A prompt minden üzenetbe beleteszi, mi esedékes, miért éri meg az ügyfélnek, és hogyan foglalhat, mert ha bármelyik hiányzik, nem lesz belőle időpont.
+
+  A kapcsos zárójeles helyek miatt a szöveg egy az egyben betölthető a küldőrendszerbe.
+pitfalls:
+  - "Emlékeztetőt és ajánlatot csak annak küldj, aki ehhez hozzájárult, vagy akinél más jogalapod van rá. Az adatkezelési szabályokat a prompt nem ellenőrzi."
+  - "Az ékezetes SMS rövidebb lehet, mint gondolnád, mert más kódolással megy. A küldőszolgáltatónál nézd meg a pontos korlátot."
+  - "Ügyféllistát, rendszámot, telefonszámot ne illessz be a modellbe; a sablonhoz nincs rájuk szükség."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Kérd el ugyanezt az üzenetsort a többi alkalomra is (olajcsere, gumicsere), hogy egységes legyen a hangnem."
+follow_ups:
+  - "Írd meg ugyanezt a sort őszi gumicserére, időjárásra utaló nyitással."
+  - "Írj rövid üzenetet a szerviz után, amelyben értékelést kérünk."

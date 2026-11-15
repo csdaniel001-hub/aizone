@@ -1,0 +1,73 @@
+title: "Copilot: mit csináltam ezen a héten?"
+summary: "Péntek délután: a Copilot a leveleidből, megbeszéléseidből és fájljaidból összerakja a heti beszámolót a főnöködnek, és megmutatja, mi maradt el jövő hétre."
+category: irodai-munka
+level: kezdo
+tools: [copilot]
+tags: [Copilot, heti jelentés, összefoglaló, Microsoft 365, státusz]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Állítsd össze a heti összefoglalómat a leveleim, a megbeszéléseim és a szerkesztett fájljaim alapján. Időszak: [IDŐSZAK].
+
+  A munkaköröm és a fő projektjeim: [PROJEKTJEIM]
+  Kinek megy az összefoglaló, és mi érdekli: [CÍMZETT]
+  Terjedelem: [TERJEDELEM]
+
+  Szerkezet:
+  1. A hét három legfontosabb eredménye, projektenként. Eredményt írj, ne tevékenységet: „elkészült”, „eldőlt”, „elküldve”, nem „dolgoztam rajta”.
+  2. Ami elakadt vagy csúszik, és min múlik a folytatás.
+  3. Amiben döntést vagy segítséget kérek a címzettől.
+  4. A jövő hét három fő teendője.
+
+  Szabályok:
+  - Minden tételnél jelöld a forrást (levél, megbeszélés, fájl), hogy ellenőrizhessem. A végső változatból ezt majd kiveszem.
+  - Amit nem tudsz eredményként megfogalmazni, mert a forrásból nem derül ki, hogy elkészült-e, azt tedd külön „ellenőrizd” listába.
+  - Ne szépíts, és ne tegyél hozzá olyat, ami nem szerepel a forrásokban.
+  - Magánjellegű vagy bizalmas leveleket hagyj ki.
+
+  A végén add meg a címzettnek szóló végleges szöveget is, források nélkül, a megadott terjedelemben.
+example_input:
+  - field: IDŐSZAK
+    value: "Ez a hét, hétfőtől péntekig"
+  - field: PROJEKTJEIM
+    value: "HR-generalista vagyok; fő ügyeim a toborzás két nyitott pozícióra és az új belépők beillesztési programja"
+  - field: CÍMZETT
+    value: "A HR-vezető; az érdekli, hol tartanak a felvételek, és miben kell lépnie"
+  - field: TERJEDELEM
+    value: "Legfeljebb tíz sor"
+example_tool: Claude
+example_output: |
+  **Eredmények**
+  - **Toborzás, értékesítő:** három jelölttel megvolt a második kör; egy jelöltnek ajánlatot küldtünk (levél: „Ajánlat”, szerda).
+  - **Toborzás, könyvelő:** a hirdetés megújítva kiment két felületre (fájl: „Hirdetés v2”; levél a hirdetőtől).
+  - **Beillesztés:** elkészült az első hét programja az új belépőknek (fájl: „Első hét”, megosztva csütörtökön).
+
+  **Elakadt**
+  - Könyvelő pozíció: két hét alatt négy jelentkező, egyik sem felel meg a végzettségi feltételnek (megbeszélés, kedd).
+
+  **Döntést kérek**
+  - Lazítható-e a könyvelő pozíció végzettségi feltétele, vagy emeljük a bérsávot?
+
+  **Jövő hét**
+  1. Az értékesítő jelölt válaszának követése, szükség esetén tartalékjelölt.
+  2. Döntés után a könyvelői hirdetés módosítása.
+  3. A beillesztési program egyeztetése a csoportvezetőkkel.
+
+  **Ellenőrizd:** a mentorprogramról szóló levélváltásból nem derül ki, hogy a mentorok kijelölése megtörtént-e.
+
+  **Végleges szöveg**
+  „Szia! A heti összefoglalóm: az értékesítő pozícióra ajánlatot küldtünk egy jelöltnek, a válaszát jövő hét elejére várjuk. A könyvelő pozícióra megújítottuk a hirdetést, de két hét alatt négy jelentkező jött, egyik sem felel meg a végzettségi feltételnek. Ebben döntést kérnék: lazítsunk a feltételen, vagy emeljük a bérsávot? A beillesztési program első hete elkészült, jövő héten egyeztetem a csoportvezetőkkel.”
+why: |
+  A heti beszámoló azért nyűg, mert pénteken már nem emlékszel a hétfőre. A Copilot a nyomokból (levelek, fájlok, megbeszélések) visszaépíti a hetet, a prompt pedig eredményekké formáltatja, mert a „dolgoztam rajta” semmit nem mond a főnöködnek.
+
+  Az „ellenőrizd” lista megóv attól, hogy befejezettként jelents valamit, ami csak szóba került.
+pitfalls:
+  - "A Copilot nem látja, amit nem írtál le: telefonhívást, személyes egyeztetést. Ezeket neked kell hozzátenned."
+  - "Jelöltek és kollégák személyes adatai kerülhetnek az összefoglalóba; elküldés előtt nézd át, mi mehet tovább."
+  - "A forrásmegjelöléseket a végső változatból vedd ki."
+tool_tips:
+  - tool: Copilot
+    tip: "Ha minden pénteken lefuttatod, mentsd el a kérést a saját promptjaid közé, és csak az időszakot írd át."
+follow_ups:
+  - "Rövidítsd öt sorra, a döntési kérés maradjon az elején."
+  - "Vesd össze a múlt heti teendőlistámmal: mi teljesült, és mi csúszott át?"

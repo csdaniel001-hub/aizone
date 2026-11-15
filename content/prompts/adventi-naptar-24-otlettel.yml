@@ -1,0 +1,81 @@
+title: Adventi naptár 24 ötlettel, vásárlás nélkül is
+seo_title: 'Adventi naptár ötletek: 24 napra, személyre szabva'
+summary: 'Huszonnégy apró meglepetést vagy közös programot állít össze annak, akinek a naptár készül: gyereknek, párnak, kollégáknak. Napra beosztva, a hétköznapokra kevesebb idővel, a hétvégékre többel.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- advent
+- adventi naptár
+- gyerek
+- ötletek
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:04"
+updated: '2026-11-15'
+prompt: |
+  Állíts össze adventi naptárat december 1-től 24-ig.
+
+  Kinek készül, és mit szeret: [KINEK]
+  Mi kerüljön a napokba (apró tárgy, közös program, feladat, üzenet, vagy vegyesen): [TÍPUS]
+  Mennyit szánok rá összesen, és naponta mennyi időnk van: [KERET ÉS IDŐ]
+  Ami már van otthon, és felhasználható: [MEGLÉVŐ DOLGOK]
+  Amit kerüljek (édesség, képernyő, bizonyos téma): [KERÜLENDŐ]
+  Az idei december 1. a hét melyik napjára esik: [DECEMBER 1 NAPJA]
+
+  Ezt kérem:
+  1. 24 ötlet táblázatban: nap, a hét napja, ötlet, mit kell hozzá előkészíteni, becsült költség.
+  2. Hétköznapra olyan kerüljön, ami tíz percbe belefér, a hétvégékre a hosszabb programok.
+  3. December 6. kapcsolódjon a Mikuláshoz, 24. legyen a legkülönlegesebb.
+  4. Legalább a napok fele ne kerüljön pénzbe.
+  5. Előkészítési lista: mit kell megvenni, kinyomtatni vagy elkészíteni november végéig.
+  6. Három tartalék ötlet arra a napra, amikor semmi nem jön össze.
+
+  Az ötletek legyenek konkrétak és megvalósíthatók. Olyat ne írj, amihez különleges eszköz vagy helyszín kell, hacsak nem említettem.
+example_input:
+- field: KINEK
+  value: A két gyerekemnek, 5 és 8 évesek; szeretnek rajzolni, társasozni, a nagyobbik olvas
+- field: TÍPUS
+  value: Vegyesen, de inkább közös program, mint tárgy
+- field: KERET ÉS IDŐ
+  value: Összesen 8 000 Ft; hétköznap este fél óra, hétvégén több
+- field: MEGLÉVŐ DOLGOK
+  value: Társasjátékok, színes papír, sütőformák, zseblámpák
+- field: KERÜLENDŐ
+  value: Ne legyen minden nap édesség
+- field: DECEMBER 1 NAPJA
+  value: Kedd
+example_tool: Claude
+example_output: |
+  | Nap | A hét napja | Ötlet | Előkészítés | Költség |
+  |---|---|---|---|---|
+  | 1. | kedd | Levélírás vagy rajz a kívánságokról | papír, boríték | 0 Ft |
+  | 2. | szerda | Zseblámpás mese sötétben, takaró alatt | zseblámpák | 0 Ft |
+  | 3. | csütörtök | Hópehely vágása színes papírból az ablakra | olló, papír | 0 Ft |
+  | 5. | szombat | Mézeskalács sütése és díszítése | hozzávalók | kb. 2 000 Ft |
+  | 6. | vasárnap | Mikulás-nyomozás: nyomok a lakásban a kipucolt cipőkig | apró ajándék a cipőbe | kb. 2 000 Ft |
+  | 12. | szombat | Társasjáték-bajnokság, a győztes választ vacsorát | – | 0 Ft |
+  | 19. | szombat | Madáreleség készítése és kihelyezése | magok | kb. 800 Ft |
+  | 23. | szerda | Fadíszítés előtti díszkészítés | papír, fonal | 0 Ft |
+  | 24. | csütörtök | Közös fadíszítés, mindenki felteszi a saját készítésű díszét | – | 0 Ft |
+
+  **4. Ingyenes napok:** a 24-ből 15.
+
+  **5. Előkészítés november végéig:** borítékok számozása 1-től 24-ig, bennük cetli a napi programmal; mézeskalács-hozzávalók; magok a madáreleséghez.
+
+  **6. Tartalék:** közös rajz egy nagy papírra; karácsonyi dal éneklése sétálva; „mondj három jó dolgot a mai napból” vacsoránál.
+why: |
+  Az adventi naptár december közepére szokott kifulladni, mert az ötletek elfogynak, vagy hétköznapra túl nagy program jut. A prompt a hét napjaihoz igazít: kedden tíz perc, szombaton sütés.
+
+  Az előkészítési lista a kulcs. Ha november végén minden boríték kész, decemberben már csak ki kell nyitni.
+pitfalls:
+- Ellenőrizd, hogy a hét napjai stimmelnek az idei naptárral; a modell abból számol, amit megadtál.
+- A költségek becslések. A saját készletedből indulj ki, és csak a hiányzót vedd meg.
+- Kisgyereknél az apró tárgyak és a sütés felügyeletet igényel.
+follow_ups:
+- Írd meg a 24 cetli szövegét, a nyolcévesnek olvasható, egyszerű mondatokkal.
+- Készíts ugyanilyen naptárat a páromnak, tárgyak nélkül, apró figyelmességekkel.

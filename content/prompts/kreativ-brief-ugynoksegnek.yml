@@ -1,0 +1,86 @@
+title: Kreatív brief ügynökségnek vagy alkotócsapatnak
+seo_title: Kreatív brief ügynökségnek
+summary: 'Egyoldalas kreatív briefet ír, amelyből egy szövegíró és egy grafikus el tud indulni: egyetlen mondandó, kinek szól, mit gondoljon utána, kötelező elemek. Rákérdez arra, ami a briefedből hiányzik.'
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- marketing
+- brief
+- kreatív
+- ügynökség
+- kampány
+published: '2026-11-15'
+published_at: "2026-11-15T17:50:02"
+updated: '2026-11-15'
+prompt: |
+  Írj kreatív briefet tapasztalt stratégiai tervezőként. Mielőtt megírod, tedd fel azokat a kérdéseket, amelyek nélkül a brief gyenge lenne; legfeljebb ötöt. Ha válaszoltam, írd meg.
+
+  Márka és termék: [MÁRKA ÉS TERMÉK]
+  Miért van szükség most kommunikációra: [ÜZLETI HELYZET]
+  Kinek szól: [CÉLCSOPORT]
+  Amit a kampánytól várunk: [CÉL]
+  Formátumok és felületek: [FORMÁTUMOK]
+  Kötelező és tiltott elemek: [KÖTELEZŐ ÉS TILTOTT]
+  Határidő és keret: [HATÁRIDŐ ÉS KERET]
+
+  A brief szerkezete:
+  1. Háttér három mondatban.
+  2. A feladat egy mondatban.
+  3. Kinek szól: egy valós helyzet leírása, nem demográfiai lista.
+  4. Mit gondol most, és mit gondoljon utána.
+  5. Egyetlen mondandó. Egy mondat, kötőszó nélkül.
+  6. Miért hihető: legfeljebb három érv.
+  7. Hangnem három jelzővel, és mindegyikhez egy „ilyen igen, ilyen nem” példamondat.
+  8. Kötelező elemek, formátumok, határidők.
+  9. Miből tudjuk, hogy sikerült.
+
+  Kreatív ötletet ne adj, az az alkotók dolga. Ha a mondandóba két üzenet csúszna, jelezd, és javasolj választást.
+example_input:
+- field: MÁRKA ÉS TERMÉK
+  value: Zöldpont, újratölthető háztartási tisztítószerek
+- field: ÜZLETI HELYZET
+  value: Új töltőállomások nyílnak 30 drogériában, de a vevők nem tudják, hogyan működik
+- field: CÉLCSOPORT
+  value: 30 és 45 év közötti városi nők, akik már vesznek környezetbarát terméket
+- field: CÉL
+  value: Az első újratöltés kipróbálása a nyitás utáni hat hétben
+- field: FORMÁTUMOK
+  value: Bolti plakát, polccímke, 15 másodperces közösségimédia-videó
+- field: KÖTELEZŐ ÉS TILTOTT
+  value: Logó és a töltőállomás képe kötelező; „vegyszermentes” szó tilos
+- field: HATÁRIDŐ ÉS KERET
+  value: Anyagleadás 5 hét múlva; gyártási keret 1,8 millió Ft
+example_tool: Claude
+example_output: |
+  Mielőtt megírom, öt kérdés:
+  1. Mennyibe kerül egy újratöltés a flakonos termékhez képest?
+  2. Saját flakont kell hozni, vagy a boltban is kapható?
+  3. Mennyi ideig tart a töltés?
+  4. Mi a leggyakoribb kifogás, amit eddig hallottatok?
+  5. Van-e mérhető adat a megtakarított műanyagról?
+
+  *(A válaszok után)*
+
+  **5. Egyetlen mondandó:** Az újratöltés gyorsabb, mint sorban állni a kasszánál.
+
+  **4. Most ezt gondolja:** „Jó ötlet, de biztos macerás, és nincs nálam flakon.” **Utána:** „Fél perc, és ott a flakon a polcon.”
+
+  **7. Hangnem:** gyakorlatias (igen: „Tedd alá, nyomd meg, kész.” nem: „Tegyünk együtt a bolygóért.”)
+
+  Megjegyzés: a célban a megtakarítás és a környezetvédelem is szerepelt. A brief az egyszerűségre épít, mert a kipróbálás akadálya a macera, nem a meggyőződés.
+why: |
+  A gyenge brief tünete, hogy mindent el akar mondani. A prompt egyetlen, kötőszó nélküli mondandót kényszerít ki, és szól, ha kettő lenne belőle.
+
+  A visszakérdezés azért van az elején, mert a brief hiányosságai rendszerint az ügyfélnél dőlnek el, nem az írásnál. Az ötletelés tiltása pedig megóvja az alkotókat attól, hogy kész megoldást kapjanak feladat helyett.
+pitfalls:
+- A hihetőségi érveket te add meg. Ha a modell magától ír előnyöket, ellenőrizd, hogy igazak-e a termékre.
+- A brief nem helyettesíti az egyeztetést az ügyféllel; a 4. és 5. pontot mondasd ki vele is.
+- Környezetvédelmi állításokra szigorú szabályok vonatkoznak; a kötelező és tiltott elemeket jogásszal egyeztesd.
+follow_ups:
+- Írj értékelő szempontsort, amellyel a beérkező kreatív ötleteket a briefhez mérem.
+- Rövidítsd a briefet egy bekezdésre, amelyet szóban elmondok az indító megbeszélésen.

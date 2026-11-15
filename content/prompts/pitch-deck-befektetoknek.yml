@@ -1,0 +1,80 @@
+title: Pitch deck vázlata
+summary: "Tíz-tizenkét diás bemutató vázlata befektetőnek, pályázatra vagy partnernek: minden dia egy állítás, mellette az, hogy milyen bizonyíték kell hozzá, és mi hiányzik még."
+category: prezentaciok
+level: profi
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, pitch deck, befektető, startup, pályázat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts pitch decket összeállítani. Csak a megadott tényekből dolgozz, és jelöld, ami hiányzik.
+
+  Mit csinál a cég vagy a projekt, egy-két mondatban: [VÁLLALKOZÁS]
+  Kinek mutatom be, és mit kérek tőle: [KÖZÖNSÉG ÉS KÉRÉS]
+  A probléma, amit megoldunk, és honnan tudjuk, hogy valós: [PROBLÉMA]
+  Eddigi eredmények (ügyfelek, bevétel, növekedés, pilot): [EREDMÉNYEK]
+  Csapat: [CSAPAT]
+  Piac és versenytársak, amit tudok róluk: [PIAC]
+  Mire költeném a kért összeget: [FELHASZNÁLÁS]
+
+  Kérem:
+  1. A teljes történetet három mondatban, ahogy a lift előtt mondanám.
+  2. Diasort 10-12 diával. Mindegyiknél: cím (maga az állítás), mit mutasson a dia, és milyen bizonyíték támasztja alá a megadott adataimból.
+  3. Ahol nincs bizonyítékom, írd oda: HIÁNYZIK, és hogy mivel pótolhatnám.
+  4. A három legkeményebb kérdést, amit ez a közönség fel fog tenni, és hogy a megadott adatokból mit tudok rá válaszolni.
+  5. Mit hagyjak ki: mi az, amit a kezdők beletesznek, de itt csak gyengítene.
+
+  Piacméretet, növekedési ütemet és versenytársi adatot ne találj ki. Jövőbeli számokat csak akkor írj, ha megadtam őket, és jelöld becslésként.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Időpontfoglaló és vendégnyilvántartó szoftver kis szépségszalonoknak, havi díjas"
+  - field: KÖZÖNSÉG ÉS KÉRÉS
+    value: "Angyalbefektető, 40 millió forintot kérünk"
+  - field: PROBLÉMA
+    value: "A szalonok telefonon és füzetben vezetik az időpontokat; 25 szalonnal készítettünk interjút, átlagosan heti 4 vendég nem jön el"
+  - field: EREDMÉNYEK
+    value: "62 fizető szalon, havi 890 ezer forint ismétlődő bevétel, az elmúlt fél évben havi átlag 9% növekedés, 2 szalon mondta le"
+  - field: CSAPAT
+    value: "Két alapító: egy fejlesztő, egy volt szalontulajdonos"
+  - field: PIAC
+    value: "Nem tudom pontosan, hány szalon van; két külföldi versenytársat ismerek, magyar felületük nincs"
+  - field: FELHASZNÁLÁS
+    value: "Két értékesítő és egy fejlesztő felvétele 18 hónapra"
+example_tool: Claude
+example_output: |
+  **Három mondatban:** a kis szalonok füzetben vezetik az időpontokat, és hetente négy vendégük nem jelenik meg. A szoftverünket 62 szalon már fizeti, és fél éve havi 9 százalékkal növünk. 40 millió forintból értékesítést építünk, hogy ezt felgyorsítsuk.
+
+  | # | Cím (állítás) | Mit mutasson | Bizonyíték |
+  |---|---|---|---|
+  | 1 | Időpontfoglalás szalonoknak, amit tényleg használnak | név, egy mondat | |
+  | 2 | Egy átlagos szalon hetente négy vendéget veszít | egy nagy szám | 25 interjú |
+  | 3 | Ma füzet és telefon a „rendszer” | fotó egy betelt füzetről | interjúk |
+  | 4 | A megoldás: foglalás és emlékeztető egy helyen | három képernyőkép | termék |
+  | 5 | 62 szalon fizet érte, kettő mondta le | növekedési görbe | saját adat |
+  | 6 | Havi 9% növekedés fél éve | vonaldiagram | saját adat |
+  | 7 | Mekkora a piac | | **HIÁNYZIK:** a szalonok száma; pótolható hivatalos statisztikából vagy cégadatbázisból |
+  | 8 | A külföldi versenytársaknak nincs magyar felületük | összehasonlító táblázat | ellenőrizd frissen |
+  | 9 | A csapat belülről ismeri a szakmát | két arc, két mondat | volt szalontulajdonos |
+  | 10 | Üzleti modell: havi díj | egy sor | **HIÁNYZIK:** átlagos havi díj és ügyfélszerzési költség |
+  | 11 | 40 millió forint 18 hónapra: két értékesítő, egy fejlesztő | kördiagram | megadva |
+
+  **Kemény kérdések**
+  1. „Mennyibe kerül megszerezni egy szalont?” Ezt nem adtad meg; e nélkül ne menj be.
+  2. „Miért mondott le kettő?” Tudd az okát.
+  3. „Mi lesz, ha a külföldiek lefordítják a terméküket?” Válasz: helyi ügyféltámogatás és a szakmai háttér.
+
+  **Hagyd ki:** a részletes funkciólistát, az ötéves pénzügyi tervet és a „nincs versenytársunk” állítást.
+why: |
+  A pitch deckek többsége ugyanazt a sablont tölti ki, és ott bukik el, ahol nincs adat az állítás mögött. A prompt ezért diánként elkéri a bizonyítékot, és nagybetűvel jelzi, ahol hiányzik. Így a prezentáció előtt derül ki a gyenge pont, nem a befektető előtt.
+
+  A piacméret kitalálásának tiltása azért kell, mert a modell szívesen ír jól hangzó, forrás nélküli számot, és egy befektető az elsőt vissza fogja kérdezni.
+pitfalls:
+  - "A modell nem ismeri a piacodat. Minden külső adatot (piacméret, versenytársak) magad ellenőrizz, forrással."
+  - "Bizalmas pénzügyi adatokat csak olyan AI-eszközbe írj, amelynek az adatkezelését ismered."
+  - "A deck nem helyettesíti a jogi és pénzügyi felkészülést; befektetés előtt kérj szakértői tanácsot."
+tool_tips:
+  - tool: Claude
+    tip: "A vázlat után kérd meg, hogy játssza el a szkeptikus befektetőt, és egyesével tegye fel a kérdéseit."
+follow_ups:
+  - "Írd meg a 2. és az 5. dia előadói jegyzetét, 40-40 másodpercre."
+  - "Alakítsd át ötdiás, e-mailben küldhető rövid változattá."

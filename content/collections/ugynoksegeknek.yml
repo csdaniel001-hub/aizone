@@ -1,0 +1,23 @@
+title: "AI promptok ügynökségeknek"
+short: "Ügynökségeknek"
+seo_title: "AI promptok marketing- és SEO-ügynökségeknek"
+description: "Válogatott AI promptok ügynökségi munkához: igényfelmérés, kreatív brief, kampánystratégia, SEO-auditok, ajánlat és ügyfélprezentáció. Az ügyfél adataiból dolgoznak."
+order: 5
+updated: "2026-11-15"
+prompts: [igenyfelmero-hivas-kerdesei, celcsoport-kutatas-interjukkal, vasarloi-persona-adatokbol, kreativ-brief-ugynoksegnek, kampanystrategia-egy-oldalon, hirdetesszoveg-harom-szogbol, kozossegi-media-tartalomnaptar, ab-teszt-terve-es-kiertekelese, keresesi-szandek-elemzese-talalati-listabol, tartalmi-res-elemzese-versenytarsakhoz, tartalmi-audit-megtart-javit-osszevon-torol, belso-linkelesi-audit, cikkbrief-keresesi-szandekra, arajanlat-vezetoi-osszefoglaloja, ugyfelprezentacio-az-o-gondjabol, ajanlatkovetes-tobb-lepesben]
+intro: |
+  Az ügynökségi munka nagy része nem a kreatív ötlet, hanem ami körülötte van: kideríteni, mit akar valójában az ügyfél, briefet írni belőle, megindokolni a stratégiát, és a végén érthetően megmutatni, mi lett belőle. Ez a válogatás ezt az utat követi, az első hívástól az ajánlat utánkövetéséig.
+
+  ## A promptok sorrendje egy projekt menetét követi
+
+  - **Megismerés:** igényfelmérő hívás kérdései, célcsoport-kutatás, persona a meglévő adatokból.
+  - **Tervezés:** kreatív brief, kampánystratégia a célból visszafelé számolva.
+  - **Megvalósítás:** hirdetésszövegek, tartalomnaptár, A/B teszt terve.
+  - **SEO-munka:** keresési szándék, tartalmi rés, tartalmi audit, belső linkelés, cikkbrief.
+  - **Ügyfélkapcsolat:** az ajánlat vezetői összefoglalója, ügyfélprezentáció, ajánlatkövetés.
+outro: |
+  ## Ügyféladat és titoktartás
+
+  Ügynökségként nem a saját adataiddal dolgozol. Mielőtt az ügyfél számait, kutatását vagy belső anyagait AI-eszközbe illeszted, nézd meg a szerződésetek titoktartási pontját, és azt, hogy az adott eszköz használhatja-e a beírt adatot tanításra. A legtöbb elemzés névtelenítve is működik: az ügyfél neve helyett írj iparágat, a pontos számok helyett arányokat. Bővebben: [Mit ne írj be az AI-ba?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+
+  A promptok elemzést és vázlatot adnak. Amit az ügyfélnek átadsz, azt te ellenőrzöd és te vállalod.

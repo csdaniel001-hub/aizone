@@ -1,0 +1,12 @@
+title: Gaming
+seo_title: AI promptok gamereknek magyarul
+description: "AI promptok játékosoknak: játékajánló az ízlésed alapján, segítség elakadásnál spoiler nélkül, karakterbuild, szerepjáték-kaland, gamer PC, stream- és videócímek."
+teaser: "játékajánló, build, gamer PC"
+icon: gamepad
+image: /assets/topics/gaming.png
+order: 0.7
+group: kreativ
+intro: |
+  Az AI a játék mellett is jó társ, ha tudod, mire való, és mire nem. Jól kérdez vissza az ízlésedről, fokozatosan segít egy fejtörőnél, kalandot ír a szerepjátékos csapatodnak, és végiggondolja veled, mire menjen a pénz egy új gépnél.
+
+  Amiben gyenge: a friss adatok. A játékok frissítéseit, az aktuális árakat és a legújabb megjelenéseket nem ismeri megbízhatóan, és kevésbé ismert játékoknál magabiztosan téved. Ezek a promptok ezért mindig tőled kérik el azt, ami változik (képességleírás, árlista, hol tartasz), és a modellre azt bízzák, amihez ért: a gondolkodást és a magyarázatot.

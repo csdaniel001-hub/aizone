@@ -1,0 +1,82 @@
+title: Logóötletek vázlatszinten
+summary: "Egyszerű, egyszínű logójel-vázlatok egy vállalkozáshoz. Irányt keresni jó vele; a prompt a jelre koncentrál, felirat és díszítés nélkül."
+category: kepgeneralas
+ratio: "3:2"
+level: halado
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- logó
+- arculat
+- márka
+- vázlat
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  Egy lapon hat különböző logójel-ötlet ehhez a vállalkozáshoz: [VÁLLALKOZÁS]. Az ötletek 3×2-es rácsban, egyenlő térközzel helyezkednek el.
+
+  Mindegyik csak egy egyszerű jel, erre az alapötletre építve: [ALAPÖTLET].
+  Stílus: [STÍLUS], egyetlen szín ([SZÍN]) sima fehér háttéren, határozott, egyszerű geometria, nagyon kis méretben is felismerhető.
+  A hat ötlet egymástól jól megkülönböztethető formát mutasson, ne egyetlen forma apró változatait.
+  A jelek ezt a jelleget fejezzék ki: [JELLEG].
+
+  Ne legyen a képen: szöveg, betű, cégnév, szlogen, színátmenet, árnyék, 3D hatás, makett vagy fényképszerű elem.
+prompt_en: |
+  A sheet of six different logo mark concepts for [VÁLLALKOZÁS], arranged in a 3 by 2 grid with equal spacing.
+
+  Each mark is a simple symbol only, based on this idea: [ALAPÖTLET].
+  Style: [STÍLUS], flat single color [SZÍN] on a plain white background, bold simple geometry, works at very small size.
+  Each of the six concepts should explore a clearly different shape, not small variations of one.
+  Character the marks should express: [JELLEG].
+
+  Do not include: any text, letters, company names, taglines, gradients, shadows, 3D effects, mockups, or photographic elements.
+fields_en:
+  - field: "VÁLLALKOZÁS"
+    label: "Business"
+    value: "a small bicycle repair shop"
+  - field: "ALAPÖTLET"
+    label: "Core idea"
+    value: "a bicycle wheel or cog combined with a wrench"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "modern, minimalist line icon with uniform line weight"
+  - field: "SZÍN"
+    label: "Color"
+    value: "dark teal"
+  - field: "JELLEG"
+    label: "Character"
+    value: "reliable, friendly, hands-on"
+example_input:
+- field: VÁLLALKOZÁS
+  value: kis kerékpárszerelő műhely
+- field: ALAPÖTLET
+  value: kerékpárkerék vagy fogaskerék és villáskulcs kombinációja
+- field: STÍLUS
+  value: "modern, minimalista vonalas ikon egységes vonalvastagsággal"
+- field: SZÍN
+  value: sötét türkiz
+- field: JELLEG
+  value: "megbízható, barátságos, kétkezi"
+why: |
+  A képgenerálók logónál hajlamosak túldíszíteni és értelmetlen betűket rajzolni. A prompt ezért csak jelet kér, egy színnel, fehér alapon, és hat eltérő irányt egy lapon, hogy össze tudd hasonlítani őket.
+
+  Ez ötletelés: az eredmény arra jó, hogy megmutasd egy tervezőnek, merre gondolkodsz, vagy hogy a kiválasztott irányt vektorosan újrarajzoljátok.
+pitfalls:
+- "A generált jel nem kész logó: nem vektoros, és nem ellenőrizte senki, hasonlít-e egy létező védjegyre. Használat előtt terveztesd meg és vizsgáltasd meg."
+- "Ne kérd létező márka stílusában. Az eredmény jogi kockázat, és a saját vállalkozásodat sem különbözteti meg."
+tool_tips:
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."
+follow_ups:
+- A 2. ötletből mutass hat finomított változatot ugyanebben a stílusban és színben.
+- "A kiválasztott jel egyedül, nagy méretben, középen, feketében fehér alapon."
+images:
+  - src: /assets/samples/logootletek-vazlat.webp
+    thumb: /assets/samples/logootletek-vazlat-s.webp
+    alt: "Hat egyszínű logóvázlat kerékpárszervizhez: kerék, fogaskerék és villáskulcs különböző elrendezésben, sötét petrolkék vonalakkal"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 859

@@ -1,0 +1,17 @@
+title: "Saját ajánló, kártyák között: munkafolyamatok"
+active: true
+slot: list_inline
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Egy prompt kevés a feladathoz?"
+text: "A munkafolyamatok több promptot fűznek össze, az ötlettől a kész anyagig."
+url: /munkafolyamatok/
+cta: "Megnézem"
+image: ""
+html: ""
+requires_consent: false

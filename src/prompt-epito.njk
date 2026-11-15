@@ -1,0 +1,40 @@
+---
+layout: base.njk
+permalink: /prompt-epito/
+pageType: page
+title: "Prompt építő: írj jó AI promptot lépésről lépésre"
+description: "Ingyenes prompt építő magyarul: add meg a feladatot, a hátteret és a kért formátumot, és kész, másolható promptot kapsz ChatGPT-hez, Claude-hoz, Geminihez."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Prompt építő', url: '/prompt-epito/' }], site.url) }}
+<h1>Prompt építő</h1>
+<p class="lead">Nincs a könyvtárban, amit keresel? Töltsd ki, amit tudsz, és a jobb oldalon összeáll a prompt. Minél több mezőt adsz meg, annál pontosabb választ kapsz.</p>
+
+<div class="ptool">
+  <form class="ptool-fields" data-builder onsubmit="return false">
+    <h2>A feladatod</h2>
+    <label class="field"><span>Mit szeretnél elérni?</span><textarea name="goal" rows="2" placeholder="pl. Írj köszönő e-mailt egy ügyfélnek a sikeres projekt után"></textarea></label>
+    <label class="field"><span>Háttér, amit a modellnek tudnia kell</span><textarea name="context" rows="2" placeholder="pl. Három hónapos weboldal-fejlesztés volt, határidőre elkészült"></textarea></label>
+    <label class="field"><span>Kinek szól az eredmény?</span><textarea name="audience" rows="1" placeholder="pl. Az ügyfél marketingvezetőjének"></textarea></label>
+    <label class="field"><span>Milyen formában kéred?</span><select name="format"><option value="">Nincs megkötés</option><option>folyó szöveg</option><option>felsorolás</option><option>táblázat</option><option>számozott lépések</option><option>e-mail tárgysorral</option><option>vázlat címsorokkal</option></select></label>
+    <label class="field"><span>Terjedelem</span><select name="length"><option value="">Nincs megkötés</option><option>legfeljebb 50 szó</option><option>legfeljebb 150 szó</option><option>legfeljebb egy oldal</option><option>részletes, alapos kifejtés</option></select></label>
+    <label class="field"><span>Hangnem</span><select name="tone"><option value="">Nincs megkötés</option><option>közvetlen, tegező</option><option>udvarias, magázó</option><option>tárgyszerű, szakmai</option><option>barátságos, laza</option></select></label>
+    <label class="field"><span>Amit kerüljön el</span><textarea name="avoid" rows="1" placeholder="pl. túlzó jelzők, szakzsargon, ígéretek"></textarea></label>
+    <label class="f-check"><input type="checkbox" name="ask" checked> <span>Kérdezzen vissza, ha valami nem világos</span></label>
+    <label class="f-check"><input type="checkbox" name="flag"> <span>Jelölje, amiben bizonytalan</span></label>
+  </form>
+  <div class="ptool-out">
+    <div class="sheet" id="builder-out" data-builder-out></div>
+    <div class="ptool-actions">
+      <button type="button" class="btn btn--primary" data-copy-from="builder-out">Prompt másolása</button>
+      {% for t in library.tools %}{% if t.icon != 'image' %}<a class="btn" href="{{ t.site }}" data-builder-open data-open="{{ t.open_url }}" target="_blank" rel="noopener">Megnyitás: {{ t.name }}</a>{% endif %}{% endfor %}
+    </div>
+    <p class="muted ptool-hint">A prompt a böngésződben áll össze, a beírt szöveget sehová nem küldjük el. Ha kész, nézesd át a <a href="/prompt-ellenorzo/" data-check-from="builder-out">promptellenőrzővel</a>.</p>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Mitől lesz jó egy prompt?</h2>
+  <p>A modell csak abból dolgozik, amit leírsz neki. A négy legfontosabb rész: <strong>a feladat</strong> (mit kérsz), <strong>a háttér</strong> (amit egy új kollégának is elmondanál), <strong>a forma</strong> (hogyan nézzen ki a válasz), és <strong>a korlátok</strong> (mit ne csináljon). Ha visszatérő feladatról van szó, nézd meg a <a href="/promptok/">promptkönyvtárat</a>: ott kész, kipróbált mintákat találsz példával együtt.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}

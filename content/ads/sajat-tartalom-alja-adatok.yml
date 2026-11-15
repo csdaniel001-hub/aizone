@@ -1,0 +1,17 @@
+title: "Saját ajánló, tartalom alja: mit ne írj be"
+active: true
+slot: content_bottom
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Mit ne írj be soha az AI-ba?"
+text: "Jelszó, ügyféladat, üzleti titok: rövid útmutató arról, hol a határ."
+url: /utmutatok/mit-ne-irj-be-az-ai-ba/
+cta: "Elolvasom"
+image: ""
+html: ""
+requires_consent: false

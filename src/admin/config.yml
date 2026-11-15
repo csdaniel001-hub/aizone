@@ -1,0 +1,322 @@
+# AIZone szerkesztő (Sveltia CMS). A tartalom a /content mappa fájljaiban él.
+backend:
+  name: github
+  repo: csdaniel001-hub/aizone
+  branch: main
+  base_url: https://sveltia-cms-auth.ALDOMAIN.workers.dev   # TODO: a saját auth worker címe (lásd README)
+
+site_url: https://aizone.hu
+locale: hu
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: prompts
+    label: Promptok
+    label_singular: Prompt
+    folder: content/prompts
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} ({{category}})"
+    sortable_fields: [title, published, updated]
+    fields:
+      - { name: title, label: Cím, widget: string, hint: "Ez lesz az oldal H1 címe és az URL alapja." }
+      - { name: seo_title, label: SEO title (nem kötelező), widget: string, required: false, hint: "Ha üres: „Cím: AI prompt magyarul”. Legfeljebb kb. 50 karakter." }
+      - { name: summary, label: Összefoglaló, widget: text, hint: "Meta description és kártyaszöveg. 120-155 karakter." }
+      - { name: draft, label: Piszkozat, widget: boolean, default: false, required: false }
+      - { name: category, label: Téma, widget: relation, collection: categories, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - name: level
+        label: Szint
+        widget: select
+        options: [{ label: Kezdő, value: kezdo }, { label: Haladó, value: halado }, { label: Profi, value: profi }]
+      - { name: tools, label: AI eszközök, widget: relation, collection: tools, multiple: true, value_field: "{{slug}}", display_fields: [name], search_fields: [name] }
+      - { name: tags, label: Címkék, widget: list, required: false, hint: "A keresőhöz és a kapcsolódó promptokhoz." }
+      - { name: published, label: Megjelenés dátuma, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: published_at, label: "Felvétel pontos ideje (a Legújabbak sorrendjéhez)", widget: datetime, required: false, default: "{{now}}", format: "YYYY-MM-DDTHH:mm:ss", hint: "Azonos napon felvett promptok közül az kerül előre, amelyik később készült." }
+      - { name: updated, label: Utolsó frissítés, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: prompt, label: A prompt szövege, widget: text, hint: "A kitöltendő részeket NAGYBETŰVEL, szögletes zárójelben írd: [TERMÉK]. Ezekből lesznek a mezők." }
+      - { name: prompt_en, label: "Angol változat (nem kötelező, képgeneráló promptoknál)", widget: text, required: false, hint: "Ugyanazokkal a [HELYŐRZŐKKEL], mint a magyar szöveg." }
+      - { name: ratio, label: "Alapértelmezett képarány (képgeneráló promptoknál)", widget: select, required: false, options: ["1:1", "4:5", "3:4", "2:3", "9:16", "3:2", "4:3", "16:9", "21:9"] }
+      - name: fields_en
+        label: "Angol mezőnevek és példák (az angol változathoz)"
+        widget: list
+        required: false
+        fields:
+          - { name: field, label: "Helyőrző neve, szögletes zárójel nélkül (pl. STÍLUS)", widget: string }
+          - { name: label, label: "Angol mezőnév (pl. Style)", widget: string }
+          - { name: value, label: Angol példaérték, widget: text }
+      - name: example_input
+        label: Példa bemenet
+        widget: list
+        required: false
+        hint: "A mező neve pontosan egyezzen a promptban szereplő helyőrzővel, zárójel nélkül."
+        fields:
+          - { name: field, label: Helyőrző neve, widget: string }
+          - { name: value, label: Példaérték, widget: text }
+      - { name: tested, label: "Kipróbálva ezekben (csak amit tényleg lefuttattál)", widget: select, multiple: true, required: false, options: ["ChatGPT", "Claude", "Gemini", "Copilot", "Midjourney", "Suno"], hint: "Üresen hagyva az oldal csak ajánlott eszközöket mutat, kipróbáltat nem állít." }
+      - { name: example_tool, label: A példát adó modell, widget: string, required: false }
+      - { name: example_output, label: Példa kimenet (Markdown), widget: markdown, required: false }
+      - { name: why, label: Miért működik? (Markdown), widget: markdown, required: false }
+      - { name: pitfalls, label: Mire figyelj?, widget: list, required: false }
+      - name: tool_tips
+        label: Tippek eszközönként
+        widget: list
+        required: false
+        fields:
+          - { name: tool, label: Eszköz, widget: string }
+          - { name: tip, label: Tipp, widget: text }
+      - { name: follow_ups, label: Folytató promptok, widget: list, required: false }
+      - name: images
+        label: Mintaképek (képgeneráló promptoknál)
+        widget: list
+        required: false
+        fields:
+          - { name: src, label: Kép, widget: image }
+          - { name: alt, label: Képleírás (alt), widget: string }
+          - { name: tool, label: "Melyik eszköz készítette (pl. Midjourney V8.2)", widget: string }
+          - { name: note, label: Megjegyzés, widget: string, required: false }
+          - { name: width, label: "Szélesség (px)", widget: number, value_type: int, required: false }
+          - { name: height, label: "Magasság (px)", widget: number, value_type: int, required: false }
+
+  - name: categories
+    label: Témák
+    label_singular: Téma
+    folder: content/categories
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { name: title, label: Név, widget: string }
+      - { name: seo_title, label: Oldalcím (H1 és title), widget: string, required: false }
+      - { name: description, label: Meta description, widget: text }
+      - { name: teaser, label: "Rövid kulcsszavak a főoldali csempére (pl. főzés, utazás, ajándék)", widget: string, required: false }
+      - { name: group, label: "Menücsoport", widget: select, options: [alap, kreativ, munka, epites], required: false }
+      - { name: icon, label: Ikon a menüben, widget: select, required: false, options: [megaphone, trending, cap, code, briefcase, chart, search, users, idcard, headset, image, chat, tag, spark, gift, clock, terminal, gamepad, slides, music, car, globe, news, pen] }
+      - { name: image, label: "Témakép (négyzetes)", widget: image, required: false }
+      - { name: order, label: Sorrend, widget: number, value_type: int, default: 50 }
+      - { name: intro, label: Bevezető (Markdown), widget: markdown }
+
+  - name: tools
+    label: AI eszközök
+    label_singular: AI eszköz
+    folder: content/tools
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: name
+    fields:
+      - { name: name, label: Név, widget: string }
+      - { name: seo_title, label: Oldalcím (H1 és title), widget: string, required: false }
+      - { name: description, label: Meta description, widget: text }
+      - { name: order, label: Sorrend, widget: number, value_type: int, default: 50 }
+      - { name: site, label: Az eszköz webcíme, widget: string }
+      - { name: open_url, label: Megnyitó link, widget: string, hint: "A {q} helyére kerül a prompt. Ha az eszköz ezt nem támogatja, add meg a sima webcímet." }
+      - { name: intro, label: Bevezető (Markdown), widget: markdown }
+
+  - name: ads
+    label: Hirdetések
+    label_singular: Hirdetés
+    folder: content/ads
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} [{{slot}}]"
+    fields:
+      - { name: title, label: Belső megnevezés, widget: string, hint: "Csak a szerkesztőben látszik." }
+      - { name: active, label: Aktív, widget: boolean, default: false }
+      - name: slot
+        label: Hirdetési hely
+        widget: select
+        options:
+          - { label: "Fejléc alatt (minden oldal)", value: header_below }
+          - { label: "Főoldal, a témák után", value: home_mid }
+          - { label: "Listaoldalak teteje", value: list_top }
+          - { label: "Listaoldalak, a 6. kártya után", value: list_inline }
+          - { label: "Promptoldal, a prompt alatt", value: prompt_after }
+          - { label: "Tartalom alja", value: content_bottom }
+          - { label: "Lábléc fölött (minden oldal)", value: footer_above }
+          - { label: "Bal menü alja (kiemelt kártya)", value: sidebar_bottom }
+          - { label: "Jobb oldali sáv", value: rail }
+      - name: type
+        label: Típus
+        widget: select
+        options: [{ label: "Natív banner (kép, szöveg, link)", value: banner }, { label: "Kód (pl. Google Ads script)", value: code }]
+      - name: pages
+        label: Mely oldaltípusokon jelenjen meg
+        widget: select
+        multiple: true
+        default: [all]
+        options:
+          - { label: Mindenhol, value: all }
+          - { label: Főoldal, value: home }
+          - { label: Promptkönyvtár, value: library }
+          - { label: Témaoldalak, value: category }
+          - { label: Eszközoldalak, value: tool }
+          - { label: Promptoldalak, value: prompt }
+          - { label: Egyéb oldalak, value: page }
+      - { name: categories, label: Csak ezekben a témákban (üresen mindegyikben), widget: relation, collection: categories, multiple: true, required: false, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - { name: weight, label: Súly a rotációban, widget: number, value_type: int, default: 1, hint: "Ha egy helyen több hirdetés van, a nagyobb súlyú gyakrabban jelenik meg." }
+      - { name: start, label: Kezdés, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: end, label: Befejezés, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: label, label: "Felirat (banner)", widget: string, default: Hirdetés, required: false }
+      - { name: headline, label: "Címsor (banner)", widget: string, required: false }
+      - { name: text, label: "Szöveg (banner)", widget: text, required: false }
+      - { name: url, label: "Link (banner)", widget: string, required: false, hint: "Külső linkre automatikusan rel=sponsored kerül." }
+      - { name: cta, label: "Gombfelirat (banner)", widget: string, required: false }
+      - { name: image, label: "Kép (banner, négyzetes)", widget: image, required: false }
+      - { name: html, label: "Kód (kód típusnál)", widget: text, required: false, hint: "A beillesztett script minden látogatónál lefut. Csak megbízható forrásból származó kódot használj." }
+      - { name: requires_consent, label: "Csak hozzájárulás után töltődjön be (kód típusnál)", widget: boolean, default: true, required: false }
+
+  - name: collections
+    label: Gyűjtemények
+    label_singular: Gyűjtemény
+    folder: content/collections
+    extension: yml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { name: title, label: Cím, widget: string }
+      - { name: short, label: "Rövid név (gombra)", widget: string, required: false }
+      - { name: seo_title, label: SEO title, widget: string, required: false }
+      - { name: description, label: "Leírás (meta description)", widget: text }
+      - { name: order, label: Sorrend, widget: number, value_type: int, required: false }
+      - { name: intro, label: Bevezető, widget: markdown }
+      - { name: prompts, label: Promptok, widget: relation, collection: prompts, multiple: true, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - { name: outro, label: Záró szöveg, widget: markdown, required: false }
+
+  - name: guides
+    label: Útmutatók
+    label_singular: Útmutató
+    folder: content/guides
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Cím, widget: string }
+      - { name: seo_title, label: "SEO title (rövid, kb. 45 karakter)", widget: string, required: false }
+      - { name: summary, label: "Összefoglaló (meta description, 120-155 karakter)", widget: text }
+      - { name: date, label: Megjelenés, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: updated, label: Utolsó frissítés, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
+      - { name: minutes, label: Olvasási idő (perc), widget: number, value_type: int }
+      - { name: order, label: Sorrend, widget: number, value_type: int, required: false }
+      - { name: related, label: Kapcsolódó promptok, widget: relation, collection: prompts, multiple: true, required: false, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - { name: body, label: Szöveg, widget: markdown }
+
+  - name: updates
+    label: AI újdonságok
+    label_singular: AI újdonság
+    folder: content/updates
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Cím, widget: string }
+      - { name: seo_title, label: "SEO title (rövid, kb. 45 karakter)", widget: string, required: false }
+      - { name: date, label: A megjelenés dátuma, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: vendor, label: "Fejlesztő (pl. OpenAI)", widget: string }
+      - { name: tool, label: Kapcsolódó AI eszköz, widget: relation, collection: tools, required: false, value_field: "{{slug}}", display_fields: [name], search_fields: [name] }
+      - { name: summary, label: "Összefoglaló (meta description, 120-155 karakter)", widget: text }
+      - { name: updated, label: "Utolsó frissítés dátuma", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
+      - { name: availability, label: "Kinek érhető el? (egy-két mondat, országgal és csomaggal)", widget: text, required: false }
+      - { name: related, label: Kapcsolódó promptok, widget: relation, collection: prompts, multiple: true, required: false, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - name: features
+        label: Új funkciók
+        widget: list
+        fields:
+          - { name: name, label: Funkció, widget: string }
+          - { name: text, label: Mit jelent a gyakorlatban, widget: text }
+      - name: sources
+        label: Források
+        widget: list
+        fields:
+          - { name: title, label: Megnevezés, widget: string }
+          - { name: url, label: Link, widget: string }
+      - { name: draft, label: Piszkozat, widget: boolean, default: false, required: false }
+      - { name: body, label: "Mit jelent ez neked? (Markdown)", widget: markdown }
+
+  - name: workflows
+    label: Munkafolyamatok
+    label_singular: Munkafolyamat
+    folder: content/workflows
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { name: title, label: Cím, widget: string }
+      - { name: topic, label: Terület, widget: string, required: false }
+      - { name: time, label: Időigény, widget: string }
+      - { name: summary, label: Összefoglaló, widget: text }
+      - { name: icon, label: "Ikon neve", widget: string, required: false }
+      - { name: need, label: "Amire szükséged lesz", widget: text, required: false }
+      - { name: result, label: "Amit a végén kapsz", widget: text, required: false }
+      - { name: related, label: "Kapcsolódó promptok", widget: relation, collection: prompts, multiple: true, required: false, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+      - { name: order, label: Sorrend, widget: number, value_type: int, default: 50 }
+      - name: steps
+        label: Lépések
+        widget: list
+        fields:
+          - { name: phase, label: Szakasz, widget: string }
+          - { name: title, label: A lépés címe, widget: string }
+          - { name: prompt, label: Prompt, widget: text }
+
+  - name: pages
+    label: Oldalak
+    label_singular: Oldal
+    folder: content/pages
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { name: title, label: Cím, widget: string }
+      - { name: seo_title, label: SEO title, widget: string, required: false }
+      - { name: description, label: Meta description, widget: text }
+      - { name: order, label: Sorrend a láblécben, widget: number, value_type: int, default: 50 }
+      - { name: draft, label: Piszkozat (nem jelenik meg), widget: boolean, default: false, required: false }
+      - { name: updated, label: Frissítve, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: body, label: Tartalom, widget: markdown }
+
+  - name: settings
+    label: Beállítások
+    files:
+      - name: site
+        label: Oldalbeállítások
+        file: content/settings.yml
+        fields:
+          - { name: name, label: Az oldal neve, widget: string }
+          - { name: url, label: Webcím, widget: string }
+          - { name: tagline, label: Szlogen, widget: string }
+          - { name: description, label: A főoldal meta descriptionje, widget: text }
+          - { name: featured_prompt, label: Kiemelt prompt a főoldalon, widget: relation, collection: prompts, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+          - { name: featured_prompts, label: "Kiemelt promptok a főoldalon (több is lehet, sorban váltakoznak)", widget: relation, collection: prompts, multiple: true, required: false, value_field: "{{slug}}", display_fields: [title], search_fields: [title] }
+          - { name: consent_banner, label: Sütisáv megjelenítése, widget: boolean, default: true }
+          - { name: head_html, label: "Kód a <head> részbe (hozzájárulás nélkül is lefut)", widget: text, required: false, hint: "Csak olyan kód, amely nem követ és nem tesz le sütit: webhely-ellenőrző meta címke vagy tanúsított sütikezelő (CMP)." }
+          - { name: head_html_consent, label: "Kód a <head> részbe (csak hozzájárulás után)", widget: text, required: false, hint: "Mérőkód, hirdetési script. Csak akkor töltődik be, ha a látogató elfogadta a sütiket." }
+          - { name: ads_txt, label: ads.txt tartalma, widget: text, required: false }
+          - { name: operator_name, label: "Üzemeltető neve vagy cégneve", widget: string, required: false }
+          - { name: operator_status, label: "Jogállás (pl. magánszemély)", widget: string, required: false }
+          - { name: operator_address, label: "Üzemeltető székhelye vagy címe", widget: string, required: false }
+          - { name: operator_reg, label: "Cégjegyzékszám vagy nyilvántartási szám", widget: string, required: false }
+          - { name: operator_tax, label: Adószám, widget: string, required: false }
+          - { name: contact_email, label: Kapcsolati e-mail-cím, widget: string, required: false }
+          - { name: hosting_name, label: Tárhelyszolgáltató neve, widget: string, required: false }
+          - { name: hosting_address, label: Tárhelyszolgáltató székhelye, widget: string, required: false }
+          - { name: hosting_email, label: Tárhelyszolgáltató e-mail-címe, widget: string, required: false }

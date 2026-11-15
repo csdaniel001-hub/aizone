@@ -1,0 +1,67 @@
+title: "Copilot a Teamsben: mi történt a megbeszélésen?"
+seo_title: "Copilot a Teamsben: megbeszélés-összefoglaló"
+summary: "Lemaradtál, vagy csak nem jegyzeteltél? Ezzel a kéréssel a Copilot nem általános összefoglalót ad, hanem azt, ami rád tartozik: döntések, a te teendőid, nyitott kérdések."
+category: irodai-munka
+level: kezdo
+tools: [copilot]
+tags: [Copilot, Teams, megbeszélés, összefoglaló, Microsoft 365]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Foglald össze ezt a megbeszélést az én szempontomból. A nevem [NEVEM], a szerepem a projektben: [SZEREPEM].
+
+  Amire különösen kíváncsi vagyok: [AMI ÉRDEKEL]
+
+  A válasz szerkezete:
+  1. Három mondat: miről szólt a megbeszélés, és mi lett a vége.
+  2. Döntések: mi dőlt el, ki mondta ki. Csak azt sorold fel, ami tényleg elhangzott döntésként.
+  3. Az én teendőim: mit vállaltam vagy mit osztottak rám, milyen határidővel. Ha a határidő nem hangzott el, írd oda, hogy nincs megadva.
+  4. Mások teendői, amelyekre nekem várnom kell.
+  5. Nyitott kérdések és nézeteltérések: miben nem volt egyetértés, és kik álltak a két oldalon.
+  6. Elhangzott-e a nevem úgy, hogy nem voltam jelen vagy nem reagáltam rá?
+
+  Ha valamiben bizonytalan vagy (rossz hangminőség, félbehagyott mondat), jelöld meg, ne egészítsd ki találgatással. A végén írj egy háromsoros üzenetet, amelyet elküldhetek a csoportnak a saját teendőim megerősítésére.
+example_input:
+  - field: NEVEM
+    value: "Kovács Dóra"
+  - field: SZEREPEM
+    value: "Marketingfelelős a webshop-megújítás projektben"
+  - field: AMI ÉRDEKEL
+    value: "Mikor indul az új oldal, és mit kell addig a marketingnek leszállítania"
+example_tool: Claude
+example_output: |
+  **Röviden:** a megbeszélés az új webshop indulási dátumáról szólt. A csapat az eredeti időponthoz képest két héttel későbbi indulásban állapodott meg, mert a fizetési modul tesztelése csúszik. A marketinganyagok határideje ezzel együtt tolódik.
+
+  **Döntések**
+  - Az indulás két héttel későbbre kerül (a projektvezető mondta ki).
+  - Az induláskor nem lesz hűségprogram, az a következő ütembe megy.
+
+  **A te teendőid**
+  - A nyitóoldal szövegeinek véglegesítése. Határidő: az indulás előtt egy héttel.
+  - Hírlevélterv az indulás hetére. Határidő nincs megadva.
+
+  **Amire várnod kell**
+  - A fejlesztők megküldik a végleges kategórianeveket; e nélkül a szövegek nem zárhatók le.
+
+  **Nyitott kérdések**
+  - Legyen-e nyitóakció: az értékesítés szeretné, a pénzügy ellenzi. Nem született döntés.
+
+  **Elhangzott a neved:** egyszer, a hírlevéltervnél; a felvétel alapján nem reagáltál rá.
+
+  **Bizonytalan:** az akció mértékénél a szám nem hallható tisztán.
+
+  **Üzenet a csoportnak:** „Sziasztok! A megbeszélés alapján én viszem a nyitóoldal szövegeit (indulás előtt egy héttel) és az induló heti hírlevéltervet. A hírlevélhez kérnék határidőt, a szövegekhez pedig a végleges kategórianeveket.”
+why: |
+  Az általános megbeszélés-összefoglaló mindenkinek ugyanazt adja, ezért senkinek sem elég. Ha megmondod, ki vagy és mi érdekel, a Copilot a te teendőidet és a rád váró dolgokat emeli ki.
+
+  A „nincs megadva” és a „bizonytalan” jelölés kérése azért fontos, mert az összefoglalók hajlamosak határozott mondatot írni oda is, ahol a megbeszélésen csak félmondat hangzott el.
+pitfalls:
+  - "Az összefoglaló csak akkor készül el, ha a megbeszélésen volt leirat vagy felvétel, és van hozzá jogosultságod. Ez a cég beállításaitól függ."
+  - "A nevek és a számok félrehallásból is származhatnak. Fontos döntésnél kérdezz rá a résztvevőknél."
+  - "A megerősítő üzenetet olvasd át, mielőtt elküldöd: a te nevedben megy ki."
+tool_tips:
+  - tool: Copilot
+    tip: "Megbeszélés közben is használhatod: „Foglald össze, mi hangzott el eddig”, ha késve csatlakoztál."
+follow_ups:
+  - "Sorold fel időrendben, ki mit mondott a nyitóakcióról."
+  - "Tedd a teendőimet táblázatba: feladat, határidő, kire várok."

@@ -1,0 +1,70 @@
+title: Cikkbrief keresési szándékra
+summary: "A kulcsszóból és a találati lista adataiból tartalmi briefet készít: mit keres az olvasó, mit kell megválaszolni, és mivel lehet több a cikked a többinél."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [seo, tartalom, brief, keresési szándék]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts tartalmi briefet egy cikkhez. A brief alapján egy szerző önállóan meg tudja írni a cikket.
+
+  Fő kulcsszó: [KULCSSZÓ]
+  Az első 5-8 találat címe és típusa (cikk, termékoldal, videó, fórum): [TALÁLATOK]
+  A találati oldalon látott kapcsolódó kérdések és keresések: [KAPCSOLÓDÓ KÉRDÉSEK]
+  A weboldalam, és amihez valódi tapasztalatunk van: [SAJÁT SZAKÉRTELEM]
+  A cikk üzleti célja: [CÉL]
+
+  A brief tartalma:
+  1. Keresési szándék: mit akar elérni, aki ezt beírja, és milyen formátumot vár? A megadott találatokból indokold.
+  2. Az olvasó kérdései abban a sorrendben, ahogy felmerülnek benne.
+  3. Vázlat: H1 és H2-H3 címsorok, mindegyik alatt egy mondat arról, mit kell ott megválaszolni.
+  4. Hiány: mi az, amit a felsorolt találatok a címük alapján valószínűleg nem fednek le, és amit a saját szakértelmünkből hozzá tudunk tenni (saját adat, példa, fotó, számítás).
+  5. Amit a szerzőnek forrásból kell ellenőriznie, mielőtt leírja.
+  6. Title és meta description javaslat.
+
+  Szabályok: keresési mennyiséget, nehézségi pontszámot és a versenytársak szövegének tartalmát ne találd ki; csak abból dolgozz, amit megadtam. Szóhosszt csak akkor javasolj, ha meg tudod indokolni a találatok típusából. Ne ígérj rangsorolást.
+example_input:
+  - field: KULCSSZÓ
+    value: "hőszivattyú fogyasztása"
+  - field: TALÁLATOK
+    value: "1. Mennyit fogyaszt egy hőszivattyú? (gyártói blog) 2. Hőszivattyú fogyasztás kalkulátor (kalkulátor) 3. Hőszivattyú villanyszámla tapasztalatok (fórum) 4. Hőszivattyú vagy gázkazán? (cikk) 5. H tarifa igénylése (szolgáltatói oldal)"
+  - field: KAPCSOLÓDÓ KÉRDÉSEK
+    value: "Mennyi áramot fogyaszt egy hőszivattyú télen? Megéri-e hőszivattyú radiátorral? Mi az a H tarifa?"
+  - field: SAJÁT SZAKÉRTELEM
+    value: "Épületgépész cég vagyunk, 60+ telepített rendszer, van mért fogyasztási adatunk 12 családi házról két fűtési szezonból"
+  - field: CÉL
+    value: "Ajánlatkérés családi ház tulajdonosoktól"
+example_tool: Claude
+example_output: |
+  **1. Keresési szándék**
+  Az olvasó konkrét számot akar: mennyi lesz a villanyszámlája. A találatok vegyesek (blog, kalkulátor, fórum), ami arra utal, hogy a száraz magyarázat nem elég: a fórumos találat szerint valódi tapasztalatot keresnek.
+
+  **2. Az olvasó kérdései sorrendben**
+  Mennyit fogyaszt évente egy átlagos háznál? Mitől függ? Mennyibe kerül ez forintban? Mi a helyzet télen és radiátorral? Hogyan csökkenthető?
+
+  **3. Vázlat**
+  - H1: Mennyit fogyaszt egy hőszivattyú? Mért adatok 12 családi házból
+  - H2: A rövid válasz. *Egy tartomány kWh-ban a saját méréseinkből, a ház méretével együtt.*
+  - H2: Mitől függ a fogyasztás? *Szigetelés, hőleadó, előremenő hőmérséklet.*
+  - H2: Fogyasztás télen, hónapról hónapra. *Saját mért görbe.*
+  - H2: Mennyi ez forintban? *Számítás menete; tarifák a szerző által ellenőrizve.*
+  - [...]
+
+  **4. Hiány**
+  A találatok címe alapján mért, hazai, házanként bontott adat egyiknél sem szerepel. Ez a ti előnyötök: a 12 ház két szezonnyi adata táblázatban, a házak adataival.
+
+  **5. Ellenőrizendő**
+  Az aktuális H tarifa feltételei és díjai; a mért adatok közlésének engedélye a tulajdonosoktól.
+
+  **6. Title:** Hőszivattyú fogyasztása: mért adatok 12 házból (kWh és Ft)
+why: |
+  Az AI nem látja a találati listát, és ha mégis úgy tesz, kitalálja. Ez a prompt ezért tőled kéri be, amit a keresőben látsz, és arra használja a modellt, amiben jó: mintázatot keres a találatokban, sorrendbe teszi az olvasó kérdéseit, és megnevezi, mit tudsz hozzátenni te.
+
+  A „Hiány” pont a brief lényege. Olyan cikkre, ami ugyanazt mondja, mint az első öt találat, senkinek nincs szüksége.
+pitfalls:
+  - "Ha a modell keresési mennyiséget vagy „SEO pontszámot” ír, hagyd figyelmen kívül. Ezeket csak kulcsszókutató eszközből vagy a Search Console-ból tudhatod."
+  - "A találatokat inkognitó ablakban nézd meg, hogy a saját előzményeid ne torzítsák a listát."
+follow_ups:
+  - "Írd meg a „rövid válasz” szakaszt 80 szóban úgy, hogy önmagában is megállja a helyét."
+  - "Milyen belső linkeket és milyen GYIK-kérdéseket javasolsz a cikk végére a megadott kapcsolódó kérdések alapján?"

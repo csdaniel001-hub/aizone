@@ -1,0 +1,63 @@
+title: Utazási terv napokra bontva
+summary: "Városlátogatás vagy nyaralás napról napra: reális tempó, útvonal szerint csoportosított programok, esőnap és költségkategóriák."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [utazás, útiterv, nyaralás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts utazási tervet. Olyan helyismerettel rendelkező barátként írj, aki nem akar mindent belezsúfolni.
+
+  Hova és mikor megyünk: [ÚTI CÉL]
+  Kik utaznak: [UTAZÓK]
+  Ami érdekel, és ami nem: [ÉRDEKLŐDÉS]
+  Tempó és költségkeret: [KERETEK]
+  Szállás helye és közlekedés: [SZÁLLÁS]
+
+  Kérem:
+  1. Napokra bontott tervet: délelőtt, délután, este. Egy napra legfeljebb három fő program, egymáshoz közel.
+  2. Minden programnál: mennyi időt szánjak rá, és kell-e előre jegyet foglalni.
+  3. Egy tartaléktervet rossz időre.
+  4. Három dolgot, amit a turisták gyakran elrontanak ott.
+  5. A végén listát arról, amit indulás előtt nekem kell ellenőriznem (nyitvatartás, jegyár, menetrend).
+
+  Árat, nyitvatartást és menetrendet ne állíts tényként, mert változhatnak. Ha egy helyről nem vagy biztos, hogy létezik vagy nyitva van, jelöld.
+example_input:
+  - field: ÚTI CÉL
+    value: "Bécs, három nap, december elején."
+  - field: UTAZÓK
+    value: "Két felnőtt, vonattal érkezünk."
+  - field: ÉRDEKLŐDÉS
+    value: "Karácsonyi vásárok, kávéházak, egy múzeum elég; a vásárlás nem érdekel."
+  - field: KERETEK
+    value: "Laza tempó, közepes költségkeret."
+  - field: SZÁLLÁS
+    value: "A főpályaudvar közelében, tömegközlekedéssel járunk."
+example_tool: Claude
+example_output: |
+  **1. nap (érkezés)**
+  - Délután: séta a belvárosban, Stephansdom kívülről és belülről (kb. 45 perc).
+  - Este: karácsonyi vásár a Rathausplatzon. Hétvégén nagy a tömeg, hétköznap este kellemesebb.
+
+  **2. nap**
+  - Délelőtt: Kunsthistorisches Museum (2-3 óra). Jegyet érdemes előre, online venni.
+  - Délután: kávéház a belvárosban, majd a Spittelberg kisebb, hangulatosabb vására.
+  - Este: szabad program.
+  [...]
+
+  **Rossz időre:** a második múzeum helyett a Nemzeti Könyvtár díszterme, rövid és fedett.
+
+  **Gyakori hibák:** a vásárokon a bögréért betétdíjat kérnek, ne hagyd ott; a nagy kávéházakban sorban állás lehet.
+
+  **Ellenőrizd indulás előtt:** a vásárok idei nyitvatartását, a múzeum jegyárát, a napijegy árát a tömegközlekedésre.
+why: |
+  A legtöbb generált útiterv túlzsúfolt, és nem veszi figyelembe a távolságokat. A napi három programos korlát és a „egymáshoz közel” kikötés ezt fogja vissza, a tempó mezője pedig a saját ritmusodhoz igazítja.
+
+  Az ellenőrzőlista a legfontosabb rész: a modell tudása elavulhat, a nyitvatartás és az árak pedig évről évre változnak.
+pitfalls:
+  - "Az éttermek és kisebb helyek adatai gyakran pontatlanok vagy elavultak. Foglalás előtt mindig nézz utána a hely saját oldalán."
+  - "Beutazási szabályt, vízumot és biztosítást hivatalos forrásból ellenőrizz, ne a modell válaszából."
+follow_ups:
+  - "Írd át a tervet úgy, hogy egy ötéves gyerek is velünk jön."
+  - "Készíts csomagolási listát ehhez az úthoz, kézipoggyászra."

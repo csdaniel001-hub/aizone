@@ -1,0 +1,81 @@
+title: Nehéz ügyfélhelyzet kommunikációja
+summary: 'Késő szállítás, átadás utáni hiba, reklamáció vagy elutasított garanciális igény: megírja, mit mondj telefonon és mit írj le, hogy az ügyfél korrekt tájékoztatást kapjon, és ne ígérj többet, mint amit tartani tudsz.'
+category: autokereskedes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autókereskedés
+- reklamáció
+- ügyfélkommunikáció
+- késés
+- garancia
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:05"
+updated: '2026-11-15'
+prompt: |
+  Segíts kezelni egy nehéz ügyfélhelyzetet tapasztalt ügyfélkapcsolati vezetőként egy autókereskedésben.
+
+  Mi történt, időrendben: [ESEMÉNYEK]
+  Mit kér vagy mit kifogásol az ügyfél, az ő szavaival: [ÜGYFÉL PANASZA]
+  Mi a mi felelősségünk ebben, és mi nem: [FELELŐSSÉG]
+  Mit tudunk felajánlani, és mit nem: [MOZGÁSTÉR]
+  Amit még nem tudunk biztosan (dátum, ok, alkatrész): [BIZONYTALANSÁG]
+  Az ügyfél előzménye nálunk: [ELŐZMÉNY]
+
+  1. Helyzetértékelés: miben van igaza az ügyfélnek, és mi a valódi sérelme a kimondott panasz mögött.
+  2. Telefonos forgatókönyv: nyitás, a történtek elismerése, tényközlés, ajánlat, következő lépés. Legfeljebb 12 mondat a mi részünkről, és tartson szüneteket, ahol az ügyfél beszél.
+  3. Válaszok a három legvalószínűbb reakcióra (dühös, bizalmatlan, kártérítést kér).
+  4. Írásos megerősítés a hívás után: e-mail, legfeljebb 150 szó, benne a vállalt lépések és dátumok.
+  5. Amit ne mondjunk: mondatok, amelyek rontanak a helyzeten, vagy olyat ígérnek, amit nem biztos, hogy tartani tudunk.
+  6. Belső teendők: ki mit intéz, mikorra, hogy a vállalás teljesüljön.
+
+  Bizonytalan dátumot ne ígérj biztosként; mondd meg, mikor jelentkezünk újra, akár van hír, akár nincs. Jogi nyilatkozatot (felelősség elismerése, jogról lemondás) ne fogalmazz; ahol ilyen merül fel, jelezd, hogy vezetői vagy jogi döntés kell. Megszólítás: [MEGSZÓLÍTÁS].
+example_input:
+- field: ESEMÉNYEK
+  value: Az ügyfél szeptemberben rendelt új autót november 10-i átadásra. A gyártó most jelezte, hogy az autó december közepén érkezik. Az ügyfél a régi autóját november 8-án eladta.
+- field: ÜGYFÉL PANASZA
+  value: „Azt mondták, november 10. Most autó nélkül vagyok, és senki nem szólt időben.”
+- field: FELELŐSSÉG
+  value: A csúszás a gyártónál van. Mi öt napig ültünk a híren, mielőtt szóltunk.
+- field: MOZGÁSTÉR
+  value: Csereautó az átadásig díjmentesen; ingyenes téli kerékszett. Árengedmény nem adható.
+- field: BIZONYTALANSÁG
+  value: A december közepi dátum gyártói előrejelzés, nem megerősített
+- field: ELŐZMÉNY
+  value: Második autóját veszi nálunk
+- field: MEGSZÓLÍTÁS
+  value: magázó
+example_tool: Claude
+example_output: |
+  **1. Helyzetértékelés:** a csúszás miatt bosszús, de a valódi sérelem az, hogy öt napig nem szóltunk, és közben eladta a régi autóját. Ebben igaza van, és ezt ki kell mondani.
+
+  **2. Telefonos forgatókönyv**
+  „Jó napot kívánok, a kereskedés ügyfélkapcsolati vezetője vagyok. Azért hívom, mert hibáztunk, és ezt személyesen szeretném elmondani.
+  A gyártótól öt nappal ezelőtt kaptuk meg, hogy az autója késik, és nem szóltunk azonnal. Ennek nem így kellett volna történnie, elnézést kérek.
+  *(szünet)*
+  A mostani előrejelzés december közepe. Ez a gyártó becslése, nem megerősített dátum, ezért nem ígérem biztosra.
+  Holnaptól díjmentesen adunk csereautót az átadásig, és az új autóhoz egy téli kerékszettet.
+  Minden pénteken felhívom, akkor is, ha nincs új hír.”
+
+  **3. Ha kártérítést kér:** „Megértem, hogy ezt felveti. Erről nem én döntök; még ma továbbítom az ügyvezetőnek, és holnap délig visszahívom a válasszal.” *(vezetői döntés kell)*
+
+  **5. Ne mondjuk**
+  - „A gyártó hibája.” Igaz, de a késői értesítés a miénk.
+  - „December 15-én biztosan itt lesz.”
+
+  **6. Belső teendők:** csereautó előkészítése holnap 9-ig (értékesítő); pénteki hívások naptárba (ügyfélkapcsolat).
+why: |
+  A panasz mögött ritkán maga az esemény áll, sokkal inkább az, ahogyan az ügyfél megtudta. A helyzetértékelés ezért külön kérdez a kimondott és a valódi sérelemre, és a forgatókönyv azzal kezd, amiben a kereskedés hibázott.
+
+  A „mikor jelentkezünk újra” vállalás többet ér a bizonytalan dátumnál: az ügyfél kiszámíthatóságot kap, te pedig olyat ígérsz, amit biztosan be tudsz tartani.
+pitfalls:
+- A felajánlásokat előbb hagyasd jóvá. A modell azt írja le, amit megadtál, de a vállalás a tiéd.
+- Garanciális, szavatossági és kártérítési kérdésben a jogszabály és a szerződés dönt; kérj jogi véleményt, mielőtt írásban nyilatkozol.
+- Az ügyfél nevét, rendszámát és elérhetőségét ne írd be a modellbe.
+follow_ups:
+- Írd meg a pénteki helyzetjelentő üzenet sablonját arra az esetre, ha nincs új hír.
+- 'Készíts rövid belső szabályt: mennyi időn belül kell szólnunk az ügyfélnek, ha a gyártó csúszást jelez.'

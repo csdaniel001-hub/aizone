@@ -1,0 +1,26 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ site.url }}/</loc></url>
+<url><loc>{{ site.url }}/promptok/</loc></url>
+{% for c in library.categories %}<url><loc>{{ site.url }}{{ c.url }}</loc></url>
+{% endfor %}{% for t in library.tools %}<url><loc>{{ site.url }}{{ t.url }}</loc></url>
+{% endfor %}{% for p in library.prompts %}<url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.updated }}</lastmod></url>
+{% endfor %}<url><loc>{{ site.url }}/munkafolyamatok/</loc></url>
+{% for w in library.workflows %}<url><loc>{{ site.url }}{{ w.url }}</loc></url>
+{% endfor %}<url><loc>{{ site.url }}/prompt-epito/</loc></url>
+<url><loc>{{ site.url }}/prompt-ellenorzo/</loc></url>
+<url><loc>{{ site.url }}/kepgaleria/</loc></url>
+<url><loc>{{ site.url }}/ai-szotar/</loc></url>
+<url><loc>{{ site.url }}/gyujtemenyek/</loc></url>
+{% for c in library.collections %}<url><loc>{{ site.url }}{{ c.url }}</loc><lastmod>{{ c.updated or site.buildDate }}</lastmod></url>
+{% endfor %}<url><loc>{{ site.url }}/utmutatok/</loc></url>
+{% for g in library.guides %}<url><loc>{{ site.url }}{{ g.url }}</loc><lastmod>{{ g.updated or g.date }}</lastmod></url>
+{% endfor %}<url><loc>{{ site.url }}/ai-ujdonsagok/</loc></url>
+{% for v in library.updateVendors %}<url><loc>{{ site.url }}{{ v.url }}</loc><lastmod>{{ v.items[0].updated or v.items[0].date }}</lastmod></url>
+{% endfor %}{% for u in library.updates %}<url><loc>{{ site.url }}{{ u.url }}</loc><lastmod>{{ u.updated or u.date }}</lastmod></url>
+{% endfor %}{% for p in library.pages %}<url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.updated or site.buildDate }}</lastmod></url>
+{% endfor %}</urlset>

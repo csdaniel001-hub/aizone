@@ -1,0 +1,69 @@
+title: Elakadtam a játékban, de ne lődd le a poént
+summary: "Fejtörő, főellenség vagy „merre tovább?” helyzet: a modell fokozatosan segít, előbb csak irányt ad, és a megoldást csak akkor mondja meg, ha kéred."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [játék, elakadás, tippek, spoilermentes, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Elakadtam egy játékban, és segítséget kérek úgy, hogy a felfedezés öröme megmaradjon.
+
+  Játék és platform: [JÁTÉK]
+  Hol tartok (helyszín, fejezet, mit csináltam utoljára): [HOL TARTOK]
+  Mi a gond pontosan: [ELAKADÁS]
+  Amit már próbáltam: [EDDIGI PRÓBÁLKOZÁSOK]
+  Amit van nálam (képességek, tárgyak, szint): [FELSZERELÉS]
+
+  Szabályok:
+  1. Három fokozatban segíts, és mindegyik után állj meg:
+     - 1. tipp: csak irány. Mire figyeljek, mit nem vettem észre.
+     - 2. tipp: konkrétabb, de még nem a megoldás.
+     - 3. tipp: a teljes megoldás lépésenként.
+     A következő fokozatot csak akkor írd le, ha kérem.
+  2. A történetből semmit ne árulj el azon túl, ahol tartok.
+  3. Ha nem vagy biztos benne, hogy jól ismered ezt a részt, mondd meg, és inkább a leírásom alapján gondolkodj velem, mint hogy kitalálj valamit.
+  4. Ha a leírásomból az látszik, hogy valamit kihagytam korábban, szólj.
+
+  Kezdd egy tisztázó kérdéssel, ha a leírásom nem egyértelmű.
+example_input:
+  - field: JÁTÉK
+    value: "Egy fejtörős kalandjáték, PC-n"
+  - field: HOL TARTOK
+    value: "A torony harmadik emeletén, egy teremben három forgatható tükörrel és egy zárt ajtóval"
+  - field: ELAKADÁS
+    value: "A fénysugarat nem tudom az ajtó feletti kristályra irányítani, mindig a falon köt ki"
+  - field: EDDIGI PRÓBÁLKOZÁSOK
+    value: "Mindhárom tükröt forgattam minden irányba. A fény a bal oldali ablakon jön be."
+  - field: FELSZERELÉS
+    value: "Egy kézilámpa és egy kampó, amit az előző emeleten kaptam"
+example_tool: Claude
+example_output: |
+  Egy kérdés előbb: a három tükör egy magasságban van, vagy valamelyik feljebb, például egy párkányon?
+
+  *(válasz: a harmadik egy magas párkányon van, nem érem el)*
+
+  **1. tipp (irány):** ha a fény mindig a falon köt ki, valószínűleg nem a szögekkel van baj, hanem azzal, hogy az egyik tükör nincs jó helyen vagy állásban, és ahhoz, amit nem érsz el, eddig nem is tudtál hozzányúlni. Nézz körül: mivel tudnál elérni valamit, ami magasan van?
+
+  Szólj, ha kéred a következőt.
+
+  *(kérem)*
+
+  **2. tipp (konkrétabb):** az előző emeleten kapott kampót még nem használtad ebben a teremben. A párkány környékén keress olyan pontot, amibe beleakaszthatod: gyűrűt, kart vagy láncot.
+
+  *(kérem)*
+
+  **3. tipp (megoldás):** nem ismerem biztosan ezt a konkrét termet, ezért a leírásodból következtetek. A kampóval húzd meg a párkány melletti kart vagy láncot, ez valószínűleg elfordítja a felső tükröt. Utána az alsó kettőt állítsd úgy, hogy a fény az ablaktól az elsőre, onnan a másodikra, majd fel a harmadikra jusson. Ha nincs kar, írd le, mit látsz a párkány körül, és onnan folytatjuk.
+why: |
+  A végigjátszások egyből megadják a megoldást, és ezzel elveszik azt, amiért a fejtörőt játszod. A háromfokozatú tipp a régi kalandjátékok súgóját másolja: legtöbbször már az első irány elég, és a megoldás a tiéd marad.
+
+  A harmadik szabály azért fontos, mert a modell kevésbé ismert játékoknál hajlamos magabiztosan kitalálni egy megoldást. Így inkább veled együtt gondolkodik a leírásod alapján.
+pitfalls:
+  - "Kevésbé ismert vagy friss játékoknál a modell tévedhet. Ha a tipp nem illik arra, amit látsz, írd le pontosabban a helyszínt."
+  - "A játékok frissítései megváltoztathatják a pályákat és az ellenfeleket; a régebbi tudás nem mindig érvényes."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Képernyőképet is feltölthetsz a helyszínről. Kérd, hogy előbb írja le, mit lát rajta, és csak utána adjon tippet."
+follow_ups:
+  - "Megvan, köszi. Mondd meg spoiler nélkül, van-e ezen a területen valami, amit könnyű kihagyni."
+  - "Főellenségnél akadtam el: ezek a támadásai, ez a felszerelésem. Adj taktikát, fokozatosan."

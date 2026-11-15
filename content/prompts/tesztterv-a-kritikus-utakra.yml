@@ -1,0 +1,93 @@
+title: Tesztterv a kritikus felhasználói utakra
+summary: Kockázat szerint rangsorolja, mit kell tesztelni az alkalmazásodban, majd megírja a legfontosabb teszteket. Kézzel elvégezhető ellenőrzőlistát is ad azoknak, akik nem írnak automata tesztet.
+category: vibe-coding
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- vibe coding
+- tesztelés
+- tesztterv
+- minőség
+- automata teszt
+published: '2026-11-15'
+published_at: "2026-11-15T17:56:02"
+updated: '2026-11-15'
+prompt: |
+  Készíts teszttervet tapasztalt tesztmérnökként egy AI-jal épített alkalmazáshoz.
+
+  Mit csinál az alkalmazás: [ALKALMAZÁS]
+  A legfontosabb felhasználói utak: [FŐ UTAK]
+  Ahol pénz, személyes adat vagy visszafordíthatatlan művelet van: [ÉRZÉKENY RÉSZEK]
+  Technológia és meglévő tesztek: [TECHNOLÓGIA]
+  A releváns kód vagy a fájlok listája:
+  """
+  [KÓD]
+  """
+  Mennyi időm van tesztelésre: [IDŐKERET]
+
+  Ezt kérem:
+  1. Kockázati rangsor: mely részek hibája okozná a legnagyobb kárt, és melyik a legvalószínűbb. Táblázatban, 1-5 pontozással.
+  2. Tesztterv a rangsor szerint: mit tesztelünk egység-, mit integrációs, mit végponttól végpontig tartó teszttel, és mit elég kézzel.
+  3. Tesztesetek a három legkockázatosabb részre: jó út, hibás bemenet, határesetek (üres, nagyon hosszú, nulla, negatív, ismétlés, egyidejűség, jogosulatlan hozzáférés).
+  4. A tesztek kódja a megadott technológiára, futtatható formában, beszédes nevekkel.
+  5. Kézi ellenőrzőlista élesítés előtt, legfeljebb 15 lépés.
+  6. Amit nem érdemes tesztelni az én időkeretemben, és miért.
+
+  A tesztek a viselkedést ellenőrizzék, ne a megvalósítás részleteit. Ne írj olyan tesztet, amely csak a saját állítását ismétli meg. Ha a kód nehezen tesztelhető, mondd meg, mit kellene átalakítani, de ne alakítsd át kérés nélkül.
+example_input:
+- field: ALKALMAZÁS
+  value: 'Kuponkezelő egy webshophoz: kuponkód beváltása a kosárban'
+- field: FŐ UTAK
+  value: Kupon beírása és érvényesítése; kedvezmény számítása; kupon felhasználásának rögzítése
+- field: ÉRZÉKENY RÉSZEK
+  value: A kedvezmény a fizetendő összeget csökkenti; egy kupon csak egyszer használható
+- field: TECHNOLÓGIA
+  value: Node.js, Vitest; teszt még nincs
+- field: KÓD
+  value: 'applyCoupon(cart, code): megkeresi a kupont, ellenőrzi a lejáratot és a minimális kosárértéket, százalékos vagy fix kedvezményt számol, used = true'
+- field: IDŐKERET
+  value: Fél nap
+example_tool: Claude
+example_output: |
+  **1. Kockázati rangsor**
+
+  | Rész | Kár | Valószínűség | Összesen |
+  |---|---|---|---|
+  | Kedvezmény számítása | 5 | 3 | 15 |
+  | Egyszeri felhasználás | 5 | 4 | 20 |
+  | Lejárat és minimális érték | 3 | 3 | 9 |
+
+  **3. Tesztesetek (részlet)**
+  - Fix kedvezmény nagyobb, mint a kosár értéke: a fizetendő 0, nem negatív.
+  - 100%-os kupon: a fizetendő 0.
+  - Ugyanaz a kód kétszer egymás után: a második elutasítva.
+  - Ugyanaz a kód két egyidejű kérésben: pontosan egy sikerül.
+  - Kis- és nagybetű, szóköz a kód végén.
+  - Lejárat napján éjfél előtt és után.
+
+  **4. Kód (részlet)**
+  ```js
+  it('a fix kedvezmény nem viheti nulla alá a fizetendő összeget', () => {
+    const cart = { total: 3000 };
+    const result = applyCoupon(cart, 'FIX5000');
+    expect(result.total).toBe(0);
+  });
+  ```
+
+  **6. Nem érdemes most:** a kuponlista megjelenítésének vizuális tesztje.
+
+  **Megjegyzés:** a `used = true` a leírás alapján a memóriában áll be. Az egyidejű beváltás ellen adatbázisszintű védelem kell; ez a kódból nem tesztelhető megbízhatóan.
+why: |
+  Fél napba nem fér bele minden, ezért a prompt kockázat szerint rangsorol: ahol pénz mozog vagy valami visszafordíthatatlan, az kerül előre. A határesetek listája pont azokat a helyzeteket sorolja, amelyeket az AI által írt kód jellemzően elnéz.
+
+  A „viselkedést tesztelj” szabály azért kell, mert a modell szívesen ír olyan tesztet, amely a kód mostani működését rögzíti, hibástul.
+pitfalls:
+- A zöld teszt azt jelenti, hogy a megírt esetek átmentek. A kihagyott eseteket a rangsorból látod.
+- Az AI által írt teszt lehet hibás vagy semmitmondó. Rontsd el szándékosan a kódot, és nézd meg, elbukik-e a teszt.
+- Éles adatbázison és éles fizetési kulccsal ne tesztelj.
+follow_ups:
+- Írd meg az egyidejű beváltás tesztjét adatbázissal, és javasolj megkötést, amely megvédi.
+- 'Alakítsd a kézi ellenőrzőlistát kitölthető táblázattá: lépés, elvárt eredmény, rendben vagy hiba.'

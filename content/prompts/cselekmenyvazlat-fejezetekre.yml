@@ -1,0 +1,85 @@
+title: Cselekményvázlat fejezetekre bontva
+summary: "Az alaphelyzetből áttekinthető vázlat: fordulópontok, fejezetenként egy változás, és külön jelzés ott, ahol a történet megtorpan vagy a tét nem nő."
+category: regenyiras
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, cselekmény, vázlat, szerkezet, fejezetek]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts cselekményvázlatot készíteni a regényemhez. A fordulatokat én adom; te a szerkezetet nézd, és mutasd meg a lyukakat.
+
+  Az alaphelyzet egy mondatban: [ALAPHELYZET]
+  A főhős és amit akar: [FŐHŐS]
+  Az ellenerő (személy, közösség, belső akadály): [ELLENERŐ]
+  A jelenetek és fordulatok, amelyeket már tudok, bármilyen sorrendben: [MEGLÉVŐ JELENETEK]
+  A befejezés, ha már tudom: [BEFEJEZÉS]
+  Tervezett terjedelem és nézőpont: [TERJEDELEM ÉS NÉZŐPONT]
+
+  Kérem:
+  1. Rendezd a meglévő jeleneteimet időrendbe és szerkezetbe: nyitás, kibillentő esemény, az első visszafordíthatatlan döntés, a középső fordulat, a mélypont, a végső összecsapás, a lezárás. Jelöld, melyik helyre nincs még jelenetem.
+  2. Adj fejezetvázlatot. Fejezetenként egy sor: mi változik a fejezet végére az elejéhez képest. Ha semmi, jelöld.
+  3. Kövesd végig a tétet: fejezetről fejezetre nő-e, és hol lapos.
+  4. Mutasd meg a lyukakat: megmagyarázatlan döntés, véletlen, amely megoldja a hős gondját, eltűnő szereplő, be nem váltott ígéret.
+  5. A hiányzó helyekre ne írj kész jelenetet. Tegyél fel kérdést, vagy adj két-három lehetőséget egy-egy mondatban, hogy választhassak.
+  6. Mondd meg, hol kezdődik szerinted valójában a történet; gyakran később, mint az első fejezet.
+
+  Ne erőltess rám sablont: ha a történetem nem illik a szokásos szerkezetbe, azt mondd meg, és kérdezd meg, szándékos-e. A befejezést ne változtasd meg.
+example_input:
+  - field: ALAPHELYZET
+    value: "Egy levéltáros a város 300 éves évfordulója előtt talál egy naplót, amely megcáfolja az alapítás legendáját, amelyből a saját családja is él"
+  - field: FŐHŐS
+    value: "Ötvenes nő, azt akarja, hogy rend legyen, és ne neki kelljen állást foglalnia"
+  - field: ELLENERŐ
+    value: "A polgármester (az unokatestvére), akinek az évforduló a politikai tőkéje; és a saját hallgatása"
+  - field: MEGLÉVŐ JELENETEK
+    value: "Megtalálja a naplót egy hagyaték dobozában; hamis adatot ad az ünnepi beszédhez; egy helytörténész gyanakodni kezd; elrejti a naplót; az ünnepségen megszólal"
+  - field: BEFEJEZÉS
+    value: "Kimondja az igazat az ünnepségen, de nem derül ki, hisznek-e neki"
+  - field: TERJEDELEM ÉS NÉZŐPONT
+    value: "Kb. 250 oldal, egyes szám első személy"
+example_tool: Claude
+example_output: |
+  **Szerkezet a meglévő jelenetekkel**
+
+  | Hely | Jelenet | Megvan? |
+  |---|---|---|
+  | Nyitás | a levéltár rendje, az évforduló előkészületei | részben |
+  | Kibillentő esemény | megtalálja a naplót a hagyatékban | igen |
+  | Első visszafordíthatatlan döntés | hamis adatot ad az ünnepi beszédhez | igen |
+  | Középső fordulat | a helytörténész gyanakodni kezd | igen, de ő lép, nem a főhős |
+  | Mélypont | **hiányzik** | nem |
+  | Végső összecsapás | megszólal az ünnepségen | igen |
+  | Lezárás | nem derül ki, hisznek-e neki | igen |
+
+  **A tét:** a naplótól a hamis adatig nő (már ő is részes). Utána megáll: a helytörténész gyanúja kívülről jön, a főhős csak reagál. A naplórejtés ismétli a korábbi hallgatást, nem emeli a tétet.
+
+  **Lyukak**
+  - **Miért szólal meg a végén?** A hamis adat és a megszólalás között nincs olyan esemény, amely megfordítaná. Ez a hiányzó mélypont.
+  - **A polgármester passzív.** Ellenerőként egyszer sem lép.
+  - **A helytörténész** a gyanú után eltűnik a jelenetlistából.
+
+  **A mélyponthoz, válassz vagy írj mást**
+  1. A polgármester megtudja, és arra kéri, semmisítse meg a naplót; ő megígéri.
+  2. A helytörténészt hiteltelenítik az ő hallgatása miatt, és ezt végig kell néznie.
+  3. Kiderül, hogy az anyja is ismerte a naplót, és ugyanúgy hallgatott.
+
+  **Kérdések**
+  - Mit veszít el a mélyponton, ami addig az övé volt?
+  - Mit tesz a polgármester, amikor megérzi a veszélyt?
+
+  **Hol kezdődik a történet?** Valószínűleg a hagyaték dobozánál. A levéltár rendjét elég az első oldalakon, munka közben megmutatni.
+why: |
+  A vázlatírás buktatója, hogy a modell megírja helyetted a történetet a leggyakoribb fordulatokkal. Ez a prompt fordítva működik: a jeleneteidet rendezi, és a hiányokra kérdez. A „mi változik a fejezet végére” próba kiszűri a töltelékfejezeteket.
+
+  A lyukak listája a legértékesebb rész: a megmagyarázatlan döntés és a passzív ellenerő az, amit a szerző a legnehezebben vesz észre a saját történetében.
+pitfalls:
+  - "A szerkezeti sablon eszköz, nem törvény. Ha a regényed szándékosan tér el tőle, ne javítsd „szabályosra”."
+  - "A modell lehetőségei a leggyakoribb megoldások. Tekintsd őket kiindulópontnak, és keresd a sajátodat."
+  - "Kiadatlan cselekményt csak olyan eszközben ossz meg, amelynek az adatkezelésében megbízol."
+tool_tips:
+  - tool: Claude, ChatGPT
+    tip: "A kész vázlatot mentsd el dokumentumba, és a későbbi beszélgetésekbe illeszd be, mert a modell magától nem emlékszik rá."
+follow_ups:
+  - "A második lehetőséget választom a mélypontra. Hogyan hat ez az előtte lévő három fejezetre?"
+  - "Készíts idővonalat: melyik nap mi történik az ünnepségig."

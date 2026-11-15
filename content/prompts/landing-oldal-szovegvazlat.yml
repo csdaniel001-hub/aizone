@@ -1,0 +1,61 @@
+title: Landing oldal szövegvázlata
+summary: "Egyetlen célra épülő landing oldal szövege blokkról blokkra: címsor, bizonyíték, válasz a kifogásokra és egyetlen világos felhívás."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [landing oldal, szövegírás, konverzió]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írd meg egy landing oldal szövegvázlatát. Az oldalnak egyetlen célja van, minden blokk ezt szolgálja.
+
+  Az ajánlat: [AJÁNLAT]
+  Kinek szól, és honnan érkezik az oldalra: [LÁTOGATÓ]
+  Az oldal egyetlen célja: [CÉL]
+  Bizonyítékok, amiket tényleg fel tudok mutatni: [BIZONYÍTÉK]
+
+  Blokkok, ebben a sorrendben:
+  1. Címsor (legfeljebb 10 szó) és alcím: mit kap, és kinek szól.
+  2. Három előny, mindegyik a látogató helyzetéből megfogalmazva, nem a termék tulajdonságaiból.
+  3. Bizonyíték: csak abból, amit megadtam. Ahol hiányzik, írd oda: „ide bizonyíték kell”.
+  4. A három legvalószínűbb kifogás, rövid, őszinte válasszal.
+  5. Gombszöveg és a gomb alatti egy mondat, amely eloszlatja az utolsó kételyt.
+
+  Ne használj felsőfokot, sürgetést vagy olyan számot, amit nem én adtam meg. A végén sorold fel, melyik állítást kell még adattal alátámasztanom.
+example_input:
+  - field: AJÁNLAT
+    value: "Négyhetes online Excel-tanfolyam irodai dolgozóknak, heti két élő alkalommal, 39 000 Ft."
+  - field: LÁTOGATÓ
+    value: "Adminisztrátorok és asszisztensek, Facebook-hirdetésből érkeznek, többnyire telefonon."
+  - field: CÉL
+    value: "Jelentkezés az ingyenes első alkalomra."
+  - field: BIZONYÍTÉK
+    value: "Eddig 212 résztvevő, 4,8-as átlagos értékelés, két szöveges vélemény."
+example_tool: Claude
+example_output: |
+  **Címsor:** Excel, amivel naponta egy órát spórolsz az irodában
+  **Alcím:** Négyhetes élő tanfolyam adminisztrátoroknak és asszisztenseknek. Az első alkalom ingyenes.
+
+  **Előnyök**
+  - A havi kimutatást nem kézzel rakod össze, hanem egy kattintással frissíted.
+  - Nem kell a kollégát kérdezned, ha elromlik egy képlet.
+  - Élőben kérdezhetsz, a saját táblázatodon.
+
+  **Bizonyíték:** 212 résztvevő, 4,8-as átlagos értékelés. (Ide a két vélemény névvel és munkakörrel.)
+
+  **Kifogások:** „Nincs időm.” Heti kétszer 60 perc, a felvétel visszanézhető. [...]
+
+  **Gomb:** Jelentkezem az ingyenes alkalomra
+  **Alatta:** Bankkártya nem kell, és nem jár kötelezettséggel.
+
+  **Alátámasztandó:** a címsorban szereplő „napi egy óra” megtakarításra nincs adatod. Vagy kérdezd meg a volt résztvevőket, vagy írd át.
+why: |
+  A prompt a látogató érkezési helyzetét is megkapja, ezért a szöveg ahhoz igazodik, amit a hirdetés ígért. A bizonyíték mezője korlátozza a modellt: nem talál ki véleményt vagy számot, hanem megjelöli a hiányt.
+
+  A záró lista az önellenőrzés: a példában a modell a saját címsoráról jelzi, hogy nincs mögötte adat.
+pitfalls:
+  - "A modell szívesen ír öt-hat előnyt. Három elég; a többi csak hígítja az oldalt."
+  - "Megtakarítást, eredményt vagy garanciát csak akkor hagyj a szövegben, ha igazolni tudod. A megtévesztő reklámállítás jogi kockázat."
+follow_ups:
+  - "Adj három további címsort: egy kérdést, egy eredményt és egy fájdalompontot kiemelőt."
+  - "Rövidítsd le az egészet úgy, hogy telefonon két görgetésnyi legyen."

@@ -1,0 +1,12 @@
+title: Excel és adatok
+seo_title: Excel AI promptok magyarul
+description: "Excel promptok magyar függvénynevekkel: képlet, két lista összevetése, feltételes formázás, kimutatás, makró, diagram, adattisztítás. ChatGPT-hez, Copilothoz is."
+teaser: "képlet, kimutatás, makró"
+icon: chart
+image: /assets/topics/adatok.png
+order: 6
+group: munka
+intro: |
+  Táblázatoknál a legtöbb hiba abból jön, hogy a modell nem tudja, hogy néznek ki az adataid. Ezek a promptok oszlopneveket, mintasorokat és a magyar Excel beállításait kérik be, hogy a válasz elsőre működjön.
+
+  Számításnál mindig ellenőrizz néhány sort kézzel.

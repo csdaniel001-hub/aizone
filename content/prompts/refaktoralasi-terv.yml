@@ -1,0 +1,56 @@
+title: Refaktorálási terv kis lépésekben
+summary: "Nagy átírás helyett sorba rendezett, egyenként tesztelhető lépések: mit érdemes először rendbe tenni, és mihez ne nyúlj hozzá."
+category: fejlesztes
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [refaktorálás, kódminőség, tervezés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts refaktorálási tervet az alábbi kódhoz. A viselkedés nem változhat, és minden lépés után működő állapotban kell maradnia a kódnak.
+
+  A kód: [KÓD]
+  Mi a baj vele a gyakorlatban: [PROBLÉMA]
+  Van-e teszt, és mennyire megbízható: [TESZTEK]
+  Korlátok (idő, amihez nem nyúlhatok, kódolási szabályok): [KORLÁTOK]
+
+  A terv:
+  1. A három legnagyobb gond, fontossági sorrendben, egy-egy mondatos indoklással.
+  2. Lépések listája. Minden lépés: mit változtatok, miért, hogyan ellenőrzöm, hogy nem romlott el semmi. Egy lépés legyen egyetlen commitnyi.
+  3. Ha nincs elég teszt: milyen jellemző teszteket írjak a refaktorálás előtt, hogy rögzítsem a mostani viselkedést.
+  4. Amit most nem érdemes átírni, és miért.
+
+  Kódot még ne írj, csak a tervet. Ne javasolj új könyvtárat vagy architektúraváltást, ha a megadott probléma anélkül is megoldható.
+example_input:
+  - field: KÓD
+    value: "Egy 320 soros process_order() függvény (PHP 8): validálja a rendelést, kiszámolja a kedvezményt és az áfát, ment az adatbázisba, e-mailt küld és naplóz. Hat szintig egymásba ágyazott if-ek, négy globális változó."
+  - field: PROBLÉMA
+    value: "Minden új kedvezménytípusnál elromlik valami más, legutóbb az áfaszámítás."
+  - field: TESZTEK
+    value: "Nincs automatikus teszt, kézzel próbáljuk ki."
+  - field: KORLÁTOK
+    value: "Hetente két órám van rá; az adatbázisséma nem változhat."
+example_tool: Claude
+example_output: |
+  **1. Fő gondok**
+  1. Nincs teszt, ezért minden változtatás vakrepülés.
+  2. A kedvezmény- és az áfaszámítás össze van keverve a mentéssel és az e-mail-küldéssel, így nem próbálható ki külön.
+  3. A globális változók miatt a függvény eredménye a hívás előtti állapottól is függ.
+
+  **2. Lépések**
+  1. Jellemző tesztek: 8-10 valós, korábbi rendelés bemenete és a mostani végösszege rögzítve. Ellenőrzés: a tesztek a jelenlegi kódon zöldek.
+  2. A kedvezményszámítás kiemelése külön függvénybe, amely nem ment és nem küld semmit. Ellenőrzés: a rögzített végösszegek nem változnak.
+  3. Ugyanez az áfaszámítással.
+  4. A globális változók átadása paraméterként, egyenként. [...]
+
+  **4. Most ne:** az e-mail-küldés és a naplózás átírása. Nem ezek okozzák a hibákat, és a heti két órádat elvinnék.
+why: |
+  A modellek alapból szívesen írnak át mindent egyszerre, szebben. Ez a prompt megtiltja a kódírást, és commitnyi lépéseket kér, ezért olyan tervet kapsz, amelyet félbe lehet hagyni, és a kód közben is működik.
+
+  A tesztekre vonatkozó mező dönti el az első lépést: teszt nélkül a refaktorálás előtt rögzíteni kell a jelenlegi viselkedést.
+pitfalls:
+  - "Ha csak leírást adsz a kódról, a terv általánosabb lesz. A legjobb, ha a tényleges kódot adod be, titkos adatok nélkül."
+  - "A terv sorrendje vitatható. Ha a csapatodnak más a legfájóbb pont, írd be a probléma mezőbe, és kérd újra."
+follow_ups:
+  - "Írd meg az első lépés jellemző tesztjeit PHPUnitban."
+  - "Mutasd meg a második lépést kóddal, előtte és utána állapotban."

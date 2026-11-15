@@ -1,0 +1,81 @@
+title: Feladat delegálása
+summary: "Átadó brief egy feladathoz, amit másra bízol: mi a kész eredmény, miért fontos, hol a határa a döntési jogkörnek, és mikor kérsz visszajelzést. Mikromenedzselés nélkül."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [delegálás, feladatátadás, vezetés, csapat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts átadni egy feladatot egy kollégámnak úgy, hogy önállóan meg tudja csinálni.
+
+  A feladat: [FELADAT]
+  Miért fontos, mihez kapcsolódik: [HÁTTÉR]
+  Kinek adom át (szerep, tapasztalat ezen a területen, név nélkül): [KOLLÉGA]
+  Mit tekintek kész, jó eredménynek: [ELVÁRT EREDMÉNY]
+  Határidő és köztes pontok: [HATÁRIDŐ]
+  Amiben ő dönthet, és amihez engem kell megkérdeznie: [DÖNTÉSI JOGKÖR]
+  Rendelkezésre álló források, emberek, korábbi anyagok: [ERŐFORRÁSOK]
+
+  1. Mielőtt megírod a briefet: nézd át, amit megadtam, és jelöld meg, ami egy kívülállónak nem lenne egyértelmű. Különösen: mérhető-e az elvárt eredmény, és világos-e, hol ér véget a feladat.
+  2. Írd meg az átadó briefet, amit elküldhetek vagy elmondhatok, legfeljebb 180 szóban:
+     - a cél és hogy miért számít;
+     - a kész eredmény leírása (mit látok, ha jól sikerült);
+     - a keretek: határidő, költség, amihez nem nyúlhat;
+     - a döntési jogkör két listában: amiben szabadon dönt, és amiben egyeztetni kell;
+     - mikor és hogyan számol be;
+     - kihez fordulhat segítségért.
+  3. Írj három kérdést, amit az átadás végén felteszek, hogy kiderüljön, ugyanazt értjük-e.
+
+  Szabályok: az eredményt írd le, a módszert ne; azt bízd rá. A tapasztalatához igazítsd a részletességet. Ne legyen benne bizalmatlanságot sugalló fordulat.
+example_input:
+  - field: FELADAT
+    value: "A januári partnertalálkozó megszervezése"
+  - field: HÁTTÉR
+    value: "Évente egyszer találkozunk a 30 legfontosabb viszonteladónkkal; tavaly sokan panaszkodtak a helyszínre és a túl hosszú előadásokra"
+  - field: KOLLÉGA
+    value: "Marketing asszisztens, másfél éve van nálunk; kisebb céges eseményt már szervezett, ekkorát még nem"
+  - field: ELVÁRT EREDMÉNY
+    value: "Jól sikerült esemény, elégedett partnerek"
+  - field: HATÁRIDŐ
+    value: "Az esemény január 22-én lesz; december 5-ig kell helyszín"
+  - field: DÖNTÉSI JOGKÖR
+    value: "A keret 1,8 millió Ft. A helyszínt és a programot én hagyom jóvá."
+  - field: ERŐFORRÁSOK
+    value: "A tavalyi szervezés mappája, a tavalyi visszajelző kérdőív eredményei, az értékesítési vezető a partnerlistához"
+example_tool: Claude
+example_output: |
+  **1. Ami még nem egyértelmű**
+  - A „jól sikerült esemény, elégedett partnerek” nem mérhető. Javaslat: legalább 24 résztvevő a 30 meghívottból, és a visszajelző kérdőíven 4 feletti átlag (ötös skálán).
+  - Nem derül ki, ki hívja meg a partnereket, és ki tartja az előadásokat. Ez az ő feladata, vagy a tiéd?
+
+  **2. Átadó brief**
+
+  *Cél:* január 22-én találkozunk a 30 legfontosabb viszonteladónkkal. Ez az év egyetlen alkalma, amikor mind egy helyen vannak; tavaly a helyszínre és a hosszú előadásokra panaszkodtak, idén ezen szeretnénk javítani.
+
+  *A kész eredmény:* legalább 24 partner eljön, a visszajelzések átlaga 4 felett van, és a program a tavalyinál rövidebb előadásokból áll.
+
+  *Keretek:* a teljes költség legfeljebb 1,8 millió forint. Helyszín december 5-ig kell.
+
+  *Amiben szabadon döntesz:* étkezés, technika, meghívó, ültetés, a nap menete részleteiben.
+
+  *Amit előbb egyeztetünk:* a helyszín és a program váza. Hozz két-három lehetőséget, az egyik mellé a saját javaslatoddal.
+
+  *Beszámoló:* péntekenként öt sorban írd meg, hol tartasz, és mi akadt el.
+
+  *Segítség:* a tavalyi mappa és a kérdőív eredményei; a partnerlistához az értékesítési vezető.
+
+  **3. Ellenőrző kérdések**
+  - Mit fogsz megcsinálni először ezen a héten?
+  - Mi alapján döntöd el, melyik helyszínt ajánlod?
+  - Mi az a helyzet, amikor azonnal szólsz nekem, és nem vársz péntekig?
+why: |
+  A rossz delegálás két irányban romlik el: vagy túl kevés a keret, és a kolléga találgat, vagy túl sok az előírás, és nem marad mit eldöntenie. A prompt az eredményt és a határokat rögzíti, a módszert pedig rá hagyja.
+
+  Az első lépés gyakran a legtanulságosabb: megmutatja, hogy a „jó eredmény” a fejedben sem volt még pontos.
+pitfalls:
+  - "A briefet ne csak elküldd. Beszéljétek át személyesen, és a három kérdést tényleg tedd fel."
+  - "A részletességet a kolléga tapasztalatához igazítsd. Ami egy kezdőnek segítség, az egy gyakorlott embernek bizalmatlanság."
+follow_ups:
+  - "Írj rövid, heti beszámolósablont, amit a kolléga péntekenként kitölt."
+  - "Mit tegyek, ha a második héten látom, hogy csúszik a helyszínkeresés, de nem szól?"

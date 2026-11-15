@@ -1,0 +1,74 @@
+title: Automatizálás megtervezése kódolás nélkül
+summary: "Ismétlődő kézi munka helyett folyamat a Make-ben, a Zapierben vagy az n8n-ben: a prompt lépésekre bontja, megmondja, mi indítja el, mi romolhat el, és mit tesztelj."
+category: vibe-coding
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [automatizálás, Make, Zapier, n8n, no-code]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megtervezni egy automatizálást. Nem programozó vagyok; kódolás nélküli eszközzel szeretném megépíteni.
+
+  Amit most kézzel csinálok, lépésről lépésre: [KÉZI FOLYAMAT]
+  Milyen gyakran és mennyi idő: [GYAKORISÁG]
+  A használt alkalmazások: [ALKALMAZÁSOK]
+  Melyik automatizáló eszközt használnám: [ESZKÖZ]
+  Ahol emberi döntés kell, és nem akarom gépre bízni: [EMBERI DÖNTÉS]
+
+  Kérem:
+  1. Mondd meg őszintén, megéri-e automatizálni: mennyi időt spórol, és mennyi munka megépíteni és karbantartani.
+  2. Írd le a folyamatot blokkokban: mi indítja el (esemény vagy időpont), milyen lépések követik egymást, hol ágazik el.
+  3. Minden lépésnél: melyik alkalmazás, milyen művelet, milyen adat megy tovább a következőbe.
+  4. Jelöld meg, hol álljon meg a folyamat emberi jóváhagyásra.
+  5. Sorold fel, mi romolhat el (üres mező, kétszer lefutó esemény, leálló szolgáltatás), és mit tegyen ilyenkor a folyamat: ki kapjon értesítést.
+  6. Adj tesztelési tervet: három próbaeset, köztük egy hibás adattal.
+  7. Javasolj kisebb első változatot, amelyet egy óra alatt meg lehet építeni.
+
+  A konkrét modulok és árak eszközönként változnak; ha egy alkalmazás összekötésében nem vagy biztos, írd oda, hogy ellenőrizzem az eszköz kínálatában. Személyes adat mozgatásánál figyelmeztess.
+example_input:
+  - field: KÉZI FOLYAMAT
+    value: "Ha a weboldal űrlapján ajánlatkérés érkezik, kimásolom az adatokat egy Google-táblázatba, írok egy köszönő e-mailt, és felveszek egy emlékeztetőt három nap múlvára"
+  - field: GYAKORISÁG
+    value: "Heti 15-20 alkalom, egyenként kb. 6 perc"
+  - field: ALKALMAZÁSOK
+    value: "Weboldal űrlapja, Gmail, Google Táblázatok, Google Naptár"
+  - field: ESZKÖZ
+    value: "Make"
+  - field: EMBERI DÖNTÉS
+    value: "Az árajánlatot magam írom meg, azt ne küldje gép"
+example_tool: Claude
+example_output: |
+  **Megéri?** Hetente másfél-két órát spórol. Megépíteni egy délután, karbantartani havonta néhány perc. Megéri, főleg mert a köszönő levél így azonnal megy, nem órák múlva.
+
+  **A folyamat**
+  1. **Indítás:** új űrlapbeküldés érkezik. *Tovább megy:* név, e-mail, telefonszám, üzenet.
+  2. **Ellenőrzés:** van-e e-mail-cím, és nem robot-e (üres üzenet, gyanús link). Ha hibás, a folyamat megáll, és te kapsz értesítést.
+  3. **Google Táblázatok:** új sor a beküldés adataival, dátummal és „új” állapottal.
+  4. **Gmail:** előre megírt köszönő levél a névvel megszólítva: „Megkaptuk, két munkanapon belül jelentkezünk.”
+  5. **Google Naptár:** emlékeztető három nappal későbbre az ügyfél nevével és a táblázat sorának linkjével.
+  6. **Emberi rész:** az árajánlatot te írod meg; a folyamat itt véget ér.
+
+  **Mi romolhat el?**
+  - *Kétszer érkezik ugyanaz a beküldés:* a táblázatba írás előtt keressen rá az e-mail-címre és a dátumra.
+  - *Elírt e-mail-cím:* a levél visszapattan; erről kapj értesítést.
+  - *Leáll valamelyik kapcsolat:* a Make küldjön hibaértesítést a saját címedre.
+
+  **Teszt:** 1. szabályos beküldés; 2. beküldés e-mail-cím nélkül; 3. ugyanaz a beküldés kétszer.
+
+  **Első változat egy óra alatt:** csak az 1., 3. és 4. lépés. Az ellenőrzést és az emlékeztetőt utána add hozzá.
+
+  **Adatvédelem:** az ajánlatkérők adatai személyes adatok. Az adatkezelési tájékoztatódban szerepeljen, hogy automatizáló szolgáltatót is használsz.
+why: |
+  Az automatizálás ott szokott elbukni, ahol a kézi munkában észrevétlenül döntöttél: kiszűrted a robotot, észrevetted a duplikátumot. A prompt ezeket a rejtett döntéseket is kikérdezi, és minden hibalehetőséghez választ rendel.
+
+  A „megéri-e” kérdés az elején nem udvariasság: heti két perc megspórolásáért nem érdemes folyamatot építeni és karbantartani.
+pitfalls:
+  - "Élesítés előtt teszteld saját, kitalált adatokkal. Egy hibás folyamat percek alatt több száz levelet küldhet ki."
+  - "Az automatizáló eszközök műveletszám alapján számláznak; nézd meg, hány lépés fut le havonta."
+  - "Jelszót, kulcsot ne írj a folyamat szövegmezőibe; használd az eszköz kapcsolatkezelőjét."
+tool_tips:
+  - tool: Make, Zapier, n8n
+    tip: "Több eszközben van beépített AI-segéd, amely a leírásból vázlatot épít. A fenti blokkos leírást add oda neki, és a kapott folyamatot lépésenként ellenőrizd."
+follow_ups:
+  - "Írd meg a köszönő levél szövegét, rövid és személyes hangon."
+  - "Hogyan bővítsem úgy, hogy ha öt nap múlva sincs válaszom az ajánlatra, újabb emlékeztetőt kapjak?"

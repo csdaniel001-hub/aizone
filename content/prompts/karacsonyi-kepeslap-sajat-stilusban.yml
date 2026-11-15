@@ -1,0 +1,56 @@
+title: Karácsonyi képeslap saját stílusban
+seo_title: Karácsonyi képeslap készítése AI-val
+summary: Egyedi karácsonyi képeslapot generál a megadott jelenettel és stílusban, szabad hellyel a jókívánságnak. A szöveget utólag te írod rá, így nem lesz benne elírt felirat.
+category: kepgeneralas
+level: kezdo
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- karácsony
+- képeslap
+- képgenerálás
+- üdvözlőlap
+- illusztráció
+published: '2026-11-15'
+published_at: "2026-11-15T19:37:05"
+updated: '2026-11-15'
+ratio: '4:5'
+prompt: |
+  Készíts karácsonyi képeslap-illusztrációt.
+
+  A jelenet: [JELENET]
+  Stílus: [STÍLUS]
+  Színvilág: [SZÍNVILÁG]
+  Hangulat: [HANGULAT]
+  Hol maradjon üres hely a szövegnek: [SZÖVEG HELYE]
+
+  Követelmények:
+  - A kompozíció legyen egyszerű, egyetlen fő motívummal.
+  - A megadott helyen maradjon nyugodt, egyszínű vagy elmosott felület, ahová később szöveg kerül.
+  - A képen ne legyen semmilyen felirat, betű, szám, logó vagy vízjel.
+  - Ne szerepeljen rajta valós, felismerhető személy és védett figura.
+  - A részletek a lap közepe felé sűrűsödjenek, a szélek maradjanak szellősek a vágás miatt.
+example_input:
+- field: JELENET
+  value: Behavazott kis ház világító ablakokkal egy fenyőerdő szélén, a kéményből füst száll
+- field: STÍLUS
+  value: Akvarell illusztráció, lágy ecsetvonásokkal, kézzel festett hatás
+- field: SZÍNVILÁG
+  value: Mélykék éjszaka, meleg sárga fények, fehér hó
+- field: HANGULAT
+  value: Csendes, békés, meghitt
+- field: SZÖVEG HELYE
+  value: A kép felső harmada, az égbolt
+why: |
+  A képgenerátorok a feliratokat gyakran elírják, magyar ékezetekkel különösen. A prompt ezért szöveg nélküli képet kér, kijelölt üres felülettel, és a jókívánságot utólag te teszed rá egy képszerkesztőben vagy a nyomdai sablonban.
+
+  Az egyetlen fő motívum és a szellős szélek miatt a lap kicsiben, telefonon és nyomtatva is olvasható marad.
+pitfalls:
+- Nyomtatás előtt kérj nagy felbontást, és hagyj legalább 3 mm kifutót a széleken; a nyomda megadja a pontos méretet.
+- Ismert mesefigurát, márkát vagy valós személyt ne kérj a lapra.
+- A generált képen előfordulhat furcsa részlet (elrajzolt ablak, fölös kémény). Nagyítva nézd át, mielőtt kinyomtatod.
+follow_ups:
+- 'Készítsd el ugyanezt a jelenetet három másik stílusban: papírkivágás, retró képeslap, minimalista vonalrajz.'
+- Készíts hozzá illő borítékmatricát ugyanazzal a színvilággal, négyzetes arányban.

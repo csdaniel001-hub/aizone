@@ -1,0 +1,63 @@
+title: Meeting jegyzetből teendőlista
+summary: "Illeszd be a megbeszélés nyers jegyzetét vagy leiratát, és kapsz egy továbbküldhető összefoglalót: döntések, teendők felelőssel és határidővel, nyitott kérdések."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [meeting, összefoglaló, teendők]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Az alábbi jegyzet egy megbeszélésről készült. Készíts belőle összefoglalót, amit változtatás nélkül továbbküldhetek a résztvevőknek.
+
+  A megbeszélés témája: [TÉMA]
+  Résztvevők: [RÉSZTVEVŐK]
+
+  Jegyzet:
+  """
+  [JEGYZET]
+  """
+
+  A válasz szerkezete:
+  1. Döntések: csak az, amiben a jegyzet szerint megállapodás született.
+  2. Teendők táblázatban: feladat, felelős, határidő.
+  3. Nyitott kérdések: amiről szó volt, de nem dőlt el.
+
+  Szabályok:
+  - Ha egy teendőnél a jegyzetből nem derül ki a felelős vagy a határidő, írd oda: „nincs megadva”. Ne találd ki.
+  - Ne írj bele olyat, ami nem szerepel a jegyzetben, még akkor sem, ha logikusnak tűnik.
+  - Legfeljebb 200 szó, bevezető és zárómondat nélkül.
+example_input:
+  - field: TÉMA
+    value: "Webshop karácsonyi kampány indítása"
+  - field: RÉSZTVEVŐK
+    value: "Kata (marketing), Bence (fejlesztés), Zsófi (ügyfélszolgálat)"
+  - field: JEGYZET
+    value: "kupon rendszer kész kb jövő hét szerda, Bence. hírlevél nov 28 megy ki, Kata írja. ingyenes szállítás 15e felett - ok mindenki. ügyfélszolg nyitvatartás ünnepek alatt?? Zsófi megkérdezi a vezetőt. banner képek kellenek, nem tudjuk ki csinálja"
+example_tool: Claude
+example_output: |
+  **Döntések**
+  - 15 000 Ft feletti rendelésnél ingyenes a szállítás a kampány alatt.
+  - A kampányhírlevél november 28-án megy ki.
+
+  **Teendők**
+
+  | Feladat | Felelős | Határidő |
+  |---|---|---|
+  | Kuponrendszer elkészítése | Bence | jövő hét szerda (kb.) |
+  | Hírlevél megírása | Kata | november 28. |
+  | Ünnepi ügyfélszolgálati nyitvatartás egyeztetése a vezetővel | Zsófi | nincs megadva |
+  | Bannerképek elkészítése | nincs megadva | nincs megadva |
+
+  **Nyitott kérdések**
+  - Mi lesz az ügyfélszolgálat nyitvatartása az ünnepek alatt?
+  - Ki készíti a bannerképeket?
+why: |
+  A három idézőjel közé tett jegyzet elválasztja az utasítást az anyagtól, így a modell nem keveri össze a kettőt. A „nincs megadva” szabály a legfontosabb rész: enélkül a modell szívesen kioszt felelőst és határidőt ott is, ahol senki nem vállalt semmit.
+
+  A kötött szerkezet miatt minden megbeszélésről ugyanolyan formájú összefoglalót kapsz, amit könnyű átfutni.
+pitfalls:
+  - "A hangfelvételből készült automatikus leirat gyakran félrehall neveket és számokat. A dátumokat és összegeket vesd össze a saját emlékeiddel."
+  - "Bizalmas megbeszélés (HR, bér, ügyféladat) jegyzetét csak olyan AI eszközbe illeszd be, amit a céged engedélyezett."
+follow_ups:
+  - "Írj a táblázat alapján egy háromsoros emlékeztetőt, amit a határidő előtti napon küldhetek a felelősöknek."
+  - "Mely teendőknél a legnagyobb a csúszás kockázata, és mit kérdezzek meg a felelőstől?"

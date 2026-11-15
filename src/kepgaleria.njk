@@ -1,0 +1,58 @@
+---
+layout: base.njk
+permalink: /kepgaleria/
+pageType: page
+title: "AI képgaléria: képek és a promptok, amelyekkel készültek"
+description: "AI-val készült képek galériája magyar promptokkal. Minden kép mellett ott a prompt, amellyel készült: kitöltöd a saját ötleteddel, és te is legenerálhatod."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Képgaléria', url: '/kepgaleria/' }], site.url) }}
+<h1>AI képgaléria</h1>
+
+{% set tools = [] %}{% for g in library.gallery %}{% if g.tool and (g.tool not in tools) %}{% set tools = (tools.push(g.tool), tools) %}{% endif %}{% endfor %}
+{% if tools.length > 1 %}
+<div class="gal-filter" data-gal-filter role="group" aria-label="Szűrés eszköz szerint">
+  <button type="button" class="mod" aria-pressed="true" data-gal-tool="">Mind ({{ library.gallery.length }})</button>
+  {% for t in tools %}<button type="button" class="mod" aria-pressed="false" data-gal-tool="{{ t }}">{{ t }}</button>{% endfor %}
+</div>
+{% endif %}
+
+<h2 class="sr-only">Képek</h2>
+<div class="gal" data-gal>
+  {% for g in library.gallery %}
+  {% set gUrl = g.prompt.url if g.prompt else '/temak/kepgeneralas/' %}{% set gTitle = g.prompt.title if g.prompt else g.title %}
+  <figure class="gal-item" data-tool="{{ g.tool }}">
+    <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ gTitle }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="{{ gUrl }}" data-cat="{{ g.prompt.cat.title if g.prompt else 'Szabad alkotás' }}" data-cta="{{ 'Kérem ezt a promptot' if g.prompt else 'Képgeneráló promptok' }}">
+      <img src="{{ g.thumb or g.src }}" alt="{{ g.alt }}" loading="lazy" width="{{ g.width or 768 }}" height="{{ g.height or 768 }}">
+      <span class="gal-tool">{{ g.tool or 'AI képgenerátor' }}</span>
+    </a>
+    <figcaption>
+      {% if g.prompt %}<a class="gal-title" href="{{ gUrl }}">{{ gTitle }}</a>{% else %}<span class="gal-title">{{ gTitle }}</span>{% endif %}
+      <span class="gal-acts">
+        <a href="{{ g.src }}" data-gal-open-proxy aria-label="Nagyítás: {{ gTitle }}" title="Nagyítás">{{ ui.icon('expand') }}</a>
+        {% if g.prompt %}<a href="{{ gUrl }}" aria-label="A prompt megnyitása: {{ gTitle }}" title="A prompt megnyitása">{{ ui.icon('wand') }}</a>{% endif %}
+      </span>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+
+<dialog class="lightbox" data-lightbox aria-label="Nagyított kép">
+  <button type="button" class="lightbox-x" data-lb-close aria-label="Bezárás">×</button>
+  <button type="button" class="lightbox-nav lightbox-prev" data-lb-prev aria-label="Előző kép">‹</button>
+  <figure>
+    <img data-lb-img src="" alt="">
+    <figcaption>
+      <span><strong data-lb-title></strong><em data-lb-meta></em></span>
+      <a class="btn btn--primary" href="/promptok/" data-lb-link>{{ ui.icon('play') }}<span data-lb-cta>Kérem ezt a promptot</span></a>
+    </figcaption>
+  </figure>
+  <button type="button" class="lightbox-nav lightbox-next" data-lb-next aria-label="Következő kép">›</button>
+</dialog>
+
+<section class="section prose">
+  <h2>Hogyan készültek a képek?</h2>
+  <p>Minden kép mesterséges intelligenciával készült. A legtöbb az oldal egyik promptjával: ezeknél a kép alatt ott a prompt címe. A cím nélküli linkű „szabad alkotásokhoz” nincs prompt az oldalon; ezek azt mutatják meg, mire képesek a képgenerátorok. A kép alatt feltüntetjük, melyik eszközzel generáltuk; ahol ez nem ismert, ott „AI képgenerátor” áll. Valós személyt egyik kép sem ábrázol.</p>
+  <p>Ugyanaz a prompt minden futtatásra más képet ad, és eszközönként is eltér az eredmény. A galéria azt mutatja meg, milyen jellegű képre számíthatsz, nem azt, hogy pontosan ezt kapod. A promptok felépítéséről a <a href="/utmutatok/kepgeneralo-prompt-felepitese/">Képgeneráló prompt felépítése</a> útmutató szól, a többi mintát a <a href="/temak/kepgeneralas/">Képgenerálás</a> témában találod.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}

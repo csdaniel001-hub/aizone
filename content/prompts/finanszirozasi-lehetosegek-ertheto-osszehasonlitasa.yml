@@ -1,0 +1,91 @@
+title: Finanszírozási lehetőségek érthető összehasonlítása
+summary: 'A finanszírozó ajánlataiból ügyfélnek szóló, közérthető összehasonlítást ír: mennyi a havi teher, mennyit fizet összesen, kié az autó, mi történik a futamidő végén. Csak a megadott számokkal dolgozik.'
+category: autokereskedes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autókereskedés
+- finanszírozás
+- lízing
+- hitel
+- ügyfél
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:04"
+updated: '2026-11-15'
+prompt: |
+  Írj ügyfélnek szóló, közérthető összehasonlítást finanszírozási lehetőségekről, tapasztalt autókereskedelmi finanszírozási tanácsadóként.
+
+  Az autó és a vételár: [AUTÓ ÉS ÁR]
+  Az ügyfél helyzete (magánszemély vagy cég, önerő, mire használja, meddig tartaná meg): [ÜGYFÉL]
+  A finanszírozótól kapott ajánlatok pontos adatai (konstrukció, önerő, futamidő, havi díj, THM vagy kamat, maradványérték, egyszeri díjak, kötelező biztosítások):
+  """
+  [AJÁNLATOK]
+  """
+  Készpénzes ár és esetleges kedvezmény: [KÉSZPÉNZES ÁR]
+  Amit az ügyfél kérdezett vagy amitől tart: [ÜGYFÉL KÉRDÉSEI]
+
+  1. Összehasonlító táblázat: önerő, havi díj, futamidő, a teljes kifizetett összeg (írd ki a számítást), különbség a készpénzes árhoz képest, kié a tulajdonjog a futamidő alatt és a végén.
+  2. Minden konstrukcióhoz két-három mondat hétköznapi nyelven: kinek jó, és mire figyeljen.
+  3. Mi történik, ha: előbb fizetné vissza; eladná az autót futamidő közben; nem tud fizetni; totálkáros lesz az autó. Csak azt írd, ami a megadott adatokból kiderül; a többinél írd, hogy a szerződésből kell megnézni.
+  4. Az ügyfél helyzetére szabott szempontok, ajánlás nélkül: mi szól az egyes lehetőségek mellett az ő esetében.
+  5. Kérdések, amelyeket érdemes feltennie a finanszírozónak aláírás előtt.
+  6. Rövid kísérő e-mail az összehasonlításhoz.
+
+  Csak a megadott számokkal számolj. Kamatot, THM-et, díjat ne becsülj és ne találj ki. Adózási és számviteli kérdésben a könyvelőjéhez irányítsd. A szöveg tájékoztatás legyen, ne rábeszélés. Megszólítás: [MEGSZÓLÍTÁS].
+example_input:
+- field: AUTÓ ÉS ÁR
+  value: Kétéves használt kombi, 7 900 000 Ft
+- field: ÜGYFÉL
+  value: Magánszemély, 2,4 millió Ft önerő, családi autó, 5-6 évig tartaná
+- field: AJÁNLATOK
+  value: 'A) Zártvégű pénzügyi lízing: önerő 2 400 000, 60 hónap, havi 118 400 Ft, THM 11,9%, casco kötelező
+
+    B) Autóhitel: önerő 2 400 000, 72 hónap, havi 104 900 Ft, THM 12,6%, casco kötelező, folyósítási díj 55 000 Ft'
+- field: KÉSZPÉNZES ÁR
+  value: 7 900 000 Ft, kedvezmény nincs
+- field: ÜGYFÉL KÉRDÉSEI
+  value: Melyik az olcsóbb, és mi van, ha két év múlva el akarja adni
+- field: MEGSZÓLÍTÁS
+  value: magázó
+example_tool: Claude
+example_output: |
+  **1. Összehasonlítás**
+
+  | | A) Zártvégű lízing | B) Autóhitel |
+  |---|---|---|
+  | Önerő | 2 400 000 Ft | 2 400 000 Ft |
+  | Havi díj | 118 400 Ft | 104 900 Ft |
+  | Futamidő | 60 hónap | 72 hónap |
+  | Törlesztés összesen | 60 × 118 400 = 7 104 000 Ft | 72 × 104 900 = 7 552 800 Ft |
+  | Egyszeri díj | nincs megadva | 55 000 Ft |
+  | Teljes kifizetés önerővel | 9 504 000 Ft | 10 007 800 Ft |
+  | Többlet a vételárhoz képest | 1 604 000 Ft | 2 107 800 Ft |
+  | Tulajdonos a futamidő alatt | a finanszírozó | Ön (a szerződés szerinti biztosítékkal) |
+
+  A casco díja egyik oszlopban sincs benne, mert nem kaptunk rá összeget.
+
+  **2. Hétköznapi nyelven**
+  - **A)** Magasabb a havi díj, de egy évvel hamarabb végez, és összesen kb. 500 ezer forinttal kevesebbet fizet. Az autó a futamidő végén kerül az Ön nevére.
+  - **B)** Havonta 13 500 forinttal kevesebb, cserébe tovább tart, és összességében drágább.
+
+  **3. Ha két év múlva eladná:** mindkét esetben le kell zárni a szerződést. Az előtörlesztés díja a megadott adatokban nem szerepel, **ezt a szerződésből kell megnézni**.
+
+  **5. Kérdések a finanszírozónak**
+  - Mennyi az előtörlesztés díja?
+  - Fix vagy változó a kamat a teljes futamidőre?
+why: |
+  Az ügyfél a havi díjat hasonlítja össze, pedig a teljes kifizetett összeg és a tulajdonjog legalább annyit számít. A táblázat ezeket egymás mellé teszi, a számítást pedig kiírja, hogy az ügyfél utána tudjon számolni.
+
+  A szigorú tiltás a becslésre azért van, mert egy kitalált THM vagy díj félrevezető tájékoztatás lenne. Amit a megadott adat nem tartalmaz, azt a szöveg hiányként jelöli.
+pitfalls:
+- A számokat ellenőrizd a finanszírozó hivatalos ajánlatával; a modell elszámolhat, és csak azt tudja, amit megadtál.
+- A hitel- és lízingtájékoztatásra jogszabályi előírások vonatkoznak. Ez a szöveg nem helyettesíti a finanszírozó kötelező tájékoztatóit.
+- Az ügyfél jövedelmi adatait és személyes adatait ne írd be a modellbe.
+follow_ups:
+- Rövidítsd le SMS-ben vagy csevegőben elküldhető három sorra, a táblázat linkjére utalva.
+- Írj választ arra, ha az ügyfél megkérdezi, miért drágább a hosszabb futamidő.
+seo_title: Autófinanszírozás érthető összehasonlítása ügyfélnek

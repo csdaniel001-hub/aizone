@@ -1,0 +1,98 @@
+title: YouTube-indexkép háttere
+summary: "Kattintásra késztető indexkép alapja: kifejező arc az egyik oldalon, erős kontraszt, a másik oldalon üres hely a pár szavas címnek."
+category: kepgeneralas
+ratio: "16:9"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [youtube, indexkép, thumbnail, videó]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  YouTube-indexkép háttere. A feliratot utólag teszem rá, a képen ne legyen betű.
+
+  A VIDEÓ TÉMÁJA: [TÉMA]
+  SZEREPLŐ: [SZEREPLŐ]
+  ARCKIFEJEZÉS ÉS GESZTUS: [ARCKIFEJEZÉS]
+  A SZEREPLŐ HELYE: [SZEREPLŐ HELYE]; mellkép, a fej nagy, a kép magasságának legalább a felét kitölti.
+
+  TÁRGY VAGY JELKÉP a téma jelzésére (legfeljebb egy): [JELKÉP]
+  SZÖVEGHELY: a kép másik fele sötét, egyszínű és üres, ide kerül három-négy szó.
+
+  FÉNY ÉS SZÍN: [SZÍNEK]; erős kontúrfény választja el a szereplőt a háttértől, az arc világos és éles.
+  HÁTTÉR: sötét, életlen, részletszegény.
+
+  A kép kis méretben, telefonon is legyen azonnal érthető: egy arc, egy tárgy, nagy kontraszt.
+
+  NE LEGYEN A KÉPEN: felirat, betű, szám, logó, nyíl, keret, a YouTube arculati elemei.
+prompt_en: |
+  Background for a YouTube thumbnail. I will add the title later; no lettering in the image.
+
+  VIDEO TOPIC: [TÉMA]
+  SUBJECT: [SZEREPLŐ]
+  EXPRESSION AND GESTURE: [ARCKIFEJEZÉS]
+  POSITION OF THE SUBJECT: [SZEREPLŐ HELYE]; bust shot, the head is large and fills at least half of the image height.
+
+  OBJECT OR SYMBOL hinting at the topic (one at most): [JELKÉP]
+  TEXT AREA: the other half of the image is dark, plain and empty; three or four words will go there.
+
+  LIGHT AND COLOR: [SZÍNEK]; a strong rim light separates the subject from the background, the face is bright and sharp.
+  BACKGROUND: dark, blurred, low in detail.
+
+  The image must read instantly at small size on a phone: one face, one object, high contrast.
+
+  DO NOT INCLUDE: text, letters, numbers, logos, arrows, frames, YouTube brand elements.
+fields_en:
+  - field: "TÉMA"
+    label: "Video topic"
+    value: "five mistakes I made as a beginner in video editing"
+  - field: "SZEREPLŐ"
+    label: "Subject"
+    value: "a fictional man in his twenties, short dark hair, black t-shirt"
+  - field: "ARCKIFEJEZÉS"
+    label: "Expression"
+    value: "a surprised, excited face, pointing with one hand toward the empty side of the image"
+  - field: "SZEREPLŐ HELYE"
+    label: "Subject position"
+    value: "in the right third of the image"
+  - field: "JELKÉP"
+    label: "Symbol"
+    value: "none, only the subject"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "violet rim light, warm key light on the face"
+example_input:
+  - field: TÉMA
+    value: "öt hiba, amit kezdőként elkövettem a videóvágásban"
+  - field: SZEREPLŐ
+    value: "kitalált, húszas éveiben járó férfi, rövid sötét haj, fekete póló"
+  - field: ARCKIFEJEZÉS
+    value: "meglepett, izgatott arc, egyik kezével a kép üres oldala felé mutat"
+  - field: SZEREPLŐ HELYE
+    value: "a kép jobb harmadában"
+  - field: JELKÉP
+    value: "nincs, csak a szereplő"
+  - field: SZÍNEK
+    value: "lila kontúrfény, meleg főfény az arcon"
+why: |
+  Az indexképet bélyegkép méretben, egy másodperc alatt ítélik meg. Ezért a prompt három dologra szűkít: egy nagy, kifejező arc, legfeljebb egy tárgy, és üres felület a címnek. A részletgazdag háttér kis méretben csak zaj.
+
+  A feliratot azért nem a modellel íratjuk, mert a magyar ékezetes szöveget gyakran elrontja, és a címet amúgy is többször át fogod írni.
+pitfalls:
+  - "Ha a saját csatornádra készül, a saját arcodat használd (tölts fel fotót). Egy kitalált arc a csatornán megtévesztő, és nem épít márkát."
+  - "Ne ígérjen a kép olyat, amit a videó nem teljesít. A félrevezető indexkép rontja a megtartást, és a platform szabályaiba is ütközhet."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Töltsd fel a saját arcképedet, és a szereplő mezőbe írd: „a feltöltött fotón látható személy, az arcvonásai változatlanok”."
+  - tool: Midjourney
+    tip: "Angol változat, a végére írd még: --no text, letters."
+follow_ups:
+  - "Készítsd el ugyanezt úgy, hogy a szereplő a bal oldalon van, és a szöveghely jobbra kerül."
+  - "Adj három változatot más arckifejezéssel: döbbent, elégedett, kétkedő."
+images:
+  - src: /assets/samples/youtube-indexkep.webp
+    thumb: /assets/samples/youtube-indexkep-s.webp
+    alt: "Meglepett arcú fiatal férfi lila fényben a kép jobb oldalán, balra mutat a sötét, üres felületre"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 720

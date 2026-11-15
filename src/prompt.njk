@@ -1,0 +1,80 @@
+---
+layout: base.njk
+pageType: prompt
+ogType: article
+pagination:
+  data: library.prompts
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Promptkönyvtár', url: '/promptok/' }, { name: p.cat.title, url: p.cat.url }, { name: p.title, url: p.url }], site.url) }}
+<article class="prompt-page">
+  <header>
+    <h1>{{ p.title }}</h1>
+    <p class="lead">{{ p.summary }}</p>
+    <p class="meta-row"><a href="{{ p.cat.url }}">{{ p.cat.title }}</a><span class="level level--{{ p.level }}">{{ p.levelName }}</span><span>Ajánlott eszközök: {% for t in p.toolList %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% if p.tested and p.tested.length %}<span class="tested">Kipróbálva: {{ p.tested | join(", ") }}</span>{% endif %}<span>Frissítve: <time datetime="{{ p.updated }}">{{ p.updated | huDate }}</time></span><button type="button" class="fav" data-fav="{{ p.slug }}" aria-pressed="false">Mentés</button></p>
+  </header>
+
+  {{ ui.prompttool(p) }}
+
+  {{ ui.adslot('prompt_after', library.ads, site.url, 'prompt', p.category) }}
+
+  {% if p.images and p.images.length %}
+  <section class="section">
+    <h2>Ilyen képek készültek ezzel a prompttal</h2>
+    <div class="gallery">{% for im in p.images %}<figure><div class="gallery-frame" style="--img:url({{ im.src }})"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy" width="{{ im.width or 768 }}" height="{{ im.height or 768 }}"></div><figcaption>{{ im.tool }}{% if im.note %}: {{ im.note }}{% endif %}</figcaption></figure>{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% if p.example_input and not p.example_output %}
+  <section class="section">
+    <h2>Példa kitöltés</h2>
+    <dl class="example-in">{% for e in p.example_input %}<div><dt>{{ e.field | capitalize }}</dt><dd>{{ e.value }}</dd></div>{% endfor %}</dl>
+  </section>
+  {% endif %}
+
+  {% if p.example_output %}
+  <section class="section">
+    <h2>Példa: kitöltve, mintaválasszal</h2>
+    {% if p.example_input %}
+    <dl class="example-in">{% for e in p.example_input %}<div><dt>{{ e.field | capitalize }}</dt><dd>{{ e.value }}</dd></div>{% endfor %}</dl>
+    {% endif %}
+    <figure class="example-out"><figcaption>Mintaválasz{% if p.example_tool %} ({{ p.example_tool }}){% endif %}</figcaption><div class="prose">{{ p.example_output | md | safe }}</div></figure>
+    <p class="example-note">Szemléltető minta{% if p.example_tool %}, {{ p.example_tool }} segítségével készült{% endif %}: azt mutatja, milyen jellegű és felépítésű válaszra számíthatsz. {% if p.example_tool and not ((p.example_tool | lower) in p.tools) %}Az ajánlott eszközben nem futtattuk le, ott a válasz formája eltérhet. {% elif p.toolList.length > 1 %}A többi ajánlott eszközzel a prompt várhatóan ugyanígy használható, de nem mindegyikben próbáltuk ki. {% endif %}A te eredményed más lesz. <a href="/modszertan/#honnan-vannak-a-peldak">Hogyan készülnek a példák?</a></p>
+  </section>
+  {% endif %}
+
+  <div class="two-col">
+    {% if p.why %}<section class="prose"><h2>Miért működik?</h2>{{ p.why | md | safe }}</section>{% endif %}
+    {% if p.pitfalls %}<section class="prose"><h2>Mire figyelj?</h2><ul>{% for x in p.pitfalls %}<li>{{ x }}</li>{% endfor %}</ul></section>{% endif %}
+  </div>
+
+  {% if p.tool_tips %}
+  <section class="section prose"><h2>Tippek eszközönként</h2><dl class="tips">{% for t in p.tool_tips %}<div><dt>{{ t.tool }}</dt><dd>{{ t.tip }}</dd></div>{% endfor %}</dl></section>
+  {% endif %}
+
+  {% if p.follow_ups %}
+  <section class="section">
+    <h2>Folytasd ezekkel</h2>
+    <p class="muted">Ugyanabban a beszélgetésben küldd el, a válasz után.</p>
+    <ul class="followups">{% for f in p.follow_ups %}<li><span>{{ f }}</span><button type="button" class="btn btn--quiet" data-copy="{{ f }}">Másolás</button></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  {% if p.related.length %}
+  {% if p.guides.length %}
+  <section class="section">
+    <div class="section-head"><h2>Kapcsolódó útmutató</h2><a href="/utmutatok/">Összes útmutató</a></div>
+    <ul class="news-list">{% for g in p.guides %}<li><a href="{{ g.url }}"><span class="news-meta">{{ g.minutes }} perc olvasás</span><strong>{{ g.title }}</strong><span>{{ g.summary | clip(110) }}</span></a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <section class="section">
+    <div class="section-head"><h2>Kapcsolódó promptok</h2><a href="{{ p.cat.url }}">Összes {{ p.cat.title | lower }} prompt</a></div>
+    <div class="cards">{% for r in p.related %}{{ ui.card(r) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {{ ui.adslot('content_bottom', library.ads, site.url, 'prompt', p.category) }}
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ p.title | jsonScript | safe }},"description":{{ p.summary | jsonScript | safe }},"inLanguage":"hu","datePublished":"{{ p.published }}","dateModified":"{{ p.updated }}","image":"{{ site.url }}/assets/og.png","mainEntityOfPage":"{{ site.url }}{{ p.url }}","articleSection":{{ p.cat.title | jsonScript | safe }},"author":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"}}</script>

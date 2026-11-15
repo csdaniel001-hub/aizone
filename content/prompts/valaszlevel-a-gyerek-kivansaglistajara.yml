@@ -1,0 +1,85 @@
+title: Válaszlevél a gyerek kívánságlistájára
+seo_title: Levél a Jézuskától vagy a Mikulástól a gyereknek
+summary: 'Levelet ír a Mikulás vagy a Jézuska nevében a gyerekednek: megdicsér valami konkrétat az idei évből, kedvesen kezeli a túl nagy kívánságot, és a gyerek korához illő nyelven szól.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- Mikulás
+- Jézuska
+- gyerek
+- levél
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:05"
+updated: '2026-11-15'
+prompt: |
+  Írj levelet a gyerekemnek, válaszul a kívánságlistájára.
+
+  Ki nevében szól a levél (Mikulás, Jézuska, angyalok): [KI ÍRJA]
+  A gyerek keresztneve és kora: [GYEREK]
+  Mit kért: [KÍVÁNSÁGOK]
+  Amit ebből biztosan nem kap meg, és miért: [NEM TELJESÜL]
+  Két-három konkrét dolog, amire idén büszke lehet: [IDEI JÓ DOLGOK]
+  Valami, amit csak a család tud (házi kedvenc neve, kedvenc játék): [CSALÁDI RÉSZLET]
+  Hossz és nyelvezet: [HOSSZ]
+
+  A levél:
+  - szólítsa meg név szerint, és utaljon a családi részletre, hogy hihető legyen;
+  - dicsérje meg a megadott konkrét dolgokért, ne általánosságban;
+  - a nem teljesülő kívánságot kezelje kedvesen: ne ígérjen, ne hazudjon nagyot, és ne hárítsa a szülőkre;
+  - ne fenyegessen és ne kösse feltételhez az ajándékot („ha jó leszel”);
+  - a gyerek korának megfelelő szavakkal és mondathosszal szóljon;
+  - a végén legyen egy apró kérés vagy játékos feladat.
+
+  Adj mellé két ötletet arra, hogyan adjam át, hogy varázslatos legyen.
+example_input:
+- field: KI ÍRJA
+  value: Jézuska
+- field: GYEREK
+  value: Lili, 6 éves
+- field: KÍVÁNSÁGOK
+  value: Póni, babaház, rajzkészlet
+- field: NEM TELJESÜL
+  value: 'Póni: lakásban lakunk'
+- field: IDEI JÓ DOLGOK
+  value: Megtanult biciklizni pótkerék nélkül; sokat segít a kistestvérének öltözni
+- field: CSALÁDI RÉSZLET
+  value: A macskájuk neve Cirmi, aki mindig a fa alá fekszik
+- field: HOSSZ
+  value: Rövid, hogy felolvasva két perc legyen
+example_tool: Claude
+example_output: |
+  Kedves Lili!
+
+  Megkaptam a leveledet, és nagyon örültem a rajznak is, amit mellé tettél.
+
+  Idén sokszor néztem be hozzátok az ablakon. Láttam, amikor először mentél végig az utcán a biciklivel pótkerék nélkül. Egyszer elestél, aztán felálltál, és újra megpróbáltad. Ez nagy bátorság volt.
+
+  Azt is láttam, hogy reggelente segítesz a kistestvérednek felvenni a cipőjét. Ő még nem tudja megköszönni, ezért megköszönöm én.
+
+  A pónikról gondolkodtam a legtöbbet. Egy póninak nagy rét kell, ahol futhat, és a ti lakásotokban szomorú lenne. Ezért őt nem tudom elhozni. De találtam valamit, amivel sokat lehet rajzolni és játszani, és azt hiszem, tetszeni fog.
+
+  Szenteste vigyázz, hogy Cirmi ne feküdjön rá a csomagokra!
+
+  Szeretettel:
+  a Jézuska
+
+  **Átadás**
+  1. Tedd a levelet az ablakpárkányra egy kevés csillámporral, és „találjátok meg” reggel.
+  2. Tekerd össze, kösd át szalaggal, és rejtsd a fa ágai közé.
+why: |
+  A gyerek attól hiszi el a levelet, hogy olyat tud róla, amit csak a család tudhat. A konkrét dicséret ezért többet ér bármilyen szép mondatnál.
+
+  A nem teljesülő kívánságnál a prompt tiltja az ígérgetést és a feltételhez kötést, mert ezek karácsony után ütnek vissza. Egy érthető, kedves ok jobban megmarad.
+pitfalls:
+- A gyerek teljes nevét, címét, óvodáját ne írd be a modellbe; a keresztnév és a kor elég.
+- 'Olvasd át a gyerek fülével: ha valamit nem értene, vagy megijesztené, írd át.'
+- Ha a családban más hozza az ajándékot (Mikulás, angyalok, Télapó), ahhoz igazítsd, hogy ne legyen ellentmondás.
+follow_ups:
+- Írd át rövidebbre, nyomtatott nagybetűs olvasásra, mert már ismeri a betűket.
+- Írj hasonló levelet a Mikulás nevében december 6-ra, cipőbe való méretben.

@@ -1,0 +1,54 @@
+title: Kérdések, amelyeket te tegyél fel az interjún
+summary: "Az interjú végén jön a „van kérdése?” pillanat. Testre szabott kérdések, amelyekből kiderül, milyen a munka, a főnök és a csapat."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [állásinterjú, kérdések, felkészülés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts összeállítani, mit kérdezzek én az állásinterjún. A kérdések ne illemből hangozzanak el: valóban azt szeretném megtudni, jó hely-e ez nekem.
+
+  Az állás és a cég, amennyit tudok róla: [ÁLLÁS]
+  Kivel fogok beszélni: [INTERJÚZTATÓ]
+  Ami nekem a legfontosabb egy munkahelyen: [PRIORITÁSOK]
+  Amitől tartok, vagy ami korábban rossz tapasztalat volt: [AGGÁLYOK]
+
+  Adj tizenkét kérdést négy csoportban, csoportonként hármat: a munka tartalma; a vezető és a csapat; fejlődés és értékelés; feltételek és munkarend.
+
+  Mindegyik kérdésnél írd oda egy mondatban, mit tudhatok meg a válaszból, és milyen válasz volna figyelmeztető jel.
+
+  A kérdések legyenek nyitottak és konkrétak („Mesélne az utolsó projektről, ami nem a terv szerint alakult?”), ne eldöntendők („Jó itt a hangulat?”). Igazítsd őket ahhoz, kivel beszélek: a leendő főnöktől mást érdemes kérdezni, mint a HR-estől. A végén jelöld meg azt a hármat, amelyet mindenképp tegyek fel, ha kevés az idő.
+example_input:
+  - field: ÁLLÁS
+    value: "Ügyfélszolgálati csoportvezető egy 200 fős biztosítási alkusznál, nyolcfős csapat."
+  - field: INTERJÚZTATÓ
+    value: "A leendő közvetlen főnököm, az operatív igazgató."
+  - field: PRIORITÁSOK
+    value: "Legyen mozgásterem a döntésekben, és a csapatot ne csak számokkal mérjék."
+  - field: AGGÁLYOK
+    value: "Az előző helyemen a vezetőm mindent felülbírált, és folyamatos volt a túlóra."
+example_tool: Claude
+example_output: |
+  **A munka tartalma**
+  1. „Hogyan nézne ki egy átlagos hetem az első három hónapban?”
+     Megtudod: mennyi az operatív és mennyi a vezetői munka. Figyelmeztető jel: ha a válasz szerint a csoportvezető maga is egész nap telefonál.
+  2. „Milyen döntéseket hozhatok meg önállóan, és mihez kell jóváhagyás?”
+     Megtudod: a valódi mozgásteredet. Figyelmeztető jel: kitérő válasz vagy „ezt majd menet közben kialakítjuk”.
+
+  **A vezető és a csapat**
+  4. „Mesélne egy esetről, amikor a csoportvezető másképp döntött volna, mint ön? Mi történt?”
+     Megtudod: hogyan kezeli a véleménykülönbséget. Figyelmeztető jel: ha nem tud ilyen esetet mondani.
+  [...]
+
+  **Ha kevés az idő, ezt a hármat tedd fel:** 2. (önálló döntések), 4. (véleménykülönbség), 11. (túlóra gyakorisága az elmúlt negyedévben).
+why: |
+  A jó kérdés kettős célt szolgál: információt szerez, és megmutatja, hogy komolyan gondolod. A prompt az aggályaidból indul, mert a legfontosabb kérdések abból születnek, ami korábban rosszul sült el.
+
+  A figyelmeztető jelek megadása segít értelmezni a választ: a kitérés is válasz.
+pitfalls:
+  - "Ne olvasd fel a listát. Válassz négy-ötöt, és fogalmazd át a saját szavaidra."
+  - "A bérre és a juttatásokra akkor kérdezz rá, amikor a másik fél is szóba hozza, vagy az ajánlat előtt; az első interjú elején ritkán szerencsés."
+follow_ups:
+  - "Milyen válaszokra számíthatok a 2. kérdésre, és mit kérdezzek vissza mindegyikre?"
+  - "Készíts ebből rövidebb változatot egy HR-essel folytatott első, telefonos körre."

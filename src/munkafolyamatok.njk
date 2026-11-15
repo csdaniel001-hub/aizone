@@ -1,0 +1,38 @@
+---
+layout: base.njk
+permalink: /munkafolyamatok/
+pageType: page
+title: "AI munkafolyamatok: több lépéses promptok"
+description: "Egymásra épülő promptok egy teljes feladathoz: álláskeresés, prezentáció, honlap, Excel-riport, Suno-dal, termékbevezetés, ajánlat, vizsga. Lépésenként másolható."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munkafolyamatok', url: '/munkafolyamatok/' }], site.url) }}
+<h1>AI munkafolyamatok</h1>
+<p class="lead">Egy nagyobb feladat ritkán oldható meg egyetlen prompttal. Ezek a folyamatok öt lépésben visznek végig rajta: minden lépés az előző válaszára épül, ugyanabban a beszélgetésben. A végén nem egy választ kapsz, hanem kész munkát.</p>
+
+<ol class="flow-how">
+  <li><b>1</b><span><strong>Nyiss egy új beszélgetést</strong><em>ChatGPT-ben, Claude-ban, Geminiben vagy Copilotban</em></span></li>
+  <li><b>2</b><span><strong>Másold be az első lépést</strong><em>és írd utána a saját helyzetedet</em></span></li>
+  <li><b>3</b><span><strong>Haladj sorban</strong><em>a következő lépést a válasz után küldd, ugyanoda</em></span></li>
+</ol>
+
+<ul class="flow-cards">
+  {% for w in library.workflows %}
+  <li>
+    <a href="{{ w.url }}">
+      <span class="flow-card-top"><span class="flow-ico">{{ ui.icon(w.icon or 'flow') }}</span><span class="flow-topic">{{ w.topic }}</span><span class="flow-time">{{ w.time }}</span></span>
+      <strong>{{ w.title }}</strong>
+      <span class="flow-sum">{{ w.summary }}</span>
+      <span class="flow-chain" aria-label="Lépések">{% for s in w.steps %}<i>{{ s.phase }}</i>{% endfor %}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+
+<section class="section prose flow-about">
+  <h2>Miben más ez, mint egy sima prompt?</h2>
+  <p>Egy prompt egy kérdésre ad egy választ. A munkafolyamat végigvisz egy egész feladaton: előbb tisztázza a helyzetet, aztán tervez, megírja, a végén pedig ellenőrzi. Mivel minden lépés ugyanabban a beszélgetésben fut, a modell emlékszik arra, amit az elején megbeszéltetek, és nem kell mindent újra elmagyaráznod.</p>
+  <p>Minden lépés után olvasd el a választ, és javítsd ki, ami nem stimmel, mielőtt továbblépsz: a hiba különben végigmegy a többi lépésen is. Az oldalon lépésenként jegyzetelhetsz és kipipálhatod, ami kész; ezt csak a saját böngésződ tárolja. Ha egyetlen lépésre van szükséged, a <a href="/promptok/">promptkönyvtárban</a> megtalálod a részletesebb, kitölthető változatát.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI munkafolyamatok","inLanguage":"hu","url":"{{ site.url }}/munkafolyamatok/","mainEntity":{"@type":"ItemList","itemListElement":[{% for w in library.workflows %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ w.url }}","name":{{ w.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

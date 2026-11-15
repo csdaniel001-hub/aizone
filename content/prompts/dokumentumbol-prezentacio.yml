@@ -1,0 +1,71 @@
+title: Hosszú dokumentumból prezentáció
+summary: "Jelentésből, tanulmányból vagy ajánlatból diasor: a prompt nem bemásolja a szöveget, hanem kiválasztja, mi kell ennek a közönségnek, és diánként megmondja, mit mutass."
+category: prezentaciok
+level: halado
+tools: [copilot, chatgpt, claude, gemini]
+tags: [prezentáció, Copilot, PowerPoint, dokumentum, összefoglalás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts prezentációt a csatolt (vagy alább beillesztett) dokumentumból.
+
+  A dokumentum: [DOKUMENTUM]
+  Kinek szól az előadás, és mennyit tud a témáról: [KÖZÖNSÉG]
+  Mit kell a végén eldönteniük vagy megérteniük: [CÉL]
+  Idő és diaszám: [KERET]
+  Ami a dokumentumból mindenképp kerüljön bele: [KÖTELEZŐ ELEMEK]
+
+  Így dolgozz:
+  1. Előbb írd le öt-hat mondatban, mi a dokumentum fő üzenete ennek a közönségnek. Várd meg, hogy jóváhagyjam vagy kijavítsam.
+  2. Utána add meg a diasort. Minden diánál: cím (egy állítás), legfeljebb három pont, a javasolt vizuális elem, és a dokumentum melyik részéből (oldal vagy fejezet) származik.
+  3. A dokumentum sorrendjét ne kövesd szolgaian: a következtetés kerüljön előre, a módszertan és a részletek a végére vagy függelékbe.
+  4. Írd meg, mit hagytál ki, és hova tennéd (függelék, kiküldött anyag).
+  5. Minden számot szó szerint vegyél át, és jelöld a forráshelyét. Semmit ne tegyél hozzá, ami nincs a dokumentumban.
+
+  Ha a dokumentum ellentmond önmagának, vagy egy fontos szám nem egyértelmű, jelezd, ne döntsd el helyettem.
+example_input:
+  - field: DOKUMENTUM
+    value: "38 oldalas éves vevőelégedettségi jelentés (csatolva)"
+  - field: KÖZÖNSÉG
+    value: "Értékesítési csapat, 12 fő; a módszertan nem érdekli őket"
+  - field: CÉL
+    value: "Értsék meg, miért veszítünk el vevőket az első évben, és mit változtassanak"
+  - field: KERET
+    value: "15 perc, legfeljebb 8 dia"
+  - field: KÖTELEZŐ ELEMEK
+    value: "A lemorzsolódási arány és a három leggyakoribb panasz"
+example_tool: Claude
+example_output: |
+  **A fő üzenet ennek a közönségnek:** a vevők nem a termék miatt mennek el, hanem azért, mert az első három hónapban magukra maradnak. A jelentés szerint az elpártolók többsége a bevezetés időszakára panaszkodott, nem az árra. Az értékesítés ott tud változtatni, hogy mit ígér, és hogyan adja át a vevőt a támogatásnak. Jó ez így?
+
+  *(jóváhagyás után)*
+
+  | # | Cím | Tartalom | Vizuális elem | Forrás |
+  |---|---|---|---|---|
+  | 1 | Az új vevők ötöde egy éven belül elmegy | a lemorzsolódási arány | egy nagy szám | 6. oldal |
+  | 2 | Nem az ár miatt mennek el | a három leggyakoribb panasz | vízszintes oszlopdiagram | 14. oldal |
+  | 3 | A baj az első három hónapban történik | mikor mondanak fel | idővonal | 17. oldal |
+  | 4 | Amit ígérünk, és amit kapnak | két-három tipikus eltérés | kétoszlopos összevetés | 21-23. oldal |
+  | 5 | Akik megkapták a bevezető hívást, maradtak | összehasonlítás | két oszlop | 26. oldal |
+  | 6 | Három dolog, amit holnaptól másképp csinálunk | javaslatok | számozott lista | 31. oldal |
+  | 7 | Mit kérünk tőletek | egy mondat | | |
+
+  **Kimaradt:** módszertan és minta (2-5. oldal), regionális bontás (27-30. oldal). Ezeket függelékbe tenném.
+
+  **Jelzés:** a lemorzsolódási arány a 6. oldalon és a 33. oldali összefoglalóban eltér egymástól. Melyiket használjam?
+why: |
+  A dokumentumból gépiesen készített diasor a tartalomjegyzéket követi, és minden fejezetből lesz egy dia. A prompt ezért előbb az üzenetet kéri, a közönséghez szabva, és csak a jóváhagyásod után építi fel a diákat, a következtetéssel az elején.
+
+  A forráshely megjelölése miatt minden számot vissza tudsz keresni, és észreveszed, ha a modell rosszul olvasott ki valamit.
+pitfalls:
+  - "Hosszú dokumentumnál a modell kihagyhat vagy összekeverhet részeket. A számokat mindig vesd össze az eredetivel."
+  - "Bizalmas dokumentumot csak olyan eszközbe tölts fel, amelyet a céged engedélyez."
+  - "A beépített prezentációkészítők kinézete sablonos lehet; a tartalmat fogadd el, a dizájnt igazítsd a céges sablonhoz."
+tool_tips:
+  - tool: Copilot a PowerPointban
+    tip: "Itt a fájlra hivatkozva kérheted a prezentációt, és a diák el is készülnek. A promptot így is érdemes két lépésben futtatni: előbb az üzenet, utána a diák."
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Töltsd fel a fájlt, és a vázlat után kérd külön a diák szövegét. Kész prezentációfájlt nem mindegyik ad, a vázlatot te viszed át."
+follow_ups:
+  - "Írd meg a diákhoz az előadói jegyzetet, diánként legfeljebb 60 szóban."
+  - "Készíts a kimaradt részekből háromdiás függeléket."

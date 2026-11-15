@@ -1,0 +1,84 @@
+title: "Jelenet erősítése: mutasd, ne mondd"
+summary: "Beilleszted a saját jelenetedet, és szerkesztői visszajelzést kapsz: hol magyaráz a szöveg ahelyett, hogy mutatna, hol lassul, és mi hiányzik belőle. Nem írja át helyetted."
+category: regenyiras
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, jelenet, szerkesztés, visszajelzés, stílus]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Adj szerkesztői visszajelzést az alábbi jelenetemre. Ne írd át; mutasd meg, hol és miért gyenge, hogy én javíthassam.
+
+  A jelenet:
+  """
+  [JELENET]
+  """
+  Hol tart ekkor a történet, és mi a jelenet dolga: [A JELENET CÉLJA]
+  Kinek a nézőpontjából látjuk: [NÉZŐPONT]
+  Amit az olvasónak éreznie kellene a végén: [HATÁS]
+  Amivel magam sem vagyok elégedett: [KÉTELYEIM]
+
+  Kérem:
+  1. Egy mondatban: mi történik a jelenetben, és mi változik a végére. Ha nem változik semmi, mondd meg.
+  2. Jelöld meg szó szerinti idézettel azokat a mondatokat, ahol a szöveg megnevezi az érzést vagy megmagyarázza, amit a cselekvésből is látnánk.
+  3. Mutasd meg, hol lassul: fölösleges felvezetés, ismétlés, olyan leírás, amely nem a nézőpontszereplő figyelmét követi.
+  4. Érzékek és konkrétumok: mi hiányzik (hang, tárgy, mozdulat), és hol általános a megfogalmazás.
+  5. A jelenet eleje és vége: később kezdődhetne-e, korábban érhetne-e véget.
+  6. Három erősséget is nevezz meg idézettel, hogy tudjam, mit ne rontsak el.
+  7. Egyetlen mondaton mutasd meg mintaként, hogyan lehet ugyanazt megmutatni megnevezés helyett. Csak egyen, a többit én írom.
+
+  A hangomat és a stílusomat ne változtasd; ne tedd „szebbé”. Ha egy megoldásom szokatlan, de működik, hagyd békén. A végén tegyél fel három kérdést, amelyek segítenek az átírásban.
+example_input:
+  - field: JELENET
+    value: "Anna nagyon ideges volt, amikor belépett a polgármesteri irodába. Tudta, hogy most el kell mondania az igazat. Gábor az asztalánál ült, és mosolygott, mint mindig. Anna leült, és érezte, hogy remeg a keze. – Találtam valamit a levéltárban – mondta Anna idegesen. Gábor meglepődött, de próbálta leplezni. Anna arra gondolt, hogy gyerekkorukban mindig Gábor volt a bátrabb. Aztán elmondta neki a naplót. Gábor nagyon dühös lett."
+  - field: A JELENET CÉLJA
+    value: "A regény közepe: a főhős először mondja el valakinek a titkot, és rossz embernek"
+  - field: NÉZŐPONT
+    value: "Anna, egyes szám harmadik személy, közeli"
+  - field: HATÁS
+    value: "Szorongás, és az a felismerés, hogy hibát követett el"
+  - field: KÉTELYEIM
+    value: "Túl gyorsan lemegy az egész, pedig ez fontos jelenet"
+example_tool: Claude
+example_output: |
+  **Mi történik?** Anna elmondja a titkot a polgármesternek, aki dühös lesz. A helyzet változik (már ketten tudják), de Anna nem: a felismerés, hogy hibát követett el, nincs a szövegben.
+
+  **Megnevezett érzések**
+  - „Anna nagyon ideges volt”
+  - „mondta Anna idegesen”
+  - „Gábor meglepődött, de próbálta leplezni” (ráadásul ezt Anna nézőpontjából nem tudhatjuk, csak láthatjuk)
+  - „Gábor nagyon dühös lett”
+
+  **Ahol túl gyors, nem ahol lassú.** A jelenet legfontosabb része egyetlen mondat: „Aztán elmondta neki a naplót.” Itt kellene lelassítani: mit mond először, mit hagy ki, hogyan változik Gábor arca mondatról mondatra.
+
+  **Hiányzó konkrétumok:** milyen az iroda (az évfordulós plakát a falon?), mi van Gábor asztalán, mit csinál a kezével, miközben hallgatja. A düh miből látszik: felemeli a hangját, vagy éppen halkabb lesz?
+
+  **Eleje és vége:** kezdődhetne ott, hogy Anna már ül. A vége most a dühnél megszakad; a jelenet dolga szerint Anna felismerésénél kellene véget érnie.
+
+  **Erősségek**
+  - „mosolygott, mint mindig”: három szóban benne van a viszonyuk.
+  - „gyerekkorukban mindig Gábor volt a bátrabb”: jó helyen jön, és megmagyarázza, miért neki mondja el.
+  - „remeg a keze”: ez már mutatás, erre lehet építeni.
+
+  **Egy mondat mintának**
+  *Eredeti:* „Gábor nagyon dühös lett.”
+  *Megmutatva:* „Gábor letette a tollat, pontosan a mappa szélével párhuzamosan, és nem nézett fel.”
+
+  **Kérdések az átíráshoz**
+  1. Mi az a mondat, amelyet Anna kimond, és abban a pillanatban megbán?
+  2. Mit tesz vagy mond Gábor, amiből Anna megérti, hogy rossz embernek szólt?
+  3. Mivel megy ki Anna az irodából: mit visz magával, amit befelé még nem?
+why: |
+  A „mutasd, ne mondd” tanácsot mindenki ismeri, de a saját szövegében senki nem látja, hol sérti meg. A prompt idézettel jelöli meg a pontos mondatokat, ezért azonnal javítható. A példában az is kiderül, hogy a jelenet baja nem a lassúság, hanem hogy a lényege egyetlen mondatba van összenyomva.
+
+  A modell csak egy mintamondatot ad, mert ha az egész jelenetet átírná, az már nem a te szöveged lenne, és a hangod is elveszne.
+pitfalls:
+  - "A szabály nem mindenre érvényes: összefoglalni és megnevezni is szabad, ha a ritmus úgy kívánja. Ne irts ki minden megnevezett érzést."
+  - "A modell ízlése az átlagos, „szép” próza felé húz. Ha a saját, szikárabb vagy furcsább hangodat javítaná ki, ne hagyd."
+  - "Kiadatlan kéziratot csak olyan eszközbe illessz be, amelynek az adatkezelését ismered."
+tool_tips:
+  - tool: Claude, ChatGPT, Gemini
+    tip: "Az átírt változatot ugyanabba a beszélgetésbe illeszd vissza, és kérdezd meg, mi javult és mi romlott az elsőhöz képest."
+follow_ups:
+  - "Átírtam, itt az új változat: [JELENET]. Mi lett jobb, és mi veszett el?"
+  - "Csak a párbeszédet nézd: melyik mondatban mondják ki a szereplők azt, amit inkább elhallgatnának?"

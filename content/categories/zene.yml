@@ -1,0 +1,12 @@
+title: Zene (Suno)
+seo_title: Suno promptok magyarul
+description: "Suno promptok magyarul: stílusleírás, magyar dalszöveg szerkezettel, személyes dal ajándékba, háttérzene videóhoz, reklámdal, és a rossz eredmény javítása."
+teaser: "Suno, dalszöveg, háttérzene"
+icon: music
+image: /assets/topics/zene.png
+order: 0.6
+group: kreativ
+intro: |
+  A Suno két dologból csinál dalt: egy rövid stílusleírásból és egy dalszövegből. Ha a stílus homályos, sablonos zene lesz belőle; ha a szöveg sorai túl hosszúak, az énekes hadarni fog. Az itt található promptokat nem a Sunóba kell beírni, hanem egy csevegőbe (ChatGPT, Claude, Gemini): az megírja neked a stílusleírást és a szöveget, amit aztán bemásolsz a Suno megfelelő mezőjébe.
+
+  A stílusleírás angolul megbízhatóbb, a dalszöveg lehet magyar. Előadók nevét ne használd, a hangzást jellemzőkkel írd le. Mielőtt egy dalt nyilvánosan vagy üzleti célra felhasználsz, nézd meg a Suno felhasználási feltételeit: a jogok az előfizetésedtől függenek.

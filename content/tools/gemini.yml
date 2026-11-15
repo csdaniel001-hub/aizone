@@ -1,0 +1,11 @@
+name: Gemini
+seo_title: Gemini promptok magyarul
+description: "Gemini promptok magyarul, kitölthető mezőkkel. Másold a kész promptot, és használd a Google Geminiben, példakimenettel."
+icon: chat
+order: 3
+site: https://gemini.google.com/app
+open_url: "https://gemini.google.com/app"
+intro: |
+  Az alábbi promptok mind működnek a Google Geminiben. A promptoldalon a **Megnyitás: Gemini** gomb a vágólapra másolja a kitöltött szöveget, és megnyitja a Geminit; ott csak be kell illesztened.
+
+  Ha Google-fiókodban lévő dokumentummal vagy táblázattal dolgozol, hivatkozz rá a beszélgetésben, vagy töltsd fel fájlként, és a prompt megfelelő mezőjébe írd be, hogy a csatolt anyagot használja.

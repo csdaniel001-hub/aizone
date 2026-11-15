@@ -1,0 +1,33 @@
+---
+layout: base.njk
+pageType: category
+pagination:
+  data: library.categories
+  size: 1
+  alias: c
+permalink: "{{ c.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Promptkönyvtár', url: '/promptok/' }, { name: c.title, url: c.url }], site.url) }}
+<header class="topic-head"{% if c.image %} style="--img:url({{ c.image }})"{% endif %}>
+  <div><h1>{{ c.seo_title or (c.title + ' AI promptok') }}</h1><div class="prose">{{ c.introHtml | safe }}</div></div>
+  {% if c.image %}<img src="{{ c.image }}" alt="" width="200" height="200">{% endif %}
+</header>
+
+{{ ui.adslot('list_top', library.ads, site.url, 'category', c.slug) }}
+
+<h2 class="sr-only">{{ c.title }}: promptok</h2>
+<div class="cards">
+{% for p in c.prompts %}{{ ui.card(p) }}{% if loop.index == 6 %}{{ ui.adslot('list_inline', library.ads, site.url, 'category', c.slug) }}{% endif %}{% endfor %}
+</div>
+
+<section class="section">
+  <div class="section-head"><h2>Útmutatók a jobb eredményhez</h2><a href="/utmutatok/">Mind</a></div>
+  <ul class="news-list">{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><strong>{{ g.title }}</strong><span>{{ g.summary | clip(110) }}</span></a></li>{% endfor %}</ul>
+</section>
+<section class="section">
+  <h2>További témák</h2>
+  <ul class="pill-list">{% for o in library.categories %}{% if o.slug != c.slug %}<li><a href="{{ o.url }}">{{ o.title }}</a></li>{% endif %}{% endfor %}</ul>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'category', c.slug) }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ (c.seo_title or c.title) | jsonScript | safe }},"url":"{{ site.url }}{{ c.url }}","inLanguage":"hu","description":{{ c.description | jsonScript | safe }},"mainEntity":{"@type":"ItemList","itemListElement":[{% for p in c.prompts %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

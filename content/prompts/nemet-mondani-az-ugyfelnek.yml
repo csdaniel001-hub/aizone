@@ -1,0 +1,61 @@
+title: Nemet mondani az ügyfélnek
+summary: "Elutasító válasz, amely egyértelmű, megindokolt, kínál valamit helyette, és nem hagy hamis reményt a kérés teljesítésére."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [elutasítás, ügyfélkommunikáció, e-mail]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj elutasító választ egy ügyfél kérésére. A válasz legyen emberi és egyenes: a nem az első két mondatban hangozzon el.
+
+  Az ügyfél kérése: [KÉRÉS]
+  Miért nem tudjuk teljesíteni: [OK]
+  Amit helyette fel tudok ajánlani: [ALTERNATÍVA]
+  Csatorna és hangnem: [CSATORNA]
+
+  A válasz felépítése:
+  1. Köszönet vagy megértés egy mondatban, túlzás nélkül.
+  2. Az elutasítás világosan, feltételes mód nélkül.
+  3. Az ok egy-két mondatban, az ügyfélnek is érthetően, belső zsargon nélkül.
+  4. Az alternatíva, konkrét következő lépéssel.
+  5. Zárás, amely nem kér többször elnézést.
+
+  Legfeljebb 110 szó. Ne írd, hogy „sajnos nem áll módunkban”, „megértését köszönjük” vagy „továbbítjuk az illetékesnek”, ha ez nem igaz. Ne ígérd, hogy a jövőben változhat a döntés, hacsak nem adtam meg. A válasz után egy sorban jelezd, ha az indok az ügyfél szemszögéből gyengének hangzik.
+example_input:
+  - field: KÉRÉS
+    value: "45 napja vásárolt cipőt szeretne visszaküldeni, mert csak most próbálta fel, és szűk."
+  - field: OK
+    value: "A visszaküldési határidő 30 nap, ez a honlapon és a visszaigazoló e-mailben is szerepelt."
+  - field: ALTERNATÍVA
+    value: "Cserélni tudjuk nagyobb méretre, ha a cipő hordatlan, a szállítás díját ő fizeti; vagy 15% kedvezmény a következő vásárlásra."
+  - field: CSATORNA
+    value: "E-mail, tegező, barátságos."
+example_tool: Claude
+example_output: |
+  Szia Dóri!
+
+  Köszönöm, hogy megírtad, és sajnálom, hogy szűk lett a cipő.
+
+  A visszaküldést most már nem tudjuk elfogadni: a vásárlás óta 45 nap telt el, a visszaküldési határidő pedig 30 nap volt. Ez a visszaigazoló e-mailedben is szerepelt.
+
+  Két dolgot viszont tudok ajánlani:
+  - Ha a cipő hordatlan, kicseréljük egy nagyobb méretre. Ilyenkor a visszaküldés postaköltsége téged terhel.
+  - Ha inkább megtartod vagy elajándékozod, adok 15% kedvezményt a következő rendelésedre.
+
+  Írd meg, melyiket választod, és ha a cserét, akkor milyen méretet kérsz, még ma küldöm a teendőket.
+
+  Üdv,
+  Bence
+
+  **Megjegyzés:** az indok szabályszerű, de az ügyfélnek ridegnek hathat, hogy a határidőre hivatkozol. Az enyhíti, hogy rögtön két lehetőséget kap.
+why: |
+  A rossz elutasítás vagy ködösít, vagy rideg. Ez a prompt a nemet előre teszi, mert az ügyfélnek az a legrosszabb, ha a harmadik bekezdésből kell kihámoznia a választ. Az alternatíva mezője miatt a levél nem zsákutca.
+
+  A záró megjegyzés külső szemmel nézi az indoklást: ha a modell szerint gyenge, érdemes még egyszer átgondolnod.
+pitfalls:
+  - "Nézz utána, nem illeti-e meg az ügyfelet jogszabály szerint valami (például hibás terméknél a szavatosság). Ezt a modell nem tudja megbízhatóan megítélni."
+  - "Csak olyan alternatívát írj be, amit tényleg jóváhagytak nálatok. A levélben szereplő ajánlat rád nézve kötelező lehet."
+follow_ups:
+  - "Írd meg magázódva, hivatalosabb hangon."
+  - "Mit válaszoljak, ha azt írja, hogy rossz értékelést fog adni?"

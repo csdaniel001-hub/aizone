@@ -1,0 +1,82 @@
+title: Szerkesztői átnézés megjelenés előtt
+summary: "Szigorú szerkesztőként nézi át a cikkedet: megáll-e a lead, van-e szerkezet, hol hiányzik forrás vagy a másik oldal, és melyik mondat jelenthet jogi kockázatot. Nem írja át, hanem megmutatja."
+category: ujsagiras
+level: profi
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, szerkesztés, átnézés, cikk, minőség]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Nézd át a cikkemet tapasztalt rovatszerkesztőként. Ne írd át helyettem; mutasd meg, mi a gond, és miért.
+
+  A cikk:
+  """
+  [CIKK]
+  """
+  Műfaj és megjelenés helye: [MŰFAJ ÉS LAP]
+  Kiknek szól: [OLVASÓK]
+  Amiben bizonytalan vagyok: [KÉTELYEIM]
+  A lap szabályai, amelyeket tartanom kell: [SZABÁLYOK]
+
+  Menj végig ezeken, és mindegyiknél idézd a konkrét mondatot:
+  1. Lead: kiderül-e az első két mondatból, mi történt, és miért fontos az olvasónak?
+  2. Szerkezet: a legfontosabb elöl van-e; van-e bekezdés, amely rossz helyen áll vagy kihagyható.
+  3. Források: melyik állítás mögött nincs megnevezett forrás; hol van egyetlen forrás ott, ahol kettő kellene.
+  4. Kiegyensúlyozottság: megszólal-e, akit a cikk bírál; hiányzik-e nézőpont.
+  5. Tény és vélemény: hol minősít a szerző a saját hangján.
+  6. Érthetőség: szakszó magyarázat nélkül, túl hosszú mondat, homályos névmás.
+  7. Jogi és etikai kockázat: jó hírnevet sértő állítás bizonyíték nélkül, személyes adat, kiskorú vagy áldozat azonosíthatósága, ártatlanság vélelme. Ezeket csak jelezd, a megítélés a szerkesztőségé és a jogászé.
+  8. Ami hiányzik: milyen kérdés marad az olvasóban a végén.
+
+  A végén: a három legfontosabb javítanivaló sorrendben, és egy mondat arról, mi a cikk erőssége. Ne dicsérj általánosságban. Tényt ne javíts a saját tudásodból; ha valami gyanús, jelöld ellenőrzésre.
+example_input:
+  - field: CIKK
+    value: "Botrányos állapotok uralkodnak a városi uszodában. A Sport utcai létesítményben hetek óta nem működik a zuhanyzók fele, a medence vize zavaros, többen bőrkiütésről számoltak be. Egy édesanya elmondta, hogy a hatéves fia, Kovács Bence az úszásoktatás után kórházba került. Az üzemeltető cég vezetője, aki korábban már egy másik uszodát is csődbe vitt, nem válaszolt. A fenntartás évi 200 millió forintba kerül a városnak."
+  - field: MŰFAJ ÉS LAP
+    value: "Tényfeltáró hír, helyi hírportál"
+  - field: OLVASÓK
+    value: "A város lakói, szülők"
+  - field: KÉTELYEIM
+    value: "Nem túl erős-e a cím és az eleje"
+  - field: SZABÁLYOK
+    value: "Kiskorút nem nevezünk meg; bírált felet megkeresünk, és megírjuk, mikor"
+example_tool: Claude
+example_output: |
+  **1. Lead.** „Botrányos állapotok uralkodnak” minősítés, nem tény. A lead akkor áll meg, ha a konkrétummal kezd: hetek óta nem működik a zuhanyzók fele.
+
+  **3. Források**
+  - „többen bőrkiütésről számoltak be”: kik, hányan, kinek? Megnevezett vagy legalább körülírt forrás kell.
+  - „a medence vize zavaros”: saját megfigyelés, fotó, vagy mások állítása? Van-e vízminőségi mérés?
+  - „évi 200 millió forintba kerül”: forrás nincs megjelölve.
+
+  **4. Kiegyensúlyozottság.** „nem válaszolt”: a lap szabálya szerint meg kell írni, mikor és hogyan kerested. A népegészségügyi hatóság megszólaltatása hiányzik.
+
+  **5. Tény és vélemény.** „Botrányos”, „csődbe vitt”: a szerző saját hangján minősít.
+
+  **7. Jogi és etikai kockázat (jelzés, nem ítélet)**
+  - **Kiskorú megnevezése:** „a hatéves fia, Kovács Bence”. A lap szabálya tiltja; egészségügyi adat is kapcsolódik hozzá.
+  - **„aki korábban már egy másik uszodát is csődbe vitt”:** jó hírnevet érintő állítás, bizonyíték és forrás nélkül. Dokumentum kell hozzá, és pontos megfogalmazás (például cégbírósági adat alapján).
+  - **Ok-okozat:** a kórházba kerülés és az uszoda közti összefüggést a szöveg sugallja, de nem bizonyítja.
+
+  **8. Ami hiányzik:** mióta tart, tud-e róla az önkormányzat, mit lép, biztonságos-e most bemenni.
+
+  **A három legfontosabb**
+  1. A gyerek neve kerüljön ki, az eset körülírva maradhat a szülő hozzájárulásával.
+  2. A cégvezetőre vonatkozó állítás csak dokumentummal maradhat.
+  3. Hatósági megszólaló és vízminőségi adat.
+
+  **Erősség:** konkrét, ellenőrizhető panaszokból indul (zuhanyzók, víz), ezekre lehet építeni.
+why: |
+  A saját szövegében az ember azt látja, amit írni akart. A prompt egy rovatszerkesztő ellenőrzőlistáját futtatja végig, és minden észrevételhez a konkrét mondatot kéri, így nem általános tanácsot kapsz, hanem javítanivalót.
+
+  A jogi és etikai pont csak jelez. Ennek oka, hogy a modell nem jogász, de a kockázatos mondatok típusait jól felismeri: megnevezett kiskorú, bizonyítatlan vád, sugallt összefüggés.
+pitfalls:
+  - "A jogi kockázat megítélése a szerkesztőség és a jogász dolga. A modell jelzése kiindulópont, nem felmentés."
+  - "Meg nem jelent, kényes anyagot csak a szerkesztőség által engedélyezett eszközbe illessz be; személyes adatokat előtte takarj ki."
+  - "A modell stílusjavaslatai a lap hangjától eltérhetnek; a végső szó a szerkesztőé."
+tool_tips:
+  - tool: Claude, ChatGPT, Gemini
+    tip: "Ha a lapnak van etikai kódexe vagy stíluskönyve, illeszd be a szabályok mezőbe; az átnézés ahhoz igazodik."
+follow_ups:
+  - "Írj megkereső levelet az üzemeltetőnek a konkrét állításokkal és válaszadási határidővel."
+  - "Javasolj új leadet a konkrét tényekre építve, minősítés nélkül."

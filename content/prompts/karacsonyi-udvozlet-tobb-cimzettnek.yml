@@ -1,0 +1,79 @@
+title: Karácsonyi üdvözlet több címzettnek, személyre szabva
+seo_title: Karácsonyi üdvözlet szövegek személyre szabva
+summary: 'Egyetlen alapüzenetből külön változatot ír a nagymamának, a kollégának és a régi barátnak: mindegyikben van egy mondat, amely csak neki szól. Nem lesz belőle körlevél.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- üdvözlet
+- képeslap
+- üzenet
+- jókívánság
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:02"
+updated: '2026-11-15'
+prompt: |
+  Írj karácsonyi üdvözleteket több embernek úgy, hogy egyik se hangozzék körlevélnek.
+
+  Ki küldi (én vagy a család): [FELADÓ]
+  A címzettek, és mindegyikről egy-két mondat (kapcsolat, mi történt vele idén, közös emlék):
+  """
+  [CÍMZETTEK]
+  """
+  Hol küldöm (képeslap, üzenet, e-mail): [CSATORNA]
+  Hangnem: [HANGNEM]
+  Amit kerüljek (vallásos utalás, humor, bizonyos téma): [KERÜLENDŐ]
+
+  Minden címzettnek:
+  - egy üdvözlet a csatornához illő hosszban (képeslapra legfeljebb 40 szó, üzenetben 25, e-mailben 70);
+  - legyen benne egy mondat, amely csak rá igaz, abból, amit megadtam;
+  - a megszólítás és a tegezés vagy magázás igazodjon a kapcsolathoz;
+  - az újévi jókívánság is férjen bele, ha a hossz engedi.
+
+  Kerüld a sablonokat: „meghitt, békés ünnepeket”, „szeretetben gazdag” csak akkor szerepeljen, ha kérem. Olyat ne írj a címzettről, amit nem adtam meg. A végén adj egy rövid, általános változatot is azoknak, akik kimaradtak a listáról.
+example_input:
+- field: FELADÓ
+  value: Én, a családom nevében is
+- field: CÍMZETTEK
+  value: 'Nagymama: idén volt 85 éves, együtt sütöttünk zserbót ősszel
+
+    Gábor, volt kollégám: tavasszal váltott munkahelyet, rég nem beszéltünk
+
+    Kati néni, a szomszéd: nyáron locsolta a virágainkat, amíg nyaraltunk'
+- field: CSATORNA
+  value: Képeslap a nagymamának és a szomszédnak, üzenet Gábornak
+- field: HANGNEM
+  value: Meleg, egyszerű, nem ünnepélyeskedő
+- field: KERÜLENDŐ
+  value: Semmi különös
+example_tool: Claude
+example_output: |
+  **Nagymama (képeslap)**
+  Drága Mama!
+  Az őszi zserbó óta tudom, hogy a tiédet senki nem tudja utánozni, pedig próbáltam. Boldog karácsonyt kívánunk mindannyian, és azt, hogy jövőre megint együtt álljunk a tepsi mellett. Sok puszi!
+
+  **Kati néni (képeslap)**
+  Kedves Kati néni!
+  A muskátlik azóta is hálásak a nyári locsolásért, és mi is. Boldog karácsonyt és jó egészséget kívánunk az új évre az egész család nevében!
+
+  **Gábor (üzenet)**
+  Szia Gábor! Rég beszéltünk, pedig kíváncsi vagyok, hogy vált be az új hely. Boldog karácsonyt, és januárban igyunk meg egy kávét!
+
+  **Általános változat**
+  Boldog karácsonyt és nyugodt, jó évet kívánunk! Örülünk, hogy idén is találkoztunk.
+why: |
+  Az üdvözletet az teszi személyessé, ha van benne egy mondat, amely csak a címzettre igaz. A prompt ezt kéri ki minden névhez, a többi mondat lehet egyszerű.
+
+  A sablonfordulatok tiltása azért kell, mert a modell magától az ünnepi közhelyekhez nyúl, és a szöveg ettől lesz körlevélszagú.
+pitfalls:
+- A személyes mondatot te adod. Ha csak nevet írsz, a modell általánosságot ír, vagy kitalál valamit.
+- 'Olvasd el küldés előtt: a túl bizalmas vagy a túl hivatalos megszólítás könnyen félrecsúszik.'
+- Ha valakinek nehéz éve volt (gyász, betegség), azt írd meg a modellnek, mert a vidám hang ilyenkor bántó lehet.
+follow_ups:
+- Írd át Gábor üzenetét kicsit hosszabbra, e-mailnek.
+- Adj a nagymamának szóló szövegből egy rímes, négysoros változatot is.

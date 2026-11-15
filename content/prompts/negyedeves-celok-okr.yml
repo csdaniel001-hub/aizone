@@ -1,0 +1,58 @@
+title: Negyedéves célok (OKR) megfogalmazása
+summary: "Homályos szándékból mérhető negyedéves célok: egy lelkesítő célkitűzés, három számszerű kulcseredmény, és a tipikus hibák kiszűrése."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [okr, célkitűzés, tervezés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts negyedéves OKR-t (célkitűzést és kulcseredményeket) írni. Tapasztalt OKR-coachként adj visszajelzést is, ne csak megfogalmazást.
+
+  A csapat és amiért felel: [CSAPAT]
+  Amit ebben a negyedévben el szeretnénk érni, a saját szavaimmal: [SZÁNDÉK]
+  A mostani számok, amiket ismerünk: [KIINDULÓ ADATOK]
+  Amire nincs ráhatásunk vagy erőforrásunk: [KORLÁTOK]
+
+  Add meg:
+  1. Egy célkitűzést: egy mondat, minőségi, irányt ad, szám nélkül.
+  2. Három kulcseredményt: mindegyik mérhető, kiinduló és célértékkel, és eredményt mér, nem elvégzett feladatot.
+  3. Mindegyik kulcseredményhez: hogyan és milyen gyakran mérjük, és mi lehet a nem kívánt mellékhatása, ha csak erre a számra hajtunk.
+  4. Két-három kezdeményezést (feladatot), amely a kulcseredményeket szolgálja, a kulcseredményektől külön listában.
+  5. Kritikát a saját javaslatodról: melyik kulcseredmény túl könnyű, túl merész vagy rosszul mérhető.
+
+  Ha a kiinduló adatok hiányoznak egy méréshez, ne találj ki számot: jelöld, hogy az első két hét feladata a kiinduló érték megmérése.
+example_input:
+  - field: CSAPAT
+    value: "Ötfős ügyfélszolgálat egy webshopnál."
+  - field: SZÁNDÉK
+    value: "Gyorsabbak szeretnénk lenni, és kevesebb legyen a felesleges megkeresés."
+  - field: KIINDULÓ ADATOK
+    value: "Átlagos első válaszidő e-mailben 9 óra; havi 2 400 megkeresés, ennek kb. 30%-a „hol a csomagom” kérdés. Elégedettséget nem mérünk."
+  - field: KORLÁTOK
+    value: "Új embert nem vehetünk fel; a futárcég rendszerén nem tudunk változtatni."
+example_tool: Claude
+example_output: |
+  **Célkitűzés:** A vevőink gyorsan választ kapnak, és a legtöbb kérdésükre maguk is megtalálják a választ.
+
+  **Kulcseredmények**
+  1. Az átlagos első válaszidő e-mailben 9 óráról 4 órára csökken.
+     Mérés: hetente, a levelezőrendszer riportjából. Mellékhatás: gyors, de semmitmondó első válaszok; ezért figyeljük az újranyitott ügyek arányát is.
+  2. A „hol a csomagom” megkeresések aránya 30%-ról 15%-ra csökken.
+     Mérés: havonta, címkézés alapján. Mellékhatás: a vevő nem talál elérhetőséget, és elégedetlen lesz.
+  3. A lezárt ügyek utáni elégedettség eléri a 4,3-at az 5-ből.
+     Kiinduló érték nincs: az első két hét feladata a mérés bevezetése, a célértéket utána véglegesítsétek.
+
+  **Kezdeményezések:** automatikus csomagkövető e-mail; válaszsablonok a tíz leggyakoribb kérdésre. [...]
+
+  **Kritika:** a 4 órás válaszidő új ember nélkül merész; a 2. kulcseredmény nélkül valószínűleg nem tartható.
+why: |
+  Az OKR leggyakoribb hibája, hogy a kulcseredmények valójában feladatok („bevezetjük a chatbotot”). A prompt ezt kétszer is kivédi: eredményt kér mérőszámmal, a feladatokat pedig külön listába teszi.
+
+  A mellékhatások és az önkritika a coach szerepéből következnek: egy szám hajszolása mindig torzít valamit, és jobb ezt előre látni.
+pitfalls:
+  - "A modell nem ismeri a csapatod valós terhelését. A célértékeket a csapattal együtt véglegesítsd, ne a javaslatot hirdesd ki."
+  - "Ha nincs kiinduló adat, ne fogadd el a kitalált számot. Előbb mérj."
+follow_ups:
+  - "Írj egy rövid üzenetet a csapatnak, amely elmagyarázza, miért ezek a célok."
+  - "Készíts heti ellenőrző sablont: kulcseredmény, aktuális érték, bizalmi szint, akadály."

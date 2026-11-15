@@ -1,0 +1,67 @@
+title: Stílusleírás a Sunóhoz
+summary: "A fejedben lévő hangzásból pontos, angol stílusleírás lesz: műfaj, tempó, hangszerek, énekhang és hangulat, előadók neve nélkül. Három változatban, hogy legyen miből választani."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [Suno, zene, stílus, AI zene, zenegenerálás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj stílusleírást a Suno zenegenerálóhoz (a Style mezőbe). Magyarul írom le, mit szeretnék; a stílusleírást angolul add meg, mert úgy megbízhatóbb.
+
+  Milyen dalt szeretnék, a saját szavaimmal: [ELKÉPZELÉS]
+  Mire lesz (ajándék, videó alá, saját szórakozás, közösségi poszt): [FELHASZNÁLÁS]
+  Hangulat és tempó: [HANGULAT]
+  Énekhang (női, férfi, kórus, nincs ének) és a dalszöveg nyelve: [ÉNEK]
+  Amit biztosan nem szeretnék hallani: [KERÜLENDŐ]
+
+  Kérem:
+  1. Három stílusleírást, egyenként legfeljebb 200 karakterben, vesszővel elválasztott kifejezésekkel, ebben a sorrendben: műfaj és alműfaj, hangulat, tempó (lassú, közepes, gyors vagy BPM), fő hangszerek, az énekhang jellege, a hangzás (például meleg, analóg, élő felvétel hatású).
+  2. A három változat térjen el egymástól érezhetően: egy biztonságos, egy merészebb, egy meglepő.
+  3. Mindegyik alá magyarul egy mondat: milyen dalra számíthatok tőle.
+  4. Külön sorban, mit írjak a kizárások mezőbe, ha van ilyen (amit nem szeretnék).
+  5. Egy tanácsot: ha az első eredmény nem jó, melyik kifejezésen változtassak először.
+
+  Előadó, zenekar vagy dal nevét ne írd bele; a hangzást jellemzőkkel írd le. A túl sok, egymásnak ellentmondó jelzőt kerüld.
+example_input:
+  - field: ELKÉPZELÉS
+    value: "Nyári, autózós dal, amit lehúzott ablakkal hallgat az ember, kicsit retró"
+  - field: FELHASZNÁLÁS
+    value: "Egy nyaralós videó alá"
+  - field: HANGULAT
+    value: "Vidám, laza, közepesen gyors"
+  - field: ÉNEK
+    value: "Női ének, magyar szöveg"
+  - field: KERÜLENDŐ
+    value: "Ne legyen elektronikus táncdal és torzított gitár"
+example_tool: Claude
+example_output: |
+  **1. Biztonságos**
+  `sunny indie pop, feel-good, mid-tempo 110 BPM, bright clean electric guitar, handclaps, warm bass, airy female vocals, catchy chorus, summer road trip vibe`
+  Könnyed, gitáros nyári popdal, könnyen megjegyezhető refrénnel.
+
+  **2. Merészebb**
+  `80s inspired synth-pop, nostalgic and breezy, 115 BPM, shimmering analog synths, gated drums, funky bass line, soft female vocals, warm tape sound`
+  Retró szintis hangzás, mintha egy régi kazettáról szólna.
+
+  **3. Meglepő**
+  `bossa nova pop fusion, laid-back and playful, 100 BPM, nylon guitar, light percussion, upright bass, smooth female vocals, hint of brass, beach cafe mood`
+  Latinos, lazább változat, kevésbé „rádiós”, de a tengerparti képekhez jól illik.
+
+  **Kizárások:** `EDM, heavy distortion, aggressive drums`
+
+  **Ha nem jó az eredmény:** előbb a tempót és a műfajt igazítsd, ezek hatnak a legerősebben. A hangszerek finomhangolása csak utána jön. Egyszerre egy dolgot változtass, különben nem tudod, mi segített.
+why: |
+  A Suno a stílusleírásból dönti el, milyen dal készül, és a rövid, konkrét kifejezések többet érnek, mint egy mondatnyi mese. A prompt kötött sorrendet kér (műfaj, hangulat, tempó, hangszerek, ének, hangzás), mert így semmi nem marad ki, és nem ütköznek a jelzők.
+
+  A három eltérő változat azért hasznos, mert a zenegenerálás részben szerencse: több irányból hamarabb megtalálod, ami tetszik.
+pitfalls:
+  - "Előadók és zenekarok nevét a Suno jellemzően nem fogadja el, és jogilag sem szerencsés. A hangzást jellemzőkkel írd le."
+  - "A kész dal felhasználási joga (például videó alá, pénzkereső csatornán) a Suno-előfizetésedtől függ. Közzététel előtt nézd meg a feltételeket."
+  - "A karakterkorlátok és a mezők neve verziónként változik; ha a leírás nem fér be, rövidítsd a végéről."
+tool_tips:
+  - tool: Suno
+    tip: "Válts egyéni (Custom) módra: a stílusleírás a Style mezőbe, a dalszöveg a Lyrics mezőbe kerül. Egy kérésre két változat készül, hallgasd meg mindkettőt."
+follow_ups:
+  - "A második változat tetszett, de túl gyors. Írd át lassabbra és melegebb hangzásúra."
+  - "Írj hozzá magyar dalszöveget szerkezeti címkékkel."

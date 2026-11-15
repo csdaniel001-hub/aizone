@@ -1,0 +1,124 @@
+title: Ételfotó étlapra és közösségi médiára
+summary: "Étvágygerjesztő ételkép: fogás, nézőszög, felület, kellékek és fény külön megadva, hogy a tál legyen a főszereplő, ne a díszlet."
+category: kepgeneralas
+ratio: "4:5"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [ételfotó, étterem, közösségi média]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Szerkesztőségi minőségű ételfotó, valósághű, étlapra szánt stílusban.
+
+  A FOGÁS: [FOGÁS]
+  Tálalás (edény, köret, feltét): [TÁLALÁS]
+
+  NÉZŐSZÖG: [NÉZŐSZÖG]
+  FELÜLET ÉS HÁTTÉR: [FELÜLET]
+  KELLÉKEK (legfeljebb három, mind az ételhez illik): [KELLÉKEK]
+
+  FÉNY: [FÉNY]; lágy árnyékok, a forró ételnél finoman látszó gőz.
+  SZÍNVILÁG: [SZÍNVILÁG]
+
+  FÓKUSZ: az étel legétvágygerjesztőbb része éles, a háttér és a kellékek enyhén életlenek. Az étel a kép nagyjából felét tölti ki, a tányér széle nincs levágva.
+  ÁLLAG: friss, szaftos, természetes; ne legyen műanyag hatású, túl fényes vagy tökéletesen szimmetrikus.
+
+  NE LEGYEN A KÉPEN: kéz, ember, felirat, logó, étlapszöveg, oda nem illő alapanyag.
+prompt_en: |
+  Editorial-quality food photograph, realistic, in a restaurant menu style.
+
+  THE DISH: [FOGÁS]
+  Plating (dish, side, garnish): [TÁLALÁS]
+
+  ANGLE: [NÉZŐSZÖG]
+  SURFACE AND BACKGROUND: [FELÜLET]
+  PROPS (three at most, all related to the dish): [KELLÉKEK]
+
+  LIGHTING: [FÉNY]; soft shadows, gentle visible steam for hot dishes.
+  COLOR PALETTE: [SZÍNVILÁG]
+
+  FOCUS: the most appetizing part of the dish is sharp, background and props slightly out of focus. The dish fills about half of the frame, the rim of the plate is not cropped.
+  TEXTURE: fresh, juicy, natural; not plastic-looking, not overly glossy, not perfectly symmetrical.
+
+  DO NOT INCLUDE: hands, people, text, logos, menu lettering, unrelated ingredients.
+fields_en:
+  - field: "FOGÁS"
+    label: "Dish"
+    value: "Hungarian goulash soup"
+  - field: "TÁLALÁS"
+    label: "Plating"
+    value: "in a deep ceramic bowl, with fresh bread on the side"
+  - field: "NÉZŐSZÖG"
+    label: "Angle"
+    value: "45 degrees, as seen when sitting at the table"
+  - field: "FELÜLET"
+    label: "Surface"
+    value: "dark rustic wooden table, linen napkin"
+  - field: "KELLÉKEK"
+    label: "Props"
+    value: "a spoon, a small bowl of hot paprika, a few parsley leaves"
+  - field: "FÉNY"
+    label: "Lighting"
+    value: "soft window light from the left"
+  - field: "SZÍNVILÁG"
+    label: "Color palette"
+    value: "deep reds and warm browns against a dark background"
+example_input:
+  - field: FOGÁS
+    value: "gulyásleves"
+  - field: TÁLALÁS
+    value: "mély kerámiatálban, mellette friss kenyér"
+  - field: NÉZŐSZÖG
+    value: "45 fokos, ahogy az asztalnál ülve látod"
+  - field: FELÜLET
+    value: "sötét, rusztikus faasztal, vászonszalvéta"
+  - field: KELLÉKEK
+    value: "kanál, kis tálka csípős paprika, néhány petrezselyemlevél"
+  - field: FÉNY
+    value: "balról érkező lágy ablakfény"
+  - field: SZÍNVILÁG
+    value: "mély vörösek és meleg barnák sötét háttér előtt"
+why: |
+  Az ételfotó három dolgon múlik: a nézőszögön, a fény irányán és azon, hogy mennyi kellék van a képen. A leves és a tál 45 fokból vagy felülről mutat jól, a hamburger és a torta szemből; ezért a nézőszög külön mező. Az oldalfény adja az étel állagát, a szemből jövő vaku lapossá teszi.
+
+  A kellékek számának korlátozása és az „ne legyen tökéletesen szimmetrikus” kérés miatt a kép nem lesz steril vagy mesterkélt.
+pitfalls:
+  - "Étlapon és hirdetésben a valódi ételedet kell mutatnod. A generált kép hangulatképnek, tervnek vagy fotózási referenciának jó, a tényleges fogás képeként megtévesztő."
+  - "A modell szívesen tesz a képre oda nem illő zöldséget vagy fűszert. Ha ilyet látsz, nevezd meg a tiltólistán."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; a Képbeállításokban válassz 4:5-öt Instagram-poszthoz vagy 9:16-ot történethez. A végére írt --style raw természetesebb, kevésbé „reklámos” ételt ad."
+  - tool: ChatGPT és Gemini
+    tip: "Feltöltheted a saját ételfotódat, és kérheted: „az étel maradjon ugyanez, csak a hátteret és a fényt javítsd”."
+follow_ups:
+  - "Ugyanez felülnézetből, több szabad hellyel a kép tetején a felirat számára."
+  - "Készíts hozzá illő második képet: ugyanaz az asztal és fény, de egy desszerttel."
+images:
+  - src: /assets/samples/etelfoto-etlapra.webp
+    thumb: /assets/samples/etelfoto-etlapra-s.webp
+    alt: "Gőzölgő gulyásleves kerámiatálban, mellette szeletelt kenyér és kanál sötét faasztalon"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 853
+  - src: /assets/samples/etelfoto-etlapra-v1.webp
+    thumb: /assets/samples/etelfoto-etlapra-v1-s.webp
+    alt: "Ételfotó: frissen sült tejfölös-sajtos lángos rusztikus fa vágódeszkán, mellette üvegtálkában fokhagymás olaj ecsettel, sötét palaszürke háttér"
+    tool: Gemini
+    note: "más kitöltéssel készült: lángos tejföllel és sajttal"
+    width: 1280
+    height: 1589
+  - src: /assets/samples/etelfoto-etlapra-v2.webp
+    thumb: /assets/samples/etelfoto-etlapra-v2-s.webp
+    alt: "Ételfotó: három prézlis túrógombóc fehér tányéron tejföllel és porcukorral, világos márványfelületen, mellette egy kis villa"
+    tool: Gemini
+    note: "más kitöltéssel készült: túrógombóc"
+    width: 1280
+    height: 1589
+  - src: /assets/samples/etelfoto-etlapra-v3.webp
+    thumb: /assets/samples/etelfoto-etlapra-v3-s.webp
+    alt: "Ételfotó: paprikás csirke nokedlivel mély kerámiatálban, tejföllel és petrezselyemmel, sötét faasztalon, a háttérben kenyér"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: paprikás csirke nokedlivel"
+    width: 1122
+    height: 1402

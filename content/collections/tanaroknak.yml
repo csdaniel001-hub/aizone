@@ -1,0 +1,23 @@
+title: "AI promptok tanároknak"
+short: "Tanároknak"
+seo_title: "AI promptok tanároknak: óravázlat, feladatok"
+description: "Válogatott AI promptok pedagógusoknak: gyakorlófeladatok, magyarázatok több szinten, visszajelzés dolgozatra, szülői levelek és szemléltető képek."
+order: 1
+updated: "2026-11-15"
+prompts: [gyakorlokerdesek-sajat-jegyzetbol, fogalom-magyarazat-harom-szinten, visszajelzes-sajat-esszere, erettsegi-tetel-vazlat, tanulasi-terv-vizsgaig, hazi-feladat-megertese, prezentacio-vazlata, kenyes-email-megirasa, sajat-szoveg-javitasa, szinezo-gyerekeknek, karakter-illusztracio, izometrikus-illusztracio]
+intro: |
+  A tanári munka nagy része nem az órán történik: feladatlapot kell összeállítani, differenciálni, dolgozatot javítani, a szülőknek írni. Ezek éppen azok a feladatok, amelyekben egy AI-csevegő sok időt megspórol, ha jól kérsz tőle.
+
+  ## Mire jó a tanári munkában?
+
+  - **Gyakorlófeladatok a saját anyagodból.** Beilleszted a tananyagot, és kérdéssort kapsz belőle megoldókulccsal, több nehézségi szinten.
+  - **Differenciálás.** Ugyanaz a fogalom elmagyarázva egy lemaradó és egy tehetséges diáknak is.
+  - **Visszajelzés.** Szempontok szerinti értékelés egy fogalmazásra, amelyet te véglegesítesz.
+  - **Kommunikáció.** Kényes szülői levél két hangnemben.
+  - **Szemléltetés.** Színező, kabalafigura vagy folyamatábra az órához.
+
+  A modell a tantervet és az osztályodat nem ismeri, ezért mindig add meg az évfolyamot, a tantárgyat és azt, mit tanultak eddig a gyerekek.
+outro: |
+  ## Amire tanárként figyelj
+
+  A generált feladatokat és megoldókulcsokat használat előtt oldd meg te is: a modell tévedhet, különösen számolásnál és évszámoknál. Diákok nevét, jegyeit és személyes adatait ne írd be; a helyzet leírásához elég annyi, hogy „egy hetedikes tanuló”. Arról, hogyan beszélj a diákokkal az AI használatáról, az [AI a tanulásban](/utmutatok/ai-a-tanulasban/) útmutató ad kapaszkodót.

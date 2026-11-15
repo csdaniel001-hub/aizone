@@ -1,0 +1,58 @@
+title: Melyik diagramot válasszam?
+summary: "Megadod az adatot és az üzenetet, amit át akarsz adni, és megtudod, melyik diagramtípus illik hozzá, hogyan építsd fel, és mit hagyj le róla, hogy ne vezessen félre."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [diagram, adatvizualizáció, riport, excel]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kiválasztani és megtervezni egy diagramot.
+
+  Az adat (oszlopok, hány sor, milyen időszak vagy kategóriák): [ADAT]
+  Az egyetlen üzenet, amit a diagramnak át kell adnia: [ÜZENET]
+  Ki nézi, és hol (prezentáció, riport, e-mail): [KÖZÖNSÉG ÉS HELY]
+  Miben készítem: [ESZKÖZ]
+
+  1. Javasolj egy diagramtípust, és indokold egy mondatban, miért az mutatja meg legjobban az üzenetet. Nevezz meg egy alternatívát, és írd meg, mikor lenne jobb.
+  2. Írd le pontosan a felépítést: mi kerül a tengelyekre, milyen sorrendben álljanak a kategóriák, mit emeljek ki színnel, mi legyen a cím (állító mondat), és melyik értékeket feliratozzam.
+  3. Mit hagyjak le: rácsvonalak, jelmagyarázat, felesleges adatsorok, 3D.
+  4. Hol vezethet félre a diagram: csonkolt tengely, eltérő skálák, kevés adatból levont trend.
+  5. Lépések az adott eszközben, röviden.
+
+  Ha az üzenet a megadott adatból nem támasztható alá, mondd meg, és javasolj olyat, ami igen.
+example_input:
+  - field: ADAT
+    value: "6 termékkategória 2025-ös és 2026-os éves árbevétele, két oszlopban"
+  - field: ÜZENET
+    value: "A növekedés szinte teljes egészében két kategóriából jött"
+  - field: KÖZÖNSÉG ÉS HELY
+    value: "Vezetői prezentáció, kivetítve, kb. 20 másodpercig nézik"
+  - field: ESZKÖZ
+    value: "Excel"
+example_tool: Claude
+example_output: |
+  **1. Javaslat:** vízszintes sávdiagram a kategóriánkénti *változásról* (2026 mínusz 2025), csökkenő sorrendben. Az üzeneted a különbségről szól, ezért azt érdemes ábrázolni, nem a két évet egymás mellett. *Alternatíva:* csoportosított oszlopdiagram a két évvel, ha a közönségnek az abszolút nagyságrend is fontos.
+
+  **2. Felépítés**
+  - Függőleges tengely: a hat kategória, a legnagyobb növekedés felül.
+  - Vízszintes tengely: változás millió forintban, nullától.
+  - Szín: a két húzó kategória erős színnel, a többi szürke.
+  - Cím: „A 2026-os növekedés két kategóriából jött”, benne a tényleges aránnyal.
+  - Felirat: az értékek a sávok végén.
+
+  **3. Lehagyandó:** jelmagyarázat (egy adatsor van), rácsvonalak, a tengely számai, ha a sávok feliratozva vannak.
+
+  **4. Félrevezethet:** ha egy kategória csökkent, a negatív sáv is látsszon; ne vágd le a tengelyt nullánál.
+
+  **5. Excelben:** új oszlop a különbséggel, rendezés csökkenő sorrendbe, Beszúrás, Sávdiagram, majd a két sáv kitöltését egyenként állítsd át.
+why: |
+  A diagramválasztás az üzenettől függ, nem az adattól. Ugyanabból a táblából öt különböző diagram készíthető, és mindegyik mást mond. A prompt ezért egyetlen üzenetet kér tőled, és ahhoz keres formát.
+
+  A „mit hagyjak le” pont a legtöbbet javít: a kivetített diagramot néhány másodpercig nézik, és minden felesleges elem az üzenet elől veszi el a figyelmet.
+pitfalls:
+  - "Az Excel menüpontjai verziónként és nyelvenként eltérnek; a lépéseket iránymutatásnak vedd."
+  - "A kiemelés ne torzítson: a tengely nullától induljon, és a kedvezőtlen adat is maradjon látható."
+follow_ups:
+  - "Írd meg a diagram alá kerülő egymondatos magyarázatot."
+  - "Ugyanezt az adatot hogyan mutatnád meg egy e-mailben, diagram nélkül, három sorban?"

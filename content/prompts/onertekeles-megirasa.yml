@@ -1,0 +1,64 @@
+title: Éves önértékelés megírása
+summary: "Teljesítményértékelés előtt: a szétszórt emlékeidből eredményekre épülő önértékelés, dicsekvés nélkül, a fejlesztendő területekkel együtt."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [önértékelés, teljesítményértékelés, karrier]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megírni az éves önértékelésemet. Tárgyszerű hangon írj: sem dicsekvés, sem mentegetőzés.
+
+  A munkaköröm és a fő feladataim: [MUNKAKÖR]
+  Amit idén elértem, amennyire emlékszem: [EREDMÉNYEK]
+  Ami nem sikerült, vagy nehezen ment: [NEHÉZSÉGEK]
+  A cég szempontjai vagy az űrlap kérdései: [SZEMPONTOK]
+  Amit jövőre szeretnék (képzés, új feladat, előrelépés): [CÉLJAIM]
+
+  Előbb tegyél fel legfeljebb négy kérdést, amelyek segítenek számot vagy konkrét példát találni az eredményeimhez. Várd meg a válaszaimat.
+
+  Utána írd meg az önértékelést a megadott szempontok szerint:
+  - minden eredménynél: mi volt a helyzet, mit tettem én, mi lett a hatása;
+  - a nehézségeknél: mi történt, mit tanultam belőle, mit csinálok másképp;
+  - a végén két-három konkrét cél jövőre, és az, amihez segítséget kérek.
+
+  Első személyben, rövid bekezdésekben írj. Kerüld a „mindig”, „maximálisan”, „proaktívan” típusú üres szavakat. Csak azt írd le, amit megadtam.
+example_input:
+  - field: MUNKAKÖR
+    value: "Pénzügyi asszisztens: szállítói számlák, utalások előkészítése, havi zárás támogatása."
+  - field: EREDMÉNYEK
+    value: "Rendbe tettem a szállítói törzsadatokat; betanítottam az új kollégát; a havi zárás gyorsabb lett."
+  - field: NEHÉZSÉGEK
+    value: "Tavasszal két utalás rossz számlaszámra ment, mert nem ellenőriztem az új adatokat."
+  - field: SZEMPONTOK
+    value: "Eredmények, együttműködés, fejlesztendő területek, célok."
+  - field: CÉLJAIM
+    value: "Szeretnék részt venni a könyvelőprogram bevezetésében, és mérlegképes képzést kezdeni."
+example_tool: Claude
+example_output: |
+  Négy kérdés, mielőtt megírom:
+  1. Hány szállítói rekordot érintett a törzsadatok rendbetétele, és mennyi hibás adat volt benne?
+  2. Hány nappal lett rövidebb a havi zárás?
+  3. Mennyi idő alatt lett önálló az új kolléga?
+  4. A téves utalások után milyen ellenőrzést vezettél be?
+
+  (A válaszaid után:)
+
+  **Eredmények**
+  Év elején a szállítói törzsadatokban sok volt a duplikált és elavult rekord, ami lassította a számlák rögzítését. Átnéztem és kitisztítottam a teljes állományt, azóta a rögzítésnél ritkán kell visszakérdezni. Ez is hozzájárult ahhoz, hogy a havi zárás (ide a napok száma) nappal rövidebb lett.
+
+  **Együttműködés**
+  Én tanítottam be az új kollégát, aki (ide az időtartam) után önállóan vitte a szállítói számlákat.
+
+  **Fejlesztendő terület**
+  Tavasszal két utalás téves számlaszámra ment, mert a megváltozott adatokat nem ellenőriztem vissza. Mindkettőt sikerült visszahívni. Azóta minden számlaszám-változást telefonon erősítek meg a szállítóval, és ezt a lépést leírtam a folyamatban is. [...]
+why: |
+  Az önértékelésnél két hibát szokás elkövetni: vagy feladatokat sorolunk eredmények helyett, vagy elhallgatjuk, ami nem sikerült. A „helyzet, tett, hatás” szerkezet az elsőt javítja, a nehézségek őszinte leírása pedig hitelesebbé teszi az egészet.
+
+  A kérdések azért kerülnek előre, mert év végén a legtöbben nem emlékeznek a számokra, pedig azokból lesz meggyőző a szöveg.
+pitfalls:
+  - "Belső számokat, ügyfélneveket és kollégák nevét csak annyira írj be, amennyire a cég szabályai engedik."
+  - "A kész szöveg a saját hangodon szóljon. Ha a főnököd rákérdez egy mondatra, tudnod kell kifejteni."
+follow_ups:
+  - "Rövidítsd le úgy, hogy minden szempontnál legfeljebb négy mondat legyen."
+  - "Hogyan hozzam szóba a fizetésemelést az értékelő beszélgetésen ezek alapján?"

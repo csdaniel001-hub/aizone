@@ -1,0 +1,66 @@
+title: Értékajánlat megfogalmazása
+summary: "Egy mondatban megmondja, kinek, mire jó a terméked, és miért téged válasszanak. Öt változatot ad különböző megközelítésből, és megmutatja, melyik állítás szorul bizonyításra."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [értékajánlat, pozicionálás, üzenet, landing oldal]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megfogalmazni a termékem értékajánlatát.
+
+  A termék vagy szolgáltatás, tényszerűen: [TERMÉK]
+  A legjobb vevőim, és a helyzet, amiben megkeresnek: [VEVŐ ÉS HELYZET]
+  Mit csinálnának, ha én nem lennék (versenytárs, házi megoldás, semmi): [ALTERNATÍVÁK]
+  Amiben tényleg más vagyok, bizonyítékkal: [KÜLÖNBSÉG ÉS BIZONYÍTÉK]
+  Ahogy a vevők a saját szavaikkal leírják, miért választottak: [VEVŐI SZAVAK]
+
+  1. Írd le egy bekezdésben, mit értettél: kinek, milyen gondra, mihez képest vagyok jobb. Ha ellentmondást vagy hiányt látsz, szólj.
+  2. Adj öt egymondatos értékajánlatot, mindegyik más megközelítésből: az eredményre épít; a megszűnő bosszúságra; az alternatívához hasonlít; a célcsoportot szólítja meg; a legerősebb bizonyítékra épít.
+  3. Mindegyik alá írj egy alcímet, legfeljebb 20 szóban, ami konkretizálja.
+  4. Jelöld meg mindegyiknél, melyik szó vagy állítás szorul bizonyításra az oldalon, és van-e rá fedezet abban, amit megadtam.
+  5. Válaszd ki a legerősebbet, és indokold két mondatban.
+
+  Szabályok: használd a vevők szavait, ahol tudod. Ne használj felsőfokot és üres jelzőt („innovatív”, „prémium”, „megoldás”). Ne ígérj olyan eredményt, amire nincs bizonyíték. Legyen érthető annak is, aki most hall rólam először.
+example_input:
+  - field: TERMÉK
+    value: "Heti menürendelés irodáknak: hétfőn leadják a rendelést, minden nap 11:30-ig kiszállítjuk a meleg ebédet, adagonként csomagolva"
+  - field: VEVŐ ÉS HELYZET
+    value: "15-60 fős irodák irodavezetői, akik megunták, hogy naponta ők szedik össze és adják le a kollégák rendelését"
+  - field: ALTERNATÍVÁK
+    value: "Ételfutár-alkalmazások egyéni rendeléssel, vagy a sarki étterem menüje"
+  - field: KÜLÖNBSÉG ÉS BIZONYÍTÉK
+    value: "Egy rendelés egy hétre, egy számla havonta. 38 irodának szállítunk, tavaly a szállítások 97%-a 11:30 előtt megérkezett."
+  - field: VEVŐI SZAVAK
+    value: "„Nem nekem kell délben a futárokat kergetni.” „Végre egy számla, nem negyven.”"
+example_tool: Claude
+example_output: |
+  **1. Így értettem**
+  Irodavezetőknek segítesz, akiknek a napi ebédrendelés szervezése elveszi az idejét. A futáralkalmazásokhoz képest nem az étel a különbség, hanem az, hogy a szervezés megszűnik: heti egy rendelés, havi egy számla, pontos érkezés.
+
+  **2-4. Változatok**
+
+  1. **Eredmény:** „Meleg ebéd az egész irodának, minden nap 11:30-ig.”
+     *Alcím:* Hétfőn leadod a heti rendelést, a többit mi intézzük.
+     *Bizonyítandó:* „minden nap 11:30-ig”. Van fedezet: 97%, de akkor ezt a számot írd ki, ne a „minden”-t.
+
+  2. **Megszűnő bosszúság:** „Nem neked kell délben a futárokat kergetni.”
+     *Alcím:* Heti egy rendelés, havi egy számla, 38 iroda ebédje nap mint nap.
+     *Bizonyítandó:* semmi; vevői idézet, és a számok megvannak.
+
+  3. **Alternatívához mérve:** „Negyven egyéni rendelés helyett egy.”
+     *Bizonyítandó:* a „negyven” az iroda méretétől függ.
+
+  [...]
+
+  **5. A legerősebb:** a 2. változat. A vevőd saját mondata, azonnal felismeri benne a helyzetét, és nem kell hozzá semmit bizonygatni. Az 1. változatban cseréld a „minden nap”-ot a 97%-ra.
+why: |
+  A legtöbb értékajánlat a termékről beszél, pedig a vevő a saját helyzetét keresi benne. A prompt ezért bekéri az alternatívákat és a vevők szavait, és az első lépésben visszamondatja, mit értett a modell.
+
+  A bizonyítási pont a szűrő: megmutatja, melyik mondat mögött van fedezet, és melyik csak jól hangzik.
+pitfalls:
+  - "Ha nincsenek vevői idézeteid, előbb gyűjts néhányat. Nélkülük a modell a saját közhelyeiből dolgozik."
+  - "A kiválasztott mondatot teszteld valódi embereken: értik-e öt másodperc alatt, mit kínálsz?"
+follow_ups:
+  - "A 2. változat alapján írd meg a landing oldal felső részét: címsor, alcím, három rövid érv, gombfelirat."
+  - "Hogyan szólna ugyanez egy 200 fős cég HR-vezetőjének?"

@@ -1,0 +1,75 @@
+title: Cím és lead változatok cikkhez
+summary: "Öt cím és három lead a kész cikkedhez, eltérő megközelítésben: tényszerű, kérdő, számra épülő. Mindegyik mellett ott áll, mit ígér, és hogy a cikk teljesíti-e."
+category: ujsagiras
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, cím, lead, szerkesztés, kattintás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj címet és leadet a cikkemhez. Olyat szeretnék, amire rákattintanak, de pontosan azt ígéri, ami a cikkben van.
+
+  A cikk szövege vagy részletes összefoglalója:
+  """
+  [CIKK]
+  """
+  Hol jelenik meg, és kik olvassák: [LAP ÉS OLVASÓK]
+  Műfaj: [MŰFAJ]
+  Karakterkorlát a címre és a leadre: [KORLÁT]
+  A lap hangneme, és amit nem szoktunk: [HANGNEM]
+
+  Kérem:
+  1. Öt címet öt megközelítésben: tényközlő, a legfontosabb számra épülő, kérdő, a tétet megnevező, és egy idézetre épülő (csak ha a cikkben van szó szerinti idézet).
+  2. Mindegyik mellé egy mondatot: mit ígér az olvasónak, és a cikk beváltja-e. Ha egy cím többet ígér, mint ami a szövegben van, jelöld meg.
+  3. Három leadet, legfeljebb két mondatban, amely nem ismétli a címet, hanem továbbviszi.
+  4. Keresőbarát címváltozatot (legfeljebb 60 karakter) a legfontosabb kifejezéssel elöl.
+  5. Egy rövid változatot közösségi megosztáshoz.
+  6. Mondd meg, melyiket választanád, és miért.
+
+  Tilos: „Nem fogod elhinni”, „Ez történt”, „Megdöbbentő”, csupa nagybetű, a lényeg szándékos elhallgatása. Számot és állítást csak a cikkből vegyél. Az idézetet ne rövidítsd úgy, hogy megváltozzon az értelme.
+example_input:
+  - field: CIKK
+    value: "A városi önkormányzat 2027-től megszünteti az ingyenes parkolást a belvárosban szombaton. A díj óránként 400 forint lesz, a lakók éves bérlete 12 ezerről 18 ezer forintra nő. A polgármester szerint a cél a forgalom csökkentése; a belvárosi kereskedők egyesülete tiltakozik, az elnök szerint „szombaton élünk meg, és most ezt veszik el”. A bevételt a tervek szerint járdafelújításra fordítják. A döntésről a decemberi közgyűlés szavaz."
+  - field: LAP ÉS OLVASÓK
+    value: "Helyi hírportál, a város lakói"
+  - field: MŰFAJ
+    value: "Hír"
+  - field: KORLÁT
+    value: "Cím legfeljebb 80 karakter, lead legfeljebb 200"
+  - field: HANGNEM
+    value: "Tárgyszerű, nem bulváros"
+example_tool: Claude
+example_output: |
+  **Címek**
+  1. *Tényközlő:* Jövőre fizetős lehet a szombati parkolás a belvárosban. *Pontos; a „lehet” jelzi, hogy még nincs döntés.*
+  2. *Számra épülő:* Óránként 400 forint: megszűnhet az ingyenes szombati parkolás. *Beváltja, a szám a cikkben van.*
+  3. *Kérdő:* Kinek fáj, ha fizetni kell a szombati parkolásért a belvárosban? *Beváltja: a kereskedők és a lakók is szerepelnek.*
+  4. *Tét:* A kereskedők tiltakoznak a szombati parkolási díj ellen. *Beváltja, de csak az egyik oldalt emeli ki.*
+  5. *Idézet:* „Szombaton élünk meg”: tiltakoznak a kereskedők a parkolási díj miatt. *Az idézet rövidítve van, de az értelme nem változik.*
+
+  **Figyelem:** a „Megszűnik az ingyenes parkolás” cím többet állítana a cikknél, mert a közgyűlés még nem szavazott.
+
+  **Leadek**
+  - Óránként 400 forintba kerülne a parkolás szombaton is, a lakossági bérlet pedig másfélszeresére drágulna. A javaslatról decemberben szavaz a közgyűlés.
+  - A polgármester a forgalmat csökkentené, a belvárosi kereskedők a vevőiket féltik. A decemberi közgyűlés dönt a szombati parkolási díjról.
+  - 2027-től szombaton is fizetni kellene a belvárosi parkolásért. A bevételt járdafelújításra költenék.
+
+  **Keresőbarát:** Szombati parkolás a belvárosban: 400 forintos díj jöhet (58 karakter)
+
+  **Megosztáshoz:** Szombaton is fizetős lehet a belvárosi parkolás. A kereskedők tiltakoznak.
+
+  **Ezt választanám:** a 2-es címet az első leaddel. A szám konkrét, a lead pedig megadja a másik fontos adatot és a döntés időpontját.
+why: |
+  A cím és a lead dönti el, elolvassák-e a cikket, és ez az a hely, ahol a legkönnyebb túlígérni. A prompt minden változat mellé odaíratja, mit ígér és beváltja-e, így a túlzó cím még megjelenés előtt kibukik. A példában a „megszűnik” és a „megszűnhet” közti különbség éppen ilyen.
+
+  Az öt megközelítés miatt nem öt egyforma címet kapsz, hanem valódi választási lehetőséget.
+pitfalls:
+  - "A címért az felel, aki megjelenteti. A modell javaslatát mindig vesd össze a cikk szövegével."
+  - "A csonkított idézet a leggyakoribb hiba; ha kétséged van, használd a teljes mondatot vagy mondd el saját szavakkal."
+  - "A karakterszámot ellenőrizd a saját szerkesztőfelületeden."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Ha a lapnak van címadási útmutatója, illeszd be a hangnem mezőbe; a javaslatok ahhoz igazodnak."
+follow_ups:
+  - "A közgyűlés megszavazta. Írd át a címeket és a leadeket a kész tényre."
+  - "Írj két képaláírást a cikkhez, a fotó ezt ábrázolja: [FOTÓ]."

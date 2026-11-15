@@ -1,0 +1,89 @@
+title: Discord-szerver felépítése és szabályai
+summary: "Klánnak, baráti társaságnak vagy közösségnek: csatornák, szerepek és rövid, betartható szabályzat, a moderálás menetével együtt, a szerver méretéhez igazítva."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [Discord, közösség, klán, szabályzat, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felépíteni egy Discord-szervert. Olyat szeretnék, ami átlátható, és nem nekem kell egész nap rendet tartanom.
+
+  Mire való a szerver, és milyen játék vagy téma köré épül: [CÉL]
+  Hányan vagyunk most, és mekkorára nőhet: [LÉTSZÁM]
+  Kik a tagok (kor, ismerősök vagy idegenek): [TAGOK]
+  Amit a szerveren csinálni szeretnénk: [TEVÉKENYSÉGEK]
+  A hangnem, amit szeretnék: [HANGNEM]
+  Ami korábban gondot okozott (ha volt): [KORÁBBI GONDOK]
+
+  Kérem:
+  1. Csatornalistát kategóriákba rendezve, mindegyiknél egy sor arról, mire való. Ennyi tagnál inkább kevesebb csatorna legyen; írd meg, melyiket nyissam meg csak később.
+  2. Szerepeket: melyik mire jogosít, és ki kapja.
+  3. Szabályzatot legfeljebb nyolc pontban, rövid, egyértelmű mondatokkal, a megadott hangnemben. Minden szabály konkrét viselkedésről szóljon.
+  4. A moderálás menetét: mi történik első, második, harmadik szabályszegésnél, és ki dönt.
+  5. Üdvözlő üzenetet az új tagoknak, három mondatban.
+  6. Három dolgot, amit érdemes az első héten beállítani (jogosultságok, botok általánosságban).
+
+  Ha a tagok között 18 év alattiak is lehetnek, vedd ezt figyelembe a szabályoknál és a csatornáknál. Konkrét botot csak példaként említs, a beállításait nekem kell megnéznem.
+example_input:
+  - field: CÉL
+    value: "Magyar baráti klán egy kooperatív lövöldözős játékhoz"
+  - field: LÉTSZÁM
+    value: "14 fő, legfeljebb 40-re nőhet"
+  - field: TAGOK
+    value: "Felnőttek, 20-40 évesek, részben ismerősök, részben a játékból jöttek"
+  - field: TEVÉKENYSÉGEK
+    value: "Esti közös játék szervezése, buildek megbeszélése, néha más játék"
+  - field: HANGNEM
+    value: "Laza, haveri, káromkodás belefér, személyeskedés nem"
+  - field: KORÁBBI GONDOK
+    value: "Két tag összeveszett egy elrontott küldetésen, és az egész szerver erről szólt napokig"
+example_tool: Claude
+example_output: |
+  **Csatornák (14-40 főre)**
+
+  *Infó*
+  - `#szabályok`: a szabályzat, csak olvasható
+  - `#hírek`: frissítések, események; csak a vezetők írhatnak
+
+  *Beszélgetés*
+  - `#általános`: bármi
+  - `#buildek`: felszerelés, taktika
+  - `#más-játék`: minden, ami nem a fő játék
+
+  *Szervezés*
+  - `#ma-este`: ki ér rá, mikor
+  - Hangcsatornák: `Csapat 1`, `Csapat 2`, `Csak duma`
+
+  *Később nyisd meg:* külön csatorna újoncoknak és képernyőképeknek, ha 30 fő fölé nőtök.
+
+  **Szerepek:** Vezető (mindenhez hozzáfér, ketten), Tag (ír és beszél mindenhol), Vendég (csak az általánost és a hangot látja, két hétig).
+
+  **Szabályok**
+  1. A játékot szidhatod, egymást nem.
+  2. Elrontott küldetés után nem keresünk bűnbakot. Ami a meccsen történt, a meccsen marad.
+  3. Vitát privátban vagy egy vezetővel rendezz, ne az általánosban.
+  4. Spoilert spoilercímkével.
+  5. Reklám és meghívó csak vezetői engedéllyel.
+  6. Csalóprogramról nem beszélünk, és nem használunk.
+  7. Ha nem érsz rá, szólj a `#ma-este` csatornán, ne hagyd cserben a csapatot.
+
+  **Moderálás:** első alkalom: privát jelzés egy vezetőtől; második: 24 óra némítás; harmadik: a két vezető közösen dönt a kizárásról.
+
+  **Üdvözlés:** „Szia, jó, hogy itt vagy! Olvasd el a #szabályok csatornát, aztán írd meg az általánosban, mivel játszol. Esténként a #ma-este csatornán szervezkedünk.”
+
+  **Első héten:** a `#hírek` írási jogának szűkítése; a Vendég szerep korlátozása; egy szerepkiosztó bot beállítása (példa, a beállítását nézd meg a dokumentációjában).
+why: |
+  A legtöbb kis szerver túl sok csatornával indul, és két hét múlva a fele üres. A prompt a létszámhoz méri a szerkezetet, és megmondja, mit ráér később megnyitni.
+
+  A szabályzat a korábbi gondból indul ki: nálatok a bűnbakkeresés volt a baj, ezért külön szabály és külön eljárás van rá. Az általános „légy tisztelettudó” mondatot senki nem tartja be, mert nem tudni, mit jelent.
+pitfalls:
+  - "A Discord saját közösségi irányelvei mindenképp érvényesek; a szabályzatod azokat nem írhatja felül."
+  - "Ha kiskorúak is csatlakozhatnak, legyen korhatáros tartalomtól mentes a szerver, és a privát üzenetekre külön hívd fel a figyelmet."
+  - "A botoknak csak annyi jogot adj, amennyi kell; az adminisztrátori jog fölösleges kockázat."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "A szabályzatot kérd Discord-formázással (félkövér, számozás), így egy az egyben bemásolhatod."
+follow_ups:
+  - "Írj rövid bemutatkozó szöveget, amellyel új tagokat toborozhatunk."
+  - "Hogyan szervezzünk heti közös estét úgy, hogy ne mindig ugyanaz a négy ember jöjjön?"

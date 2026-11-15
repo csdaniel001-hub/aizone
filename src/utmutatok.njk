@@ -1,0 +1,17 @@
+---
+layout: base.njk
+permalink: /utmutatok/
+pageType: page
+title: "AI útmutatók: promptírás, képgenerálás, biztonság"
+description: "Közérthető magyar útmutatók az AI használatához: hogyan írj jó promptot, hogyan ellenőrizd a választ, mit ne írj be, és hogyan kérj jó képet."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }], site.url) }}
+<h1>AI útmutatók</h1>
+<p class="lead">Rövid, gyakorlati cikkek arról, hogyan kapsz jobb választ az AI-tól: promptírás, képgenerálás, ellenőrzés és adatvédelem. Mindegyik végén kipróbálható promptokat találsz.</p>
+{{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
+<ul class="news-list news-list--full">
+  {% for g in library.guides %}<li><a href="{{ g.url }}"><span class="news-meta">{{ g.minutes }} perc olvasás</span><strong>{{ g.title }}</strong><span>{{ g.summary }}</span></a></li>{% endfor %}
+</ul>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI útmutatók","url":"{{ site.url }}/utmutatok/","inLanguage":"hu"}</script>

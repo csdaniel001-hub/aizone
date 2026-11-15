@@ -1,0 +1,59 @@
+title: Excel-hibaüzenet megfejtése
+summary: "#HIV!, #ÉRTÉK!, #HIÁNYZIK vagy #NÉV? jelent meg a cellában? Megtudod, mit jelent, mi okozza a képletedben, és hogyan javítsd."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [excel, hibaüzenet, képlet]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megfejteni egy Excel-hibát. Magyar nyelvű Excelt használok, a függvényeket magyar névvel és pontosvesszővel írd.
+
+  A hibaüzenet, ami a cellában megjelenik: [HIBA]
+  A képlet, pontosan ahogy be van írva: [KÉPLET]
+  Mit kellene kiszámolnia: [CÉL]
+  Mit tartalmaznak a hivatkozott cellák (típus és egy-két példa): [ADATOK]
+
+  Válaszolj így:
+  1. Mit jelent ez a hibaüzenet általában, egy mondatban.
+  2. A három legvalószínűbb ok az én képletemben, a legvalószínűbbel kezdve.
+  3. Mindegyik okhoz: hogyan ellenőrizzem pár kattintással, hogy ez-e a baj.
+  4. A javított képlet, és rövid magyarázat arról, mi változott.
+  5. Hogyan előzhetem meg legközelebb (például HAHIBA, adatérvényesítés, táblázattá alakítás).
+
+  Ha a megadott adatokból nem dönthető el az ok, mondd meg, mit nézzek meg, és mit írjak vissza. Ne találd ki, mi van a celláimban.
+example_input:
+  - field: HIBA
+    value: "#HIÁNYZIK"
+  - field: KÉPLET
+    value: "=FKERES(A2;Árak!A:B;2;HAMIS)"
+  - field: CÉL
+    value: "A cikkszám alapján kikeresi az árat az Árak munkalapról."
+  - field: ADATOK
+    value: "Az A2-ben cikkszám van (pl. 10452). Az Árak lapon az A oszlop a cikkszám, a B az ár. Néhány sornál működik, másoknál nem."
+example_tool: Claude
+example_output: |
+  **Mit jelent?** A #HIÁNYZIK azt jelzi, hogy a kereső függvény nem találta meg a keresett értéket.
+
+  **Valószínű okok**
+  1. **Az egyik helyen szám, a másikon szöveg a cikkszám.** Ha néhány sornál működik, másoknál nem, ez a leggyakoribb ok.
+     Ellenőrzés: írd egy üres cellába: `=SZÁM(A2)` és `=SZÁM(Árak!A2)`. Ha az egyik IGAZ, a másik HAMIS, megvan a hiba.
+  2. **Felesleges szóköz a cikkszám végén.**
+     Ellenőrzés: `=HOSSZ(A2)`; ha több, mint a látható karakterek száma, szóköz van benne.
+  3. **A cikkszám tényleg hiányzik az Árak lapról.**
+     Ellenőrzés: Ctrl+F-fel keress rá az Árak lapon.
+
+  **Javított képlet (ha az 1. ok áll fenn, és az Árak lapon szövegként van a cikkszám):**
+  `=FKERES(SZÖVEG(A2;"0");Árak!A:B;2;HAMIS)`
+
+  **Megelőzés:** a hibát elrejtheted így: `=HAHIBA(FKERES(A2;Árak!A:B;2;HAMIS);"nincs ár")`, de előbb javítsd az okát, különben a hiányzó árak észrevétlenek maradnak.
+why: |
+  Az Excel hibaüzenetei rövidek, és nem mondják meg, hol a baj. A prompt a konkrét képletedet és az adataid típusát kéri, ezért nem általános leírást kapsz, hanem a saját helyzetedre szabott okokat, valószínűségi sorrendben.
+
+  Az ellenőrző lépések miatt nem kell vakon elhinned a diagnózist: egy rövid képlettel magad is meggyőződhetsz róla.
+pitfalls:
+  - "A magyar Excelben a függvénynevek és az elválasztó (pontosvessző) eltér az angoltól. Ha a javított képlet hibát ad, ellenőrizd, hogy a modell nem angol nevet írt-e."
+  - "Valódi ügyfél- vagy béradatot ne másolj be; a hiba megfejtéséhez elég a cellák típusa és egy kitalált példa."
+follow_ups:
+  - "Írd át a képletet XKERES függvénnyel, és magyarázd el, miben jobb."
+  - "Hogyan alakítsam át egyszerre az egész oszlopot szövegből számmá?"

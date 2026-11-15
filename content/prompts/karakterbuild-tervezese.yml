@@ -1,0 +1,72 @@
+title: Karakterbuild megtervezése
+summary: "Megadod a játékstílusodat és a képességek leírását, a modell pedig összerak egy buildet indoklással: mi mivel működik együtt, mi a gyenge pontja, és milyen sorrendben fejleszd."
+category: gaming
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [játék, build, karakter, RPG, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts karakterbuildet tervezni. Olyat szeretnék, amit értek is, nem csak lemásolok.
+
+  Játék és az aktuális verzió vagy szezon: [JÁTÉK ÉS VERZIÓ]
+  Kaszt vagy karakter: [KARAKTER]
+  Hogyan szeretek játszani: [JÁTÉKSTÍLUS]
+  Mire használnám (történet, végjáték, csapat, PvP): [CÉL]
+  A szóba jövő képességek és passzívok leírása, a játékból kimásolva: [KÉPESSÉGEK]
+  Amim már megvan (szint, felszerelés): [JELENLEGI ÁLLAPOT]
+
+  Így dolgozz:
+  1. Csak a megadott képességleírásokból indulj ki. A fejből tudott számokra ne hagyatkozz, mert a játék azóta változhatott; ha valamit a saját tudásodból teszel hozzá, jelöld meg.
+  2. Mondd meg egy mondatban, mi a build lényege (mitől lesz erős).
+  3. Add meg a képességek sorrendjét és azt, mi mivel erősíti egymást.
+  4. Írd le a build két legnagyobb gyengeségét, és hogyan játsszak, hogy ne ezeken bukjak el.
+  5. Adj fejlesztési sorrendet a mostani állapotomtól: mit vegyek fel először, mit hagyjak későbbre.
+  6. Javasolj egy alternatívát arra az esetre, ha a build túl törékenynek bizonyul.
+
+  Ha a megadott leírásokból hiányzik valami a döntéshez, kérdezz rá.
+example_input:
+  - field: JÁTÉK ÉS VERZIÓ
+    value: "Akció-szerepjáték, a legutóbbi szezon"
+  - field: KARAKTER
+    value: "Varázsló"
+  - field: JÁTÉKSTÍLUS
+    value: "Távolról, sok ellenfelet egyszerre; nem szeretek közel menni"
+  - field: CÉL
+    value: "Egyedül, a végjáték tömlöceihez"
+  - field: KÉPESSÉGEK
+    value: "Láncvillám: 3 célpontra ugrik, minden ugrás 20%-kal gyengébb. Fagyos nova: körülöttem megfagyaszt 2 mp-re, 12 mp töltés. Villámpajzs: 5 mp-ig elnyeli a sebzés 30%-át. Passzív: a fagyott ellenfelek 25%-kal több villámsebzést kapnak. Teleport: 8 mp töltés."
+  - field: JELENLEGI ÁLLAPOT
+    value: "42-es szint, a Láncvillám és a Teleport megvan"
+example_tool: Claude
+example_output: |
+  **A lényeg:** fagyaszd meg a csoportot, aztán a megfagyott ellenfelekre zúdítsd a Láncvillámot, mert rájuk 25%-kal többet sebez. A megadott leírásokból dolgozom, a számokat nem a saját tudásomból vettem.
+
+  **Sorrend egy harcban**
+  1. Teleport a csoport szélére (nem a közepére).
+  2. Fagyos nova: 2 másodpercig állnak.
+  3. Láncvillám folyamatosan, amíg fagyva vannak.
+  4. Villámpajzs, amikor kiolvadnak, és hátrálj.
+
+  **Gyenge pontok**
+  - **A Nova 12 másodperces töltése.** Két fagyasztás között 10 másodpercig nincs meg a bónusz. Ilyenkor tarts távolságot, ne maradj a csoport mellett.
+  - **A Novához közel kell menned,** pedig nem szeretsz. Ezt a Teleport oldja meg: be, fagyasztás, és a következő töltéssel ki.
+
+  **Fejlesztési sorrend:** 1. Fagyos nova, 2. a fagyott célpontokra vonatkozó passzív (ettől áll össze a build), 3. Villámpajzs.
+
+  **Ha túl törékeny:** vedd előre a Villámpajzsot a passzív elé; kevesebbet sebzel, de túléled a hibákat.
+
+  **Kérdés:** van-e olyan tárgy vagy passzív, ami csökkenti a töltési időket? Az sokat változtatna.
+why: |
+  A buildoldalak megmondják, mit vegyél fel, de azt ritkán, hogy miért. Ráadásul a modellek tudása a játékok számairól gyorsan elavul, minden frissítéssel. A prompt ezért a képességek leírását tőled kéri, a játékból kimásolva, és megtiltja, hogy a modell fejből vett értékekkel számoljon.
+
+  A gyenge pontok és az alternatíva miatt nem csak egy listát kapsz, hanem megérted, hogyan kell a builddel játszani.
+pitfalls:
+  - "A modell nem ismeri a legfrissebb egyensúlyi változtatásokat. Amit nem adsz meg, azt könnyen elavult adatból pótolja."
+  - "Versenyszerű vagy ranglistás játékhoz a közösségi oldalak friss adatai megbízhatóbbak; ezt a promptot megértésre és saját ötletek kipróbálására használd."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "A képességfáról képernyőképet is feltölthetsz. Kérd, hogy előbb olvassa fel, mit lát, és javítsd ki, ha valamit rosszul olvasott."
+follow_ups:
+  - "Ezeket a tárgyakat találtam: [LISTA]. Melyik illik a buildhez, és miért?"
+  - "Alakítsd át csapatjátékra, ahol én vagyok a tömegkezelő."

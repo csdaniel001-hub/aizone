@@ -1,0 +1,76 @@
+title: Sajtóközleményből hír
+summary: "A közleményből tényszerű, rövid hír lesz: a reklámnyelv kikerül, a lényeg előre kerül, és külön listát kapsz arról, mi hiányzik, és kit kell még megkérdezned."
+category: ujsagiras
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, hír, sajtóközlemény, szerkesztés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj hírt az alábbi sajtóközleményből. Újságíróként dolgozom, a közlemény kiindulópont, nem kész cikk.
+
+  A közlemény szövege:
+  """
+  [KÖZLEMÉNY]
+  """
+  Hol jelenik meg, és kik olvassák: [LAP ÉS OLVASÓK]
+  Terjedelem: [TERJEDELEM]
+  Amit a témáról már tudok vagy korábban megírtunk: [HÁTTÉR]
+
+  Kérem:
+  1. A hírt fordított piramis szerkezetben: az első mondat megválaszolja, ki, mit, mikor, hol; utána a miért és a hogyan, a végén a háttér.
+  2. Csak a közleményben szereplő tényeket használd. A minősítő jelzőket („vezető”, „forradalmi”, „egyedülálló”) hagyd ki, vagy tedd idézőjelbe a forrás megjelölésével.
+  3. Minden állításnál legyen egyértelmű, ki állítja: a közleményből vett kijelentést a kiadójának tulajdonítsd.
+  4. Idézetet csak szó szerint vegyél át, és csak a közleményből. Ne írj és ne csiszolj idézetet.
+  5. Külön listában: mi hiányzik a közleményből (számok, határidő, költség, érintettek), és kit kellene megkérdezni a másik oldalról.
+  6. Három kérdést, amelyet feltennék a kiadónak, mielőtt megjelenik.
+  7. Két címjavaslatot, tényszerűt.
+
+  Ne tegyél hozzá háttérinformációt a saját tudásodból tényként; ha valami eszedbe jut, a hiánylistába írd, ellenőrizendőként.
+example_input:
+  - field: KÖZLEMÉNY
+    value: "A város vezető közlekedési szolgáltatója, a Városi Busz Zrt. örömmel jelenti be, hogy forradalmi fejlesztés keretében december 1-jétől 12 új elektromos autóbuszt állít forgalomba a 7-es és a 14-es vonalon. „Ez mérföldkő a fenntartható városi közlekedésben”, mondta Kiss Péter vezérigazgató. A beruházás uniós támogatással valósult meg."
+  - field: LAP ÉS OLVASÓK
+    value: "Helyi hírportál, a város lakói"
+  - field: TERJEDELEM
+    value: "Legfeljebb 120 szó"
+  - field: HÁTTÉR
+    value: "Tavaly a 7-es vonalon több járat kimaradt járműhiány miatt"
+example_tool: Claude
+example_output: |
+  **Tizenkét elektromos busz áll forgalomba decemberben a 7-es és a 14-es vonalon**
+
+  December 1-jétől tizenkét új elektromos autóbusz közlekedik a 7-es és a 14-es vonalon, közölte a Városi Busz Zrt. A társaság tájékoztatása szerint a járművek beszerzése uniós támogatással valósult meg.
+
+  „Ez mérföldkő a fenntartható városi közlekedésben”, idézi a közlemény Kiss Péter vezérigazgatót.
+
+  A 7-es vonalon tavaly több járat kimaradt járműhiány miatt. A társaság közleménye nem tér ki arra, hogy az új buszok a meglévő járatokat váltják-e, vagy sűrítik a menetrendet.
+
+  **Másik cím:** Elektromos buszok érkeznek két városi vonalra
+
+  **Ami hiányzik**
+  - A beruházás összege és a támogatás aránya.
+  - Lecserélik-e a régi buszokat, vagy több járat lesz.
+  - Hol töltik a buszokat, és elkészült-e a töltőhálózat.
+  - Változik-e a menetrend vagy a jegyár.
+
+  **Kit kérdeznék meg:** az önkormányzat közlekedésért felelős vezetőjét; a vonalakon utazókat; egy közlekedési szakértőt a tavalyi járatkimaradásokról.
+
+  **Kérdések a kiadónak**
+  1. Mennyibe került a tizenkét busz, és ebből mennyi a támogatás?
+  2. Hány régi jármű megy ki a forgalomból?
+  3. Megszűnnek-e ettől a járatkimaradások a 7-es vonalon?
+why: |
+  A sajtóközlemény a kiadója érdekét szolgálja: jelzőkkel dolgozik, és kihagyja, ami kényelmetlen. A prompt három dolgot kényszerít ki: a jelzők törlését, az állítások forráshoz kötését, és egy listát arról, mi hiányzik. Ez utóbbi a legértékesebb, mert abból lesz a saját cikked.
+
+  Az idézetek tiltása nem túlzás: a modell hajlamos „szebbre” írni egy mondatot, ami újságírásban hamisítás.
+pitfalls:
+  - "A modell nem ellenőriz tényt. A közlemény állításait neked kell megerősítened, mielőtt a saját neved alatt megjelenik."
+  - "Idézetet soha ne fogadj el a modelltől; mindig vesd össze az eredeti szöveggel, szóról szóra."
+  - "Nézd meg a szerkesztőséged szabályait az AI használatáról és annak jelöléséről."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Embargós vagy nem nyilvános anyagot csak olyan eszközbe illessz be, amelyet a szerkesztőséged engedélyez."
+follow_ups:
+  - "Írd meg a három kérdést rövid e-mailben a sajtóosztálynak."
+  - "Megkaptam a válaszokat: [VÁLASZOK]. Bővítsd a hírt 250 szóra."

@@ -1,0 +1,61 @@
+title: Heti státuszjelentés jegyzetekből
+summary: "Összedobált jegyzetekből olyan heti jelentés, amelyet a főnököd fél perc alatt átlát: eredmények, kockázatok és az, amiben döntést kérsz."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [státuszjelentés, riport, kommunikáció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj heti státuszjelentést a jegyzeteimből. Az olvasó elfoglalt, a telefonján fogja elolvasni.
+
+  Projekt vagy terület: [PROJEKT]
+  Kinek megy a jelentés, és mi érdekli leginkább: [OLVASÓ]
+  A heti jegyzeteim, nyersen: [JEGYZETEK]
+
+  Felépítés:
+  1. Egy mondat az elején: hol tartunk, és jó vagy rossz irányba megy-e a határidő.
+  2. Elkészült a héten (legfeljebb öt pont, eredményként megfogalmazva, nem tevékenységként).
+  3. Kockázatok és elakadások: mi a gond, mi a hatása, mit teszek ellene.
+  4. Amiben döntést vagy segítséget kérek, határidővel.
+  5. A jövő hét három legfontosabb teendője.
+
+  Legfeljebb 150 szó. Ne szépíts: ha valami csúszik, az első mondatban legyen benne. Csak azt írd le, ami a jegyzetekben szerepel; ha egy fontos adat hiányzik (például az új határidő), kérdezz rá a jelentés után.
+example_input:
+  - field: PROJEKT
+    value: "Új ügyfélportál bevezetése."
+  - field: OLVASÓ
+    value: "Az operatív igazgató; a határidő és a költség érdekli."
+  - field: JEGYZETEK
+    value: "bejelentkezés kész és tesztelve. számlák oldal 80%, a pdf letöltés még nem megy. a banki integrációhoz nem jött meg a hozzáférés, 2 hete kértük. Zsuzsa jövő héten szabin. tesztelők péntekre kellenének, 3 fő az ügyfélszolgálatról."
+example_tool: Claude
+example_output: |
+  **Ügyfélportál, heti jelentés**
+
+  A fejlesztés halad, de a december 1-jei indulás veszélyben van, mert két hete nem kaptuk meg a banki hozzáférést.
+
+  **Elkészült**
+  - A bejelentkezés kész és tesztelt.
+  - A számlák oldal 80%-on áll; a PDF-letöltés még hiányzik.
+
+  **Kockázatok**
+  - Banki integráció: hozzáférés nélkül nem tudjuk elkezdeni. Hatás: minden várakozással töltött nap csúszás. Ma újra megkerestem a bankot.
+  - Zsuzsa jövő héten szabadságon lesz, a számlák oldal emiatt lassabban készül el.
+
+  **Amiben segítséget kérek**
+  - Péntekre három tesztelő az ügyfélszolgálatról.
+  - Igazgatói szintű megkeresés a banknál, ha szerdáig nincs válasz.
+
+  **Jövő hét:** PDF-letöltés, tesztelés indítása, banki hozzáférés.
+
+  Kérdés: a jegyzetekben nem szerepelt az eredeti határidő, a december 1-jét feltételeztem. Helyes?
+why: |
+  A jó státuszjelentés nem a munkádat sorolja fel, hanem megmondja az olvasónak, kell-e tennie valamit. A prompt ezért a rossz hírt az első mondatba teszi, és külön blokkot ad a döntési kéréseknek.
+
+  A záró szabály miatt a modell nem tölti ki a hiányzó adatokat: a példában rákérdez a határidőre, amit csak feltételezett.
+pitfalls:
+  - "Figyeld a kitalált részleteket. A példában a december 1-je feltevés volt; az ilyet küldés előtt mindig javítsd."
+  - "A jegyzeteidben szereplő neveket és belső adatokat csak annyira add meg, amennyire a céges szabályok engedik."
+follow_ups:
+  - "Írd meg ugyanezt három mondatban, csevegőüzenetnek."
+  - "Készíts belőle táblázatos változatot: feladat, állapot, felelős, határidő."

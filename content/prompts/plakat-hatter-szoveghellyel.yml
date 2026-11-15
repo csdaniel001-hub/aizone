@@ -1,0 +1,94 @@
+title: Plakátháttér kijelölt szöveghellyel
+summary: "Plakát vagy hirdetés háttérképe úgy megkomponálva, hogy a cím és az adatok helye üresen, nyugodtan maradjon. A szöveget utólag teszed rá."
+category: kepgeneralas
+ratio: "3:4"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [plakát, hirdetés, kompozíció, rendezvény]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Háttérkép plakáthoz, amelyre utólag kerül szöveg. A kép maga nem tartalmaz betűt.
+
+  A RENDEZVÉNY VAGY AJÁNLAT: [TÉMA]
+  FŐMOTÍVUM: [FŐMOTÍVUM]
+  A FŐMOTÍVUM HELYE: [MOTÍVUM HELYE]
+
+  SZÖVEGHELY: [SZÖVEGHELY]
+  A szöveghely nyugodt, egyenletes tónusú és részletszegény, hogy világos vagy sötét betű egyaránt jól olvasható legyen rajta. A főmotívum és a szöveghely között lágy az átmenet.
+
+  STÍLUS: [STÍLUS]
+  SZÍNVILÁG: [SZÍNVILÁG]
+  ELHELYEZÉS: a fontos elemek a szélektől legalább a kép tizedével beljebb vannak.
+
+  NE LEGYEN A KÉPEN: semmilyen betű, szám, felirat, logó, vízjel, keret, QR-kód, vagy bármi, ami szövegnek látszik.
+prompt_en: |
+  Background image for a poster; text will be added later. The image itself contains no lettering.
+
+  THE EVENT OR OFFER: [TÉMA]
+  MAIN MOTIF: [FŐMOTÍVUM]
+  POSITION OF THE MAIN MOTIF: [MOTÍVUM HELYE]
+
+  TEXT AREA: [SZÖVEGHELY]
+  The text area is calm, even in tone and low in detail, so that light or dark lettering stays readable on it. The transition between the main motif and the text area is soft.
+
+  STYLE: [STÍLUS]
+  COLOR PALETTE: [SZÍNVILÁG]
+  PLACEMENT: important elements stay at least a tenth of the image away from the edges.
+
+  DO NOT INCLUDE: any letters, numbers, captions, logos, watermark, frame, QR code, or anything that looks like text.
+fields_en:
+  - field: "TÉMA"
+    label: "Event"
+    value: "a jazz concert in a small club"
+  - field: "FŐMOTÍVUM"
+    label: "Main motif"
+    value: "a saxophone gleaming in stage light"
+  - field: "MOTÍVUM HELYE"
+    label: "Motif position"
+    value: "in the lower right third of the image"
+  - field: "SZÖVEGHELY"
+    label: "Text area"
+    value: "the upper 40 percent of the image is dark and almost empty; the title goes here"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "moody photograph with smoky, hazy air"
+  - field: "SZÍNVILÁG"
+    label: "Color palette"
+    value: "deep blue and magenta stage lights"
+example_input:
+  - field: TÉMA
+    value: "jazzkoncert egy kis klubban"
+  - field: FŐMOTÍVUM
+    value: "színpadi fényben csillogó szaxofon"
+  - field: MOTÍVUM HELYE
+    value: "a kép jobb alsó harmadában"
+  - field: SZÖVEGHELY
+    value: "a kép felső 40 százaléka sötét és szinte üres, ide kerül a cím"
+  - field: STÍLUS
+    value: "hangulatos fotó, füstös, párás levegővel"
+  - field: SZÍNVILÁG
+    value: "mélykék és magenta színpadi fények"
+why: |
+  A képgenerálók a szöveget, különösen az ékezetes magyar szöveget, gyakran hibásan írják. A megbízható munkamenet ezért kétlépcsős: a modell csak a hátteret készíti el, a feliratot pedig te teszed rá egy szerkesztőben. Ehhez a képnek üres, nyugodt felület kell, amit a szöveghely mezője előre lefoglal.
+
+  A széltől tartott távolság a nyomdai vágás miatt fontos: ami a szélre esik, azt levághatják.
+pitfalls:
+  - "A modell néha a tiltás ellenére is tesz a képre betűszerű foltokat. Nagyítsd ki a kész képet, főleg a szöveghely környékén."
+  - "Nyomtatott plakáthoz ellenőrizd a felbontást: A3-as mérethez a legtöbb generált kép kevés, felskálázás kell."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; klasszikus plakátarányhoz a Képbeállításokban válassz 2:3-at. A végére írd még: --no text, letters."
+  - tool: ChatGPT és Gemini
+    tip: "Ha mégis a modellel íratnád rá a címet, add meg pontosan, idézőjelben, és kérj rövid, ékezet nélküli szöveget; a hosszú magyar feliratot szinte mindig elrontja."
+follow_ups:
+  - "Készítsd el ugyanezt fekvő, 16:9 arányban Facebook-esemény borítójának, a szöveghely a bal oldalon legyen."
+  - "Adj három változatot más színvilággal: borostyán és fekete, zöld és arany, vörös és sötétkék."
+images:
+  - src: /assets/samples/plakat-hatter-szoveghellyel.webp
+    thumb: /assets/samples/plakat-hatter-szoveghellyel-s.webp
+    alt: "Kék és magenta színpadi fényben álló szaxofon a kép alján, fölötte sötét, üres felület a szövegnek"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 960
+    height: 1280

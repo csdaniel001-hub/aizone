@@ -1,0 +1,83 @@
+title: Évzáró beszéd a csapatnak
+seo_title: Évzáró beszéd és karácsonyi köszöntő a csapatnak
+summary: 'Háromperces évzáró beszédet ír a céges karácsonyra vagy az utolsó megbeszélésre: konkrét pillanatokkal az évből, név szerinti köszönettel, közhelyek és negyedéves számok nélkül.'
+category: unnepek
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- évzáró
+- beszéd
+- csapat
+- vezetés
+published: '2026-11-15'
+published_at: "2026-11-15T19:37:03"
+updated: '2026-11-15'
+prompt: |
+  Írj évzáró beszédet, amelyet a csapatom előtt mondok el.
+
+  Milyen alkalom, hányan lesznek, milyen a hangulat: [ALKALOM]
+  Én ki vagyok a csapatban: [SZEREPEM]
+  Három-négy konkrét pillanat az évből (siker, nehézség, vicces eset): [PILLANATOK]
+  Kiknek és miért szeretnék külön köszönetet mondani: [KÖSZÖNET]
+  Ami nehéz volt idén, és amiről nem akarok hallgatni: [NEHÉZSÉGEK]
+  Amit jövőre várok, egy mondatban: [JÖVŐRE]
+  Hossz és hangnem: [HOSSZ ÉS HANGNEM]
+
+  A beszéd:
+  - kezdődjön egy konkrét jelenettel az évből, ne üdvözléssel és ne idézettel;
+  - a köszönet legyen név szerinti és indokolt: mit tett az illető, és mit jelentett ez a többieknek;
+  - a nehézséget mondja ki egyenesen, szépítés nélkül, legfeljebb két mondatban;
+  - ne legyen benne számsor, stratégia vagy célkitűzés;
+  - a vége legyen rövid: jókívánság és koccintás;
+  - élőbeszédre íródjon: rövid mondatok, ne legyen benne olyan szó, amit nem mondanék ki.
+
+  Jelöld a szövegben, hol érdemes szünetet tartani. A végén adj egy egyperces változatot is.
+example_input:
+- field: ALKALOM
+  value: Céges karácsonyi vacsora, 14 fő, oldott hangulat
+- field: SZEREPEM
+  value: Ügyvezető, a csapat nagy részével évek óta dolgozom
+- field: PILLANATOK
+  value: Márciusban egy éjszaka alatt költöztettük át a szervert; júniusban elvesztettük a legnagyobb ügyfelet; Zsófi a nyári csapatépítőn megnyerte a főzőversenyt egy odaégett lecsóval
+- field: KÖSZÖNET
+  value: 'Peti: a szerverköltöztetést ő vezette; Anikó: az ügyfélvesztés után ő hozta az első új szerződést'
+- field: NEHÉZSÉGEK
+  value: A nyár bizonytalan volt, két hónapig nem tudtuk, lesz-e létszámcsökkentés
+- field: JÖVŐRE
+  value: Nyugodtabb évet szeretnék
+- field: HOSSZ ÉS HANGNEM
+  value: Három perc, közvetlen, kevés pátosz
+example_tool: Claude
+example_output: |
+  Március tizennegyedike, hajnali kettő. Peti ül a szerverszobában egy hideg pizzával, és azt mondja: „Még egy óra, és megvan.” *(szünet)* Négykor lett meg.
+
+  Reggel nyolckor az ügyfelek semmit nem vettek észre. Ennél nagyobb dicséret egy költöztetésre nincs. Peti, köszönöm.
+
+  Aztán jött a június. Elvesztettük a legnagyobb ügyfelünket, és két hónapig nem tudtam megmondani nektek, mi lesz. Ez nem volt jó időszak, és nem akarok úgy tenni, mintha az lett volna. *(szünet)*
+
+  Azt viszont elmondom, mi történt közben. Anikó augusztusban behozta az első új szerződést. Nem volt nagy. De az volt az első nap, amikor újra előre néztünk. Anikó, köszönöm.
+
+  És hogy ne csak a munkáról legyen szó: Zsófi idén bebizonyította, hogy odaégett lecsóval is lehet főzőversenyt nyerni. *(szünet)* Azóta sem értjük, hogyan.
+
+  Jövőre egy dolgot kívánok magunknak: kevesebb hajnali kettőt.
+
+  Köszönöm ezt az évet mindenkinek. Boldog karácsonyt! Egészségetekre!
+
+  **Egyperces változat**
+  Idén volt egy hajnali szerverköltöztetés, egy nehéz nyár és egy odaégett lecsó, amely díjat nyert. Peti, Anikó, köszönöm, amit tettetek, és köszönöm mindenkinek, hogy maradtatok. Jövőre kevesebb hajnali kettőt kívánok. Boldog karácsonyt!
+why: |
+  Az évzáró beszédből az marad meg, ami konkrét: egy jelenet, egy név, egy nevetés. A prompt ezért pillanatokat kér, és a köszönetnél megköveteli, hogy kiderüljön, mit tett az illető.
+
+  A nehézség kimondása hitelesíti a többit. Ha a csapat átélt egy bizonytalan nyarat, és a beszéd úgy tesz, mintha nem lett volna, a dicséretet sem hiszik el.
+pitfalls:
+- Csak olyan történetet mesélj el név szerint, amelyet az érintett is szívesen hall mások előtt.
+- A beszédet mondd el hangosan egyszer, mielőtt élesben elmondod; ami leírva jó, kimondva lehet esetlen.
+- Belső, bizalmas céges információt ne írj be olyan eszközbe, amelyet a cég nem engedélyez.
+follow_ups:
+- Írd át úgy, hogy mindenkit megemlítek egy-egy mondatban; megadom a neveket és a pillanatokat.
+- Adj három koccintó mondatot a végére, választhatóan.

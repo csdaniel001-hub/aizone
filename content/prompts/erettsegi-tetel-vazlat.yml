@@ -1,0 +1,63 @@
+title: Érettségi tétel vázlata
+summary: "Szóbeli tétel kidolgozása a saját jegyzeteidből: logikus vázlat, kulcsfogalmak, példák és a tipikus vizsgáztatói kérdések."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [érettségi, szóbeli tétel, vizsga]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kidolgozni egy szóbeli érettségi tétel vázlatát. Tapasztalt szaktanárként dolgozz, aki tudja, mit vár a vizsgabizottság.
+
+  Tantárgy és szint: [TANTÁRGY]
+  A tétel címe: [TÉTEL]
+  Amit a tankönyv és az órai jegyzetem tartalmaz erről: [JEGYZETEIM]
+  Mennyi ideig kell beszélnem: [IDŐ]
+
+  Készíts:
+  1. Vázlatot: bevezetés egy mondatban, három-öt fő pont alpontokkal, lezárás. A sorrend legyen logikus, hogy fejből is fel tudjam idézni.
+  2. A kulcsfogalmak listáját rövid meghatározással.
+  3. Minden fő ponthoz egy konkrét példát vagy adatot a jegyzeteimből.
+  4. Öt kérdést, amelyet a vizsgáztató feltehet, és azt, melyik ponthoz kapcsolódik.
+  5. Egy mondatot arról, mivel kezdjem, ha izgulok és leblokkolok.
+
+  Kizárólag a megadott jegyzetekre támaszkodj. Ha valami szerinted hiányzik a tételhez, ne pótold fejből: jelöld meg külön, hogy „ennek nézz utána a tankönyvben”. Évszámot, nevet és idézetet csak akkor írj, ha a jegyzeteimben szerepel.
+example_input:
+  - field: TANTÁRGY
+    value: "Történelem, középszint."
+  - field: TÉTEL
+    value: "A reformkor fő kérdései."
+  - field: JEGYZETEIM
+    value: "1825-1848. Széchenyi: Hitel, lóverseny, Lánchíd, Akadémia, fokozatos reformok, arisztokrácia vezetésével. Kossuth: Pesti Hírlap, érdekegyesítés, kötelező örökváltság, védővámok, köznemesség. Viták: haladás vagy függetlenség előbb. Országgyűlések: 1832-36, 1839-40, 1843-44 (magyar államnyelv), 1847-48."
+  - field: IDŐ
+    value: "Körülbelül tíz perc."
+example_tool: Claude
+example_output: |
+  **Bevezetés:** A reformkor az 1825 és 1848 közötti időszak, amelynek fő kérdése az volt, hogyan lehet a rendi Magyarországot polgári állammá alakítani.
+
+  **Vázlat**
+  1. A kiinduló helyzet és az időszak határai (1825, 1848).
+  2. Széchenyi programja
+     - a Hitel gondolatmenete; gyakorlati alkotások: Lánchíd, Akadémia, lóverseny;
+     - fokozatos reformok, az arisztokrácia vezetésével.
+  3. Kossuth programja
+     - Pesti Hírlap, érdekegyesítés, kötelező örökváltság, védővámok;
+     - a köznemességre támaszkodik.
+  4. A kettejük vitája: melyik legyen előbb, a haladás vagy a függetlenség?
+  5. Az országgyűlések eredményei, kiemelve 1843-44-et (magyar államnyelv).
+
+  **Vizsgáztatói kérdések:** Miben értett egyet Széchenyi és Kossuth? (2-3. pont) Miért volt kulcskérdés az örökváltság? (3. pont) [...]
+
+  **Ennek nézz utána a tankönyvben:** a jegyzetedben nem szerepel a jobbágykérdés háttere és az Ellenzéki Nyilatkozat; a tételhez valószínűleg kellenek.
+
+  **Ha leblokkolsz:** kezdd az időhatárokkal, „A reformkor 1825-től 1848-ig tartott”, onnan a vázlat magától elindul.
+why: |
+  A szóbeli tételnél nem az a nehéz, hogy megtanuld az anyagot, hanem hogy tíz percben, logikus sorrendben el tudd mondani. A vázlat ezt a szerkezetet adja meg, a vizsgáztatói kérdések pedig a tétel utáni beszélgetésre készítenek fel.
+
+  A prompt kizárólag a saját jegyzetedből dolgoztat, és a hiányt csak megjelöli. Így nem tanulsz meg olyan adatot, amelyet a modell tévesen tett hozzá.
+pitfalls:
+  - "A modell évszámokban és nevekben tévedhet. Ha mégis hozzátesz valamit, ellenőrizd a tankönyvben, mielőtt megtanulod."
+  - "A kész vázlatot ne magold be szó szerint. Mondd el hangosan a saját szavaiddal, és mérd le az időt."
+follow_ups:
+  - "Kérdezz ki ebből a tételből, mintha vizsgáztató lennél, egyszerre egy kérdéssel."
+  - "Készíts ebből tíz gyorskártyát: egyik oldalon kérdés, a másikon a válasz."

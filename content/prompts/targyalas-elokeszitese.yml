@@ -1,0 +1,61 @@
+title: Tárgyalás előkészítése
+summary: "Egyoldalas felkészülési jegyzet ártárgyalás vagy szerződéses egyeztetés elé: célok, engedmények sorrendje, alsó határ és a másik fél várható lépései."
+category: ertekesites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [tárgyalás, felkészülés, engedmények]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy tárgyalásra. Tárgyalási edzőként gondolkodj: ne általános tanácsokat adj, hanem erre a helyzetre szabott felkészülő lapot.
+
+  A helyzet és a tárgyaló felek: [HELYZET]
+  Amit el szeretnék érni (ideális eredmény): [IDEÁLIS]
+  Ami alatt inkább nem állapodom meg: [ALSÓ HATÁR]
+  Amiből engedhetek, és ami nekem keveset ér, de nekik sokat: [ENGEDMÉNYEK]
+  Amit a másik félről tudok: [MÁSIK FÉL]
+
+  A felkészülő lap tartalma:
+  1. A másik fél valószínű céljai és kényszerei. Jelöld, mi tény és mi feltevés.
+  2. Nyitó ajánlatom és az indoklása két mondatban.
+  3. Engedmények sorrendje: mit adok először, és mit kérek cserébe mindegyikért.
+  4. Három várható nehéz mondatuk, és mit felelek rájuk.
+  5. Mi a tervem, ha nincs megállapodás.
+  6. Öt kérdés, amit a tárgyaláson fel kell tennem.
+
+  Ne javasolj blöfföt vagy valótlan állítást.
+example_input:
+  - field: HELYZET
+    value: "Éves karbantartási szerződés megújítása egy régi ügyféllel; a beszerzőjük 15% árcsökkentést kért e-mailben."
+  - field: IDEÁLIS
+    value: "Változatlan ár, kétéves szerződés."
+  - field: ALSÓ HATÁR
+    value: "Legfeljebb 5% engedmény, és csak kétéves elköteleződésért."
+  - field: ENGEDMÉNYEK
+    value: "Negyedéves helyett havi riport; 30 helyett 45 napos fizetési határidő; egy ingyenes éves átvizsgálás."
+  - field: MÁSIK FÉL
+    value: "Új a beszerző, költségcsökkentési célt kapott. Az üzemeltetési vezető elégedett velünk."
+example_tool: Claude
+example_output: |
+  **1. A másik fél**
+  - Tény: a beszerző új, és megtakarítási célja van.
+  - Feltevés: a 15% nyitószám, nem elvárás. Neki felmutatható eredmény kell, nem feltétlenül árcsökkentés.
+
+  **2. Nyitó ajánlat:** változatlan díj, kétéves szerződés, benne egy ingyenes éves átvizsgálással. Indok: az anyagköltségeink nőttek, mégsem emelünk, és az átvizsgálás az ő leállási kockázatukat csökkenti.
+
+  **3. Engedmények sorrendje**
+  1. Havi riport, cserébe: kétéves futamidő.
+  2. 45 napos fizetés, cserébe: a 15%-os kérés elengedése.
+  3. Végső esetben 5%, csak aláírt kétéves szerződéssel.
+
+  **4. Nehéz mondat:** „Másik cégtől olcsóbb ajánlatunk van.” Válasz: „Érthető, hogy megnézték. Mit tartalmaz az az ajánlat a kiszállási időre?” [...]
+why: |
+  A prompt külön kéri az ideális eredményt és az alsó határt, ezért a modell nem a kettő átlagát javasolja nyitásnak. Az engedmények mezője arra tanít, hogy semmit ne adj cserébe semmiért: minden engedményhez tartozik egy kérés.
+
+  A tény és feltevés szétválasztása megóv attól, hogy a modell magabiztos találgatásaira építsd a stratégiát.
+pitfalls:
+  - "Az alsó határodat és a belső árazást csak akkor írd be, ha a használt eszköz adatkezelése ezt a cégednél megengedi."
+  - "A modell nem ismeri a másik felet. A „várható mondatok” ötletek a felkészüléshez, nem előrejelzés."
+follow_ups:
+  - "Játsszuk el: te vagy a beszerző, én tárgyalok. Kezdd te, és légy kemény."
+  - "Írj a megbeszélés utánra egy összefoglaló e-mailt a megállapodott pontokról."

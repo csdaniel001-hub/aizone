@@ -1,0 +1,81 @@
+title: Regényötlet kibontása
+summary: "Egy mondatnyi ötletből alaphelyzet lesz: ki a főhős, mit akar, mi áll az útjában, és mi a tét. A modell kérdez és választási lehetőségeket ad, a döntés a tiéd."
+category: regenyiras
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, ötlet, alaphelyzet, cselekmény, kreatív írás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kibontani egy regényötletet. Te szerkesztő vagy, nem társszerző: kérdezz, mutass lehetőségeket, de a történet az enyém marad.
+
+  Az ötlet, ahogy most megvan: [ÖTLET]
+  Műfaj és hangulat: [MŰFAJ]
+  Kinek írom: [OLVASÓK]
+  Ami biztosan benne lesz (helyszín, szereplő, jelenet, téma): [BIZTOS ELEMEK]
+  Amit el akarok kerülni: [KERÜLENDŐ]
+  Könyvek, amelyek hatottak rám, és mit szeretek bennük: [HATÁSOK]
+
+  Így dolgozz:
+  1. Tegyél fel öt kérdést, amely az ötlet gyenge pontjaira kérdez rá: mit akar a főhős, miért épp most, mi történik, ha nem sikerül.
+  2. A válaszaim után fogalmazd meg az alaphelyzetet egyetlen mondatban: ki, mit akar, mi áll az útjában, mi a tét.
+  3. Adj három irányt arra, merre mehet a történet, mindegyiknél a központi konfliktussal és azzal, miről szólna valójában (a téma).
+  4. Mutasd meg az ötlet két legnagyobb kockázatát: hol válhat kiszámíthatóvá, és mi hiányzik még belőle.
+  5. Javasolj öt kérdést, amelyre nekem kell válaszolnom, mielőtt írni kezdek.
+
+  Ne írd meg helyettem a történetet, és ne adj kész cselekményt. Más szerzők szereplőit, világát és fordulatait ne vedd át; a hatásokat csak az ízlésem megértésére használd. Közhelyes megoldást (kiválasztott hős, elveszett örökös, „csak álom volt”) csak akkor javasolj, ha megmondod, mitől lesz más.
+example_input:
+  - field: ÖTLET
+    value: "Egy vidéki levéltáros talál egy naplót, amelyből kiderül, hogy a falu alapítójáról szóló történet hazugság"
+  - field: MŰFAJ
+    value: "Kortárs regény, lassú feszültséggel, nem krimi"
+  - field: OLVASÓK
+    value: "Felnőtt olvasók, akik szeretik a családi titkokról szóló könyveket"
+  - field: BIZTOS ELEMEK
+    value: "Kisváros a Dunántúlon; a főhős ötvenes nő; a falu éppen a 300 éves évfordulóra készül"
+  - field: KERÜLENDŐ
+    value: "Ne legyen gyilkosság és természetfeletti elem"
+  - field: HATÁSOK
+    value: "Olyan regények, ahol a múlt lassan bomlik ki, és a narrátor sem teljesen megbízható"
+example_tool: Claude
+example_output: |
+  **Öt kérdés**
+  1. Mit veszít a levéltáros, ha kimondja az igazat, és mit, ha hallgat?
+  2. Kinek fontos ma, háromszáz év után, hogy az alapító hős volt? Ki él ebből?
+  3. Miért épp ő találja meg a naplót, és miért most?
+  4. Van-e személyes köze az alapítóhoz vagy ahhoz, akinek az igazság ártana?
+  5. Mi történik a történet végén, ami az elején elképzelhetetlen volt?
+
+  *(a válaszok után)*
+
+  **Alaphelyzet egy mondatban:** egy levéltáros, aki egész életében mások történeteit őrizte, a városa háromszázadik évfordulója előtt talál egy naplót, amely megcáfolja az alapítás legendáját, és el kell döntenie, hogy a tényekhez vagy az otthonához hűséges, miközben a legenda éppen az ő családját emelte fel.
+
+  **Három irány**
+  1. **A hallgatás ára.** Elrejti a naplót, és a regény arról szól, hogyan bomlasztja a titok. *Téma:* mennyit ér a béke, ha hazugságra épül.
+  2. **Az igazmondás ára.** Nyilvánosságra hozza, és a város ellene fordul. *Téma:* kié a múlt, a tényeké vagy a közösségé.
+  3. **A napló sem igaz.** Kiderül, hogy a napló írójának is volt oka torzítani. *Téma:* létezik-e egyáltalán egyetlen változat. Ez illik legjobban a megbízhatatlan narrátorhoz.
+
+  **Kockázatok**
+  - **Tét nélküli titok.** Egy háromszáz éves hazugság önmagában senkit nem fenyeget. Kell valaki, akinek ma, kézzelfoghatóan számít (pénz, tisztség, önkép).
+  - **Passzív főhős.** A levéltáros olvas és töpreng. Kell egy határidő (az ünnepség napja) és lépések, amelyeket meg kell tennie.
+
+  **Amit neked kell eldöntened**
+  1. Mi áll pontosan a naplóban?
+  2. Ki az, aki mindent megtenne, hogy ne derüljön ki?
+  3. Kiben bízik meg a főhős először, és megbánja-e?
+  4. Mi a főhős saját titka?
+  5. Az olvasó többet tudjon nála, vagy kevesebbet?
+why: |
+  A legtöbb regényötlet valójában helyzet, nem történet: hiányzik belőle a vágy, az akadály és a tét. A prompt ezekre kérdez rá, és az egymondatos alaphelyzettel teszteli, megáll-e az ötlet a lábán.
+
+  A modell itt szerkesztőként dolgozik, nem íróként. Így a történet a tiéd marad, és nem a leggyakoribb, legvalószínűbb fordulatokból áll össze.
+pitfalls:
+  - "A modell a legismertebb sémák felé húz. Ha egy javaslat ismerősnek tűnik, valószínűleg az is; kérj szokatlanabbat."
+  - "Kiadatlan kézirat ötletét olyan eszközbe írd, amelynek az adatkezelését ismered; nézd meg, felhasználják-e a beszélgetést tanításra."
+  - "Ha pályázatra vagy kiadónak írsz, nézd meg, mit kérnek az AI használatáról."
+tool_tips:
+  - tool: Claude, ChatGPT
+    tip: "Hosszabb munkához használj projektet, és töltsd fel a jegyzeteidet, hogy a következő beszélgetésben ne kelljen mindent újra elmondani."
+follow_ups:
+  - "A harmadik irányt választom. Milyen kérdések nyílnak ebből, amelyekre a regénynek válaszolnia kell?"
+  - "Írd le az alaphelyzetet öt különböző egymondatos változatban, más-más hangsúllyal."

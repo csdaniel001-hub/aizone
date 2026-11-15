@@ -1,0 +1,31 @@
+vendors:
+  - slug: openai
+    name: OpenAI
+    title: "ChatGPT újdonságok: az OpenAI friss bejelentései"
+    seo_title: "ChatGPT újdonságok magyarul"
+    description: "Mi változott a ChatGPT-ben? Új modellek, képgenerálás, vásárlás és üzleti funkciók röviden, magyarul, forrásokkal és gyakorlati tanácsokkal."
+    tool: chatgpt
+    intro: |
+      Az OpenAI a ChatGPT fejlesztője, és jellemzően hetente több kisebb-nagyobb változást ad ki. Ezek közül azokat gyűjtjük ide, amelyek a mindennapi használatot érintik: mit tud az új képgeneráló, hol jelenik meg a vásárlás a csevegésben, és mit kezdhet ezzel egy magyar vállalkozás.
+
+      Sok funkció először az Egyesült Államokban indul. Minden bejegyzésnél külön jelezzük, kinek érhető el, és azt is, ha Magyarországról még nem próbálható ki.
+  - slug: google
+    name: Google
+    title: "Gemini újdonságok: a Google friss AI-bejelentései"
+    seo_title: "Gemini újdonságok magyarul"
+    description: "Mi változott a Geminiben? Új modellek, telefonos funkciók, személyre szabás és készségek röviden, magyarul, forrásokkal és gyakorlati tanácsokkal."
+    tool: gemini
+    intro: |
+      A Google a Geminit a keresőbe, az Androidba és a saját alkalmazásaiba is beépíti, ezért egy-egy bejelentés több helyen is megjelenik. Itt követjük az új modelleket, a telefonos funkciókat és azt, hogy a Gemini milyen személyes adatokhoz kér hozzáférést.
+
+      A Google funkcióinál különösen gyakori, hogy országonként és nyelvenként eltér az elérhetőség. Ahol magyar nyelvű működésre nincs megerősítés, azt kiírjuk.
+  - slug: anthropic
+    name: Anthropic
+    title: "Claude újdonságok: az Anthropic friss bejelentései"
+    seo_title: "Claude újdonságok magyarul"
+    description: "Mi változott a Claude-ban? Új modellek, munkahelyi eszközök és személyes funkciók röviden, magyarul, forrásokkal és gyakorlati tanácsokkal."
+    tool: claude
+    intro: |
+      Az Anthropic a Claude fejlesztője. A cég az utóbbi időben a modellfrissítések mellett egyre több munkahelyi eszközt ad ki: közös táblát, táblázatot, megbeszélés-asszisztenst. Ezeket és az új modelleket foglaljuk össze, azzal együtt, hogy melyik csomagban érhetők el.
+
+      A csapatoknak szóló funkciók gyakran bétában indulnak, és a cég adminisztrátora kapcsolja be őket, ezért egyéni előfizetőként nem mindegyiket látod.

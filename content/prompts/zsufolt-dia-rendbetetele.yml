@@ -1,0 +1,69 @@
+title: Zsúfolt dia rendbetétele
+summary: "Túl sok szöveg egy dián? A prompt kiválasztja az egyetlen állítást, amit a diának mondania kell, a többit előadói jegyzetbe teszi, és megmondja, mi kerüljön a szöveg helyére."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, dia, PowerPoint, tömörítés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts rendbe tenni egy zsúfolt diát. Azt szeretném, hogy a közönség három másodperc alatt megértse, mit állít.
+
+  A dia mostani szövege:
+  """
+  [DIA SZÖVEGE]
+  """
+  Kinek adom elő, és mit tudnak a témáról: [KÖZÖNSÉG]
+  Mit szeretnék, hogy a dia után gondoljanak vagy tegyenek: [CÉL]
+  Élőben adom elő, vagy elküldöm olvasásra: [HASZNÁLAT]
+
+  Kérem:
+  1. Egy mondatban: mi az az egyetlen állítás, amit ennek a diának mondania kell. Ha a szövegben több állítás van, mondd meg, hány diára bontanád.
+  2. Az új dia: cím (az állítás maga, legfeljebb 12 szó) és legfeljebb három rövid pont vagy egyetlen szám.
+  3. Minden más menjen előadói jegyzetbe, kimondható mondatokban.
+  4. Javasolj egy vizuális elemet a szöveg helyére (diagramtípus, ábra, fotó vagy egy nagy szám), és írd meg, mit mutasson.
+  5. Mutasd meg, mit húztál ki, és miért nem hiányzik.
+
+  A számokat és tényeket ne változtasd meg, és ne tegyél hozzá olyat, ami nincs az eredetiben. Ha olvasásra küldöm, maradhat több szöveg, de akkor is egy állítás legyen a címben.
+example_input:
+  - field: DIA SZÖVEGE
+    value: "Ügyfélszolgálati eredmények 2026 Q3: A beérkező megkeresések száma 14 200 volt, ami 18%-os növekedés az előző negyedévhez képest. Az átlagos válaszidő 9 óráról 5 órára csökkent az új jegykezelő rendszer bevezetésének köszönhetően. Az elégedettség 4,1-ről 4,4-re nőtt. A csapat létszáma változatlan (8 fő). A leggyakoribb témák: szállítás (41%), visszaküldés (23%), számlázás (12%). A jövő negyedévben chatbotot tervezünk bevezetni."
+  - field: KÖZÖNSÉG
+    value: "Cégvezetés, a részleteket nem ismerik"
+  - field: CÉL
+    value: "Hagyják jóvá a chatbot bevezetését"
+  - field: HASZNÁLAT
+    value: "Élő előadás, 10 perc az egész"
+example_tool: Claude
+example_output: |
+  **Az egyetlen állítás:** ugyanannyi emberrel 18%-kal több megkeresést kezeltünk, gyorsabban és jobb értékeléssel. A szövegben valójában három állítás van (eredmény, témák, terv), ezért három diára bontanám. Itt az első.
+
+  **Új dia**
+
+  *Cím:* 18%-kal több megkeresés, feleannyi várakozás, ugyanazzal a nyolc fővel
+
+  - Válaszidő: 9 óra → 5 óra
+  - Elégedettség: 4,1 → 4,4
+
+  **Előadói jegyzet:** „A harmadik negyedévben 14 200 megkeresés érkezett, ez 18 százalékkal több, mint előtte. A csapat létszáma közben nem változott. Az új jegykezelő rendszernek köszönhetően az ügyfelek átlagosan öt órán belül kapnak választ a korábbi kilenc helyett, és ezt az értékelésekben is látjuk.”
+
+  **Vizuális elem:** két egymás melletti oszlop a válaszidőről (Q2: 9 óra, Q3: 5 óra), felettük a számokkal. Más diagram nem kell.
+
+  **Kihúztam innen**
+  - A témák megoszlása: a következő diára megy, mert az indokolja a chatbotot (a megkeresések 41%-a szállításról szól).
+  - A chatbot terve: külön dia, a döntési kéréssel.
+  - A „2026 Q3 ügyfélszolgálati eredmények” cím: témát nevez meg, nem állít semmit.
+why: |
+  A zsúfolt dia azért születik, mert a készítő egyszerre akar emlékeztetőt magának és üzenetet a közönségnek. A prompt szétválasztja a kettőt: a dián az állítás marad, a részletek a jegyzetbe kerülnek, ahol előadás közben látod őket.
+
+  A „mit húztam ki és miért nem hiányzik” lista segít elengedni a szöveget, mert látod, hogy semmi nem veszett el, csak máshová került.
+pitfalls:
+  - "A modell hajlamos kerekíteni vagy „szépíteni” a számokat. A végén vesd össze az eredetivel."
+  - "Ha a diát elküldöd olvasásra, a túl kevés szöveg érthetetlen lesz előadó nélkül. Add meg a használat módját."
+  - "Bizalmas üzleti adatot ne illessz be nyilvános AI-eszközbe; a számokat helyettesítheted betűkkel."
+tool_tips:
+  - tool: Copilot a PowerPointban
+    tip: "A megnyitott dián közvetlenül kérheted: „Rövidítsd ezt a diát egy állításra, a többit tedd a jegyzetbe.” Utána nézd át a jegyzetmezőt."
+follow_ups:
+  - "Készítsd el a második és a harmadik diát is ugyanígy."
+  - "Írj a három diához összekötő mondatokat, hogy egy történetté álljanak össze."

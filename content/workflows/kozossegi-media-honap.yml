@@ -1,0 +1,30 @@
+title: "Egy hónap közösségi média előre"
+topic: "Marketing"
+icon: megaphone
+time: "50–80 perc"
+summary: "Témáktól a tartalomnaptáron át a megírt posztokig és a mérésig, egy kis vállalkozás valós kapacitására szabva."
+need: "A vállalkozásod, a közönséged, a platformok, és az, hogy hetente mennyi időd van posztolni."
+result: "Négyhetes tartalomnaptár, az első hét megírt posztjai, képötletek és három mérőszám."
+related: [kozossegi-media-tartalomnaptar, instagram-poszt-szovege, rovid-video-forgatokonyve, kozossegi-poszt-hatterkep, vevoi-velemenyek-elemzese]
+order: 11
+steps:
+  - phase: "Alapok"
+    title: "Kinek és miről?"
+    prompt: |
+      Segíts megalapozni a közösségimédia-jelenlétemet. A megadott adatokból fogalmazd meg két mondatban, kinek szólok és mit akarok elérni. Javasolj három-négy visszatérő témát (tartalmi pillért), mindegyikhez egy mondatot arról, miért érdekli a közönségemet. Mondd meg őszintén, a megadott időmbe hány poszt fér bele hetente. A vállalkozásom, a közönségem, a platformok és az időm:
+  - phase: "Naptár"
+    title: "Négyhetes terv"
+    prompt: |
+      Készíts négyhetes tartalomnaptárat táblázatban a megbeszélt gyakorisággal: nap, téma, a poszt ötlete, formátum (kép, videó, szöveg), cél. Jelöld, melyik poszthoz kell tőlem fotó vagy adat. Legyen benne néhány poszt, amely nem elad, hanem segít vagy szórakoztat. Ünnepet és akciót csak akkor írj be, ha megadtam.
+  - phase: "Posztok"
+    title: "Az első hét megírva"
+    prompt: |
+      Írd meg az első hét posztjait. Mindegyiknél az első sor önmagában is megállja a helyét, egy dolgot mond el, és világos, mit tegyen az olvasó. Csak a megadott tényeket használd; kerüld a „fedezd fel”, „ne maradj le” fordulatokat. Platformonként igazítsd a hosszt, és adj legfeljebb öt címkét.
+  - phase: "Képek"
+    title: "Mit mutassunk?"
+    prompt: |
+      Minden megírt poszthoz adj képötletet: mit fotózzak le a telefonommal, milyen szögből, mi legyen a képen. Ahol saját fotó nem megoldható, írj rövid képleírást képgenerálóhoz, felirat nélkül. Egy videós poszthoz adj forgatókönyvet másodpercre bontva.
+  - phase: "Mérés"
+    title: "Mi működött?"
+    prompt: |
+      Mondd meg, melyik három számot figyeljem a hónap végén, és melyiket ne (például a puszta kedvelésszámot). Adj egyszerű táblázatot, amelybe hetente beírom az adatokat. Írd meg, milyen eredménynél mit változtassak a következő hónapban, és melyik két posztot érdemes újra felhasználni más formában.

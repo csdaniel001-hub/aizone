@@ -1,0 +1,14 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>{{ site.name }}: útmutatók és AI újdonságok</title>
+<link>{{ site.url }}/</link>
+<atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+<description>{{ site.description }}</description>
+<language>hu</language>
+{% for u in library.updates %}<item><title>{{ u.title }}</title><link>{{ site.url }}{{ u.url }}</link><guid>{{ site.url }}{{ u.url }}</guid><pubDate>{{ u.date | rssDate }}</pubDate><description>{{ u.summary }}</description></item>
+{% endfor %}{% for g in library.guides %}<item><title>{{ g.title }}</title><link>{{ site.url }}{{ g.url }}</link><guid>{{ site.url }}{{ g.url }}</guid><pubDate>{{ g.date | rssDate }}</pubDate><description>{{ g.summary }}</description></item>
+{% endfor %}</channel></rss>

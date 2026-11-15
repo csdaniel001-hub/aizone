@@ -1,0 +1,42 @@
+---
+layout: base.njk
+pageType: page
+ogType: article
+pagination:
+  data: library.updates
+  size: 1
+  alias: u
+permalink: "{{ u.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }, { name: u.title, url: u.url }], site.url) }}
+<article>
+  <h1>{{ u.title }}</h1>
+  <p class="lead">{{ u.summary }}</p>
+  <p class="meta-row">{% if u.vendorPage %}<a href="{{ u.vendorPage.url }}">{{ u.vendor }} hírek</a>{% else %}<span>{{ u.vendor }}</span>{% endif %}<span>Megjelent: <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span>{% if u.toolObj %}<a href="{{ u.toolObj.url }}">{{ u.toolObj.name }} promptok</a>{% endif %}{% if u.updated and u.updated != u.date %}<span>Frissítve: <time datetime="{{ u.updated }}">{{ u.updated | huDate }}</time></span>{% endif %}</p>
+  {% if u.availability %}<p class="avail"><strong>Kinek érhető el?</strong> {{ u.availability }}</p>{% endif %}
+  {% if u.features %}
+  <section class="section">
+    <h2>Mi az újdonság?</h2>
+    <ul class="feature-list">{% for f in u.features %}<li><strong>{{ f.name }}</strong>{{ f.text }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <section class="section prose">{{ u.html | safe }}</section>
+  {% if u.sources %}
+  <section class="section sources"><h2>Források</h2><ul>{% for s in u.sources %}<li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a></li>{% endfor %}</ul><p>A bejegyzés a megjelenés napján ismert információkat foglalja össze; az elérhetőség és az árak azóta változhattak.</p></section>
+  {% endif %}
+</article>
+{% if u.relatedPrompts.length %}
+<section class="section">
+  <div class="section-head"><h2>Kapcsolódó promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
+  <div class="cards">{% for p in u.relatedPrompts %}{{ ui.card(p) }}{% endfor %}</div>
+</section>
+{% endif %}
+{% if u.more.length %}
+<section class="section">
+  <div class="section-head"><h2>További AI újdonságok</h2><a href="/ai-ujdonsagok/">Összes</a></div>
+  <ul class="news-list">{% for m in u.more %}<li><a href="{{ m.url }}"><span class="news-meta">{{ m.vendor }}, <time datetime="{{ m.date }}">{{ m.date | huDate }}</time></span><strong>{{ m.title }}</strong><span>{{ m.summary }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":{{ u.title | jsonScript | safe }},"description":{{ u.summary | jsonScript | safe }},"inLanguage":"hu","datePublished":"{{ u.date }}","dateModified":"{{ u.updated or u.date }}","image":"{{ site.url }}/assets/og.png","mainEntityOfPage":"{{ site.url }}{{ u.url }}","author":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"}}</script>

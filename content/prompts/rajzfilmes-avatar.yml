@@ -1,0 +1,83 @@
+title: 3D rajzfilmes avatar saját fotóból
+summary: "Animációs film stílusú avatar magadról közösségi profilra: felismerhető vonások, megadott ruha, háttér és hangulat."
+category: kepgeneralas
+ratio: "1:1"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [avatar, 3D, rajzfilm, profilkép]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts 3D animációs film stílusú avatart [KIINDULÁS].
+
+  A SZEREPLŐ ISMERTETŐJEGYEI, amelyeknek meg kell maradniuk: [ISMERTETŐJEGYEK]
+  ÖLTÖZET: [ÖLTÖZET]
+  ARCKIFEJEZÉS ÉS TARTÁS: [ARCKIFEJEZÉS]
+
+  STÍLUS: mai 3D animációs filmek világa, lágy, lekerekített formák, nagy, kifejező szemek, finoman stilizált arányok, puha anyaghatású bőr és haj. Ne legyen torz karikatúra, és ne legyen fotórealisztikus.
+  FÉNY: lágy stúdiófény elölről, finom kontúrfény a haj szélén.
+  HÁTTÉR: [HÁTTÉR]
+  KÉPKIVÁGÁS: mellkép, a szereplő középen, körbe vágva is jól mutat.
+
+  NE LEGYEN A KÉPEN: felirat, logó, vízjel, ismert rajzfilmfigura vagy annak jellegzetes vonásai, második szereplő.
+prompt_en: |
+  Create a 3D animated-film style avatar [KIINDULÁS].
+
+  IDENTIFYING FEATURES of the character that must be kept: [ISMERTETŐJEGYEK]
+  CLOTHING: [ÖLTÖZET]
+  EXPRESSION AND POSE: [ARCKIFEJEZÉS]
+
+  STYLE: the look of contemporary 3D animated films, soft rounded shapes, large expressive eyes, gently stylized proportions, soft-looking skin and hair. Not a distorted caricature, and not photorealistic.
+  LIGHTING: soft studio light from the front, subtle rim light on the edge of the hair.
+  BACKGROUND: [HÁTTÉR]
+  FRAMING: bust portrait, character centered, also works when cropped to a circle.
+
+  DO NOT INCLUDE: text, logos, watermark, any known cartoon character or its signature traits, a second character.
+fields_en:
+  - field: "KIINDULÁS"
+    label: "Based on"
+    value: "of a fictional woman in her twenties (if you upload your own photo: based on my uploaded photo)"
+  - field: "ISMERTETŐJEGYEK"
+    label: "Identifying features"
+    value: "long auburn hair in a ponytail, freckles, green eyes"
+  - field: "ÖLTÖZET"
+    label: "Clothing"
+    value: "a green hoodie"
+  - field: "ARCKIFEJEZÉS"
+    label: "Expression"
+    value: "a wide, friendly smile, head tilted slightly to the side"
+  - field: "HÁTTÉR"
+    label: "Background"
+    value: "plain pastel purple"
+example_input:
+  - field: KIINDULÁS
+    value: "egy kitalált, húszas éveiben járó nőről (saját fotó feltöltése esetén: a feltöltött fotóm alapján)"
+  - field: ISMERTETŐJEGYEK
+    value: "hosszú, vörösesbarna haj lófarokban, szeplők, zöld szem"
+  - field: ÖLTÖZET
+    value: "zöld kapucnis pulóver"
+  - field: ARCKIFEJEZÉS
+    value: "széles, barátságos mosoly, enyhén oldalra döntött fej"
+  - field: HÁTTÉR
+    value: "egyszínű pasztell lila"
+why: |
+  A rajzfilmes avatar akkor jó, ha stilizált, mégis rád ismernek róla. Ezt az ismertetőjegyek mezője gondoskodik: a modell ezeket a három-négy vonást tartja meg, minden mást a stílushoz igazít.
+
+  A prompt szándékosan nem nevez meg stúdiót vagy filmet. A stílust saját szavakkal írja le, így a kép nem egy létező szereplő másolata lesz.
+pitfalls:
+  - "Más ember fotójából csak az ő beleegyezésével készíts avatart, gyerekről készült képet pedig ne tölts fel nyilvános szolgáltatásba."
+  - "Ha a kép túlságosan egy ismert rajzfilmfigurára hasonlít, kérd újra más hajjal vagy ruhával; márkaként így nem használhatod."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. Saját fotóból a ChatGPT és a Gemini egyszerűbb, mert ott csak feltöltöd a képet."
+follow_ups:
+  - "Ugyanez a szereplő teljes alakban, integetve, átlátszó hatású fehér háttér előtt."
+  - "Készíts ebből négy hangulatjelet: nevet, meglepődik, gondolkodik, hüvelykujjat mutat."
+images:
+  - src: /assets/samples/rajzfilmes-avatar.webp
+    thumb: /assets/samples/rajzfilmes-avatar-s.webp
+    alt: "3D rajzfilmes stílusú avatar egy vörös hajú, zöld szemű, zöld kapucnis pulóvert viselő mosolygó lányról lila háttér előtt"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1254
+    height: 1254

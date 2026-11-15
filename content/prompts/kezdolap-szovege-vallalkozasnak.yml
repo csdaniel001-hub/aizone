@@ -1,0 +1,85 @@
+title: Kezdőlap szövege vállalkozásnak
+summary: "A kezdőlap első képernyőjétől a láblécig: címsor, ami megmondja, mit csinálsz és kinek, rövid blokkok bizonyítékkal, és egyetlen világos felhívás. Üres marketingmondatok nélkül."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [honlapkészítés, kezdőlap, szövegírás, weboldal, vállalkozás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írd meg a honlapom kezdőlapjának szövegét. Csak a megadott tényekből dolgozz.
+
+  Mit csinálok, kinek, hol: [VÁLLALKOZÁS]
+  Amiért engem választanak (konkrétumok): [ERŐSSÉGEK]
+  Bizonyítékok (vélemények, számok, referenciák, végzettség): [BIZONYÍTÉKOK]
+  Amit a látogatónak tennie kellene: [CÉL]
+  A leggyakoribb kérdés vagy félelem, mielőtt megkeresnek: [KÉTELYEK]
+  Hangnem, tegezés vagy magázás: [HANGNEM]
+
+  Kérem blokkonként:
+  1. Fő címsor (legfeljebb 10 szó): mit csinálok és kinek. Három változatban. Alá egy mondat és a gomb felirata.
+  2. Három-négy rövid blokk a szolgáltatásokról vagy előnyökről: címsor és két mondat. Előny helyett eredményt írj, a látogató szemszögéből.
+  3. „Hogyan működik” rész három-négy lépésben.
+  4. Bizonyíték: hogyan mutassam be a megadott véleményeket, számokat.
+  5. Válasz a leggyakoribb kételyre, két-három mondatban.
+  6. Záró felhívás és a gomb felirata.
+  7. A keresőnek: oldalcím (legfeljebb 60 karakter) és leírás (legfeljebb 155 karakter).
+
+  Tilos: „Üdvözöljük honlapunkon”, „minőség”, „megbízhatóság”, „ügyfélközpontú”, „több éves tapasztalat” szám nélkül, és minden állítás, amit nem adtam meg. A gomb felirata azt mondja, ami a kattintás után történik. Ahol hiányzik a bizonyíték, jelöld, mit kellene beszereznem.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kutyakozmetika Szegeden, kis és közepes testű kutyáknak, egyedül dolgozom"
+  - field: ERŐSSÉGEK
+    value: "Egyszerre egy kutya van bent, nincs kennel és várakoztatás; félős kutyákkal is türelmesen dolgozom; a gazdi küldhet fotót, milyen fazont szeretne"
+  - field: BIZONYÍTÉKOK
+    value: "Kutyakozmetikus végzettség, 6 éve csinálom, 4,9-es Google-értékelés 130 véleményből"
+  - field: CÉL
+    value: "Foglaljanak időpontot online"
+  - field: KÉTELYEK
+    value: "A kutyám fél a kozmetikustól; mennyi ideig lesz bent"
+  - field: HANGNEM
+    value: "Barátságos, tegező"
+example_tool: Claude
+example_output: |
+  **Fő címsor, három változat**
+  1. Kutyakozmetika Szegeden, ahol egyszerre csak egy kutya van bent
+  2. Nyugodt kutyakozmetika kis és közepes testű kutyáknak
+  3. Kozmetika félős kutyáknak is, kennel és várakozás nélkül
+
+  *Alatta:* Nincs zsúfolt váró, nincs kennel. A kutyád végig velem van, te pedig pontosan tudod, mikor jöhetsz érte.
+  *Gomb:* Időpontot foglalok
+
+  **Blokkok**
+  - **Egyszerre egy kutya.** Amíg a tiéd bent van, csak vele foglalkozom. Nem ugatják körbe, nem vár ketrecben.
+  - **Félős kutyáknak is.** Az első alkalommal ismerkedünk; ha kell, szünetet tartunk. Nem siettetem.
+  - **Olyan lesz, amilyet kérsz.** Foglaláskor küldhetsz fotót a fazonról, így nem ér meglepetés.
+
+  **Hogyan működik**
+  1. Kiválasztod az időpontot online.
+  2. Megírod, mit szeretnél, és amit a kutyádról tudnom kell.
+  3. Elhozod; megbeszéljük, mikorra készül el.
+  4. Üzenek, amikor jöhetsz érte.
+
+  **Bizonyíték:** „4,9 csillag 130 Google-véleményből” nagy betűvel, alatta két-három rövid idézet a gazdiktól (kérj engedélyt a név használatához). Mellé: „Végzett kutyakozmetikus, hat éve.”
+
+  **A kételyre:** „Fél a kutyád a kozmetikustól? Sok vendégem így érkezett. Mivel egyedül van bent, és nem sietünk, a legtöbben néhány alkalom után nyugodtan jönnek. Az időtartamot foglaláskor megbeszéljük.” *Hiányzik:* a jellemző időtartam fajtánként; ha megadod, konkrétabb lesz.
+
+  **Záró felhívás:** Nézd meg a szabad időpontokat. *Gomb:* Szabad időpontok
+
+  **Keresőnek**
+  - Oldalcím: Kutyakozmetika Szeged, félős kutyáknak is, egyszerre egy kutya
+  - Leírás: Nyugodt kutyakozmetika Szegeden kis és közepes testű kutyáknak. Kennel és várakozás nélkül, 4,9-es értékeléssel. Foglalj időpontot online.
+why: |
+  A kezdőlapok többsége a cégről szól, pedig a látogató a saját gondjával érkezik. A prompt minden blokkot a látogató szemszögéből írat meg, és letiltja azokat a szavakat, amelyeket mindenki használ, ezért semmit nem jelentenek.
+
+  A címsor három változata és a „mi hiányzik” jelzés miatt nem egy kész szöveget kapsz, hanem olyat, amit a saját adataiddal erősebbé tehetsz.
+pitfalls:
+  - "Vevői véleményt névvel csak az érintett engedélyével tegyél ki; a szöveget ne írd át, legfeljebb rövidítsd."
+  - "Amit a kezdőlap ígér, azt számon kérik. Ne maradjon benne olyan állítás, amit a modell tett hozzá."
+  - "A kereső oldalcímét és leírását a honlapkészítő SEO-beállításainál kell megadnod, nem a szövegben."
+tool_tips:
+  - tool: Wix, Webnode, WordPress
+    tip: "A szöveget blokkonként illeszd be, és nézd meg telefonon is. A címsor mobilon ne törjön négy sornál többre."
+follow_ups:
+  - "Írd meg ugyanebben a hangnemben a Rólam oldalt, 150 szóban."
+  - "Írj öt gyakori kérdést és választ az oldal aljára."

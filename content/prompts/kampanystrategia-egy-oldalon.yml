@@ -1,0 +1,78 @@
+title: Kampánystratégia egy oldalon
+summary: 'Üzleti célból visszafelé építi fel a kampányt: mérhető cél, célcsoport, üzenet, csatornák, költségkeret-elosztás és mérési terv. A feltevéseket külön jelöli, hogy lásd, min áll vagy bukik a terv.'
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- marketing
+- kampány
+- stratégia
+- költségkeret
+- mérés
+published: '2026-11-15'
+published_at: "2026-11-15T17:50:00"
+updated: '2026-11-15'
+prompt: |
+  Készíts kampánystratégiát tapasztalt marketingstratégaként. Az üzleti célból indulj, és csak utána jöjjön a csatorna.
+
+  Termék vagy szolgáltatás: [TERMÉK]
+  Üzleti cél, számmal és határidővel: [CÉL]
+  Célcsoport és amit tudunk róla: [CÉLCSOPORT]
+  Költségkeret és időtartam: [KERET ÉS IDŐ]
+  Korábbi kampányok tanulságai, számokkal ha vannak: [EDDIGI EREDMÉNYEK]
+  Megkötések (márka, jog, kapacitás): [MEGKÖTÉSEK]
+
+  Ezt kérem, ebben a sorrendben:
+  1. A cél lebontása: mennyi megkeresés, kosár vagy ajánlatkérés kell az üzleti célhoz. Írd ki a számítást és a feltételezett arányokat.
+  2. Egyetlen fő üzenet és legfeljebb három bizonyíték, amely alátámasztja.
+  3. Csatornák szerepe a vásárlási út szerint (figyelem, mérlegelés, döntés). Minden csatornánál: mi a dolga, és miért éppen ez.
+  4. Költségkeret-elosztás százalékban, indoklással, és mennyit tartanék tartalékban tesztelésre.
+  5. Mérési terv: egy fő mutató, legfeljebb négy segédmutató, és melyik heti számnál kell beavatkozni.
+  6. Ütemterv hetekre bontva.
+  7. A három legkockázatosabb feltevés, és hogyan ellenőrizném olcsón az első két hétben.
+
+  Amit nem tudsz, azt ne találd ki: jelöld „feltevés” szóval, és írd mellé, milyen adat döntené el. Piaci átlagokra csak akkor hivatkozz, ha megjelölöd, hogy becslés.
+example_input:
+- field: TERMÉK
+  value: Online könyvelőprogram egyéni vállalkozóknak, havi 4900 Ft
+- field: CÉL
+  value: 300 új fizető előfizető március 31-ig
+- field: CÉLCSOPORT
+  value: Kezdő egyéni vállalkozók, főleg szolgáltatók; a könyvelőjüket drágállják, a NAV-tól tartanak
+- field: KERET ÉS IDŐ
+  value: 2,4 millió Ft, 10 hét
+- field: EDDIGI EREDMÉNYEK
+  value: Facebook-hirdetésből 14 napos próbaidőszakra 2100 Ft-ért jön regisztráció, ebből 18% fizet elő
+- field: MEGKÖTÉSEK
+  value: Adótanácsadást nem ígérhetünk; egy fő marketinges van
+example_tool: Claude
+example_output: |
+  **1. A cél lebontása**
+  300 előfizető 18%-os próba-előfizető aránnyal kb. 1670 próbaregisztrációt jelent. 2100 Ft-os regisztrációs költséggel ez 3,5 millió Ft, vagyis a keret a mostani arányokkal **nem elég**. Két kar van: az arány javítása 18-ról 25%-ra (ekkor 1200 regisztráció, 2,5 millió Ft), vagy olcsóbb regisztráció.
+
+  **2. Fő üzenet**
+  „Számlától az adóbevallásig egy helyen, könyvelő nélkül is átlátod.” Bizonyíték: próbaidő kártya nélkül, NAV-kapcsolat, ügyfélvélemények.
+
+  **4. Keret**
+  - 55% bevált Facebook-kampány
+  - 20% keresőhirdetés döntési szándékú kifejezésekre
+  - 15% a próbaidő alatti e-mail-sorozat és bemutató videók (ez javítja a 18%-ot)
+  - 10% tartalék tesztre
+
+  **7. Legkockázatosabb feltevések**
+  1. *Feltevés:* a próba-előfizető arány e-mail-sorozattal 25%-ra emelhető. Ellenőrzés: az első két hét regisztrálóinak fele kap sorozatot, fele nem.
+why: |
+  A legtöbb kampányterv a csatornával kezd, és a végén derül ki, hogy a számok nem jönnek ki. Ez a prompt megfordítja a sorrendet: előbb kiszámoltatja, mennyi megkeresés kell a célhoz, és ha a keret kevés, azt már az első pontban látod.
+
+  A „feltevés” jelölés azért fontos, mert a modell hajlamos magabiztos piaci átlagokat mondani. Így a kitalált szám nem keveredik a tieddel.
+pitfalls:
+- A modell a te számaidból dolgozik. Ha az arányaid pontatlanok, a terv is az lesz; a lebontást ellenőrizd a saját adataidon.
+- A csatornajavaslat általános tudásra épül, a te piacodat nem ismeri. Kezeld kiindulópontként, ne kész médiatervként.
+- Bizalmas üzleti számot csak olyan eszközbe írj, amelyet a céged engedélyez.
+follow_ups:
+- Írd meg a 2. pont üzenetére épülő három hirdetésszöveget, három különböző belépési ponttal.
+- Készíts heti jelentéssablont az 5. pont mutatóival.

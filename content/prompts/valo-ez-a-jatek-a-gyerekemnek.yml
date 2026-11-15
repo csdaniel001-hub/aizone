@@ -1,0 +1,74 @@
+title: Való ez a játék a gyerekemnek?
+summary: "Szülőknek: a modell nem dönt helyetted, hanem megmondja, mit nézz meg a korhatáron túl (csevegés, vásárlás, játékidő), és segít szabályokat megbeszélni a gyerekkel."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [játék, gyerek, szülő, korhatár, képernyőidő]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Szülőként szeretném eldönteni, hogy egy játék való-e a gyerekemnek. Segíts végiggondolni; a döntés az enyém.
+
+  A játék és a platform: [JÁTÉK]
+  A gyerek kora, és amit róla tudni érdemes: [GYEREK]
+  Miért szeretné (barátok, videók, kíváncsiság): [MIÉRT KÉRI]
+  Ami engem aggaszt: [AGGÁLYAIM]
+  Ami nálunk szabály a képernyő körül: [SZABÁLYAINK]
+
+  Kérem:
+  1. Mondd el, amit a játékról biztosan tudsz: műfaj, tartalom, van-e benne online csevegés, vásárlás, idegenekkel közös játék. Amit nem tudsz biztosan, azt jelöld, és mondd meg, hol nézzek utána (korhatár-besorolás, a bolt adatlapja, szülői beállítások).
+  2. Adj ellenőrzőlistát öt-hat ponttal: mit nézzek meg magam, mielőtt döntök. Köztük legyen az is, hogy üljek le mellé húsz percre.
+  3. Sorold fel a kockázatokat a tartalmon túl: játékon belüli vásárlás, ismeretlenekkel csevegés, időhúzó mechanikák.
+  4. Milyen szülői beállításokat keressek a platformon (költési korlát, csevegés, játékidő), általánosságban.
+  5. Adj három-négy közös szabályt, amelyet a gyerekkel együtt megbeszélhetünk, az ő korának megfelelő megfogalmazásban.
+  6. Ha nemet mondok: hogyan mondjam el úgy, hogy megértse az okát, és mit ajánlhatok helyette.
+
+  Ne ijesztgess, és ne is bagatellizálj. Ne ítéld meg a gyerekemet vagy a nevelésemet. Ha a játékot nem ismered eléggé, mondd meg nyíltan.
+example_input:
+  - field: JÁTÉK
+    value: "Egy népszerű online lövöldözős játék, konzolon"
+  - field: GYEREK
+    value: "10 éves fiú, könnyen felhúzza magát, ha veszít"
+  - field: MIÉRT KÉRI
+    value: "Az osztályból szinte mindenki játszik, a szünetben erről beszélnek"
+  - field: AGGÁLYAIM
+    value: "Az erőszak, az idegenekkel beszélgetés, és hogy nem tudja majd abbahagyni"
+  - field: SZABÁLYAINK
+    value: "Hétköznap napi egy óra képernyő, este nyolc után semmi"
+example_tool: Claude
+example_output: |
+  **Amit erről a típusról tudni lehet:** az online lövöldözős játékokban jellemzően más játékosok ellen kell küzdeni, van hangos és szöveges csevegés, és vásárolni lehet kinézeteket. A konkrét játék korhatárát és beállításait nem tudom biztosan: nézd meg a dobozon vagy a bolt adatlapján a korhatár-besorolást és a tartalomleírást.
+
+  **Mielőtt döntesz**
+  1. Nézd meg a korhatár-besorolást és azt, miért kapta.
+  2. Nézz meg tíz perc játékmenetet videón.
+  3. Ülj le mellé húsz percre, amikor egy barátjánál vagy nálatok kipróbálja.
+  4. Nézd meg a konzol szülői beállításait: mit lehet korlátozni.
+  5. Kérdezd meg két osztálytárs szülőjét, náluk mi a szabály.
+
+  **Kockázatok a tartalmon túl**
+  - **Csevegés idegenekkel:** ez általában kikapcsolható, vagy csak barátokra szűkíthető.
+  - **Vásárlás:** kártyaadat ne legyen elmentve; állíts be költési korlátot.
+  - **„Még egy kör”:** a menetek rövidek, ezért nehéz abbahagyni. Nála, aki nehezen viseli a vereséget, ez a legfontosabb pont.
+
+  **Közös szabályok**
+  1. „Csak azokkal beszélsz, akiket ismersz az iskolából.”
+  2. „Az óra lejárta előtt tíz perccel szólok; a megkezdett kört befejezheted, újat nem indítasz.”
+  3. „Ha valaki csúnyán beszél veled, szólsz nekem, és nem leszel bajban.”
+  4. „Ha nagyon felhúzod magad, aznapra vége, és másnap újra próbálhatod.”
+
+  **Ha nemet mondasz:** „Tudom, hogy mindenki játszik vele, és rossz kimaradni. Most még nem, mert ez nagyobbaknak készült. Tizenkét évesen újra megbeszéljük.” Helyette: közös játék a barátokkal nálatok, a korának való címmel.
+why: |
+  A korhatár csak a tartalmat nézi; a szülők valódi aggodalma legtöbbször a csevegés, a költés és az, hogy a gyerek nem tudja letenni. A prompt ezeket külön végigveszi, és nem ítéletet ad, hanem ellenőrzőlistát és megbeszélhető szabályokat.
+
+  A „mondd meg, ha nem ismered” kérés azért kell, mert a modell a játékok beállításairól könnyen elavult vagy pontatlan adatot mond.
+pitfalls:
+  - "A modell tévedhet a konkrét játék tartalmában és beállításaiban. A korhatárt és a szülői felügyeletet mindig a hivatalos forrásban nézd meg."
+  - "A gyerek teljes nevét, iskoláját és más azonosító adatát ne írd be."
+  - "A technikai korlát nem pótolja a beszélgetést; a szabályok akkor működnek, ha a gyerek érti az okukat."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha van webes keresés, kérd meg, hogy nézze meg a játék aktuális korhatár-besorolását és a platform szülői beállításainak leírását, forrással."
+follow_ups:
+  - "Ajánlj három hasonló hangulatú, de fiatalabbaknak való játékot, amit a barátaival együtt játszhat."
+  - "Írd meg a szabályainkat egy rövid, közösen aláírható „játékszerződésként”."

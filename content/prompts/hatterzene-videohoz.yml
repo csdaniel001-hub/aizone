@@ -1,0 +1,70 @@
+title: Instrumentális háttérzene videóhoz
+summary: "Ének nélküli zene videó, podcast vagy stream alá: a prompt a tartalomhoz igazítja a tempót és a hangszerelést, úgy, hogy a zene ne nyomja el a beszédet."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [Suno, háttérzene, instrumentális, videó, podcast]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj stílusleírást instrumentális háttérzenéhez, amelyet a Sunóval készítek. Az angol leírást a Style mezőbe teszem, ének nélkül.
+
+  Mihez kell a zene: [TARTALOM]
+  Van-e alatta beszéd, és milyen hangon: [BESZÉD]
+  Hangulat, amit a nézőben keltenék: [HANGULAT]
+  Hossz, és kell-e ismételhetőnek lennie: [HOSSZ]
+  A csatornám vagy márkám stílusa: [STÍLUSOM]
+  Amit kerülnék: [KERÜLENDŐ]
+
+  Kérem:
+  1. Három angol stílusleírást, mindegyik tartalmazza, hogy instrumentális, ének nélkül. Sorrend: műfaj, hangulat, tempó, hangszerek, hangzás.
+  2. Ha beszéd megy alatta: a zene hagyjon helyet a beszédhangnak. Kevés dallam a középső tartományban, egyenletes hangerő, nincs hirtelen váltás. Írd meg, melyik változat mennyire „tolakodó”.
+  3. Javasolj szerkezetet a hosszhoz: bevezetés, fő rész, lezárás; és hogy hol érdemes vágni, ha rövidebb kell.
+  4. Adj tanácsot a hangerőhöz a videószerkesztőben (általános elv, nem pontos érték).
+  5. Mondd meg, mit ellenőrizzek, mielőtt közzéteszem (jogok, a platform szabályai).
+
+  Előadó vagy létező dal nevét ne használd. Ha a tartalomhoz jobban illene a csend vagy csak egy rövid szignál, mondd meg.
+example_input:
+  - field: TARTALOM
+    value: "Tízperces főzős videó, nyugodt tempójú, közeli képekkel"
+  - field: BESZÉD
+    value: "Végig narráció megy, női hang"
+  - field: HANGULAT
+    value: "Otthonos, nyugodt, kicsit játékos"
+  - field: HOSSZ
+    value: "Két-három perc, ismételve használnám"
+  - field: STÍLUSOM
+    value: "Természetes, meleg színek, lassú vágások"
+  - field: KERÜLENDŐ
+    value: "Ukulelés-fütyülős reklámzene"
+example_tool: Claude
+example_output: |
+  **1. A legvisszafogottabb (beszéd alá a legjobb)**
+  `instrumental, no vocals, lo-fi jazz hop, cozy and calm, 80 BPM, soft electric piano, brushed drums, warm upright bass, vinyl texture, steady and unobtrusive`
+
+  **2. Játékosabb**
+  `instrumental, no vocals, light acoustic folk, warm and playful, 95 BPM, nylon guitar, soft marimba, gentle shaker, minimal melody, kitchen morning mood`
+  Kicsit több dallam; a narráció szüneteiben érvényesül, alatta halkítsd.
+
+  **3. Elegánsabb**
+  `instrumental, no vocals, minimal piano and strings, gentle and homely, 70 BPM, felt piano, soft pizzicato, airy pads, slow build, no sudden changes`
+
+  **Szerkezet:** rövid, négy-nyolc ütemes bevezetés, egyenletes fő rész, lecsengő lezárás. Ismétléshez a fő rész közepéből vágj ki egy szakaszt, ahol nincs váltás, és finom áttűnéssel illeszd össze.
+
+  **Hangerő:** a zene annyira legyen halk, hogy lehunyt szemmel minden szót érts. Ha a narráció megáll, kicsit felhúzhatod.
+
+  **Közzététel előtt:** nézd meg, hogy a Suno-csomagod engedi-e a felhasználást bevételt hozó videóban, és tartsd meg a generálás adatait arra az esetre, ha a platform rákérdez.
+why: |
+  A háttérzene akkor jó, ha nem veszed észre. A beszédhang és a dallamhangszerek ugyanabban a tartományban szólnak, ezért a túl dallamos zene elnyomja a narrációt. A prompt külön kéri, hogy a leírás hagyjon helyet a beszédnek, és megmondja, melyik változat mennyire visszafogott.
+
+  A szerkezeti és vágási tanács miatt egy kétperces zenéből tízperces videó alá is jut.
+pitfalls:
+  - "A felhasználási jog a Suno-előfizetéstől függ; az ingyenes csomaggal készült zene kereskedelmi használata korlátozott lehet. Ellenőrizd a feltételeket."
+  - "A videómegosztók automatikus jogkezelése AI-zenénél is jelezhet. Őrizd meg, mikor és mivel készült."
+  - "Az „instrumentális” kérés ellenére néha hallatszik énekhang; ilyenkor generálj újat, vagy kapcsold be az instrumentális opciót."
+tool_tips:
+  - tool: Suno
+    tip: "Használd az Instrumental kapcsolót is, ne csak a leírásban kérd. A Lyrics mezőt hagyd üresen."
+follow_ups:
+  - "Írj leírást egy ötmásodperces szignálhoz ugyanebben a hangulatban, a videó elejére."
+  - "Kell egy lendületesebb változat a gyorsított részek alá. Ugyanaz a hangszerelés, gyorsabb tempó."

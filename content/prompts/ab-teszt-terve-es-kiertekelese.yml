@@ -1,0 +1,72 @@
+title: A/B teszt terve és kiértékelése
+summary: 'Hipotézisből tesztet tervez: mit mérsz, mekkora forgalom kell, meddig fusson, és előre rögzíti, mikor mi számít eredménynek. Ha már vannak adataid, segít kiolvasni őket túlértelmezés nélkül.'
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- marketing
+- A/B teszt
+- konverzió
+- kísérlet
+- mérés
+published: '2026-11-15'
+published_at: "2026-11-15T17:50:03"
+updated: '2026-11-15'
+prompt: |
+  Segíts megtervezni és kiértékelni egy A/B tesztet kísérlettervezésben jártas elemzőként.
+
+  Mit tesztelek és hol: [TESZT TÁRGYA]
+  Miért gondolom, hogy a változat jobb lesz: [FELTEVÉS]
+  Jelenlegi számok (heti látogató, jelenlegi arány): [ALAPADATOK]
+  Mit tekintek eredménynek: [FŐ MUTATÓ]
+  Meglévő eredmények, ha a teszt már fut vagy lefutott: [EREDMÉNYEK]
+
+  Terv:
+  1. Fogalmazd meg a hipotézist így: „Ha ezt változtatjuk, akkor ez a mutató ennyivel nő, mert…”.
+  2. Fő mutató, legfeljebb két őrmutató (aminek nem szabad romlania), és ami nem számít.
+  3. Mekkora a legkisebb különbség, amelyért érdemes bevezetni, és ehhez nagyságrendileg mekkora minta kell. Írd le a számítás menetét és a feltételezéseket; a pontos számot kalkulátorral ellenőrizzem.
+  4. Meddig fusson a teszt a megadott forgalommal, teljes hetekben.
+  5. Előre rögzített döntési szabály: mikor vezetjük be, mikor vetjük el, mikor nincs döntés.
+  6. Mi ronthatja el a tesztet az én esetemben (szezon, kampány, újdonsághatás, több változtatás egyszerre).
+
+  Ha eredményt is adtam: mondd meg, mit lehet belőle állítani, és mit nem. Ne nevezz győztest, ha a minta kevés vagy a teszt idő előtt állt le. Ha a forgalom túl kicsi egy értelmes teszthez, mondd meg, és javasolj mást.
+example_input:
+- field: TESZT TÁRGYA
+  value: 'Webshop kosároldal: a „Tovább a pénztárhoz” gomb fölé kerül a szállítási díj és a várható érkezés'
+- field: FELTEVÉS
+  value: A vevők a pénztárban szembesülnek a szállítási díjjal, és ott lépnek ki
+- field: ALAPADATOK
+  value: Heti 4200 kosárlátogatás, 31% jut el a rendelésig
+- field: FŐ MUTATÓ
+  value: Kosárból leadott rendelés aránya
+- field: EREDMÉNYEK
+  value: '9 nap után: A 2710 látogató, 840 rendelés; B 2695 látogató, 889 rendelés'
+example_tool: Claude
+example_output: |
+  **1. Hipotézis:** Ha a szállítási díj és az érkezés már a kosárban látszik, a rendelési arány 31%-ról legalább 33%-ra nő, mert a díj nem a pénztárban éri meglepetésként a vevőt.
+
+  **3. Minta:** 31% körüli aránynál 2 százalékpontos különbség megbízható kimutatásához változatonként nagyságrendileg 8000 látogató kell (95%-os megbízhatóság, 80%-os erő feltételezésével). Kalkulátorral ellenőrizd.
+
+  **4. Futási idő:** heti 4200 látogatóval ez kb. 4 teljes hét.
+
+  **A mostani eredményről**
+  - A: 31,0%, B: 33,0%. A különbség az elvárt irányba mutat.
+  - **Amit nem állíthatsz:** hogy B nyert. 9 nap nem teljes hét, a minta a szükségesnek harmada, és ekkora eltérés ennyi adatnál véletlenből is kijöhet.
+  - **Teendő:** fusson tovább a 4. hét végéig, közben ne nézz rá döntési szándékkal.
+
+  **6. Kockázat:** ha a teszt alatt ingyenes szállítási akció indul, az a B változat hatását elmossa.
+why: |
+  A leggyakoribb hiba, hogy a tesztet akkor állítják le, amikor éppen jól néz ki. A prompt a döntési szabályt előre rögzítteti, és a meglévő eredménynél külön kimondja, mit nem lehet állítani.
+
+  A mintaméretnél a modell a számítás menetét mutatja meg, a pontos számot kalkulátorra bízza, mert a fejszámolásban tévedhet.
+pitfalls:
+- A mintaméret-becslést mindig ellenőrizd egy A/B teszt kalkulátorral; a modell számolása nagyságrendi.
+- Kis forgalmú oldalon a teszt hónapokig futna. Ilyenkor a vevői interjú vagy a nagyobb, merészebb változtatás többet ér.
+- Egyszerre egy dolgot változtass, különben nem tudod, minek köszönhető a különbség.
+follow_ups:
+- Írj rövid összefoglalót a vezetőségnek a teszt állásáról, a bizonytalanságot is kimondva.
+- Adj öt további tesztötletet a kosároldalra, a várható hatás szerint rangsorolva.

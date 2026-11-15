@@ -1,0 +1,74 @@
+title: Asztali szerepjáték, kaland egy estére
+summary: "Mesélőknek: egyestés kaland vázlata a csapatodra szabva, nyitójelenettel, három helyszínnel, szereplőkkel és tartaléktervvel arra, ha a játékosok egészen másfelé indulnak."
+category: gaming
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [szerepjáték, TTRPG, mesélő, kaland, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Mesélő vagyok, és egyestés kalandot szeretnék az asztali szerepjátékos csapatomnak.
+
+  Rendszer és világ: [RENDSZER]
+  A csapat (hányan, milyen karakterek, hányadik szint): [CSAPAT]
+  Mennyi időnk van: [IDŐ]
+  Hangulat és téma: [HANGULAT]
+  Amit a játékosaim szeretnek és amit nem: [JÁTÉKOSOK]
+  Amit mindenképp szeretnék benne látni: [KÉRÉSEM]
+
+  Írd meg a kaland vázlatát így:
+  1. Alaphelyzet három mondatban: mi történt, mit akar az ellenfél, mi lesz, ha a csapat nem tesz semmit.
+  2. Nyitójelenet, amely azonnal cselekvésre készteti a játékosokat.
+  3. Három helyszín. Mindegyiknél: mit látnak, mi a kihívás (harc, rejtvény, társalgás), és legalább két különböző megoldás.
+  4. Három nem játékos szereplő: név, mit akar, mit titkol, egy jellegzetes szokás vagy mondat.
+  5. Befejezés két változatban, a csapat döntéseitől függően.
+  6. Tartalékterv: mit teszek, ha a játékosok kihagynak egy helyszínt vagy egészen másfelé mennek.
+  7. Időbeosztás, hogy beleférjen az estébe, és mit hagyjak ki, ha csúszunk.
+
+  A játékszabályok számait (életerő, nehézségi fok) ne találd ki pontosan; add meg, hogy „könnyű, közepes, nehéz”, a számokat én állítom be. Ismert, kiadott kalandok cselekményét ne vedd át.
+example_input:
+  - field: RENDSZER
+    value: "Fantasy szerepjáték, saját világ, kikötőváros"
+  - field: CSAPAT
+    value: "Négy játékos, 3. szint: harcos, tolvaj, pap, varázsló"
+  - field: IDŐ
+    value: "Kb. 3,5 óra"
+  - field: HANGULAT
+    value: "Nyomozás, egy kis humorral"
+  - field: JÁTÉKOSOK
+    value: "Szeretnek alkudozni és trükközni; a hosszú harcot unják"
+  - field: KÉRÉSEM
+    value: "Legyen benne egy hajó és egy erkölcsi döntés a végén"
+example_tool: Claude
+example_output: |
+  **Alaphelyzet:** a kikötő világítótornyának lángja három éjszaka óta zölden ég, és azóta két hajó futott zátonyra. Valaki szándékosan téríti el őket, hogy kifossza a roncsokat. Ha a csapat nem lép, holnap éjjel a gabonaszállító is odavész, és a város éhezni fog.
+
+  **Nyitójelenet:** a kocsmában egy csuromvizes matróz esik be az ajtón, a csapat asztalára dob egy zölden világító lámpaüveget, és elájul.
+
+  **Helyszínek**
+  1. **Halpiac hajnalban.** Valaki olcsón árul ládákat a zátonyra futott hajóról. *Kihívás:* társalgás. Megoldás: alku, megfélemlítés, vagy a tolvaj követi az árust.
+  2. **A világítótorony.** Az őr be van zárva a saját pincéjébe. *Kihívás:* rejtvény (a lencse átállítása). Megoldás: a szerkezet megfejtése, vagy a pap rájön, hogy a zöld üveg templomi ablakból való.
+  3. **A „Sirály” fedélzete.** A fosztogatók hajója a zátony mögött. *Kihívás:* közepes harc, de elkerülhető álruhával vagy a rakomány felgyújtásával.
+
+  **Szereplők**
+  - **Borka, halárus:** adósságból csinálja; titkolja, hogy a lánya a hajón van. Mindig a kötényébe törli a kezét.
+  - **Odó, toronyőr:** szégyelli, hogy részegen engedte be őket. „Én csak egy pohárral…”
+  - **Vész kapitány:** a fosztott gabonát a szegénynegyedben osztja szét.
+
+  **Befejezés:** feladják a kapitányt (a város hálás, a szegénynegyed éhezik), vagy futni hagyják (fordítva).
+
+  **Tartalékterv:** ha kihagyják a piacot, a lámpaüveg vezet a templomhoz. **Idő:** 30 + 50 + 50 + 60 perc, 20 perc tartalék; csúszásnál a torony rejtvénye rövidíthető.
+why: |
+  Az üres „írj egy kalandot” kérésre sablonos tömlöc születik. A prompt a csapatodból indul ki: kik játszanak, mit szeretnek, mennyi az idő. A helyszíneknél kötelező a legalább kétféle megoldás, mert a játékosok szinte soha nem azt csinálják, amire a mesélő számít.
+
+  A számokat szándékosan nem kéri a modelltől: a szabályrendszerek értékeiben gyakran téved, a nehézséget viszont te ismered a legjobban.
+pitfalls:
+  - "A modell szabályismerete pontatlan lehet. A szörnyek értékeit és a varázslatokat mindig a szabálykönyvből vedd."
+  - "A kiadott kalandmodulok szövege szerzői jogi védelem alatt áll; a modellt saját történetre kérd, ne egy létező kaland átírására."
+  - "Érzékeny témáknál (erőszak, veszteség) előbb beszéld meg a csapattal, mi fér bele."
+tool_tips:
+  - tool: Claude
+    tip: "Hosszabb kampányhoz egy projektbe töltsd fel a világod leírását, így a következő kalandok is következetesek maradnak."
+follow_ups:
+  - "Írj felolvasható leírást a nyitójelenethez és a három helyszínhez, egyenként 3-4 mondatban."
+  - "A csapat futni hagyta a kapitányt. Mi legyen a következő kaland kiindulópontja?"

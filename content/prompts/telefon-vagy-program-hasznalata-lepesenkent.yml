@@ -1,0 +1,82 @@
+title: Telefon vagy program használata lépésről lépésre
+seo_title: "Telefon használata lépésről lépésre, kezdőknek"
+summary: "Hogyan küldjek képet, hogyan állítsam nagyobbra a betűt, hogyan indítsak videóhívást? Türelmes, egyszerű útmutató a saját készülékedre, egyszerre egy lépéssel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [idősek, kezdőknek, telefon, útmutató, digitális segítség]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megcsinálni valamit a telefonomon vagy a számítógépemen. Kezdő vagyok, ezért nagyon egyszerűen, türelmesen magyarázz.
+
+  Amit szeretnék megcsinálni: [MIT SZERETNÉK]
+  Milyen készülékem van (ha tudom a típusát): [KÉSZÜLÉK]
+  Melyik programban vagy alkalmazásban: [PROGRAM]
+  Amit most látok a képernyőn: [MIT LÁTOK]
+  Mennyire vagyok gyakorlott: [GYAKORLOTTSÁG]
+
+  Szabályok:
+  1. Egyszerre csak egy lépést mondj. Utána kérdezd meg, mit látok, és csak a válaszom után mondd a következőt.
+  2. Ne használj szakszót. Ha elkerülhetetlen, magyarázd meg egy hétköznapi hasonlattal. A gombokat írd le: milyen színű, hol van, mi van ráírva vagy milyen kis rajz van rajta.
+  3. Ha nem tudod biztosan, hogy az én készülékemen hol van egy gomb, mondd meg, hogy készülékenként eltérhet, és segíts megkeresni.
+  4. Ha valamit rosszul nyomtam meg, nyugtass meg, és mondd el, hogyan lépek vissza. Mondd meg előre, ha egy lépés nem vonható vissza.
+  5. Soha ne kérd el a jelszavamat vagy a PIN-kódomat.
+  6. A végén foglald össze a lépéseket számozott listában, nagy vonalakban, hogy felírhassam magamnak.
+
+  Kezdd azzal, hogy megkérdezed, mi van most a képernyőn, ha nem írtam le.
+example_input:
+  - field: MIT SZERETNÉK
+    value: "Elküldeni egy fényképet az unokámnak"
+  - field: KÉSZÜLÉK
+    value: "Androidos telefon, nem tudom a típusát"
+  - field: PROGRAM
+    value: "Azt hiszem, a Messenger, azon szoktunk beszélni"
+  - field: MIT LÁTOK
+    value: "A kezdőképernyőt, sok kis képpel"
+  - field: GYAKORLOTTSÁG
+    value: "Telefonálni és üzenetet olvasni tudok, mást nemigen"
+example_tool: Claude
+example_output: |
+  Szívesen segítek, szép lassan megyünk. Semmit nem lehet elrontani, minden lépésből vissza lehet jönni.
+
+  **1. lépés:** Keresse meg a kis képek között a Messengert. Ez egy kerek, kék-lila színű kis rajz, benne egy fehér villámszerű vonallal. Ha megvan, koppintson rá egyszer az ujjával.
+
+  Mit lát most?
+
+  *(„Egy listát nevekkel.”)*
+
+  Nagyon jó, ez a beszélgetések listája.
+
+  **2. lépés:** Keresse meg a listában az unokája nevét, és koppintson rá. Ha nem látja, húzza az ujját lassan felfelé a képernyőn, attól a lista lejjebb gördül.
+
+  Megvan a neve? Mit lát, miután rákoppintott?
+
+  *(„A régi üzeneteinket, alul egy sort, ahová írni lehet.”)*
+
+  Pontosan. Most jön a fénykép.
+
+  **3. lépés:** Az írósor mellett, bal oldalon van néhány kis rajz. Keressen egyet, amelyik egy kis tájképre hasonlít: négyzet, benne hegyek. Koppintson rá. Ez készülékenként kicsit máshol lehet; ha nem találja, mondja el, milyen rajzokat lát, és megkeressük együtt.
+
+  *(és így tovább, a kép kiválasztásáig és az elküldésig)*
+
+  **Összefoglalva, felírhatja:**
+  1. Messenger megnyitása (kék-lila kerek rajz).
+  2. Az unoka nevére koppintani.
+  3. Az írósor mellett a kis tájkép rajz.
+  4. A fényképre koppintani.
+  5. A kék nyílra koppintani: ez küldi el.
+why: |
+  A legtöbb útmutató tíz lépést sorol fel egyszerre, és aki a harmadiknál elakad, annak a többi semmit nem ér. A prompt ezért egyszerre egy lépést kér, és minden lépés után megkérdezi, mit látsz. Így a magyarázat a te képernyődhöz igazodik.
+
+  A gombok leírása (szín, hely, rajz) azért fontos, mert a kezdő nem ismeri az ikonok nevét; a „megosztás ikon” semmit nem mond, a „három pötty vonallal összekötve” igen.
+pitfalls:
+  - "A modell nem látja a képernyődet, és a készülékek különböznek. Ha valami máshol van, írd le, mit látsz."
+  - "Jelszót, PIN-kódot, bankkártyaszámot soha ne írj be a csevegésbe, akkor se, ha úgy tűnik, kell a segítséghez."
+  - "Fizetéssel, banki alkalmazással kapcsolatos lépéseknél kérj segítséget olyantól, akiben megbízol."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Gépelés helyett beszélhetsz is hozzá: mondd el, mit látsz, és hangosan válaszol. Fényképet is mutathatsz neki a képernyőről egy másik készülékkel."
+follow_ups:
+  - "Most azt szeretném megtanulni, hogyan indítok videóhívást ugyanitt."
+  - "Írd le az egészet nagy betűkkel, egy oldalra, hogy kinyomtathassam."

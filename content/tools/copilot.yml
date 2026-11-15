@@ -1,0 +1,13 @@
+name: Copilot
+seo_title: Copilot promptok magyarul
+description: "Microsoft Copilot promptok magyarul: Excel, PowerPoint, Teams és Outlook. Kitölthető kérések, amelyekből ellenőrizhető eredmény lesz, példakimenettel."
+icon: copilot
+order: 5
+site: https://copilot.microsoft.com/
+open_url: "https://copilot.microsoft.com/"
+intro: |
+  A Microsoft Copilot két formában létezik. A csevegő (copilot.microsoft.com és a Windowsba épített alkalmazás) ugyanúgy használható, mint a többi AI-csevegő: az itt felsorolt promptok mind működnek benne, a **Megnyitás: Copilot** gomb a vágólapra másolja a kitöltött szöveget.
+
+  A másik a Microsoft 365 Copilot, amely az Excelben, a PowerPointban, a Teamsben és az Outlookban dolgozik, a saját fájljaiddal és leveleiddel. Ehhez munkahelyi vagy külön előfizetés kell, és a funkciók a licenctől függenek. A kifejezetten ide szánt promptok címe „Copilot az Excelben”, „Copilot a Teamsben” formában kezdődik: ezeket a megnyitott fájlban vagy megbeszélésben írd be a Copilot ablakába.
+
+  A programozóknak szóló GitHub Copilot más termék; ahhoz a [Fejlesztés](/temak/fejlesztes/) és a [Vibe coding](/temak/vibe-coding/) téma promptjai valók.

@@ -1,0 +1,103 @@
+title: Ikonkészlet egységes stílusban
+summary: "Összetartozó ikonok egy weboldalhoz vagy prezentációhoz: azonos vonalvastagság, színek és arányok egy lapon, hogy ne különböző helyekről kelljen összeszedned őket."
+category: kepgeneralas
+ratio: "3:2"
+level: halado
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- ikon
+- weboldal
+- prezentáció
+- arculat
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  [DARABSZÁM] összetartozó ikon egy lapon, egyenletes rácsban, bő térközzel, sima [HÁTTÉRSZÍN] háttéren.
+
+  Az ikonok ebben a sorrendben ezeket ábrázolják: [IKONOK LISTÁJA].
+  Stílus: [STÍLUS]. Minden ikon ugyanazzal a vonalvastagsággal, ugyanolyan saroklekerekítéssel, azonos vizuális mérettel és azonos részletességgel készül.
+  Színek, csak ezek: [SZÍNEK]; minden ikonon ugyanúgy használva.
+  Minden ikon egyetlen egyszerű tárgy, a saját láthatatlan négyzetének közepén, kis méretben is azonnal felismerhető.
+
+  Ne legyen a képen: szöveg, felirat, szám, képaláírás, árnyék, külön háttér az egyes ikonok mögött, vagy díszítőelem az ikonok között.
+prompt_en: |
+  A set of [DARABSZÁM] matching icons on one sheet, arranged in an even grid with generous spacing, plain [HÁTTÉRSZÍN] background.
+
+  The icons represent, in this order: [IKONOK LISTÁJA].
+  Style: [STÍLUS]. Every icon uses the same stroke width, the same corner rounding, the same visual size and the same level of detail.
+  Colors: [SZÍNEK] only, used the same way on every icon.
+  Each icon is a single simple object, centered in its own invisible square, instantly recognizable at small size.
+
+  Do not include: text, labels, numbers, captions, shadows, backgrounds behind individual icons, or decorative elements between the icons.
+fields_en:
+  - field: "DARABSZÁM"
+    label: "Number of icons"
+    value: "Six"
+  - field: "HÁTTÉRSZÍN"
+    label: "Background color"
+    value: "white"
+  - field: "IKONOK LISTÁJA"
+    label: "List of icons"
+    value: "delivery truck, shield with a check mark, box with a return arrow, headset with a microphone, bank card, gift box"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "rounded outline icons, two colors"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "navy outline with a soft coral fill"
+example_input:
+- field: DARABSZÁM
+  value: Hat
+- field: HÁTTÉRSZÍN
+  value: fehér
+- field: IKONOK LISTÁJA
+  value: "szállító teherautó, pajzs pipával, doboz visszaforduló nyíllal, fejhallgató mikrofonnal, bankkártya, ajándékdoboz"
+- field: STÍLUS
+  value: "lekerekített körvonalas ikonok, kétszínű"
+- field: SZÍNEK
+  value: sötétkék körvonal lágy korall kitöltéssel
+why: |
+  Külön-külön generált ikonok soha nem lesznek egységesek. Ha egyetlen lapon kéred őket, a modell ugyanazzal a „kézzel” rajzolja meg mindet; a prompt ráadásul tételesen kimondja, miben kell egyezniük.
+
+  A felsorolás sorrendje segít ellenőrizni, hogy mind elkészült-e, és egyik sem maradt ki.
+pitfalls:
+- Hatnál több ikonnál a modell gyakran kihagy vagy megismétel egyet. Inkább két lapot kérj ugyanazzal a stílusleírással.
+- "A kép pixeles. Webre érdemes az ikonokat kivágni, és ha fontos az élesség, vektorizálni vagy újrarajzoltatni."
+tool_tips:
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."
+follow_ups:
+- "Készíts még hat ikont pontosan ugyanebben a stílusban: naptár, térképtű, szövegbuborék, csillag, óra, lakat."
+- "Ugyanez a készlet sötét háttérre: fehér körvonal korall kiemeléssel, sötétkék alapon."
+images:
+  - src: /assets/samples/ikonkeszlet-egyseges-stilusban.webp
+    thumb: /assets/samples/ikonkeszlet-egyseges-stilusban-s.webp
+    alt: "Hat webshopos ikon azonos vonalvastagsággal, sötétkék és korallszínben: teherautó, pajzs, visszaküldés, fejhallgató, bankkártya, ajándék"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 859
+  - src: /assets/samples/ikonkeszlet-egyseges-stilusban-v1.webp
+    thumb: /assets/samples/ikonkeszlet-egyseges-stilusban-v1-s.webp
+    alt: "Hat egységes vonalas ikon fehér háttéren, türkiz kiemeléssel: bőrönd, repülőgép, térképjelölő, útlevél, iránytű, fényképezőgép"
+    tool: Gemini
+    note: "más kitöltéssel készült: utazás, hat ikon"
+    width: 1280
+    height: 859
+  - src: /assets/samples/ikonkeszlet-egyseges-stilusban-v2.webp
+    thumb: /assets/samples/ikonkeszlet-egyseges-stilusban-v2-s.webp
+    alt: "Hat egységes, kétszínű lapos ikon fehér háttéren korall és sötétkék színben: futócipő, kulacs, súlyzó, alma, szív pulzusvonallal, jógamatrac"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: egészség és sport, hat ikon"
+    width: 1280
+    height: 853
+  - src: /assets/samples/ikonkeszlet-egyseges-stilusban-v3.webp
+    thumb: /assets/samples/ikonkeszlet-egyseges-stilusban-v3-s.webp
+    alt: "Hat egységes vonalas ikon fehér háttéren, sárga kiemeléssel: nyitott könyv, ceruza, diplomaosztó kalap, számológép, földgömb, villanykörte"
+    tool: Gemini
+    note: "más kitöltéssel készült: oktatás, hat ikon"
+    width: 1280
+    height: 859

@@ -1,0 +1,146 @@
+title: Filmes jelenet rendezői leírással
+summary: "Mozifilmes hatású állókép: szereplő, helyszín, objektív, három fényforrás és színvilág külön megadva, ahogy egy operatőrnek mondanád."
+category: kepgeneralas
+ratio: "21:9"
+level: profi
+tools: [chatgpt, gemini, midjourney]
+tags: [filmes kép, világítás, objektív, kompozíció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Mozifilmből kimerevített képkocka, valósághű, filmes megjelenéssel.
+
+  SZEREPLŐ ÉS CSELEKVÉS: [SZEREPLŐ]
+  HELYSZÍN ÉS NAPSZAK: [HELYSZÍN]
+
+  KAMERA
+  - Objektív és rekesz: [OBJEKTÍV]
+  - Kameraállás és képkivágás: [KAMERAÁLLÁS]
+  - Kompozíció: a szereplő a kép egyik harmadoló vonalán áll, a háttér életlen, a tekintet irányában több az üres tér.
+
+  FÉNYEK
+  - Főfény: [FŐFÉNY]
+  - Derítés és kontúrfény: [MÁSODLAGOS FÉNY]
+  - Az árnyékok mélyek, de a részletek látszanak bennük.
+
+  SZÍN ÉS HANGULAT
+  - Színvilág (color grade): [SZÍNVILÁG]
+  - Hangulat: [HANGULAT]
+  - Finom filmszemcse, enyhe lencsetorzítás a széleken.
+
+  NE LEGYEN A KÉPEN: felirat, vízjel, logó, további emberek, torz kezek, túlélesített vagy műanyag hatású bőr.
+prompt_en: |
+  A still frame from a feature film, realistic and cinematic.
+
+  SUBJECT AND ACTION: [SZEREPLŐ]
+  SETTING AND TIME OF DAY: [HELYSZÍN]
+
+  CAMERA
+  - Lens and aperture: [OBJEKTÍV]
+  - Camera angle and framing: [KAMERAÁLLÁS]
+  - Composition: the subject sits on a rule-of-thirds line, background out of focus, more empty space in the direction of the gaze.
+
+  LIGHTING
+  - Key light: [FŐFÉNY]
+  - Fill and rim light: [MÁSODLAGOS FÉNY]
+  - Deep shadows that still hold detail.
+
+  COLOR AND MOOD
+  - Color grade: [SZÍNVILÁG]
+  - Mood: [HANGULAT]
+  - Fine film grain, slight lens distortion at the edges.
+
+  DO NOT INCLUDE: text, watermark, logo, additional people, distorted hands, over-sharpened or plastic-looking skin.
+fields_en:
+  - field: "SZEREPLŐ"
+    label: "Subject"
+    value: "a watchmaker in her late twenties wearing a brown apron, dark hair tied back, bending over her workbench repairing a pocket watch"
+  - field: "HELYSZÍN"
+    label: "Setting"
+    value: "a tiny, cluttered workshop at night, shelves full of clocks in the background"
+  - field: "OBJEKTÍV"
+    label: "Lens"
+    value: "50mm, f/1.8, shallow depth of field"
+  - field: "KAMERAÁLLÁS"
+    label: "Camera angle"
+    value: "eye level, medium close-up"
+  - field: "FŐFÉNY"
+    label: "Key light"
+    value: "a single warm desk lamp from the right"
+  - field: "MÁSODLAGOS FÉNY"
+    label: "Secondary light"
+    value: "cool bluish moonlight from the window as a rim light, no fill"
+  - field: "SZÍNVILÁG"
+    label: "Color grade"
+    value: "teal and amber, slightly desaturated"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "quiet, focused, nostalgic"
+example_input:
+  - field: SZEREPLŐ
+    value: "húszas évei végén járó órásmester nő barna kötényben, sötét haja hátrakötve, a munkapadja fölé hajolva egy zsebórát javít"
+  - field: HELYSZÍN
+    value: "apró, zsúfolt műhely éjszaka, a háttérben órákkal teli polcok"
+  - field: OBJEKTÍV
+    value: "50 mm, f/1.8, kis mélységélesség"
+  - field: KAMERAÁLLÁS
+    value: "szemmagasság, félközeli"
+  - field: FŐFÉNY
+    value: "egyetlen meleg fényű asztali lámpa jobbról"
+  - field: MÁSODLAGOS FÉNY
+    value: "hideg, kékes holdfény az ablakból kontúrfényként, derítés nélkül"
+  - field: SZÍNVILÁG
+    value: "türkiz és borostyán, enyhén telítetlen"
+  - field: HANGULAT
+    value: "csendes, elmélyült, nosztalgikus"
+why: |
+  A „filmes” szó önmagában keveset mond a modellnek. Ami egy képet mozifilmesnek mutat, az három döntés: az objektív (mekkora a mélységélesség), a fények iránya és színe, valamint a színvilág. A prompt ezeket külön blokkban kéri, ezért mindegyiken külön tudsz változtatni, és látod, melyik mit okoz.
+
+  A főfény és a kontúrfény eltérő színhőmérséklete (meleg lámpa, hideg holdfény) adja a mélységet; ha ezt a mezőt üresen hagyod, lapos, egyenletes megvilágítást kapsz.
+pitfalls:
+  - "Egyszerre egy blokkot változtass. Ha a fényt és a színvilágot is átírod, nem fogod tudni, melyik javított vagy rontott a képen."
+  - "Létező színészt, filmet vagy rendezőt ne nevezz meg a promptban. A stílust írd le saját szavakkal (fény, szín, objektív), ne névvel."
+tool_tips:
+  - tool: Midjourney
+    tip: "Válts az angol változatra, és a mezőket angolul töltsd ki; a 21:9-es képarány kapcsolója magától a végére kerül. A végére írt --style raw kapcsolóval kevésbé stilizált, fotószerűbb eredményt kapsz."
+  - tool: ChatGPT és Gemini
+    tip: "Ha a kezek torzak, kérd újra úgy, hogy a kezek takarásban vagy a képkivágáson kívül legyenek."
+follow_ups:
+  - "Ugyanez a jelenet, de nagytotálban: az egész műhely látszik, a szereplő kicsi a képen."
+  - "Változtasd a fényt hajnali, ablakon beszűrődő meleg fényre, minden más maradjon."
+images:
+  - src: /assets/samples/filmes-jelenet.webp
+    thumb: /assets/samples/filmes-jelenet-s.webp
+    alt: "Fiatal órásmester nő lámpafénynél zsebórát javít egy órákkal teli éjszakai műhelyben, közeli képen"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 640
+  - src: /assets/samples/filmes-jelenet-2.webp
+    thumb: /assets/samples/filmes-jelenet-2-s.webp
+    alt: "Ugyanaz a jelenet másik eszközzel: órásmester nő zsebórát javít az asztali lámpa fényénél, mögötte órákkal teli polcok, az ablakon holdfény szűrődik be"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 548
+  - src: /assets/samples/filmes-jelenet-v1.webp
+    thumb: /assets/samples/filmes-jelenet-v1-s.webp
+    alt: "Filmes hatású, szélesvásznú kép: idős könyvkötő dolgozik egy szűk műhelyben a rézlámpa fényénél, mögötte esőcseppes ablak, türkiz árnyékok és meleg borostyánszínű fények"
+    tool: Gemini
+    note: "más kitöltéssel készült: könyvkötő műhely esőben"
+    width: 1280
+    height: 543
+  - src: /assets/samples/filmes-jelenet-v2.webp
+    thumb: /assets/samples/filmes-jelenet-v2-s.webp
+    alt: "Filmes hatású, szélesvásznú kép: fiatal pék lisztes kötényben kenyeret tol az izzó kemencébe hajnal előtt, az ablakon kék derengés, a levegőben gőz"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: hajnali pékség"
+    width: 1280
+    height: 550
+  - src: /assets/samples/filmes-jelenet-v3.webp
+    thumb: /assets/samples/filmes-jelenet-v3-s.webp
+    alt: "Filmes hatású, szélesvásznú kép: világítótorony-őr megy fel lámpással a csigalépcsőn, alulról fényképezve, az ablakon át viharos tenger és villám látszik"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: világítótorony-őr"
+    width: 1280
+    height: 550

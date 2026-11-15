@@ -1,0 +1,23 @@
+---
+layout: base.njk
+permalink: /ai-ujdonsagok/
+pageType: page
+title: "AI újdonságok: új modellek és funkciók magyarul"
+description: "A legújabb AI modellek és funkciók magyarul, röviden: mi változott a ChatGPT-ben, a Claude-ban, a Geminiben és a képgenerálókban, és mire jó ez neked."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }], site.url) }}
+<h1>AI újdonságok</h1>
+<p class="lead">Mi jelent meg a ChatGPT-ben, a Claude-ban, a Geminiben és a többi AI-eszközben? Röviden, magyarul: mit tud az újdonság, kinek érhető el, és mit érdemes vele kezdeni.</p>
+<ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/" aria-current="page">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}">{{ x.name }}</a></li>{% endfor %}</ul>
+{{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
+<ul class="news-list news-list--full">
+  {% for u in library.updates %}<li><a href="{{ u.url }}"><span class="news-meta">{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><span>{{ u.summary }}</span></a></li>{% endfor %}
+</ul>
+<section class="section prose news-about">
+  <h2>Hogyan készülnek ezek a cikkek?</h2>
+  <p>Nem fordítunk sajtóközleményt. Minden bejegyzéshez több forrást olvasunk el, a tényeket a saját szavainkkal foglaljuk össze, és külön részben írjuk le, mit jelent a hír egy magyar felhasználónak. Ami csak gyártói állítás vagy másodlagos forrásból származik, azt így is jelöljük.</p>
+  <p>A forrásokat minden cikk végén felsoroljuk. Három kérdésre mindig válaszolunk: mi az újdonság, kinek érhető el, és mit érdemes vele kezdeni. Sok funkció előbb az Egyesült Államokban indul, ezért kiírjuk, ha Magyarországról még nem próbálható ki. A szakszavakhoz az <a href="/ai-szotar/">AI-szótár</a>, a kipróbáláshoz a <a href="/promptok/">promptkönyvtár</a> ad segítséget. Az új bejegyzésekről <a href="/feed.xml">RSS-ben</a> is értesülhetsz.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI újdonságok","inLanguage":"hu","url":"{{ site.url }}/ai-ujdonsagok/","mainEntity":{"@type":"ItemList","itemListElement":[{% for u in library.updates %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ u.url }}","name":{{ u.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

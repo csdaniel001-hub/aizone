@@ -1,0 +1,86 @@
+title: Cyberpunk karakterportré neonfényben
+seo_title: 'Cyberpunk karakter: AI képprompt'
+summary: 'Közeli, filmes portré egy maszkos vagy sisakos cyberpunk alakról esős, neonfényes utcán: viselet, anyagok, két ellentétes színű fény és életlen háttér.'
+category: kepgeneralas
+ratio: '16:9'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- cyberpunk
+- karakter
+- portré
+- neon
+- sci-fi
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:03'
+updated: '2026-11-15'
+prompt: |
+  Filmes hatású, közeli portré egy cyberpunk világ szereplőjéről. Az arcot maszk vagy sisak takarja.
+
+  VISELET ÉS FELSZERELÉS: [VISELET]
+  ANYAGOK: [ANYAGOK]
+  HELYSZÍN: [HELYSZÍN]
+  FÉNYEK: [FÉNYEK]
+  KÉPKIVÁGÁS: [KÉPKIVÁGÁS]
+
+  A háttér életlen, a neonfények foltokká mosódnak. A felületeken látszanak a karcok és az esőcseppek. Fotórealisztikus megjelenés, sekély mélységélesség.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  Cinematic close-up portrait of a character from a cyberpunk world. The face is covered by a mask or helmet.
+
+  OUTFIT AND GEAR: [VISELET]
+  MATERIALS: [ANYAGOK]
+  SETTING: [HELYSZÍN]
+  LIGHTING: [FÉNYEK]
+  FRAMING: [KÉPKIVÁGÁS]
+
+  The background is out of focus, neon lights blur into soft shapes. Scratches and raindrops are visible on the surfaces. Photorealistic look, shallow depth of field.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: VISELET
+  label: Outfit
+  value: a hooded raincoat over a respirator mask with round filters and cables
+- field: ANYAGOK
+  label: Materials
+  value: worn wet leather and matte black metal
+- field: HELYSZÍN
+  label: Setting
+  value: a rainy night street with glowing signs
+- field: FÉNYEK
+  label: Lighting
+  value: red neon light from the right, teal from the left
+- field: KÉPKIVÁGÁS
+  label: Framing
+  value: head and shoulders, the head turned slightly to the side
+example_input:
+- field: VISELET
+  value: csuklyás esőkabát, alatta légzőmaszk kerek szűrőkkel és kábelekkel
+- field: ANYAGOK
+  value: kopott, nedves bőr és matt fekete fém
+- field: HELYSZÍN
+  value: esős éjszakai utca világító táblákkal
+- field: FÉNYEK
+  value: jobbról piros, balról türkiz neonfény
+- field: KÉPKIVÁGÁS
+  value: mellkép, a fej enyhén oldalra fordul
+why: |
+  A maszkos szereplő két okból hálás téma: nincs arc, amelyet a modell elronthatna, és az anyagok (bőr, fém, víz) jól mutatják a két színű fényt. A két ellentétes neon adja a műfaj jellegzetes kontrasztját.
+pitfalls:
+- A háttér tábláin értelmetlen írásjelek lehetnek; életlen háttérnél ez ritkán zavaró.
+- Ismert filmek vagy játékok szereplőit és jelmezeit ne kérd név szerint.
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-cyberpunk-alak-esoben.webp
+  thumb: /assets/samples/g-cyberpunk-alak-esoben-s.webp
+  alt: Csuklyás, gázmaszkos alak piros és türkiz neonfényben egy esős nagyvárosi utcán
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717

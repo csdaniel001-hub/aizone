@@ -1,0 +1,17 @@
+title: "Saját ajánló, fejléc alatt (kikapcsolva)"
+active: false
+slot: header_below
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Friss AI-hírek magyarul"
+text: "Mi az újdonság, kinek érhető el, és mit érdemes vele kezdeni."
+url: /ai-ujdonsagok/
+cta: "Megnézem"
+image: ""
+html: ""
+requires_consent: false

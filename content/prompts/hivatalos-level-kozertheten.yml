@@ -1,0 +1,56 @@
+title: Hivatalos levél közérthetően
+summary: "Hivataltól, banktól vagy szolgáltatótól kaptál nehezen érthető levelet? Megtudod, mit állít, mit kér tőled, meddig, és mit érdemes megkérdezned."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hivatalos levél, ügyintézés, közérthetőség]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Magyarázd el közérthetően az alábbi hivatalos levelet. Nem jogi tanácsot kérek, hanem azt szeretném megérteni, mi áll benne.
+
+  A levél szövege (személyes adatok nélkül): [LEVÉL]
+  Ki küldte, és mit tudok az előzményekről: [ELŐZMÉNY]
+  Ami a legjobban aggaszt: [KÉRDÉSEM]
+
+  A válasz:
+  1. Két mondatban: miről szól a levél.
+  2. Mit kér tőlem pontosan, és milyen határidővel. Idézd szó szerint azt a mondatot, amelyből ez kiderül.
+  3. Mi történik a levél szerint, ha nem teszek semmit.
+  4. A nehéz kifejezések magyarázata hétköznapi szavakkal.
+  5. Mit nem lehet a levélből megállapítani, és kitől érdemes megkérdeznem.
+  6. Válasz a kérdésemre, ha a levélből megválaszolható.
+
+  Csak arra támaszkodj, ami a levélben áll. Jogszabályt, összeget vagy határidőt ne tegyél hozzá fejből. Ha a levél határidős vagy fizetési kötelezettséget tartalmaz, a végén jelezd, hogy érdemes a küldőnél vagy szakembernél megerősíteni.
+example_input:
+  - field: LEVÉL
+    value: "Tisztelt Ügyfelünk! Tájékoztatjuk, hogy folyószámláján a 2026. III. negyedévi elszámolás alapján 18 420 Ft túlfizetés keletkezett. Amennyiben a túlfizetés visszautalását kéri, erre irányuló nyilatkozatát a levél kézhezvételétől számított 30 napon belül teheti meg ügyfélszolgálatunkon vagy online felületünkön. Nyilatkozat hiányában az összeget a következő esedékes számlában jóváírjuk."
+  - field: ELŐZMÉNY
+    value: "A gázszolgáltató küldte, átalánydíjat fizetek."
+  - field: KÉRDÉSEM
+    value: "Kell-e fizetnem valamit, és baj-e, ha nem válaszolok?"
+example_tool: Claude
+example_output: |
+  **Miről szól?** A szolgáltató szerint a harmadik negyedévben 18 420 forinttal többet fizettél, mint amennyi gázt fogyasztottál. Ez neked jár vissza.
+
+  **Mit kér, és meddig?** Semmit nem kötelező tenned. Ha a pénzt vissza szeretnéd kapni, nyilatkoznod kell: „a levél kézhezvételétől számított 30 napon belül teheti meg”.
+
+  **Mi lesz, ha nem teszel semmit?** „Nyilatkozat hiányában az összeget a következő esedékes számlában jóváírjuk”, vagyis a következő számlád ennyivel kevesebb lesz.
+
+  **Kifejezések**
+  - Túlfizetés: többet fizettél be, mint amennyi a tényleges fogyasztásod díja.
+  - Jóváírás: nem utalják vissza, hanem levonják egy későbbi számlából.
+
+  **Ami nem derül ki:** hogy a visszautalás mennyi idő alatt érkezik meg, és melyik számlára. Ezt az ügyfélszolgálat tudja megmondani.
+
+  **A kérdésedre:** a levél alapján nem kell fizetned, és nem baj, ha nem válaszolsz.
+why: |
+  A hivatalos levelekben a lényeg, vagyis a teendő és a határidő, gyakran a harmadik bekezdés egyik alárendelt mondatában bújik meg. A prompt ezt keresteti meg először, és szó szerinti idézetet kér, hogy magad is ellenőrizhesd.
+
+  A „mit nem lehet megállapítani” pont legalább ennyire fontos: megakadályozza, hogy a modell a hiányzó részleteket általános tudásból pótolja.
+pitfalls:
+  - "Bemásolás előtt töröld a nevet, címet, ügyfél- és számlaszámot, adóazonosítót. A megértéshez ezekre nincs szükség."
+  - "Ez értelmezés, nem jogi tanács. Végrehajtás, bírság, felmondás vagy bírósági irat esetén kérj segítséget szakembertől, és ne csússz ki a határidőből."
+follow_ups:
+  - "Írj rövid, udvarias válaszlevelet, amelyben kérem a visszautalást."
+  - "Milyen három kérdést tegyek fel az ügyfélszolgálatnak telefonon?"

@@ -1,0 +1,72 @@
+title: "Copilot a Wordben: első vázlat meglévő fájlokból"
+seo_title: "Copilot a Wordben: vázlat meglévő fájlokból"
+summary: "Ajánlat, beszámoló vagy összefoglaló a korábbi dokumentumaidból: megmondod, mely fájlokból dolgozzon és mit ne tegyen hozzá, a Copilot pedig forrásmegjelöléssel ír vázlatot."
+category: irodai-munka
+level: kezdo
+tools: [copilot]
+tags: [Copilot, Word, dokumentum, vázlat, Microsoft 365]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj első vázlatot ehhez a dokumentumhoz: [MILYEN DOKUMENTUM].
+
+  Ezekből a fájlokból dolgozz: [FORRÁSFÁJLOK]
+  Kinek szól, és mit kell megtudnia belőle: [OLVASÓ ÉS CÉL]
+  Terjedelem és szerkezet: [SZERKEZET]
+  Hangnem: [HANGNEM]
+
+  Szabályok:
+  1. Csak a megadott fájlokban szereplő tényeket, számokat és dátumokat használd. Ahol a fájlok nem adnak választ, hagyj (HIÁNYZIK: …) jelölést, és írd oda, mi hiányzik.
+  2. Minden szám és állítás után zárójelben jelöld, melyik fájlból származik.
+  3. Ha két fájl ellentmond egymásnak, mindkét változatot jelezd, ne válassz helyettem.
+  4. A korábbi dokumentumok szövegét ne másold át bekezdésenként; a mostani olvasóhoz írd meg újra.
+  5. Az elejére tegyél három-négy mondatos összefoglalót a lényeggel.
+
+  A végén külön listában add meg: mit hagytál ki a forrásokból és miért, és milyen kérdéseket kell még megválaszolnom, mielőtt elküldöm.
+example_input:
+  - field: MILYEN DOKUMENTUM
+    value: "Negyedéves beszámoló a projekt megrendelőjének"
+  - field: FORRÁSFÁJLOK
+    value: "A projektterv, a három havi státuszjelentés és a költségtáblázat"
+  - field: OLVASÓ ÉS CÉL
+    value: "A megrendelő projektfelelőse; tudnia kell, hol tartunk, mi csúszik, és miről kell döntenie"
+  - field: SZERKEZET
+    value: "Legfeljebb két oldal: összefoglaló, elkészült, csúszások, költség, döntést igénylő pontok"
+  - field: HANGNEM
+    value: "Tárgyszerű, magázó, szépítés nélkül"
+example_tool: Claude
+example_output: |
+  **Összefoglaló**
+  A projekt a harmadik negyedév végén a tervezett öt mérföldkőből négyet teljesített (Státuszjelentés, szeptember). Az adatmigráció három hetet csúszik, ami a tervezett indulási dátumot is érinti (Projektterv; Státuszjelentés, szeptember). A költés a keret 71 százalékánál tart (Költségtáblázat). Két kérdésben kérünk döntést.
+
+  **Elkészült**
+  - Az új ügyfélfelület tesztelése lezárult (Státuszjelentés, augusztus).
+  - A felhasználói oktatás első két alkalma megtörtént (Státuszjelentés, szeptember).
+
+  **Csúszások**
+  - Adatmigráció: a régi rendszer exportja hibás rekordokat tartalmazott; az új várható befejezés (HIÁNYZIK: a szeptemberi jelentés „október közepe”, a projektterv módosított változata „október vége” dátumot ír; melyik érvényes?).
+
+  **Költség**
+  - A keret 71 százalékát használtuk fel (Költségtáblázat). A migráció csúszásának többletköltsége: (HIÁNYZIK: a fájlokban nincs becslés).
+
+  **Döntést igénylő pontok**
+  1. Elfogadható-e az indulás eltolása?
+  2. (HIÁNYZIK: a júliusi jelentés említ egy nyitott kérdést a jogosultságokról, de a későbbiekből nem derül ki, lezárult-e.)
+
+  **Kihagytam:** a fejlesztői részleteket és a belső erőforrás-beosztást, mert a megrendelőnek nem szükségesek.
+
+  **Kérdések elküldés előtt:** melyik migrációs dátum érvényes; van-e becslés a többletköltségre; lezárult-e a jogosultsági kérdés.
+why: |
+  A Copilot erőssége, hogy a saját fájljaidból dolgozik; a gyengéje, hogy a hiányzó részt szívesen pótolja jól hangzó szöveggel. A prompt ezért kötelezővé teszi a forrásmegjelölést és a HIÁNYZIK jelölést, így azonnal látod, mi tény és mi hiányzik.
+
+  Az ellentmondások jelzése különösen hasznos: a példában két dátum szerepel, és jobb, ha te veszed észre, mint a megrendelő.
+pitfalls:
+  - "A Copilot csak azokat a fájlokat látja, amelyekhez a fiókod hozzáfér, és a funkciók a licenctől függenek."
+  - "A forrásmegjelölést elküldés előtt töröld vagy alakítsd át; belső fájlnevek ne menjenek ki a megrendelőnek."
+  - "A számokat mindig vesd össze az eredeti táblázattal."
+tool_tips:
+  - tool: Copilot
+    tip: "A fájlokra a nevükkel hivatkozz; a Wordben a Copilot ablakában általában ki is választhatod őket. Ha nem találja, add meg a pontos fájlnevet."
+follow_ups:
+  - "Rövidítsd egy oldalra úgy, hogy a döntést igénylő pontok megmaradjanak."
+  - "Írj kísérő e-mailt a beszámolóhoz, három mondatban."

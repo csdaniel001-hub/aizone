@@ -1,0 +1,77 @@
+title: Világépítés szabályokkal és következményekkel
+summary: 'A világod ötletéből működő rendszert farag: mik a szabályok, mibe kerül a hatalom, és ezek hogyan alakítják a hétköznapokat, a gazdaságot, a konfliktusokat. Rámutat a lyukakra, mielőtt az olvasó találná meg őket.'
+category: regenyiras
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- regényírás
+- világépítés
+- fantasy
+- sci-fi
+- szabályrendszer
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:00"
+updated: '2026-11-15'
+prompt: |
+  Segíts kidolgozni a regényem világát tapasztalt szerkesztőként, aki fantasztikus irodalommal dolgozik. Az ötleteimet fejleszd, ne cseréld le a sajátjaidra.
+
+  A világ alapötlete: [ALAPÖTLET]
+  Ami különlegessé teszi (mágia, technológia, természeti törvény): [KÜLÖNLEGESSÉG]
+  A történet, amelyet ebben a világban mesélek: [TÖRTÉNET]
+  Amit már eldöntöttem, és nem változtatnék: [RÖGZÍTETT ELEMEK]
+  Műfaj és hangulat: [MŰFAJ]
+
+  1. Kérdezz: legfeljebb hét kérdés, amelyekre a világnak válaszolnia kell ahhoz, hogy a történetem működjön. Várd meg a válaszomat.
+  2. Szabályrendszer: mit lehet, mit nem, mibe kerül, ki fér hozzá. A korlátok legyenek legalább olyan részletesek, mint a lehetőségek.
+  3. Következmények: ha ez a szabály igaz, hogyan hat a hétköznapokra, a munkára, a hatalomra, a hadviselésre, a vallásra, a bűnözésre? Legalább két váratlan, de logikus következményt is adj.
+  4. Lyukak: hol kérdezné meg az olvasó, hogy „akkor miért nem egyszerűen…”? Mindegyikhez két lehetséges válasz.
+  5. Konfliktusforrások, amelyek a világ szabályaiból fakadnak, és a történetemet szolgálják.
+  6. Mit tudjon meg az olvasó az első három fejezetben, és mit elég később, hogy ne legyen ismeretterjesztő előadás.
+  7. Egyoldalas világkivonat, amelyet írás közben magam elé tehetek.
+
+  Ismert művek megoldásait ne emeld át. Ha egy elemem nagyon emlékeztet egy közismert világra, jelezd.
+example_input:
+- field: ALAPÖTLET
+  value: Egy szigetvilág, ahol az emlékeket ki lehet venni és üvegbe zárva eladni
+- field: KÜLÖNLEGESSÉG
+  value: Az eladott emlék az eladóból végleg eltűnik; a vevő sajátjaként éli át
+- field: TÖRTÉNET
+  value: Egy fiatal emlékkereskedő rájön, hogy a saját gyerekkorát valaki megvette
+- field: RÖGZÍTETT ELEMEK
+  value: Az emlék nem másolható; az üveg törékeny
+- field: MŰFAJ
+  value: Melankolikus fantasy, felnőtt olvasóknak
+example_tool: Claude
+example_output: |
+  **1. Kérdések**
+  1. Ki tud emléket kivenni: bárki, vagy tanult mesterség?
+  2. Tudja az ember, hogy hiányzik valamije, vagy a hiány is eltűnik?
+  3. Mi történik a tudással, amely az emlékhez kötődött (egy nyelv, egy mesterség)?
+  4. Meddig áll el egy üveg?
+
+  *(A válaszok után, részlet)*
+
+  **3. Következmények**
+  - **Szegénység:** a szegények a boldog emlékeiket adják el először, mert azok érnek a legtöbbet. A nyomornegyedben élőknek csak rossz emlékeik vannak.
+  - **Váratlan:** a bíróságon a tanúvallomás értéktelen, hiszen a tanú megvehette az emléket. A bizonyítás tárgyi bizonyítékokra szorul vissza.
+  - **Váratlan:** a házassági szerződések tiltják a közös emlékek eladását.
+
+  **4. Lyukak**
+  - *„Miért nem veszi vissza egyszerűen a saját gyerekkorát?”* a) Aki átélte, annak a sajátjává vált, és nem adja. b) Az emlék minden átadásnál kopik.
+  - *„Miért nem adják el az emberek a traumáikat?”* a) Senki nem veszi meg. b) Megveszik, és ebből sötét piac nő.
+
+  **6. Az első három fejezetben:** az eladás végleges, és az üveg törékeny. A kopás és a bírósági rend ráér.
+why: |
+  A világ attól hihető, hogy a szabályainak ára és következménye van. A prompt ezért a korlátokra és a hétköznapi hatásokra kérdez, mert a konfliktus is ezekből születik.
+
+  A „miért nem egyszerűen” kérdések az olvasó fejével gondolkodnak. Jobb, ha te válaszolod meg őket a kéziratban, mint ha az értékelésekben kerülnek elő.
+pitfalls:
+- A modell ötletei gyakran ismerős megoldások. Válogass szigorúan, és amit megtartasz, formáld a sajátodra.
+- A világkivonat munkaeszköz. Ha minden részletét be akarod írni a regénybe, a történet megáll.
+- Kiadatlan kézirat részleteit csak olyan eszközbe illeszd be, amelynek az adatkezelésével egyetértesz.
+follow_ups:
+- Írj tíz hétköznapi részletet (szólás, szokás, tárgy), amely megmutatja a világot magyarázat nélkül.
+- Ellenőrizd ezt a jelenetet a világkivonat szabályai szerint.

@@ -1,0 +1,82 @@
+title: Kifogáskezelési kézikönyv a csapatnak
+summary: 'A csapatod leggyakoribb kifogásaiból kézikönyvet ír: mi van a kifogás mögött, mivel kérdezz vissza, mit válaszolj, és mikor engedd el az ügyletet. Betanult szöveg helyett gondolatmenetet ad.'
+category: ertekesites
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- értékesítés
+- kifogáskezelés
+- csapat
+- betanítás
+- tárgyalás
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:01"
+updated: '2026-11-15'
+prompt: |
+  Állíts össze kifogáskezelési kézikönyvet értékesítési trénerként, egy csapat számára.
+
+  Mit adunk el, kinek, milyen áron: [AJÁNLAT]
+  A leggyakoribb kifogások, ahogy az ügyfelek mondják: [KIFOGÁSOK]
+  Versenytársak és miben vagyunk mások: [VERSENYHELYZET]
+  Amit nem ígérhetünk meg: [KORLÁTOK]
+  A csapat tapasztalata: [CSAPAT]
+
+  Minden kifogáshoz ezt kérem:
+  1. Mit jelenthet valójában: két-három lehetséges ok a felszín mögött.
+  2. Tisztázó kérdés, amellyel kiderül, melyik ok áll fenn. Ne legyen védekező.
+  3. Válasz mindegyik okra, legfeljebb három mondatban, élőbeszédben.
+  4. Bizonyíték, amelyre hivatkozhatunk (csak abból, amit megadtam).
+  5. Mikor ne győzködjünk tovább: a jel, hogy az ügyfél tényleg nem célcsoport.
+  6. Gyakori rossz válasz, amelyet a csapat kerüljön, és miért árt.
+
+  A végén: a kifogások csoportosítva (ár, időzítés, bizalom, döntéshozó, versenytárs), és három gyakorlófeladat páros szerepjátékhoz.
+
+  Nyomásgyakorló, megtévesztő vagy sürgetésre építő fordulatot ne javasolj. Ha egy kifogás jogos, mondd ki, és javasolj termék- vagy ajánlatoldali teendőt.
+example_input:
+- field: AJÁNLAT
+  value: Irodai kávégép-bérlés szervizzel és kávéval, havi 39 000 Ft-tól, 12 hónapos szerződéssel
+- field: KIFOGÁSOK
+  value: „Drága, a kapszulás olcsóbb”; „Egy évre nem akarunk elköteleződni”; „Megbeszélem a főnökkel”; „Most van gépünk”
+- field: VERSENYHELYZET
+  value: Kapszulás gépek saját vásárlással; mi 24 órán belül szervizelünk, és a kávé ára benne van
+- field: KORLÁTOK
+  value: Szerződés 12 hónapnál rövidebb nem lehet; próbahét viszont adható
+- field: CSAPAT
+  value: Négy értékesítő, ketten fél éve kezdtek
+example_tool: Claude
+example_output: |
+  ## „Egy évre nem akarunk elköteleződni”
+
+  **1. Mit jelenthet?**
+  - Félnek, hogy a gép elromlik, és benne ragadnak a szerződésben.
+  - Bizonytalan a létszám vagy az iroda jövője.
+  - Korábban megjárták egy hasonló szerződéssel.
+
+  **2. Tisztázó kérdés:** „Mi történne, ha fél év múlva meggondolnák magukat? Mitől tartanak leginkább?”
+
+  **3. Válaszok**
+  - *Ha a meghibásodástól tartanak:* „Ezért van benne a szerviz. Ha a gép megáll, 24 órán belül ott vagyunk, és ez nem kerül külön pénzbe.”
+  - *Ha a létszám bizonytalan:* „A csomag év közben módosítható kisebbre. Nézzük meg, melyik szint a biztos alsó határ.”
+
+  **4. Bizonyíték:** 24 órás szerviz, próbahét.
+
+  **5. Elengedés:** ha az iroda három hónapon belül költözik vagy megszűnik. Ilyenkor kérj időpontot a költözés utánra.
+
+  **6. Rossz válasz:** „Mindenki így szerződik.” Lesöpri az aggodalmat, és nem válaszol rá.
+
+  **Jogos kifogás:** a 12 hónap a kis irodáknak valóban kockázat. Javaslat a vezetőségnek: 6 hónapos változat felárral.
+why: |
+  A betanult válasz az első visszakérdezésnél elfogy. A kézikönyv ezért a kifogás mögötti okokat sorolja fel, és egy tisztázó kérdést ad, amellyel az értékesítő megtudja, melyikkel van dolga. Ugyanarra a mondatra háromféle jó válasz létezhet.
+
+  Az „elengedés” pont időt spórol: a csapat megtanulja felismerni, ki nem lesz vevő. A jogos kifogások visszajelzése pedig a terméknek is hasznos.
+pitfalls:
+- A bizonyítékokat te add meg. Ne engedd, hogy a modell garanciát, statisztikát vagy ügyfélszámot találjon ki.
+- A fogyasztókkal szembeni tisztességtelen kereskedelmi gyakorlat tilos; a hamis sürgetés és a félrevezető összehasonlítás jogi kockázat.
+- A kézikönyv gyakorlással ér valamit. Szerepjáték nélkül felolvasott szöveg marad.
+follow_ups:
+- 'Játszd el az ügyfelet: mondj egy kifogást, várd meg a válaszomat, és értékeld a kézikönyv alapján.'
+- Készíts egyoldalas puskát a négy leggyakoribb kifogásról, telefon mellé.

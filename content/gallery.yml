@@ -1,0 +1,3 @@
+# Szabad alkotások a Képgalériában: olyan képek, amelyekhez nincs prompt az oldalon.
+# Új kép: másold be a WebP fájlt a src/assets/samples/ mappába, és vegyél fel ide egy bejegyzést (title, src, thumb, alt, tool, width, height).
+items: []

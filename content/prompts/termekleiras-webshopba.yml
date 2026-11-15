@@ -1,0 +1,61 @@
+title: Termékleírás webshopba
+summary: "Gyártói adatlapból olyan termékleírás, amely a vevő kérdéseire felel, kereshető, és nem állít semmit, ami nincs az adatlapon."
+category: seo
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [termékleírás, webshop, szövegírás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj termékleírást webshopba. A gyártói szöveget ne fogalmazd át mondatról mondatra: a vevő szemével írj.
+
+  A termék adatai (adatlap, jellemzők): [ADATOK]
+  Ki veszi meg, és mire használja: [VEVŐ]
+  A fő kulcsszó, amire az oldalt optimalizálom: [KULCSSZÓ]
+  A bolt hangneme: [HANGNEM]
+
+  Készítsd el:
+  1. Rövid leírás (legfeljebb 40 szó): kinek való, és mi a legfőbb haszna.
+  2. Hosszú leírás (120-160 szó), két-három bekezdésben: használati helyzetek, a jellemzők haszna, és az, hogy kinek nem ideális.
+  3. Jellemzők felsorolásban, a pontos adatokkal.
+  4. Három gyakori vevői kérdés rövid válasszal. Ha a válaszhoz nincs adat, írd: „pontosítandó”.
+  5. Title (legfeljebb 60 karakter) és meta description (legfeljebb 155 karakter).
+
+  A kulcsszó szerepeljen a title-ben és az első bekezdésben, de ne ismételd erőltetetten. Csak az adatlapon szereplő tulajdonságot állíts; egészségre, tartósságra vagy garanciára vonatkozó ígéretet ne tegyél hozzá.
+example_input:
+  - field: ADATOK
+    value: "Rozsdamentes acél termosz, 500 ml, duplafalú, a gyártó szerint 12 órán át melegen, 24 órán át hidegen tart; 290 g; csavaros kupak, szivárgásmentes; kézzel mosogatandó; színek: fekete, zöld; 5 990 Ft."
+  - field: VEVŐ
+    value: "Ingázók és kirándulók, akik reggel készítik el a kávét vagy teát."
+  - field: KULCSSZÓ
+    value: "rozsdamentes termosz 500 ml"
+  - field: HANGNEM
+    value: "Barátságos, tegező, sallangmentes."
+example_tool: Claude
+example_output: |
+  **Rövid leírás**
+  Fél literes rozsdamentes termosz ingázáshoz és túrához: a reggel elkészített kávéd a gyártó szerint még délután is meleg, a táskád pedig száraz marad.
+
+  **Hosszú leírás**
+  Ez a rozsdamentes termosz 500 ml-es, vagyis két bögrényi ital fér bele, mégis csak 290 gramm. A duplafalú kialakítás a gyártó adatai szerint 12 órán át melegen, 24 órán át hidegen tartja a tartalmát, így télen teához, nyáron hideg vízhez is jó.
+
+  A csavaros kupak szivárgásmentesen zár, ezért nyugodtan bedobhatod a laptop mellé. [...]
+
+  Kinek nem ideális? Ha mosogatógépben tisztítanád: ezt a termoszt kézzel kell elmosni.
+
+  **Gyakori kérdések**
+  - Belefér az autó pohártartójába? Pontosítandó, az adatlapon nincs átmérő.
+  - Mosogatógépbe tehető? Nem, kézzel mosogatandó.
+
+  **Title:** Rozsdamentes termosz 500 ml, szivárgásmentes kupakkal
+  **Meta description:** 500 ml-es rozsdamentes termosz: 12 órán át melegen, 24 órán át hidegen tart, és csak 290 gramm. Fekete és zöld színben.
+why: |
+  A gyenge termékleírás a gyártói szöveg másolata, ami a keresőben sem segít, mert tucatnyi másik bolt is ugyanazt használja. A prompt a vevő helyzetéből indul, és külön kéri azt is, kinek nem való a termék: ez növeli a bizalmat, és csökkenti a visszaküldést.
+
+  A „pontosítandó” jelzés megmutatja, mely adatokat kell még beszerezned a beszállítótól.
+pitfalls:
+  - "A hőtartási időt a példa „a gyártó szerint” megfogalmazással adja meg. Ne hagyd, hogy saját ígéretté váljon, ha nem tesztelted."
+  - "A karakterszámokat ellenőrizd, a modell gyakran túllépi a title és a meta description hosszát."
+follow_ups:
+  - "Írj a két színváltozathoz egy-egy eltérő rövid leírást, hogy ne legyen ismétlődő tartalom."
+  - "Készíts ebből egy rövid szöveget a kategóriaoldalra, a termoszok fölé."

@@ -1,0 +1,86 @@
+title: Kinyomtatható színező gyerekeknek
+summary: "Fekete-fehér színezőlap a gyerek kedvenc témájával, az életkorához illő részletességgel: vastag vonalak, zárt formák, árnyékolás nélkül."
+category: kepgeneralas
+ratio: "3:4"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [színező, gyerekek, nyomtatható, óvoda]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Kinyomtatható színezőlap gyerekeknek, fekete-fehérben.
+
+  A GYEREK ÉLETKORA: [ÉLETKOR]
+  A KÉP TÉMÁJA: [TÉMA]
+  A JELENET: [JELENET]
+  RÉSZLETESSÉG: [RÉSZLETESSÉG]
+
+  RAJZI SZABÁLYOK
+  - Csak tiszta, fekete körvonalak fehér háttéren; a vonalak egyenletesen vastagok.
+  - Nincs árnyékolás, szürke tónus, satírozás vagy feketével kitöltött folt.
+  - Minden forma zárt, hogy ki lehessen színezni; a kiszínezendő területek elég nagyok az életkorhoz.
+  - A szereplők barátságosak, kerek formájúak, nem ijesztőek.
+  - A rajz kitölti a lapot, körben egy ujjnyi margóval.
+
+  NE LEGYEN A KÉPEN: felirat, szám, színes rész, ismert mesefigura, apró, sűrű mintázat.
+prompt_en: |
+  Printable coloring page for children, black and white.
+
+  THE CHILD'S AGE: [ÉLETKOR]
+  THEME OF THE PICTURE: [TÉMA]
+  THE SCENE: [JELENET]
+  LEVEL OF DETAIL: [RÉSZLETESSÉG]
+
+  DRAWING RULES
+  - Only clean black outlines on a white background; lines are evenly thick.
+  - No shading, grey tones, hatching or areas filled with black.
+  - Every shape is closed so it can be colored in; the areas to color are large enough for the age.
+  - Characters are friendly, with round shapes, not scary.
+  - The drawing fills the page with a finger-width margin all around.
+
+  DO NOT INCLUDE: text, numbers, colored parts, any known cartoon character, tiny dense patterns.
+fields_en:
+  - field: "ÉLETKOR"
+    label: "Age"
+    value: "5 to 7 years old"
+  - field: "TÉMA"
+    label: "Theme"
+    value: "dinosaur"
+  - field: "JELENET"
+    label: "Scene"
+    value: "a friendly dinosaur having a picnic with a small bird under a tree"
+  - field: "RÉSZLETESSÉG"
+    label: "Level of detail"
+    value: "large, simple shapes, few details"
+example_input:
+  - field: ÉLETKOR
+    value: "5-7 éves"
+  - field: TÉMA
+    value: "dinoszaurusz"
+  - field: JELENET
+    value: "egy barátságos dinoszaurusz piknikezik egy kismadárral egy fa alatt"
+  - field: RÉSZLETESSÉG
+    value: "nagy, egyszerű formák, kevés részlet"
+why: |
+  A színezőnek nyomtatva kell működnie, ezért a szabályok a nyomtatásról szólnak: tiszta körvonal, zárt formák, szürke nélkül. Árnyékolt képet nem lehet jól kiszínezni, és a nyomtató festékét is fogyasztja.
+
+  Az életkor mezője a részletességet állítja be: egy háromévesnek néhány nagy forma kell, egy kilencévesnek már lehetnek apróbb részletek.
+pitfalls:
+  - "A modell néha szürke árnyékot vagy kitöltött foltot tesz a rajzra. Nyomtatás előtt nézd meg, és ha kell, kérd újra: „csak körvonal, semmi kitöltés”."
+  - "Ismert mesehőst ne kérj, azok védett figurák. Saját szereplőt (sárkány, cica, űrhajós) viszont bármennyit."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Kérj egyszerre több lapot egy témára („készíts még hármat ugyanebben a stílusban”), így összeáll egy kis színezőfüzet."
+  - tool: Midjourney
+    tip: "Angol változat, a végére írd még: --no shading, color, grey."
+follow_ups:
+  - "Készíts ebből könnyebb változatot egy háromévesnek: egyetlen nagy dinoszaurusz, háttér nélkül."
+  - "Rajzolj hozzá illő második lapot: ugyanez a dinoszaurusz a tengerparton."
+images:
+  - src: /assets/samples/szinezo-gyerekeknek.webp
+    thumb: /assets/samples/szinezo-gyerekeknek-s.webp
+    alt: "Fekete-fehér színezőlap: mosolygó kis dinoszaurusz piknikezik egy fa alatt, mellette kismadár, kosár, gyümölcsök és virágok"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 956
+    height: 1280

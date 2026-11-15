@@ -1,0 +1,56 @@
+title: LinkedIn-profil átírása
+summary: "Címsor és névjegy szakasz, amely nem beosztásokat sorol, hanem megmutatja, mit oldasz meg, kinek, és milyen eredménnyel."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [linkedin, önéletrajz, személyes márka]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írd át a LinkedIn-profilom két legfontosabb részét. Úgy fogalmazz, ahogy egy magabiztos, de nem nagyképű ember beszél magáról.
+
+  A mostani címsorom és névjegy szövegem: [MOSTANI PROFIL]
+  Tapasztalatom és a legfontosabb eredményeim, számokkal, ahol van: [TAPASZTALAT]
+  Milyen állást vagy megkeresést szeretnék vonzani: [CÉL]
+  Kulcsszavak, amelyekre a toborzók kereshetnek: [KULCSSZAVAK]
+
+  Készíts:
+  1. Három címsorváltozatot, legfeljebb 120 karakterben: szerep, szakterület, és amit elérek vele.
+  2. Névjegy szöveget első személyben, 100-140 szóban: az első két mondat önmagában is megálljon, mert alapból csak ennyi látszik. Utána két-három eredmény, majd egy mondat arról, mivel lehet megkeresni.
+  3. Egy listát: mely állításaimhoz hiányzik szám vagy konkrét példa.
+
+  Kerüld ezeket: „dinamikus”, „eredményorientált”, „csapatjátékos”, „szenvedélyem”. Csak olyan eredményt írj le, amit megadtam; számot ne kerekíts felfelé, és ne találj ki.
+example_input:
+  - field: MOSTANI PROFIL
+    value: "Címsor: Marketing manager. Névjegy: Dinamikus, eredményorientált marketinges vagyok több mint 8 év tapasztalattal."
+  - field: TAPASZTALAT
+    value: "8 év, ebből 5 év webshopoknál. Az utolsó helyemen a hírlevélből származó bevétel két év alatt megduplázódott; 3 fős csapatot vezettem; bevezettem az automatizált kosárelhagyó e-maileket."
+  - field: CÉL
+    value: "E-kereskedelmi marketingvezetői állás közepes méretű cégnél."
+  - field: KULCSSZAVAK
+    value: "e-kereskedelem, e-mail marketing, CRM, marketingautomatizálás"
+example_tool: Claude
+example_output: |
+  **Címsorok**
+  1. E-kereskedelmi marketingvezető | E-mail marketing és automatizálás, ami bevételt hoz
+  2. Marketingvezető webshopoknak | CRM, hírlevél, marketingautomatizálás
+  3. Webshopok visszatérő vásárlóit építem | E-mail marketing és CRM, 8 év tapasztalat
+
+  **Névjegy**
+  Webshopoknak segítek abban, hogy az egyszeri vevőből visszatérő vásárló legyen. Nyolc éve dolgozom marketingesként, ebből öt évet e-kereskedelemben.
+
+  Az előző munkahelyemen két év alatt megduplázódott a hírlevélből származó bevétel. Ehhez újraépítettük a szegmentálást, és bevezettem az automatizált kosárelhagyó e-maileket. Közben háromfős csapatot vezettem.
+
+  Ami a legjobban érdekel: e-mail marketing, CRM és automatizálás olyan cégeknél, ahol a marketingnek a bevételhez mérik az eredményét. Ha e-kereskedelmi marketingvezetőt kerestek, írj bátran.
+
+  **Hiányzó adatok:** a megduplázódott bevétel nagyságrendje; a kosárelhagyó e-mailek hatása számmal. A „szegmentálás újraépítése” az én feltevésem, töröld, ha nem így volt.
+why: |
+  A toborzó a keresési találatok között csak a címsort látja, a profilon pedig a névjegy első két sorát. A prompt ezért erre a két helyre összpontosít, és a kulcsszavakat is ide illeszti.
+
+  A hiányzó adatok listája megmutatja, hol gyenge még a profilod. A példában a modell azt is jelzi, hol tett hozzá feltevést, amit törölnöd kell, ha nem igaz.
+pitfalls:
+  - "Minden mondatot ellenőrizz: állásinterjún rákérdezhetnek. Ami nem pontosan így történt, azt írd át."
+  - "A három címsorból ne keverj össze egy negyediket, amely mindent tartalmaz. A rövidebb olvashatóbb."
+follow_ups:
+  - "Írd meg a névjegyet angolul is, természetes üzleti stílusban."
+  - "Fogalmazd át a legutóbbi munkahelyem leírását három eredményközpontú pontba."

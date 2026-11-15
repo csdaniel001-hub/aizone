@@ -1,0 +1,63 @@
+title: Esti mese a gyerekednek
+summary: "Öt perces, megnyugtató esti mese a gyereked nevével, kedvenc állatával és a nap egy eseményével, az életkorához illő nyelven."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [mese, gyerekek, esti rutin]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj esti mesét egy gyereknek. Úgy mesélj, ahogy egy türelmes nagyszülő tenné: lassan, melegen, ismétlődő fordulatokkal.
+
+  A gyerek keresztneve és életkora: [GYEREK]
+  A kedvenc állata, játéka vagy témája: [KEDVENC]
+  Valami, ami ma történt vele, vagy ami foglalkoztatja: [MAI NAP]
+  Amit a mese finoman erősítsen: [ÜZENET]
+  Hossz: [HOSSZ]
+
+  Szabályok:
+  - A főhős a kedvenc állat vagy játék, a gyerek a barátja vagy segítője.
+  - Egyszerű, rövid mondatok, az életkorhoz illő szavak. Legyen benne egy visszatérő mondóka vagy mondat, amit a gyerek is mondhat.
+  - Egyetlen kis bonyodalom, amely megnyugtatóan oldódik meg. Nincs ijesztő szereplő, veszély vagy veszteség.
+  - Az üzenetet a történet mutassa meg, ne mondja ki tanulságként.
+  - A vége lassuljon le: a szereplők elálmosodnak, és a mese alvással zárul.
+
+  A mese után adj két halk kérdést, amelyet beszélgetésként feltehetek neki.
+example_input:
+  - field: GYEREK
+    value: "Marci, 4 éves."
+  - field: KEDVENC
+    value: "Egy plüss sün, akit Tüskének hív."
+  - field: MAI NAP
+    value: "Az oviban nem akart odamenni az új gyerekekhez."
+  - field: ÜZENET
+    value: "Az ismerkedés lehet apró lépés is."
+  - field: HOSSZ
+    value: "Körülbelül öt perc felolvasva."
+example_tool: Claude
+example_output: |
+  Egyszer volt, hol nem volt, volt egy kis sün, akit Tüskének hívtak. Tüske a nagy diófa alatt lakott, a legjobb barátja pedig egy Marci nevű kisfiú volt.
+
+  Egy reggel új állatok érkeztek a tisztásra. Három kisnyúl kergetőzött a fűben.
+
+  Tüske megállt a bokor mögött. „Sok a nyúl, kicsi a sün”, mondta halkan. Mert Tüske mindig ezt mondta, ha izgult.
+
+  Marci leguggolt mellé. „Nem kell odamenned, elég, ha integetünk”, súgta.
+
+  Így hát integettek. Az egyik kisnyúl visszaintegetett a fülével.
+
+  Másnap Tüske egy lépéssel közelebb ment. „Sok a nyúl, kicsi a sün”, mondta, de már mosolygott hozzá. [...]
+
+  Aztán leszállt az este. Tüske ásított egy nagyot, a kisnyulak is ásítottak, és Marci betakarta őket egy puha diólevéllel. Jó éjszakát, Tüske. Jó éjszakát, Marci.
+
+  **Kérdések:** Szerinted mit érzett Tüske a bokor mögött? Te kinek integetnél holnap?
+why: |
+  A személyre szabott mese azért működik, mert a gyerek magára ismer benne, mégis biztonságos távolságból nézi a helyzetet: nem ő fél, hanem a sün. A „mai nap” mező ezt a kapcsolatot teremti meg.
+
+  A visszatérő mondat és a lelassuló befejezés az esti rutint szolgálja: a mese célja az elalvás, nem az izgalom.
+pitfalls:
+  - "Olvasd el, mielőtt felolvasod. A modell néha becsempész egy ijesztőbb fordulatot vagy az életkorhoz túl nehéz szót."
+  - "A gyerek teljes nevét, óvodáját, lakhelyét ne írd be. A keresztnév és az életkor elég."
+follow_ups:
+  - "Folytasd holnap estére: Tüske és a kisnyulak közösen építenek valamit."
+  - "Írd át egy hétéves gyereknek, kicsit hosszabb mondatokkal és több párbeszéddel."

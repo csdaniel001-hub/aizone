@@ -1,0 +1,82 @@
+title: Háttérkép közösségimédia-poszthoz
+summary: "Nyugodt, márkaszínű háttér posztokhoz és idézetkártyákhoz, kijelölt üres területtel a szövegnek, hogy a felirat olvasható maradjon rajta."
+category: kepgeneralas
+ratio: "4:5"
+level: kezdo
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- közösségi média
+- háttér
+- instagram
+- poszt
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  Háttérkép közösségimédia-poszthoz.
+
+  Motívum: [MOTÍVUM], kizárólag itt: [MOTÍVUM HELYE].
+  A kép többi része, nagyjából a 60 százaléka, nyugodt, egyenletes, [HÁTTÉRSZÍN] színű terület nagyon kevés részlettel, hogy később szöveg kerülhessen rá.
+  Stílus: [STÍLUS]. Lágy, egyenletes fény, az üres területen alacsony kontraszt.
+  Színek, csak ezek: [MÁRKASZÍNEK].
+
+  Ne legyen a képen: szöveg, betű, logó, keret, szegély, emberi arc, és ne legyen mozgalmas minta az üres területen.
+prompt_en: |
+  Background image for a social media post.
+
+  Subject: [MOTÍVUM], placed along [MOTÍVUM HELYE] of the frame only.
+  The rest of the frame, about 60% of the image, is a calm and even area in [HÁTTÉRSZÍN] with very low detail, so text can be placed there later.
+  Style: [STÍLUS]. Soft, even lighting, low contrast in the empty area.
+  Colors: [MÁRKASZÍNEK] only.
+
+  Do not include: text, letters, logos, frames, borders, people's faces, or busy patterns behind the empty area.
+fields_en:
+  - field: "MOTÍVUM"
+    label: "Motif"
+    value: "fresh eucalyptus branches with a soft shadow"
+  - field: "MOTÍVUM HELYE"
+    label: "Motif position"
+    value: "along the bottom edge and in the lower right corner"
+  - field: "HÁTTÉRSZÍN"
+    label: "Background color"
+    value: "warm off-white"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "clean lifestyle photo, shot from above"
+  - field: "MÁRKASZÍNEK"
+    label: "Brand colors"
+    value: "sage green, off-white, a little terracotta"
+example_input:
+- field: MOTÍVUM
+  value: friss eukaliptuszágak lágy árnyékkal
+- field: MOTÍVUM HELYE
+  value: a kép alsó szélén és a jobb alsó sarkában
+- field: HÁTTÉRSZÍN
+  value: meleg törtfehér
+- field: STÍLUS
+  value: "letisztult életmódfotó, felülről fényképezve"
+- field: MÁRKASZÍNEK
+  value: "zsályazöld, törtfehér, kevés terrakotta"
+why: |
+  A poszt-háttér leggyakoribb hibája, hogy túl mozgalmas, és a ráírt szöveg olvashatatlan. A prompt ezért előre megmondja, hol legyen a motívum, és a kép nagyobb részét kifejezetten üresen, alacsony kontraszttal kéri.
+
+  Ha ugyanazzal a stílus- és színleírással több motívumot generálsz, egységes sorozatot kapsz egy egész hónapra.
+pitfalls:
+- "A pontos márkaszínt a generátor nem találja el. Ha számít az árnyalat, utólag állítsd be szerkesztőben."
+- "Feltöltés előtt próbáld ki rajta a szöveget; ha nem elég kontrasztos, kérj világosabb vagy sötétebb üres területet."
+tool_tips:
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."
+follow_ups:
+- "Készíts még négy hátteret pontosan ugyanebben a stílusban és színvilágban, mindegyiken más növénnyel."
+- "Ugyanez a kép, de az üres terület legyen sötét (mélyzöld), fehér szöveghez."
+images:
+  - src: /assets/samples/kozossegi-poszt-hatterkep.webp
+    thumb: /assets/samples/kozossegi-poszt-hatterkep-s.webp
+    alt: "Bézs háttér, a jobb alsó sarokban eukaliptuszágak és terrakotta színű textil, fölötte üres hely a szövegnek"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1024
+    height: 1280

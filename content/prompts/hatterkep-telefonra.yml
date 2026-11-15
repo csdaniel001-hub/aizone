@@ -1,0 +1,108 @@
+title: Háttérkép telefonra
+summary: "Nyugodt, letisztult háttérkép zárolási és kezdőképernyőre: téma, színátmenet és hangulat megadva, az óra és az ikonok helyét szabadon hagyva."
+category: kepgeneralas
+ratio: "9:16"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [háttérkép, telefon, wallpaper]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Háttérkép telefonra.
+
+  TÉMA: [TÉMA]
+  STÍLUS: [STÍLUS]
+  SZÍNEK (alulról felfelé haladva): [SZÍNEK]
+  HANGULAT: [HANGULAT]
+
+  ELRENDEZÉS
+  - A kép felső harmada egyszerű és nyugodt, hogy az óra és a dátum jól olvasható legyen rajta.
+  - A fő látványelem az alsó és a középső harmadban van: [FŐ ELEM]
+  - Kevés részlet, nagy, sima felületek, lágy színátmenetek; a kezdőképernyőn az ikonok mögött se legyen zavaró.
+  - A kép szélein nincs fontos elem, mert a telefon levághatja.
+
+  NE LEGYEN A KÉPEN: felirat, logó, vízjel, óra vagy ikonok rajza, erős, apró mintázat.
+prompt_en: |
+  Phone wallpaper.
+
+  THEME: [TÉMA]
+  STYLE: [STÍLUS]
+  COLORS (from bottom to top): [SZÍNEK]
+  MOOD: [HANGULAT]
+
+  LAYOUT
+  - The upper third is simple and calm so the clock and date stay readable on it.
+  - The main visual element sits in the lower and middle thirds: [FŐ ELEM]
+  - Few details, large smooth areas, soft gradients; not distracting behind the home screen icons.
+  - No important element at the edges, because the phone may crop them.
+
+  DO NOT INCLUDE: text, logos, watermark, drawn clock or icons, strong small-scale patterns.
+fields_en:
+  - field: "TÉMA"
+    label: "Theme"
+    value: "misty mountain ranges at dawn"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "minimalist illustration made of flat layers"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "deep violet at the bottom, lavender in the middle, pale peach at the top"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "quiet, dreamy"
+  - field: "FŐ ELEM"
+    label: "Main element"
+    value: "layered mountains one behind another, a calm lake with a reflection at the bottom, a tiny crescent moon at the top"
+example_input:
+  - field: TÉMA
+    value: "ködös hegyvonulatok hajnalban"
+  - field: STÍLUS
+    value: "minimalista, lapos rétegekből álló illusztráció"
+  - field: SZÍNEK
+    value: "lent mély lila, középen levendula, fent halvány barackszín"
+  - field: HANGULAT
+    value: "csendes, álmodozó"
+  - field: FŐ ELEM
+    value: "egymás mögötti hegyrétegek, alul nyugodt tó tükröződéssel, fent apró holdsarló"
+why: |
+  A háttérkép nem önálló kép: óra, értesítések és ikonok kerülnek rá. A legtöbb generált háttér azért használhatatlan, mert a legszebb része éppen az óra alatt van. A prompt ezért az elrendezéssel kezd, és a felső harmadot üresen hagyja.
+
+  A színek alulról felfelé megadva egyértelmű átmenetet adnak, így a kép nyugodt marad.
+pitfalls:
+  - "A telefonok képaránya eltér (a legtöbb a 9:16-nál nyújtottabb). Hagyj ráhagyást: a kép szélére és legaljára ne kerüljön fontos elem."
+  - "OLED-kijelzőn a sötét háttér kíméli az akkumulátort, a nagyon világos háttéren viszont rosszul látszanak a fehér ikonfeliratok."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. Ha a képet a kezdőképernyőre is szánod, kérj egy sötétebb, még egyszerűbb párját."
+follow_ups:
+  - "Készíts hozzá illő kezdőképernyő-változatot: ugyanezek a színek, még kevesebb részlettel."
+  - "Ugyanez éjszakai változatban, sötétkék és fekete tónusokkal, csillagokkal."
+images:
+  - src: /assets/samples/hatterkep-telefonra.webp
+    thumb: /assets/samples/hatterkep-telefonra-s.webp
+    alt: "Álló háttérkép lila és barackszínű, egymás mögötti ködös hegyrétegekkel, tóval és holdsarlóval"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 893
+    height: 1600
+  - src: /assets/samples/hatterkep-telefonra-v1.webp
+    thumb: /assets/samples/hatterkep-telefonra-v1-s.webp
+    alt: "Minimalista telefonos háttérkép: ködbe vesző őszi erdő rozsdavörös, okker és szürke fasziluettekkel, fölötte nagy, nyugodt világos égbolt"
+    tool: Gemini
+    note: "más kitöltéssel készült: őszi erdő ködben"
+    width: 893
+    height: 1600
+  - src: /assets/samples/hatterkep-telefonra-v2.webp
+    thumb: /assets/samples/hatterkep-telefonra-v2-s.webp
+    alt: "Minimalista telefonos háttérkép: nyugodt éjszakai tenger holdsarló alatt, a vízen ezüstös fénycsík, mélykék átmenetes égbolt néhány csillaggal"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: éjszakai tenger holdfényben"
+    width: 900
+    height: 1600
+  - src: /assets/samples/hatterkep-telefonra-v3.webp
+    thumb: /assets/samples/hatterkep-telefonra-v3-s.webp
+    alt: "Minimalista telefonos háttérkép: lágyan hullámzó homokdűnék terrakotta és barack árnyalatokban, fölöttük sima, átmenetes égbolt"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: absztrakt homokdűnék"
+    width: 900
+    height: 1600

@@ -1,0 +1,60 @@
+title: Köszöntő és pohárköszöntő
+summary: "Esküvőre, születésnapra, nyugdíjba vonulásra: rövid, személyes beszéd a saját történeteidből, amit el is tudsz mondani izgulás közben."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [beszéd, köszöntő, esküvő]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megírni egy köszöntőt. A beszéd úgy szóljon, ahogy én beszélek, ne ünnepi közhelyekből álljon.
+
+  Az alkalom és a közönség: [ALKALOM]
+  Kit köszöntök, és ki vagyok neki: [KAPCSOLAT]
+  Két-három konkrét történet vagy emlék: [TÖRTÉNETEK]
+  Hangnem: [HANGNEM]
+  Hossz: [HOSSZ]
+
+  Felépítés:
+  1. Nyitás egy mondatban, bemutatkozással, ha kell. Ne kezdődjön idézettel vagy szótári meghatározással.
+  2. Egy történet, amely megmutatja, milyen ember az ünnepelt.
+  3. Egy váltás: mit jelent ő nekem vagy nekünk.
+  4. Zárás és a pohár felemelése egyetlen mondatban.
+
+  Rövid, kimondható mondatokat írj. Csak a megadott történeteket használd, ne találj ki újakat. Olyan poén ne legyen benne, amelyet csak ketten értünk, vagy amely bárkit kínos helyzetbe hoz.
+
+  A beszéd után jelöld meg, hol tartsak szünetet, és melyik mondatot érdemes fejből tudnom.
+example_input:
+  - field: ALKALOM
+    value: "A húgom esküvője, kb. 80 vendég, vegyes korosztály."
+  - field: KAPCSOLAT
+    value: "A nővére vagyok, három év van köztünk."
+  - field: TÖRTÉNETEK
+    value: "Gyerekkorában minden kóbor macskát hazahozott. Az egyetemi felvételim előtti éjjel ő kérdezett ki hajnalig. A férjét, Balázst egy elromlott biciklinél ismerte meg, mert megállt segíteni neki."
+  - field: HANGNEM
+    value: "Meleg, egy kis humorral."
+  - field: HOSSZ
+    value: "Legfeljebb két perc."
+example_tool: Claude
+example_output: |
+  Sziasztok, Réka vagyok, Dóri nővére. Harmincegy éve ismerem őt, úgyhogy van némi rálátásom.
+
+  Dóri gyerekkorában minden kóbor macskát hazahozott. Anyáék minden alkalommal nemet mondtak, a macska pedig minden alkalommal maradt. Akkor még nem tudtuk, de ez nem a macskákról szólt. Dóri egyszerűen nem tud elmenni valaki mellett, akinek segítség kell.
+
+  Én is voltam ilyen kóbor macska. A felvételim előtti éjjel hajnalig kérdezett ki, pedig neki másnap iskola volt.
+
+  Úgyhogy cseppet sem lepett meg, hogyan ismerte meg Balázst. Elromlott a biciklije, és Balázs megállt segíteni. Dóri azonnal tudta, hogy megtalálta a saját fajtáját.
+
+  Balázs, köszönjük, hogy megálltál. Emeljük poharunkat Dórira és Balázsra!
+
+  **Szünet:** a „maradt” után és a „saját fajtáját” után. **Fejből:** az utolsó két mondat, azokat a vendégekre nézve mondd.
+why: |
+  A jó köszöntő egy-két konkrét történetből áll, nem jelzőkből. A prompt ezért történeteket kér tőled, és megtiltja, hogy a modell újakat találjon ki: egy kitalált emlék a beszédben azonnal lelepleződik.
+
+  A szünetek és a fejből mondandó rész megjelölése az előadásban segít, ami legalább annyit számít, mint a szöveg.
+pitfalls:
+  - "Olvasd fel hangosan, és mérd le. Amit nehéz kimondani, azt írd át a saját szavaidra."
+  - "Ellenőrizd, hogy a történetek az ünnepeltnek sem kínosak a rokonok és a kollégák előtt."
+follow_ups:
+  - "Rövidítsd le egy percre, a macskás történet maradjon."
+  - "Írj belőle visszafogottabb változatot, humor nélkül."

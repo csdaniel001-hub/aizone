@@ -1,0 +1,92 @@
+title: Belső linkelési audit feltérképezési adatokból
+summary: 'A feltérképező eszköz exportjából megmutatja az árva és alig linkelt oldalakat, a túl mélyen lévő fontos tartalmakat és a semmitmondó horgonyszövegeket. Konkrét linkjavaslatokat ad: honnan, hová, milyen szöveggel.'
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- SEO
+- belső linkek
+- audit
+- horgonyszöveg
+- oldalszerkezet
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:07"
+updated: '2026-11-15'
+prompt: |
+  Végezz belső linkelési auditot technikai SEO-szakértőként.
+
+  Az oldal típusa és a legfontosabb oldalak (amelyekre forgalmat várunk): [OLDAL ÉS FONTOS OLDALAK]
+  Feltérképezési adatok (URL; típus; kattintási mélység; bejövő belső linkek száma; kimenő belső linkek száma; fő kulcsszó vagy téma):
+  """
+  [OLDALADATOK]
+  """
+  Horgonyszövegek a fontos oldalakra, ha vannak (cél URL; szöveg; darab): [HORGONYSZÖVEGEK]
+  Technikai korlátok (menü, sablon, amit nem tudunk módosítani): [KORLÁTOK]
+
+  Ezt kérem:
+  1. Árva és alig linkelt oldalak (0-2 bejövő belső link), fontosság szerint rendezve.
+  2. Fontos oldalak, amelyek háromnál több kattintásra vannak a főoldaltól.
+  3. Linkerőt pazarló oldalak: sok bejövő link, de üzletileg jelentéktelen.
+  4. Horgonyszöveg-problémák: semmitmondó („itt”, „tovább”), túl egyforma, vagy több oldalra ugyanaz.
+  5. Konkrét linkjavaslatok táblázatban: forrásoldal, céloldal, javasolt horgonyszöveg, hova kerüljön a szövegben. Csak tematikusan indokolt linket javasolj.
+  6. Szerkezeti javaslat: csomóponti oldalak, kapcsolódó tartalmak blokk, morzsamenü. Jelöld, melyik fér bele a korlátokba.
+  7. Sorrend ráfordítás és várható hatás szerint.
+
+  Csak a megadott oldalak között javasolj linket. Horgonyszövegnél kerüld a kulcsszóhalmozást; legyen természetes, változatos.
+example_input:
+- field: OLDAL ÉS FONTOS OLDALAK
+  value: 'Utazási blog és szállásközvetítő; fontos: /balaton-szallas, /tihany-latnivalok, /balatoni-strandok'
+- field: OLDALADATOK
+  value: '/balaton-szallas; kategória; 1; 48; 30; balatoni szállás
+
+    /tihany-latnivalok; cikk; 4; 2; 6; Tihany látnivalók
+
+    /balatoni-strandok; cikk; 3; 5; 9; balatoni strandok
+
+    /balatonfured-setany; cikk; 2; 14; 3; Balatonfüred
+
+    /szerzoink; oldal; 1; 210; 4; nincs
+
+    /tihany-levendula; cikk; 5; 0; 2; tihanyi levendula'
+- field: HORGONYSZÖVEGEK
+  value: '/tihany-latnivalok; „itt”; 2
+
+    /balaton-szallas; „szállás”; 31, „foglalj”; 17'
+- field: KORLÁTOK
+  value: A főmenü nem módosítható; a cikkek alá tehetünk kapcsolódó blokkot
+example_tool: Claude
+example_output: |
+  **1. Árva és alig linkelt**
+  - **/tihany-levendula:** 0 bejövő link, 5 kattintás mélyen. Gyakorlatilag megtalálhatatlan.
+  - **/tihany-latnivalok** (fontos oldal): 2 bejövő link, mindkettő „itt” szöveggel.
+
+  **2. Túl mélyen:** /tihany-latnivalok (4), a fontos oldalak közül a leggyengébb helyzetben.
+
+  **3. Pazarlás:** /szerzoink 210 bejövő linkkel, valószínűleg minden oldal láblécéből.
+
+  **5. Linkjavaslatok**
+
+  | Forrás | Cél | Horgonyszöveg | Hol |
+  |---|---|---|---|
+  | /balatonfured-setany | /tihany-latnivalok | tihanyi látnivalók egy délutánra | a „Merre tovább Füredről” résznél |
+  | /balatoni-strandok | /tihany-latnivalok | mit érdemes megnézni Tihanyban | a tihanyi strand bekezdésében |
+  | /tihany-latnivalok | /tihany-levendula | a tihanyi levendulamezők | a Belső-tó környéke résznél |
+  | /tihany-latnivalok | /balaton-szallas | szállás Tihany közelében | a cikk végén |
+
+  **6. Szerkezet:** a cikkek alatti kapcsolódó blokk település szerint szűrve belefér a korlátokba, és a tihanyi cikkeket egy lépésben összeköti.
+why: |
+  A belső linkelés hibái adatból látszanak: nulla bejövő link, öt kattintás mélység, „itt” horgonyszöveg. A prompt ezekből konkrét forrás-cél párokat állít össze, és megmondja, a szöveg melyik részébe illik a link.
+
+  A korlátok megadása azért kell, mert a legszebb szerkezeti javaslat is értéktelen, ha a sablonod nem engedi.
+pitfalls:
+- A modell az oldalak szövegét nem látja, csak a témát. A linket csak oda tedd be, ahol a mondatba tényleg illik.
+- Nagy oldalnál az exportot szűrd le a fontos szakaszra; több száz sornál a modell kihagyhat oldalakat.
+- A horgonyszövegeket ne egységesítsd; a pontosan egyező kulcsszavas szöveg tömegesen természetellenes.
+follow_ups:
+- Írd meg a négy javasolt linket befogadó mondatokat a forráscikkek hangnemében.
+- 'Tervezd meg a kapcsolódó tartalmak blokk szabályait: mi alapján válasszon cikkeket.'
+seo_title: 'Belső linkelési audit: árva oldalak, horgonyszövegek'

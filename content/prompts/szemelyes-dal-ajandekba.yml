@@ -1,0 +1,89 @@
+title: Személyre szóló dal ajándékba
+summary: "Születésnapra, évfordulóra, ballagásra: a közös történeteitekből készül dalszöveg és stílusleírás a Sunóhoz. Nem általános köszöntő, hanem olyan, amiben az ünnepelt magára ismer."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [Suno, születésnapi dal, ajándék, dalszöveg, AI zene]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts személyes dalt írni ajándékba, amelyet a Sunóval készítek el.
+
+  Kinek szól, és mi az alkalom: [KINEK ÉS ALKALOM]
+  Ki adja (én, a család, a baráti társaság): [KITŐL]
+  Három-négy közös emlék vagy jellemző dolog róla: [EMLÉKEK]
+  Belső poén vagy szavajárás, amit csak mi értünk: [BELSŐ POÉN]
+  Milyen zenét szeret: [ZENEI ÍZLÉS]
+  Hangulat (megható, vicces, ünnepélyes): [HANGULAT]
+
+  Így dolgozz:
+  1. Kérdezz legfeljebb hármat, ha az emlékekből hiányzik a konkrétum (hol, mikor, mi történt pontosan).
+  2. Írj dalszöveget két versszakkal és refrénnel, a Suno angol szerkezeti címkéivel külön sorban (Verse 1, Chorus, Verse 2, Outro). A sorok rövidek, 6-9 szótagosak legyenek.
+  3. A versszakokban a megadott emlékek szerepeljenek, konkrétan. A refrénben legyen benne a neve.
+  4. A belső poént egyszer használd, jó helyen.
+  5. Adj angol stílusleírást az ízléséhez igazítva, előadó neve nélkül.
+  6. Írd meg, melyik sorokat érdemes ellenőriznem, mert tévedhettél a részletekben.
+
+  Csak abból dolgozz, amit megadtam; ne találj ki emléket. Ne legyen benne olyan részlet, ami kínos lehet, ha mások előtt játsszuk le. A teljes nevét és a címét ne írd bele, a keresztnév elég.
+example_input:
+  - field: KINEK ÉS ALKALOM
+    value: "Édesapám, Laci, 60. születésnap"
+  - field: KITŐL
+    value: "A három gyereke"
+  - field: EMLÉKEK
+    value: "Minden nyáron a Balatonra vitt minket a régi kombival; vasárnaponként ő süti a palacsintát; mindent megjavít, de a használati utasítást soha nem olvassa el; horgászni jár, de alig fog valamit"
+  - field: BELSŐ POÉN
+    value: "„Majd én megnézem” (és akkor biztosan szétszedi)"
+  - field: ZENEI ÍZLÉS
+    value: "Régi magyar rock, gitáros zenék"
+  - field: HANGULAT
+    value: "Vicces, a végén kicsit megható"
+example_tool: Claude
+example_output: |
+  ```
+  [Verse 1]
+  A régi kombi tele volt
+  Három gyerek, egy gumimatrac
+  Te vezettél, mi énekeltünk
+  Siófokig meg sem álltunk
+
+  [Chorus]
+  Hatvan éves lett a Laci
+  De a szíve ugyanaz
+  Aki mindent megjavít itt
+  Az a mi apánk, az
+
+  [Verse 2]
+  Vasárnap palacsinta készül
+  A horgászbot a sarokban áll
+  A hal megint otthon maradt
+  De a történet egyre nagyobb
+
+  [Bridge]
+  „Majd én megnézem”, mondod
+  És már szét is van szedve
+  Leírás nem kell hozzá
+  Végül mégis működik
+
+  [Outro]
+  Hatvan éves lett a Laci
+  Köszönjük, hogy vagy nekünk
+  ```
+
+  **Stílusleírás:** `classic rock, warm and upbeat, 120 BPM, crunchy electric guitar, hammond organ, steady drums, raspy male vocals, singalong chorus, live band feel`
+
+  **Ellenőrizd:** tényleg Siófokra jártatok-e (ezt én írtam be, cseréld a valódi helyre); a „gumimatrac” csak hangulatfestés, ha nem volt, vedd ki.
+why: |
+  A személyes dal attól lesz ajándék, hogy csak rá illik. Az általános „boldog születésnapot” szöveget bárki megkapja; a régi kombi és a szétszedett porszívó csak nálatok létezik. A prompt ezért emlékeket kér, és megtiltja, hogy a modell kitaláljon újakat.
+
+  Az ellenőrizendő sorok listája megóv attól, hogy a nagy pillanatban egy rossz helységnév hangozzék el.
+pitfalls:
+  - "A Suno a neveket néha furcsán ejti. Ha a név nem jön ki jól, próbáld becézve vagy kiejtés szerint leírva."
+  - "Másról szóló személyes részleteket csak annyit írj be, amennyi a dalhoz kell; betegséget, családi konfliktust ne."
+  - "Ha nyilvánosan megosztod a dalt, kérdezd meg az ünnepeltet, és nézd meg a Suno felhasználási feltételeit."
+tool_tips:
+  - tool: Suno
+    tip: "Generálj több változatot ugyanazzal a szöveggel; a dallam mindegyiknél más lesz. A legjobbat töltsd le, és próbáld le a lejátszást az ünnepség előtt."
+follow_ups:
+  - "Írd át gyerekkórusra illő, lassabb változatra, ugyanezekkel az emlékekkel."
+  - "Írj mellé kétsoros köszöntőt, amit a dal előtt elmondunk."

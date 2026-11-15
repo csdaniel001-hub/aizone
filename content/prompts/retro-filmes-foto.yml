@@ -1,0 +1,98 @@
+title: 90-es évek hangulatú analóg fotó
+summary: "Mintha egy régi filmes géppel készült volna: vakus, szemcsés, kicsit fakó pillanatkép barátokról vagy párról, megadott helyszínnel."
+category: kepgeneralas
+ratio: "3:2"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [retró, analóg, filmes fotó, közösségi média]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Spontán pillanatkép, mintha a kilencvenes években készült volna egy kompakt filmes fényképezőgéppel.
+
+  KIK VANNAK A KÉPEN: [SZEREPLŐK]
+  MIT CSINÁLNAK: [CSELEKVÉS]
+  HELYSZÍN ÉS NAPSZAK: [HELYSZÍN]
+  ÖLTÖZET: [ÖLTÖZET]
+
+  A FILMES HATÁS ÖSSZETEVŐI
+  - Közvetlen, géptetőről villanó vaku: az előtér világos, a háttér sötétebb, a szemekben apró fénypont.
+  - 35 mm-es film szemcséje, enyhén fakó, melegbe hajló színek, lágyabb élesség.
+  - Apró tökéletlenségek: [TÖKÉLETLENSÉGEK]
+  - Nem beállított kompozíció: valaki félig kilóg a képből vagy éppen mozdul, a horizont egy kicsit ferde.
+
+  HANGULAT: [HANGULAT]
+
+  NE LEGYEN A KÉPEN: dátumbélyegző, felirat, logó, okostelefon vagy más, a korba nem illő tárgy, tökéletesen sima bőr, stúdiófény.
+prompt_en: |
+  A candid snapshot that looks like it was taken in the nineteen-nineties with a compact film camera.
+
+  WHO IS IN THE PICTURE: [SZEREPLŐK]
+  WHAT THEY ARE DOING: [CSELEKVÉS]
+  LOCATION AND TIME OF DAY: [HELYSZÍN]
+  CLOTHING: [ÖLTÖZET]
+
+  WHAT MAKES THE FILM LOOK
+  - Direct on-camera flash: bright foreground, darker background, a small catchlight in the eyes.
+  - 35mm film grain, slightly faded colors leaning warm, softer sharpness.
+  - Small imperfections: [TÖKÉLETLENSÉGEK]
+  - Unposed composition: someone is partly out of frame or mid-motion, the horizon is slightly tilted.
+
+  MOOD: [HANGULAT]
+
+  DO NOT INCLUDE: date stamp, text, logos, smartphones or other objects that do not fit the era, perfectly smooth skin, studio lighting.
+fields_en:
+  - field: "SZEREPLŐK"
+    label: "Who is in it"
+    value: "two fictional friends in their twenties, a woman and a man"
+  - field: "CSELEKVÉS"
+    label: "Action"
+    value: "they are laughing, the woman is just turning toward the camera"
+  - field: "HELYSZÍN"
+    label: "Location"
+    value: "a city rooftop at dusk, the city lights behind them"
+  - field: "ÖLTÖZET"
+    label: "Clothing"
+    value: "denim jackets, plain t-shirts"
+  - field: "TÖKÉLETLENSÉGEK"
+    label: "Imperfections"
+    value: "slight motion blur, a light leak in one corner of the frame"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "carefree, a summer evening"
+example_input:
+  - field: SZEREPLŐK
+    value: "két kitalált, húszas éveiben járó barát, egy nő és egy férfi"
+  - field: CSELEKVÉS
+    value: "nevetnek, a nő éppen a kamera felé fordul"
+  - field: HELYSZÍN
+    value: "városi háztető alkonyatkor, mögöttük a város fényei"
+  - field: ÖLTÖZET
+    value: "farmerdzseki, egyszerű póló"
+  - field: TÖKÉLETLENSÉGEK
+    value: "enyhe bemozdulás, fénybeszűrődés a kép egyik sarkában"
+  - field: HANGULAT
+    value: "felszabadult, nyári este"
+why: |
+  Az analóg hatás nem egy szűrő, hanem több apró hiba együtt: a vaku kemény fénye, a szemcse, a fakó színek és a hanyag kompozíció. A prompt ezeket tételesen sorolja fel, mert a „retró fotó” kifejezésre a modell többnyire csak barnás tónust ad.
+
+  A tökéletlenségek mezője teszi hihetővé a képet. Egy túl szabályos, túl éles kép azonnal elárulja, hogy nem filmre készült.
+pitfalls:
+  - "Valós, megnevezett emberről ne generálj ilyen képet, és ne mutasd be valódi régi fotóként: megtévesztő."
+  - "A kezek és az ujjak mozgás közben gyakran torzulnak. Ha zavaró, kérd úgy, hogy a kezek zsebben vagy takarásban legyenek."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Saját fotóra is ráteheted a hatást: töltsd fel, és kérd, hogy az arcok változatlanok maradjanak, csak a fény, a szín és a szemcse legyen filmes."
+  - tool: Midjourney
+    tip: "Angol változat, a végére írd még: --style raw, különben túl szép, reklámszerű képet kapsz."
+follow_ups:
+  - "Ugyanez a jelenet nappal, strandon, kifakult nyári színekkel."
+  - "Készíts hozzá még két képet ugyanerről az estéről, mintha egy tekercs filmről lennének."
+images:
+  - src: /assets/samples/retro-filmes-foto.webp
+    thumb: /assets/samples/retro-filmes-foto-s.webp
+    alt: "Vakus, szemcsés pillanatkép két nevető, farmerdzsekis fiatalról egy tetőn alkonyatkor, a háttérben a város fényeivel"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 960

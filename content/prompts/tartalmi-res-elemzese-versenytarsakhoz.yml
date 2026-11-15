@@ -1,0 +1,94 @@
+title: Tartalmi rés elemzése a versenytársakhoz képest
+summary: A saját és a versenytársak tartalomlistájából megmutatja, mely témák hiányoznak nálad, melyek gyengék, és hol vagy erősebb. Üzleti érték szerint rangsorol, nem darabszám szerint.
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- SEO
+- content gap
+- versenytárs
+- tartalomstratégia
+- témák
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:05"
+updated: '2026-11-15'
+prompt: |
+  Készíts tartalmi réselemzést tapasztalt tartalomstratégaként.
+
+  A mi oldalunk, mit árulunk, kinek: [SAJÁT OLDAL]
+  A mi tartalmaink (cím vagy URL, soronként):
+  """
+  [SAJÁT TARTALMAK]
+  """
+  Versenytársak tartalmai (versenytársanként külön, cím vagy URL):
+  """
+  [VERSENYTÁRS TARTALMAK]
+  """
+  Ami nekünk üzletileg a legfontosabb: [ÜZLETI PRIORITÁS]
+  Kapacitás: [KAPACITÁS]
+
+  Ezt kérem:
+  1. Témakörök szerinti rendezés: táblázat arról, melyik témát ki fedi le, és hány tartalommal.
+  2. Hiányzó témák: amit legalább két versenytárs lefed, mi nem.
+  3. Gyenge lefedettség: ahol van tartalmunk, de a cím alapján szűkebb vagy felszínesebb.
+  4. Ahol mi vagyunk erősebbek, és ezt hogyan védjük meg.
+  5. Amit senki sem fed le, pedig a célcsoportnak fontos lehet. Ezt jelöld feltevésként.
+  6. Rangsor: a tíz legjobb lehetőség, üzleti érték és ráfordítás szerint pontozva (1-5), indoklással.
+  7. Amit ne írjunk meg, hiába írták meg mások, és miért.
+
+  A címekből dolgozz; a tartalom minőségét ne ítéld meg, amit nem látsz. Forgalmi és rangsorolási adatot ne találj ki.
+example_input:
+- field: SAJÁT OLDAL
+  value: Online nyelviskola felnőtteknek, üzleti angol és állásinterjú-felkészítés
+- field: SAJÁT TARTALMAK
+  value: 'Üzleti angol e-mail minták
+
+    Prezentáció angolul: hasznos kifejezések
+
+    Angol állásinterjú: 20 gyakori kérdés
+
+    Szintfelmérő teszt'
+- field: VERSENYTÁRS TARTALMAK
+  value: 'A: Angol önéletrajz minta; Angol motivációs levél; Állásinterjú kérdések; Telefonálás angolul; Tárgyalás angolul
+
+    B: Angol önéletrajz; LinkedIn-profil angolul; Fizetési igény megbeszélése angolul; Small talk; Nyelvvizsga-felkészítő'
+- field: ÜZLETI PRIORITÁS
+  value: Állásinterjú-felkészítő csomag eladása
+- field: KAPACITÁS
+  value: Havi két cikk
+example_tool: Claude
+example_output: |
+  **2. Hiányzó témák** (két versenytársnál megvan, nálunk nincs)
+  - Angol önéletrajz
+
+  **3. Gyenge lefedettség**
+  - Álláskeresés: nálunk egyetlen tartalom (interjúkérdések), a versenytársaknál a teljes út megvan (önéletrajz, motivációs levél, LinkedIn, fizetési igény).
+
+  **6. Rangsor (részlet)**
+
+  | Téma | Üzleti érték | Ráfordítás | Miért |
+  |---|---|---|---|
+  | Angol önéletrajz mintával | 5 | 3 | Közvetlenül az interjúcsomag előtt áll a vásárlói úton |
+  | Fizetési igény megbeszélése angolul | 5 | 2 | Interjúhelyzet, csak egy versenytárs írta meg |
+  | Motivációs levél angolul | 4 | 2 | |
+  | Telefonálás angolul | 2 | 2 | Nem kötődik a fő termékhez |
+
+  **5. Senki sem fedi le (feltevés):** angol nyelvű online interjú, videóhívásos helyzetek kifejezései.
+
+  **7. Ne írjuk meg:** nyelvvizsga-felkészítő. Más célcsoport, és nem visz az interjúcsomaghoz.
+why: |
+  A réselemzés csapdája, hogy mindent meg akarsz írni, amit a versenytárs megírt. A prompt üzleti érték szerint pontoz, és külön kéri azt, amit ne írj meg.
+
+  A „senki sem fedi le” pontot feltevésként jelöli, mert az a modell ötlete, nem adat. Ellenőrizd kulcsszókutatással, mielőtt ráépítesz.
+pitfalls:
+- A címek alapján a mélység és a minőség nem ítélhető meg; a legfontosabb versenytárs-oldalakat nézd is meg.
+- A lista teljességén múlik az eredmény. A versenytársak tartalmait oldaltérképből vagy feltérképező eszközből gyűjtsd.
+- A keresési igényt a modell nem ismeri; a rangsor üzleti logikát mutat, nem forgalmat.
+follow_ups:
+- Rendezd a tíz lehetőséget hat hónapos tartalomnaptárba, havi két cikkel.
+- Írj cikkbriefet az első helyezett témához.
+seo_title: Content gap elemzés versenytársakhoz képest

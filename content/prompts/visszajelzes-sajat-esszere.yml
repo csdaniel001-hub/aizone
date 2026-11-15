@@ -1,0 +1,62 @@
+title: Visszajelzés a saját esszédre
+summary: "Az AI nem írja át helyetted az esszét: tanárként megmutatja, hol gyenge az érvelés, a szerkezet és a stílus, és kérdésekkel segít, hogy te javítsd ki."
+category: tanulas
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [esszé, visszajelzés, írás, érvelés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Adj visszajelzést az esszémre úgy, ahogy egy jó tanár tenné: mutasd meg a gondokat, de ne írd át helyettem.
+
+  A feladat pontos szövege: [FELADAT]
+  Az értékelés szempontjai, ha ismertek: [ÉRTÉKELÉSI SZEMPONTOK]
+  Évfolyam vagy szint: [SZINT]
+
+  Az esszém:
+  """
+  [ESSZÉ]
+  """
+
+  A visszajelzés szerkezete:
+  1. Egy mondatban: mit állít az esszém? Ha nem tudod egy mondatban megfogalmazni, az is visszajelzés.
+  2. Három erősség, a szövegből vett idézettel.
+  3. A három legfontosabb javítanivaló fontossági sorrendben. Mindegyiknél: hol van (idézd a mondatot), mi a gond, és egy kérdés, ami segít kijavítanom.
+  4. Megválaszolja-e az esszé a feladatot? Ha valamelyik része hiányzik, nevezd meg.
+  5. Nyelvhelyesség: legfeljebb öt visszatérő hibatípus egy-egy példával, a teljes lista nélkül.
+
+  Szabályok: ne írj át bekezdést, ne adj kész mondatokat, és ne adj osztályzatot. Ne dicsérj általánosságban. Ha egy tényállításom szerinted téves, jelezd, hogy ellenőrizzem.
+example_input:
+  - field: FELADAT
+    value: "Érvelő esszé 400 szóban: „A közösségi média többet árt a kamaszoknak, mint amennyit használ.” Foglaljon állást!"
+  - field: ÉRTÉKELÉSI SZEMPONTOK
+    value: "Világos állásfoglalás, legalább két érv és egy ellenérv cáfolata, logikus szerkezet, nyelvhelyesség"
+  - field: SZINT
+    value: "11. osztály"
+  - field: ESSZÉ
+    value: "A közösségi média ma már az életünk része. Sokan használják, főleg a fiatalok. Vannak előnyei és hátrányai is. Szerintem inkább árt, mert függőséget okoz, és mindenki másokhoz hasonlítgatja magát. A barátnőm is sokat szomorkodik emiatt. Persze kapcsolatot is lehet tartani vele. Összességében mindenkinek magának kell eldöntenie."
+example_tool: Claude
+example_output: |
+  **1. Mit állít az esszéd?**
+  A közepén azt, hogy a közösségi média inkább árt. A végén viszont visszavonod: „mindenkinek magának kell eldöntenie”. Így nem egyértelmű az állásfoglalásod.
+
+  **2. Erősségek**
+  - Van saját álláspontod és két okod: „függőséget okoz, és mindenki másokhoz hasonlítgatja magát”.
+  - Személyes példát hozol: „A barátnőm is sokat szomorkodik emiatt.”
+
+  **3. Javítanivalók**
+  1. *„Összességében mindenkinek magának kell eldöntenie.”* A zárás kitér az állásfoglalás elől. Kérdés: mit szeretnél, hogy az olvasó gondoljon, amikor leteszi az írásod?
+  2. *„Persze kapcsolatot is lehet tartani vele.”* Ez az ellenérv, de nem cáfolod meg. Kérdés: miért nem ellensúlyozza ez szerinted a károkat?
+  3. *„függőséget okoz”*: állítás indoklás nélkül. Kérdés: mivel tudnád alátámasztani a barátnőd példáján túl?
+
+  **4. A feladat:** az ellenérv cáfolata hiányzik, és a terjedelem a kért 400 szó töredéke.
+why: |
+  Ha az AI átírja az esszédet, jobb szöveged lesz, de nem tanulsz belőle, és sok iskolában ez szabálytalan is. Ez a prompt a tanári szerepet kéri: idézettel mutat a gondra, és kérdést ad a megoldás helyett.
+
+  Az első pont a legerősebb teszt: ha a modell nem tudja egy mondatban megmondani, mit állítasz, az olvasó sem fogja.
+pitfalls:
+  - "Nézz utána, mit enged az iskolád vagy az oktatód az AI használatáról. A visszajelzés kérése sok helyen megengedett, a szöveg megíratása nem."
+  - "A modell tévedhet a tényekben is. Amit hibásnak jelöl, azt te ellenőrizd forrásból."
+follow_ups:
+  - "Átírtam a zárást és az ellenérvet. Nézd meg újra csak ezt a két részt: [illeszd be]"
+  - "Tegyél fel három kérdést, amit egy szkeptikus olvasó kérdezne az érveimről."

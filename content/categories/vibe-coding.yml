@@ -1,0 +1,12 @@
+title: Vibe coding
+seo_title: Vibe coding promptok magyarul
+description: "Vibe coding promptok nem programozóknak: első prompt új alkalmazáshoz, szabályfájl, új funkció kérése, elakadás feloldása, biztonsági átnézés. Lovable, Cursor, Claude Code."
+teaser: "app ötletből, Cursor, Lovable"
+icon: terminal
+image: /assets/topics/vibe-coding.png
+order: 4.5
+group: epites
+intro: |
+  Vibe coding az, amikor nem te írod a kódot, hanem leírod, mit szeretnél, és egy AI-eszköz megépíti: a Lovable, a Bolt vagy a Replit a böngészőben, a Cursor és a Claude Code a saját gépeden. Egy működő alkalmazás így órák alatt elkészülhet, programozói tudás nélkül is.
+
+  A nehéz rész a tizedik változtatásnál jön, amikor az AI elront valamit, ami addig működött, vagy körbe-körbe javít egy hibát. Ezek a promptok erre készültek: kicsire vágják a feladatot, megmondják az AI-nak, mihez ne nyúljon, és segítenek megérteni, mit üzemeltetsz. Ha programozóként dolgozol, a [Fejlesztés](/temak/fejlesztes/) témában találsz hibakeresést, kódátnézést és teszteket.

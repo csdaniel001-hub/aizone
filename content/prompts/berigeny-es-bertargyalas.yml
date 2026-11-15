@@ -1,0 +1,70 @@
+title: Bérigény és bértárgyalás előkészítése
+summary: "Felkészülés a „mennyi a bérigénye?” kérdésre és az ajánlat utáni tárgyalásra: bérsáv a saját adataidból, kimondható mondatok, válasz a várható ellenvetésekre."
+category: allaskereses
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [bértárgyalás, bérigény, ajánlat, álláskeresés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni a bérigényem megfogalmazására és a bértárgyalásra.
+
+  A pozíció, a cég mérete és a helyszín: [POZÍCIÓ]
+  Hol tartok a folyamatban (még nem kérdezték, rákérdeztek, ajánlatot kaptam): [HELYZET]
+  A piaci adatok, amiket találtam, forrással (hirdetések bérsávja, bérfelmérés, ismerősök): [PIACI ADATOK]
+  A jelenlegi helyzetem és amit az új helyen elérnék: [SAJÁT HELYZETEM]
+  Az értékem ebben a szerepben, bizonyítékkal: [ÉRTÉKEM]
+  Ami a béren kívül fontos nekem: [EGYÉB SZEMPONTOK]
+
+  1. A megadott piaci adatokból javasolj három számot: a célösszeget, amit kimondok; a reális megegyezési szintet; és azt a határt, ami alatt nemet mondok. Indokold, és jelezd, ha az adataim kevesek vagy ellentmondók.
+  2. Írd meg szó szerint, mit mondjak a helyzetemben. Legfeljebb három mondat, magyarázkodás nélkül.
+  3. Sorold fel a három legvalószínűbb ellenvetést (például „ez a sáv felső széle”, „nincs rá keret”, „mennyit keres most?”), és mindegyikre egy nyugodt, kimondható választ.
+  4. Ha a bérben nem tudnak engedni: mit kérhetek helyette a megadott szempontjaim közül, és milyen sorrendben.
+  5. Egy mondat arra, hogyan kérjek gondolkodási időt, ha ajánlatot kapok.
+
+  Szabályok: ne találj ki piaci béradatot; csak abból dolgozz, amit megadtam. Ne javasolj blöfföt, nem létező másik ajánlatot vagy fenyegetést. Bruttó összegekkel számolj, és jelöld, ha valahol nem egyértelmű, hogy bruttó vagy nettó.
+example_input:
+  - field: POZÍCIÓ
+    value: "Pénzügyi asszisztens egy 60 fős logisztikai cégnél, Győrben"
+  - field: HELYZET
+    value: "A második interjún rákérdeztek a bérigényemre, holnapra várják a választ"
+  - field: PIACI ADATOK
+    value: "Három hasonló győri hirdetésben bruttó 520-650 ezer Ft a sáv. Egy ismerős hasonló munkakörben bruttó 580 ezret keres."
+  - field: SAJÁT HELYZETEM
+    value: "Most bruttó 510 ezret keresek, két éve vagyok a jelenlegi helyemen"
+  - field: ÉRTÉKEM
+    value: "Önállóan viszem a szállítói számlák egyeztetését, és ismerem azt a vállalatirányítási rendszert, amit ők is használnak"
+  - field: EGYÉB SZEMPONTOK
+    value: "Heti egy nap otthoni munka, képzési támogatás mérlegképes könyvelői tanfolyamra"
+example_tool: Claude
+example_output: |
+  **1. Három szám**
+  - *Célösszeg, amit kimondasz:* bruttó 620 ezer Ft. A talált sáv felső harmadában van, és a rendszerismereted indokolja.
+  - *Reális megegyezés:* bruttó 580-600 ezer Ft.
+  - *Alsó határ:* bruttó 560 ezer Ft; ez alatt a váltás alig hoz többet a mostaninál.
+
+  Megjegyzés: négy adatpontod van, ez kevés. Ha holnapig találsz még két-három hirdetést, pontosabb lesz a kép.
+
+  **2. Amit mondj**
+  „A hasonló győri pozíciók és a tapasztalatom alapján bruttó 620 ezer forint a bérigényem. Fontos számomra a teljes csomag is, erről szívesen egyeztetek.”
+
+  **3. Ellenvetések**
+  - *„Ez a sávunk felső széle.”* „Értem. Azért ezt az összeget mondtam, mert a rendszerüket már ismerem, így a betanulásom rövidebb lesz. Mekkora mozgásterük van?”
+  - *„Mennyit keres most?”* „A mostani béremnél fontosabbnak tartom, hogy ez a szerep mit ér a piacon; a győri hirdetések alapján 520 és 650 ezer között mozog.”
+  - *„Erre most nincs keret.”* „Mi az az összeg, amit most tudnak ajánlani, és mikor van lehetőség felülvizsgálatra?”
+
+  **4. Ha a bér nem mozdul**
+  Előbb a képzési támogatást kérd (egyszeri költség, nekik is megtérül), utána a heti egy otthoni napot, végül egy hat hónap utáni bérfelülvizsgálatot írásban.
+
+  **5. Gondolkodási idő**
+  „Köszönöm az ajánlatot. Szeretném nyugodtan átnézni; péntekig visszajelzek.”
+why: |
+  A bértárgyaláson az veszít, aki ott helyben próbál számot és mondatot találni. A prompt előre rögzíti a három számot és a szó szerinti mondatokat, így nem kell rögtönöznöd.
+
+  A piaci adatokat tőled kéri, mert a modell saját „tudása” a magyar bérekről elavult és pontatlan lehet. Az egyéb szempontok sorrendje pedig tartalékot ad arra az esetre, ha a bér nem mozdul.
+pitfalls:
+  - "A modell által javasolt összeg csak annyira jó, amennyire a megadott adatok. Nézz meg több friss hirdetést és bérfelmérést."
+  - "A mondatokat gyakorold be hangosan. A számot kimondani a legnehezebb; utána maradj csendben, és várd meg a választ."
+follow_ups:
+  - "Játsszuk el: te vagy a HR-es, és az összegemet sokallod. Egyszerre egy megszólalás."
+  - "Írj egy rövid e-mailt, amelyben megköszönöm az ajánlatot, és jelzem, hogy az összegről még szeretnék egyeztetni."

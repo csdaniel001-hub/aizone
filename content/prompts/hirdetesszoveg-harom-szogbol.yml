@@ -1,0 +1,64 @@
+title: Hirdetésszöveg három szögből
+summary: "Egy termékhez három eltérő megközelítésű hirdetésszöveget kapsz (probléma, eredmény, bizonyíték), karakterkorlátokkal, hogy legyen mit egymás ellen tesztelni."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hirdetés, szövegírás, facebook, tesztelés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj hirdetésszövegeket a következő termékhez vagy szolgáltatáshoz, magyar közönségnek.
+
+  Termék: [TERMÉK]
+  Kinek szól: [CÉLCSOPORT]
+  A legfontosabb előny, amit bizonyítani is tudok: [ELŐNY ÉS BIZONYÍTÉK]
+  Platform: [PLATFORM]
+  Ajánlat vagy felhívás (mit tegyen az olvasó): [AJÁNLAT]
+
+  Készíts három változatot, mindegyik más szögből közelít:
+  A) Probléma: a célcsoport egy hétköznapi bosszúságából indul.
+  B) Eredmény: azt mutatja meg, mi lesz más a vásárlás után.
+  C) Bizonyíték: a megadott tényre vagy számra épít.
+
+  Mindegyikhez: főszöveg (legfeljebb 125 karakter), címsor (legfeljebb 40 karakter), és egy mondat arról, kinél működhet a legjobban.
+
+  Tilos: felsőfok bizonyíték nélkül („a legjobb”, „páratlan”), kitalált vevői idézet, kitalált szám, és az általam meg nem adott kedvezmény. A karakterszámot írd oda minden szöveg után zárójelben.
+example_input:
+  - field: TERMÉK
+    value: "Kézzel pörkölt kávé előfizetés, kéthetente 250 g, postaládába férő csomagban"
+  - field: CÉLCSOPORT
+    value: "Otthonról dolgozó 28-45 évesek, akik szupermarketi kávét isznak, de szeretik a jó kávét"
+  - field: ELŐNY ÉS BIZONYÍTÉK
+    value: "A pörkölés és a kézbesítés között legfeljebb 5 nap telik el, a pörkölés dátuma rajta van a csomagon"
+  - field: PLATFORM
+    value: "Facebook és Instagram hírfolyam"
+  - field: AJÁNLAT
+    value: "Az első csomag szállítása ingyenes, bármikor lemondható"
+example_tool: Claude
+example_output: |
+  **A) Probléma**
+  Főszöveg: A bolti kávéd hónapokkal ezelőtt pörkölték. A miénk öt napon belül a postaládádban van. (87)
+  Címsor: Friss kávé, postaládába (23)
+  Kinél működhet: aki érzi, hogy az otthoni kávé „valahogy lapos”, de nem tudja, miért.
+
+  **B) Eredmény**
+  Főszöveg: Kéthetente friss kávé érkezik, neked csak le kell főznöd. Az első szállítás ingyenes. (85)
+  Címsor: A home office jobbik része (26)
+  Kinél működhet: aki a kényelmet keresi, és nem akar kávét válogatni.
+
+  **C) Bizonyíték**
+  Főszöveg: Minden csomagon ott a pörkölés dátuma. Legfeljebb 5 napos kávét kapsz, vagy szólj. (82)
+  Címsor: Nézd meg a dátumot (18)
+  Kinél működhet: a szkeptikus, aki már csalódott „prémium” kávéban.
+
+  Megjegyzés: a C) változat „vagy szólj” része garanciát sugall. Csak akkor használd, ha valóban van ilyen.
+why: |
+  Egy hirdetésből nem derül ki, mi működik; háromból, amelyek más-más okot adnak a vásárlásra, igen. A prompt ezért szögeket ír elő, nem „három változatot”, amiből különben három majdnem egyforma szöveg lenne.
+
+  A tiltólista és a bizonyíték mezője tartja a szöveget a valóságban: a modell abból dolgozik, amit te igazolni tudsz.
+pitfalls:
+  - "A modellek rosszul számolnak karaktert. A zárójeles számot ellenőrizd, mielőtt feltöltöd a hirdetéskezelőbe."
+  - "A platformok hirdetési szabályai változnak (például egészségre vagy pénzügyekre tett állításoknál). A végső szöveget ezek alapján is nézd át."
+follow_ups:
+  - "Az A) változatból írj még három főszöveget, mindegyik más bosszúságból induljon."
+  - "Írd át a B) változatot Google keresési hirdetésre: három címsor 30 karakterig, két leírás 90 karakterig."

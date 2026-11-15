@@ -1,0 +1,77 @@
+title: 'Célcsoport-kutatás: interjúterv és kérdéssor'
+summary: 'Kutatási tervet és interjúvezetőt ír, amely a vásárlás valódi okait tárja fel: mi indította el a keresést, mivel hasonlították össze, mi tartotta vissza. Sugalmazó kérdések nélkül.'
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- marketing
+- kutatás
+- interjú
+- célcsoport
+- vevő
+published: '2026-11-15'
+published_at: "2026-11-15T17:50:01"
+updated: '2026-11-15'
+prompt: |
+  Tervezz meg egy kvalitatív célcsoport-kutatást tapasztalt piackutatóként.
+
+  Termék vagy szolgáltatás: [TERMÉK]
+  Amit meg akarunk tudni, és milyen döntéshez kell: [KUTATÁSI KÉRDÉS]
+  Kikkel tudunk beszélni: [ELÉRHETŐ ALANYOK]
+  Amit már tudni vélünk a vevőkről: [FELTEVÉSEINK]
+  Idő és kapacitás: [KERETEK]
+
+  Ezt kérem:
+  1. Kutatási terv: hány interjú, milyen bontásban (új vevő, lemorzsolódott, aki végül mást választott), és miért így.
+  2. Szűrőkérdések a toborzáshoz, hogy a megfelelő emberekkel beszéljünk.
+  3. Interjúvezető 40 perces beszélgetéshez, időrendben haladva: mi történt, amikor először felmerült az igény; mit próbált előtte; mivel hasonlította össze; mi tartotta vissza; mi döntött végül; mi volt más a vártnál.
+  4. Minden fő kérdéshez egy-két mélyítő kérdés.
+  5. Kerülendő kérdések listája az én helyzetemre, indoklással (sugalmazó, hipotetikus, „megvenné-e” típusú).
+  6. Kiértékelő tábla szerkezete: milyen oszlopokba jegyzeteljek, hogy tíz interjú után mintázatot lássak.
+  7. A feltevéseim közül melyiket milyen válasz cáfolná.
+
+  A kérdések a múltbeli viselkedésre kérdezzenek rá, ne véleményre és ne jövőbeli szándékra. Tegező vagy magázó forma: [MEGSZÓLÍTÁS].
+example_input:
+- field: TERMÉK
+  value: Heti ételdoboz-előfizetés, félkész hozzávalókkal
+- field: KUTATÁSI KÉRDÉS
+  value: Miért mondják le a harmadik hét után; ettől függ, hogy az árat vagy az étlapot alakítjuk át
+- field: ELÉRHETŐ ALANYOK
+  value: 120 lemondott előfizető e-mail-címe, 400 aktív előfizető
+- field: FELTEVÉSEINK
+  value: Szerintünk drágának találják
+- field: KERETEK
+  value: Két hét, egy ember, legfeljebb 12 interjú
+- field: MEGSZÓLÍTÁS
+  value: magázó
+example_tool: Claude
+example_output: |
+  **1. Terv:** 12 interjú. 7 lemondott (a 2. és 5. hét között), 3 aktív, aki legalább 8 hete rendel, 2 olyan, aki regisztrált, de sosem rendelt. A lemondottak adják a választ, az aktívak mutatják meg, mi tartja bent az embert.
+
+  **3. Interjúvezető (részlet)**
+  - „Meséljen arról a hétről, amikor először rendelt. Mi történt előtte otthon?”
+    - Mélyítés: „Hogyan oldották meg a vacsorát az azt megelőző hónapban?”
+  - „Idézze fel az utolsó dobozt, amit kapott. Mi lett a hozzávalókkal?”
+    - Mélyítés: „Volt, ami megmaradt? Mi történt vele?”
+  - „Mi történt azon a napon, amikor lemondta?”
+
+  **5. Kerülendő**
+  - „Túl drága volt?” Sugalmazó, a saját feltevését adja a szájába.
+  - „Mennyit fizetne érte?” Hipotetikus, a válasz nem jelzi előre a viselkedést.
+
+  **7. Cáfolat:** ha a lemondottak többsége kidobott hozzávalóról vagy időhiányról beszél, és az árat csak rákérdezésre említi, a „drága” feltevés nem áll meg.
+why: |
+  Az emberek rosszul jósolják meg a saját jövőbeli viselkedésüket, a múltjukról viszont pontosan mesélnek. Az interjúvezető ezért egy konkrét esetet járat végig időrendben, és nem véleményt kér.
+
+  A 7. pont a legértékesebb: előre kimondatja, mi cáfolná a feltevésedet. Enélkül minden interjúból azt hallod ki, amit hallani szeretnél.
+pitfalls:
+- A kérdéssor kiindulás. Élő interjúban a legjobb kérdés az, amelyik az előző válaszból következik.
+- Az interjúalanyok adatait (név, e-mail, hangfelvétel) ne töltsd fel a modellbe hozzájárulás nélkül; a jegyzetet névtelenítsd.
+- Tíz-tizenkét interjú mintázatot mutat, arányokat nem. „A vevők 70%-a” típusú állítást ne építs rá.
+follow_ups:
+- Írj meghívó e-mailt a lemondott előfizetőknek, amely nem hangzik visszacsábításnak.
+- Itt van hat interjú jegyzete névtelenítve. Rendezd a 6. pont táblájába, és mutasd meg az ismétlődő mintákat.

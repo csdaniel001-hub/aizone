@@ -1,0 +1,105 @@
+title: Karakterívek összehangolása a cselekménnyel
+summary: 'A főbb szereplők fejlődését egymás mellé teszi: ki honnan hová jut, melyik jelenet a fordulópont, és hol áll egy helyben valaki túl sokáig. Megmutatja, hol erősítik és hol oltják ki egymást az ívek.'
+category: regenyiras
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- regényírás
+- karakterív
+- szereplők
+- szerkezet
+- fejlődés
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:01"
+updated: '2026-11-15'
+prompt: |
+  Elemezd a regényem karakteríveit dramaturgként. A történetet ne írd át; mutasd meg, mi működik, és hol van a gond.
+
+  A regény egy bekezdésben: [REGÉNY]
+  Főbb szereplők (név, mit akar, mitől fél, miben téved az elején):
+  """
+  [SZEREPLŐK]
+  """
+  Fejezet- vagy jelenetlista, egy-egy mondatban:
+  """
+  [JELENETLISTA]
+  """
+  A téma, amelyről a regény szól: [TÉMA]
+  Ahol magam is bizonytalan vagyok: [KÉTELYEK]
+
+  1. Minden szereplő íve táblázatban: kiinduló állapot, a téveszme vagy seb, fordulópontok (jelenetszámmal), végállapot. Jelöld, ha az ív fejlődő, hanyatló vagy változatlan.
+  2. Üresjáratok: jelenetsorok, ahol egy fontos szereplő nem változik és nem is hoz döntést.
+  3. Meg nem alapozott változás: ahol a szereplő másként viselkedik, de a jelenetlistában nincs, ami ezt kiváltotta.
+  4. Az ívek viszonya: ki kinek a tükre vagy ellenpontja, és hol hat egyik szereplő döntése a másik ívére.
+  5. A főhős íve és a cselekmény csúcspontja: ugyanabban a jelenetben dől-e el a külső és a belső tét?
+  6. Mellékszereplők, akiknek nincs saját akarata, csak a főhőst szolgálják.
+  7. Három javaslat, a legkisebb beavatkozással: melyik jelenetbe mi kerüljön.
+
+  Csak a megadott listából dolgozz. Ha valami a listából nem dönthető el, kérdezz rá, ne feltételezz jelenetet.
+example_input:
+- field: REGÉNY
+  value: Egy vidéki tanárnő hazaköltözik beteg apjához, és kiderül, hogy az apja a rendszerváltás előtt besúgó volt
+- field: SZEREPLŐK
+  value: 'Anna: nyugalmat akar, fél a konfliktustól, azt hiszi, a múlt lezárható hallgatással
+
+    Apa: feloldozást akar, fél, hogy a lánya megtudja
+
+    Bálint, a szomszéd: az ő családját jelentették fel; igazságot akar'
+- field: JELENETLISTA
+  value: '1. Anna megérkezik
+
+    2. Megtalálja az iratokat
+
+    3. Nem szól az apjának
+
+    4. Bálinttal találkozik, összebarátkoznak
+
+    5. Tanít az iskolában
+
+    6. Ünnepség a faluban
+
+    7. Bálint megtudja az igazat
+
+    8. Anna szembesíti az apját
+
+    9. Az apa meghal
+
+    10. Anna a temetésen beszédet mond'
+- field: TÉMA
+  value: Mivel tartozunk a szüleink bűneiért
+- field: KÉTELYEK
+  value: A közepe lassú
+example_tool: Claude
+example_output: |
+  **1. Ívek (részlet)**
+
+  | Szereplő | Kiindulás | Fordulópont | Vég | Típus |
+  |---|---|---|---|---|
+  | Anna | hallgatással lezárható | 2., 8. | kimondja | fejlődő |
+  | Apa | titkol | nincs a listában | meghal | változatlan |
+  | Bálint | igazságot akar | 7. | nincs a listában | befejezetlen |
+
+  **2. Üresjárat:** a 3. és 7. jelenet között Anna nem dönt semmiről. Tudja az igazat, de az 5. és 6. jelenetben ez nem kerül nyomás alá. Ez a „lassú közép”.
+
+  **3. Meg nem alapozott változás:** a 8. jelenetben Anna szembesíti az apját, pedig a téveszméje a hallgatás. Mi törte meg? A lista szerint Bálint „megtudja” az igazat, de nem Annától, így Annának nem kellett döntenie.
+
+  **5. Csúcspont:** a külső tét (kiderül-e) a 7.-ben, a belső (kimondja-e) a 8.-ban dől el. Szétesik.
+
+  **7. Javaslatok**
+  1. A 6. jelenetben (ünnepség) Bálint a családja történetéről beszéljen Annának. Anna hallgat: ez aktív döntés, és bűnrészessé teszi.
+  2. A 7.-ben Anna maga mondja el Bálintnak. Így a külső és a belső fordulat egybeesik.
+  3. Bálint ívét zárd le: mit tesz az igazsággal a 9. után?
+why: |
+  A lassú közép szinte mindig azt jelenti, hogy a főhős tud valamit, de nem kell döntenie. A táblázatos összevetés megmutatja, mely jeleneteknél nincs fordulópont egyik szereplőnél sem.
+
+  A prompt a legkisebb beavatkozást kéri, mert kész jelenetlistánál a szerző ritkán akar új cselekményt, inkább azt, hogy a meglévő jelenetek többet vigyenek.
+pitfalls:
+- A jelenetlista egy mondatai sokat elrejtenek. Ha a modell rosszul érti egy jelenet tétjét, pontosítsd, ne a javaslatot vesd el.
+- A dramaturgiai sémák eszközök. Egy változatlan szereplő lehet szándékos is; te döntöd el.
+- A modell nem olvasta a kéziratot, a stílusról és a jelenetek minőségéről nem tud véleményt mondani.
+follow_ups:
+- Írd át a 6. jelenet vázlatát az első javaslat szerint, öt mondatban.
+- Tervezd meg Bálint ívének lezárását három változatban.

@@ -1,0 +1,114 @@
+title: Izometrikus illusztráció folyamatról
+summary: "Folyamat vagy szolgáltatás egyetlen izometrikus jelenetben: állomások, összekötő útvonal, egységes szög, paletta és stílus, felirat nélkül."
+category: kepgeneralas
+ratio: "1:1"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [izometrikus, illusztráció, infografika, weboldal]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Izometrikus illusztráció, amely egy folyamatot egyetlen összefüggő jelenetként mutat be.
+
+  A TÉMA: [TÉMA]
+  ÁLLOMÁSOK sorrendben (mindegyik egy jól felismerhető tárgy vagy kis helyszín): [ÁLLOMÁSOK]
+  ÖSSZEKÖTÉS: [ÖSSZEKÖTÉS]
+
+  STÍLUS: [STÍLUS]
+  PALETTA (legfeljebb négy szín és a háttérszín): [PALETTA]
+
+  SZABÁLYOK
+  - Minden elem ugyanabban a 30 fokos izometrikus szögben áll, perspektivikus torzítás nélkül.
+  - Az állomások nagyjából egyforma méretűek, köztük egyenletes a távolság, a sorrend balról jobbra vagy fentről lefelé olvasható.
+  - Lágy, egy irányból érkező árnyékok; a háttér egyszínű és üres.
+  - A jelenet körül marad szabad hely, hogy a képet meg lehessen vágni.
+
+  NE LEGYEN A KÉPEN: felirat, szám, címke, logó, arc közelről, oda nem tartozó dísztárgy.
+prompt_en: |
+  Isometric illustration that shows a process as one connected scene.
+
+  THE TOPIC: [TÉMA]
+  STATIONS in order (each one a clearly recognizable object or small location): [ÁLLOMÁSOK]
+  CONNECTION: [ÖSSZEKÖTÉS]
+
+  STYLE: [STÍLUS]
+  PALETTE (four colors at most, plus the background color): [PALETTA]
+
+  RULES
+  - Every element sits at the same 30-degree isometric angle, with no perspective distortion.
+  - Stations are roughly the same size with even spacing, and the order reads left to right or top to bottom.
+  - Soft shadows from a single direction; plain, empty background.
+  - Leave free space around the scene so the image can be cropped.
+
+  DO NOT INCLUDE: text, numbers, labels, logos, close-up faces, unrelated decorative objects.
+fields_en:
+  - field: "TÉMA"
+    label: "Topic"
+    value: "the order process of a small online shop"
+  - field: "ÁLLOMÁSOK"
+    label: "Stations"
+    value: "a laptop with a shopping cart; a packing table with boxes; a delivery van; a front door with a parcel on the doorstep"
+  - field: "ÖSSZEKÖTÉS"
+    label: "Connection"
+    value: "a dotted path leads from station to station"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "clean, vector-like, with soft gradients and rounded shapes"
+  - field: "PALETTA"
+    label: "Palette"
+    value: "violet, white, warm yellow accents; very light grey background"
+example_input:
+  - field: TÉMA
+    value: "egy kis webshop rendelési folyamata"
+  - field: ÁLLOMÁSOK
+    value: "laptop bevásárlókosárral; csomagolóasztal dobozokkal; futárautó; bejárati ajtó a küszöbre tett csomaggal"
+  - field: ÖSSZEKÖTÉS
+    value: "pontozott útvonal vezet állomásról állomásra"
+  - field: STÍLUS
+    value: "letisztult, vektoros hatású, lágy színátmenetekkel és lekerekített formákkal"
+  - field: PALETTA
+    value: "lila, fehér, meleg sárga kiemelés; nagyon világos szürke háttér"
+why: |
+  Az izometrikus kép ereje az egységességben van: ha egyetlen elem más szögben áll, az egész szétesik. A szabályok blokkja ezt rögzíti, az állomások listája pedig megakadályozza, hogy a modell maga találja ki a folyamat lépéseit.
+
+  A feliratok tiltása szándékos. A képgenerálók magyar szöveget ritkán írnak hibátlanul, ezért a lépések nevét utólag, képszerkesztőben vagy a weboldalon érdemes a kép mellé tenni.
+pitfalls:
+  - "Négynél-ötnél több állomásnál a modell összemossa vagy kihagyja az elemeket. Hosszabb folyamatot bonts két képre."
+  - "A sorrendet a modell néha felcseréli. Ellenőrizd, hogy az útvonal tényleg az általad megadott rendben köti össze az állomásokat."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; fejlécképhez a Képbeállításokban válassz 16:9-et. Ha több képet készítesz egy oldalra, ugyanazt a stílus- és palettaszöveget használd mindegyiknél."
+  - tool: ChatGPT és Gemini
+    tip: "Ha az első kép tetszik, a folytatásnál hivatkozz rá: „ugyanebben a stílusban és palettával készíts egy másik jelenetet a következő állomásokkal”."
+follow_ups:
+  - "Készítsd el ugyanezt sötét háttérrel, a paletta maradjon."
+  - "Rajzold meg külön az első állomást nagyobb méretben, ugyanebben a stílusban."
+images:
+  - src: /assets/samples/izometrikus-illusztracio.webp
+    thumb: /assets/samples/izometrikus-illusztracio-s.webp
+    alt: "Izometrikus illusztráció lila árnyalatokban: webshop a laptopon, csomagolás, futárautó és csomag az ajtó előtt, szaggatott vonallal összekötve"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1024
+    height: 1024
+  - src: /assets/samples/izometrikus-illusztracio-v1.webp
+    thumb: /assets/samples/izometrikus-illusztracio-v1-s.webp
+    alt: "Izometrikus illusztráció a kávé útjáról négy lebegő platformon: kávécserje kosárnyi terméssel, pörkölőgép, daráló és gőzölgő csésze a pulton, pontozott nyilakkal összekötve"
+    tool: Gemini
+    note: "más kitöltéssel készült: kávé útja a babtól a csészéig"
+    width: 1280
+    height: 1280
+  - src: /assets/samples/izometrikus-illusztracio-v2.webp
+    thumb: /assets/samples/izometrikus-illusztracio-v2-s.webp
+    alt: "Izometrikus illusztráció a csomagszállítás négy lépéséről: raktárpolcok dobozokkal, válogató futószalag, futárautó, majd csomag a bejárati ajtó előtt, narancssárga nyilakkal összekötve"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: csomag útja a raktártól az ajtóig"
+    width: 1254
+    height: 1254
+  - src: /assets/samples/izometrikus-illusztracio-v3.webp
+    thumb: /assets/samples/izometrikus-illusztracio-v3-s.webp
+    alt: "Izometrikus illusztráció az újrahasznosítás körforgásáról: szelektív kukák, gyűjtőautó, válogatóüzem és újrahasznosított termékek a polcon, körben futó nyilakkal"
+    tool: Gemini
+    note: "más kitöltéssel készült: újrahasznosítás körforgása"
+    width: 1280
+    height: 1280

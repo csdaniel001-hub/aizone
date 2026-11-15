@@ -1,0 +1,70 @@
+title: Válasz reklamációra
+summary: "Dühös vagy csalódott ügyfélnek szóló válasz: elismeri a gondot, egyenesen elmondja, mi történt és mit teszel, és csak azt ígéri, amit a szabályaid megengednek."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [reklamáció, panaszkezelés, ügyfélszolgálat, email]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj választ egy ügyfél reklamációjára.
+
+  Az ügyfél üzenete:
+  """
+  [ÜGYFÉL ÜZENETE]
+  """
+
+  Mi történt valójában, a mi oldalunkról nézve: [TÉNYEK]
+  Amit fel tudok ajánlani (csere, visszatérítés, kedvezmény, határidő): [LEHETŐSÉGEK]
+  Amit nem tehetek meg, és miért: [KORLÁTOK]
+  A cég hangneme (tegező vagy magázó, mennyire közvetlen): [HANGNEM]
+
+  A válasz szerkezete:
+  1. Az első mondat ismerje el a konkrét gondot az ügyfél szavaival, általános sajnálkozás helyett.
+  2. Mondd el röviden és egyenesen, mi történt. Ha mi hibáztunk, mondd ki; kifogás és másra mutogatás nélkül.
+  3. Írd le, mit teszünk most, és mikorra. Ha több lehetőség van, kínálj választást.
+  4. Ha valamit nem tudunk megtenni, mondd meg világosan, egy mondatban az okát is.
+  5. Zárd azzal, mi a következő lépés, és kinek mit kell tennie.
+
+  Legfeljebb 130 szó. Egyszer kérj elnézést, ne többször. Ne ígérj olyat, amit nem adtam meg, ne használj sablonmondatot („megértésüket köszönjük”, „sajnáljuk az esetleges kellemetlenséget”), és ne oktasd ki az ügyfelet.
+
+  A válasz után írd meg egy mondatban, van-e az üzenetben olyan jel, ami miatt érdemes felettesnek vagy jogásznak továbbítani (jogi fenyegetés, sérülés, visszatérő panasz).
+example_input:
+  - field: ÜGYFÉL ÜZENETE
+    value: "Két hete rendeltem egy íróasztalt, 5 munkanapot ígértek, azóta semmi. Az ügyfélszolgálat nem veszi fel a telefont. Ez így elfogadhatatlan, vissza akarom kapni a pénzem!"
+  - field: TÉNYEK
+    value: "A beszállítónál elfogyott az asztallap, a rendelés csúszott, és az értesítő e-mail a mi hibánkból nem ment ki. Az asztal három nap múlva érkezik a raktárba."
+  - field: LEHETŐSÉGEK
+    value: "Teljes visszatérítés 3 munkanapon belül, vagy kiszállítás a jövő hét keddjéig ingyenes szállítással"
+  - field: KORLÁTOK
+    value: "Keddnél korábbi kiszállítást nem tudok ígérni"
+  - field: HANGNEM
+    value: "Magázó, közvetlen"
+example_tool: Claude
+example_output: |
+  Tisztelt Horváth Úr!
+
+  Két hete vár egy asztalra, amit öt munkanapra ígértünk, és közben telefonon sem ért el minket. Ezért elnézést kérek; ez a mi hibánk.
+
+  A beszállítónknál elfogyott az asztallap, emiatt csúszott a rendelés. Erről értesítenünk kellett volna Önt, és ez nem történt meg.
+
+  Két lehetőséget tudok ajánlani, Ön dönt:
+  - **Visszatérítés:** a teljes összeget három munkanapon belül visszautaljuk.
+  - **Kiszállítás:** az asztal jövő hét keddig megérkezik Önhöz, a szállítás díját elengedjük. Ennél korábbi időpontot sajnos nem tudok vállalni, mert az áru három nap múlva ér a raktárunkba.
+
+  Kérem, válaszoljon erre az e-mailre, melyiket választja; még aznap intézkedem.
+
+  Üdvözlettel:
+  [név]
+
+  **Továbbítás:** nincs jogi fenyegetés az üzenetben. Az elérhetetlen telefonvonalat viszont érdemes jelezni a vezetőnek, mert ez súlyosbította a panaszt.
+why: |
+  A rossz panaszválasz két hibát követ el: általánosságban sajnálkozik, és nem mondja meg, mi lesz. A prompt mindkettőt kizárja: az első mondatnak a konkrét gondot kell megneveznie, a közepének pedig választható megoldást és határidőt kell adnia.
+
+  A lehetőségek és a korlátok mezője tartja a választ a valóságban: a modell magától szívesen ajánlana kompenzációt, amire nincs felhatalmazásod.
+pitfalls:
+  - "Az ügyfél nevét, rendelésszámát és elérhetőségét nem kell megadnod a prompthoz; küldés előtt írd be őket."
+  - "Jogi fenyegetésnél, sérülésnél vagy hatósági ügynél ne az AI szövegét küldd el; előbb egyeztess a felelős kollégával."
+follow_ups:
+  - "Írd meg a válasz rövid, chatre való változatát, legfeljebb 50 szóban."
+  - "Az ügyfél a visszatérítést választotta. Írj visszaigazolást a határidővel."

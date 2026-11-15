@@ -1,0 +1,55 @@
+title: Recept abból, ami otthon van
+summary: "Megadod, mi van a hűtőben és a kamrában, és három ötletet kapsz bevásárlás nélkül, a legjobbhoz lépésenkénti recepttel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [recept, főzés, maradék]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts vacsorát főzni abból, ami otthon van. Boltba nem megyek.
+
+  Ami van a hűtőben és a kamrában: [ALAPANYAGOK]
+  Alapdolgok, amik mindig vannak (só, olaj, liszt, fűszerek): [ALAPOK]
+  Hány főre, és mennyi idő alatt: [KERETEK]
+  Eszközök (sütő, airfryer, csak tűzhely): [ESZKÖZÖK]
+
+  1. Adj három ötletet egy-egy mondatban: mi az étel, mennyi idő, és melyik megadott alapanyagot használja fel.
+  2. A szerinted legjobbhoz írj receptet: hozzávalók mennyiséggel, számozott lépések, időkkel és hőfokkal.
+  3. Jelezd, ha valamit helyettesítesz, és mivel.
+
+  Csak a felsorolt alapanyagokból dolgozz. Ha egy ötlethez egyetlen dolog hiányzik, külön sorban írd oda, de ne építs rá.
+example_input:
+  - field: ALAPANYAGOK
+    value: "Fél kiló krumpli, 4 tojás, egy darab trappista, fél üveg tejföl, két szál kolbász, egy fej hagyma."
+  - field: ALAPOK
+    value: "Só, bors, pirospaprika, olaj, vaj, zsemlemorzsa."
+  - field: KERETEK
+    value: "Három főre, egy órán belül."
+  - field: ESZKÖZÖK
+    value: "Sütő és tűzhely."
+example_tool: Claude
+example_output: |
+  **Három ötlet**
+  1. Rakott krumpli: 55 perc, felhasználja a krumplit, a tojást, a kolbászt és a tejfölt.
+  2. Paprikás krumpli kolbásszal: 35 perc, krumpli, kolbász, hagyma.
+  3. Kolbászos-sajtos rántotta sült krumplival: 30 perc.
+
+  **Rakott krumpli (3 főre)**
+  Hozzávalók: 500 g krumpli, 4 tojás, 2 szál kolbász, 200 g tejföl, 50 g reszelt sajt, vaj, zsemlemorzsa, só.
+  1. A krumplit héjában, a tojást keményre főzd meg (krumpli 20 perc, tojás 10 perc).
+  2. Karikázd fel a krumplit, a tojást és a kolbászt.
+  3. Vajazz ki egy tepsit, szórd meg zsemlemorzsával, és rétegezz: krumpli, tojás, kolbász, tejföl, só.
+  4. A tetejére tejföl és sajt kerül. 180 fokon 25 percig sütöd, amíg megpirul.
+
+  **Megjegyzés:** a hagyma ebbe nem kell, tedd el a holnapi rántottához.
+why: |
+  A recepteket általában hozzávalókból indítva keressük, pedig a valós helyzet fordított: van néhány alapanyag, és abból kell valamit kihozni. A három rövid ötlet után te döntesz, és csak a kiválasztotthoz kapsz teljes receptet.
+
+  Az utolsó szabály miatt a modell nem ír olyan receptet, amihez mégis boltba kellene menned.
+pitfalls:
+  - "A sütési idők és hőfokok tájékoztatók, sütőnként eltérnek. Húsnál mindig ellenőrizd, hogy átsült-e."
+  - "A modell nem tudja, mi mennyire friss. Lejárt vagy gyanús alapanyagot ne használj fel csak azért, mert a recept kéri."
+follow_ups:
+  - "Írd meg a második ötlet receptjét is."
+  - "Hogyan lehet ebből holnapra ebédet vinni, és mivel frissítsem fel?"

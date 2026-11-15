@@ -1,0 +1,17 @@
+title: "Saját ajánló, főoldal: gyorstalpaló"
+active: true
+slot: home_mid
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Még sosem használtál AI-t?"
+text: "Tíz perc alatt végigvezetünk az első beszélgetésen, szakszavak nélkül."
+url: /utmutatok/ai-gyorstalpalo-kezdoknek/
+cta: "Elkezdem"
+image: ""
+html: ""
+requires_consent: false

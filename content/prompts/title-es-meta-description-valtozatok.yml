@@ -1,0 +1,60 @@
+title: Title és meta description változatok
+summary: "Öt title és három meta description egy oldalhoz, eltérő megközelítéssel, karakterszámmal. A prompt jelzi, melyik mit ígér, hogy az oldal be is tudja tartani."
+category: seo
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [seo, title, meta description, átkattintás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj title és meta description változatokat egy weboldalhoz.
+
+  Az oldal tartalma röviden: [OLDAL TARTALMA]
+  Fő kulcsszó: [KULCSSZÓ]
+  Ki keres rá, és mit akar: [KERESŐ SZÁNDÉKA]
+  Amiben az oldal tényleg más vagy több, mint a többi találat: [EGYEDI ÉRTÉK]
+  Márkanév: [MÁRKANÉV]
+
+  Készíts:
+  - 5 title változatot, legfeljebb 60 karakterben. A kulcsszó természetes formában szerepeljen, lehetőleg az elején. Mindegyik más megközelítés legyen: tényszerű, számot tartalmazó, kérdés, előnyre épülő, célcsoportot megszólító.
+  - 3 meta descriptiont, 120-155 karakter között, mindegyik egy konkrétummal az oldalról és egy okkal a kattintásra.
+
+  Minden változat után zárójelben a karakterszám szóközökkel. A végén egy mondatban írd meg, melyik title-t választanád és miért, és melyik ígér olyat, amit csak akkor használhatok, ha az oldal valóban teljesíti.
+
+  Tilos: kattintásvadász túlzás, csupa nagybetű, a kulcsszó ismételgetése, évszám, ha a tartalom nem frissül évente, és bármilyen állítás, ami nincs benne az oldal leírásában.
+example_input:
+  - field: OLDAL TARTALMA
+    value: "Útmutató gyerekülés választásához: súlycsoportok, i-Size szabvány, beszerelés, 6 gyakori hiba fotókkal"
+  - field: KULCSSZÓ
+    value: "gyerekülés választás"
+  - field: KERESŐ SZÁNDÉKA
+    value: "Első gyermekét váró szülő, aki nem tudja, milyen ülést vegyen, és fél, hogy rosszul választ"
+  - field: EGYEDI ÉRTÉK
+    value: "Saját fotók a 6 leggyakoribb beszerelési hibáról, és egy döntési táblázat a gyerek magassága alapján"
+  - field: MÁRKANÉV
+    value: "Babaút"
+example_tool: Claude
+example_output: |
+  **Title változatok**
+  1. Gyerekülés választás: útmutató magasság és súly szerint (55)
+  2. Gyerekülés választás: 6 gyakori hiba, fotókkal | Babaút (55)
+  3. Gyerekülés választás: melyik ülés kell a gyerekednek? (53)
+  4. Gyerekülés választás egyszerűen, döntési táblázattal (52)
+  5. Gyerekülés választás leendő szülőknek | Babaút (46)
+
+  **Meta description változatok**
+  1. Döntési táblázat a gyerek magassága alapján, i-Size magyarázat, és a 6 leggyakoribb beszerelési hiba saját fotókon. Így válassz gyerekülést. (140)
+  2. Nem tudod, milyen gyerekülés kell? Megmutatjuk magasság szerint, mit keress, és fotókon azt is, hol rontják el a legtöbben a beszerelést. (137)
+  3. Súlycsoportok, i-Size szabvány és beszerelés érthetően. Egy táblázatból kiderül, melyik gyerekülés való a gyerekednek. (118)
+
+  **Javaslat:** a 2. title-t választanám, mert a fotós hibalista az, amit más találat nem kínál. A 4. „egyszerűen” szava ígéret: csak akkor használd, ha a táblázat tényleg az oldal elején van.
+why: |
+  Egyetlen title-javaslat helyett öt különböző megközelítést kapsz, így választani tudsz, vagy később lecserélheted, ha alacsony az átkattintás. Az „egyedi érték” mező miatt a szöveg arra épül, ami az oldaladon valóban megvan.
+
+  A záró mondat az ígéretekről védi a legfontosabbat: ha a title többet ígér, mint amit az oldal ad, a látogató azonnal visszalép.
+pitfalls:
+  - "A karakterszámot ellenőrizd; a modellek gyakran tévednek benne. A Google ráadásul képpontszélesség alapján vág, és át is írhatja a title-t."
+  - "A harmadik description a példában 118 karakter, vagyis a kért 120 alatt van. Az ilyet kérd újra, vagy egészítsd ki."
+follow_ups:
+  - "A 2. title-hez írj H1-et, ami nem szó szerint ugyanaz, de ugyanazt ígéri."
+  - "Írj a 2. descriptionből egy 90 karakteres változatot, ami mobilon sem vágódik le."

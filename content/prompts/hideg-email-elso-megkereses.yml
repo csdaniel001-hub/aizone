@@ -1,0 +1,62 @@
+title: Hideg e-mail, első megkeresés
+summary: "Rövid, személyre szabott első megkereső e-mail B2B értékesítéshez: egy konkrét megfigyelésből indul, egy kérdéssel zárul, és nem hangzik sablonnak."
+category: ertekesites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [email, megkeresés, b2b, prospektálás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj első megkereső e-mailt egy leendő ügyfélnek. Nem ismerjük egymást.
+
+  Kinek írok (pozíció, cég típusa): [CÍMZETT]
+  Amit a cégéről konkrétan tudok vagy észrevettem: [MEGFIGYELÉS]
+  Amit kínálok, egy mondatban: [AJÁNLAT]
+  Egy hasonló ügyfélnél elért, igazolható eredmény: [EREDMÉNY]
+  Amit a címzettől kérek: [KÉRÉS]
+
+  Szerkezet:
+  - Tárgysor: legfeljebb 6 szó, ne legyen benne a „lehetőség”, „együttműködés” vagy „ajánlat” szó.
+  - Első mondat: a megfigyelés, nem a bemutatkozásom.
+  - Közép: miért lehet ez neki érdekes, a megadott eredménnyel alátámasztva.
+  - Zárás: egyetlen, könnyen megválaszolható kérdés.
+
+  Legfeljebb 90 szó, magázódva, bókok és túlzó jelzők nélkül. Ne állíts a címzett cégéről olyat, amit nem adtam meg. Ha a megfigyelés túl általános ahhoz, hogy személyesnek hasson, szólj, és mondd meg, mit nézzek még meg róla.
+
+  Adj két tárgysor-változatot.
+example_input:
+  - field: CÍMZETT
+    value: "Egy 15 fős budapesti könyvelőiroda ügyvezetője"
+  - field: MEGFIGYELÉS
+    value: "A weboldalukon az ajánlatkérő űrlap 11 mezőből áll, és mobilon nem fér ki a képernyőre"
+  - field: AJÁNLAT
+    value: "Kisvállalati weboldalak ajánlatkérő folyamatát egyszerűsítjük"
+  - field: EREDMÉNY
+    value: "Egy ügyvédi irodánál 11-ről 4 mezőre csökkentettük az űrlapot, és három hónap alatt 38%-kal több ajánlatkérés érkezett"
+  - field: KÉRÉS
+    value: "15 perces hívás a jövő héten"
+example_tool: Claude
+example_output: |
+  **Tárgysor A:** Az ajánlatkérő űrlapjuk mobilon
+  **Tárgysor B:** 11 mező az ajánlatkérésig
+
+  Tisztelt Kovács Úr!
+
+  Megnéztem az iroda weboldalát telefonról: az ajánlatkérő űrlap 11 mezőből áll, és egy része lelóg a képernyőről. Aki útközben keres könyvelőt, valószínűleg itt adja fel.
+
+  Kisvállalati weboldalak ajánlatkérő folyamatát egyszerűsítjük. Egy ügyvédi irodánál 11-ről 4 mezőre rövidítettük az űrlapot, és három hónap alatt 38%-kal több megkeresés érkezett.
+
+  Megmutathatom egy 15 perces hívásban a jövő héten, mit változtatnék az Önökén?
+
+  Üdvözlettel:
+  [név]
+why: |
+  A hideg e-mailek többsége azért megy a kukába, mert a feladóról szól. Ez a prompt megfordítja a sorrendet: a címzett saját helyzetével nyit, és csak utána jön az ajánlat, egy ellenőrizhető eredménnyel.
+
+  Az utolsó szabály a minőségbiztosítás: ha a megfigyelésed bármelyik cégre igaz lehetne, a modell szól, és nem próbál gyenge alapanyagból személyes levelet írni.
+pitfalls:
+  - "A megfigyelést te nézd meg, ne a modell. Ha nincs böngészési hozzáférése, a cégről csak találgatni tud."
+  - "Magánszemély e-mail-címére küldött kéretlen üzleti megkeresésnél vannak jogi szabályok. Tömeges kiküldés előtt nézz utána, mi vonatkozik rád."
+follow_ups:
+  - "Írj egy utánkövető e-mailt 5 nappal későbbre, legfeljebb 50 szóban, új információval, nem csak emlékeztetővel."
+  - "Írd át LinkedIn-üzenetnek, legfeljebb 300 karakterben."

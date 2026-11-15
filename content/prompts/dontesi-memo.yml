@@ -1,0 +1,61 @@
+title: Döntési memó
+summary: "Egyoldalas döntés-előkészítő: lehetőségek, kockázatok, ajánlás, és hogy mi változtatná meg. A modell előbb megkeresi, mi hiányzik a gondolatmenetedből."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [döntés, memó, stratégia, vezetés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts előkészíteni egy döntést. A végeredmény egy egyoldalas memó, amit a döntéshozók öt perc alatt elolvasnak.
+
+  A döntés, amit meg kell hozni: [DÖNTÉS]
+  Ki dönt, és meddig: [DÖNTÉSHOZÓ ÉS HATÁRIDŐ]
+  A lehetőségek, amiket látok: [LEHETŐSÉGEK]
+  Tények és számok, amik rendelkezésre állnak: [TÉNYEK]
+  Korlátok (pénz, idő, ember, szabályozás): [KORLÁTOK]
+  Amerre én hajlok, és miért: [SAJÁT ÁLLÁSPONT]
+
+  Első lépés: mielőtt megírod a memót, mondd meg, mi hiányzik. Legfeljebb öt pont: hiányzó adat, ki nem mondott feltételezés, vagy olyan lehetőség, amit nem soroltam fel. Várd meg a válaszomat.
+
+  Második lépés, a memó:
+  - A döntés egy mondatban
+  - Lehetőségek táblázatban: költség, haszon, kockázat, visszafordíthatóság
+  - Ajánlás, három mondatos indoklással
+  - Mi kell ahhoz, hogy az ajánlás rossznak bizonyuljon? Milyen jelnél kell újragondolni?
+  - Következő lépés, felelőssel
+
+  Szabályok: a saját álláspontomat kezeld hipotézisként, ne igazold vissza udvariasságból. Ha a tények másik lehetőséget támasztanak alá, azt ajánld. A megadott számokon kívül ne használj újat; a becslést jelöld becslésként.
+example_input:
+  - field: DÖNTÉS
+    value: "Felvegyünk-e egy második ügyfélszolgálatost, vagy vezessünk be chatbotot az ismétlődő kérdésekre?"
+  - field: DÖNTÉSHOZÓ ÉS HATÁRIDŐ
+    value: "A két tulajdonos, a decemberi szezon előtt, két héten belül"
+  - field: LEHETŐSÉGEK
+    value: "A) új munkatárs, B) chatbot, C) marad minden"
+  - field: TÉNYEK
+    value: "Napi kb. 90 megkeresés, a válaszidő 6 óráról 19 órára nőtt fél év alatt. A megkeresések kb. 60%-a szállítási státusz és visszaküldés. Új munkatárs teljes költsége havi 650 ezer Ft, a chatbot havi 90 ezer Ft plusz egyszeri 400 ezer beállítás."
+  - field: KORLÁTOK
+    value: "Betanításra legfeljebb 3 hét van a szezonig"
+  - field: SAJÁT ÁLLÁSPONT
+    value: "A chatbot felé hajlok, mert olcsóbb"
+example_tool: Claude
+example_output: |
+  Mielőtt megírom a memót, négy dolog hiányzik:
+
+  1. **A 60% mérés vagy becslés?** Ha becslés, egy hét megkereséseit érdemes kategorizálni; ezen áll vagy bukik a chatbot haszna.
+  2. **Ki nem mondott feltételezés:** hogy a szállítási státuszra a chatbot tud válaszolni. Ehhez hozzá kell férnie a rendelési adatokhoz. Megoldott ez a kiszemelt eszközben?
+  3. **Hiányzó lehetőség:** D) nem chatbot, hanem automatikus státuszértesítő e-mail és egy jobb visszaküldési oldal. Ez a megkereséseket csökkenti, nem a megválaszolásukat gyorsítja.
+  4. **Mibe kerül a 19 órás válaszidő?** Van adat lemondott rendelésről vagy rossz értékelésről? Enélkül a C) lehetőség költsége nem látszik.
+
+  Megjegyzés az álláspontodhoz: az „olcsóbb” igaz, de a három hetes korlát mellett az a kérdés, melyik készül el a szezonra. Erre a válaszaid után térek ki a memóban.
+why: |
+  A legtöbb döntési anyag egy már meghozott döntést indokol meg utólag. A prompt két helyen töri meg ezt: előbb a hiányokat kéri számon, és külön megtiltja, hogy a modell udvariasságból a saját álláspontodat igazolja vissza.
+
+  A „mi kell ahhoz, hogy rossznak bizonyuljon” kérdés pedig előre rögzíti, milyen jelnél kell visszatérni a döntésre.
+pitfalls:
+  - "A modell nem ismeri a cégedet. Amit nem írsz le (korábbi kudarc, belső feszültség, tulajdonosi szempont), azt nem tudja figyelembe venni."
+  - "Bér- és személyes adatot ne írj be név szerint. Az összeg és a szerepkör elég."
+follow_ups:
+  - "Érvelj a legerősebben az ajánlásod ellen, mintha te lennél a szkeptikus tulajdonos."
+  - "Írd meg a memó 5 mondatos szóbeli változatát a megbeszélés elejére."

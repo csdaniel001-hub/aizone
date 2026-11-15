@@ -1,0 +1,69 @@
+title: Utánkövetés próbaút után
+summary: "A vevő megnézte, kipróbálta, és azt mondta, gondolkodik. Három üzenet három időpontra, amely a kételyére válaszol, új információt ad, és nem nyomul."
+category: autokereskedes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, utánkövetés, próbaút, értékesítés, ügyfélkapcsolat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj utánkövető üzeneteket egy érdeklődőnek, aki próbautat tett, de még nem döntött.
+
+  Az autó: [AUTÓ]
+  Amit a próbaúton mondott, mi tetszett és mi nem: [VISSZAJELZÉS]
+  A kimondott vagy sejthető kétely: [KÉTELY]
+  Az ő helyzete (mire használná, mikor cserélne, beszámítás, finanszírozás): [HELYZET]
+  Amit fel tudok ajánlani vagy meg tudok tenni: [LEHETŐSÉGEIM]
+  Csatorna és megszólítás: [CSATORNA]
+
+  Kérem:
+  1. Három üzenetet: másnapra, négy-öt nappal későbbre, és egy lezárót két hét múlvára.
+  2. Mindegyik adjon valami újat, ne csak „érdeklődnék, döntött-e”: válasz a kételyre, egy hiányzó adat, egy ellenőrizhető tény, egy felajánlott lehetőség.
+  3. Az első üzenet hivatkozzon arra, amit a próbaúton mondott, az ő szavaival.
+  4. Minden üzenet egy konkrét, könnyen megválaszolható kérdéssel záruljon.
+  5. A lezáró üzenet tegye könnyűvé a nemet: mondja ki, hogy nem zavarom tovább, de a lehetőség nyitva marad.
+  6. Adj tanácsot: milyen válasz esetén mit lépjek (igen, „még gondolkodom”, csend).
+
+  Ne sürgess kitalált okkal („más is érdeklődik”), csak ha megadtam, hogy tényleg így van. Árengedményt csak akkor ajánlj, ha a lehetőségeim között szerepel. Rövid üzeneteket írj, legfeljebb öt-hat mondat.
+example_input:
+  - field: AUTÓ
+    value: "2020-as városi szabadidő-autó, 1.5 benzin, automata, 5 990 000 Ft"
+  - field: VISSZAJELZÉS
+    value: "„Jó magasan ül az ember, a csomagtartó is elég.” A fogyasztásra kétszer rákérdezett."
+  - field: KÉTELY
+    value: "Fél, hogy városban sokat fogyaszt; a férjével még meg akarja beszélni"
+  - field: HELYZET
+    value: "Két gyerek, napi városi használat; a mostani autóját beszámíttatná; tavaszig szeretne cserélni"
+  - field: LEHETŐSÉGEIM
+    value: "Hétvégi kölcsönadás nem megy, de egy hosszabb, kb. egyórás próbaút a férjével igen; meg tudom mutatni az előző tulajdonos fogyasztási adatait a fedélzeti számítógépből"
+  - field: CSATORNA
+    value: "E-mail, magázó"
+example_tool: Claude
+example_output: |
+  **1. üzenet, másnap**
+  „Kedves Asszonyom! Köszönöm a tegnapi próbautat. Azt mondta, jó magasan ül benne az ember, és a csomagtartó is elég; két gyerekkel ez valóban sokat számít. A fogyasztásról kérdezett: lefényképeztem a fedélzeti számítógép hosszú távú átlagát, csatolom. Ez az előző tulajdonos vegyes használatából származik, városban ennél valamivel több várható. Segítene, ha megnézném, az Önök napi útvonalán nagyjából mire számíthat?”
+
+  **2. üzenet, négy-öt nap múlva**
+  „Kedves Asszonyom! Említette, hogy a férjével is szeretné megbeszélni. Szívesen várom Önöket egy hosszabb, nagyjából egyórás próbaútra, amelyen a saját megszokott útvonalukon próbálhatják ki, és a fogyasztást is élőben látják. Csütörtök délután vagy szombat délelőtt lenne jobb?”
+
+  **3. üzenet, két hét múlva**
+  „Kedves Asszonyom! Nem szeretném zavarni, ezért ez az utolsó levelem az autó ügyében. Ha időközben más mellett döntöttek, annak is örülök, ha megírja, mert tanulok belőle. Ha tavaszig még aktuális a csere, az ajánlatom áll: a hosszabb próbaút és a beszámítás felmérése bármikor megoldható. Hagyjam nyitva a lehetőséget?”
+
+  **Mit lépj a válaszra?**
+  - *Igen, jönnek:* készítsd elő a beszámítás felmérését is, hogy egy alkalommal lezárható legyen.
+  - *„Még gondolkodunk”:* kérdezd meg, mi az az egy dolog, amin a döntés múlik.
+  - *Csend a harmadik után:* ne írj többet; jegyezd fel, és tavasz elején egyszer jelentkezhetsz, ha ehhez hozzájárult.
+why: |
+  A „döntött-e már?” üzenet terhet tesz az érdeklődőre, és semmit nem ad neki. A prompt minden üzenetbe új információt kér, méghozzá a kimondott kételyre: itt a fogyasztás és a férj véleménye a két akadály, mindkettőre külön üzenet válaszol.
+
+  A harmadik, lezáró üzenet meglepően gyakran kap választ, mert megkönnyíti a nemet, és ezzel a beszélgetést is.
+pitfalls:
+  - "Fogyasztási adatot csak forrással mondj (gyári érték, fedélzeti számítógép), és jelezd, hogy a valós érték a használattól függ."
+  - "A „más is érdeklődik” csak akkor hangozzék el, ha igaz. A kitalált sürgetés bizalmat rombol, és megtévesztő."
+  - "Az utánkövetéshez használt elérhetőséget csak arra használd, amire az érdeklődő megadta; a személyes adatait ne írd be a modellbe."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Ha üzenetküldőben írsz, kérd az üzeneteket fele ilyen hosszúra, megszólítás nélkül."
+follow_ups:
+  - "Azt válaszolta, hogy a férje szerint drága. Írj választ, árengedmény nélkül."
+  - "Készíts rövid jegyzetet az ügyfélnyilvántartásba erről az érdeklődőről."

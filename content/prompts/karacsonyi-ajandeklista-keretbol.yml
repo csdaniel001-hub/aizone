@@ -1,0 +1,91 @@
+title: Karácsonyi ajándéklista az egész családra, keretből
+seo_title: Karácsonyi ajándéklista keretből, mindenkinek
+summary: 'Egy összegből osztja szét az ajándékokat a család és a barátok között: mindenkinek két-három ötlet az érdeklődése szerint, árral, és a végén kijön, belefér-e a keretbe.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- ajándék
+- költségvetés
+- család
+- lista
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:00"
+updated: '2026-11-15'
+prompt: |
+  Segíts összeállítani a karácsonyi ajándéklistámat úgy, hogy beleférjen a keretbe.
+
+  A teljes keretem: [KERET]
+  Kiket szeretnék megajándékozni, és mit tudok róluk (kor, mit szeret, mire van szüksége):
+  """
+  [MEGAJÁNDÉKOZOTTAK]
+  """
+  Amit biztosan nem szeretnék venni: [KERÜLENDŐ]
+  Mennyi időm van beszerezni: [IDŐ]
+
+  Ezt kérem:
+  1. Javaslat a keret elosztására személyenként, egy mondat indoklással.
+  2. Mindenkinek három ötlet: egy a keret alatt, egy pontosan a keretén, egy saját készítésű vagy élményajándék. Mindegyik mellé becsült ár és egy mondat arról, miért illik hozzá.
+  3. Összesítő táblázat: név, választott ötlet (az első javaslatod), becsült ár, végösszeg, és mennyi marad a keretből.
+  4. Ha a keret szűk: hol lehet spórolni úgy, hogy senki ne érezze kevesebbnek.
+  5. Beszerzési sorrend: mit rendeljek meg azonnal a szállítási idő miatt, és mi ráér.
+
+  Az árak becslések legyenek, és jelöld, hogy a tényleges árat nekem kell megnéznem. Konkrét boltot vagy márkát csak akkor írj, ha én említettem.
+example_input:
+- field: KERET
+  value: 60 000 Ft
+- field: MEGAJÁNDÉKOZOTTAK
+  value: 'Anya, 62, kertészkedik és sokat olvas
+
+    Apa, 65, horgászik, nem szereti a kütyüket
+
+    Húgom, 28, most költözött albérletbe
+
+    Unokaöcsém, 7, dinoszauruszok és építőjáték
+
+    Barátnőm, 34, fut és kávémániás'
+- field: KERÜLENDŐ
+  value: Illatszer, zokni, ajándékutalvány
+- field: IDŐ
+  value: Három hét, online is rendelek
+example_tool: Claude
+example_output: |
+  **1. A keret elosztása**
+
+  | Kinek | Keret | Miért |
+  |---|---|---|
+  | Anya | 14 000 Ft | Két érdeklődése is van, könnyű jót találni |
+  | Apa | 13 000 Ft | Horgászcikkből a jó minőség számít |
+  | Húg | 12 000 Ft | Új lakásba hasznos tárgy kell |
+  | Unokaöcs | 9 000 Ft | Egy jó építőkészlet ennyiből kijön |
+  | Barátnő | 12 000 Ft | |
+
+  **2. Ötletek (részlet)**
+
+  **Apa**
+  - *Keret alatt (kb. 7 000 Ft):* horgászdoboz rekeszekkel, a mostani aprócikkeknek.
+  - *Kereten (kb. 13 000 Ft):* összecsukható horgászszék háttámlával.
+  - *Élmény:* egy közös horgásznap napijeggyel, te viszed a szendvicset.
+
+  **Húg**
+  - *Saját készítésű:* „első lakás” doboz a kedvenc családi receptekkel, kézzel írva, mellé egy jó fakanál.
+
+  **5. Beszerzési sorrend:** az építőkészletet és a horgászszéket rendeld meg most, ezeknél a leghosszabb a szállítás. A könyv és a kávé az utolsó hétre is ráér.
+
+  *Az árak becslések, a tényleges árakat nézd meg rendelés előtt.*
+why: |
+  Az ajándékvásárlás ott csúszik el, hogy személyenként gondolkodsz, és a végén derül ki az összeg. A prompt a teljes keretből indul, és az összesítő táblázat megmutatja, mennyi marad.
+
+  A három szint (olcsóbb, kereten, élmény vagy saját) azért hasznos, mert ha valahol túlléped, máshol azonnal látod a kiváltót.
+pitfalls:
+- Az árak a modell becslései, és gyorsan elavulnak. Rendelés előtt nézd meg a tényleges árat és a szállítási határidőt.
+- Minél többet írsz az illetőről, annál kevésbé lesz sablonos az ötlet. „Szeret olvasni” helyett írd meg, mit olvasott utoljára.
+- Mások személyes adatait (teljes név, cím, egészségi állapot) ne írd be; a keresztnév vagy a rokoni kapcsolat elég.
+follow_ups:
+- A húgomnak szánt receptes doboz tetszik. Írd meg, mi legyen benne, és hogyan csomagoljam.
+- Csökkentsd a keretet 45 000 Ft-ra, és mutasd meg, mi változik.

@@ -1,0 +1,108 @@
+title: Retró anime jelenet a 90-es évek stílusában
+seo_title: 'Retró anime kép: AI prompt 90-es évek stílusban'
+summary: 'Kézzel rajzolt hatású, kilencvenes évekbeli sci-fi anime képkocka saját, kitalált szereplővel: karakter, helyszín, színek és a celluloidos rajzstílus jegyei külön megadva.'
+category: kepgeneralas
+ratio: '16:9'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- anime
+- retró
+- 90-es évek
+- sci-fi
+- karakter
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:02'
+updated: '2026-11-15'
+prompt: |
+  Képkocka egy kilencvenes évekbeli, kézzel rajzolt sci-fi animéből.
+
+  SZEREPLŐ (saját, kitalált felnőtt karakter): [SZEREPLŐ]
+  MIT CSINÁL: [CSELEKVÉS]
+  HELYSZÍN: [HELYSZÍN]
+  KÉPKIVÁGÁS: [KÉPKIVÁGÁS]
+  SZÍNVILÁG ÉS FÉNY: [SZÍNVILÁG]
+
+  RAJZSTÍLUS: tiszta, határozott kontúrok, lapos színfoltok kevés árnyékolási szinttel, celluloidra festett hatás, aprólékosan kidolgozott gépek és háttér, enyhe filmszemcse.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  A frame from a hand-drawn 1990s sci-fi anime.
+
+  CHARACTER (original, fictional adult character): [SZEREPLŐ]
+  ACTION: [CSELEKVÉS]
+  SETTING: [HELYSZÍN]
+  FRAMING: [KÉPKIVÁGÁS]
+  COLORS AND LIGHT: [SZÍNVILÁG]
+
+  DRAWING STYLE: clean, confident outlines, flat color areas with few shading levels, cel-painted look, meticulously detailed machinery and backgrounds, slight film grain.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: SZEREPLŐ
+  label: Character
+  value: a dark-haired woman with large headphones, wearing a white tank top and loose blue trousers
+- field: CSELEKVÉS
+  label: Action
+  value: leaning back and resting, listening to music
+- field: HELYSZÍN
+  label: Setting
+  value: the cramped cockpit of a small spaceship full of monitors and cables, a planet visible through the round window
+- field: KÉPKIVÁGÁS
+  label: Framing
+  value: medium shot, seen slightly from below
+- field: SZÍNVILÁG
+  label: Colors
+  value: muted green-greys with teal and red screen glow
+example_input:
+- field: SZEREPLŐ
+  value: sötét hajú nő nagy fejhallgatóval, fehér trikóban és bő kék nadrágban
+- field: CSELEKVÉS
+  value: hátradőlve pihen, zenét hallgat
+- field: HELYSZÍN
+  value: egy kis űrhajó zsúfolt pilótafülkéje képernyőkkel és kábelekkel, a kerek ablakon át egy bolygó látszik
+- field: KÉPKIVÁGÁS
+  value: félalakos, enyhén alulról nézve
+- field: SZÍNVILÁG
+  value: tompa zöldesszürkék, türkiz és piros képernyőfényekkel
+why: |
+  A régi animék hangulatát nem a téma adja, hanem a technika: határozott kontúr, kevés árnyalat, festett háttér. A prompt ezeket rögzíti, a szereplőt és a helyszínt pedig rád bízza.
+pitfalls:
+- Saját karaktert írj le. Létező anime szereplőjét vagy egy stúdió nevét ne kérd; az más szellemi tulajdona.
+- A szereplő legyen egyértelműen felnőtt, és ne kérj kihívó ábrázolást; az ilyen képet a hirdetési rendszerek is korlátozzák.
+- A kezek és a kábelek gyakran hibásak; nagyítva nézd át.
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-urhajo-fedelzeten.webp
+  thumb: /assets/samples/g-urhajo-fedelzeten-s.webp
+  alt: Fejhallgatós, sötét hajú nő dől hátra egy űrhajó zsúfolt pilótafülkéjében, retró anime stílusban, az ablakon át egy bolygó látszik
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-retro-anime-pilota.webp
+  thumb: /assets/samples/g-retro-anime-pilota-s.webp
+  alt: Vörös hajú pilóta közelije kopott, kék-narancs sisakban, kilencvenes évekbeli anime stílusban
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-synthwave-studio.webp
+  thumb: /assets/samples/g-synthwave-studio-s.webp
+  alt: Fejhallgatós nő ül a padlón hangfalak, keverőpult és szintetizátor között, rózsaszín neonfényben
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-ejszakai-tanulas.webp
+  thumb: /assets/samples/g-ejszakai-tanulas-s.webp
+  alt: Fejhallgatós, szemüveges, kék-rózsaszín hajú nő jegyzetel asztali lámpa fényénél
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717

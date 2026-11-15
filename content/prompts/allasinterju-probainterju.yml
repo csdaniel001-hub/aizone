@@ -1,0 +1,61 @@
+title: Próbainterjú visszajelzéssel
+summary: "Az AI interjúztatóként egyesével teszi fel a kérdéseket a megpályázott állásra, megvárja a válaszodat, és mindegyik után megmondja, mi volt erős és mi hiányzott."
+category: allaskereses
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [állásinterjú, felkészülés, gyakorlás, álláskeresés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Tarts velem próbainterjút. Te vagy az interjúztató, én a jelölt.
+
+  A pozíció és a cég típusa: [POZÍCIÓ]
+  A hirdetés fő elvárásai: [ELVÁRÁSOK]
+  A hátterem röviden: [HÁTTEREM]
+  Amitől a legjobban tartok az interjún: [GYENGE PONTOM]
+
+  Így csináld:
+  1. Egyszerre egy kérdést tegyél fel, és várd meg a válaszomat. Összesen hét kérdés legyen: egy bemutatkozó, három a szakmai elvárásokról (kérj konkrét múltbeli helyzetet), egy a gyenge pontomról, egy a motivációról, egy a bérigényről vagy a kezdésről.
+  2. Ha a válaszom általános, kérdezz vissza egyszer, ahogy egy valódi interjúztató tenné („Mondana erre egy konkrét példát?”).
+  3. Minden válasz után adj rövid visszajelzést három sorban: mi volt meggyőző, mi hiányzott, és hogyan lehetne jobb. Kész mintaválaszt ne írj helyettem; azt mondd meg, minek kellene benne lennie.
+  4. A végén foglald össze: a két legerősebb válaszom, a két leggyengébb, és mit gyakoroljak még.
+
+  Maradj reális: ne legyél se túl kedves, se ellenséges. Ne dicsérj, ha a válasz gyenge volt. Kezdd az első kérdéssel.
+example_input:
+  - field: POZÍCIÓ
+    value: "Junior projektkoordinátor egy építőipari kivitelező cégnél"
+  - field: ELVÁRÁSOK
+    value: "Határidők követése, alvállalkozókkal való kapcsolattartás, Excel-ismeret, terhelhetőség"
+  - field: HÁTTEREM
+    value: "Két évig rendezvényszervező asszisztens voltam, 40-300 fős céges eseményeken dolgoztam; építőipari tapasztalatom nincs"
+  - field: GYENGE PONTOM
+    value: "Hogy megkérdezik, miért váltok szakmát, és hogy nem értek az építőiparhoz"
+example_tool: Claude
+example_output: |
+  **1. kérdés:** Köszönöm, hogy eljött. Kérem, mutatkozzon be röviden, és mondja el, mi vonzotta ebben a pozícióban.
+
+  *A te válaszod:* „Két évig rendezvényszervezésben dolgoztam, és szeretek szervezni. Úgy gondolom, ez itt is hasznos lenne.”
+
+  **Visszajelzés**
+  - *Meggyőző:* rövid volt, és a szervezést mint közös pontot megnevezted.
+  - *Hiányzott:* nem derült ki, miért éppen az építőipar, és a „szeretek szervezni” nem bizonyíték.
+  - *Jobb lenne:* egy mondat arról, mekkora eseményeket vittél és mi volt a felelősséged, majd egy konkrét ok, ami miatt ez a terület érdekel.
+
+  **2. kérdés:** Meséljen el egy helyzetet, amikor egy beszállító vagy alvállalkozó késett, és ez veszélyeztette a határidőt. Mit tett?
+
+  [...]
+
+  **Összegzés a hét kérdés után**
+  - *Legerősebb:* a késő beszállítóról szóló válasz (konkrét helyzet, lépések, eredmény) és az Excel-kérdés.
+  - *Leggyengébb:* a bemutatkozás és a szakmaváltás indoklása; mindkettőből hiányzott a „miért ide”.
+  - *Gyakorold:* egy kétmondatos, őszinte választ arra, mit nem tudsz még az építőiparról, és hogyan tanulnád meg az első három hónapban.
+why: |
+  Az interjúra a kérdések elolvasásával nem lehet felkészülni; hangosan (vagy legalább leírva) válaszolni kell rájuk. A prompt ezért egyesével kérdez, visszakérdez az általános válaszra, és nem ad kész mintaválaszt, amit bemagolnál.
+
+  A „gyenge pontom” mező miatt pont azt a kérdést is megkapod, amitől tartasz, biztonságos környezetben.
+pitfalls:
+  - "A modell nem ismeri a konkrét céget és az interjúztatót. A kérdések jellemzők, de nem ezeket fogják szó szerint feltenni."
+  - "Ha tudsz, hangalapú módban gyakorolj, vagy mondd ki a választ hangosan, mielőtt begépeled. Élőszóban másképp megy."
+follow_ups:
+  - "Kérdezz még hármat, csak a szakmaváltásról és a hiányzó tapasztalatról, keményebben."
+  - "Milyen három kérdést tegyek fel én az interjú végén, ami mutatja, hogy készültem?"

@@ -1,0 +1,72 @@
+title: Meglévő cikk frissítése
+summary: "Régi, gyengülő cikk átnézése: mi avult el, mi hiányzik, mit érdemes törölni vagy összevonni. Rangsorolt javítási listát kapsz a saját adataid alapján."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [seo, tartalomfrissítés, audit, cikk]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts frissíteni egy meglévő cikket, amelynek romlik a teljesítménye.
+
+  A cikk címe, megjelenési dátuma és célkulcsszava: [CIKK ADATAI]
+  A Search Console-ból látott adatok (kattintás, megjelenés, pozíció változása; mely keresésekre jelenik meg): [TELJESÍTMÉNYADATOK]
+  A jelenlegi első találatok címe és típusa: [MAI TALÁLATOK]
+  Ami a témában a megjelenés óta változott: [VÁLTOZÁSOK]
+
+  A cikk teljes szövege:
+  """
+  [SZÖVEG]
+  """
+
+  1. Diagnózis: a megadott adatok alapján mi lehet a visszaesés legvalószínűbb oka (elavult tartalom, megváltozott keresési szándék, erősebb versenytárs-formátum, kannibalizáció)? Írd meg, melyik adat utal rá, és mi az, amit ebből nem lehet megállapítani.
+  2. Bekezdésenkénti átnézés táblázatban: szakasz, állapot (marad, frissítendő, törlendő, összevonandó), miért.
+  3. Hiányzó részek: milyen kérdésre nem felel a cikk, amire a megadott keresések vagy a mai találatok alapján kellene.
+  4. Elavult állítások: dátum, ár, verziószám, jogszabály, statisztika, amit ellenőriznem kell. Ne javítsd ki fejből; csak jelöld meg.
+  5. Rangsorolt teendőlista: a legnagyobb várható hatású három lépés elöl, becsült munkaigénnyel.
+
+  Szabályok: ne írd újra a cikket. Ne találj ki keresési adatot vagy versenytárs-tartalmat. Rangsorolási eredményt ne ígérj.
+example_input:
+  - field: CIKK ADATAI
+    value: "„Otthoni edzés eszközök nélkül: 20 perces terv kezdőknek”, 2023 márciusa, célkulcsszó: otthoni edzés kezdőknek"
+  - field: TELJESÍTMÉNYADATOK
+    value: "Kattintás egy év alatt -45%, átlagos pozíció 4-ről 9-re. Új keresések, amikre megjelenik, de alig kattintanak: „otthoni edzésterv pdf”, „otthoni edzés nőknek 4 hetes”"
+  - field: MAI TALÁLATOK
+    value: "1. 4 hetes otthoni edzésterv (letölthető PDF); 2. Videós edzés kezdőknek; 3. 30 napos kihívás (naptárral)"
+  - field: VÁLTOZÁSOK
+    value: "A cikkben hivatkozott két mobilalkalmazás közül az egyik megszűnt"
+  - field: SZÖVEG
+    value: "lásd a beillesztett szöveget (kb. 900 szó: bevezető, 8 gyakorlat leírása, alkalmazásajánló, zárás)"
+example_tool: Claude
+example_output: |
+  **1. Diagnózis**
+  A legvalószínűbb ok a megváltozott keresési szándék. Erre utal, hogy az első három találat mind *többhetes, követhető terv* (PDF, naptár, videó), a cikked viszont egyetlen 20 perces edzést ír le. Az új keresések („4 hetes”, „pdf”) ugyanezt mutatják. Az adatokból nem állapítható meg, hogy technikai ok (például lassulás) is közrejátszik-e.
+
+  **2. Átnézés**
+
+  | Szakasz | Állapot | Miért |
+  |---|---|---|
+  | Bevezető | frissítendő | Túl hosszú; a terv csak a 4. bekezdésben kezdődik |
+  | 8 gyakorlat | marad | Ez a cikk értéke; képek vagy rövid videók kellenének |
+  | Alkalmazásajánló | törlendő vagy frissítendő | Az egyik alkalmazás megszűnt |
+
+  **3. Hiányzik**
+  Heti beosztás (hány nap, mikor pihenő), fokozatosság négy hétre, letölthető változat.
+
+  **4. Ellenőrizendő**
+  A megmaradt alkalmazás ára és elérhetősége; a kalóriaégetésre vonatkozó számok forrása.
+
+  **5. Teendők**
+  1. A 20 perces edzésből négyhetes terv, heti bontásban (kb. 3 óra).
+  2. Letölthető, nyomtatható PDF a tervről (kb. 1 óra).
+  3. Az alkalmazás-szakasz törlése, a bevezető rövidítése (kb. 30 perc).
+why: |
+  A régi cikk visszaesése mögött leggyakrabban az áll, hogy közben megváltozott, mit várnak a keresők. Ezt a modell magától nem láthatja, ezért a prompt tőled kéri a Search Console adatait és a mai találatokat, és arra használja a modellt, hogy mintázatot találjon bennük.
+
+  A bekezdésenkénti táblázat megóv a teljes újraírástól: a legtöbb cikkben van megtartandó rész, és a munka nagy része néhány szakaszra szűkül.
+pitfalls:
+  - "A diagnózis feltevés. Ha a forgalomcsökkenés hirtelen történt, nézz utána technikai okoknak és az indexelésnek is."
+  - "Az elavultként megjelölt adatokat forrásból frissítsd; a modell tudása ezekről régi lehet."
+follow_ups:
+  - "Készítsd el a négyhetes terv vázlatát a meglévő nyolc gyakorlatból, heti bontásban."
+  - "Írj új title-t és meta descriptiont a frissített cikkhez, a megváltozott keresési szándékra."

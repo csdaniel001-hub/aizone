@@ -1,0 +1,70 @@
+title: Képernyő megtervezése szavakkal
+summary: "Nem tudod lerajzolni, mit szeretnél? A prompt kikérdez, majd olyan pontos képernyőleírást ír, amelyből a kódoló AI elsőre azt építi meg, amire gondoltál."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [vibe coding, felület, UI, képernyő, dizájn]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts leírni egy képernyőt úgy, hogy a kódoló AI pontosan azt építse meg, amit szeretnék.
+
+  Melyik képernyőről van szó, és mire való: [KÉPERNYŐ]
+  Ki használja, és milyen eszközön: [FELHASZNÁLÓ ÉS ESZKÖZ]
+  Mit kell tudnia itt megcsinálni, fontossági sorrendben: [TEENDŐK]
+  Ami már megvan az alkalmazásban (színek, stílus, más képernyők): [MEGLÉVŐ STÍLUS]
+  Egy oldal vagy alkalmazás, aminek a kinézete tetszik, és miért: [MINTA]
+
+  Így dolgozz:
+  1. Tegyél fel legfeljebb négy kérdést arról, ami a kinézethez és a működéshez hiányzik.
+  2. Írd le a képernyőt felülről lefelé: milyen részekből áll, mi van bennük, mi a legfontosabb elem, amire a szemnek először kell esnie.
+  3. Írd le, mi történik minden gombnál és mezőnél, a hibás kitöltést is.
+  4. Külön írd le a három állapotot: amikor még nincs adat, amikor tölt, és amikor hiba történt.
+  5. Mondd meg, mi változzon telefonon.
+  6. A végén foglald össze egy bemásolható kérésben a kódoló AI-nak.
+
+  Ne találj ki új funkciót. A leírás legyen konkrét: „nagy, zöld gomb jobbra lent”, ne „modern, letisztult felület”. A mintaként megadott oldalt ne másold, csak azt vedd át, amit megneveztem belőle.
+example_input:
+  - field: KÉPERNYŐ
+    value: "Az edzésnaplóm kezdőképernyője"
+  - field: FELHASZNÁLÓ ÉS ESZKÖZ
+    value: "Én magam, telefonon, az edzőteremben, egy kézzel"
+  - field: TEENDŐK
+    value: "1. Új edzés indítása; 2. a legutóbbi edzés megnézése; 3. a heti összesítő"
+  - field: MEGLÉVŐ STÍLUS
+    value: "Sötét háttér, narancs kiemelés"
+  - field: MINTA
+    value: "A telefonom óra alkalmazása, mert kevés dolog van rajta és nagy a gomb"
+example_tool: Claude
+example_output: |
+  Négy kérdés: 1. Az új edzés előre mentett sablonból indul, vagy üresen? 2. A heti összesítőben mi a fontos: alkalmak száma, idő vagy megemelt súly? 3. Kell-e belépés? 4. Jobb- vagy balkezes vagy?
+
+  *(válaszok: sablonból; alkalmak száma; nem kell; jobbkezes)*
+
+  **A képernyő felülről lefelé**
+  1. **Fejléc:** balra a mai dátum kis betűvel, más semmi.
+  2. **Heti összesítő:** hét kis kör egy sorban (H-V); amelyik napon volt edzés, az narancs. Alatta egy sor: „3 edzés ezen a héten”.
+  3. **Legutóbbi edzés:** egy kártya a sablon nevével, a dátummal és az időtartammal. Koppintásra megnyílik a részletes nézet.
+  4. **Fő gomb:** a képernyő alján, teljes szélességben, legalább 64 képpont magas narancs gomb: „Edzés indítása”. Ez a legfontosabb elem, a hüvelykujj itt éri el.
+
+  **Működés:** a fő gombra felugrik a sablonok listája; egy sablonra koppintva azonnal indul az edzés.
+
+  **Állapotok**
+  - *Nincs adat:* a kártya helyén: „Még nincs edzésed. Indítsd el az elsőt!”
+  - *Tölt:* a kártya helyén szürke sáv, a gomb már használható.
+  - *Hiba:* „Nem sikerült betölteni. Húzd le a frissítéshez.”
+
+  **Kérés a kódoló AI-nak:** „Építsd meg a kezdőképernyőt a fenti leírás szerint. Csak ezt a képernyőt módosítsd; a sablonlista egyszerű felugró lista legyen. Sötét háttér, narancs kiemelés, a meglévő betűtípus.”
+why: |
+  A „legyen szép és modern” kérésre az AI az átlagos sablonfelületet adja. A részletes, felülről lefelé haladó leírás viszont egyértelmű, és kiderül belőle, mi a legfontosabb elem a képernyőn.
+
+  Az üres, a töltő és a hibaállapot a leggyakrabban kifelejtett rész: ha nem kéred, az alkalmazás üres fehér képernyőt mutat, amikor valami nem sikerül.
+pitfalls:
+  - "Egyszerre egy képernyőt terveztess. Ha az egész alkalmazást kéred egyben, a részletek elvesznek."
+  - "Más alkalmazás kinézetét egy az egyben lemásoltatni jogi és ízlésbeli gond is; csak az elvet vedd át."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Kézzel rajzolt vázlatot is lefotózhatsz és feltölthetsz; kérd, hogy előbb írja le szavakkal, mit lát rajta."
+follow_ups:
+  - "Írd le ugyanígy a sablonlistát és az edzés közbeni képernyőt."
+  - "Mit egyszerűsítenél, hogy még kevesebb koppintással induljon az edzés?"

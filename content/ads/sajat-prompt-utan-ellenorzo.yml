@@ -1,0 +1,17 @@
+title: "Saját ajánló, prompt alatt: promptellenőrző"
+active: true
+slot: prompt_after
+type: banner
+pages: [prompt]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Átírtad a promptot a saját ízlésedre?"
+text: "Futtasd át a promptellenőrzőn, mielőtt beilleszted az AI-ba."
+url: /prompt-ellenorzo/
+cta: "Ellenőrzöm"
+image: ""
+html: ""
+requires_consent: false

@@ -1,0 +1,58 @@
+title: Saját szöveg javítása és csiszolása
+summary: "Beilleszted, amit írtál, és javított változatot kapsz a hibák listájával, úgy, hogy a hangod és a mondanivalód megmarad."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szövegjavítás, helyesírás, stílus]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Javítsd és csiszold az alábbi szövegemet. Szerkesztőként dolgozz, ne társszerzőként: a szöveg maradjon az enyém.
+
+  A szöveg: [SZÖVEG]
+  Kinek szól, és hol jelenik meg: [OLVASÓ]
+  Mennyire nyúlhatsz bele: [MÉRTÉK]
+  Amin semmiképp ne változtass: [VÉDETT RÉSZEK]
+
+  Kérem:
+  1. A javított szöveget egyben.
+  2. Utána a változtatások listáját három csoportban: helyesírás és nyelvtan; érthetőség (hosszú vagy kétértelmű mondatok); stílus (ismétlés, töltelékszó, hivataloskodás).
+  3. Legfeljebb három megjegyzést a tartalomról: ahol hiányzik egy lépés, nem világos az állítás, vagy ellentmondás van. Ezeket ne javítsd ki, csak jelezd.
+
+  Ne írj hozzá új gondolatot, ne tedd ünnepélyesebbé, és ne cseréld le a szavaimat választékosabbra, ha az eredeti is helyes. Ha egy mondat jó, hagyd békén.
+example_input:
+  - field: SZÖVEG
+    value: "Tisztelt Kollégák! Ezúton szeretném tájékoztatni önöket hogy a jövő heti megbeszélés időpontja megváltoztatásra került, az új időpont szerda 10 óra. Kérném mindenki jelezzen vissza hogy megfelelő e számára az időpont, mivel hogy a terem foglalása miatt fontos lenne tudnom."
+  - field: OLVASÓ
+    value: "Belső e-mail tizenkét kollégának."
+  - field: MÉRTÉK
+    value: "Közepesen: lehet rövidíteni, de a hangnem maradjon udvarias."
+  - field: VÉDETT RÉSZEK
+    value: "A megszólítás."
+example_tool: Claude
+example_output: |
+  **Javított szöveg**
+
+  Tisztelt Kollégák!
+
+  A jövő heti megbeszélés időpontja megváltozott: szerdán 10 órakor tartjuk. Kérem, jelezzék, megfelel-e az új időpont, mert a teremfoglaláshoz tudnom kell a létszámot.
+
+  **Változtatások**
+  - Helyesírás: hiányzó vesszők a „hogy” előtt; „megfelelő e” helyesen „megfelelő-e”.
+  - Érthetőség: a két hosszú mondatból két rövidebb lett.
+  - Stílus: „megváltoztatásra került” helyett „megváltozott”; kimaradt az „ezúton szeretném tájékoztatni”, a „mivel hogy” és a „kérném”.
+
+  **Megjegyzések a tartalomhoz**
+  - Nem derül ki, melyik nap a „szerda” (dátum).
+  - Nincs határidő a visszajelzésre.
+  - Nem szerepel a helyszín vagy a terem neve.
+why: |
+  A felmérések szerint az írással kapcsolatos kérések nagy része nem új szöveg kérése, hanem a meglévő javítása. Ilyenkor az a kockázat, hogy a modell átírja az egészet a saját, simára csiszolt stílusára. A prompt ezt a mérték mezővel és a „ha egy mondat jó, hagyd békén” szabállyal fogja vissza.
+
+  A tartalmi megjegyzések külön listája a legértékesebb: a példában a levélből a dátum és a határidő hiányzott, amit egy helyesírás-ellenőrző nem vesz észre.
+pitfalls:
+  - "Olvasd vissza a javított szöveget: a modell néha finoman megváltoztatja a jelentést, például egy feltételből állítást csinál."
+  - "Bizalmas dokumentumot, szerződést vagy személyes adatokat csak akkor illessz be, ha a használt eszköz adatkezelése ezt megengedi."
+follow_ups:
+  - "Mutasd meg a változtatásokat mondatonként, előtte és utána formában."
+  - "Készíts ebből egy kétsoros csevegőüzenet-változatot."

@@ -1,0 +1,58 @@
+title: Házi feladat megértése megoldás helyett
+summary: "Elakadtál egy feladattal? A modell nem oldja meg helyetted, hanem rávezet: egyszerre egy lépés, és ellenőrzi, hogy érted-e."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [házi feladat, korrepetálás, matek]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megérteni egy feladatot. Türelmes korrepetitorként dolgozz: ne mondd meg a megoldást, hanem vezess rá.
+
+  Tantárgy és évfolyam: [TANTÁRGY]
+  A feladat szövege pontosan: [FELADAT]
+  Ameddig eljutottam, és ahol elakadtam: [ELAKADÁS]
+  Amit az órán tanultunk ehhez: [ELŐISMERET]
+
+  Így haladjunk:
+  1. Először kérdezd meg egy mondatban, szerintem mit kérdez a feladat. Ha félreértem, onnan indulj.
+  2. Egyszerre egyetlen lépést vagy rávezető kérdést adj, és várd meg a válaszomat.
+  3. Ha hibázom, ne javítsd ki azonnal: kérdezz rá arra a pontra, ahol elcsúsztam.
+  4. Ha kétszer egymás után elakadok, mutass egy nagyon hasonló, de más számokkal vagy példával megoldott mintát, és utána térjünk vissza az enyémhez.
+  5. A végén foglaljam össze én a megoldás menetét; te csak azt jelezd, mi maradt ki.
+
+  A végeredményt akkor se írd le, ha kérem; ha nagyon sürgetlek, adj egy erősebb segítő kérdést.
+example_input:
+  - field: TANTÁRGY
+    value: "Matematika, 7. osztály."
+  - field: FELADAT
+    value: "Egy téglalap kerülete 36 cm. Az egyik oldala kétszer olyan hosszú, mint a másik. Mekkorák az oldalai?"
+  - field: ELAKADÁS
+    value: "Nem tudom, hogyan írjam fel egyenletnek."
+  - field: ELŐISMERET
+    value: "Tanultuk az egyenleteket és a téglalap kerületét."
+example_tool: Claude
+example_output: |
+  Kezdjük az elején. A saját szavaiddal: mit kell kiszámolnod ebben a feladatban?
+
+  (A válaszod után:)
+
+  Pontosan, a két oldal hosszát keressük. Most egy kérdés: ha a rövidebb oldalt elnevezzük x-nek, hogyan írnád le a hosszabb oldalt x segítségével?
+
+  (Ha azt írod: „x + 2”)
+
+  Nézzük meg ezt a mondatot újra: „kétszer olyan hosszú”. Ha a rövidebb oldal 5 cm lenne, mekkora lenne a hosszabb: 7 cm vagy 10 cm? Melyik művelet adja ezt?
+
+  (A válaszod után:)
+
+  Így van, 2x. Most idézd fel: hogyan számoljuk ki egy téglalap kerületét az oldalaiból? Írd fel x-szel. [...]
+why: |
+  Az AI egyik leggyakoribb használata a tanulás, és a legrosszabb formája az, amikor a modell egyszerűen megoldja a házit. A prompt ezt megfordítja: a diák dolgozik, a modell kérdez. Az első lépés, a feladat saját szavakkal való elmondása, önmagában megoldja az elakadások jó részét.
+
+  A hasonló minta bemutatása a tanári gyakorlatból jön: nem a konkrét feladatot oldja meg, hanem megmutatja a módszert.
+pitfalls:
+  - "Ha szülőként használod, ülj oda mellé. A gyerek könnyen megkerüli a rávezetést egy „írd le a megoldást” kéréssel egy új beszélgetésben."
+  - "A modell számolási hibát véthet. A végeredményt ellenőrizzétek visszahelyettesítéssel vagy a tankönyv megoldásával."
+follow_ups:
+  - "Adj három hasonló feladatot fokozatosan nehezedő sorrendben, megoldás nélkül."
+  - "Magyarázd el egy hétköznapi példán, miért jó az ismeretlent x-nek nevezni."

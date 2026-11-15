@@ -1,0 +1,30 @@
+title: "Új termék bevezetése"
+topic: "Marketing"
+time: "45–75 perc"
+icon: megaphone
+need: "A termék leírása, amit a vevőkről tudsz, és a rendelkezésre álló keret."
+result: "Három célcsoport értékelve, értékajánlat, négyhetes kampányterv és indulás előtti ellenőrzőlista."
+related: [vasarloi-persona-adatokbol, ertekajanlat-megfogalmazasa, hirdetesszoveg-harom-szogbol, landing-oldal-szovegvazlat, kozossegi-media-tartalomnaptar]
+summary: "A vevő helyzetétől a célcsoporton és az üzeneten át az első négyhetes kampánytervig."
+order: 1
+steps:
+  - phase: "Piac és vevő"
+    title: "Milyen gondot old meg a termék?"
+    prompt: |
+      Piackutatóként dolgozz. A termékleírásom és a háttér alapján térképezd fel, milyen gondokra ad választ a termék. Válaszd szét, amit tényként megadtam, ami feltételezés, és aminek utána kell járni. Írj le három élethelyzetet, amelyben valaki megvenné: mi indítja el a vásárlást, mi szólhat ellene, és hogyan ellenőrizhetem, hogy tényleg így van-e. Piacméretet és versenytársi adatot ne találj ki. A végén tedd fel az öt legfontosabb kérdést, amire még nem kaptál választ.
+  - phase: "Célcsoport"
+    title: "Kinek szóljon először?"
+    prompt: |
+      Az előző lépés alapján válassz legfeljebb három célcsoportot. Mindegyiknél írd le a fő gondjukat, azt, hogy mi alapján döntenek, mivel tudjuk bizonyítani az ígéretünket, és milyen kifogásaik lesznek. Pontozd 1-től 5-ig, mennyire illik hozzájuk a termék, és mennyire könnyű elérni őket, egy-egy mondatos indoklással. Jelöld, melyik pontszám becslés, és milyen kis teszttel ellenőrizhető.
+  - phase: "Üzenet"
+    title: "Mit mondjunk róla egy mondatban?"
+    prompt: |
+      Írj három értékajánlatot a kiválasztott célcsoportnak: az egyik az elérhető eredményre épít, a másik a megtakarított pénzre vagy időre, a harmadik a kisebb kockázatra. Mindegyikhez adj egy mondatos fő üzenetet és legfeljebb két bizonyítékot. Írd oda azt az állítást is, amelyet nem mondhatunk ki, mert nem tudjuk alátámasztani. A végén hasonlítsd össze a hármat.
+  - phase: "Kampányterv"
+    title: "Négy hét, kis keretből"
+    prompt: |
+      A választott értékajánlatból állíts össze négyhetes kampánytervet, amely kis keretből is megvalósítható. Soronként szerepeljen a csatorna, a cél, a kreatív ötlet, a felhívás, a felelős, a mérőszám, és az, hogy mi torzíthatja a mérést. Külön írj le egy A/B tesztet: mit feltételezünk, mekkora mintánál hihetünk az eredménynek, és mikor állítjuk le. Ha nem adtam meg költségkeretet, ne találj ki összeget.
+  - phase: "Ellenőrzés"
+    title: "Indulás előtti átnézés"
+    prompt: |
+      Nézd át a teljes kampánytervet kritikus szemmel. Készíts indulás előtti ellenőrzőlistát: szövegek, mérőkódok, jogilag kényes állítások, adatkezelés, mobilos megjelenés, mérés. Nevezz meg öt kockázatot, mindegyikhez felelőst és megelőző lépést. Végül írj legfeljebb 200 szavas összefoglalót a vezetőnek, a még nyitott döntésekkel.

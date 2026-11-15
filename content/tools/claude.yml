@@ -1,0 +1,11 @@
+name: Claude
+seo_title: Claude promptok magyarul
+description: "Claude promptok magyarul, kitölthető mezőkkel. Hosszú dokumentumokhoz, elemzéshez és íráshoz, példakimenettel."
+icon: chat
+order: 2
+site: https://claude.ai/
+open_url: "https://claude.ai/new?q={q}"
+intro: |
+  Az alábbi promptok mind működnek a Claude-ban. A promptoldalon a **Megnyitás: Claude** gomb új beszélgetést indít a kitöltött szöveggel.
+
+  A Claude jól kezeli a hosszú bemenetet, ezért nyugodtan illeszd be a teljes jegyzetet, e-mail-váltást vagy dokumentumot ahelyett, hogy összefoglalnád. Ha a válasz stílusa nem tetszik, mondd meg neki konkrétan, mi legyen más: rövidebb, közvetlenebb, kevesebb felsorolás.

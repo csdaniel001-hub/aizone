@@ -1,0 +1,73 @@
+title: Gamer PC összeállítása keretből
+summary: "Megadod a keretet, a játékokat és a bolti árlistát, a modell pedig kiegyensúlyozott konfigurációt rak össze: hova menjen a pénz, min lehet spórolni, és mi nem illik össze."
+category: gaming
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [gamer PC, konfiguráció, videokártya, gaming, vásárlás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts gamer PC-t összeállítani. Nem a legdrágábbat keresem, hanem a keretemhez képest a legjobbat.
+
+  Teljes keret (és hogy ebben benne van-e a monitor és a perifériák): [KERET]
+  Amivel játszanék, és milyen felbontásban: [JÁTÉKOK ÉS FELBONTÁS]
+  Mire használnám még: [EGYÉB HASZNÁLAT]
+  Ami már megvan, és megtartanám: [MEGLÉVŐ ALKATRÉSZEK]
+  Aktuális árak a boltból, amit kinéztem (alkatrész és ár): [ÁRLISTA]
+  Amit fontosnak tartok (csend, méret, későbbi bővíthetőség): [SZEMPONTOK]
+
+  Így dolgozz:
+  1. Csak az általam megadott árakkal számolj. Fejből ne írj árat; ha olyan alkatrészt javasolsz, ami nincs a listámon, írd oda, hogy az árát nekem kell megnéznem.
+  2. Mondd meg, a keret hány százaléka menjen videokártyára, processzorra és a többire ennél a használatnál, és miért.
+  3. Állíts össze egy konfigurációt táblázatban: alkatrész, ár, miért ezt. A végén az összeg.
+  4. Ellenőrizd az összeférhetőséget: foglalat, memóriatípus, tápegység teljesítménye és csatlakozói, a kártya hossza a házhoz képest. Amit nem tudsz biztosan, azt jelöld ellenőrizendőként.
+  5. Mutasd meg, min spórolnál, ha 10%-kal kevesebb lenne a keret, és mire költenél, ha 10%-kal több.
+  6. Írd meg, mi lesz a gép szűk keresztmetszete két-három év múlva, és mit lehet majd cserélni.
+
+  Teljesítményt (képkocka/másodperc) csak becslésként, tartománnyal adj meg, és írd oda, hogy tesztekkel ellenőrizzem.
+example_input:
+  - field: KERET
+    value: "450 000 Ft, monitor és perifériák nélkül"
+  - field: JÁTÉKOK ÉS FELBONTÁS
+    value: "Kompetitív lövöldözős játékok és néhány új, nagy költségvetésű cím, 1440p monitoron"
+  - field: EGYÉB HASZNÁLAT
+    value: "Alkalmi videóvágás"
+  - field: MEGLÉVŐ ALKATRÉSZEK
+    value: "1 TB-os SATA SSD"
+  - field: ÁRLISTA
+    value: "(nyolc alkatrész a kinézett boltból, árakkal)"
+  - field: SZEMPONTOK
+    value: "Legyen halk; később szeretnék videokártyát cserélni"
+example_tool: Claude
+example_output: |
+  **Arányok 1440p játékhoz:** videokártya 40-45%, processzor 15-18%, a maradék alaplapra, memóriára, tápra, házra és hűtésre. Ezen a felbontáson a videokártya dönt, a processzoron ezért nem érdemes túlkölteni.
+
+  | Alkatrész | A listádról | Ár | Miért |
+  |---|---|---|---|
+  | Videokártya | a 16 GB-os középkategóriás | 189 000 | a 16 GB memória 1440p-n évekig elég |
+  | Processzor | a hatmagos | 79 000 | játékra bőven elég, vágáshoz is megfelel |
+  | Alaplap | a B-sorozatú | 52 000 | van rajta hely második SSD-nek |
+  | Memória | 32 GB DDR5 | 42 000 | a vágás miatt nem 16 |
+  | Tápegység | 750 W, Gold | 39 000 | marad tartalék a későbbi kártyacserére |
+  | Ház és hűtő | szellőző előlapos | 44 000 | a halk működéshez ez kell |
+  | **Összesen** | | **445 000** | |
+
+  **Ellenőrizd:** a kártya hossza belefér-e a házba (a listán nem volt méret), és a táp csatlakozója megfelel-e a kártyának.
+
+  **Ha 10%-kal kevesebb:** 16 GB memória és olcsóbb ház. **Ha 10%-kal több:** egy kategóriával erősebb videokártya, minden más marad.
+
+  **Két-három év múlva:** a videokártya lesz a szűk keresztmetszet; a 750 W-os táp miatt a csere egyszerű lesz. A képkockaszámot nézd meg friss teszteken, azt nem becsülöm meg pontosan.
+why: |
+  Az AI fejből mondott hardverárai és típusai szinte mindig elavultak. A prompt ezért megfordítja a munkát: az árlistát te adod a boltból, a modell pedig azt csinálja, amihez ért, vagyis arányokat állít be, összeférhetőséget ellenőriz, és megindokolja a döntéseket.
+
+  A „mi lesz a szűk keresztmetszet” kérdés segít oda tenni a pénzt, ahol később nem lehet olcsón javítani (táp, ház, alaplap).
+pitfalls:
+  - "Az összeférhetőséget vásárlás előtt egy konfigurátorban vagy a bolt ügyfélszolgálatán is ellenőrizd; a modell tévedhet a méretekben és a csatlakozókban."
+  - "A teljesítménybecslés nem mérés. Konkrét játékhoz keress friss tesztet az adott kártyával."
+  - "Használt alkatrésznél kérj számlát és garanciát; ezt a modell nem tudja megítélni."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha van webes keresés, megkérheted, hogy nézze meg az alkatrészek pontos méreteit és a friss teszteket, de az árakat akkor is a boltból vedd."
+follow_ups:
+  - "Ugyanez a keret, de a monitor is beleférjen. Mit változtatnál?"
+  - "Írj lépésenkénti összeszerelési sorrendet kezdőnek, a gyakori hibákkal."

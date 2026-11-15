@@ -1,0 +1,23 @@
+title: "AI promptok diákoknak és egyetemistáknak"
+short: "Diákoknak"
+seo_title: "AI promptok diákoknak: tanulás, vizsga, beadandó"
+description: "Promptok, amelyekkel az AI nem megoldja helyetted a feladatot, hanem megtanít rá: korrepetálás, kikérdezés, vizsgaterv, esszé és szakdolgozat."
+order: 2
+updated: "2026-11-15"
+prompts: [hazi-feladat-megertese, feynman-modszer, gyakorlokerdesek-sajat-jegyzetbol, jegyzet-rendszerezese, tanulasi-terv-vizsgaig, erettsegi-tetel-vazlat, fogalom-magyarazat-harom-szinten, kotelezo-olvasmany-megertese, fogalmazas-vazlat, visszajelzes-sajat-esszere, szakdolgozat-vazlat, angol-gyakorlas-sajat-hibakbol, nyelvgyakorlas-beszelgetopartnerrel, prezentacio-vazlata]
+intro: |
+  Az AI kétféleképpen használható a tanulásban. Az egyik, hogy megírja helyetted a házit: gyors, de a dolgozatnál nem lesz ott. A másik, hogy korrepetitorként használod, aki éjjel is ráér, és tizedszer is elmagyarázza ugyanazt. Ez a válogatás a második módszerhez készült.
+
+  ## Mit találsz itt?
+
+  - **Megértés:** rávezető kérdések a házihoz, fogalmak több szinten elmagyarázva.
+  - **Bevésés:** kikérdezés a saját jegyzetedből, a Feynman-módszer, érettségi tételek vázlata.
+  - **Tervezés:** napokra bontott felkészülési terv a vizsgáig.
+  - **Írás:** fogalmazás és esszé vázlata, visszajelzés a saját szövegedre, szakdolgozat-tervezés.
+  - **Nyelvtanulás:** gyakorlás a saját hibáidból és beszélgetőpartnerrel.
+
+  Egy szabályt érdemes megtartani: a végső szöveget te írd meg. Így a tudás is a tiéd lesz, és az iskolai szabályokkal sem kerülsz szembe.
+outro: |
+  ## Mielőtt beadod
+
+  Nézd meg, mit ír elő az iskolád vagy az egyetemed az AI használatáról; sok helyen nyilatkozni kell róla. Forrást, idézetet és évszámot soha ne vegyél át ellenőrzés nélkül, mert a modellek néha nem létező hivatkozást is leírnak. Erről bővebben: [Hogyan ellenőrizd az AI válaszát?](/utmutatok/ai-valasz-ellenorzese/)

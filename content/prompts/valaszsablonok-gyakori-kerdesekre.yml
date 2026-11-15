@@ -1,0 +1,67 @@
+title: Válaszsablonok gyakori kérdésekre
+summary: "A leggyakoribb ügyfélkérdésekből újrahasznosítható válaszsablonokat készít: rövid, személyre szabható szövegek kitöltendő mezőkkel és jelzéssel, mikor ne használd őket."
+category: ugyfelszolgalat
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [válaszsablon, ügyfélszolgálat, makró, hatékonyság]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts válaszsablonokat az ügyfélszolgálatunk leggyakoribb kérdéseire.
+
+  A vállalkozás, és amit árul: [VÁLLALKOZÁS]
+  A leggyakoribb kérdések, ahogy az ügyfelek felteszik: [GYAKORI KÉRDÉSEK]
+  A vonatkozó szabályok és tények (határidők, díjak, feltételek): [SZABÁLYOK]
+  Csatorna és hangnem: [CSATORNA ÉS HANGNEM]
+
+  Minden kérdéshez készíts egy sablont ebben a formában:
+  - Név: rövid, kereshető megnevezés.
+  - Mikor használd: egy mondat.
+  - Mikor ne használd: az a helyzet, amikor a sablon félrevezető vagy bántó lenne.
+  - Szöveg: legfeljebb 80 szó. Az első mondat válaszoljon a kérdésre. A személyre szabandó részek kapcsos zárójelben legyenek, például {név}, {rendelésszám}, {dátum}.
+  - Egy sor, ahová az ügyintéző saját, személyes mondatot írhat.
+
+  Szabályok: csak a megadott szabályokból dolgozz. Ha egy kérdésre a megadott tényekből nem lehet válaszolni, ne írj sablont; sorold fel külön, mi hiányzik. A sablonok ne hangozzanak gépiesen: kerüld a „megértését köszönjük” típusú fordulatokat. A végén jelöld meg, melyik két sablont érdemes először bevezetni, és miért.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Online nyelviskola, élő csoportos órákkal"
+  - field: GYAKORI KÉRDÉSEK
+    value: "Lemaradtam egy óráról, pótolhatom? Válthatok másik csoportba? Hogyan mondhatom le a tanfolyamot? Kapok-e tanúsítványt?"
+  - field: SZABÁLYOK
+    value: "Minden óra felvétele 14 napig visszanézhető. Csoportváltás tanfolyamonként egyszer ingyenes, ha van hely. Lemondás az első két óra után teljes visszatérítéssel, utána időarányosan. Tanúsítvány a 80%-os részvétel felett jár."
+  - field: CSATORNA ÉS HANGNEM
+    value: "E-mail, tegező, barátságos"
+example_tool: Claude
+example_output: |
+  **Sablon 1: Kihagyott óra pótlása**
+  *Mikor használd:* ha valaki lemaradt egy vagy két óráról.
+  *Mikor ne:* ha sorozatosan hiányzik; akkor a tanúsítvány feltételéről is szólni kell.
+
+  > Szia {név}!
+  > Igen, pótolhatod: minden óra felvétele 14 napig visszanézhető a fiókodban, az Óráim menüpontban. A {dátum}-i óra felvétele {határidő}-ig érhető el.
+  > {személyes mondat}
+  > Üdv: {ügyintéző}
+
+  **Sablon 2: Csoportváltás**
+  *Mikor használd:* ha más időpontba szeretne átmenni.
+  *Mikor ne:* ha már váltott egyszer ezen a tanfolyamon; a második váltás szabálya nincs megadva.
+
+  > Szia {név}!
+  > Igen, tanfolyamonként egyszer díjmentesen válthatsz csoportot, ha a kiszemeltben van szabad hely. Írd meg, melyik időpont lenne jó, és megnézem.
+  > {személyes mondat}
+
+  [...]
+
+  **Hiányzó információ:** a második csoportváltás díja és feltétele; az időarányos visszatérítés pontos számítása.
+
+  **Először ezt a kettőt vezesd be:** a kihagyott óra és a lemondás sablonját, mert ezek a leggyakoribb, illetve a legkényesebb kérdések.
+why: |
+  A sablon akkor ér valamit, ha gyorsabb vele válaszolni, és az ügyfél mégsem érzi sablonnak. Ezért van minden szövegben hely egy személyes mondatnak, és ezért kezdődik mindegyik magával a válasszal.
+
+  A „mikor ne használd” sor a legfontosabb rész: a rosszkor elküldött sablon több kárt okoz, mint a lassú válasz. A hiányzó információk listája pedig megmutatja, hol hézagos a szabályzatotok.
+pitfalls:
+  - "Ha változik egy szabály, a sablont is frissíteni kell. Jelöld ki, ki felel értük."
+  - "Bevezetés előtt olvastasd át azzal, aki naponta válaszol az ügyfeleknek; ő tudja, melyik mondat nem hangzik természetesen."
+follow_ups:
+  - "Írd meg ugyanezeket a sablonokat chatre, 40 szó alatt."
+  - "A hiányzó információkra a válaszom: [írd be]. Készítsd el a kimaradt sablonokat."

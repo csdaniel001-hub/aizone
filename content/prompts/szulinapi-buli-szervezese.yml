@@ -1,0 +1,69 @@
+title: Születésnapi buli megszervezése
+summary: "Gyerek- vagy felnőttbuli terve a létszámhoz, a kerethez és a helyszínhez igazítva: menetrend, programok, étel-ital, teendőlista határidőkkel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [születésnap, buli, szervezés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megszervezni egy születésnapi bulit. Gyakorlott szervezőként gondolkodj, aki tudja, hogy a jó buli titka a jó időbeosztás.
+
+  Kinek lesz, hány éves lesz: [ÜNNEPELT]
+  Vendégek száma és életkora: [VENDÉGEK]
+  Helyszín, időpont, időtartam: [HELYSZÍN]
+  Keret: [KERET]
+  Amit az ünnepelt szeret, és amit biztosan nem: [KEDVENCEK]
+
+  Kérem:
+  1. Egy témaötletet vagy hangulatot, amely az ünnepelthez illik, erőltetés nélkül.
+  2. Percre bontott menetrendet az érkezéstől a búcsúig. Gyerekbulinál 15-20 percenként váltakozzon a mozgásos és a nyugodt program.
+  3. Négy-öt programot vagy játékot a korosztálynak megfelelően, a szükséges kellékekkel.
+  4. Étel- és italtervet mennyiségekkel, a gyakori allergiákra figyelmeztetve.
+  5. Visszaszámláló teendőlistát: mit kell elintézni két héttel, egy héttel és egy nappal előtte.
+  6. Egy B tervet rossz időre vagy arra, ha kevesebben jönnek.
+
+  Árat ne írj. A keretet a megoldások jellegével tartsd (saját készítés vagy rendelés). Kisgyerekeknél ne javasolj apró, lenyelhető kelléket vagy veszélyes játékot.
+example_input:
+  - field: ÜNNEPELT
+    value: "A lányom, 8 éves lesz."
+  - field: VENDÉGEK
+    value: "10 gyerek az osztályból, 7-8 évesek, két segítő szülő."
+  - field: HELYSZÍN
+    value: "A kertünk, szombat délután 3-tól 6-ig, május végén."
+  - field: KERET
+    value: "Takarékos, a tortát én sütöm."
+  - field: KEDVENCEK
+    value: "Imádja az állatokat és a kincskeresést, nem szereti a hangos zenét."
+example_tool: Claude
+example_output: |
+  **Téma:** „Állatmentő expedíció”. A gyerekek kutatók, akik elveszett plüssállatokat keresnek a kertben.
+
+  **Menetrend**
+  - 15:00 érkezés, kutatóigazolvány készítése (rajzolás, nyugodt)
+  - 15:20 kincskereső: nyomok a kertben, csapatokban (mozgásos)
+  - 15:50 uzsonna
+  - 16:10 állatos activity és szobrosdi (mozgásos)
+  - 16:35 kézműves: állatmaszk papírtányérból (nyugodt)
+  - 17:00 torta, gyertyafújás
+  - 17:20 szabad játék a kertben
+  - 17:50 ajándékzacskók, búcsú
+
+  **Étel-ital 10 gyerekre:** 20 kis szendvics, két tál felvágott gyümölcs, egy tál ropogtatnivaló, 4 liter szörp vagy víz, torta. A meghívóban kérdezz rá az allergiára (dió, glutén, tej).
+
+  **Teendők**
+  - Két héttel előtte: meghívók, a két segítő szülő felkérése.
+  - Egy héttel előtte: kellékek (papírtányér, zsírkréta, 10 plüss vagy kártya), a kincskereső nyomainak megírása.
+  - Előző nap: torta, szendvicsek alapanyaga, a kert bejárása.
+
+  **B terv esőre:** a kincskeresés a lakásban, szobánként egy nyommal; a mozgásos játék helyett székfoglaló.
+why: |
+  A gyerekbulik akkor csúsznak szét, amikor üresjárat van. A percre bontott menetrend, amelyben váltakozik a mozgás és a nyugalom, ezt előzi meg, a visszaszámláló lista pedig leveszi a válladról az utolsó napi kapkodást.
+
+  A kedvencek mezője miatt a téma az ünnepeltről szól, nem egy éppen divatos mesefiguráról.
+pitfalls:
+  - "Az ételallergiát mindig a szülőktől kérdezd meg előre. A modell általános figyelmeztetése nem helyettesíti ezt."
+  - "A mennyiségek becslések. Ha a vendégek testvérei is jönnek, számolj rá."
+follow_ups:
+  - "Írd meg a kincskereső hat nyomát rímes, 8 éveseknek való feladványként."
+  - "Fogalmazd meg a meghívó szövegét, amit a szülőknek küldök."

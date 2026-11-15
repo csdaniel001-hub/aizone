@@ -1,0 +1,12 @@
+title: Regényírás
+seo_title: AI promptok regényíráshoz
+description: "AI promptok regény- és novellaíróknak: ötlet kibontása, szereplő kidolgozása, cselekményvázlat, jelenet és párbeszéd csiszolása, lektori vélemény az első fejezetről."
+teaser: "ötlet, szereplő, jelenet"
+icon: pen
+image: /assets/topics/regenyiras.png
+order: 0.65
+group: kreativ
+intro: |
+  Regényt nem az AI ír helyetted, és ha megpróbálja, az eredmény az átlagos történet lesz az átlagos mondatokkal. Szerkesztőként viszont sokat ér: kérdez, amikor elakadsz, megmutatja a cselekmény lyukait, és idézettel jelzi, hol magyaráz a szöveged ahelyett, hogy mutatna.
+
+  Az itt található promptok mind így működnek. A történet, a szereplők és a mondatok a tieid; a modell visszajelzést ad, és legfeljebb egy-két sort ír mintának. Ettől a hangod megmarad, és a kézirat a te munkád lesz. Kiadatlan kéziratot csak olyan eszközbe illessz be, amelynek az adatkezelését ismered, és ha kiadónak vagy pályázatra írsz, nézd meg, mit kérnek az AI használatáról.

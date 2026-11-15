@@ -1,0 +1,77 @@
+title: Két lista összevetése Excelben
+summary: "Két táblázat, egy közös azonosító: megtudod, mi egyezik, mi hiányzik az egyikből, és mi tér el. Magyar függvénynevekkel, lépésről lépésre, a tipikus buktatókkal."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [Excel, XKERES, FKERES, összehasonlítás, lista]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Két listát kell összevetnem Excelben. Magyar nyelvű Excelt használok, a képletekben pontosvessző az elválasztó.
+
+  Az első lista (munkalap neve, oszlopok): [ELSŐ LISTA]
+  A második lista (munkalap neve, oszlopok): [MÁSODIK LISTA]
+  A közös azonosító, ami alapján összeköthetők: [AZONOSÍTÓ]
+  Amit ki szeretnék deríteni: [CÉL]
+  Excel-verzió: [VERZIÓ]
+
+  Kérem:
+  1. Mondd meg, melyik függvény való erre az én verziómban, és miért (magyar függvénynévvel).
+  2. Add meg a kész képletet az én oszlopaimra, és azt, melyik cellába írjam, hogyan húzzam le.
+  3. Magyarázd el a képlet részeit egy-egy sorban.
+  4. Írd le, hogyan szűröm ki a végén a hiányzó vagy eltérő sorokat.
+  5. Sorold fel, mi okozhat hamis „nincs találat” eredményt (szóköz, szövegként tárolt szám, kis- és nagybetű, ismétlődő azonosító), és hogyan ellenőrizzem.
+  6. Adj három sornyi tesztadatot, amelyen kipróbálhatom, hogy a képlet jól működik.
+
+  Ha a leírásomból nem egyértelmű az oszlopok elrendezése, kérdezz rá. Ne találj ki függvényt; ha egy függvény magyar nevében nem vagy biztos, írd oda az angolt is.
+example_input:
+  - field: ELSŐ LISTA
+    value: "Megrendelések munkalap: A = rendelésszám, B = vevő, C = összeg (1200 sor)"
+  - field: MÁSODIK LISTA
+    value: "Számlák munkalap: A = rendelésszám, B = számla összege (1150 sor)"
+  - field: AZONOSÍTÓ
+    value: "Rendelésszám"
+  - field: CÉL
+    value: "Mely megrendelésekhez nincs számla, és hol tér el az összeg"
+  - field: VERZIÓ
+    value: "Microsoft 365"
+example_tool: Claude
+example_output: |
+  **Függvény:** Microsoft 365-ben az XKERES (angolul XLOOKUP) a legjobb, mert nem kell hozzá oszlopszámot számolni, és megadható, mit írjon ki, ha nincs találat.
+
+  **Képlet** a Megrendelések munkalap D2 cellájába, majd húzd le:
+
+  `=XKERES(A2;Számlák!A:A;Számlák!B:B;"nincs számla")`
+
+  **Részei**
+  - `A2`: a keresett rendelésszám
+  - `Számlák!A:A`: itt keresi
+  - `Számlák!B:B`: innen hozza az összeget
+  - `"nincs számla"`: ezt írja, ha nem találja
+
+  **Eltérés** az E2 cellába:
+
+  `=HA(D2="nincs számla";"hiányzik";HA(C2=D2;"egyezik";"eltér"))`
+
+  **Szűrés:** jelöld ki a fejlécet, Adatok > Szűrő, és az E oszlopban pipáld ki az „egyezik” értéket.
+
+  **Hamis „nincs találat” okai**
+  - Szóköz az azonosító végén: ellenőrizd a `=HOSSZ(A2)` képlettel mindkét lapon.
+  - Az egyik lapon szám, a másikon szövegként tárolt szám: a cella bal felső sarkában zöld háromszög jelzi.
+  - Ismétlődő rendelésszám a Számlák lapon: az XKERES csak az elsőt hozza.
+
+  **Tesztadat:** egy rendelés azonos összeggel, egy eltérővel, egy számla nélkül. Ha a három sorra „egyezik”, „eltér”, „hiányzik” jön ki, a képlet jó.
+why: |
+  A listák összevetése az egyik leggyakoribb Excel-feladat, és a legtöbb hiba nem a képletben van, hanem az adatokban: láthatatlan szóköz, szövegként tárolt szám. A prompt ezért külön kéri a hamis találatok okait és az ellenőrzésüket.
+
+  A tesztadat miatt nem kell vakon megbíznod a képletben: három soron látod, hogy azt csinálja-e, amit vársz.
+pitfalls:
+  - "Régebbi Excelben nincs XKERES; add meg a verziót, hogy FKERES vagy INDEX és HOL.VAN megoldást kapj."
+  - "A modell néha angol függvénynevet vagy vesszőt ír. Ha a képlet hibát ad, kérd újra magyar névvel és pontosvesszővel."
+  - "Ügyféladatot tartalmazó táblázatot ne másolj be; az oszlopok leírása elég."
+tool_tips:
+  - tool: Copilot az Excelben
+    tip: "Itt a táblázatot nem kell leírnod: nyisd meg a fájlt, és a kérést a saját oszlopneveiddel írd be. A javasolt képletet beszúrás előtt nézd át."
+follow_ups:
+  - "Ugyanez fordítva: mely számlákhoz nincs megrendelés?"
+  - "Az azonosítók végén szóköz van. Hogyan tisztítsam meg az egész oszlopot?"

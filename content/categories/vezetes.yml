@@ -1,0 +1,12 @@
+title: Vezetés
+seo_title: AI promptok vezetőknek
+description: "Magyar AI promptok vezetőknek: döntési memó, nehéz visszajelzés előkészítése. Kitölthető mezőkkel, kitöltött példával."
+teaser: "célok, visszajelzés"
+icon: users
+image: /assets/topics/vezetes.png
+order: 8
+group: munka
+intro: |
+  Vezetőként az AI jó vitapartner: rákérdez arra, amit kihagytál, és rendbe teszi a gondolataidat, mielőtt más elé viszed őket. A döntés és a beszélgetés a tiéd marad.
+
+  Személyes adatot, nevet, bérinformációt ne írj be; a promptok enélkül is működnek.

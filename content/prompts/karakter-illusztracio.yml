@@ -1,0 +1,90 @@
+title: Karakter-illusztráció kabalához vagy oktatóanyaghoz
+seo_title: "Karakter-illusztráció: képgeneráló AI prompt"
+summary: "Kitalált, barátságos karakter egy márkához, tananyaghoz vagy prezentációhoz, egyszerű formákkal és tiszta háttérrel, hogy később több pózban is megismételhető legyen."
+category: kepgeneralas
+ratio: "1:1"
+level: halado
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- karakter
+- kabala
+- illusztráció
+- oktatás
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  Eredeti karakterterv: [KARAKTER]. Kitalált kabalafigura ehhez: [MIRE KELL].
+
+  Külső: [KÜLSŐ JEGYEK]. Egyszerű, megjegyezhető sziluett néhány alapformából.
+  Póz és arckifejezés: [PÓZ ÉS ARCKIFEJEZÉS]; a teljes alak látszik, háromnegyed nézetben a néző felé fordul.
+  Stílus: [STÍLUS], tiszta körvonalak, lapos színek minimális árnyékolással, színvilág: [SZÍNEK].
+  Háttér: sima fehér, díszlet nélkül, a láb alatt lágy árnyék.
+
+  A karakter saját kitaláció legyen. Ne hasonlítson egyetlen létező rajzfilm-, film-, játék- vagy márkakarakterre sem, és ne legyen a képen szöveg, logó vagy szövegbuborék.
+prompt_en: |
+  Original character design: [KARAKTER], an invented mascot for [MIRE KELL].
+
+  Appearance: [KÜLSŐ JEGYEK]. Simple, memorable silhouette built from a few basic shapes.
+  Pose and expression: [PÓZ ÉS ARCKIFEJEZÉS], full body visible, facing three-quarters toward the viewer.
+  Style: [STÍLUS], clean outlines, flat colors with minimal shading, palette of [SZÍNEK].
+  Background: plain white, no scenery, soft shadow under the feet.
+
+  The character must be an original invention. Do not base it on any existing cartoon, film, game or brand character, and do not include text, logos or speech bubbles.
+fields_en:
+  - field: "KARAKTER"
+    label: "Character"
+    value: "a small, round owl with a tiny backpack"
+  - field: "MIRE KELL"
+    label: "Purpose"
+    value: "a newsletter with study tips for high school students"
+  - field: "KÜLSŐ JEGYEK"
+    label: "Appearance"
+    value: "large friendly eyes, short wings, teal feathers with a cream belly, an orange backpack"
+  - field: "PÓZ ÉS ARCKIFEJEZÉS"
+    label: "Pose and expression"
+    value: "waving with one wing, cheerful and curious"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "modern children's book illustration"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "teal, cream, orange"
+example_input:
+- field: KARAKTER
+  value: "kis, gömbölyű bagoly apró hátizsákkal"
+- field: MIRE KELL
+  value: tanulási tippeket adó hírlevél középiskolásoknak
+- field: KÜLSŐ JEGYEK
+  value: "nagy, barátságos szemek, rövid szárnyak, türkiz tollazat krémszínű hassal, narancssárga hátizsák"
+- field: PÓZ ÉS ARCKIFEJEZÉS
+  value: "egyik szárnyával integet, vidám és kíváncsi"
+- field: STÍLUS
+  value: modern gyerekkönyv-illusztráció
+- field: SZÍNEK
+  value: "türkiz, krémszín, narancs"
+why: |
+  Egy kabala akkor használható, ha több helyzetben is felismerhető. Ehhez néhány rögzített ismertetőjegy kell (forma, színek, egy jellegzetes tárgy), ezért a prompt ezeket külön mezőben kéri, és egyszerű sziluettet ír elő.
+
+  A fehér háttér és a teljes alak miatt a karaktert könnyű kivágni és más anyagokba illeszteni.
+pitfalls:
+- "Ismert rajzfilm-, film- vagy játékkarakterre hasonlító figurát ne használj; szerzői jogi és védjegyprobléma lehet belőle."
+- "A karakter a következő generálásnál kicsit más lesz. A folytatáshoz töltsd fel az első képet referenciaként, és ugyanazt a leírást add meg."
+tool_tips:
+- tool: ChatGPT és Gemini
+  tip: "A folytatásnál csatold az első képet, és írd: „ugyanez a karakter, ugyanezekkel a színekkel és arányokkal, most…”."
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül. A karakter megtartásához használd az aktuális szerkesztő- és referenciaeszközt."
+follow_ups:
+- "Ugyanez a karakter még három pózban egy lapon: könyvet olvas, gondolkodik, ünnepel."
+- "Ugyanez a karakter csak fejtől vállig, kerek profilképként."
+images:
+  - src: /assets/samples/karakter-illusztracio.webp
+    thumb: /assets/samples/karakter-illusztracio-s.webp
+    alt: "Barátságos, kék tollú bagoly hátizsákkal, könyvvel és ceruzával, integetve, fehér háttéren"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 1280

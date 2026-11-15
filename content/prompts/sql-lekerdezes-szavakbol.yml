@@ -1,0 +1,68 @@
+title: SQL-lekérdezés szavakból
+summary: "Leírod, mit szeretnél kiszedni az adatbázisból, megadod a táblák szerkezetét, és magyarázattal ellátott lekérdezést kapsz, ellenőrző lépéssel és a buktatók jelzésével."
+category: excel
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [sql, adatbázis, lekérdezés, riport]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj SQL-lekérdezést.
+
+  Adatbázis-kezelő és verzió: [ADATBÁZIS]
+  Az érintett táblák, oszlopok és típusok, valamint hogy mi kapcsolja össze őket: [TÁBLÁK]
+  Néhány mintasor táblánként: [MINTASOROK]
+  Amit látni szeretnék az eredményben: [KÉRDÉS]
+
+  Kérem:
+  1. Előbb fogalmazd meg egy mondatban, mit értettél a kérdés alatt. Ha valami kétértelmű (például a hónap naptári vagy gördülő, a törölt rendelés számít-e), kérdezz rá, vagy írd le, mit feltételeztél.
+  2. A lekérdezést formázva, a megadott adatbázis nyelvjárásában.
+  3. Rövid magyarázatot lépésenként.
+  4. Hogy a mintasorokra mit ad eredményül.
+  5. Buktatók: duplázódás összekapcsolásnál, NULL értékek, időzóna, nagy táblán lassú részek.
+  6. Egy egyszerű ellenőrző lekérdezést, amivel összevethetem a végösszeget.
+
+  Csak olvasó (SELECT) lekérdezést írj. Ne találj ki oszlopot vagy táblát; ha szükséged van olyanra, ami nincs megadva, jelezd.
+example_input:
+  - field: ADATBÁZIS
+    value: "PostgreSQL 16"
+  - field: TÁBLÁK
+    value: "customers(id, name, city); orders(id, customer_id, created_at timestamptz, status, total_huf). Az orders.customer_id a customers.id-re mutat."
+  - field: MINTASOROK
+    value: "customers: (1, 'Kiss Bt.', 'Győr'), (2, 'Nagy Kft.', 'Pécs'); orders: (10, 1, '2026-10-03', 'paid', 50000), (11, 1, '2026-10-20', 'cancelled', 30000), (12, 2, '2026-11-02', 'paid', 80000)"
+  - field: KÉRDÉS
+    value: "Városonként az októberi bevétel és a rendelések száma, csökkenő bevétel szerint"
+example_tool: Claude
+example_output: |
+  **Így értettem:** 2026 októberének naptári hónapja, és csak a kifizetett (`paid`) rendelések számítanak bevételnek. A törölt rendeléseket kihagyom; szólj, ha nem így kell.
+
+  ```sql
+  SELECT c.city,
+         COUNT(o.id)       AS rendelesek,
+         SUM(o.total_huf)  AS bevetel_huf
+  FROM orders o
+  JOIN customers c ON c.id = o.customer_id
+  WHERE o.status = 'paid'
+    AND o.created_at >= '2026-10-01'
+    AND o.created_at <  '2026-11-01'
+  GROUP BY c.city
+  ORDER BY bevetel_huf DESC;
+  ```
+
+  **A mintasorokra:** Győr, 1 rendelés, 50 000 Ft. A 11-es törölt, a 12-es novemberi.
+
+  **Buktatók**
+  - A `created_at` időzónás: a hónap határa az adatbázis-kapcsolat időzónája szerint dől el. Ha a szerver UTC-ben fut, az október 1-je éjfél utáni első két óra rendelései szeptemberhez kerülnek.
+  - Azok a városok, ahol nem volt rendelés, nem jelennek meg.
+
+  **Ellenőrzés:** `SELECT SUM(total_huf) FROM orders WHERE status = 'paid' AND created_at >= '2026-10-01' AND created_at < '2026-11-01';` A városok összegének ezzel kell egyeznie.
+why: |
+  A rossz SQL ritkán szintaktikai hiba: lefut, csak mást számol, mint amire gondoltál. Az első lépés ezért kimondatja a modellel, hogyan értelmezte a kérdést, a hatodik pedig ad egy független számot, amivel összevetheted az eredményt.
+
+  A táblaszerkezet és a mintasorok nélkül a modell oszlopneveket találgatna; így a tényleges adataidhoz ír lekérdezést.
+pitfalls:
+  - "Éles adatbázison előbb kis időszakra futtasd, és csak olvasási jogú felhasználóval."
+  - "Valódi ügyféladat helyett kitalált mintasorokat adj meg; a szerkezet a lényeg."
+follow_ups:
+  - "Egészítsd ki úgy, hogy az előző hónaphoz mért változás is látszódjon százalékban."
+  - "Magyarázd el ezt a lekérdezést, amit örököltem: [illeszd be]"

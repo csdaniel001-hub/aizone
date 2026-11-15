@@ -1,0 +1,52 @@
+title: Fordítás természetes magyarra
+summary: "Angol vagy német szöveg fordítása úgy, hogy magyarul is jól hangozzék: a célközönséghez igazítva, a kétes helyek megjelölésével."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fordítás, angol, magyarítás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Fordítsd le az alábbi szöveget magyarra. Ne szó szerint fordíts: úgy írd meg, ahogy egy magyar anyanyelvű szakember eleve megfogalmazná.
+
+  A szöveg: [SZÖVEG]
+  Milyen szöveg ez, és hol fog megjelenni: [SZÖVEGTÍPUS]
+  Ki olvassa, és hogyan szólítsam meg: [OLVASÓ]
+  Szavak, amelyeket így fordíts vagy hagyj eredetiben: [SZÓJEGYZÉK]
+
+  Szabályok:
+  - Kerüld a tükörfordítást: a szenvedő szerkezetet, a halmozott birtokos szerkezetet, az „-ás/-és került” fordulatot.
+  - A mértékegységeket, dátumokat és számformátumot igazítsd a magyar szokáshoz, a pénznemet ne váltsd át.
+  - A hosszú angol mondatokat bonthatod; a tartalom ne változzon, ne maradjon ki és ne kerüljön bele semmi.
+  - Neveket, márkaneveket és idézett kódrészletet ne fordíts.
+
+  A fordítás után adj listát azokról a helyekről, ahol több jó megoldás volt, vagy ahol nem voltál biztos a jelentésben, a választásod rövid indoklásával.
+example_input:
+  - field: SZÖVEG
+    value: "Please note that your subscription will be automatically renewed on 03/12/2026 unless it is cancelled at least 48 hours prior to the renewal date. Should you have any questions, do not hesitate to reach out to our support team."
+  - field: SZÖVEGTÍPUS
+    value: "Ügyfeleknek szóló értesítő e-mail egy szoftver-előfizetésről."
+  - field: OLVASÓ
+    value: "Magánszemélyek, tegező, barátságos hang."
+  - field: SZÓJEGYZÉK
+    value: "subscription = előfizetés; support team = ügyfélszolgálat"
+example_tool: Claude
+example_output: |
+  Az előfizetésed 2026. december 3-án automatikusan megújul. Ha nem szeretnéd megújítani, legkésőbb 48 órával előtte mondd le.
+
+  Ha kérdésed van, írj bátran az ügyfélszolgálatunknak.
+
+  **Kétes helyek**
+  - A „03/12/2026” lehet december 3. (európai forma) vagy március 12. (amerikai forma). Az európai olvasatot választottam, de ezt a feladónál ellenőrizni kell.
+  - A „Please note that” fordulatot elhagytam, magyarul fölösleges bevezetés lenne.
+  - A „do not hesitate to reach out” szó szerint „ne habozz megkeresni”; a „írj bátran” természetesebb tegező szövegben.
+why: |
+  A gépi fordítás hibája ma már ritkán az értelmezés, sokkal inkább az, hogy a magyar mondat angolul gondolkodik. A szabályok a leggyakoribb tükörfordításokat nevezik meg, az olvasó mezője pedig a megszólítást dönti el, amit az angol szöveg nem árul el.
+
+  A kétes helyek listája nélkülözhetetlen: a példában a dátum formátuma kétértelmű, és a rossz olvasat valódi kárt okozna.
+pitfalls:
+  - "Szerződést, orvosi leletet vagy hivatalos iratot ne csak így fordíttass. Ahol a pontos jelentésnek tétje van, szakfordító kell."
+  - "A hosszú szöveg végére a modell elhagyhat mondatokat. Vesd össze a bekezdések számát az eredetivel."
+follow_ups:
+  - "Írd meg ugyanezt magázó, hivatalosabb változatban."
+  - "Fordítsd vissza angolra, hogy lássam, megváltozott-e a jelentés."

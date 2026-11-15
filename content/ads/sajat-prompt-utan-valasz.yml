@@ -1,0 +1,17 @@
+title: "Saját ajánló, prompt alatt: válasz ellenőrzése"
+active: true
+slot: prompt_after
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Megjött a válasz. Hihetsz neki?"
+text: "Öt gyors lépés, amellyel kiszűröd, ha az AI magabiztosan téved."
+url: /utmutatok/ai-valasz-ellenorzese/
+cta: "Elolvasom"
+image: ""
+html: ""
+requires_consent: false

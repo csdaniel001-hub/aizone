@@ -1,0 +1,77 @@
+title: Tényellenőrzési terv egy cikkhez
+summary: "A kész szövegből kigyűjti az összes ellenőrizhető állítást, kockázat szerint sorba rakja őket, és megmondja, mit hol érdemes megerősíteni. Az ellenőrzést te végzed, nem az AI."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, tényellenőrzés, források, szerkesztés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts tényellenőrzési tervet a cikkemhez. Ne te ellenőrizd a tényeket; azt gyűjtsd ki, mit kell ellenőriznem, és hogyan.
+
+  A cikk szövege:
+  """
+  [CIKK]
+  """
+  A forrásaim, amelyekre támaszkodtam: [FORRÁSAIM]
+  A megjelenés ideje és a lap: [MEGJELENÉS]
+  Ami a legkényesebb benne: [KÉNYES PONTOK]
+
+  Kérem táblázatban, az állításokat a szöveg sorrendjében:
+  1. Az állítás szó szerint.
+  2. A típusa: szám, dátum, név és tisztség, idézet, ok-okozati állítás, jogi állítás, összehasonlítás.
+  3. A kockázata: magas (ha téves, kárt okoz vagy helyreigazítás lesz belőle), közepes, alacsony.
+  4. Mi szerepel rá forrásként az általam megadottak között, és elég-e: elsődleges forrás, másodlagos, vagy nincs.
+  5. Hol és hogyan erősíthetem meg: milyen típusú elsődleges forrásból (hivatalos adatbázis, eredeti dokumentum, az érintett megkérdezése).
+
+  A táblázat után:
+  - A három állítás, amelyet megjelenés előtt mindenképp ellenőrizzek.
+  - Állítások, amelyek véleményt tényként közölnek.
+  - Ahol hiányzik a másik fél megszólaltatása.
+  - Nevek és tisztségek listája, külön, betűre ellenőrzéshez.
+
+  Ne mondd egy állításról, hogy igaz vagy hamis, és ne javítsd ki a saját tudásodból. Ha valami gyanúsnak tűnik, annyit írj: „ellenőrizd, eltérő adatra emlékszem”, szám nélkül.
+example_input:
+  - field: CIKK
+    value: "A megyében tavaly 14 százalékkal nőtt a lakásbetörések száma, derül ki a rendőrség adataiból. Nagy Ilona, a megyei polgárőrszövetség elnöke szerint ennek oka a közvilágítás leépítése: „ahol lekapcsolták a lámpákat, ott megduplázódtak a betörések”. A megyeszékhelyen 2023 óta éjfél után minden második lámpa sötét. A szomszéd megyében, ahol nem volt ilyen intézkedés, csökkent a betörések száma."
+  - field: FORRÁSAIM
+    value: "A rendőrség éves közleménye; telefoninterjú Nagy Ilonával; egy tavalyi cikk a közvilágításról"
+  - field: MEGJELENÉS
+    value: "Holnap reggel, megyei hírportál"
+  - field: KÉNYES PONTOK
+    value: "Az önkormányzat biztosan reagál, ha a közvilágítást hibáztatjuk"
+example_tool: Claude
+example_output: |
+  | Állítás | Típus | Kockázat | Forrásod | Hol erősítsd meg |
+  |---|---|---|---|---|
+  | „tavaly 14 százalékkal nőtt a lakásbetörések száma” | szám | magas | rendőrségi közlemény (elsődleges) | nézd meg a közleményben a pontos kategóriát és a két év darabszámát |
+  | „Nagy Ilona, a megyei polgárőrszövetség elnöke” | név, tisztség | közepes | interjú | a szövetség hivatalos oldala |
+  | „ennek oka a közvilágítás leépítése” | ok-okozat | magas | egy megszólaló véleménye | adat nincs rá; szakértő vagy rendőrség megkérdezése |
+  | „ahol lekapcsolták a lámpákat, ott megduplázódtak a betörések” | idézet, szám | magas | interjú | a hangfelvétel vagy jegyzet; és kérdezd meg, milyen adatra alapozza |
+  | „2023 óta éjfél után minden második lámpa sötét” | dátum, tény | magas | tavalyi cikk (másodlagos) | önkormányzati határozat vagy az üzemeltető tájékoztatása; ma is érvényes-e |
+  | „a szomszéd megyében csökkent a betörések száma” | összehasonlítás | közepes | nincs | a szomszéd megye rendőrségi adatai, ugyanarra az évre és kategóriára |
+
+  **Megjelenés előtt mindenképp**
+  1. A 14 százalék: pontosan mire vonatkozik, és mi a két darabszám.
+  2. A „megduplázódtak” állítás forrása. Ha nincs mögötte adat, egyértelműen véleményként közöld.
+  3. A közvilágítás mai állapota, elsődleges forrásból.
+
+  **Vélemény tényként:** az „ennek oka” mondat a cikk saját állításaként is olvasható. Az utolsó mondat (a szomszéd megye) ok-okozatot sugall, amit két adat nem bizonyít.
+
+  **Hiányzik a másik fél:** az önkormányzat és a rendőrség álláspontja az okról.
+
+  **Nevek, tisztségek:** Nagy Ilona, elnök, megyei polgárőrszövetség (a szervezet pontos neve is).
+why: |
+  A nyelvi modell nem tud megbízhatóan tényt ellenőrizni, viszont nagyon jó abban, hogy egy szövegből kigyűjtse, mi ellenőrizhető benne. A prompt ezért szétválasztja a két feladatot: a gép listáz és rangsorol, az ellenőrzés a tiéd marad.
+
+  A legtöbb helyreigazítás nem a nagy állításokból, hanem elírt névből, rossz évszámból és tényként közölt véleményből lesz. A táblázat ezeket egyenként elé teszi.
+pitfalls:
+  - "Ha a modell mégis azt írja, hogy egy állítás igaz vagy hamis, ne hagyatkozz rá. A tudása elavult és hiányos lehet."
+  - "A terv nem helyettesíti a szerkesztőségi ellenőrzést és a jogi átnézést kényes ügyekben."
+  - "Bizalmas forrásra utaló részletet ne illessz be nyilvános AI-eszközbe."
+tool_tips:
+  - tool: ChatGPT és Gemini webes kereséssel
+    tip: "A keresés segíthet megtalálni az elsődleges forrást (közlemény, adatbázis), de a találatot mindig te nyisd meg és olvasd el."
+follow_ups:
+  - "Írj kérdéseket az önkormányzatnak a közvilágításról, határidővel a válaszra."
+  - "Fogalmazd át a két ok-okozati mondatot úgy, hogy egyértelműen véleményként szerepeljenek."

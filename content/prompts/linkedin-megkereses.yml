@@ -1,0 +1,49 @@
+title: LinkedIn-megkeresés sablonszag nélkül
+summary: "Rövid kapcsolatfelvételi üzenet és első utánkövető üzenet, amely a címzett konkrét helyzetére épül, és nem akar azonnal eladni."
+category: ertekesites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [linkedin, megkeresés, b2b]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj LinkedIn-megkeresést magyarul. Legyen olyan, mintha egy figyelmes ember írta volna tíz perc utánanézés után.
+
+  Kinek írok (munkakör, cég, iparág): [CÍMZETT]
+  Amit konkrétan tudok róla vagy a cégéről: [KAPASZKODÓ]
+  Amivel foglalkozom, egy mondatban: [AMIT KÍNÁLOK]
+  Amit az első üzenettel el szeretnék érni: [CÉL]
+
+  Készíts:
+  1. Kapcsolatfelvételi üzenetet, legfeljebb 280 karakterben.
+  2. Egy követő üzenetet arra az esetre, ha visszaigazol, de nem ír (legfeljebb 60 szó).
+
+  Szabályok: az első mondat a címzettről szóljon, ne rólam. Ne dicsérd általánosságban („lenyűgöző a profilod”), ne kérj azonnal időpontot, és ne használd a „szinergia”, „win-win”, „megoldásszállító” szavakat. Csak olyan tényre hivatkozz, amit megadtam. Tegeződj.
+example_input:
+  - field: CÍMZETT
+    value: "Egy 40 fős logisztikai cég ügyvezetője, Győr."
+  - field: KAPASZKODÓ
+    value: "Múlt héten posztolt arról, hogy új raktárat nyitnak Tatabányán, és 12 embert keresnek."
+  - field: AMIT KÍNÁLOK
+    value: "Műszakbeosztó szoftvert raktáraknak."
+  - field: CÉL
+    value: "Kiderüljön, hogyan készül most náluk a beosztás."
+example_tool: Claude
+example_output: |
+  **1. Kapcsolatfelvétel (235 karakter)**
+
+  Szia Gábor! Láttam, hogy Tatabányán új raktárat nyittok, és 12 embert kerestek. Raktári műszakbeosztással foglalkozom, és kíváncsi vagyok, egy ekkora bővülésnél hogyan oldjátok meg a beosztást. Szívesen követném, amit a nyitásról írsz.
+
+  **2. Követés, ha visszaigazolt**
+
+  Köszönöm, hogy visszaigazoltál! Egy kérdés, ha belefér: a tatabányai csapat beosztását ugyanúgy készítitek majd, mint Győrben, vagy most alakítjátok ki? Azért kérdezem, mert a második telephelynél szokott először gond lenni az Excellel. Ha nem aktuális, az is teljesen rendben van.
+why: |
+  A kapaszkodó mezője kényszerít arra, hogy legyen valódi okod írni. Ha ide nem tudsz semmit beírni, az üzenet a legjobb prompttal is sablon marad, ezért érdemes előbb öt percet a címzett profiljára szánni.
+
+  A karakterkorlát a LinkedIn meghívóüzenetének határához igazodik, a tiltott szavak listája pedig a tipikus értékesítői kliséket szűri ki.
+pitfalls:
+  - "A modell karakterszámlálása nem megbízható. Küldés előtt ellenőrizd a hosszt, mert a LinkedIn levágja a túl hosszú meghívót."
+  - "Ne küldd ki ugyanazt a szöveget húsz embernek névcserével. A kapaszkodót mindenkinél külön töltsd ki."
+follow_ups:
+  - "Írd meg magázódva, visszafogottabb hangon."
+  - "Mit válaszoljak, ha azt írja: „Küldj egy ajánlatot”?"

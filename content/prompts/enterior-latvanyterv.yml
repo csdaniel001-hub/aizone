@@ -1,0 +1,119 @@
+title: Enteriőr látványterv egy szobáról
+summary: "Szoba látványterve felújítás vagy berendezés előtt: alaprajz szavakban, stílus, anyagok, színek és fény, építészeti fotó nézőpontjából."
+category: kepgeneralas
+ratio: "3:2"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [enteriőr, lakberendezés, látványterv]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Valósághű enteriőr látványterv, építészeti fotó minőségben.
+
+  A HELYISÉG: [HELYISÉG]
+  STÍLUS: [STÍLUS]
+
+  ELRENDEZÉS (a kamerából nézve, balról jobbra és elölről hátra): [ELRENDEZÉS]
+
+  ANYAGOK: [ANYAGOK]
+  SZÍNEK (alapszín, másodlagos szín, kiemelő szín): [SZÍNEK]
+
+  FÉNY: [FÉNY]
+  KAMERA: nagy látószög (kb. 24 mm), szemmagasság, a függőleges vonalak párhuzamosak és nem dőlnek; a szoba két fala és a padló is látszik.
+
+  RÉSZLETEK: a bútorok arányai valósághűek a szoba méretéhez képest, a tárgyak száma mérsékelt, a tér lakott, de rendezett.
+
+  NE LEGYEN A KÉPEN: ember, háziállat, felirat, logó, képernyőn futó tartalom, lehetetlen szerkezet (lebegő bútor, ajtó nélküli szoba).
+prompt_en: |
+  Photorealistic interior visualization, architectural photography quality.
+
+  THE ROOM: [HELYISÉG]
+  STYLE: [STÍLUS]
+
+  LAYOUT (as seen from the camera, left to right and front to back): [ELRENDEZÉS]
+
+  MATERIALS: [ANYAGOK]
+  COLORS (base, secondary, accent): [SZÍNEK]
+
+  LIGHTING: [FÉNY]
+  CAMERA: wide angle (about 24mm), eye level, vertical lines parallel and not tilted; two walls and the floor are visible.
+
+  DETAILS: furniture proportions are realistic for the room size, a moderate number of objects, the space looks lived-in but tidy.
+
+  DO NOT INCLUDE: people, pets, text, logos, content on screens, impossible structures (floating furniture, a room without a door).
+fields_en:
+  - field: "HELYISÉG"
+    label: "Room"
+    value: "an 18 square meter living room in an apartment block, with one large window"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "Scandinavian, bright, with natural materials"
+  - field: "ELRENDEZÉS"
+    label: "Layout"
+    value: "light grey sofa along the left wall, a round oak coffee table in front of it, a bookshelf on the right, the large window with sheer curtains at the back"
+  - field: "ANYAGOK"
+    label: "Materials"
+    value: "oak floor, white walls, wool rug, linen textiles"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "white, light grey, oak; sage green as the accent"
+  - field: "FÉNY"
+    label: "Lighting"
+    value: "late-morning natural light from the window, no artificial light"
+example_input:
+  - field: HELYISÉG
+    value: "18 négyzetméteres nappali egy panellakásban, egy nagy ablakkal"
+  - field: STÍLUS
+    value: "skandináv, világos, természetes anyagokkal"
+  - field: ELRENDEZÉS
+    value: "bal oldali fal mellett világosszürke kanapé, előtte kerek tölgy dohányzóasztal, jobbra könyvespolc, hátul a nagy ablak áttetsző függönnyel"
+  - field: ANYAGOK
+    value: "tölgy padló, fehér fal, gyapjúszőnyeg, lenvászon textilek"
+  - field: SZÍNEK
+    value: "fehér, világosszürke, tölgy; kiemelő szín a zsályazöld"
+  - field: FÉNY
+    value: "késő délelőtti természetes fény az ablakból, mesterséges fény nélkül"
+why: |
+  A lakberendezési kép attól lesz használható, hogy a saját szobádra hasonlít. Ezért az elrendezés mezője a kamera nézőpontjából, irányokkal írja le a teret: enélkül a modell egy tetszőleges, szép, de a tiédtől teljesen eltérő szobát rajzol.
+
+  A párhuzamos függőlegesek és a 24 milliméteres látószög az építészeti fotózás alapszabályai; ezek nélkül a falak dőlnek, a szoba pedig torznak hat.
+pitfalls:
+  - "A kép hangulatot és irányt mutat, nem méretpontos terv. Bútorvásárlás előtt mérj, a generált arányokra ne hagyatkozz."
+  - "A modell nem ismeri a lakásod adottságait (radiátor, konnektor, ajtónyílás). Amit fontosnak tartasz, írd be az elrendezésbe."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "A legjobb eredményt úgy kapod, ha feltöltesz egy fotót a szobáról, és azt írod: „ugyanez a szoba, ugyanebből a nézőpontból, de a következő berendezéssel”."
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. Több stílusirány összevetéséhez futtasd le ugyanazt a promptot úgy, hogy csak a stílus mezőt cseréled."
+follow_ups:
+  - "Ugyanez a szoba este, meleg fényű állólámpával és hangulatvilágítással."
+  - "Mutasd meg ugyanezt az elrendezést japandi stílusban, sötétebb fával."
+images:
+  - src: /assets/samples/enterior-latvanyterv.webp
+    thumb: /assets/samples/enterior-latvanyterv-s.webp
+    alt: "Világos skandináv nappali szürke kanapéval, kerek faasztallal, könyvespolccal és nagy ablakkal, napfényben"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 720
+  - src: /assets/samples/enterior-latvanyterv-v1.webp
+    thumb: /assets/samples/enterior-latvanyterv-v1-s.webp
+    alt: "Fotórealisztikus látványterv egy kis skandináv hálószobáról: alacsony tölgyfa ágy lenvászon ágyneművel, zsályazöld fal, áttetsző függöny, gyapjúszőnyeg és papír gömblámpa"
+    tool: Gemini
+    note: "más kitöltéssel készült: skandináv hálószoba"
+    width: 1280
+    height: 859
+  - src: /assets/samples/enterior-latvanyterv-v2.webp
+    thumb: /assets/samples/enterior-latvanyterv-v2-s.webp
+    alt: "Fotórealisztikus látványterv egy ipari stílusú konyháról: matt fekete szekrények, fa munkapult, bontott téglafal nyitott acélpolcokkal, betonpadló és három fekete függőlámpa"
+    tool: Gemini
+    note: "más kitöltéssel készült: ipari stílusú konyha"
+    width: 1280
+    height: 859
+  - src: /assets/samples/enterior-latvanyterv-v3.webp
+    thumb: /assets/samples/enterior-latvanyterv-v3-s.webp
+    alt: "Fotórealisztikus látványterv egy világos gyerekszobáról: házikó formájú fa ágy, olvasósarok párnákkal és könyvespolccal, pasztellsárga és halványkék részletek, kerek szőnyeg, fajátékok fonott kosarakban"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: gyerekszoba játszósarokkal"
+    width: 1280
+    height: 853

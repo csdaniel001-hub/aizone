@@ -1,0 +1,89 @@
+title: Kontinuitás ellenőrzése a kéziratban
+summary: A beillesztett fejezetekből nyilvántartást készít a szereplőkről, az időrendről, a helyszínekről és a tárgyakról, majd kilistázza az ellentmondásokat idézettel. Javítani nem javít, csak megmutatja.
+category: regenyiras
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- regényírás
+- kontinuitás
+- ellenőrzés
+- kézirat
+- szerkesztés
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:02"
+updated: '2026-11-15'
+prompt: |
+  Ellenőrizd a kéziratom folytonosságát aprólékos olvasószerkesztőként. Ne javíts stílust, és ne írj át semmit.
+
+  A kézirat részlete:
+  """
+  [KÉZIRAT]
+  """
+  Korábban rögzített tények (előző fejezetek nyilvántartása, ha van):
+  """
+  [KORÁBBI TÉNYEK]
+  """
+  A történet ideje és helye: [IDŐ ÉS HELY]
+  Amire különösen figyelj: [FÓKUSZ]
+
+  1. Nyilvántartás a szövegből, táblázatokban:
+     - Szereplők: név és névváltozatok, kor, külső jegyek, rokoni és egyéb kapcsolatok, amit tud és amit nem.
+     - Időrend: napok, napszakok, évszak, eltelt idő, életkorok.
+     - Helyszínek: elrendezés, távolságok, utazási idők.
+     - Tárgyak és sérülések: kinél van, milyen állapotban.
+  2. Ellentmondások listája: mindegyiknél a két hely szó szerinti idézete, és mi a gond. Rendezd súlyosság szerint (cselekményt érint, feltűnő, apró).
+  3. Gyanús pontok: nem biztos ellentmondás, de érdemes megnézni (például túl gyors utazás, évszakhoz nem illő részlet, szereplő tud valamit, amit nem tudhatna).
+  4. Korabeli vagy tárgyi pontosság: ami a megadott korban és helyen nem létezhetett. Ezeket jelöld ellenőrzendőnek, ne tényként.
+  5. Frissített nyilvántartás, amelyet a következő fejezetek ellenőrzéséhez visszaadhatok.
+
+  Csak azt állítsd, ami a szövegben benne van. Ha valami kétértelmű, írd, hogy kétértelmű. Idézetnél pontosan másold a szöveget.
+example_input:
+- field: KÉZIRAT
+  value: 'Első fejezet: Márta október végén érkezett Sopronba, a gesztenyefák már kopaszak voltak. Zöld szemét a hideg szél könnyeztette. A bőröndjét a Várkerületen tette le, apja zsebóráját a kabátja belső zsebébe csúsztatva.
+
+
+    Harmadik fejezet: Három nappal az érkezése után Márta virágzó orgonák alatt sétált a Lővérekben. Barna szeme megakadt egy kirakaton. Az órát kereste a táskájában, de eszébe jutott, hogy a vonaton hagyta.'
+- field: KORÁBBI TÉNYEK
+  value: nincs
+- field: IDŐ ÉS HELY
+  value: Sopron, 1938
+- field: FÓKUSZ
+  value: Időrend és tárgyak
+example_tool: Claude
+example_output: |
+  **2. Ellentmondások**
+
+  **Cselekményt érint**
+  - **A zsebóra.** „apja zsebóráját a kabátja belső zsebébe csúsztatva” (1. fejezet, már Sopronban) és „eszébe jutott, hogy a vonaton hagyta” (3. fejezet). Az óra megérkezett vele, nem maradhatott a vonaton.
+
+  **Feltűnő**
+  - **Évszak.** „október végén érkezett… a gesztenyefák már kopaszak voltak” és „Három nappal az érkezése után… virágzó orgonák alatt”. Az orgona tavasszal virágzik.
+  - **Szemszín.** „Zöld szemét” (1.) és „Barna szeme” (3.).
+
+  **3. Gyanús pontok**
+  - Az óra az 1. fejezetben a kabát belső zsebében van, a 3.-ban a táskájában keresi. Önmagában nem hiba, de az előző ponttal együtt nézd meg.
+
+  **5. Nyilvántartás (részlet)**
+
+  | Szereplő | Külső | Tárgyak |
+  |---|---|---|
+  | Márta | szemszín: tisztázandó | bőrönd; apja zsebórája (hollét: tisztázandó) |
+
+  | Időrend | |
+  |---|---|
+  | Érkezés | október vége, 1938 |
+  | 3. fejezet | érkezés + 3 nap |
+why: |
+  A kontinuitási hibákat a szerző nem látja, mert a fejében a helyes változat él. A modell viszont jó abban, hogy két távoli mondatot egymás mellé tegyen, feltéve, hogy idéznie kell. Az idézet kényszere tartja vissza attól, hogy olyan ellentmondást „találjon”, amely nincs a szövegben.
+
+  A visszaadható nyilvántartás teszi a módszert regény hosszúságú szövegre is használhatóvá: fejezetenként haladsz, és a tények gyűlnek.
+pitfalls:
+- Hosszú szövegnél a modell kihagyhat részleteket. Fejezetenként vagy néhány fejezetenként haladj, a nyilvántartást mindig add vissza.
+- A talált ellentmondások idézeteit keresd vissza a kéziratban; a modell ritkán, de pontatlanul idézhet.
+- A korabeli pontosságra vonatkozó megjegyzések ellenőrzendő felvetések, a modell tévedhet történelmi részletekben.
+follow_ups:
+- Itt a következő két fejezet és a nyilvántartás. Folytasd az ellenőrzést.
+- Készíts idővonalat a nyilvántartásból, napra lebontva.

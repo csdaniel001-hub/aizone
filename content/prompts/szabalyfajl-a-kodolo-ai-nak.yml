@@ -1,0 +1,87 @@
+title: Szabályfájl a kódoló AI-nak
+summary: "Projektszabályok egy fájlban (AGENTS.md, CLAUDE.md vagy Cursor-szabályok), hogy az AI minden alkalommal ugyanúgy dolgozzon: mit használhat, mihez ne nyúljon, és mikor kérdezzen."
+category: vibe-coding
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [vibe coding, AGENTS.md, CLAUDE.md, Cursor, szabályok]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj szabályfájlt a projektemhez, amelyet a kódoló AI minden munkamenet elején elolvas.
+
+  A projekt egy mondatban: [PROJEKT]
+  Technológia és verziók: [TECHNOLÓGIA]
+  Így indul és így tesztelhető: [PARANCSOK]
+  Amihez az AI ne nyúljon engedély nélkül: [TILTOTT TERÜLETEK]
+  Ami eddig a legtöbb gondot okozta: [VISSZATÉRŐ HIBÁK]
+  Melyik eszközhöz készül a fájl: [ESZKÖZ]
+
+  A fájl legyen rövid, legfeljebb 60 sor, mert a hosszú szabálylistát az AI sem tartja be. Ezek a részek legyenek benne:
+  1. Mi ez a projekt, és kinek készül (két-három sor).
+  2. Parancsok: telepítés, indítás, teszt, pontosan úgy, ahogy megadtam.
+  3. Munkamódszer: előbb terv, utána kód; egyszerre egy változtatás; minden módosítás után futtassa a tesztet.
+  4. Tiltások, egyértelműen megfogalmazva.
+  5. A visszatérő hibákból levont szabályok, mindegyik egy sorban, konkrétan.
+  6. Mikor álljon meg és kérdezzen (például új csomag telepítése, adatbázis-séma módosítása, fájl törlése előtt).
+
+  Általános jótanácsot („írj tiszta kódot”) ne írj bele. Csak olyan szabály kerüljön be, amely erre a projektre igaz. A végén sorold fel, mit kérdeznél még tőlem, hogy a fájl pontosabb legyen.
+example_input:
+  - field: PROJEKT
+    value: "Időpontfoglaló oldal egy kétfős fodrászszalonnak"
+  - field: TECHNOLÓGIA
+    value: "Next.js 15, TypeScript, Supabase adatbázis, Tailwind"
+  - field: PARANCSOK
+    value: "npm install; npm run dev; npm test"
+  - field: TILTOTT TERÜLETEK
+    value: "Az adatbázis-séma, a .env fájl és a fizetéssel kapcsolatos kód"
+  - field: VISSZATÉRŐ HIBÁK
+    value: "Új csomagokat telepít kérdezés nélkül; átírja a már működő foglalási naptárat, amikor mást kérek; angol feliratokat tesz be magyar helyett"
+  - field: ESZKÖZ
+    value: "Claude Code (CLAUDE.md)"
+example_tool: Claude
+example_output: |
+  ```markdown
+  # Szalonfoglaló
+
+  Időpontfoglaló oldal egy kétfős fodrászszalonnak. A vendégek telefonról
+  foglalnak, a fodrászok a kezelőfelületen látják a napjukat.
+
+  ## Parancsok
+  - Telepítés: `npm install`
+  - Indítás: `npm run dev`
+  - Teszt: `npm test` (minden módosítás után futtasd)
+
+  ## Így dolgozz
+  - Előbb írd le röviden a tervet, és várd meg a jóváhagyást.
+  - Egy kérés, egy változtatás. Ne javíts mást „ha már ott vagy”.
+  - Minden felirat magyar. Új szövegnél kérdezd meg a pontos megfogalmazást.
+
+  ## Ne nyúlj hozzá engedély nélkül
+  - Adatbázis-séma (supabase/migrations)
+  - `.env` és minden kulcs
+  - Fizetéssel kapcsolatos kód
+  - A foglalási naptár komponense, hacsak a kérés kifejezetten nem arról szól
+
+  ## Állj meg és kérdezz
+  - Új csomag telepítése előtt (írd le, miért kell, és mi a kiváltója)
+  - Fájl törlése vagy átnevezése előtt
+  - Ha a teszt elbukik, és két próbálkozás után sem tudod, miért
+  ```
+
+  **Amit még megkérdeznék:** melyik mappában van a naptár komponense, van-e külön tesztadatbázis, és ki hagyja jóvá az élesítést.
+why: |
+  A kódoló AI nem emlékszik az előző munkamenetre, ezért ugyanazokat a hibákat követi el újra. A szabályfájl ezt pótolja: amit egyszer leírsz, azt minden alkalommal megkapja.
+
+  A prompt a saját visszatérő hibáidból csinál szabályt, mert azok érnek a legtöbbet. A 60 soros korlát szándékos: a túl hosszú fájlban a fontos tiltások elvesznek.
+pitfalls:
+  - "A szabályfájl nem biztonsági zár. Amit tényleg nem láthat az AI (jelszó, kulcs), azt ne is tartsd a projektmappában olvasható formában."
+  - "Jelszót, kulcsot, ügyféladatot ne írj a szabályfájlba: az bekerül a verziókezelőbe."
+  - "Havonta nézd át. Az elavult szabály rosszabb, mint a hiányzó."
+tool_tips:
+  - tool: Claude Code
+    tip: "A fájl neve CLAUDE.md, a projekt gyökerében. Ha egy hiba megismétlődik, kérd meg az AI-t, hogy maga írja be a tanulságot a fájlba."
+  - tool: Cursor és más kódasszisztensek
+    tip: "Az eszköz dokumentációjában nézd meg, milyen nevű szabályfájlt olvas be (például AGENTS.md); a tartalom ugyanaz maradhat."
+follow_ups:
+  - "Rövidítsd 30 sorra úgy, hogy a tiltások megmaradjanak."
+  - "Írj mellé egy rövid ellenőrzőlistát, amelyet minden munkamenet végén lefuttatok."

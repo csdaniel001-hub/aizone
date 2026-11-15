@@ -1,0 +1,95 @@
+title: Szolgáltatásoldal megírása
+summary: "Egy szolgáltatás, egy oldal: mit kap az ügyfél, kinek való és kinek nem, hogyan zajlik, mennyibe kerül, és mit kérdeznek róla a legtöbbször. Kereshető és érthető szöveg."
+category: honlapkeszites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [honlapkészítés, szolgáltatás, szövegírás, SEO, weboldal]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írd meg egy szolgáltatásom oldalát a honlapra. Csak a megadott tényekből dolgozz.
+
+  A szolgáltatás, a saját szavaimmal: [SZOLGÁLTATÁS]
+  Kinek való, és kinek nem: [KINEK VALÓ]
+  Mit kap pontosan az ügyfél, és mennyi idő alatt: [MIT KAP]
+  Ár vagy árképzés: [ÁR]
+  Hogyan zajlik a közös munka: [FOLYAMAT]
+  A leggyakoribb kérdések, amiket kapok: [KÉRDÉSEK]
+  A kifejezés, amire az emberek rákeresnek: [KERESŐKIFEJEZÉS]
+  Település vagy terület, ha számít: [TERÜLET]
+
+  Az oldal felépítése:
+  1. Címsor (H1) a keresőkifejezéssel, természetesen megfogalmazva, és egy bevezető mondat arról, milyen gondot old meg.
+  2. Kinek való, és külön: kinek nem. Ez utóbbit ne hagyd ki.
+  3. Mit tartalmaz: lista arról, amit az ügyfél a kezébe kap.
+  4. Hogyan zajlik: számozott lépések időtartammal.
+  5. Ár: összeg vagy az, hogy mitől függ, példával.
+  6. Gyakori kérdések: a megadott kérdések rövid, egyenes válasszal.
+  7. Felhívás: egyetlen következő lépés.
+  8. Oldalcím (legfeljebb 60 karakter) és leírás (legfeljebb 155 karakter) a keresőnek.
+
+  A keresőkifejezést ne ismételd erőltetetten; a címsorban, a bevezetőben és egy alcímben elég. Ne írj általános bekezdést arról, miért fontos a szolgáltatás. Ha az ár vagy a folyamat hiányos, kérdezz rá, ne találd ki.
+example_input:
+  - field: SZOLGÁLTATÁS
+    value: "Energetikai tanúsítvány készítése lakásokra és családi házakra"
+  - field: KINEK VALÓ
+    value: "Akik eladják vagy kiadják az ingatlant; nem vállalok ipari épületet és társasházat egyben"
+  - field: MIT KAP
+    value: "Helyszíni felmérés, hivatalos tanúsítvány elektronikusan, 3 munkanapon belül"
+  - field: ÁR
+    value: "Lakás 25 000 Ft, családi ház 35 000 Ft-tól, alapterülettől függően"
+  - field: FOLYAMAT
+    value: "Időpont-egyeztetés, 30-60 perces felmérés, számítás, tanúsítvány kiküldése"
+  - field: KÉRDÉSEK
+    value: "Mit készítsek elő? Meddig érvényes? Kell-e, ha csak kiadom a lakást?"
+  - field: KERESŐKIFEJEZÉS
+    value: "energetikai tanúsítvány Győr"
+  - field: TERÜLET
+    value: "Győr és 40 km-es körzete"
+example_tool: Claude
+example_output: |
+  **Címsor (H1):** Energetikai tanúsítvány Győrben és környékén, 3 munkanap alatt
+
+  Eladod vagy kiadod az ingatlanodat, és kell hozzá az energetikai tanúsítvány? Felmérem a helyszínen, és három munkanapon belül elektronikusan megkapod.
+
+  **Kinek való?** Lakás- és családiház-tulajdonosoknak Győrben és 40 kilométeres körzetében.
+  **Kinek nem?** Ipari épületre és egész társasházra nem vállalok megbízást.
+
+  ## Mit kapsz?
+  - Helyszíni felmérést előre egyeztetett időpontban
+  - Hivatalos energetikai tanúsítványt elektronikus formában
+  - Mindezt a felméréstől számított 3 munkanapon belül
+
+  ## Hogyan zajlik?
+  1. **Időpontot egyeztetünk** telefonon vagy üzenetben.
+  2. **Felmérem az ingatlant,** ez 30-60 perc.
+  3. **Elvégzem a számítást.**
+  4. **Elküldöm a tanúsítványt** e-mailben.
+
+  ## Mennyibe kerül?
+  Lakás: 25 000 Ft. Családi ház: 35 000 Ft-tól, az alapterülettől függően. A pontos árat az időpont-egyeztetéskor megmondom.
+
+  ## Gyakori kérdések
+  **Mit készítsek elő?** *(Ezt nem adtad meg: írd meg, milyen iratokat kérsz, például alaprajzot, és kiegészítem.)*
+  **Meddig érvényes a tanúsítvány?** *(A pontos időtartamot a hatályos szabályból te add meg; nem írok be számot emlékezetből.)*
+  **Kell-e, ha csak kiadom a lakást?** *(Ugyanígy: a te válaszod kell ide.)*
+
+  **Kérj időpontot:** hívj, vagy írd meg az ingatlan címét és alapterületét.
+
+  **Keresőnek**
+  - Oldalcím: Energetikai tanúsítvány Győr, 3 munkanap alatt
+  - Leírás: Energetikai tanúsítvány lakásra és családi házra Győrben és környékén. Helyszíni felmérés, elektronikus tanúsítvány 3 munkanapon belül, 25 000 Ft-tól.
+why: |
+  A szolgáltatásoldalra az érkezik, aki már tudja, mit keres, és három dolgot akar megtudni: ezt csinálod-e, mennyiért, és mi a következő lépés. A prompt ezt a sorrendet követi, és a „kinek nem való” részt is kötelezővé teszi, mert az szűri ki a fölösleges megkereséseket.
+
+  A példában a modell nem találta ki a szakmai válaszokat, hanem visszakérdezett. Ez a helyes működés: a szabályokat te ismered.
+pitfalls:
+  - "Jogszabályon alapuló állítást (érvényesség, kötelezettség) mindig te adj meg, hatályos forrásból. A modell tudása elavult lehet."
+  - "A kiírt ár ajánlatnak számíthat; ha változhat, írd oda, mitől függ."
+  - "A kulcsszóhalmozás árt az olvashatóságnak és a keresőben sem segít."
+tool_tips:
+  - tool: WordPress, Wix, Webnode
+    tip: "A H1 címsor csak egyszer szerepeljen az oldalon; az alcímeket H2-ként állítsd be, ne csak félkövérrel."
+follow_ups:
+  - "Írd meg ugyanilyen szerkezetben a másik szolgáltatásom oldalát: [SZOLGÁLTATÁS]."
+  - "Készíts ebből rövid összefoglaló kártyát a kezdőlapra, 40 szóban."

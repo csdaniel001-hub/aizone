@@ -1,0 +1,30 @@
+title: "Ötletből tesztelhető webalkalmazás"
+topic: "Vibe coding"
+time: "60–100 perc"
+icon: terminal
+need: "Az alkalmazás ötlete és az eszköz, amivel építenéd."
+result: "Az első változat specifikációja, felépítési terv, az első működő funkció terve, tesztesetek és élesítési ellenőrzőlista."
+related: [elso-prompt-uj-alkalmazashoz, adatok-megtervezese-az-alkalmazashoz, uj-funkcio-kis-lepesben, elesites-elotti-biztonsagi-atnezes, alkalmazas-elesitese-lepesrol-lepesre]
+summary: "Az ötlet leszűkítésétől a felépítésen és az első működő funkción át a tesztekig és az élesítés előtti ellenőrzésig."
+order: 4
+steps:
+  - phase: "Mi készül el?"
+    title: "Az első változat specifikációja"
+    prompt: |
+      Tapasztalt terméktervezőként dolgozz. Az ötletemből írd meg az első, még éppen használható változat (MVP) specifikációját: kinek készül, mi az a három dolog, amit el tud vele intézni, mi kell bele mindenképp, mi marad ki, és mi az az öt feltétel, amelynek teljesülnie kell, hogy késznek mondhassuk. Ne tegyél úgy, mintha ismernéd a tárhelyemet vagy a használt API-kat; sorold fel, milyen technikai kérdésekben kell még döntenem.
+  - phase: "Felépítés"
+    title: "Részek és adatok"
+    prompt: |
+      Az elfogadott specifikáció alapján tervezd meg az alkalmazás felépítését úgy, hogy egyszerű és könnyen karbantartható legyen. Írd le, milyen részekből áll, hogyan jutnak el az adatok egyiktől a másikig, hol tároljuk őket, ki mihez férhet hozzá, mi romolhat el, és mi az a néhány külső csomag, amire tényleg szükség van. Indokold meg, miért nem kell ennél bonyolultabb megoldás.
+  - phase: "Megvalósítás"
+    title: "Az első működő funkció"
+    prompt: |
+      A felépítés alapján írj pontos megvalósítási tervet az első működő funkcióhoz. Fájlonként add meg, mit kell módosítani, hogyan ellenőrizzük a bevitt adatokat, mi történjen hiba esetén, és hogyan próbáljam ki. Csak ezt az egy funkciót építsd meg, ne tegyél mellé semmi mást. Ha kódot írsz, az futtatható legyen, ne vázlat.
+  - phase: "Teszt"
+    title: "Tényleg működik?"
+    prompt: |
+      Írj legalább nyolc tesztesetet ehhez a funkcióhoz: szokásos használat, üres mező, hibás adat, jogosulatlan kérés, kétszer elküldött művelet, mobilos nézet és szélső esetek. Mindegyiknél szerepeljen az előfeltétel, a lépések és az elvárt eredmény. Világosan válaszd szét, mit futtattál le ténylegesen, és mit csak javasolsz.
+  - phase: "Átadás"
+    title: "Élesítés előtti ellenőrzés"
+    prompt: |
+      Készíts élesítés előtti ellenőrzőlistát: beállítások, jelszavak és kulcsok kezelése, jogosultságok, naplózás, biztonsági mentés és visszaállítás, mobilos megjelenés, dokumentáció. Írj rövid README-vázlatot, és sorold fel, miről kell döntenem a következő kör előtt. Amíg nem ismered a tesztek eredményét, ne állítsd, hogy a projekt élesíthető.

@@ -1,0 +1,78 @@
+title: Saját játékötlet egyoldalas terve
+summary: "Van egy játékötleted? A prompt kikérdez, majd egyoldalas tervet ír: mi a lényege, mit csinál a játékos percről percre, mekkora az első játszható változat, és mi a legnagyobb kockázat."
+category: gaming
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [játékfejlesztés, játékötlet, GDD, indie, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts egyoldalas tervet írni a játékötletemhez. Legyél őszinte: inkább most tudjam meg, mi a gond, mint fél év múlva.
+
+  Az ötlet, ahogy most a fejemben van: [ÖTLET]
+  Milyen játékokhoz hasonlít, és miben más: [HASONLÓK]
+  Ki készítené, mennyi idő alatt, milyen tudással: [CSAPAT ÉS IDŐ]
+  Platform és eszköz, ha már tudom: [PLATFORM]
+  Miért akarom megcsinálni (hobbi, portfólió, eladás): [CÉL]
+
+  Így dolgozz:
+  1. Kérdezz legfeljebb ötöt arról, ami az ötletből nem derül ki. A legfontosabb: mit csinál a játékos az első harminc másodpercben.
+  2. Írd meg az egyoldalas tervet:
+     - Egy mondat: mi ez a játék.
+     - Az alapciklus: mit csinál a játékos újra és újra, és ettől mi lesz jó érzés.
+     - Mi adja a változatosságot és a haladást.
+     - Három dolog, amitől más, mint a megadott hasonlók. Ha nincs három, mondd meg.
+     - Kinek szól.
+  3. Határozd meg az első játszható változatot: a lehető legkisebb verziót, amelyen kiderül, élvezetes-e az alapciklus. Sorold fel, mi marad ki belőle.
+  4. Becsüld meg a terjedelmet a megadott csapathoz képest, és mondd meg, ha az ötlet túl nagy. Javasolj kisebb változatot.
+  5. A három legnagyobb kockázat, és hogyan lehet mindegyiket olcsón, korán kipróbálni.
+
+  Ne dicsérj udvariasságból. Létező játékok szereplőit, nevét és világát ne használd; ha az ötletem túl közel áll egy meglévő játékhoz, jelezd.
+example_input:
+  - field: ÖTLET
+    value: "Egy játék, ahol egy éjszakai büfét vezetsz, és a vendégek szörnyek. Főzni kell, de a hozzávalók furcsák, és a vendégeknek titkos kívánságaik vannak."
+  - field: HASONLÓK
+    value: "Főzős, időre kiszolgálós játékok, de itt ki kell találni, mit kér a vendég"
+  - field: CSAPAT ÉS IDŐ
+    value: "Egyedül, hobbiból, heti 6-8 óra, alap programozói tudás, rajzolni közepesen tudok"
+  - field: PLATFORM
+    value: "PC, Godot"
+  - field: CÉL
+    value: "Befejezni egy játékot, és kitenni egy indie játékboltba"
+example_tool: Claude
+example_output: |
+  *(a kérdések és válaszok után)*
+
+  **Egy mondatban:** éjszakai büfé, ahol szörnyeknek főzöl, és a rendelés egy rejtvény.
+
+  **Alapciklus:** belép egy vendég, és homályos utalást tesz („valami, ami emlékeztet a mocsárra”). A hozzávalókból összeraksz egy ételt, felszolgálod, és a reakciójából megtudod, mit találtál el. A jó érzés a „rájöttem!” pillanat, nem a gyorsaság.
+
+  **Haladás:** új vendégfajták saját ízléssel, új hozzávalók, és a törzsvendégek, akiknek a kívánságai megjegyezhetők.
+
+  **Miben más?**
+  1. Kitalálós, nem ügyességi.
+  2. A vendégek visszatérnek, és emlékeznek.
+  3. Ez még hiányzik. A „szörnyek a vendégek” hangulat, nem játékmenetbeli különbség. Gondold át, mit ad a szörnyes téma a szabályokhoz.
+
+  **Első játszható változat:** egyetlen képernyő, öt hozzávaló, három vendégtípus, tíz perc játék. *Kimarad:* történet, fejlesztések, pénz, animáció, zene.
+
+  **Terjedelem:** heti 6-8 órával az első változat hat-nyolc hét. A teljes ötlet (sok vendég, történet, bolt) egyedül több év lenne. Javaslat: egy este, tizenkét vendég, egy befejezés.
+
+  **Kockázatok**
+  1. **A kitalálás frusztráló, nem élvezetes.** *Próba:* papíron, kártyákkal, egy baráttal, még kódolás előtt.
+  2. **Hamar kiismerhető.** *Próba:* nézd meg, hányadik körnél unja meg a tesztelő.
+  3. **A rajzolás elviszi az időt.** *Próba:* az első változat színes téglalapokkal készüljön.
+why: |
+  A legtöbb első játék azért nem készül el, mert az ötlet tízszer akkora, mint amennyi idő van rá. A prompt ezért a terv mellett rögtön megkeresi a legkisebb játszható változatot, és a csapatod méretéhez méri a terjedelmet.
+
+  Az „őszintén” kérés itt tényleg számít: a modell alapból lelkes, és azt mondja, amit hallani szeretnél. A hiányzó harmadik különbség beismerése többet ér, mint egy kitalált.
+pitfalls:
+  - "A modell időbecslése durva közelítés. Az első játéknál számolj a duplájával."
+  - "A piaci sikert nem tudja megjósolni; a tervet a játszhatóságra használd, ne üzleti tervnek."
+  - "Ha az ötleted egy létező játék klónja, a név, a szereplők és a látvány átvétele jogi kockázat."
+tool_tips:
+  - tool: Claude, ChatGPT
+    tip: "A terv után kérd meg, hogy bontsa az első játszható változatot heti feladatokra, és a kódoláshoz használd a Vibe coding téma promptjait."
+follow_ups:
+  - "Tervezd meg a papíros próbát: milyen kártyák kellenek, és hogyan játsszam le egy baráttal."
+  - "Bontsd az első játszható változatot nyolc hétre, heti hat órával."

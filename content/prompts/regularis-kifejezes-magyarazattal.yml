@@ -1,0 +1,79 @@
+title: Reguláris kifejezés magyarázattal
+summary: "Leírod szavakkal és példákkal, mit kell megtalálni, és kapsz egy reguláris kifejezést részenkénti magyarázattal, tesztesetekkel és a határesetek jelzésével."
+category: fejlesztes
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [regex, reguláris kifejezés, szövegfeldolgozás, validálás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj reguláris kifejezést.
+
+  Hol fogom használni (nyelv vagy eszköz): [KÖRNYEZET]
+  Mit kell megtalálnia vagy ellenőriznie: [FELADAT]
+  Példák, amikre illeszkednie kell: [ILLESZKEDŐ PÉLDÁK]
+  Példák, amikre nem szabad illeszkednie: [NEM ILLESZKEDŐ PÉLDÁK]
+  Mire használom az eredményt (ellenőrzés, kinyerés, csere): [CÉL]
+
+  Kérem:
+  1. A kifejezést a megadott környezet szintaxisában, a szükséges kapcsolókkal.
+  2. Részenkénti magyarázatot: melyik darab mit csinál.
+  3. Egy táblázatot az összes megadott példával: illeszkedik-e, és ha kinyerésről van szó, mit ad vissza.
+  4. Öt további határesetet, amire nem gondoltam (ékezet, szóköz az elején vagy a végén, üres bemenet, kis- és nagybetű, sortörés), és hogy azokra mit csinál.
+  5. Ha a feladatra a reguláris kifejezés rossz eszköz (például e-mail-cím teljes ellenőrzése, HTML feldolgozása, dátum érvényessége), mondd meg, és javasolj jobbat.
+
+  Szabályok: a legegyszerűbb működő megoldást add, ne a legrövidebbet. Ha a példáim ellentmondanak egymásnak, kérdezz. Jelezd, ha a kifejezés nagy bemeneten lassú lehet.
+example_input:
+  - field: KÖRNYEZET
+    value: "JavaScript, űrlapmező ellenőrzése a böngészőben"
+  - field: FELADAT
+    value: "Magyar mobiltelefonszám ellenőrzése"
+  - field: ILLESZKEDŐ PÉLDÁK
+    value: "+36 30 123 4567, 06301234567, 06-70-123-4567, +36201234567"
+  - field: NEM ILLESZKEDŐ PÉLDÁK
+    value: "0630123456 (rövid), +36 1 234 5678 (vezetékes), 30 123 4567 (nincs előtag)"
+  - field: CÉL
+    value: "Ellenőrzés beküldés előtt"
+example_tool: Claude
+example_output: |
+  ```js
+  const mobil = /^(?:\+36|06)[ -]?(?:20|30|31|50|70)[ -]?\d{3}[ -]?\d{4}$/;
+  ```
+
+  **Részenként**
+  - `^` és `$`: a teljes mezőnek illeszkednie kell.
+  - `(?:\+36|06)`: nemzetközi vagy belföldi előtag.
+  - `[ -]?`: opcionális szóköz vagy kötőjel.
+  - `(?:20|30|31|50|70)`: mobilszolgáltatói körzetszámok.
+  - `\d{3}[ -]?\d{4}`: a hét számjegy, 3+4 tagolással.
+
+  **A példáid**
+
+  | Bemenet | Illeszkedik? |
+  |---|---|
+  | +36 30 123 4567 | igen |
+  | 06301234567 | igen |
+  | 06-70-123-4567 | igen |
+  | +36201234567 | igen |
+  | 0630123456 | nem |
+  | +36 1 234 5678 | nem |
+  | 30 123 4567 | nem |
+
+  **További határesetek**
+  - Szóköz a végén („06301234567 ”): nem illeszkedik. Ellenőrzés előtt vágd le a szóközöket (`trim()`).
+  - „0036 30…” előtag: nem illeszkedik; ha kell, bővítsd.
+  - „+36 30 12 34 567” (más tagolás): nem illeszkedik.
+  - Zárójeles forma, „(30)”: nem illeszkedik.
+  - Üres mező: nem illeszkedik; ha a mező nem kötelező, ezt külön kezeld.
+
+  **Megjegyzés:** a körzetszámok listája változhat. Egyszerűbb és tartósabb megoldás, ha előbb minden nem számjegy karaktert eltávolítasz, majd a számjegyek számát és az előtagot ellenőrzöd.
+why: |
+  A reguláris kifejezés ritkán a megírásnál romlik el; a határeseteknél. A prompt ezért illeszkedő és nem illeszkedő példákat is kér, a modell pedig táblázatban végigmegy rajtuk, és hoz öt olyan esetet, amire nem gondoltál.
+
+  Az ötödik pont a legértékesebb: sok feladatra van egyszerűbb, olvashatóbb megoldás, és ezt egy jó kolléga megmondaná.
+pitfalls:
+  - "A táblázatot a modell fejben tölti ki, és tévedhet. Futtasd le a példákat a saját környezetedben."
+  - "A szintaxis nyelvenként eltér (például a visszautalások és a Unicode-kezelés). Mindig add meg, hol használod."
+follow_ups:
+  - "Írd át úgy, hogy a körzetszámot és a hét számjegyet külön csoportban adja vissza."
+  - "Magyarázd el ezt a kifejezést, amit a kódban találtam: [illeszd be]"

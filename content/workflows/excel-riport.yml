@@ -1,0 +1,30 @@
+title: "Nyers táblázatból vezetői riport"
+topic: "Excel és adatok"
+icon: chart
+time: "40–60 perc"
+summary: "Rendetlen exportból megbízható adat, elemzés, egyetlen jó diagram és egy dia, amely állít valamit."
+need: "A táblázat oszlopainak leírása néhány mintasorral (valódi ügyféladat nélkül), és az, hogy kinek készül a riport."
+result: "Tisztítási terv, három megalapozott megállapítás, a képletek vagy a kimutatás lépései, és egy kész adatdia."
+related: [adattisztitasi-terv, tablazat-elso-elemzese, kimutatas-pivot-terv, melyik-diagramot-valasszam, adatbol-egyetlen-allitas]
+order: 10
+steps:
+  - phase: "Adat"
+    title: "Mi van a táblázatban?"
+    prompt: |
+      Nézd át az alábbi táblázat szerkezetét és mintasorait. Mondd meg, milyen adatminőségi gondokat látsz vagy sejtesz (üres cellák, vegyes formátumok, ismétlődő sorok, szövegként tárolt számok), és melyik torzíthatja az elemzést. Adj tisztítási tervet sorrendben, magyar Excelre, és jelöld, mit ne javítsak automatikusan. Az oszlopok, a mintasorok és a riport célja:
+  - phase: "Kérdések"
+    title: "Mire kíváncsi a vezető?"
+    prompt: |
+      A megadott célból kiindulva írj öt kérdést, amelyre ez az adat választ tud adni, és kettőt, amelyre csábító lenne, de nem tud. Mindegyiknél mondd meg, mely oszlopok kellenek hozzá. Válaszd ki a hármat, amely a döntéshez a leghasznosabb, és indokold.
+  - phase: "Számítás"
+    title: "Kimutatás és képletek"
+    prompt: |
+      A három kiválasztott kérdéshez add meg, hogyan számoljam ki magyar Excelben: kimutatással (mit húzzak a Sorok, Oszlopok és Értékek mezőbe) vagy képlettel, pontosvesszővel. Minden számításhoz adj egy gyors ellenőrzést, amellyel két-három soron kézzel is utánaszámolhatok. Ha egy függvény magyar nevében nem vagy biztos, írd oda az angolt is.
+  - phase: "Megállapítás"
+    title: "Mit mondanak a számok?"
+    prompt: |
+      Beírom az eredményeket. Fogalmazz meg belőlük három állítást, és mindegyiknél jelöld, mennyire erős: egyértelmű, valószínű vagy csak sejtés. Mondd meg, mit nem lehet ebből állítani (például ok-okozatot). A százalékoknál mindig add meg az alapot is. Az eredményeim:
+  - phase: "Dia"
+    title: "Egy dia, egy állítás"
+    prompt: |
+      A legerősebb állításból készíts adatdiát: cím, amely kimondja az állítást számmal együtt; a diagram típusa és indoklása; mi legyen kiemelve és mi szürke; mit hagyjak le a diagramról; forrás és időszak a dia alján. Írd meg azt az egy mondatot, amelyet a diához mondok, és az első kérdést, amelyet várhatóan kapok rá.

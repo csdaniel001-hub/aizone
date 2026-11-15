@@ -1,0 +1,81 @@
+title: Használtautó-hirdetés megírása
+summary: "Az adatlapból és a saját megfigyeléseidből olyan hirdetés lesz, amely tényekkel indul, megválaszolja a vevő kérdéseit, és a hibákat is megmondja. Kevesebb fölösleges telefon, több komoly érdeklődő."
+category: autokereskedes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, használtautó, hirdetés, értékesítés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj használtautó-hirdetést a megadott adatokból. Csak azt írd le, ami az adatok között szerepel.
+
+  Az autó adatai (gyártmány, típus, évjárat, motor, váltó, kilométeróra-állás, felszereltség): [ADATOK]
+  Előélet (tulajdonosok száma, szervizelés, sérülés, honnan származik): [ELŐÉLET]
+  Állapot őszintén: ami jó, és ami hibás vagy kopott: [ÁLLAPOT]
+  Ár és feltételek (alku, beszámítás, finanszírozás, garancia): [ÁR ÉS FELTÉTELEK]
+  Kinek ajánlanám ezt az autót: [KINEK VALÓ]
+  A kereskedés hangneme: [HANGNEM]
+
+  A hirdetés felépítése:
+  1. Cím: típus, évjárat, a két legfontosabb jellemző. Legfeljebb 70 karakter.
+  2. Nyitó bekezdés: kinek való ez az autó, és miért. Két-három mondat.
+  3. Tények felsorolva: műszaki adatok, felszereltség, előélet.
+  4. Állapot: ami rendben van, és külön, szépítés nélkül, ami hibás vagy hamarosan cserélendő.
+  5. Ár és feltételek egyértelműen.
+  6. Következő lépés: hogyan nézhető meg, mit hozzon magával az érdeklődő.
+
+  Tilos: „megkímélt”, „hölgy tulajdonostól”, „garázsban tartott”, „nem dohányzó” és hasonló állítás, ha nem adtam meg; csupa nagybetű; felkiáltójelek sora. A kilométeróra-állásról, a sérülésmentességről és a szervizmúltról csak azt írd, amit megadtam. Ha valami fontos hiányzik (például a szervizkönyv megléte), kérdezz rá. A végén sorold fel, mely állításokat kell tudnom igazolni, ha a vevő rákérdez.
+example_input:
+  - field: ADATOK
+    value: "Ötajtós kompakt, 2018, 1.4 benzin turbó, 125 LE, hatfokozatú kézi váltó, 142 000 km, digitális klíma, tolatóradar, ülésfűtés, gyári navigáció"
+  - field: ELŐÉLET
+    value: "Magyarországi, második tulajdonostól, végig márkaszervizben, szervizkönyv megvan; a bal hátsó ajtó fényezve (parkolási kár)"
+  - field: ÁLLAPOT
+    value: "Motor, váltó rendben; a kuplung kb. 20 ezer km múlva esedékes; a vezetőülés oldala kopott; a nyári gumi új, a téli két szezont bír még"
+  - field: ÁR ÉS FELTÉTELEK
+    value: "4 390 000 Ft, kisebb alku a helyszínen; beszámítás lehetséges; 12 hónap garancia a motorra és a váltóra"
+  - field: KINEK VALÓ
+    value: "Családi első autónak vagy ingázásra"
+  - field: HANGNEM
+    value: "Tárgyszerű, egyenes"
+example_tool: Claude
+example_output: |
+  **Ötajtós kompakt, 2018, 1.4 turbó benzin, végig szervizelt**
+
+  Annak ajánljuk, aki megbízható, takarékos autót keres mindennapi ingázásra vagy első családi autónak, és fontos neki, hogy az előélet papírral követhető legyen.
+
+  **Adatok**
+  - 2018-as évjárat, 142 000 km
+  - 1.4 benzin turbó, 125 LE, hatfokozatú kézi váltó
+  - Digitális klíma, ülésfűtés, tolatóradar, gyári navigáció
+
+  **Előélet**
+  - Magyarországi autó, második tulajdonostól
+  - Végig márkaszervizben karbantartva, a szervizkönyv megvan
+  - A bal hátsó ajtó fényezve van (parkolási kár); más sérülésről nincs tudomásunk
+
+  **Állapot, szépítés nélkül**
+  - A motor és a váltó rendben van.
+  - A nyári gumik újak, a téli garnitúra még nagyjából két szezonra elég.
+  - A kuplung cseréje várhatóan 20 ezer kilométeren belül esedékes.
+  - A vezetőülés oldalsó része kopott.
+
+  **Ár:** 4 390 000 Ft, a helyszínen kisebb alku lehetséges. Autóbeszámítás megoldható. A motorra és a váltóra 12 hónap garanciát adunk.
+
+  **Megtekintés:** előre egyeztetett időpontban, próbaúttal. Beszámításhoz hozza el az autó forgalmi engedélyét és a szervizkönyvét.
+
+  **Amit igazolnod kell tudni:** a kilométeróra-állást és a szervizmúltat (szervizkönyv, számlák), a fényezés okát és mértékét, valamint a garancia pontos feltételeit írásban.
+why: |
+  A használtautó-hirdetések egyformák: mind megkímélt, mind garázsban tartott. Aki a hibát is leírja, az kitűnik, és azok hívják, akik ezt az autót ebben az állapotban akarják megvenni. A prompt ezért külön részt kér az állapotról, és megtiltja a meg nem adott dicsérő jelzőket.
+
+  Az igazolandó állítások listája a kereskedőt védi: a hirdetésben leírtakért felelősséggel tartozol.
+pitfalls:
+  - "A valótlan vagy elhallgatott adat (kilométeróra-állás, sérülés) jogi következménnyel jár. A hirdetés nem jogi tanács; a tájékoztatási kötelezettségeidet a saját szabályaid és a jogszabályok szerint ellenőrizd."
+  - "Finanszírozási ajánlatot csak a kötelező adatokkal (például THM) hirdess; ezt a prompt nem ellenőrzi helyetted."
+  - "Az előző tulajdonos nevét, címét, a rendszámot és az alvázszámot ne illeszd be a modellbe."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Ha több hirdetési oldalra teszed fel, kérd külön a rövidített változatot a karakterkorláthoz igazítva."
+follow_ups:
+  - "Írj ebből 300 karakteres változatot közösségi médiára."
+  - "Sorold fel a tíz kérdést, amit erre a hirdetésre telefonon kapni fogok, rövid válaszokkal."

@@ -1,0 +1,78 @@
+title: Teljesítményértékelés előkészítése
+summary: 'A jegyzeteidből tárgyszerű értékelést készít: megfigyelhető tényekre épít, szétválasztja az eredményt és a viselkedést, kiszűri a tipikus torzításokat, és felkészít a beszélgetés nehéz pontjaira.'
+category: vezetes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vezetés
+- teljesítményértékelés
+- visszajelzés
+- HR
+- fejlesztés
+published: '2026-11-15'
+published_at: "2026-11-15T17:56:05"
+updated: '2026-11-15'
+prompt: |
+  Segíts előkészíteni egy teljesítményértékelést tapasztalt vezetőként és HR-szakemberként. Nevet ne használj, „a kolléga” megjelölés elég.
+
+  Munkakör és az időszak céljai: [MUNKAKÖR ÉS CÉLOK]
+  Mit ért el a célokhoz képest, tényekkel: [EREDMÉNYEK]
+  Megfigyeléseim a munkamódjáról, konkrét esetekkel: [MEGFIGYELÉSEK]
+  Amit mások jeleztek róla: [VISSZAJELZÉSEK]
+  Az ő szempontja, amennyire ismerem (önértékelés, körülmények): [AZ Ő NÉZŐPONTJA]
+  Az értékelés tétje (bér, előléptetés, fejlesztési terv): [TÉT]
+
+  Ezt kérem:
+  1. Torzításszűrés: nézd át a jegyzeteimet, és jelöld, ahol minősítek tény helyett, ahol csak a közelmúltra emlékszem, ahol egy erősség vagy hiba mindent elszínez, vagy ahol feltételezem a szándékot.
+  2. Értékelés célonként: elért, részben, nem; mindegyik mellett a tény, amelyre épül.
+  3. Három erősség és legfeljebb két fejlesztendő terület, mindegyik konkrét esettel és annak hatásával.
+  4. Az értékelés szövege, legfeljebb 250 szóban, olyan megfogalmazásban, amelyet a kollégának is felolvasnék.
+  5. A beszélgetés menete: mivel nyitok, milyen kérdéseket teszek fel, és mit mondok, ha vitatja.
+  6. Fejlesztési javaslat: két konkrét, mérhető vállalás a következő időszakra, és mit adok hozzá én.
+  7. Ami hiányzik: milyen tény kellene még, hogy az értékelés megálljon.
+
+  Személyiséget ne minősíts, csak megfigyelhető viselkedést és eredményt. Egészségi állapotra, családi helyzetre, korra és más védett tulajdonságra ne hivatkozz.
+example_input:
+- field: MUNKAKÖR ÉS CÉLOK
+  value: Projektmenedzser; három ügyfélprojekt határidőre és költségkereten belül; új kolléga betanítása
+- field: EREDMÉNYEK
+  value: Két projekt határidőre zárt; a harmadik hat hetet csúszott; a betanított kolléga három hónap után önállóan visz projektet
+- field: MEGFIGYELÉSEK
+  value: Megbízhatatlan a kommunikációja; a csúszásról az ügyféltől tudtam meg; a csapata szereti
+- field: VISSZAJELZÉSEK
+  value: Egy ügyfél dicsérte a nyugodtságát; egy fejlesztő szerint későn szól a változásokról
+- field: AZ Ő NÉZŐPONTJA
+  value: Szerinte a csúszást az ügyfél késői módosításai okozták
+- field: TÉT
+  value: Éves béremelés
+example_tool: Claude
+example_output: |
+  **1. Torzításszűrés**
+  - **„Megbízhatatlan a kommunikációja”**: minősítés. A tény mögötte egy eset (a csúszásról az ügyféltől értesültél) és egy visszajelzés (későn szól a változásokról). Ezt írd le, a jelzőt hagyd el.
+  - **Közelmúlt-hatás:** a csúszás erősen él benned, a két határidőre zárt projekt és a betanítás súlya kisebb a jegyzetben, mint a célokban.
+  - **„A csapata szereti”**: benyomás. Mire alapozod?
+
+  **3. Fejlesztendő terület**
+  *A kockázatok korai jelzése.* A harmadik projekt csúszásáról az ügyféltől értesült a vezetője, a fejlesztő szerint a változások későn jutnak el a csapathoz. Hatás: nem volt mód időben átcsoportosítani.
+
+  **5. Ha vitatja („az ügyfél késői módosításai okozták”)**
+  „Lehet, hogy a módosítások okozták a csúszást, és ezt nézzük is meg együtt. Amiről beszélni szeretnék, az az, hogy mikor tudtam meg. Mikor láttad először, hogy nem fog beleférni?”
+
+  **6. Vállalás:** heti állapotjelentés a három legnagyobb kockázattal; a határidőt veszélyeztető változás jelzése két munkanapon belül.
+
+  **7. Hiányzik:** a módosítási kérések dátumai a harmadik projektből.
+why: |
+  Az értékelés legtöbbször ott csúszik el, hogy a vezető benyomást ír le tényként. A torzításszűrés ezért megelőzi a szövegírást: előbb kiderül, mi megfigyelés és mi ítélet.
+
+  A vita előkészítése azt is megmutatja, hol gyenge az érvelésed. Ha a kolléga ellenérve jogos lehet, a 7. pont megmondja, milyen tényt kell még megnézned.
+pitfalls:
+- Nevet, bért és más személyes adatot ne írj be. Az értékelés szövegét te véglegesíted.
+- A modell a te jegyzeteidből dolgozik. Ha azok egyoldalúak, az értékelés is az lesz; a 7. pontot vedd komolyan.
+- A béremelésről és a munkajogi következményekről a cég szabályzata és a HR dönt.
+follow_ups:
+- Játszd el a kollégát, aki vitatja az értékelést; gyakorolni szeretném a beszélgetést.
+- Fogalmazd meg a két vállalást úgy, hogy negyedév végén egyértelműen eldönthető legyen, teljesült-e.

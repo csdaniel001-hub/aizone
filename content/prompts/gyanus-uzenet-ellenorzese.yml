@@ -1,0 +1,72 @@
+title: Gyanús üzenet vagy e-mail ellenőrzése
+summary: "Csomagértesítés, banki figyelmeztetés, nyereményjáték, „unokázós” üzenet: bemásolod, és megtudod, mi utal csalásra, mit ne tegyél, és hol ellenőrizheted biztonságosan."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [csalás, adathalászat, biztonság, idősek, SMS]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Kaptam egy üzenetet, és nem tudom, megbízható-e. Segíts eldönteni. Egyszerűen, szakszavak nélkül magyarázz.
+
+  Az üzenet szövege (a linket ne nyisd meg, csak a szöveget nézd): [ÜZENET]
+  Honnan jött (SMS, e-mail, Messenger, telefonhívás), és ki a feladó: [FELADÓ]
+  Vártam-e ilyet (rendeltem csomagot, van számlám ennél a banknál): [VÁRTAM-E]
+  Amit eddig csináltam vele: [EDDIGI LÉPÉSEK]
+
+  Kérem:
+  1. Mondd meg egy mondatban: valószínűleg csalás, gyanús, vagy rendben lévőnek tűnik. Azt is, mennyire vagy biztos benne.
+  2. Sorold fel az üzenet konkrét jeleit, amelyek alapján ezt gondolod (sürgetés, furcsa cím, helyesírás, pénz vagy adat kérése).
+  3. Mit NE tegyek: három rövid pont.
+  4. Hogyan ellenőrizhetem biztonságosan: a hivatalos elérhetőségen, amelyet nem az üzenetből veszek.
+  5. Ha már kattintottam vagy megadtam adatot: mit tegyek most, sorrendben.
+  6. Egy mondatot, amit megjegyezhetek a következő alkalomra.
+
+  Soha ne kérd el a jelszavamat, a kártyaszámomat vagy a kódomat. Ha nem tudod eldönteni, mondd meg, és inkább az óvatos utat javasold. Ne ijesztgess, de ne is nyugtass meg alaptalanul.
+example_input:
+  - field: ÜZENET
+    value: "Csomagja nem kézbesíthető hiányos cím miatt. Kérjük, 24 órán belül frissítse adatait és fizesse meg a 490 Ft pótdíjat: (link)"
+  - field: FELADÓ
+    value: "SMS, ismeretlen külföldi telefonszámról"
+  - field: VÁRTAM-E
+    value: "Rendeltem valamit a múlt héten, de nem tudom, melyik futár hozza"
+  - field: EDDIGI LÉPÉSEK
+    value: "Még nem kattintottam rá"
+example_tool: Claude
+example_output: |
+  **Röviden:** ez nagy valószínűséggel csalás. Elég biztos vagyok benne, mert több jellemző jelet is mutat.
+
+  **Mi utal rá?**
+  - **Sürget:** „24 órán belül”. A csalók siettetnek, hogy ne legyen időd gondolkodni.
+  - **Kis összeget kér:** a 490 forint nem fáj, de a kártyaadataidat akarják megszerezni vele.
+  - **Külföldi, ismeretlen számról jött.** A futárcégek nem így szoktak értesíteni.
+  - **Nem nevezi meg a futárcéget és a csomagszámot.** Egy valódi értesítőben ezek benne vannak.
+
+  **Mit ne tegyél?**
+  1. Ne kattints a linkre.
+  2. Ne adj meg kártyaadatot, jelszót vagy SMS-ben kapott kódot.
+  3. Ne válaszolj az üzenetre.
+
+  **Hogyan ellenőrizd biztonságosan?**
+  Nézd meg a rendelés visszaigazoló e-mailjét: ott szerepel, melyik futár hozza, és a csomagszám. A futárcég nevét te írd be a böngészőbe, és ott kövesd a csomagot. Ha baj van a címmel, ott látni fogod.
+
+  **Ha már kattintottál volna vagy megadtál volna adatot**
+  1. Azonnal hívd a bankodat a kártyán lévő telefonszámon, és tiltasd le a kártyát.
+  2. Változtasd meg a jelszavadat, ha megadtad.
+  3. Tegyél bejelentést; a bank megmondja, hol.
+
+  **Jegyezd meg:** ha egy üzenet siettet és pénzt vagy adatot kér, előbb állj meg, és a hivatalos úton nézz utána.
+why: |
+  A csaló üzenetek azért működnek, mert valós helyzetre hasonlítanak: szinte mindenki vár éppen csomagot. A prompt nem általános jótanácsot ad, hanem az adott üzenet jeleit mutatja meg, így legközelebb magad is felismered őket.
+
+  A legfontosabb elv, hogy az ellenőrzés soha nem az üzenetben lévő linken vagy számon történik, hanem azon, amit te keresel ki.
+pitfalls:
+  - "Az AI is tévedhet. Ha pénzről vagy banki adatról van szó, mindig a bankodat hívd, a kártyán lévő számon."
+  - "Ne másold be a saját jelszavadat, kártyaszámodat vagy személyi adataidat; az üzenet szövege elég."
+  - "A linket a modellel se nyittasd meg; a szöveg és a feladó alapján ítéljen."
+tool_tips:
+  - tool: ChatGPT, Gemini, Copilot
+    tip: "Az üzenetről készült képernyőképet is feltöltheted, ha nem tudod kimásolni a szöveget."
+follow_ups:
+  - "Írj nekem öt jelet nagy betűs listában, amit kitehetek a hűtőre."
+  - "Telefonon hívtak, és azt mondták, a bankomtól vannak. Mit kérdezzek, és mikor tegyem le?"

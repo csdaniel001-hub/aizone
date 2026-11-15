@@ -1,0 +1,95 @@
+title: Magyar dalszöveg a Sunóhoz, szerkezettel
+summary: "Énekelhető magyar dalszöveg versszakkal, refrénnel és átvezetéssel, a Suno szerkezeti címkéivel. A prompt figyel a szótagszámra és a hangsúlyra, hogy ne döccenjen az ének."
+category: zene
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [Suno, dalszöveg, zene, refrén, AI zene]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj magyar dalszöveget, amelyet a Suno zenegenerálóba illesztek (Lyrics mező).
+
+  Miről szóljon a dal: [TÉMA]
+  Kinek a szemszögéből, és kihez szól: [NÉZŐPONT]
+  Hangulat és műfaj: [HANGULAT ÉS MŰFAJ]
+  Egy kép, mondat vagy részlet, aminek benne kell lennie: [KÖTELEZŐ ELEM]
+  Hossz: [HOSSZ]
+  Amit kerülnék (közhelyek, témák, szavak): [KERÜLENDŐ]
+
+  Szabályok:
+  1. A szerkezetet angol címkékkel jelöld külön sorban, szögletes zárójelben, ahogy a Suno várja: Intro, Verse 1, Pre-Chorus, Chorus, Verse 2, Bridge, Outro. Csak azokat használd, amelyek a megadott hosszhoz kellenek.
+  2. A sorok legyenek rövidek és énekelhetők: 6-9 szótag, az egymásra felelő sorok szótagszáma egyezzen. A magyar hangsúly a szó elejére esik, ehhez igazítsd a ritmust.
+  3. A refrén legyen a legegyszerűbb és leginkább megjegyezhető rész, és minden alkalommal ugyanaz.
+  4. A rím legyen természetes; inkább laza rím vagy rímtelen sor, mint erőltetett. Ragrímet (-ban/-ben, -nak/-nek) ne használj egymás után.
+  5. Konkrét képekkel dolgozz, ne elvont szavakkal: tárgyak, helyek, mozdulatok.
+  6. Létező dalok szövegét, sorait ne vedd át.
+
+  A szöveg után írd meg: soronként a szótagszámot a refrénhez, két helyet, ahol szerinted a Suno félreolvashat egy szót (és hogyan írjam át, ha így lesz), és egy rövid angol stílusleírást, amely illik a szöveghez.
+example_input:
+  - field: TÉMA
+    value: "Költözés a szülői házból az első saját albérletbe"
+  - field: NÉZŐPONT
+    value: "Egy huszonéves, a szüleihez szól"
+  - field: HANGULAT ÉS MŰFAJ
+    value: "Meleg, kicsit szomorkás, de reményteli; akusztikus pop"
+  - field: KÖTELEZŐ ELEM
+    value: "A konyhaasztal, ahol mindig vártak"
+  - field: HOSSZ
+    value: "Két versszak, refrén, átvezetés"
+  - field: KERÜLENDŐ
+    value: "„Szárnyaimat bontogatom” típusú közhelyek"
+example_tool: Claude
+example_output: |
+  ```
+  [Verse 1]
+  Dobozok a lépcsőházban
+  Anyám számol, apám hallgat
+  A kulcsom még a régi zárban
+  A szobám falán ott a nyaram
+
+  [Chorus]
+  A konyhaasztal megvár
+  Ha késő lesz, ha fáj
+  Egy tányér mindig ott áll
+  Hazajövök még, ne félj
+
+  [Verse 2]
+  Új ablak, idegen utca
+  A hűtőmben fél citrom árva
+  Főzök, ahogy tőled láttam
+  Csak a só lett megint sok
+
+  [Bridge]
+  Nem mentem messze
+  Csak épp annyira
+  Hogy lássam innen
+  Mennyit ért az a ház
+
+  [Chorus]
+  A konyhaasztal megvár
+  Ha késő lesz, ha fáj
+  Egy tányér mindig ott áll
+  Hazajövök még, ne félj
+  ```
+
+  **A refrén szótagszáma:** 7, 6, 7, 7.
+
+  **Ahol a Suno félreolvashat**
+  - „árva”: néha hosszan elnyújtja; ha zavar, írd át: „egy fél citrom, más semmi”.
+  - „tőled láttam”: a két mássalhangzó torlódhat; változat: „ahogy tanultam tőled”.
+
+  **Stílusleírás:** `warm acoustic pop, bittersweet and hopeful, 90 BPM, fingerpicked acoustic guitar, soft piano, gentle male vocals, intimate living room sound`
+why: |
+  A magyar szöveg a zenegenerálókban azért szokott döccenni, mert a sorok hossza és a hangsúly nem illik a dallamhoz. A prompt ezért szótagszámot és szó eleji hangsúlyt kér, a refrént pedig egyszerűre és ismétlődőre, mert azt jegyzi meg a hallgató.
+
+  A szerkezeti címkék megmondják a Sunónak, hol a versszak és hol a refrén; nélkülük gyakran egybefolyik az egész.
+pitfalls:
+  - "A Suno a magyar kiejtésben hibázhat: rossz helyre teszi a hangsúlyt, vagy elnyel egy ékezetet. Hallgasd meg, és a problémás sort írd át egyszerűbb szavakra."
+  - "Létező dalok szövegét ne illeszd be mintának; a szerzői jog a dalszövegre is vonatkozik."
+  - "A generált dal jogi helyzete és felhasználhatósága a Suno feltételeitől függ; kiadás előtt olvasd el őket."
+tool_tips:
+  - tool: Suno
+    tip: "A szöveget a címkékkel együtt illeszd be. Ha egy sort mindig rosszul énekel, a szót írd le kiejtés szerint, vagy válassz rokon értelmű szót."
+follow_ups:
+  - "A második versszak gyenge. Írj helyette hármat, ugyanazzal a szótagszámmal."
+  - "Írd át a szöveget női nézőpontra, a refrén maradjon."

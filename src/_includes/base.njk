@@ -1,0 +1,153 @@
+{% import "ui.njk" as ui %}<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141417">
+<title>{{ title }} | {{ site.name }}</title>
+<meta name="description" content="{{ description | metaDesc }}">
+{% if noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="{{ ogType or 'website' }}">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ ogTitle or title }}">
+<meta property="og:description" content="{{ description | metaDesc }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}: útmutatók és AI újdonságok" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/exo-2-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/exo-2-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+// Google Consent Mode alapértelmezés: minden elutasítva, amíg a látogató nem dönt.
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+(function(){var g=false;try{g=localStorage.getItem('aik_consent')==='granted'}catch(e){}var v=g?'granted':'denied';gtag('consent','default',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v});})();
+</script>
+{{ site.head_html | safe }}
+{% if site.head_html_consent %}<template id="consent-head">{{ site.head_html_consent | safe }}</template>{% endif %}
+</head>
+<body data-page="{{ pageType }}">
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<div class="app">
+  <aside class="sidebar" id="menu" aria-label="Oldalmenü">
+    <a class="brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo() }}</a>
+    <nav aria-label="Fő navigáció">
+      <ul class="side-nav">
+        <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
+        <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge">{{ library.prompts.length }}</span></a></li>
+        <li><a href="/kepgaleria/"{% if page.url == '/kepgaleria/' %} aria-current="page"{% endif %}>{{ ui.icon('image') }}Képgaléria</a></li>
+        <li><a href="/munkafolyamatok/"{% if '/munkafolyamatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('flow') }}Munkafolyamatok</a></li>
+        <li><a href="/prompt-epito/"{% if page.url == '/prompt-epito/' %} aria-current="page"{% endif %}>{{ ui.icon('wand') }}Prompt építő</a></li>
+        <li><a href="/prompt-ellenorzo/"{% if page.url == '/prompt-ellenorzo/' %} aria-current="page"{% endif %}>{{ ui.icon('check') }}Promptellenőrző</a></li>
+        <li><a href="/gyujtemenyek/"{% if '/gyujtemenyek/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('users') }}Kinek mi való?</a></li>
+        <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
+        <li><a href="/ai-szotar/"{% if page.url == '/ai-szotar/' %} aria-current="page"{% endif %}>{{ ui.icon('tag') }}AI-szótár</a></li>
+        <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI újdonságok{% if library.updates.length %}<span class="badge badge--hot">új</span>{% endif %}</a></li>
+      </ul>
+      <ul class="side-nav"><li><a href="/promptok/" data-random>{{ ui.icon('dice') }}Véletlen prompt</a></li></ul>
+      {% for g in [['alap','Mindennapok és tanulás'],['kreativ','Kreatív és játék'],['munka','Munka és üzlet'],['epites','Építés és fejlesztés']] %}
+      <h2>{{ g[1] }}</h2>
+      <ul class="side-nav">
+        {% for c in library.categories %}{% if (c.group or 'munka') == g[0] %}<li><a href="{{ c.url }}" data-nav="{{ c.slug }}"{% if page.url == c.url or adCategory == c.slug %} aria-current="page"{% endif %}>{{ ui.icon(c.icon or 'tag') }}{{ c.title }}</a></li>{% endif %}{% endfor %}
+      </ul>
+      {% endfor %}
+      <h2>AI eszközök</h2>
+      <ul class="side-nav">
+        {% for t in library.tools %}<li><a href="{{ t.url }}"{% if page.url == t.url %} aria-current="page"{% endif %}>{{ ui.icon(t.icon or 'chat') }}{{ t.name }}</a></li>{% endfor %}
+      </ul>
+      <ul class="side-nav side-nav--foot">
+        {% for p in library.pages %}<li><a href="{{ p.url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}{{ p.title }}</a></li>{% endfor %}
+        {% if site.consent_banner %}<li><button type="button" class="linklike" data-consent-open>{{ ui.icon('sliders') }}Sütibeállítások</button></li>{% endif %}
+      </ul>
+    </nav>
+    {{ ui.adslot('sidebar_bottom', library.ads, site.url, pageType, adCategory) }}
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Menü: témák és eszközök">{{ ui.icon('menu') }}<span class="menu-btn-label">Menü</span></button>
+      <form class="top-search" action="/promptok/" method="get" role="search" data-side-search>
+        <label><span class="sr">Keresés a promptok között</span><input type="search" name="q" placeholder="Keresés: e-mail, képlet, vizsga…   ( / )" autocomplete="off"></label>{{ ui.icon('search') }}
+        <div class="search-drop" data-search-drop hidden></div>
+      </form>
+      <div class="top-actions">
+        <a class="icon-btn" href="/promptok/" data-random aria-label="Véletlen prompt" title="Véletlen prompt">{{ ui.icon('dice') }}</a>
+        <button type="button" class="icon-btn" data-share-page aria-label="Oldal megosztása" title="Oldal megosztása">{{ ui.icon('share') }}</button>
+        <a class="icon-btn" href="/promptok/?mentett=1" data-saved-link aria-label="Mentett promptok" title="Mentett promptok">{{ ui.icon('heart') }}<span class="badge badge--hot" data-fav-count hidden>0</span></a>
+      </div>
+    </header>
+    {% if library.updates.length %}
+    <div class="ticker"><span class="ticker-label"><i class="pulse" aria-hidden="true"></i>Friss</span><span class="ticker-items">{% for u in library.updates | limit(4) %}<a href="{{ u.url }}" data-tick{% if not loop.first %} hidden{% endif %}>{{ u.title }}<time datetime="{{ u.date }}">{{ u.date | huDate }}</time></a>{% endfor %}</span><a class="ticker-all" href="/ai-ujdonsagok/">Összes hír</a></div>
+    {% endif %}
+    {{ ui.adslot('header_below', library.ads, site.url, pageType, adCategory) }}
+    <main id="tartalom" class="wrap">
+{{ content | safe }}
+    </main>
+    {{ ui.adslot('footer_above', library.ads, site.url, pageType, adCategory) }}
+    <footer class="wrap"><div class="site-footer">
+      <p><strong>{{ site.name }}</strong>. {{ site.tagline }}. Független gyűjtemény, nem áll kapcsolatban a felsorolt AI-szolgáltatókkal.</p>
+      <nav class="footer-cols" aria-label="Lábléc">
+        <div class="footer-col footer-col--wide">
+          <h2>Promptok témák szerint</h2>
+          <ul>{% for c in library.categories %}<li><a href="{{ c.url }}">{{ c.title }}</a></li>{% endfor %}</ul>
+        </div>
+        <div class="footer-col">
+          <h2>Promptok AI-eszközökhöz</h2>
+          <ul>{% for t in library.tools %}<li><a href="{{ t.url }}">{{ t.name }}</a></li>{% endfor %}</ul>
+        </div>
+        <div class="footer-col">
+          <h2>Tudástár</h2>
+          <ul><li><a href="/munkafolyamatok/">Munkafolyamatok</a></li><li><a href="/gyujtemenyek/">Kinek mi való?</a></li><li><a href="/utmutatok/">Útmutatók</a></li><li><a href="/ai-szotar/">AI-szótár</a></li><li><a href="/ai-ujdonsagok/">AI újdonságok</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h2>Az oldalról</h2>
+          <ul>{% for p in library.pages %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+        </div>
+      </nav>
+      <p class="footer-legal">© {{ site.year }} {{ site.name }} (aizone.hu). Minden jog fenntartva. <a href="/impresszum/#szerzoi-jog">Szerzői jogi tudnivalók</a></p>
+    </div></footer>
+  </div>
+
+  <aside class="rail" aria-label="Gyors elérés">
+    <section>
+      <h2>Mentett promptok</h2>
+      <ul class="rail-list" data-saved-list><li class="muted">Még nincs mentett promptod. A Mentés gombbal ide kerülnek.</li></ul>
+    </section>
+    <section data-recent hidden>
+      <h2>Legutóbb megnézett</h2>
+      <ul class="rail-list" data-recent-list></ul>
+    </section>
+    {% if library.updates.length %}
+    <section>
+      <h2>Friss AI hírek</h2>
+      <ul class="rail-list">
+        {% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><span class="rail-thumb rail-thumb--n">{{ ui.icon('bolt') }}</span><span><strong>{{ u.title }}</strong><em>{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></em></span></a></li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+    <section>
+      <h2>Munkafolyamatok</h2>
+      <ul class="rail-list">
+        {% for w in library.workflows | limit(5) %}<li><a href="{{ w.url }}"><span class="rail-thumb rail-thumb--n">{{ loop.index }}</span><span><strong>{{ w.title }}</strong><em>{{ w.steps.length }} lépés, {{ w.time }}</em></span></a></li>{% endfor %}
+      </ul>
+    </section>
+    {{ ui.adslot('rail', library.ads, site.url, pageType, adCategory) }}
+  </aside>
+</div>
+<div class="scrim" data-menu-close hidden></div>
+<script type="application/json" id="prompt-index">{{ library.promptIndex | jsonScript | safe }}</script>
+{% if site.consent_banner %}
+<div class="consent" data-consent-box hidden role="dialog" aria-label="Sütik és hirdetések">
+  <p>Az oldal hirdetéseket jeleníthet meg. A személyre szabott hirdetésekhez és a méréshez a hozzájárulásodra van szükség; nélküle is minden funkció működik. A kedvenceidet és a jegyzeteidet csak a böngésződ tárolja. <a href="/adatvedelem/">Részletek</a></p>
+  <div><button type="button" class="btn btn--primary" data-consent-set="denied">Csak a szükségesek</button><button type="button" class="btn btn--primary" data-consent-set="granted">Elfogadom</button></div>
+</div>
+{% endif %}
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

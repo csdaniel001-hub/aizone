@@ -1,0 +1,72 @@
+title: Feltételes formázás, ami magától jelez
+summary: "Lejáró határidő, keret feletti költés, ismétlődő sor: megmondod, mit szeretnél észrevenni a táblázatban, és megkapod a szabályt képlettel, a beállítás lépéseivel együtt."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [Excel, feltételes formázás, színezés, határidő]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Feltételes formázást szeretnék beállítani Excelben, magyar nyelvű programban.
+
+  A táblázat felépítése (oszlopok, hányadik sorban kezdődik az adat): [TÁBLÁZAT]
+  Amit szeretnék, hogy kiugorjon: [MIT JELEZZEN]
+  Az egész sor színeződjön, vagy csak egy cella: [TERJEDELEM]
+  Színek, ha van elképzelésem: [SZÍNEK]
+
+  Kérem:
+  1. A szabály képletét az én oszlopaimra, pontosvesszővel.
+  2. A beállítás lépéseit menüpontról menüpontra (Kezdőlap > Feltételes formázás > …), és azt, pontosan mit jelöljek ki előtte.
+  3. Magyarázatot arra, miért kell a dollárjel oda, ahová tetted. Ez a leggyakoribb hiba, ezért egy példán mutasd meg.
+  4. Ha több szabály kell, a sorrendjüket, és hogy melyik írja felül a másikat.
+  5. Egy gyors próbát: mit írjak be egy cellába, hogy lássam, működik.
+
+  Legfeljebb három színt használj, és írd meg, melyik mit jelent. Ha a kérésem egyszerűbben megoldható beépített szabállyal, azt javasold.
+example_input:
+  - field: TÁBLÁZAT
+    value: "A = feladat, B = felelős, C = határidő (dátum), D = állapot (kész / folyamatban); az adat a 2. sorban kezdődik"
+  - field: MIT JELEZZEN
+    value: "Ami lejárt és nincs kész, legyen piros; ami három napon belül jár le, sárga"
+  - field: TERJEDELEM
+    value: "Az egész sor"
+  - field: SZÍNEK
+    value: "Halvány piros és halvány sárga"
+example_tool: Claude
+example_output: |
+  **Előkészítés:** jelöld ki az A2 cellától az adatok végéig a tartományt (például A2:D200), a fejléc nélkül.
+
+  **1. szabály, lejárt (piros)**
+  Kezdőlap > Feltételes formázás > Új szabály > „A formázandó cellák kijelölése képlettel”:
+
+  `=ÉS($C2<MA();$D2<>"kész")`
+
+  Formátum > Kitöltés > halvány piros.
+
+  **2. szabály, három napon belül (sárga)**
+
+  `=ÉS($C2>=MA();$C2<=MA()+3;$D2<>"kész")`
+
+  Formátum > Kitöltés > halvány sárga.
+
+  **Miért `$C2`?** A dollárjel az oszlopot rögzíti, a sort nem. Így a 2. sor minden cellája a C2-t nézi, a 3. sor a C3-at. Ha `$C$2` lenne, minden sor a C2 alapján színeződne; ha `C2`, akkor a B oszlop cellái már a D oszlopot néznék.
+
+  **Sorrend:** Feltételes formázás > Szabályok kezelése; a piros legyen felül.
+
+  **Próba:** írj egy sorba tegnapi dátumot „folyamatban” állapottal: pirosra vált. Írd át „kész”-re: a szín eltűnik.
+
+  **Jelentés:** piros = lejárt, sárga = három napon belül esedékes, színtelen = rendben vagy kész.
+why: |
+  A feltételes formázás képletes szabályainál szinte mindenki a dollárjelen csúszik el: a szabály „működik”, csak rossz sorokat színez. A prompt ezért külön magyarázatot és próbát kér rá.
+
+  A legfeljebb három szín nem ízlés kérdése: a túlszínezett táblázatban semmi nem ugrik ki.
+pitfalls:
+  - "Ha a dátumok szövegként vannak tárolva, a szabály nem fog működni. Ellenőrizd: a dátum jobbra igazodik-e a cellában."
+  - "A „kész” szó elírása (szóköz, nagybetű) miatt a sor piros marad. Érdemes legördülő listát tenni az állapot oszlopra."
+tool_tips:
+  - tool: Copilot az Excelben
+    tip: "Megkérheted, hogy állítsa be a formázást helyetted. Utána nézd meg a Szabályok kezelése ablakban, mit hozott létre."
+  - tool: Google Táblázatok
+    tip: "Ugyanez a képlet működik a Formátum > Feltételes formázás > Egyéni képlet alatt; a MA() helyett TODAY() kellhet, a nyelvi beállítástól függően."
+follow_ups:
+  - "Tegyél az állapot oszlopra legördülő listát. Hogyan állítsam be?"
+  - "Szeretném az ismétlődő feladatneveket is megjelölni. Milyen szabály kell?"

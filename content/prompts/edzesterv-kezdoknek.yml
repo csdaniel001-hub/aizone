@@ -1,0 +1,61 @@
+title: Edzésterv kezdőknek
+summary: "Heti edzésterv a célodhoz, idődhöz és eszközeidhez igazítva: gyakorlatok, ismétlésszámok, fokozatos nehezítés és pihenőnapok."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [edzés, mozgás, életmód]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Állíts össze kezdő edzéstervet. Óvatos, tapasztalt edzőként tervezz: a cél az, hogy hat hét múlva is csináljam.
+
+  A célom: [CÉL]
+  Jelenlegi állapotom és edzésmúltam: [ÁLLAPOT]
+  Hetente hányszor és mennyi időm van: [IDŐ]
+  Hol edzek, és milyen eszközeim vannak: [ESZKÖZÖK]
+  Ami fáj vagy amire figyelnem kell: [KORLÁTOK]
+
+  Kérem:
+  1. Heti beosztást napokra, pihenőnapokkal.
+  2. Edzésenként a gyakorlatokat: név, sorozat és ismétlés, pihenő, egy mondat a helyes kivitelezésről.
+  3. Bemelegítést és levezetést néhány percben.
+  4. Hogyan nehezítsek a 2., 4. és 6. héten.
+  5. Jeleket, amelyeknél álljak meg vagy könnyítsek.
+
+  Ne adj étrendet, kalóriaszámot vagy fogyási ígéretet. Ha a megadott korlátok alapján egy gyakorlat kockázatos, hagyd ki, és írd meg, miért.
+example_input:
+  - field: CÉL
+    value: "Erősebb hát és jobb állóképesség, mert egész nap ülök."
+  - field: ÁLLAPOT
+    value: "34 éves vagyok, öt éve nem sportoltam rendszeresen."
+  - field: IDŐ
+    value: "Heti három alkalom, 30-30 perc."
+  - field: ESZKÖZÖK
+    value: "Otthon, egy jógamatrac és egy gumiszalag."
+  - field: KORLÁTOK
+    value: "Néha fáj a derekam, ha sokáig ülök."
+example_tool: Claude
+example_output: |
+  **Heti beosztás:** hétfő, szerda, péntek edzés; a többi nap pihenő vagy 20 perc séta.
+
+  **Edzés (mindhárom napon, 30 perc)**
+  - Bemelegítés, 5 perc: karkörzés, helyben járás, macska-tehén.
+  - Guggolás saját testsúllyal: 3x10, 60 mp pihenő. A térd a lábfej irányába néz.
+  - Evezés gumiszalaggal: 3x12. A lapockákat húzd össze, a váll maradjon lent.
+  - Csípőemelés háton fekve: 3x12. A derék nem homorít.
+  - Alkartámasz: 3x20 mp.
+  - Levezetés, 3 perc nyújtás.
+
+  **Nehezítés:** 2. hét: +2 ismétlés; 4. hét: negyedik sorozat az evezésből és a guggolásból; 6. hét: az alkartámasz 40 mp.
+
+  **Állj meg, ha:** éles vagy kisugárzó fájdalmat érzel a derekadban, zsibbadást, szédülést. A visszatérő derékfájást érdemes megmutatni orvosnak vagy gyógytornásznak, mielőtt nehezítesz.
+why: |
+  A kezdők nem azért hagyják abba, mert rossz a terv, hanem mert túl sok. A prompt ezért fenntarthatóságra kér tervet, a rendelkezésre álló időből és eszközökből indul, és előre megadja a nehezítés lépcsőit.
+
+  A korlátok mezője és a megállásra utaló jelek a biztonságot szolgálják; az étrend és a fogyási ígéret tiltása pedig távol tartja a modellt attól, amihez nem ért megbízhatóan.
+pitfalls:
+  - "Ez nem orvosi vagy gyógytornászi tanács. Tartós fájdalom, szív- és érrendszeri betegség, terhesség vagy sérülés esetén kérj szakembertől tervet."
+  - "A gyakorlatok kivitelezését szövegből nehéz megtanulni. Nézz meg róluk megbízható videót, vagy kérj meg valakit, hogy figyeljen."
+follow_ups:
+  - "Mit csináljak a pihenőnapokon, ha mozogni szeretnék?"
+  - "Készíts ebből kinyomtatható heti táblázatot, ahol pipálni tudom az edzéseket."

@@ -1,0 +1,102 @@
+title: Karakterlap több nézetből
+summary: "Saját kabalafigura vagy szereplő egy lapon, elölről, oldalról, hátulról és egy pózban, hogy később mindig ugyanúgy nézzen ki."
+category: kepgeneralas
+ratio: "16:9"
+level: profi
+tools: [chatgpt, gemini, midjourney]
+tags: [karakter, kabala, konzisztencia, illusztráció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Karakterlap (character sheet) egyetlen, saját tervezésű szereplőről.
+
+  A SZEREPLŐ: [SZEREPLŐ]
+  ISMERTETŐJEGYEK, amelyek minden nézetben azonosak: [ISMERTETŐJEGYEK]
+  ARÁNYOK: [ARÁNYOK]
+
+  A LAP FELÉPÍTÉSE: ugyanaz a szereplő egy sorban, egyenlő távolságra, egyforma méretben:
+  1. szemből,
+  2. oldalról,
+  3. hátulról,
+  4. egy jellemző pózban: [PÓZ]
+
+  STÍLUS: [STÍLUS]
+  PALETTA (pontosan ezek a színek, minden nézetben): [PALETTA]
+
+  SZABÁLYOK: a testarányok, a színek, a ruha és a kiegészítők minden nézetben pontosan egyeznek; a talpak egy vonalban állnak; a háttér egyszínű fehér, árnyék csak a szereplő alatt.
+
+  NE LEGYEN A KÉPEN: felirat, nyíl, méretvonal, második szereplő, háttérelem, az egyes nézeteknél eltérő ruha vagy szín.
+prompt_en: |
+  Character sheet of a single, original character.
+
+  THE CHARACTER: [SZEREPLŐ]
+  IDENTIFYING FEATURES that stay the same in every view: [ISMERTETŐJEGYEK]
+  PROPORTIONS: [ARÁNYOK]
+
+  SHEET LAYOUT: the same character in one row, evenly spaced, at the same size:
+  1. front view,
+  2. side view,
+  3. back view,
+  4. one characteristic pose: [PÓZ]
+
+  STYLE: [STÍLUS]
+  PALETTE (exactly these colors, in every view): [PALETTA]
+
+  RULES: body proportions, colors, clothing and accessories match exactly in every view; feet stand on the same baseline; plain white background, shadow only under the character.
+
+  DO NOT INCLUDE: text, arrows, measurement lines, a second character, background elements, clothing or colors that differ between views.
+fields_en:
+  - field: "SZEREPLŐ"
+    label: "Character"
+    value: "a friendly red fox who works as a courier"
+  - field: "ISMERTETŐJEGYEK"
+    label: "Identifying features"
+    value: "teal scarf, a small messenger bag on the left shoulder, white tail tip"
+  - field: "ARÁNYOK"
+    label: "Proportions"
+    value: "large head, short body, stands on two legs, about three heads tall"
+  - field: "PÓZ"
+    label: "Pose"
+    value: "waving with the right paw"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "flat vector illustration with clean outlines"
+  - field: "PALETTA"
+    label: "Palette"
+    value: "orange-red, teal, cream white"
+example_input:
+  - field: SZEREPLŐ
+    value: "barátságos vörös róka, aki futárként dolgozik"
+  - field: ISMERTETŐJEGYEK
+    value: "türkiz sál, kis oldaltáska a bal vállán, fehér farokvég"
+  - field: ARÁNYOK
+    value: "nagy fej, rövid test, két lábon áll, körülbelül három fejnyi magas"
+  - field: PÓZ
+    value: "integet a jobb mancsával"
+  - field: STÍLUS
+    value: "lapos, vektoros illusztráció tiszta körvonalakkal"
+  - field: PALETTA
+    value: "narancsvörös, türkiz, krémfehér"
+why: |
+  A képgenerálók legnagyobb gyengesége a következetesség: ugyanaz a figura két külön képen ritkán egyforma. A karakterlap ezt úgy kerüli meg, hogy a nézeteket egyetlen képen kéri, így a modell egyszerre, egymáshoz igazítva rajzolja meg őket.
+
+  Az ismertetőjegyek és a paletta külön sora horgonyként működik. A kész lapot később referenciaképként feltöltve új jelenetekben is ugyanazt a szereplőt kérheted.
+pitfalls:
+  - "Létező mesefigurát, kabalát vagy márkakaraktert ne kérj, és ne is írd le úgy, hogy felismerhető legyen. Saját szereplőt tervezz."
+  - "Az oldal- és hátnézetnél gyakran eltűnik egy-egy kiegészítő. Hasonlítsd össze a nézeteket, és ha kell, kérd újra a hiányzó részlet megnevezésével."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "A kész karakterlapot töltsd fel a következő beszélgetésben, és kérd: „ez a szereplő, pontosan ilyen színekkel és arányokkal, a következő jelenetben”."
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. A kész lapot karakter- vagy stílusreferenciaként adhatod meg a későbbi képeknél; a pontos kapcsolót az aktuális verzió súgójában nézd meg."
+follow_ups:
+  - "Készíts ugyanerről a szereplőről öt arckifejezést egy sorban: vidám, meglepett, fáradt, büszke, gondolkodó."
+  - "Rajzold meg ugyanezt a szereplőt biciklin, csomaggal a hátán, a karakterlap stílusában."
+images:
+  - src: /assets/samples/karakterlap-tobb-nezetbol.webp
+    thumb: /assets/samples/karakterlap-tobb-nezetbol-s.webp
+    alt: "Rókakarakter türkiz sállal és válltáskával négy nézetben: elölről, oldalról, hátulról és integetve"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 715

@@ -1,0 +1,90 @@
+title: Hol töltsük a karácsonyt? Családi egyeztetés békésen
+seo_title: 'Karácsonyi családi egyeztetés: kinél legyen az ünnep'
+summary: Segít végiggondolni, kinél és mikor legyen az ünnep, ha több család és több elvárás ütközik, majd megírja az üzenetet a szülőknek vagy az apósékhoz úgy, hogy senki ne érezze kihagyva magát.
+category: unnepek
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- család
+- egyeztetés
+- konfliktus
+- üzenet
+published: '2026-11-15'
+published_at: "2026-11-15T19:37:01"
+updated: '2026-11-15'
+prompt: |
+  Segíts megoldani az ünnepi beosztást úgy, hogy a lehető legkevesebb sértődés legyen belőle.
+
+  A helyzet: kik az érintettek, hol laknak, ki mit szeretne: [HELYZET]
+  Hogy volt az elmúlt években: [ELŐZMÉNYEK]
+  Mi a mi kötöttségünk (munka, kisgyerek, utazás, pénz): [KÖTÖTTSÉGEK]
+  Ami nekem vagy nekünk a legfontosabb: [AMI FONTOS]
+  Ami biztosan nem megy: [NEM OPCIÓ]
+  Kinek kell megírni, és milyen a viszony: [CÍMZETT]
+
+  Ezt kérem:
+  1. Három lehetséges beosztás a napokra (24., 25., 26., és ha kell, az ünnepek közti napok). Mindegyiknél: kinek jó, kinek nehéz, és mennyi utazással jár.
+  2. A te ajánlásod, és hogy miben kell kompromisszumot vállalni.
+  3. Üzenet a címzettnek az általam választott változatról, legfeljebb 120 szó. Kezdje azzal, ami közös, mondja ki világosan a döntést, és adjon cserébe valami konkrétat (másik nap, közös program).
+  4. Válaszok a két legvalószínűbb reakcióra (csalódottság, bűntudatkeltés), legfeljebb három mondatban.
+  5. Egy mondat arra, ha a beszélgetés régi sérelmekre terelődik.
+
+  Ne írj védekező vagy magyarázkodó szöveget, és ne hibáztass senkit. Egy döntést közlünk kedvesen, nem engedélyt kérünk. Tegező vagy magázó: [MEGSZÓLÍTÁS].
+example_input:
+- field: HELYZET
+  value: Az én szüleim Győrben, a férjem szülei Szegeden; mindkét nagyszülőpár szentestére vár minket; mi Budapesten lakunk
+- field: ELŐZMÉNYEK
+  value: Három éve felváltva megyünk, tavaly Győrben voltunk
+- field: KÖTÖTTSÉGEK
+  value: Kilenc hónapos baba, nem szeretnénk vele két nap alatt 800 km-t autózni
+- field: AMI FONTOS
+  value: Hogy a szentestét hármasban, otthon töltsük, először a babával
+- field: NEM OPCIÓ
+  value: 24-én utazni
+- field: CÍMZETT
+  value: A férjem szülei; jó a viszony, de anyósom könnyen megbántódik
+- field: MEGSZÓLÍTÁS
+  value: tegező
+example_tool: Claude
+example_output: |
+  **1. Lehetséges beosztások**
+
+  | | 24. | 25. | 26. | 27-28. |
+  |---|---|---|---|---|
+  | **A** | otthon hármasban | Győr | otthon | Szeged, két éjszaka |
+  | **B** | otthon | a nagyszülők jönnek Budapestre | pihenés | – |
+  | **C** | otthon | otthon | Győr | január elején Szeged |
+
+  **2. Ajánlás: A.** Szenteste otthon marad, Győr egynapos út, Szegedre pedig több időt visztek, ami kárpótol a kimaradt szentestéért. A kompromisszum: idén egyik nagyszülőpár sem kapja meg a 24-ét.
+
+  **3. Üzenet**
+
+  Szia Anya, szia Apa!
+
+  Nagyon várjuk, hogy a kicsi először karácsonyozzon veletek. Sokat gondolkodtunk a beosztáson, és úgy döntöttünk, hogy idén a szentestét hármasban, itthon töltjük: ez az első karácsonyunk vele, és 24-én nem szeretnénk autóban ülni egy kilenc hónapossal.
+
+  Cserébe 27-én megyünk hozzátok, és két éjszakát maradunk, hogy legyen időnk egymásra. Megtartjátok addig az ajándékozást?
+
+  Ölelünk!
+
+  **4. Ha csalódott:** „Tudom, hogy másképp képzelted, és sajnálom, hogy ez most rossz. Nekünk is fontos, hogy együtt legyünk, ezért maradunk két napot.”
+
+  **Ha bűntudatot kelt:** „Értem, hogy hiányozni fogunk 24-én. A döntésünk ettől nem változik, de 27-én ott leszünk, és nagyon várjuk.”
+
+  **5. Ha régi sérelem jön elő:** „Erről szívesen beszélek máskor; most azt szeretném, hogy a 27-ét jól megtervezzük.”
+why: |
+  Az ünnepi beosztás vitája ritkán a napokról szól, sokkal inkább arról, ki érzi magát fontosnak. Az üzenet ezért a közös örömmel kezd, világosan közli a döntést, és ad cserébe valami kézzelfoghatót.
+
+  A válaszok előre megírva azért kellenek, mert élőben a bűntudat hatására könnyű visszakozni. Egy nyugodt mondat, amelyet előre tudsz, megtartja a döntést.
+pitfalls:
+- 'A modell nem ismeri a családodat. A javaslatot a saját tudásoddal szűrd meg: te tudod, kinek mi fáj.'
+- Kényes üzenetet ne küldj el azonnal. Olvasd el fél óra múlva újra, és ha van párod, vele együtt.
+- Nevet, címet, egészségi adatot ne írj be; a „férjem szülei” megjelölés elég.
+follow_ups:
+- Írd meg ugyanezt az én szüleimnek is, akikhez 25-én megyünk.
+- Rövidítsd le az üzenetet, hogy telefonban el tudjam mondani.

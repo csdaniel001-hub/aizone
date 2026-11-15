@@ -1,0 +1,30 @@
+title: "Autó eladása a hirdetéstől az átadásig"
+topic: "Autókereskedés"
+icon: car
+time: "35–55 perc"
+summary: "Egy használt autó teljes értékesítési útja: hirdetés, válasz az érdeklődőknek, próbaút utáni utánkövetés, beszámítás és az eladás utáni kapcsolat."
+need: "Az autó adatai és állapota őszintén, az ár és a feltételek, és amit az érdeklődőről tudsz."
+result: "Kész hirdetés, válaszüzenetek három hosszban, utánkövető sor, a beszámítási ajánlat magyarázata és egy eladás utáni üzenet."
+related: [hasznaltauto-hirdetes-megirasa, valasz-online-erdeklodesre, probaut-utani-utankovetes, beszamitasi-ajanlat-elmagyarazasa, szerviz-emlekezteto-uzenetek]
+order: 12
+steps:
+  - phase: "Hirdetés"
+    title: "Tényekkel induló hirdetés"
+    prompt: |
+      Írj használtautó-hirdetést a megadott adatokból: cím, kinek való, műszaki adatok, előélet, állapot (külön, szépítés nélkül a hibák), ár és feltételek, megtekintés. Csak azt írd le, amit megadtam; ne használj „megkímélt”, „garázsban tartott” típusú jelzőt. A végén sorold fel, mely állításokat kell tudnom igazolni. Az autó adatai, előélete, állapota és ára:
+  - phase: "Érdeklődő"
+    title: "Válasz az első megkeresésre"
+    prompt: |
+      Írj választ arra az érdeklődőre, aki ezt írta a hirdetésre. Három változatot kérek: rövid üzenet, e-mail és SMS. Mindegyik előbb a kérdésére válaszol, utána legfeljebb két kérdést tesz fel, és két választható időpontot ajánl. Ne sürgess, és árról csak a megadottak szerint írj. Az érdeklődő üzenete:
+  - phase: "Próbaút"
+    title: "Utánkövetés nyomulás nélkül"
+    prompt: |
+      Az érdeklődő próbautat tett, de még nem döntött. Írj három üzenetet: másnapra, négy-öt nappal későbbre, és egy lezárót két hét múlvára. Mindegyik adjon valami újat a kimondott kételyére, és egy könnyen megválaszolható kérdéssel záruljon. Kitalált sürgetést ne használj. Amit a próbaúton mondott, és amitől tart:
+  - phase: "Beszámítás"
+    title: "A beszámítási ár levezetése"
+    prompt: |
+      Az érdeklődő beszámíttatná az autóját, és többet vár érte, mint amit ajánlani tudok. Vezesd le az ajánlatot három-négy lépésben, a megadott számokkal, hétköznapi nyelven. Magyarázd el, miért más a hirdetési és a beszámítási ár, és adj két-három valódi lehetőséget az ügyfélnek. Piaci adatot ne találj ki. Az ő autója, az ajánlatom és a számításom:
+  - phase: "Eladás után"
+    title: "Köszönet és a következő alkalom"
+    prompt: |
+      Az autó elkelt. Írj rövid köszönő üzenetet az átadás utánra, amely megmondja, kihez fordulhat kérdéssel, és mikor esedékes az első szerviz vagy a műszaki vizsga. Írj egy második üzenetet két hét múlvára, amelyben megkérdezem, minden rendben van-e, és ha elégedett, értékelést kérek. Csak olyan elérhetőségre és célra utalj, amihez az ügyfél hozzájárult.

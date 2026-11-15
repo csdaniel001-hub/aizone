@@ -1,0 +1,17 @@
+title: "Saját ajánló, lista teteje: prompt építő"
+active: true
+slot: list_top
+type: banner
+pages: [library, page, tool]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Nem találod, amit keresel?"
+text: "A prompt építővel pár mező kitöltésével összerakod a sajátodat."
+url: /prompt-epito/
+cta: "Megépítem"
+image: ""
+html: ""
+requires_consent: false

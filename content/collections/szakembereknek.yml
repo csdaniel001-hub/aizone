@@ -1,0 +1,22 @@
+title: "Profi AI promptok szakembereknek"
+short: "Szakembereknek"
+seo_title: "Profi AI promptok szakembereknek, szakterületenként"
+description: "Haladó AI promptok marketingeseknek, értékesítőknek, SEO-szakembereknek, vezetőknek, fejlesztőknek és íróknak: elemzés, audit, tervezés, döntés-előkészítés."
+order: 4
+updated: "2026-11-15"
+prompts: [ab-teszt-terve-es-kiertekelese, celcsoport-kutatas-interjukkal, kampanystrategia-egy-oldalon, kreativ-brief-ugynoksegnek, ajanlatkovetes-tobb-lepesben, ertekesitesi-csovezetek-elemzese, kifogaskezelesi-kezikonyv, leadminosito-szempontrendszer, belso-linkelesi-audit, keresesi-szandek-elemzese-talalati-listabol, tartalmi-audit-megtart-javit-osszevon-torol, tartalmi-res-elemzese-versenytarsakhoz, dontes-elokeszitese-opciokkal-es-premortemmel, kpi-rendszer-tervezese, teljesitmenyertekeles-elokeszitese, biztonsagi-audit-fenyegetesmodellel, elesites-elotti-biztonsagi-atnezes, hibakereses-modszeresen-feltevesekkel, projektterv-merfoldkovekkel-es-elfogadasi-feltetelekkel, tesztterv-a-kritikus-utakra, cikk-szerkesztoi-atnezese, karakterivek-osszehangolasa, kontinuitas-ellenorzese-a-keziratban, lektori-velemeny-az-elso-fejezetrol, szerkesztoi-audit-a-teljes-keziratrol, vilagepites-szabalyokkal-es-kovetkezmenyekkel, allo-keszlet-ertekesitesi-terve, finanszirozasi-lehetosegek-ertheto-osszehasonlitasa, leadkezelesi-folyamat-a-kereskedesben, nehez-ugyfelhelyzet-kommunikacioja, filmes-jelenet, karakterlap-tobb-nezetbol, pitch-deck-befektetoknek, portre-kitalalt-szemelyrol]
+intro: |
+  Ezek a promptok nem azt magyarázzák el, mi az a kampány vagy a tartalmi audit. Abból indulnak ki, hogy érted a szakmádat, és olyan munkát vennél le a válladról, amely adatot, szempontrendszert és következetességet igényel.
+
+  ## Miben mások, mint a kezdő promptok?
+
+  - **A te adataidból dolgoznak.** Export, találati lista, jelenetlista, ajánlat: a modell azt elemzi, amit beillesztesz, és jelzi, ha kevés.
+  - **Előbb szabály, aztán ítélet.** Az auditok először kimondják a döntési szabályokat, és csak utána döntenek.
+  - **Megkülönböztetik a tényt a feltevéstől.** Amit a modell nem tudhat (piaci ár, keresési mennyiség, kamat), azt nem becsüli meg, hanem megmondja, honnan nézd meg.
+  - **A döntés nálad marad.** A promptok elemzést és ajánlást adnak, a felelősséget nem veszik át.
+outro: |
+  ## Mielőtt beilleszted az adataidat
+
+  A profi promptok valódi munkaanyagot kérnek. Ügyfélnevet, személyes adatot és üzleti titkot csak olyan eszközbe tegyél, amelynek a használatát a céged engedélyezte; a legtöbb elemzés névtelenített adattal is ugyanúgy működik. Erről bővebben a [Mit ne írj be az AI-ba?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutatóban olvashatsz.
+
+  A számolást igénylő eredményeket (előrejelzés, mintaméret, finanszírozás) mindig ellenőrizd táblázatkezelőben vagy kalkulátorral.

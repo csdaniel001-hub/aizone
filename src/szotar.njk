@@ -1,0 +1,18 @@
+---
+layout: base.njk
+permalink: /ai-szotar/
+pageType: page
+title: "AI-szótár: a legfontosabb fogalmak közérthetően"
+description: "Mi az a prompt, token, hallucináció vagy kontextusablak? Az AI leggyakoribb fogalmai röviden, magyarul, példákkal."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'AI-szótár', url: '/ai-szotar/' }], site.url) }}
+<h1>AI-szótár</h1>
+<p class="lead">Az AI-ról szóló cikkek tele vannak szakszavakkal. Itt a leggyakoribbakat találod röviden, közérthetően: mit jelent, és miért érdemes tudnod róla.</p>
+<p class="glossary-index">{% for g in library.glossary %}<a href="#{{ g.id }}">{{ g.term }}</a>{% endfor %}</p>
+{{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
+<dl class="glossary prose guide">
+  {% for g in library.glossary %}<div id="{{ g.id }}"><dt>{{ g.term }}{% if g.en %} <span>({{ g.en }})</span>{% endif %}</dt><dd>{{ g.html | safe }}{% if g.link %}<p><a href="{{ g.link }}">{{ g.link_text or 'Bővebben' }}</a></p>{% endif %}</dd></div>{% endfor %}
+</dl>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTermSet","name":"AI-szótár","url":"{{ site.url }}/ai-szotar/","inLanguage":"hu","hasDefinedTerm":[{% for g in library.glossary %}{"@type":"DefinedTerm","name":{{ g.term | jsonScript | safe }},"url":"{{ site.url }}/ai-szotar/#{{ g.id }}","description":{{ g.def | clip(240) | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>

@@ -1,0 +1,69 @@
+title: Nem tetszik a dal? Javítás lépésenként
+summary: "Majdnem jó, de valami zavar: rossz a refrén, döcög a szöveg, más a hangulat. Leírod, mit hallasz, és megtudod, a stíluson, a szövegen vagy a szerkezeten változtass."
+category: zene
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [Suno, javítás, dalszöveg, stílus, AI zene]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  A Sunóval készítettem egy dalt, és nem vagyok elégedett vele. Segíts kitalálni, min változtassak.
+
+  A használt stílusleírás: [STÍLUSLEÍRÁS]
+  A dalszöveg a szerkezeti címkékkel:
+  """
+  [DALSZÖVEG]
+  """
+  Amit a kész dalban hallok, és zavar: [MI ZAVAR]
+  Ami jó benne, és megtartanám: [MI JÓ]
+  Hány változatot generáltam eddig: [PRÓBÁLKOZÁSOK]
+
+  Így dolgozz:
+  1. Sorold be a hibát: a stílusleírásból, a szövegből, a szerkezetből ered-e, vagy egyszerűen a véletlenből (ilyenkor újragenerálás kell, nem átírás).
+  2. Javasolj egyetlen változtatást elsőre, a legvalószínűbb okra. Add meg a módosított stílusleírást vagy a szöveg átírt részét.
+  3. Írd meg, mit hallgassak meg a következő változatban, hogy tudjam, segített-e.
+  4. Ha ez nem válik be, mi a második és a harmadik lépés, sorrendben.
+  5. Mondd meg, mi az, amit a zenegenerálótól nem érdemes várni, és inkább hangszerkesztőben oldjak meg (vágás, hangerő, rövidítés).
+
+  A szövegben csak ott módosíts, ahol a hibát okozhatja; a jó részeket hagyd. A dalt nem hallod, ezért a leírásomból következtess, és ha kevés az információ, kérdezz rá: melyik másodpercnél, melyik sornál hallom a hibát.
+example_input:
+  - field: STÍLUSLEÍRÁS
+    value: "emotional pop ballad, epic, powerful, cinematic, acoustic, intimate, piano, big drums, soft female vocals, energetic"
+  - field: DALSZÖVEG
+    value: "(két versszak és refrén, a refrén sorai 11-13 szótagosak)"
+  - field: MI ZAVAR
+    value: "A refrénben hadar az énekes, a versszak szép lassú, aztán hirtelen túl hangos és zsúfolt lesz"
+  - field: MI JÓ
+    value: "A zongorás kezdés és az énekhang színe"
+  - field: PRÓBÁLKOZÁSOK
+    value: "Négy változat, mindegyikben ugyanez a gond"
+example_tool: Claude
+example_output: |
+  **A hiba forrása:** kettő van, és egyik sem véletlen, mert négy változatban is előjött.
+
+  1. **A hadarás a szövegből ered.** A refrén sorai 11-13 szótagosak; ennyi nem fér el egy ütemben, ezért a Suno összezsúfolja.
+  2. **A hirtelen zsúfoltság a stílusleírásból ered.** Egymásnak ellentmondó jelzők vannak benne: *intimate* és *epic*, *acoustic* és *big drums*, *soft* és *energetic*. A generáló a versszakban az egyiket, a refrénben a másikat követi.
+
+  **Első lépés: a stílusleírás tisztítása** (ezt könnyebb kipróbálni)
+  `intimate piano ballad, emotional and tender, 75 BPM, felt piano, soft strings, light brushed percussion, gentle female vocals, gradual build, no heavy drums`
+
+  **Mit hallgass meg:** a refrén belépésekor megmarad-e a nyugodt hangzás. Ha igen, a zsúfoltság megoldva; a hadarás valószínűleg még megvan.
+
+  **Második lépés: a refrén sorainak rövidítése.** Bontsd a 11-13 szótagos sorokat két 6-7 szótagosra. Illeszd be a refrént, és átírom úgy, hogy a tartalom megmaradjon.
+
+  **Harmadik lépés:** ha a refrén még mindig túl erős, kérj a címke mellé visszafogott előadást (például a refrén címkéje után zárójelben: soft), vagy cseréld a „gradual build” kifejezést „steady dynamics”-ra.
+
+  **Amit ne a Sunótól várj:** a két rész hangerejének kiegyenlítését és a pontos hosszt. Ezt hangszerkesztőben fél perc alatt megoldod.
+why: |
+  A legtöbben a rossz eredmény után mindent egyszerre írnak át, és nem derül ki, mi segített. A prompt előbb besorolja a hibát (stílus, szöveg, szerkezet vagy véletlen), és egyszerre egyetlen változtatást javasol, megfigyelési szemponttal.
+
+  A véletlen külön kategória: ha csak egy változatban hallod a hibát, nem átírni kell, hanem újragenerálni.
+pitfalls:
+  - "A modell nem hallja a dalt; csak a leírásodból dolgozik. Minél pontosabban mondod meg, hol és mit hallasz, annál jobb a tanács."
+  - "A Suno funkciói (részek újragenerálása, szerkesztés) verziónként és csomagonként eltérnek; nézd meg, nálad mi érhető el."
+tool_tips:
+  - tool: Suno
+    tip: "Ha a dal nagy része jó, és van rá lehetőséged, csak a hibás részt generáld újra, ne az egészet. Így megmarad, ami tetszett."
+follow_ups:
+  - "Itt a refrén szövege: [REFRÉN]. Írd át rövidebb sorokra, a mondanivaló maradjon."
+  - "A javított változatban már jó a refrén, de a vége hirtelen szakad meg. Mit írjak a lezáráshoz?"

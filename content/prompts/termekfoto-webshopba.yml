@@ -1,0 +1,85 @@
+title: Termékfotó webshopba
+summary: "Letisztult, stúdióhatású termékkép generálása: megadod a terméket, a hátteret és a fényt, a prompt pedig rögzíti a kompozíciót és azt, mi ne kerüljön a képre."
+category: kepgeneralas
+ratio: "1:1"
+level: kezdo
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- termékfotó
+- webshop
+- kép
+- stúdió
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  Stúdióban készült termékfotó erről: [TERMÉK].
+  Nézőpont: [NÉZŐPONT].
+
+  Háttér: [HÁTTÉR]. Felület: [FELÜLET].
+  Fény: [FÉNY]; a termék alatt lágy, természetes árnyék.
+  Kompozíció: a termék középen van, a kép nagyjából 60 százalékát tölti ki, teljes egészében látszik, körülötte bőven marad üres tér.
+  Stílus: valósághű, webshopba szánt reklámfotó, éles fókusz a terméken, pontos anyagok és élethű színek.
+
+  Ne legyen a képen: szöveg, logó, vízjel, kéz, ember, kiegészítő kellék, vagy bármi, amit nem írtam le.
+prompt_en: |
+  Studio product photograph of [TERMÉK], shown from [NÉZŐPONT].
+
+  Background: [HÁTTÉR]. Surface: [FELÜLET].
+  Lighting: [FÉNY], soft natural shadow under the product.
+  Composition: the product is centered and fills about 60% of the frame, entire product visible, generous empty space around it.
+  Style: realistic commercial e-commerce photography, sharp focus on the product, accurate materials and true-to-life colors.
+
+  Do not include: text, logos, watermarks, hands, people, extra props, or any object that was not described.
+fields_en:
+  - field: "TERMÉK"
+    label: "Product"
+    value: "a matte white ceramic coffee mug with a rounded handle"
+  - field: "NÉZŐPONT"
+    label: "Viewpoint"
+    value: "the front, slightly from the side and slightly from above"
+  - field: "HÁTTÉR"
+    label: "Background"
+    value: "plain warm light grey"
+  - field: "FELÜLET"
+    label: "Surface"
+    value: "a light oak tabletop"
+  - field: "FÉNY"
+    label: "Lighting"
+    value: "soft daylight from the left, as if next to a large window"
+example_input:
+- field: TERMÉK
+  value: matt fehér kerámia kávésbögre lekerekített füllel
+- field: NÉZŐPONT
+  value: "elölről, kissé oldalról és enyhén felülről"
+- field: HÁTTÉR
+  value: "egyszínű, meleg világosszürke"
+- field: FELÜLET
+  value: világos tölgyfa asztallap
+- field: FÉNY
+  value: "balról érkező lágy nappali fény, mint egy nagy ablak mellett"
+why: |
+  A képgenerálók a hiányzó részleteket maguktól töltik ki, és ettől lesz a kép „majdnem jó”. A prompt ezért külön mondatban rögzíti a hátteret, a felületet, a fényt és a kompozíciót, a végén pedig tiltólistát ad a leggyakoribb hívatlan elemekről.
+
+  A 60 százalékos kitöltés és az üres tér azért fontos, mert így a képet utólag bármilyen arányra meg tudod vágni.
+pitfalls:
+- "A generált kép nem a saját terméked fotója, csak hasonlít rá. Webshopban a valódi termék képét használd; az AI-kép hangulatképnek, vázlatnak vagy háttérnek való."
+- "Ha a saját termékfotódat töltöd fel, és arra kérsz új hátteret, a modell átrajzolhatja a feliratot és a részleteket. Nagyítsd ki és ellenőrizd."
+tool_tips:
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."
+- tool: ChatGPT és Gemini
+  tip: "Feltöltheted a saját termékfotódat is, és kérheted: „a termék maradjon pontosan ugyanilyen, csak a hátteret cseréld le”."
+follow_ups:
+- "Ugyanez a termék és fény, de életképként: a bögre egy reggelizőasztalon, elmosódott konyhai háttérrel."
+- "Készíts három változatot más háttérszínnel: zsályazöld, homok, antracit."
+images:
+  - src: /assets/samples/termekfoto-webshopba.webp
+    thumb: /assets/samples/termekfoto-webshopba-s.webp
+    alt: "Fehér kerámiabögre „Te logód” felirattal világos fa asztallapon, semleges szürke háttér előtt"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 1280

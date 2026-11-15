@@ -1,0 +1,88 @@
+title: Karácsonyi menü ütemtervvel és bevásárlólistával
+seo_title: Karácsonyi menü tervező ütemtervvel
+summary: 'Megtervezi a szentestei vagy ünnepi ebédet a vendégek és az étkezési megkötések szerint, majd visszafelé ütemezi: mit készíts el előző nap, mi megy a sütőbe és mikor, hogy ne a konyhában töltsd az estét.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- menü
+- főzés
+- ütemterv
+- bevásárlólista
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:01"
+updated: '2026-11-15'
+prompt: |
+  Tervezd meg az ünnepi menümet úgy, hogy a főzés ne vegye el az ünnepet.
+
+  Melyik alkalom, és mikor ülünk asztalhoz: [ALKALOM ÉS IDŐPONT]
+  Hányan leszünk, felnőttek és gyerekek: [LÉTSZÁM]
+  Étkezési megkötések, allergiák, amit valaki nem eszik: [MEGKÖTÉSEK]
+  Ami nálunk hagyomány, és nem maradhat ki: [HAGYOMÁNYOS FOGÁSOK]
+  A konyhám adottságai (sütők, főzőlapok, hűtő mérete): [KONYHA]
+  Mennyire vagyok gyakorlott, és segít-e valaki: [GYAKORLAT ÉS SEGÍTSÉG]
+  Keret, ha van: [KERET]
+
+  Ezt kérem:
+  1. Menüjavaslat: előétel vagy leves, főétel körettel, desszert. A hagyományos fogások maradjanak, a többit hozzájuk igazítsd. A megkötésekhez jelöld, ki mit ehet, és hol kell külön adag.
+  2. Ütemterv visszafelé az asztalhoz üléstől: mit lehet két nappal előtte, előző nap, aznap délelőtt, és az utolsó órában. Időpontokkal.
+  3. Sütő- és főzőlap-beosztás: mi mikor foglalja, hogy ne torlódjon.
+  4. Bevásárlólista bolti részlegek szerint, mennyiségekkel a létszámra. Jelöld, mit érdemes korán megvenni, és mit csak frissen.
+  5. Mit adhatok ki másnak: feladatok, amelyeket egy segítő vagy egy gyerek is megcsinál.
+  6. Mentőöv: mit tegyek, ha valami nem sikerül vagy csúszik.
+
+  Receptet most ne írj, csak a fogások nevét és a lényegi tudnivalót. Ételallergiánál jelezd, hogy az összetevőket a csomagoláson ellenőrizni kell.
+example_input:
+- field: ALKALOM ÉS IDŐPONT
+  value: Szenteste, december 24., 18 órakor
+- field: LÉTSZÁM
+  value: 6 felnőtt, 2 gyerek
+- field: MEGKÖTÉSEK
+  value: A sógornőm vegetáriánus, az egyik gyerek nem eszik halat
+- field: HAGYOMÁNYOS FOGÁSOK
+  value: Halászlé és bejgli
+- field: KONYHA
+  value: Egy sütő, négy főzőlap, átlagos hűtő
+- field: GYAKORLAT ÉS SEGÍTSÉG
+  value: Közepesen gyakorlott; a férjem segít, a gyerekek teríthetnek
+- field: KERET
+  value: Nincs szigorú keret
+example_tool: Claude
+example_output: |
+  **1. Menü**
+  - **Leves:** halászlé. *Külön:* a vegetáriánus vendégnek és a halat nem evő gyereknek zöldségkrémleves (előző nap elkészíthető).
+  - **Főétel:** rántott hal és sült pulykamell, majonézes burgonyasaláta. *Vegetáriánus:* rántott sajt vagy karfiol ugyanabban a panírban, külön olajban.
+  - **Desszert:** bejgli (kész vagy előre megsütve), mellé narancsos gyümölcssaláta.
+
+  **2. Ütemterv**
+  - **December 22.:** bejgli megsütése vagy megvétele. Nagybevásárlás a tartós dolgokból.
+  - **December 23.:** burgonyasaláta (egy nap alatt összeérik), zöldségkrémleves, halászlé alaplé. Hal megvétele.
+  - **December 24., 10:00:** panírozás, lefedve a hűtőbe. Gyümölcssaláta.
+  - **16:30:** pulykamell a sütőbe.
+  - **17:15:** halászlé befejezése a hallal.
+  - **17:30:** rántani valók sütése, először a vegetáriánus adag.
+  - **18:00:** asztalhoz ülés.
+
+  **3. Sütő:** csak a pulyka használja, 16:30 és 17:45 között. A bejglit emiatt kell előre megsütni.
+
+  **5. Kiadható:** terítés (gyerekek), burgonyahámozás és rántás felügyelete (férjed).
+
+  **6. Mentőöv:** ha a halászlé csúszik, a krémleves mindenkinek elég első fogásnak.
+
+  *A vegetáriánus adagot külön olajban süsd, és a kész termékek összetevőit nézd meg a csomagoláson.*
+why: |
+  Az ünnepi főzés nehézsége az időzítés. Ha az asztalhoz ülés időpontjától visszafelé tervezel, kiderül, mi készülhet el előző nap, és az is, hogy egy sütővel mi fér bele.
+
+  A megkötések a menü szintjén dőlnek el, így nem az utolsó pillanatban kell külön ételt rögtönözni annak, aki valamit nem eszik.
+pitfalls:
+- 'Ételallergiánál a modell javaslata nem elég: az összetevőket és a nyomokban előforduló allergéneket mindig a csomagoláson ellenőrizd.'
+- A sütési idők a te sütődtől és az adag méretétől függnek; az ütemtervbe tegyél negyedóra tartalékot.
+- A mennyiségek becslések. Ha a család nagyevő, a köretből számolj többet.
+follow_ups:
+- Írd meg a zöldségkrémleves és a burgonyasaláta receptjét nyolc főre.
+- 'Készíts a bevásárlólistából két külön listát: mit veszek meg 22-én, és mit 23-án.'

@@ -1,0 +1,22 @@
+title: "AI promptok tartalomkészítőknek"
+short: "Tartalomkészítőknek"
+seo_title: "AI promptok tartalomkészítőknek: poszt, videó, kép"
+description: "Instagram-poszt, rövid videó, YouTube-indexkép, tartalomnaptár, borítókép és hírlevél: válogatott AI promptok közösségimédia-kezelőknek."
+order: 6
+updated: "2026-11-15"
+prompts: [kozossegi-media-tartalomnaptar, instagram-poszt-szovege, rovid-video-forgatokonyve, youtube-indexkep, kozossegi-poszt-hatterkep, blogcikk-boritokep, plakat-hatter-szoveghellyel, hirlevel-targysorok, hirdetesszoveg-harom-szogbol, cikkbrief-keresesi-szandekra, meglevo-cikk-frissitese, vasarloi-persona-adatokbol]
+intro: |
+  A tartalomkészítés nehezebb fele nem a megírás, hanem az, hogy minden héten legyen miről írni, és az összeálljon valamilyen rendszerré. Ez a válogatás a teljes folyamatot lefedi az ötlettől a kész posztig.
+
+  ## A munkafolyamat
+
+  1. **Tervezés:** tartalomnaptár a céljaidhoz és a közönségedhez igazítva.
+  2. **Szöveg:** képaláírás három nyitással, rövid videó forgatókönyve másodpercre bontva, hírlevéltárgyak.
+  3. **Látvány:** indexkép, poszt-háttér, borítókép, plakátalap, mindegyiken kijelölt hellyel a feliratnak.
+  4. **Hosszabb tartalom:** cikkbrief a keresési szándék alapján, meglévő cikk frissítése.
+
+  A promptok közös vonása, hogy több változatot kérnek. Közösségi médiában úgysem tudod előre, melyik nyitás működik, ezért érdemes tesztelni.
+outro: |
+  ## Egy fontos különbség
+
+  A szöveget és a képet az AI gyorsan elkészíti, a hangodat viszont nem ismeri. Mielőtt bármit kiteszel, olvasd fel: ha nem úgy hangzik, ahogy te beszélsz, írd át. A képekre a feliratot utólag tedd rá, mert a magyar, ékezetes szöveget a képgenerálók gyakran elrontják.

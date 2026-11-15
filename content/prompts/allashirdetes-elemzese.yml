@@ -1,0 +1,59 @@
+title: Álláshirdetés kielemzése jelentkezés előtt
+summary: "Mit kér valójában a hirdetés, mi belőle a kötelező és mi a kívánságlista, mennyire illesz rá, és milyen kulcsszavak kerüljenek az önéletrajzodba?"
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [álláshirdetés, jelentkezés, kulcsszavak]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Elemezd ezt az álláshirdetést egy jelentkező szemszögéből. Tapasztalt toborzóként mondd el, mit olvasol ki belőle.
+
+  A hirdetés szövege: [HIRDETÉS]
+  A tapasztalatom röviden: [HÁTTEREM]
+  Ami nekem fontos egy munkahelyen: [SZEMPONTJAIM]
+
+  Add meg:
+  1. Három mondatban: mit csinálna az, akit felvesznek, a hétköznapokban.
+  2. Az elvárásokat két csoportban: ami valószínűleg kizáró feltétel, és ami inkább kívánságlista. Indokold a hirdetés megfogalmazásával.
+  3. Táblázatot: elvárás, van-e rá fedezetem a megadott tapasztalatból (igen, részben, nem).
+  4. Tíz kulcsszót vagy kifejezést a hirdetésből, amelyet érdemes az önéletrajzomban használnom, ha igaz rám.
+  5. Figyelmeztető jeleket: homályos megfogalmazás, túl sok szerep egy állásban, hiányzó információ (bérsáv, munkarend).
+  6. Öt kérdést, amelyet az interjún érdemes feltennem.
+
+  Csak a hirdetés szövegéből következtess. A cégről, a bérről vagy a munkakörülményekről ne állíts semmit, ami nincs benne.
+example_input:
+  - field: HIRDETÉS
+    value: "Marketing asszisztenst keresünk fiatalos csapatunkba! Feladatok: közösségi média kezelése, hírlevelek, rendezvények támogatása, grafikai anyagok készítése, weboldal frissítése, adminisztráció. Elvárás: felsőfokú végzettség, 1-2 év tapasztalat, kiváló kommunikáció, Canva és Excel ismeret, angol előny. Amit kínálunk: versenyképes fizetés, családias légkör."
+  - field: HÁTTEREM
+    value: "Kommunikáció szakos diplomám van, egy évig gyakornok voltam egy ügynökségnél, főleg posztokat és hírleveleket írtam."
+  - field: SZEMPONTJAIM
+    value: "Tanulni szeretnék, és ne kelljen rendszeresen túlórázni."
+example_tool: Claude
+example_output: |
+  **A hétköznapok:** posztokat és hírleveleket írsz, egyszerű grafikákat készítesz Canvában, frissíted a weboldalt, és besegítesz a rendezvényeknél. A feladatlista széles, tehát valószínűleg te leszel az egyetlen marketinges, vagy egy nagyon kis csapat tagja.
+
+  **Elvárások**
+  - Valószínűleg kizáró: felsőfokú végzettség, 1-2 év tapasztalat, Canva.
+  - Kívánságlista: angol („előny”), Excel.
+
+  | Elvárás | Fedezet |
+  |---|---|
+  | Közösségi média, hírlevél | igen |
+  | Grafikai anyagok, Canva | részben, ha használtad |
+  | Weboldal frissítése | nem derül ki |
+  | 1-2 év tapasztalat | részben (egy év gyakornokság) |
+
+  **Figyelmeztető jelek:** hat különböző feladatkör egy asszisztensi állásban; nincs bérsáv, a „versenyképes fizetés” semmit nem mond; a munkarendről és az otthoni munkáról nincs szó.
+
+  **Kérdések az interjúra:** Hány fős a marketingcsapat, és kinek jelentenék? A rendezvények hétvégére vagy estére esnek? [...]
+why: |
+  A hirdetések kívánságlisták, és a jelentkezők, különösen a pályakezdők, gyakran azért nem jelentkeznek, mert nem felelnek meg minden pontnak. A kizáró és a kívánt feltételek szétválasztása reálisabb képet ad.
+
+  A figyelmeztető jelek és az interjúkérdések arra szolgálnak, hogy te is válogass, ne csak téged válogassanak.
+pitfalls:
+  - "A kizáró és nem kizáró besorolás következtetés, nem tény. Ha egy feltétel közel van, jelentkezz, és az interjún kérdezz rá."
+  - "A kulcsszavakat csak akkor vedd át, ha tényleg igazak rád. A betanult szavak az első szakmai kérdésnél lelepleződnek."
+follow_ups:
+  - "Írd át az önéletrajzom összefoglalóját ehhez a hirdetéshez igazítva."
+  - "Hogyan válaszoljak, ha megkérdezik a bérigényemet, és nincs megadva sáv?"

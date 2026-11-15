@@ -1,0 +1,86 @@
+title: Újévi fogadalomból megvalósítható terv
+seo_title: 'Újévi fogadalom terv: hogyan tartsd be'
+summary: 'A homályos fogadalmat apró, mérhető szokássá bontja: mit csinálsz pontosan, mikor, mi a legkisebb változat a rossz napokra, és mi történik, ha kimarad. Februárra is kitart.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- újév
+- fogadalom
+- szokás
+- célok
+- tervezés
+published: '2026-11-15'
+published_at: "2026-11-15T19:37:04"
+updated: '2026-11-15'
+prompt: |
+  Segíts az újévi fogadalmamból olyan tervet csinálni, amely februárban is működik.
+
+  A fogadalmam, ahogy most megfogalmaznám: [FOGADALOM]
+  Miért fontos ez nekem: [MIÉRT]
+  Próbáltam-e már, és min bukott el: [KORÁBBI PRÓBÁLKOZÁS]
+  Hogy néz ki egy átlagos hetem: [HETI REND]
+  Mi szokott közbejönni: [AKADÁLYOK]
+  Ki vagy mi segíthet: [TÁMOGATÁS]
+
+  Ezt kérem:
+  1. A fogadalom átfogalmazva egyetlen konkrét, megfigyelhető cselekvésre: mit, mikor, hol, mennyit.
+  2. Belépő szint: az a legkisebb változat, amelyet a legrosszabb napomon is megcsinálok két perc alatt.
+  3. Horgony: melyik meglévő szokásom után következzen, hogy ne kelljen rá emlékezni.
+  4. Heti terv az első négy hétre, fokozatos emeléssel. Az első hét legyen szándékosan könnyű.
+  5. Ha-akkor tervek a megnevezett akadályokra.
+  6. Kimaradási szabály: mi történik, ha egy nap vagy egy hét kimarad, és hogyan indulok újra bűntudat nélkül.
+  7. Mérés: egyetlen egyszerű jelölés, amelyet naponta vezetek.
+  8. Őszinte megjegyzés: ha a fogadalom túl nagy vagy több célt zsúfol egybe, mondd meg, és javasolj egyet.
+
+  Ne adj motivációs szöveget. Egészségügyi célnál (fogyás, edzés, leszokás) jelezd, hogy a mértéket és a módszert érdemes orvossal vagy szakemberrel egyeztetni.
+example_input:
+- field: FOGADALOM
+  value: Jövőre többet fogok olvasni
+- field: MIÉRT
+  value: Esténként csak a telefont görgetem, és rosszul alszom tőle
+- field: KORÁBBI PRÓBÁLKOZÁS
+  value: Tavaly 30 könyvet akartam elolvasni, februárra abbahagytam
+- field: HETI REND
+  value: Munka 9-től 5-ig, este vacsora, aztán kanapé és telefon; 11 körül fekszem
+- field: AKADÁLYOK
+  value: Fáradt vagyok este; a telefon kéznél van
+- field: TÁMOGATÁS
+  value: A párom is szívesen olvasna
+example_tool: Claude
+example_output: |
+  **1. Átfogalmazva:** hétköznap esténként 22:15-kor az ágyban olvasok egy papírkönyvet 15 percig.
+
+  **2. Belépő szint:** egyetlen oldal. Ha azt elolvastad, a nap teljesítve.
+
+  **3. Horgony:** fogmosás után. A könyv a párnádon van, a telefon a nappaliban töltődik.
+
+  **4. Az első négy hét**
+  - 1. hét: naponta 5 perc vagy egy oldal. Szándékosan kevés.
+  - 2. hét: 10 perc.
+  - 3-4. hét: 15 perc.
+
+  **5. Ha-akkor**
+  - Ha túl fáradt vagyok, akkor egy oldalt olvasok, és leteszem.
+  - Ha a telefon a kezemben van az ágyban, akkor kiviszem a nappaliba, és visszajövök a könyvhöz.
+
+  **6. Kimaradási szabály:** egy kihagyott nap nem számít. Kettő egymás után már jelzés: a harmadik napon a belépő szinttel indulsz újra, nem a 15 perccel.
+
+  **7. Mérés:** egy pipa a naptárban minden olvasós estén.
+
+  **8. Megjegyzés:** a tavalyi „30 könyv” eredménycél volt, amely februárra behozhatatlannak tűnt. A mostani terv a szokásról szól; hogy hány könyv lesz belőle, az a végén derül ki. A pároddal megbeszélhetitek, hogy ugyanakkor olvastok.
+why: |
+  A fogadalmak többsége azért bukik el, mert eredményt tűz ki, nem cselekvést, és az első kihagyás után az ember feladja. A terv ezért egy konkrét időponthoz és egy meglévő szokáshoz köti a cselekvést.
+
+  A belépő szint és a kimaradási szabály arra a napra készül, amikor nincs kedved. Ezek tartják életben a szokást akkor is, amikor a lelkesedés elmúlt.
+pitfalls:
+- Egyszerre egy szokást vezess be. Ha öt fogadalmad van, válaszd ki a legfontosabbat.
+- Fogyás, intenzív edzés vagy leszokás esetén a mértéket egyeztesd orvossal; a modell nem ismeri az egészségi állapotodat.
+- A terv az első hétben nevetségesen könnyűnek fog tűnni. Ez szándékos, ne emeld meg előre.
+follow_ups:
+- Készíts nyomtatható havi naptárat a pipákhoz, januárra.
+- Négy hét eltelt, 20 napból 14-szer olvastam. Hogyan emeljem?

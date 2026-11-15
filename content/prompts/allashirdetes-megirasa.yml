@@ -1,0 +1,77 @@
+title: Álláshirdetés megírása
+summary: "Őszinte, konkrét álláshirdetés közhelyek nélkül: mit csinál majd az új kolléga, mit várunk, mit adunk, és kinek nem való a pozíció. Bérsávval, diszkriminatív kikötések nélkül."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [toborzás, álláshirdetés, hr, felvétel]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj álláshirdetést.
+
+  Pozíció és a cég, röviden: [POZÍCIÓ ÉS CÉG]
+  Mit csinál majd az új kolléga egy átlagos héten: [FELADATOK]
+  Ami nélkül nem megy (valóban kötelező), és ami előny: [ELVÁRÁSOK]
+  Amit kínálunk, konkrétan (bérsáv, munkarend, helyszín, juttatások): [AJÁNLAT]
+  Ami nehéz vagy kevésbé vonzó ebben a munkában: [NEHÉZSÉGEK]
+  A jelentkezés módja és a kiválasztás lépései: [FOLYAMAT]
+
+  Szerkezet:
+  1. Cím: a pozíció közérthető neve, szükség esetén helyszínnel.
+  2. Bevezető két mondatban: mit fog csinálni, és miért számít ez.
+  3. „Ezt csinálnád nálunk”: 4-6 konkrét pont igékkel.
+  4. „Akit keresünk”: legfeljebb 4 kötelező és 3 előnyként jelölt elvárás.
+  5. „Amit adunk”: a megadott konkrétumok, bérsávval.
+  6. „Kinek nem ajánljuk”: a megadott nehézségek őszintén.
+  7. Jelentkezés és a folyamat lépései, várható időtartammal.
+
+  Szabályok: ne használj közhelyet („fiatalos csapat”, „versenyképes fizetés”, „dinamikus környezet”). Ne legyen benne életkorra, nemre, családi állapotra vagy más védett tulajdonságra utaló elvárás vagy megfogalmazás. Ne találj ki juttatást. Legfeljebb 300 szó, tegező hangnemben.
+example_input:
+  - field: POZÍCIÓ ÉS CÉG
+    value: "Ügyfélszolgálati munkatárs egy 12 fős, bútorokat árusító webshopnál, Budapesten"
+  - field: FELADATOK
+    value: "Napi 30-40 e-mail és chat megválaszolása, szállítási időpontok egyeztetése a futárcéggel, reklamációk kezelése, heti jelentés a visszatérő gondokról"
+  - field: ELVÁRÁSOK
+    value: "Kötelező: hibátlan magyar helyesírás, türelmes írásbeli kommunikáció. Előny: webshopos tapasztalat, angol alapszint"
+  - field: AJÁNLAT
+    value: "Bruttó 520-600 ezer Ft, heti 2 nap otthonról, 8-16 óráig, cafeteria évi 300 ezer Ft"
+  - field: NEHÉZSÉGEK
+    value: "Novemberben és decemberben nagy a terhelés, és sok a dühös ügyfél a késő szállítások miatt"
+  - field: FOLYAMAT
+    value: "Önéletrajz e-mailben, 20 perces telefonbeszélgetés, majd egy fizetett próbanap; 2 héten belül döntünk"
+example_tool: Claude
+example_output: |
+  **Ügyfélszolgálati munkatárs (Budapest, heti 2 nap otthonról)**
+
+  Te leszel az, akivel a vásárlóink beszélnek, amikor kérdésük vagy gondjuk van a rendelésükkel. Rajtad múlik, hogy egy késő kanapéból bosszúság vagy visszatérő vevő lesz.
+
+  **Ezt csinálnád nálunk**
+  - Naponta 30-40 e-mailre és chatüzenetre válaszolsz.
+  - Szállítási időpontokat egyeztetsz a futárcéggel.
+  - Reklamációkat kezelsz az elejétől a lezárásig.
+  - Hetente összefoglalod, milyen gondok ismétlődnek, hogy javítani tudjunk rajtuk.
+
+  **Akit keresünk**
+  - Hibátlan a helyesírásod, és türelmesen, érthetően fogalmazol írásban.
+  - Előny, ha dolgoztál már webshopnál, és ha angolul alapszinten megérteted magad.
+
+  **Amit adunk**
+  - Bruttó 520-600 ezer forint, tapasztalattól függően.
+  - Munkaidő 8-tól 16 óráig, heti két nap otthonról.
+  - Évi 300 ezer forint cafeteria.
+
+  **Kinek nem ajánljuk**
+  Novemberben és decemberben nagy a terhelés, és a késő szállítások miatt sok az ideges vásárló. Ha ez megviselne, ez a munka nem neked való.
+
+  **Jelentkezés**
+  Küldd el az önéletrajzodat e-mailben. Ezután egy 20 perces telefonbeszélgetés és egy fizetett próbanap következik. Két héten belül választ adunk.
+why: |
+  Az álláshirdetések többsége felcserélhető, mert ugyanazokból a közhelyekből áll. Ez a prompt konkrétumokat kér be, és név szerint kitiltja a leggyakoribb üres fordulatokat.
+
+  A „Kinek nem ajánljuk” szakasz szokatlan, de hasznos: aki ennek ismeretében jelentkezik, kisebb eséllyel megy el három hónap után.
+pitfalls:
+  - "Az álláshirdetésekre jogi szabályok vonatkoznak (egyenlő bánásmód, és egyre több helyen a bérsáv közlése). A végső szöveget ezek ismeretében nézd át."
+  - "A bérsávot és a juttatásokat csak akkor írd ki, ha a cég valóban ezt adja; a hirdetés ígéretnek számít a jelölt szemében."
+follow_ups:
+  - "Írj a hirdetés alapján öt kérdést a 20 perces telefonbeszélgetéshez."
+  - "Rövidítsd le 80 szóra, közösségimédia-poszthoz."

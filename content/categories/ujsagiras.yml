@@ -1,0 +1,12 @@
+title: Újságírás
+seo_title: AI promptok újságíróknak
+description: "AI promptok újságíróknak és szerkesztőknek: sajtóközleményből hír, interjú előkészítése, cím és lead, tényellenőrzési terv, átirat szerkesztése, szerkesztői átnézés."
+teaser: "hír, interjú, tényellenőrzés"
+icon: news
+image: /assets/topics/ujsagiras.png
+order: 10.7
+group: munka
+intro: |
+  Az AI az újságírásban segédszerkesztő, nem forrás és nem szerző. Jól rendszerez, kigyűjti egy szövegből az ellenőrizendő állításokat, kérdéssort állít össze, és észreveszi, hol hiányzik a másik fél. Tényt viszont nem ellenőriz megbízhatóan, és ha hagyod, kitalál idézetet, számot vagy forrást.
+
+  Az itt található promptok ezért szigorú szabályokkal dolgoznak: csak a megadott anyagból, idézetet nem írnak és nem csiszolnak, a tényeket nem javítják a saját tudásukból. Az ellenőrzés, a forrásvédelem és a felelősség a tiéd marad. Meg nem jelent vagy bizalmas anyagot csak olyan eszközbe illessz be, amelyet a szerkesztőséged engedélyez, és nézd meg a lapod szabályait az AI használatának jelöléséről.

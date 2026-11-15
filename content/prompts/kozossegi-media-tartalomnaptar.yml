@@ -1,0 +1,63 @@
+title: Közösségimédia-tartalomnaptár négy hétre
+summary: "Négyhetes posztterv a saját témáidból és kapacitásodból: tartalmi pillérek, posztötletek formátummal és céllal, valamint jelzés, melyik poszthoz kell tőled anyag."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [közösségi média, tartalomnaptár, tervezés, poszt]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts négyhetes közösségimédia-tartalomnaptárt.
+
+  Vállalkozás és amit kínál: [VÁLLALKOZÁS]
+  Célcsoport: [CÉLCSOPORT]
+  Platformok és heti posztszám: [PLATFORMOK ÉS GYAKORISÁG]
+  A hónap üzleti célja: [CÉL]
+  Ami tényleg rendelkezésre áll (fotók, vevői történetek, szakértelem, idő): [ERŐFORRÁSOK]
+  Fontos dátumok a hónapban: [DÁTUMOK]
+
+  1. Határozz meg 3-4 tartalmi pillért, mindegyiknél egy mondatban, hogyan szolgálja az üzleti célt.
+  2. Készíts táblázatot: hét, nap, platform, pillér, posztötlet egy mondatban, formátum, a poszt célja (elérés, bizalom, eladás), és mit kell hozzá előkészítenem.
+  3. Jelöld meg azt a három posztot, amelyik a legtöbb munkát igényli, és mindegyikhez adj egyszerűbb tartalékötletet.
+
+  Szabályok: csak olyan posztot tervezz, amihez a megadott erőforrások elegendők. Ne találj ki akciót, eredményt, vevői idézetet vagy eseményt. Az eladó posztok aránya ne haladja meg az egyharmadot. Kész posztszöveget most ne írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kétfős kézműves szappanműhely, webshoppal"
+  - field: CÉLCSOPORT
+    value: "25-45 éves nők, akiket érdekel a természetes kozmetikum és az ajándékozás"
+  - field: PLATFORMOK ÉS GYAKORISÁG
+    value: "Instagram heti 3, Facebook heti 1"
+  - field: CÉL
+    value: "Karácsonyi ajándékcsomagok előrendelése"
+  - field: ERŐFORRÁSOK
+    value: "Saját fotók a műhelyről és a termékekről, heti kb. 3 óra, 4 vevői vélemény engedéllyel"
+  - field: DÁTUMOK
+    value: "December 6. Mikulás, december 15. az utolsó rendelési nap karácsonyra"
+example_tool: Claude
+example_output: |
+  **Tartalmi pillérek**
+  - *Így készül:* műhelyképek; megmutatja, miért kézműves az ár.
+  - *Ajándékötlet:* a csomagok bemutatása helyzetekhez kötve (tanárnak, anyósnak).
+  - *Vevői hang:* a négy engedélyezett vélemény.
+  - *Tudnivalók:* rendelési határidők, csomagolás.
+
+  | Hét | Nap | Platform | Pillér | Ötlet | Formátum | Cél | Előkészítés |
+  |---|---|---|---|---|---|---|---|
+  | 1 | H | Instagram | Így készül | A levendulaszappan öntése | 3 képes lapozó | bizalom | 3 fotó a műhelyben |
+  | 1 | Sze | Instagram | Ajándékötlet | „Tanárnak 5000 Ft alatt” csomag | kép | eladás | csomagfotó |
+  | 1 | P | Facebook | Tudnivalók | Utolsó rendelési nap: dec. 15. | kép szöveggel | eladás | nincs |
+
+  [...]
+
+  **A három legmunkásabb poszt:** a 2. heti videó a csomagolásról (tartalék: 4 fotó sorozatban) [...]
+why: |
+  A sablon-tartalomnaptárak azért maradnak fiókban, mert olyan posztokat írnak elő, amikhez nincs anyagod vagy időd. Itt az erőforrások mezője a szűrő: a modell csak azt tervezheti be, amit meg is tudsz csinálni.
+
+  Az „előkészítés” oszlopból egyben látszik a heti teendőlista, a tartalékötletek pedig megmentik a hetet, ha közbejön valami.
+pitfalls:
+  - "A modell nem ismeri a platformok aktuális algoritmusát. Az időpontokat és a formátumokat a saját statisztikáid alapján igazítsd."
+  - "Vevői véleményt csak akkor tegyél közzé, ha erre engedélyt kaptál."
+follow_ups:
+  - "Írd meg az első hét három posztjának szövegét, a megadott hangnemben, hashtagek nélkül."
+  - "Rendezd át a naptárt úgy, hogy heti 2 órába beleférjen."

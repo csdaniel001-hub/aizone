@@ -1,0 +1,17 @@
+title: "Saját ajánló, lista teteje: profi promptok"
+active: true
+slot: list_top
+type: banner
+pages: [library, page, tool]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Szakmai munkához keresel?"
+text: "Auditok, elemzések és tervek marketingre, értékesítésre, SEO-ra, vezetésre."
+url: /gyujtemenyek/szakembereknek/
+cta: "Mutasd"
+image: ""
+html: ""
+requires_consent: false

@@ -1,0 +1,12 @@
+title: Képgenerálás
+seo_title: Képgeneráló AI promptok magyarul
+description: "Képgeneráló promptok ChatGPT-hez, Geminihez és Midjourney-hez: filmes jelenet, portré, ételfotó, enteriőr, karakterlap, minta, plakát. Magyarul és angolul."
+teaser: "portré, avatar, fotó"
+icon: image
+image: /assets/topics/kepgeneralas.png
+order: 0.5
+group: kreativ
+intro: |
+  A képgenerálók akkor adnak használható képet, ha a prompt úgy írja le a jelenetet, ahogy egy fotósnak vagy grafikusnak mondanád: **mi van a képen**, **honnan nézzük és milyen objektívvel**, **honnan jön a fény**, **milyen a színvilág és a stílus**, és **mi ne legyen rajta**. Az itteni promptok ezeket külön blokkokban kérik, így egyenként tudod állítani őket.
+
+  A kezdő szintű promptok négy-öt mezővel dolgoznak, a haladó és profi szintűek kameraállást, fénysémát, palettát és szerkezeti szabályokat is rögzítenek. Mindegyik magyarul van, a ChatGPT és a Gemini így is pontosan érti; a Midjourney angolul megbízhatóbb, ezért egy kattintással átválthatsz az angol változatra. Feliratot és valós személyt egyik eszközzel sem érdemes generáltatni: a szöveget utólag tedd a képre, embernek pedig kitalált szereplőt kérj.

@@ -1,0 +1,79 @@
+title: Ügyfélprezentáció az ő gondjából kiindulva
+summary: "Értékesítési bemutató, amely nem a cégtörténettel kezd, hanem az ügyfél helyzetével: diasor a hívásjegyzeteidből, bizonyítékkal, árral és egyértelmű következő lépéssel."
+category: prezentaciok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, értékesítés, ajánlat, ügyfél, B2B]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts ügyfélprezentációt összeállítani. Azt szeretném, hogy az ügyfél magára ismerjen benne, ne egy általános cégbemutatót lásson.
+
+  Az ügyfél és a helyzete, a saját szavaival, ahogy a hívásokon elmondta: [ÜGYFÉL HELYZETE]
+  Kik ülnek a bemutatón, és ki dönt: [RÉSZTVEVŐK]
+  Amit ajánlunk: [AJÁNLATUNK]
+  Bizonyítékaink (referencia, eredmény, próbaidőszak): [BIZONYÍTÉKOK]
+  Ár és feltételek, amit elmondhatok: [ÁR]
+  A várható kifogások: [KIFOGÁSOK]
+  A következő lépés, amit kérni szeretnék: [KÖVETKEZŐ LÉPÉS]
+
+  Kérem:
+  1. Diasort legfeljebb tíz diával, ebben a logikában: az ő helyzete; mibe kerül ez nekik; mit szeretnének elérni; a megoldás az ő esetükre; bizonyíték; hogyan zajlana; ár; következő lépés.
+  2. Minden diánál: cím (állítás, lehetőleg az ügyfél szavaival), tartalom, és egy kérdés, amelyet a diánál felteszek nekik, hogy beszélgetés legyen.
+  3. A rólunk szóló rész egyetlen dia legyen, és ne az első.
+  4. Az árat ne rejtsd a végére apró betűvel: mondd meg, hol és hogyan mutassam be.
+  5. A várható kifogásokhoz egy-egy tartalék diát, amelyet csak akkor nyitok meg, ha felmerül.
+  6. Mondd meg, mi hiányzik: mit nem tudok még az ügyfélről, ami nélkül a bemutató gyenge.
+
+  Csak a megadott tényekből dolgozz. Megtakarítást, megtérülést csak akkor írj számmal, ha megadtam az alapját. Kitalált referenciát ne használj.
+example_input:
+  - field: ÜGYFÉL HELYZETE
+    value: "30 fős könyvelőiroda. „Hó végén mindenki e-mailekben és Excelekben keresi, melyik ügyfél mit nem küldött be.” Két kolléga hetente egy-egy napot tölt sürgetéssel."
+  - field: RÉSZTVEVŐK
+    value: "Az irodavezető (dönt), a két csoportvezető (ők használnák), az informatikus"
+  - field: AJÁNLATUNK
+    value: "Ügyfélportál, ahol a könyvelőiroda ügyfelei feltöltik a bizonylatokat, és automatikus emlékeztetőt kapnak"
+  - field: BIZONYÍTÉKOK
+    value: "Egy 20 fős iroda, ahol fél év alatt a késve beérkező anyagok aránya 40%-ról 15%-ra csökkent; 30 napos próba"
+  - field: ÁR
+    value: "Havi díj felhasználónként, éves szerződés; a pontos összeget elmondhatom"
+  - field: KIFOGÁSOK
+    value: "Az ügyfeleik nem fogják használni; adatbiztonság"
+  - field: KÖVETKEZŐ LÉPÉS
+    value: "30 napos próba az egyik csoporttal"
+example_tool: Claude
+example_output: |
+  | # | Cím | Tartalom | Kérdés nekik |
+  |---|---|---|---|
+  | 1 | „Hó végén mindenki azt keresi, ki mit nem küldött be” | az ő mondatuk, semmi más | „Jól foglaltam össze?” |
+  | 2 | Heti két munkanap megy el sürgetésre | két kolléga, heti egy-egy nap | „Ez az időszak végén több?” |
+  | 3 | Mit szeretnének: a hiányzó anyag magától derüljön ki | a célállapot egy mondatban | „Mi lenne még fontos?” |
+  | 4 | Egy hely, ahová az ügyfél feltölt, és ahol látszik, mi hiányzik | egy képernyőkép a hiánylistáról | „Ki nézné ezt naponta?” |
+  | 5 | Az emlékeztetőt a rendszer küldi, nem a kolléga | a folyamat három lépésben | |
+  | 6 | Egy 20 fős irodánál 40%-ról 15%-ra csökkent a késés | a referencia, fél éves adat | „Önöknél ma mekkora ez az arány?” |
+  | 7 | Így indulna: egy csoport, 30 nap | ütemterv négy hétre | „Melyik csoporttal kezdenék?” |
+  | 8 | Az ár | havi díj felhasználónként, éves szerződés, a pontos összeg nagy betűvel | |
+  | 9 | Kik vagyunk | három sor | |
+  | 10 | Javaslat: 30 napos próba | dátum, felelős mindkét oldalon | „Mikor tudunk indulni?” |
+
+  **Az ár bemutatása:** külön dián, a referencia után, egyetlen számmal. Mondd ki, ne csak mutasd, és utána hallgass.
+
+  **Tartalék diák**
+  - *„Az ügyfeleink nem fogják használni”:* hogyan történik a bevezetés az ő ügyfeleiknél; a referenciairodánál mi segített. Ha erről nincs adatod, szerezd be a bemutató előtt.
+  - *Adatbiztonság:* hol tárolódnak az adatok, ki fér hozzá. Ezt az informatikusnak szánd, és hozz írott anyagot is.
+
+  **Ami hiányzik:** nem tudod, náluk mekkora a késve beérkező anyagok aránya. E nélkül a 6. dia számához nincs mit mérni. Kérdezd meg a bemutató előtt, vagy tedd fel a 6. diánál.
+why: |
+  Az ügyfélprezentációk többsége a cégbemutatóval kezd, és mire a lényeghez ér, a döntéshozó a telefonját nézi. Ha az első dia az ügyfél saját mondata, azonnal figyel, mert róla van szó.
+
+  A diánkénti kérdés a bemutatót beszélgetéssé alakítja, és közben megtudod, amit még nem tudtál. A tartalék diák miatt a kifogás nem meglepetésként ér.
+pitfalls:
+  - "Az ügyfél szó szerinti mondatát csak akkor idézd, ha tényleg így hangzott el; a kiszínezett idézet bizalmat rombol."
+  - "A referencia adatait csak az érintett cég hozzájárulásával használd névvel."
+  - "Ügyféladatot és belső árakat csak a céged által engedélyezett AI-eszközbe írj be."
+tool_tips:
+  - tool: Copilot a PowerPointban
+    tip: "A táblázatot bemásolva kérheted a diák elkészítését a céges sablonban. A címeket utána olvasd át: maradjanak állítások."
+follow_ups:
+  - "Írd meg a tartalék diákat részletesen a két kifogásra."
+  - "Írj rövid e-mailt, amelyben a bemutató előtt bekérem a hiányzó adatot."

@@ -1,0 +1,30 @@
+title: "Ügyféligénytől az ajánlatig"
+topic: "Értékesítés"
+time: "30–50 perc"
+icon: trending
+need: "A hívásjegyzeteid az ügyfélről és az, amit ajánlani tudsz."
+result: "Kérdéslista a következő beszélgetésre, érvtáblázat, elküldhető ajánlat és két utánkövető levél."
+related: [igenyfelmero-hivas-kerdesei, arajanlat-vezetoi-osszefoglaloja, arkifogas-kezelese, ajanlat-utankovetese, targyalas-elokeszitese]
+summary: "A hívásjegyzetből kiindulva kérdések, érvek, elküldhető ajánlat és két utánkövető levél."
+order: 2
+steps:
+  - phase: "Ügyfélhelyzet"
+    title: "Mit tudunk, és mit nem?"
+    prompt: |
+      Nézd át az ügyfélről írt jegyzeteimet úgy, ahogy egy tapasztalt B2B értékesítő tenné. Válaszd szét három csoportra: amit az ügyfél kimondott, amire csak következtetünk, és amit nem tudunk. Írj nyolc kérdést a következő beszélgetésre: a mostani helyzetről, arról, mibe kerül nekik a probléma, a döntés menetéről, és arról, mit tekintenének sikernek. Semmit ne adj az ügyfél szájába, amit nem mondott.
+  - phase: "Illeszkedés"
+    title: "Mire mit tudunk adni?"
+    prompt: |
+      Készíts táblázatot négy oszloppal: az ügyfél gondja, a megoldásunk ide tartozó része, a bizonyíték rá, és amit az ügyfél nyer vele. Ahol nincs bizonyítékunk, írd be, hogy hiányzik. Garanciát és számszerű pénzügyi eredményt csak akkor írj, ha ellenőrzött adat áll mögötte.
+  - phase: "Ajánlat"
+    title: "Elküldhető ajánlat"
+    prompt: |
+      Írj rövid, tárgyszerű kísérőlevelet és egyoldalas ajánlatvázlatot ennek az ügyfélnek. Derüljön ki belőle, hogyan értettük a feladatot, mi tartozik bele és mi nem, hol lesz a díj és az ütemezés (ezt hagyd üresen, én töltöm ki), mi a következő lépés, és mit kell még az ügyfélnek eldöntenie. Hagyd ki az üres jelzőket, és ne sürgesd mesterségesen.
+  - phase: "Kifogások"
+    title: "Válasz a várható ellenvetésekre"
+    prompt: |
+      Írd össze az öt legvalószínűbb kifogást, és mindegyikre adj választ. Minden válasz kérdéssel induljon, amely tisztázza, mi áll a kifogás mögött. Utána jöjjön egy ellenőrizhető érv és egy észszerű következő lépés. Árengedményt ne ajánlj fel magadtól, és ne hivatkozz kitalált referenciára.
+  - phase: "Utánkövetés"
+    title: "Ha nem jön válasz"
+    prompt: |
+      Írj két rövid utánkövető levelet, nyomulás nélkül. Az egyik arra az esetre szóljon, ha az ügyfél nem válaszolt, a másik arra, ha eltolódott a döntés határideje. Adj hozzá egy CRM-be másolható jegyzetet: hol tart az ügy, mi a következő lépés, ki a felelőse. Szólj, ha olyan megkeresést tervezünk, amihez nincs meg az ügyfél hozzájárulása.

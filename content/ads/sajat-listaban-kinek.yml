@@ -1,0 +1,17 @@
+title: "Saját ajánló, kártyák között: válogatások"
+active: true
+slot: list_inline
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Sok a prompt, kevés az idő?"
+text: "Válogatások diákoknak, álláskeresőknek, vállalkozóknak és másoknak."
+url: /gyujtemenyek/
+cta: "Válogatok"
+image: ""
+html: ""
+requires_consent: false

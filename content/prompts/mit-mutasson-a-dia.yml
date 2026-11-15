@@ -1,0 +1,65 @@
+title: Mit mutasson a dia? Vizuális ötletek
+summary: "Felsorolás helyett kép, ábra vagy egyetlen szám: a prompt minden diádhoz megmondja, milyen vizuális elem viszi át az üzenetet, és hogyan készítsd el egyszerűen."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, dia, vizualizáció, ábra, dizájn]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts eldönteni, mit mutassanak a diáim a szöveg helyett. Nem vagyok grafikus, egyszerű megoldásokat keresek.
+
+  A diák címe és mondanivalója sorban: [DIÁK]
+  Közönség és helyzet: [KÖZÖNSÉG]
+  Miben készítem (PowerPoint, Google Diák, Canva): [ESZKÖZ]
+  Ami rendelkezésre áll (adatok, fotók, logók, céges sablon): [ANYAGAIM]
+
+  Kérem, diánként:
+  1. A javasolt vizuális elem típusa: egy nagy szám, diagram (melyik fajta), folyamatábra, összehasonlító táblázat, idővonal, fotó, ikonok vagy csak szöveg. Indokold egy mondatban.
+  2. Pontosan mit mutasson: mi kerül rá, mi a kiemelt rész.
+  3. Hogyan készítem el öt perc alatt az én eszközömben.
+  4. Ha képgenerálót érdemes használni, adj egy rövid képleírást, amelyet beírhatok.
+
+  Szabályok:
+  - Ahol a legjobb megoldás a puszta szöveg vagy egy üres dia egyetlen mondattal, mondd meg; ne erőltess képet mindenhová.
+  - Egy dián egy vizuális elem legyen.
+  - Díszítő stockfotót ne javasolj; a kép vagy magyaráz, vagy bizonyít.
+  - A diagramoknál mondd meg, mit hagyjak le róla (rácsvonal, jelmagyarázat, 3D).
+
+  A végén írd le két-három mondatban, hogyan lesz a diasor egységes: színek száma, betűméret, igazítás.
+example_input:
+  - field: DIÁK
+    value: "1. Egy év alatt megduplázódott a hírlevél-feliratkozók száma; 2. A növekedés három forrásból jött; 3. A megnyitási arány közben nem romlott; 4. Így működik a feliratkoztató folyamat; 5. Jövőre a cél a vásárlássá alakítás"
+  - field: KÖZÖNSÉG
+    value: "Marketingcsapat és a cégvezető, negyedéves beszámoló"
+  - field: ESZKÖZ
+    value: "PowerPoint"
+  - field: ANYAGAIM
+    value: "Havi feliratkozószámok, forrásonkénti bontás, megnyitási arányok; céges sablon két színnel"
+example_tool: Claude
+example_output: |
+  **1. dia, megduplázódott:** *egy nagy szám.* A dia közepén „2×”, alatta kisebb betűvel a két tényleges érték. *Miért:* az állítás egyetlen szám, a diagram csak lassítaná. *Elkészítés:* szövegdoboz, 120 pontos betű, a céges kiemelő színnel.
+
+  **2. dia, három forrás:** *vízszintes oszlopdiagram,* három sávval, a legnagyobb felül és kiemelő színnel, a másik kettő szürke. *Hagyd le:* jelmagyarázat, rácsvonalak, tengelycím; az értéket írd a sávok végére. Kördiagramot ne, három szeletnél is nehezebb összevetni.
+
+  **3. dia, a megnyitási arány nem romlott:** *vonaldiagram* tizenkét hónapra, egyetlen vonallal. A lényeg a lapos vonal, ezért a függőleges tengely nulláról induljon, különben a kis ingadozás drámainak látszik.
+
+  **4. dia, a folyamat:** *folyamatábra* négy dobozzal balról jobbra (űrlap, megerősítő levél, üdvözlő sorozat, heti hírlevél), köztük nyilak. *Elkészítés:* Beszúrás > SmartArt > Folyamat. Ikon nem kell.
+
+  **5. dia, jövő évi cél:** *csak szöveg.* Egyetlen mondat nagy betűvel, üres háttéren. Záró diaként ez erősebb, mint bármilyen kép.
+
+  **Egységesség:** két szín (a céges kiemelő és egy szürke), a kiemelő mindig azt jelöli, amiről éppen beszélsz. A címek mindenhol balra zártak, azonos méretben. Diagramnál és ábránál ugyanaz a betűtípus, legalább 18 pont.
+why: |
+  A diák többsége azért unalmas, mert a szöveg ismétli, amit az előadó mond. A vizuális elem akkor ér valamit, ha olyat mutat, amit szóval nehéz: arányt, változást, sorrendet. A prompt diánként dönt, és azt is megmondja, ha a legjobb megoldás a puszta szöveg.
+
+  A „mit hagyjak le” rész a diagramoknál a legnagyobb javulás: a gyári beállítások tele vannak fölösleges elemmel.
+pitfalls:
+  - "A csonkolt tengely és a 3D diagram torzít. Ha a közönség számokban gondolkodik, ezt észre fogja venni."
+  - "Generált képet csak illusztrációnak használj; adatot vagy valós eseményt ne ábrázolj vele."
+  - "Fotóknál és ikonoknál figyelj a felhasználási jogokra."
+tool_tips:
+  - tool: Copilot a PowerPointban
+    tip: "A megnyitott dián kérheted: „Alakítsd ezt a felsorolást folyamatábrává.” Az eredményt igazítsd a céges sablonhoz."
+follow_ups:
+  - "Írd le pontosan a 2. dia diagramjának beállításait PowerPointban, lépésenként."
+  - "Melyik diagramtípust válasszam? Ehhez nézd meg az adataimat: [ADATOK]."

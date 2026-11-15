@@ -1,0 +1,66 @@
+title: Hosszú e-mail-lánc összefoglalása
+summary: "Húsz válaszos levélváltásból megmondja, mi dőlt el, mi nyitott, és mit várnak tőled. Külön jelzi, ahol a résztvevők mást gondolnak ugyanarról."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [email, összefoglaló, levelezés, teendők]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Foglald össze az alábbi e-mail-láncot. Most kapcsolódom be, és azt kell tudnom, hol tart az ügy, és mi a dolgom.
+
+  Ki vagyok én a levelezésben: [SZEREPEM]
+  Amit már tudok az ügyről: [ELŐZETES TUDÁS]
+
+  A levelezés, időrendben vagy ahogy a levelezőből kimásoltam:
+  """
+  [LEVELEZÉS]
+  """
+
+  A válasz szerkezete:
+  1. Egy mondat: miről szól az ügy, és hol tart most.
+  2. Ami eldőlt: döntések, mellette ki mondta ki és mikor.
+  3. Ami nyitott: megválaszolatlan kérdések, mellette kinek kellene válaszolnia.
+  4. Amit tőlem várnak: konkrét kérések felém, határidővel, ha van. Ha semmit nem kértek tőlem, írd meg azt.
+  5. Nézeteltérések: ahol a résztvevők mást értenek vagy mást akarnak, röviden mindkét álláspont.
+  6. Egy javaslat: mi legyen a következő üzenetem, egy mondatban.
+
+  Szabályok: csak azt írd, ami a levelekben szerepel. Idézett korábbi leveleket ne számolj kétszer. Ha valami csak célzásként hangzik el, jelöld így. Ne minősítsd a résztvevőket. Legfeljebb 200 szó.
+example_input:
+  - field: SZEREPEM
+    value: "Márta vagyok, a pénzügyről; a tizedik levélnél tettek másolatba"
+  - field: ELŐZETES TUDÁS
+    value: "Annyit tudok, hogy új irodabútort rendelünk"
+  - field: LEVELEZÉS
+    value: "Gábor (irodavezető): Két ajánlat jött, az A 2,4 millió, a B 2,9 millió, de a B két héttel hamarabb szállít. | Éva (ügyvezető): Szerintem a B, mert január 10-ig be kell rendezkednünk. | Gábor: Rendben, de a B 50% előleget kér. | Éva: Az előleg oké, ha Márta szerint belefér a decemberi keretbe. | Tamás (IT): A B asztalaiban nincs kábelcsatorna, az külön 180 ezer. | Gábor: Akkor az 3,08 millió összesen. Márta, tudsz nézni keretet péntekig?"
+example_tool: Claude
+example_output: |
+  **1. Hol tart az ügy?**
+  Irodabútor-rendelés két ajánlat közül; a vezetés a drágább, de gyorsabb B felé hajlik, a döntés a pénzügyi kereten múlik.
+
+  **2. Ami eldőlt**
+  - A szállítási határidő számít a legtöbbet: január 10-ig be kell rendezkedni (Éva).
+  - Az 50%-os előleg elvben elfogadható (Éva), feltétellel.
+
+  **3. Ami nyitott**
+  - Belefér-e az előleg a decemberi keretbe? Rád vár.
+  - A kábelcsatorna 180 ezer forintos többletköltségét senki nem hagyta jóvá.
+
+  **4. Amit tőled várnak**
+  Gábor kéri, hogy péntekig nézd meg a keretet. Figyelem: Éva még a 2,9 milliós összeg felére gondolt (1,45 millió), a kábelcsatornával együtt viszont 3,08 millió a teljes összeg, az előleg tehát 1,54 millió.
+
+  **5. Nézeteltérés**
+  Nincs nyílt vita, de Éva jóváhagyása a kábelcsatorna előtti összegre vonatkozott.
+
+  **6. Javasolt következő üzenet**
+  Írd meg péntekig, hogy az 1,54 milliós előleg belefér-e a decemberi keretbe, és kérdezz rá, hogy a kábelcsatornás végösszeget Éva is jóváhagyta-e.
+why: |
+  Egy hosszú levélváltásból az időrendi összefoglaló keveset ér; azt akarod tudni, mi a dolgod. A prompt ezért szerepből indul, és külön pontban szedi ki a neked szóló kéréseket.
+
+  A nézeteltérések pontja olyat is észrevesz, ami fölött az ember átsiklik: a példában a jóváhagyás egy korábbi, alacsonyabb összegre szólt.
+pitfalls:
+  - "A számításokat ellenőrizd. A modell a levelekből szedi össze az összegeket, és elszámolhatja."
+  - "Bizalmas levelezést csak a céged által engedélyezett eszközbe illessz be. A címzettek e-mail-címét nyugodtan törölheted előtte."
+follow_ups:
+  - "Írd meg a javasolt következő üzenetet, röviden és tárgyszerűen."
+  - "Készíts a levelezésből idővonalat dátumokkal, ha később vissza kell keresnem."

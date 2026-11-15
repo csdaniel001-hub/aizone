@@ -1,0 +1,55 @@
+title: Szakdolgozat vázlata és kutatási kérdés
+summary: "Tág témából szűk, megválaszolható kutatási kérdés és fejezetvázlat, amelyből látszik, mit kell elolvasnod és mit kell magadnak megvizsgálnod."
+category: tanulas
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szakdolgozat, kutatási kérdés, egyetem]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megtervezni a szakdolgozatomat. Témavezetőként gondolkodj: kérdezz vissza és szűkíts, de a dolgozatot ne írd meg helyettem.
+
+  Szak és képzési szint: [SZAK]
+  A téma, ami érdekel: [TÉMA]
+  Amihez hozzáférek (adat, cég, interjúalanyok, források): [HOZZÁFÉRÉS]
+  Terjedelem és határidő: [KERETEK]
+
+  Add meg:
+  1. Három lehetséges kutatási kérdést, a legtágabbtól a legszűkebbig. Mindegyiknél egy mondat: megválaszolható-e a kereteim között, és milyen módszerrel.
+  2. A szerinted legjobb kérdéshez fejezetvázlatot, fejezetenként két mondattal és becsült oldalszámmal.
+  3. Mit kell a szakirodalomból megtudnom (témakörök, nem konkrét művek).
+  4. A három legnagyobb kockázatot, ami miatt elakadhat a munka.
+
+  Ne adj meg konkrét szerzőt, címet vagy évszámot forrásként: a szakirodalmat magam keresem meg. Ha valamit a tanszéki szabályzat dönt el, jelezd, hogy azt ott kell megnéznem.
+example_input:
+  - field: SZAK
+    value: "Kereskedelem és marketing alapszak (BA)."
+  - field: TÉMA
+    value: "A közösségi média hatása a vásárlásra."
+  - field: HOZZÁFÉRÉS
+    value: "A nagynéném kézműves szappanokat árul online, megkapom a webshop és az Instagram statisztikáit; kérdőívet is ki tudok küldeni a vevőknek."
+  - field: KERETEK
+    value: "40 oldal, leadás április végén."
+example_tool: Claude
+example_output: |
+  **1. Kutatási kérdések**
+  - Tág: Hogyan hat a közösségi média a vásárlási döntésekre? Nem megválaszolható 40 oldalon, túl általános.
+  - Közepes: Hogyan befolyásolja az Instagram-jelenlét a hazai kézműves kozmetikumok online vásárlását? Kérdőívvel részben megválaszolható, de a minta kicsi lesz.
+  - Szűk: Milyen típusú Instagram-tartalmak után nő a webshop forgalma egy kézműves szappanmárkánál? Megválaszolható: esettanulmány, a statisztikák összevetése és vevői kérdőív.
+
+  **2. Vázlat a szűk kérdéshez**
+  1. Bevezetés (3 oldal): a kérdés, miért érdekes, a dolgozat menete.
+  2. Szakirodalom (10 oldal): a közösségi média szerepe a vásárlási folyamatban, kisvállalkozások tartalommarketingje.
+  3. Módszertan (5 oldal): [...]
+
+  **4. Kockázatok:** egyetlen cég adataiból nem lehet általánosítani, ezt a korlátok között ki kell mondanod. [...]
+why: |
+  A legtöbb szakdolgozat azért akad el, mert a téma túl tág. A három, egyre szűkebb kérdés megmutatja a szűkítés folyamatát, és a hozzáférés mezője miatt a modell olyan kérdést választ, amelyhez tényleg van adatod.
+
+  A forrásokra vonatkozó tiltás szándékos: a modellek hajlamosak nem létező cikkeket idézni, és egy kitalált hivatkozás a dolgozatban súlyos hiba.
+pitfalls:
+  - "A vázlat kiindulópont a témavezetőddel való beszélgetéshez, nem végleges terv. A formai követelményeket a tanszék szabja meg."
+  - "Nézd meg az intézményed szabályát az MI-eszközök használatáról; sok helyen nyilatkozni kell róla."
+follow_ups:
+  - "Írj tíz kérdőívkérdést a szűk kutatási kérdéshez."
+  - "Készíts heti ütemtervet a leadási határidőig."

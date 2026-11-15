@@ -1,0 +1,12 @@
+title: Mindennapok
+seo_title: AI promptok a mindennapokra
+description: "AI promptok otthonra: heti menü, recept, utazási terv, edzésterv, költségvetés, ajándékötlet, köszöntő, esti mese. Kitölthető magyar minták."
+teaser: "főzés, utazás, ajándék"
+icon: clock
+image: /assets/topics/mindennapok.png
+order: 0
+group: alap
+intro: |
+  A legtöbben nem munkára használják az AI-t, hanem hétköznapi kérdésekre: **mit főzzek**, **hova utazzunk**, **mit vegyek ajándékba**, **hogyan írjam meg ezt a levelet**. Ezek a promptok az ilyen helyzetekre készültek.
+
+  Mindegyik rákérdez arra, amit egy jó barát is megkérdezne (mennyi időd van, mennyi pénzed, kinek szól), mert ettől lesz a válasz a tiéd, és nem egy általános lista. Egészségügyi, jogi és pénzügyi kérdésben az AI válasza kiindulópont, nem szakvélemény.

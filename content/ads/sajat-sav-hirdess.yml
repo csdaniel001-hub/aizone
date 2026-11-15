@@ -1,0 +1,17 @@
+title: "Saját ajánló, jobb sáv: hirdetési lehetőség"
+active: true
+slot: rail
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Hirdetési lehetőség
+headline: "Itt a te ajánlatod is megjelenhet"
+text: "Magyar nyelvű, AI iránt érdeklődő olvasók. Írj nekünk a részletekért."
+url: /impresszum/
+cta: "Kapcsolat"
+image: ""
+html: ""
+requires_consent: false

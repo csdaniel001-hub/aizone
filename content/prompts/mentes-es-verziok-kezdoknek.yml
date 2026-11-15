@@ -1,0 +1,71 @@
+title: Mentés és verziók kezdőknek
+summary: "Hogy ne egy rossz változtatás vigye el az egész projektet: egyszerű mentési rend Gittel vagy az eszköz saját visszaállítási pontjaival, parancsokkal és érthető magyarázattal."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [vibe coding, Git, mentés, verziókezelés, GitHub]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kialakítani egy egyszerű mentési rendet a projektemhez. AI-jal építek, és félek, hogy egy rossz változtatás tönkreteszi, ami működik.
+
+  Mivel építek: [ESZKÖZ]
+  Hol van most a projekt (saját gép, böngészős eszköz, GitHub): [HOL VAN]
+  Mennyit tudok a Gitről: [TUDÁSOM]
+  Operációs rendszer: [RENDSZER]
+  Ami eddig a legnagyobb bajt okozta: [EDDIGI BAJ]
+
+  Kérem:
+  1. Magyarázd el egy hétköznapi hasonlattal, mi a mentési pont (commit), és miben más, mint a fájl mentése.
+  2. Adj egy napi rutint legfeljebb öt lépésben: mikor mentsek, mit írjak a mentés mellé, és hogyan lépjek vissza, ha valami elromlott.
+  3. A lépésekhez add meg a pontos parancsot vagy a gombot az én eszközömben, és egy sorban azt, mit csinál.
+  4. Írd le, hogyan kérjem meg a kódoló AI-t, hogy ő mentsen helyettem, és mit ellenőrizzek utána.
+  5. Mondd meg, mi az, ami soha ne kerüljön a mentésbe (jelszavak, kulcsok), és hogyan zárjam ki.
+  6. Adj egy „baj van” lapot: a három leggyakoribb helyzet, és mit tegyek.
+
+  Csak annyit taníts meg, amennyi ehhez kell. Olyan parancsot, amely visszavonhatatlanul töröl, külön figyelmeztetéssel jelölj.
+example_input:
+  - field: ESZKÖZ
+    value: "Cursor"
+  - field: HOL VAN
+    value: "A saját gépemen egy mappában, GitHubon még nincs"
+  - field: TUDÁSOM
+    value: "Hallottam róla, de soha nem használtam"
+  - field: RENDSZER
+    value: "Windows 11"
+  - field: EDDIGI BAJ
+    value: "Az AI átírt három fájlt, elromlott a belépés, és nem tudtam visszacsinálni"
+example_tool: Claude
+example_output: |
+  **Mi a mentési pont?** Olyan, mint a játékokban a mentett állás. A fájl mentése csak a mostani állapotot írja ki; a mentési pont az egész projektről készít fényképet, amelyhez bármikor visszatérhetsz.
+
+  **Napi rutin**
+  1. **Mielőtt bármit kérsz az AI-tól,** nézd meg, tiszta-e a lap: `git status` (megmutatja, van-e el nem mentett változás).
+  2. **Egy kérés, egy változtatás.** Próbáld ki, működik-e.
+  3. **Ha működik, ments:** `git add .` majd `git commit -m "Keresőmező a receptlistán"`. A szöveg azt írja le, mi változott.
+  4. **Ha elromlott, és még nem mentettél:** `git restore .` ⚠️ Ez eldobja az utolsó mentés óta történt összes változtatást, nem vonható vissza.
+  5. **A nap végén** töltsd fel GitHubra: `git push` (ha elvész a géped, a projekt megmarad).
+
+  A Cursorban ugyanez gombokkal: a bal oldali ágacska ikon alatt látod a változásokat, a pipa ment.
+
+  **Az AI-ra bízva:** „Ha a változtatás kész és a tesztek lefutottak, készíts mentési pontot rövid, magyar leírással.” Utána nézd meg a `git log --oneline` listát: ott van-e az új sor.
+
+  **Soha ne kerüljön bele:** a `.env` fájl és minden kulcs. Hozz létre egy `.gitignore` nevű fájlt, és írd bele: `.env`
+
+  **Baj van**
+  - *Elrontott valamit az AI, és már mentettem is:* `git revert HEAD` (új mentésként visszacsinálja az utolsót).
+  - *Nem tudom, mi változott:* `git diff`
+  - *Kulcs került a mentésbe:* a törlés nem elég, a kulcsot a szolgáltatónál cseréld le.
+why: |
+  A te bajod pontosan az, amire a verziókezelés való: ha minden működő lépés után van mentési pont, egy rossz változtatás egy parancs, nem egy elveszett délután. A prompt csak ezt az öt lépést tanítja meg, nem az egész Gitet.
+
+  A visszavonhatatlan parancsok megjelölése azért fontos, mert kezdőként könnyű olyat kiadni, ami éppen a megmenteni kívánt munkát törli.
+pitfalls:
+  - "A böngészős eszközök (Lovable, Bolt, Replit) saját visszaállítási pontokat használnak; ott a parancsok helyett az előzmények menüt keresd."
+  - "A nyilvános GitHub-tárolót bárki látja. Ha nem szánod nyilvánosnak, állítsd privátra."
+tool_tips:
+  - tool: Cursor, Claude Code
+    tip: "Kérd meg az AI-t, hogy magyarázza el, mit csinál egy Git-parancs, mielőtt lefuttatja, különösen a visszaállítóknál."
+follow_ups:
+  - "Vezess végig lépésenként azon, hogyan töltöm fel a projektet először GitHubra."
+  - "Mi az az ág (branch), és mikor éri meg nekem használni?"

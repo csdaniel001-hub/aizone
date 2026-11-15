@@ -1,0 +1,90 @@
+title: Céges karácsonyi üdvözlet ügyfeleknek és partnereknek
+seo_title: Céges karácsonyi üdvözlet ügyfeleknek
+summary: Év végi üdvözletet ír a cég nevében, amely megköszöni a közös munkát egy konkrétummal, közli az ünnepi nyitvatartást, és nem próbál közben eladni. Külön változat a legfontosabb ügyfeleknek.
+category: unnepek
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- céges üdvözlet
+- ügyfél
+- e-mail
+- év vége
+published: '2026-11-15'
+published_at: "2026-11-15T19:34:03"
+updated: '2026-11-15'
+prompt: |
+  Írj év végi üdvözletet a cégünk nevében.
+
+  Cég és amivel foglalkozunk: [CÉG]
+  Kinek megy (ügyfelek, partnerek, beszállítók): [CÍMZETTEK]
+  Mi történt idén, amit megköszönnénk vagy megemlítenénk: [IDEI ÉV]
+  Ünnepi nyitvatartás és elérhetőség: [NYITVATARTÁS]
+  Ki írja alá: [ALÁÍRÓ]
+  Hangnem és megszólítás (tegező vagy magázó): [HANGNEM]
+  Amit ne tartalmazzon: [KERÜLENDŐ]
+
+  Ezt kérem:
+  1. Általános e-mail, legfeljebb 110 szó, tárgysorral. Köszönet egy konkrétummal az idei évből, jókívánság, nyitvatartás egy külön sorban.
+  2. Személyes változat a kiemelt ügyfeleknek, legfeljebb 90 szó, benne egy mező a közös projekt megnevezésére.
+  3. Rövid változat közösségi médiára, legfeljebb 40 szó.
+  4. Három tárgysor-változat.
+
+  Szabályok: ne legyen benne ajánlat, akció vagy „jövőre is számítunk Önre” típusú értékesítési mondat. Vallási utalást csak akkor írj, ha kérem; az „ünnepek” szó mindenkinek megfelel. Kerüld a „szeretetteljes, meghitt, békés” hármast és a „kis csapatunk” fordulatot.
+example_input:
+- field: CÉG
+  value: Tízfős könyvelőiroda
+- field: CÍMZETTEK
+  value: Kb. 180 ügyfél, főleg kisvállalkozások
+- field: IDEI ÉV
+  value: Bevezettük az online számlafeltöltést, az ügyfelek sokat segítettek a tesztelésben
+- field: NYITVATARTÁS
+  value: December 23. és január 2. között zárva; sürgős ügyben az ügyeleti e-mail-címen
+- field: ALÁÍRÓ
+  value: Az iroda vezetője és a csapat
+- field: HANGNEM
+  value: Közvetlen, magázó
+- field: KERÜLENDŐ
+  value: Akció, vallási utalás
+example_tool: Claude
+example_output: |
+  **1. Általános e-mail**
+
+  *Tárgy:* Köszönjük az idei évet
+
+  Tisztelt Ügyfelünk!
+
+  Idén sok mindent kértünk Önöktől: új feltöltőfelületet, új szokásokat, és néha türelmet, amíg mindez összeállt. Köszönjük, hogy végigcsinálták velünk, és hogy a visszajelzéseikkel jobbá tették.
+
+  Kellemes ünnepeket és nyugodt pihenést kívánunk Önnek és munkatársainak!
+
+  **Ünnepi nyitvatartás:** december 23. és január 2. között irodánk zárva tart. Sürgős ügyben az ügyeleti e-mail-címen érnek el minket.
+
+  Üdvözlettel:
+  az iroda vezetője és csapata
+
+  **2. Kiemelt ügyfeleknek**
+  …Külön köszönjük a közös munkát a(z) *(projekt neve)* során; sokat tanultunk belőle…
+
+  **3. Közösségi média**
+  Köszönjük az idei évet minden ügyfelünknek! December 23. és január 2. között pihenünk, januárban újult erővel folytatjuk. Kellemes ünnepeket!
+
+  **4. Tárgysorok**
+  - Köszönjük az idei évet
+  - Év végi köszönet és ünnepi nyitvatartás
+  - Kellemes ünnepeket kívánunk
+why: |
+  A céges üdvözlet akkor hat őszintének, ha valami konkrétat köszön meg, és nem akar közben eladni. A prompt ezért tiltja az ajánlatot, és egy idei eseményt kér alapnak.
+
+  A nyitvatartás külön sorban áll, mert az ügyfélnek ez a gyakorlati információ: januárban ezt fogja visszakeresni.
+pitfalls:
+- Hírlevelet csak annak küldj, akinek jogszerűen küldhetsz. Az ügyfélkapcsolati tájékoztatás és a marketingüzenet nem ugyanaz.
+- A nyitvatartási dátumokat és az ügyeleti elérhetőséget te ellenőrizd; a modell azt írja, amit megadtál.
+- Az ügyfélneveket és a projektneveket ne a modellbe írd, hanem a kész szövegbe illeszd be utólag.
+follow_ups:
+- Írd meg ugyanezt tegező változatban a régi ügyfeleknek.
+- Készíts automatikus válaszüzenetet az ünnepi zárva tartás idejére.

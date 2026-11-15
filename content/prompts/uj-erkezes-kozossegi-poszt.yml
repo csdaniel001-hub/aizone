@@ -1,0 +1,74 @@
+title: Közösségi poszt új érkezésű autóról
+summary: "Friss készlet a Facebookra és az Instagramra: három posztszöveg egy autóról, eltérő megközelítésben, a fotók sorrendjére adott javaslattal, közhelyek és nagybetűs kiabálás nélkül."
+category: autokereskedes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, közösségi média, Facebook, Instagram, poszt]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj közösségimédia-posztot egy újonnan érkezett autóról.
+
+  Az autó adatai és ára: [AUTÓ]
+  Ami különlegessé teszi ezt a darabot: [KÜLÖNLEGESSÉG]
+  Kinek való: [CÉLKÖZÖNSÉG]
+  Platform: [PLATFORM]
+  Milyen fotóim vannak róla: [FOTÓK]
+  A kereskedés hangneme, és amit kerülnénk: [HANGNEM]
+
+  Kérem:
+  1. Három posztszöveget három megközelítésben: tényszerű (adatok elöl), történetmesélő (kinek, milyen élethelyzetre), és kérdéssel induló.
+  2. Mindegyik első sora önmagában is megállja a helyét, mert a többit csak kattintás után látják.
+  3. Az ár és az elérhetőség legyen benne, vagy világos utalás arra, hol található.
+  4. Legfeljebb öt címke (hashtag), köztük a település és a típus.
+  5. Javaslatot a fotók sorrendjére: mi legyen az első kép, és miért.
+  6. Egy rövid választ a leggyakoribb kommentre („Mennyi az annyi?”, „Megvan még?”).
+
+  Kerüld: csupa nagybetű, „ritkaság”, „ilyen nem lesz még egy”, „csak ma”, hacsak nem igaz és nem adtam meg. Az állapotról és az előéletről csak azt írd, amit megadtam. Emojiból legfeljebb kettő legyen egy posztban.
+example_input:
+  - field: AUTÓ
+    value: "2021-es hétüléses családi egyterű, 2.0 dízel, automata, 96 000 km, 9 490 000 Ft"
+  - field: KÜLÖNLEGESSÉG
+    value: "Első tulajdonostól, végig vezetett szervizkönyv, panorámatető, elektromos tolóajtók"
+  - field: CÉLKÖZÖNSÉG
+    value: "Három- vagy többgyerekes családok"
+  - field: PLATFORM
+    value: "Facebook"
+  - field: FOTÓK
+    value: "Külső négy oldalról, belső tér, harmadik üléssor, csomagtartó lehajtott ülésekkel, műszerfal"
+  - field: HANGNEM
+    value: "Közvetlen, tegező, nem harsány"
+example_tool: Claude
+example_output: |
+  **1. Tényszerű**
+  Hét ülés, elektromos tolóajtó, első tulajdonostól.
+  2021-es családi egyterű érkezett: 2.0 dízel, automata, 96 000 km, végig vezetett szervizkönyvvel és panorámatetővel. Ára 9 490 000 Ft. Megnézhető a telephelyünkön, előre egyeztetett időpontban.
+  #családiautó #hétüléses #egyterű #Kecskemét #használtautó
+
+  **2. Történetmesélő**
+  Három gyerekülés egymás mellett, és a nagyszülők is beférnek.
+  Aki próbált már szűk parkolóban gyereket kiemelni az autóból, az tudja, mit ér egy tolóajtó. Ez a 2021-es egyterű elektromosan nyitja mindkét oldalon, a harmadik üléssor pedig felnőttnek is használható. 2.0 dízel, automata, 96 000 km, első tulajdonostól. 9 490 000 Ft.
+
+  **3. Kérdéssel induló**
+  Hány ülés kell egy hosszú hétvégéhez?
+  Ha a válasz több, mint öt, ezt érdemes megnézned: hétüléses egyterű 2021-ből, panorámatetővel, 96 000 kilométerrel, vezetett szervizkönyvvel. 9 490 000 Ft. Írj üzenetet, és egyeztetünk időpontot a próbaútra.
+
+  **Fotók sorrendje:** elsőnek a nyitott tolóajtós oldalnézet menjen, mert az mutatja meg egy pillantásra, miben más ez az autó. Második a harmadik üléssor, harmadik a lehajtott ülésekkel nyitott csomagtartó; a szokásos külső képek utána jöhetnek.
+
+  **Válasz kommentre**
+  - *„Megvan még?”* „Igen, megvan. Írj üzenetet, és mondunk szabad időpontot a megtekintésre.”
+  - *„Mennyi az annyi?”* „9 490 000 Ft az ára; a részletekről és a beszámításról üzenetben vagy személyesen tudunk beszélni.”
+why: |
+  Az autós posztok többsége adatlap, amit a hírfolyamban senki nem olvas végig. Az első sor dönt: annak önmagában kell megmutatnia, miért érdekes ez a darab. A prompt ezért három megközelítést ad, és mindegyiknél az első sorra teszi a hangsúlyt.
+
+  A fotósorrend legalább annyit számít, mint a szöveg: az első kép legyen az, ami ezt az autót megkülönbözteti a többitől.
+pitfalls:
+  - "A posztban leírt adat ugyanúgy kötelez, mint a hirdetés. Elírt kilométer vagy ár kínos és vitát szül."
+  - "A rendszámot a fotókon sok kereskedés kitakarja; döntsd el, nálatok mi a szabály."
+  - "Finanszírozási ajánlatot posztban is csak a kötelező adatokkal tegyél közzé."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "Instagramhoz kérd rövidebbre, és a címkéket a szöveg végére, külön sorba."
+follow_ups:
+  - "Írj ebből 20 másodperces videóforgatókönyvet a tolóajtóról és az üléssorokról."
+  - "Az autó elkelt. Írj rövid posztot, amely megköszöni, és jelzi, hogy hasonlót keresünk."

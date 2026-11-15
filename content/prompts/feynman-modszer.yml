@@ -1,0 +1,52 @@
+title: "Feynman-módszer: magyarázd el te"
+summary: "A modell kíváncsi kezdőt játszik: te magyarázol, ő kérdez, a végén megmutatja, hol akadt el a magyarázatod, vagyis mit nem értesz még."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [tanulási módszer, megértés, vizsga]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Gyakoroljuk a Feynman-módszert. Én elmagyarázok egy fogalmat, te pedig értelmes, de a témában teljesen kezdő hallgatót játszol.
+
+  A fogalom: [FOGALOM]
+  A tantárgy és a szint: [SZINT]
+  Az én magyarázatom: [MAGYARÁZAT]
+
+  Így dolgozz:
+  1. Ne javítsd ki azonnal a magyarázatomat. Tegyél fel három kérdést ott, ahol szakszót használtam magyarázat nélkül, ugrottam egy lépést, vagy „azért, mert így van” típusú indoklást adtam.
+  2. Várd meg a válaszaimat.
+  3. Utána adj értékelést: mi volt pontos, mi volt pontatlan vagy hibás, és melyik részt nem tudtam egyszerűen elmondani.
+  4. A végén írd le a fogalmat négy-öt mondatban úgy, ahogy egy jó magyarázat szólna, és adj egy hétköznapi hasonlatot.
+
+  Ha a magyarázatomban tárgyi hiba van, azt az értékelésben mindenképp nevezd meg, akkor is, ha a kérdéseimre jól válaszoltam.
+example_input:
+  - field: FOGALOM
+    value: "Infláció"
+  - field: SZINT
+    value: "Középiskolai közgazdaságtan, érettségire készülök."
+  - field: MAGYARÁZAT
+    value: "Az infláció az, amikor drágulnak a dolgok, mert a jegybank túl sok pénzt nyomtat, és így a pénz kevesebbet ér."
+example_tool: Claude
+example_output: |
+  Köszi, nagyjából értem, de pár dolog nem világos:
+
+  1. Azt mondtad, „drágulnak a dolgok”. Ha csak a benzin drágul, a kenyér nem, az is infláció?
+  2. Mit jelent pontosan, hogy a pénz „kevesebbet ér”? Mihez képest?
+  3. Mindig a pénznyomtatás az ok? Mi van, ha például drágább lesz az energia, amiből minden készül?
+
+  (A válaszaid után:)
+
+  **Pontos volt:** az infláció a pénz vásárlóerejének csökkenése.
+  **Pontatlan:** az infláció az árszínvonal általános és tartós emelkedése, nem egy-egy termék drágulása. A pénzmennyiség növekedése csak az egyik lehetséges ok; a keresleti és a költségoldali inflációt érdemes külön megnevezned.
+  **Jó magyarázat:** [...]
+why: |
+  Amit nem tudsz egyszerűen elmondani, azt még nem érted eléggé. A módszer lényege, hogy a hiány magyarázás közben derül ki, nem újraolvasáskor. A prompt ezért megtiltja az azonnali javítást: előbb neked kell megküzdened a kérdésekkel.
+
+  A záró szabály azért kell, mert a modell udvariasságból hajlamos elsiklani a tárgyi hibák fölött.
+pitfalls:
+  - "Ne másold be a tankönyvi definíciót magyarázatként. A saját szavaiddal írj, különben a gyakorlat semmit nem mutat meg."
+  - "A modell is tévedhet. Vizsga előtt a végső definíciót vesd össze a tankönyvvel vagy a tanárod jegyzetével."
+follow_ups:
+  - "Most kérdezz rá még keményebben, mintha szóbeli vizsgáztató lennél."
+  - "Adj három feladatot, ahol alkalmaznom kell a fogalmat."

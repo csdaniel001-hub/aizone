@@ -1,0 +1,86 @@
+title: Fekete-fehér művészi portré
+seo_title: 'Fekete-fehér portré: AI képprompt'
+summary: 'Analóg hatású, fekete-fehér műtermi portré egy kitalált személyről, természetes pillanatban: arckifejezés, fény, szemcse és képkivágás külön megadva.'
+category: kepgeneralas
+ratio: '3:4'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- portré
+- fekete-fehér
+- fotó
+- analóg
+- műterem
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:04'
+updated: '2026-11-15'
+prompt: |
+  Fekete-fehér, analóg filmre készült hatású művészi portréfotó egy kitalált, nem létező személyről.
+
+  KI VAN A KÉPEN: [SZEMÉLY]
+  PILLANAT ÉS ARCKIFEJEZÉS: [PILLANAT]
+  FÉNY: [FÉNY]
+  HÁTTÉR: [HÁTTÉR]
+  KÉPKIVÁGÁS ÉS OBJEKTÍV: [KÉPKIVÁGÁS]
+
+  Látható filmszemcse, lágy kontraszt, természetes bőrtextúra szeplőkkel és apró egyenetlenségekkel. Nincs retusált, műanyag hatás.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  Black-and-white fine art portrait photograph with an analog film look, of a fictional person who does not exist.
+
+  SUBJECT: [SZEMÉLY]
+  MOMENT AND EXPRESSION: [PILLANAT]
+  LIGHT: [FÉNY]
+  BACKGROUND: [HÁTTÉR]
+  FRAMING AND LENS: [KÉPKIVÁGÁS]
+
+  Visible film grain, soft contrast, natural skin texture with freckles and small imperfections. No retouched, plastic look.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: SZEMÉLY
+  label: Subject
+  value: a woman in her late twenties with messy, half-pinned hair, wearing a dark sweater
+- field: PILLANAT
+  label: Moment
+  value: laughing genuinely, head tilted slightly to the side
+- field: FÉNY
+  label: Light
+  value: soft diffused window light from the front
+- field: HÁTTÉR
+  label: Background
+  value: plain light-grey studio backdrop
+- field: KÉPKIVÁGÁS
+  label: Framing
+  value: tight head-and-shoulders, 85mm lens, shallow depth of field
+example_input:
+- field: SZEMÉLY
+  value: húszas évei végén járó nő, kócos, félig feltűzött hajjal, sötét pulóverben
+- field: PILLANAT
+  value: őszintén nevet, a feje enyhén oldalra billen
+- field: FÉNY
+  value: lágy, szórt ablakfény elölről
+- field: HÁTTÉR
+  value: egyszínű, világosszürke műtermi háttér
+- field: KÉPKIVÁGÁS
+  value: szoros mellkép, 85 mm-es objektív, sekély mélységélesség
+why: |
+  A jó portré egy pillanatot rögzít, nem egy pózt. A prompt ezért külön kéri az arckifejezést, és kifejezetten tiltja a retusált hatást, mert a modellek maguktól túl sima bőrt rajzolnak.
+pitfalls:
+- Valós, megnevezett személyről ne kérj képet, és a kész képet ne add ki valódi ember fotójaként.
+- A fogak és a hajszálak gyakran hibásak; nagyítva nézd át.
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-fekete-feher-portre.webp
+  thumb: /assets/samples/g-fekete-feher-portre-s.webp
+  alt: Fekete-fehér műtermi portré egy kitalált, nevető fiatal nőről szélfútta hajjal
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 928
+  height: 1232

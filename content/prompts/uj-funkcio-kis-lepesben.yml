@@ -1,0 +1,74 @@
+title: Új funkció kérése úgy, hogy semmi ne törjön el
+seo_title: "Új funkció kérése kódoló AI-tól"
+summary: "A kívánságodból pontos, kicsi feladatot ír a kódoló AI-nak: mit változtasson, mihez ne nyúljon, és miből látod, hogy kész. Így nem romlik el az, ami eddig működött."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [vibe coding, funkció, változtatás, Cursor, Lovable]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts pontos feladatot írni a kódoló AI-nak. A meglévő alkalmazásom működik, és azt szeretném, hogy a változtatás után is működjön.
+
+  Az alkalmazás röviden: [ALKALMAZÁS]
+  Amit szeretnék hozzáadni vagy megváltoztatni: [KÍVÁNSÁG]
+  Ami most jól működik, és nem romolhat el: [MŰKÖDŐ RÉSZEK]
+  Ezzel az eszközzel dolgozom: [ESZKÖZ]
+
+  Írd meg a feladatot úgy, hogy egy az egyben bemásolhassam. Legyen benne:
+  1. A változtatás egy mondatban, a felhasználó szemszögéből („a látogató ezentúl…”).
+  2. Pontosan mi változzon a képernyőn és a működésben.
+  3. Mihez NE nyúljon: sorold fel a működő részeket név szerint.
+  4. Kérés, hogy előbb mondja el, mely fájlokat fogja módosítani, és várjon a jóváhagyásomra.
+  5. Három-öt ellenőrzőpont, amelyet kattintással ki tudok próbálni.
+
+  Ha a kívánságom valójában több külön változtatás, bontsd szét, és javasolj sorrendet. Egyszerre csak az elsőt írd meg.
+example_input:
+  - field: ALKALMAZÁS
+    value: "Receptgyűjtő oldal: recepteket lehet felvenni, listázni és megnyitni"
+  - field: KÍVÁNSÁG
+    value: "Lehessen keresni a receptek között, szűrni kategóriára, és kedvencnek jelölni"
+  - field: MŰKÖDŐ RÉSZEK
+    value: "Új recept felvétele képpel; a receptlista; a recept oldala"
+  - field: ESZKÖZ
+    value: "Cursor"
+example_tool: Claude
+example_output: |
+  Ez három külön változtatás. Javasolt sorrend: 1. keresés, 2. kategóriaszűrő, 3. kedvencek (ehhez adatot is tárolni kell, ezért ez a legnagyobb). Most az elsőt írom meg.
+
+  **Feladat a Cursornak**
+
+  A látogató ezentúl a receptlista tetején egy keresőmezőbe írva szűkítheti a listát.
+
+  **Mi változzon**
+  - A receptlista fölé kerüljön egy keresőmező „Keresés a receptek között” felirattal.
+  - Gépelés közben a lista csak azokat a recepteket mutassa, amelyek címében vagy hozzávalói között szerepel a beírt szó. Kis- és nagybetű ne számítson, az ékezet igen.
+  - Ha nincs találat, jelenjen meg: „Nincs ilyen recept.”
+
+  **Ne nyúlj hozzá**
+  - Az új recept felvétele űrlaphoz és a képfeltöltéshez
+  - A recept oldalához
+  - Az adatbázis szerkezetéhez
+
+  **Mielőtt kódolsz:** sorold fel, mely fájlokat módosítanád, és várd meg a válaszomat.
+
+  **Ellenőrzés**
+  1. „csirke” beírására csak a csirkés receptek maradnak.
+  2. A mező törlése után újra megjelenik minden recept.
+  3. Értelmetlen szóra megjelenik a „Nincs ilyen recept.” üzenet.
+  4. Új recept felvétele továbbra is működik, képpel együtt.
+why: |
+  A legtöbb vibe coding kudarc nem az első napon jön, hanem a tizedik változtatásnál, amikor az AI „segítőkészen” átír valamit, amit senki nem kért. A prompt ezt két dologgal előzi meg: név szerint felsorolja, mi tabu, és előre elkéri a módosítandó fájlok listáját.
+
+  A szétbontás is szándékos. Három változtatás egy üzenetben azt jelenti, hogy ha valami elromlik, nem tudod, melyik okozta.
+pitfalls:
+  - "Minden sikeres lépés után ments (commit vagy az eszköz saját visszaállítási pontja). Így a következő hiba után egy kattintással visszaléphetsz."
+  - "Ha az AI olyan fájlt is módosítana, ami a tiltólistán van, ne hagyd jóvá, hanem kérdezd meg, miért kell."
+tool_tips:
+  - tool: Lovable, Bolt, Replit
+    tip: "Ezekben nincs fájllista-jóváhagyás. Kérd helyette, hogy előbb írja le szavakkal, mit fog csinálni, és használd a visszaállítási pontokat."
+  - tool: Cursor, Claude Code
+    tip: "Használd a tervező módot: a terv elkészül, és csak a jóváhagyásod után indul a módosítás."
+follow_ups:
+  - "Írd meg a második lépés feladatát is: kategóriaszűrő."
+  - "Mit teszteljek le kézzel minden változtatás után, hogy lássam, nem romlott el semmi?"

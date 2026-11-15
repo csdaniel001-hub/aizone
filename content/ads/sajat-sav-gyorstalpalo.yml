@@ -1,0 +1,17 @@
+title: "Saját ajánló, jobb sáv: gyorstalpaló"
+active: true
+slot: rail
+type: banner
+pages: [all]
+categories: []
+weight: 3
+start: ""
+end: ""
+label: Ajánló
+headline: "AI-gyorstalpaló kezdőknek"
+text: "Az első beszélgetéstől az első hasznos válaszig, tíz percben."
+url: /utmutatok/ai-gyorstalpalo-kezdoknek/
+cta: "Elkezdem"
+image: ""
+html: ""
+requires_consent: false

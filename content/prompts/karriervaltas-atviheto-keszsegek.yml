@@ -1,0 +1,60 @@
+title: "Karrierváltás: átvihető készségek"
+summary: "Más területre váltanál? Megtudod, a mostani tapasztalatodból mi számít az új pályán, mi hiányzik, és hogyan mondd el a történetedet."
+category: allaskereses
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [karrierváltás, készségek, pályamódosítás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felmérni a karrierváltásomat. Őszinte karriertanácsadóként válaszolj: ne biztass alap nélkül, de ne is beszélj le.
+
+  Mostani és korábbi munkáim, konkrét feladatokkal: [TAPASZTALAT]
+  A célterület vagy célmunkakör: [CÉL]
+  Egy valódi álláshirdetés szövege a célterületről: [HIRDETÉS]
+  A helyzetem (idő, pénz, tanulási lehetőség): [KERETEK]
+
+  Add meg:
+  1. Táblázat: a hirdetés elvárása, a tapasztalatom, amely ezt lefedi, és az illeszkedés (erős, részleges, hiányzik).
+  2. A három legerősebb átvihető készségem, mindegyikhez egy mondat, ahogy az önéletrajzban megfogalmaznám a célterület szavaival.
+  3. A hiányok fontossági sorrendben: melyik kizáró ok, melyik pótolható munka mellett, és nagyjából mekkora ráfordítással.
+  4. A váltás története három mondatban, amelyet interjún elmondhatok: honnan jövök, miért váltok, mit hozok.
+  5. Két köztes lépcső vagy rokon munkakör, ha a közvetlen váltás túl nagy ugrás.
+
+  A ráfordításokat becslésként jelöld. Fizetési adatot, elhelyezkedési esélyt és konkrét képzési árat ne állíts.
+example_input:
+  - field: TAPASZTALAT
+    value: "10 év általános iskolai matematikatanárként: tanmenetkészítés, 25-30 fős osztályok, szülői kommunikáció, mérések eredményeinek elemzése Excelben, két év munkaközösség-vezetés."
+  - field: CÉL
+    value: "Junior adatelemző."
+  - field: HIRDETÉS
+    value: "Elvárások: SQL-ismeret, Excel haladó szinten, Power BI vagy Tableau, adatok vizualizálása és prezentálása nem szakmai közönségnek, pontos, önálló munkavégzés. Előny: Python, felsőfokú végzettség reál területen."
+  - field: KERETEK
+    value: "Munka mellett heti 8 órát tudok tanulni, fél éven belül váltanék."
+example_tool: Claude
+example_output: |
+  | Elvárás | Amit hozol | Illeszkedés |
+  |---|---|---|
+  | Excel haladó szinten | Mérési eredmények elemzése Excelben | részleges, a mélysége kérdés |
+  | Prezentálás nem szakmai közönségnek | Tíz év tanítás, szülői kommunikáció | erős |
+  | Reál végzettség | Matematikatanári diploma | erős |
+  | SQL | nincs | hiányzik |
+  | Power BI vagy Tableau | nincs | hiányzik |
+
+  **Átvihető készségek**
+  - „Tíz éven át magyaráztam el összetett összefüggéseket nem szakmai közönségnek, érthetően és türelmesen.”
+  - „Tanulói mérések adatait elemeztem, és az eredmények alapján módosítottam a tanmenetet.” [...]
+
+  **Hiányok:** az SQL kizáró ok, enélkül a legtöbb hirdetésnél nem jutsz tovább. Becslésem szerint heti 8 órával két-három hónap alatt eljuthatsz alapszintre. A Power BI utána következzen. [...]
+
+  **A történeted:** „Tíz évig matematikát tanítottam, és közben rájöttem, hogy a mérési adatok elemzése köt le a legjobban. [...]”
+why: |
+  Karrierváltásnál a legnagyobb hiba az általános önértékelés. A valódi hirdetés bemásolása konkrét mércét ad, a táblázat pedig soronként megmutatja, hol állsz. Így a hiányok listája nem ijesztő, hanem tervezhető.
+
+  A történet azért része a kimenetnek, mert az interjún a „miért váltasz?” kérdés biztosan elhangzik, és a jó válasz a múltadat előnnyé teszi.
+pitfalls:
+  - "Egyetlen hirdetés nem a teljes piac. Ismételd meg három-négy különböző hirdetéssel, és nézd meg, mely hiányok térnek vissza."
+  - "A tanulási idők becslések. A modell nem ismeri a helyi munkaerőpiacot, erről kérdezz valakit, aki a területen dolgozik."
+follow_ups:
+  - "Készíts heti tanulási tervet az SQL-hez a fél éves határidőmre."
+  - "Milyen kis saját projekttel tudnám megmutatni a készségeimet, a tanári múltamra építve?"

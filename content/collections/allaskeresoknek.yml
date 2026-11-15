@@ -1,0 +1,23 @@
+title: "AI promptok álláskeresőknek"
+short: "Álláskeresőknek"
+seo_title: "AI promptok álláskeresőknek: önéletrajz, interjú"
+description: "Önéletrajz, motivációs levél, LinkedIn-profil, próbainterjú és bértárgyalás: válogatott promptok az álláskeresés minden lépéséhez."
+order: 3
+updated: "2026-11-15"
+prompts: [oneletrajz-nullarol, oneletrajz-allashirdetesre-szabva, allashirdetes-elemzese, motivacios-level, linkedin-profil-atirasa, profilkep-sajat-fotobol, allasinterju-probainterju, interjukerdesek-a-munkaltatonak, berigeny-es-bertargyalas, karriervaltas-atviheto-keszsegek, linkedin-megkereses]
+intro: |
+  Álláskeresés közben ugyanazt a néhány szöveget kell újra és újra megírni, minden hirdetéshez egy kicsit másképp. Ez fárasztó, és pontosan az a munka, amelyben az AI a legtöbbet segít: nem kitalál helyetted egy életutat, hanem a meglévő tapasztalatodat fogalmazza meg úgy, hogy az adott állásra illeszkedjen.
+
+  ## A folyamat lépései
+
+  1. **Alapok:** önéletrajz megírása nulláról, ha még nincs, vagy évek óta nem frissítetted.
+  2. **Testreszabás:** az álláshirdetés kielemzése, majd az önéletrajz és a motivációs levél hozzáigazítása.
+  3. **Online jelenlét:** LinkedIn-profil és profilkép.
+  4. **Interjú:** próbainterjú visszajelzéssel, és kérdések, amelyeket te tegyél fel.
+  5. **Ajánlat:** felkészülés a bértárgyalásra.
+
+  Minden promptnál a saját, valós adataidból dolgozz. A modell szívesen szépít, de amit leír, arról az interjún neked kell beszélned.
+outro: |
+  ## Két tanács a végére
+
+  Az önéletrajzodban szereplő személyes adatokat (lakcím, születési dátum, telefonszám) töröld ki, mielőtt beilleszted; a szöveg javításához nincs rájuk szükség. A kész anyagot pedig mindig olvasd át hangosan: ha egy mondatot nem mondanál ki így egy interjún, írd át a saját szavaidra.

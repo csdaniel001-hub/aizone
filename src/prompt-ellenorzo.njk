@@ -1,0 +1,40 @@
+---
+layout: base.njk
+permalink: /prompt-ellenorzo/
+pageType: page
+title: "Promptellenőrző: nézesd át az AI promptodat"
+description: "Ingyenes promptellenőrző magyarul: jelzi az üres mezőket, a hiányzó hátteret és formátumot, az egymásnak ellentmondó kéréseket és a bent felejtett személyes adatot."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Promptellenőrző', url: '/prompt-ellenorzo/' }], site.url) }}
+<h1>Promptellenőrző</h1>
+<p class="lead">Illeszd be a promptodat, mielőtt elküldöd az AI-nak. Az ellenőrző megmutatja, mi maradt üresen, mi hiányzik belőle, és hol mondasz ellent magadnak.</p>
+
+<div class="ptool checker" data-checker>
+  <div class="ptool-fields">
+    <h2>A promptod</h2>
+    <label class="field"><span class="sr-only">A prompt szövege</span><textarea rows="14" data-check-input placeholder="Illeszd be ide a promptot…"></textarea></label>
+    <p class="ptool-more"><button type="button" class="linklike" data-check-sample>Mutass egy hibás példát</button><button type="button" class="linklike" data-check-clear hidden>Törlés</button></p>
+    <p class="muted ptool-hint">Az ellenőrzés a böngésződben fut, a szöveget sehová nem küldjük el.</p>
+  </div>
+  <div class="ptool-out">
+    <p class="check-sum" data-check-sum role="status" aria-live="polite">Illessz be egy promptot, és itt jelenik meg az eredmény.</p>
+    <ul class="check-list" data-check-list></ul>
+    <div class="sheet check-marked" data-check-marked hidden></div>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Mit néz az ellenőrző?</h2>
+  <ul>
+    <li><strong>Üres mezők:</strong> bent felejtett szögletes zárójeles helyőrzők, kipontozott vagy XXX-szel jelölt részek.</li>
+    <li><strong>Hiányos kérés:</strong> kiderül-e, mi a feladat, kinek szól az eredmény, milyen formában és mekkora terjedelemben kéred.</li>
+    <li><strong>Ellentmondások:</strong> tegező és magázó forma egyszerre, rövid és részletes válasz, magyar és angol kimenet, két különböző terjedelmi korlát.</li>
+    <li><strong>Érzékeny adat:</strong> e-mail-cím, telefonszám, bankszámla- vagy kártyaszámnak látszó számsor, jelszó.</li>
+    <li><strong>Homályos megfogalmazás:</strong> olyan szavak, amelyeken a modell bármit érthet.</li>
+  </ul>
+  <h2>Amit nem tud</h2>
+  <p>Az ellenőrző rögzített szabályok szerint dolgozik, nem mesterséges intelligencia. Azt jelzi, ami a szövegből gépiesen felismerhető. Azt nem tudja megítélni, hogy a kérésed tartalmilag értelmes-e, elég-e a megadott háttér, vagy hogy a modell valóban jó választ ad-e rá. A találatok felvetések: ha szándékosan írtál valamit úgy, hagyd úgy.</p>
+  <p>Ha nulláról írnál promptot, a <a href="/prompt-epito/">prompt építő</a> végigvezet a részein. A leggyakoribb hibákról a <a href="/utmutatok/gyakori-prompthibak/">Gyakori prompthibák</a> útmutató szól.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}

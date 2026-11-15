@@ -1,0 +1,93 @@
+title: Synthwave és vaporwave tájkép
+seo_title: 'Synthwave tájkép: AI képprompt'
+summary: 'Neonszínű, nyolcvanas évekbeli hangulatú tájkép ember nélkül: helyszín, égbolt, színek és retró effektek külön megadva. Háttérképnek, borítónak, zenei videó állóképének.'
+category: kepgeneralas
+ratio: '16:9'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- synthwave
+- vaporwave
+- retró
+- tájkép
+- neon
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:00'
+updated: '2026-11-15'
+prompt: |
+  Synthwave stílusú, nyolcvanas évekbeli retrofuturista tájkép, emberek nélkül.
+
+  HELYSZÍN: [HELYSZÍN]
+  ÉGBOLT ÉS FŐ MOTÍVUM: [ÉGBOLT]
+  SZÍNVILÁG: [SZÍNVILÁG]
+  STÍLUS: [STÍLUS]
+  RETRÓ HATÁSOK: [HATÁSOK]
+
+  A kompozíció legyen nyugodt és szimmetriára törekvő, tiszta formákkal és erős színkontraszttal. A felületek tükröződjenek enyhén.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  Synthwave-style, 1980s retrofuturistic landscape with no people.
+
+  SETTING: [HELYSZÍN]
+  SKY AND MAIN MOTIF: [ÉGBOLT]
+  COLOR PALETTE: [SZÍNVILÁG]
+  STYLE: [STÍLUS]
+  RETRO EFFECTS: [HATÁSOK]
+
+  Calm composition leaning toward symmetry, clean shapes and strong color contrast. Surfaces are slightly reflective.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: HELYSZÍN
+  label: Setting
+  value: a seaside terrace with a pool and palm trees, skyscrapers in the distance
+- field: ÉGBOLT
+  label: Sky
+  value: a large setting sun on the horizon, cut by horizontal stripes
+- field: SZÍNVILÁG
+  label: Palette
+  value: magenta, purple, teal and orange
+- field: STÍLUS
+  label: Style
+  value: flat-colored illustration reminiscent of an anime background painting
+- field: HATÁSOK
+  label: Effects
+  value: light haze over the water, fine grain
+example_input:
+- field: HELYSZÍN
+  value: tengerparti terasz medencével és pálmafákkal, a távolban felhőkarcolók
+- field: ÉGBOLT
+  value: nagy, vízszintes csíkokkal szabdalt lenyugvó nap a horizonton
+- field: SZÍNVILÁG
+  value: magenta, lila, türkiz és narancs
+- field: STÍLUS
+  value: lapos színekkel festett, anime háttérképre emlékeztető illusztráció
+- field: HATÁSOK
+  value: enyhe köd a víz fölött, finom szemcse
+why: |
+  A synthwave képek ereje a kevés, erős színben és a tiszta formákban van. A prompt ezért külön kéri a helyszínt, a fő égi motívumot és a palettát, és kizárja az embereket, hogy a kép háttérként is működjön.
+pitfalls:
+- A generátorok szívesen tesznek neonfeliratot a képre; ha megjelenik, futtasd újra.
+- Túl sok motívum (pálma, autó, város, rács egyszerre) zsúfolttá teszi a képet. Kettő-három elég.
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-vaporwave-naplemente.webp
+  thumb: /assets/samples/g-vaporwave-naplemente-s.webp
+  alt: Pálmafák, medence és csíkos lenyugvó nap rózsaszín-lila égbolt előtt, a távolban felhőkarcolók
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-retro-scifi-vezerloterem.webp
+  thumb: /assets/samples/g-retro-scifi-vezerloterem-s.webp
+  alt: Üres vezérlőterem konzolokkal és hangfalakkal, a panorámaablakon át nagy bolygó és futurisztikus város látszik
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717

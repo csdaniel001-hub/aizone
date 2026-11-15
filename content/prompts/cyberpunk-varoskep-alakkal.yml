@@ -1,0 +1,107 @@
+title: Cyberpunk városkép magányos alakkal
+seo_title: 'Cyberpunk városkép: AI képprompt'
+summary: 'Hatalmas neonváros, előtte egy háttal álló alak a tetőn: a lépték, a napszak, a fények és a rajzstílus külön megadva. Borítóképnek, háttérképnek.'
+category: kepgeneralas
+ratio: '16:9'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- cyberpunk
+- városkép
+- neon
+- sci-fi
+- háttérkép
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:01'
+updated: '2026-11-15'
+prompt: |
+  Szélesvásznú cyberpunk városkép. Az előtérben egyetlen alak áll háttal a nézőnek, és a várost nézi; az arca nem látszik.
+
+  AZ ALAK: [ALAK]
+  HONNAN NÉZI: [NÉZŐPONT]
+  A VÁROS: [VÁROS]
+  NAPSZAK ÉS IDŐJÁRÁS: [NAPSZAK]
+  FÉNYEK ÉS SZÍNEK: [SZÍNEK]
+  STÍLUS: [STÍLUS]
+
+  Az alak kicsi a városhoz képest, és a kép egyik harmadoló vonalán áll. A város mélységét párába vesző rétegek adják.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  Widescreen cyberpunk cityscape. A single figure stands in the foreground with their back to the viewer, looking at the city; the face is not visible.
+
+  THE FIGURE: [ALAK]
+  VANTAGE POINT: [NÉZŐPONT]
+  THE CITY: [VÁROS]
+  TIME OF DAY AND WEATHER: [NAPSZAK]
+  LIGHTS AND COLORS: [SZÍNEK]
+  STYLE: [STÍLUS]
+
+  The figure is small compared to the city and stands on a rule-of-thirds line. Depth comes from layers fading into haze.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: ALAK
+  label: Figure
+  value: a figure in a long dark coat with the collar turned up
+- field: NÉZŐPONT
+  label: Vantage point
+  value: from the rooftop of a tall building
+- field: VÁROS
+  label: City
+  value: densely packed skyscrapers above low, crowded rooftops and glowing billboards
+- field: NAPSZAK
+  label: Time and weather
+  value: night, mist between the buildings
+- field: SZÍNEK
+  label: Colors
+  value: pink and blue neon lights in deep-blue darkness
+- field: STÍLUS
+  label: Style
+  value: detailed digital painting with a cinematic mood
+example_input:
+- field: ALAK
+  value: hosszú, sötét kabátot viselő alak, felhajtott gallérral
+- field: NÉZŐPONT
+  value: egy magas épület tetejéről
+- field: VÁROS
+  value: sűrűn álló felhőkarcolók, alattuk alacsony, zsúfolt háztetők és világító reklámtáblák
+- field: NAPSZAK
+  value: éjszaka, pára a házak között
+- field: SZÍNEK
+  value: rózsaszín és kék neonfények mélykék sötétségben
+- field: STÍLUS
+  value: részletgazdag digitális festmény, filmes hangulattal
+why: |
+  A háttal álló alak léptéket és hangulatot ad a városnak, és megkímél az arcok és kezek tipikus hibáitól. A rétegekbe vesző pára adja azt a mélységet, amitől a város hatalmasnak tűnik.
+pitfalls:
+- A reklámtáblákon értelmetlen írásjelek jelenhetnek meg; kicsiben nem zavaró, nagyban igen.
+- 'Ha az alak túl nagy lesz, írd bele: az alak a kép magasságának legfeljebb harmada.'
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-neonvaros-a-tetorol.webp
+  thumb: /assets/samples/g-neonvaros-a-tetorol-s.webp
+  alt: Hosszú kabátos alak háttal áll egy tetőn, előtte rózsaszín és kék neonfényben úszó felhőkarcolók
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-varos-alkonyatkor.webp
+  thumb: /assets/samples/g-varos-alkonyatkor-s.webp
+  alt: Rövid hajú alak háttal néz egy hatalmas, kivilágított nagyvárost naplementekor, anime stílusban
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717
+- src: /assets/samples/g-jovovaros-a-tetorol.webp
+  thumb: /assets/samples/g-jovovaros-a-tetorol-s.webp
+  alt: Kabátos alak áll egy tetőn antennák között, előtte távoli város és fénygyűrű az alkonyi égen
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1280
+  height: 717

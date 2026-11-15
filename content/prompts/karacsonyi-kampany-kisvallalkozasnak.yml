@@ -1,0 +1,92 @@
+title: Karácsonyi kampány kisvállalkozásnak, határidőkkel
+seo_title: Karácsonyi kampányterv webshopnak, kisvállalkozásnak
+summary: 'A szállítási határidőből visszafelé megtervezi a karácsonyi időszakot: mikor mit kommunikálj, mi legyen az ajánlat, meddig vállalsz rendelést, és mit írj ki, amikor már nem ér oda.'
+category: unnepek
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- karácsony
+- kampány
+- webshop
+- kisvállalkozás
+- ütemterv
+published: '2026-11-15'
+published_at: "2026-11-15T19:37:02"
+updated: '2026-11-15'
+prompt: |
+  Tervezd meg a karácsonyi időszakomat tapasztalt e-kereskedelmi marketingesként.
+
+  Vállalkozás és termékek: [VÁLLALKOZÁS]
+  A mai dátum: [MAI DÁTUM]
+  Az utolsó nap, amikor leadott rendelés még odaér karácsonyig, és miért: [UTOLSÓ RENDELÉSI NAP]
+  Készlet és kapacitás (mennyit tudok legyártani, csomagolni naponta): [KAPACITÁS]
+  Csatornáim és a közönségem mérete: [CSATORNÁK]
+  Tavalyi tapasztalat, ha van: [TAVALY]
+  Mit tudok adni (ajándékcsomagolás, szett, ingyenes szállítás, kedvezmény): [LEHETŐSÉGEK]
+
+  Ezt kérem:
+  1. Ütemterv a mai naptól december 24-ig, szakaszokra bontva: felvezetés, fő időszak, utolsó rendelési napok, a határidő utáni időszak. Mindegyikhez a cél és a fő üzenet.
+  2. Ajánlat: mit kínáljak, és mit ne. Indokold a kapacitásom alapján; ne javasolj olyat, amit nem bírok teljesíteni.
+  3. Tartalomnaptár hetente: csatornánként hány bejegyzés, miről, milyen felhívással.
+  4. Határidő-kommunikáció: hol és hogyan írjam ki az utolsó rendelési napot (weboldal, kosár, e-mail), kész szöveggel.
+  5. A határidő után: mit ajánljak annak, aki lekéste (ajándékutalvány, letölthető kártya, januári szállítás), kész szöveggel.
+  6. Kockázatok: készlethiány, futárkésés, visszaküldés. Mindegyikre egy megelőző lépés.
+  7. Három dolog, amit ne csináljak a karácsonyi kapkodásban.
+
+  Valós sürgetést használj (határidő, készlet), kitalált visszaszámlálót és „már csak 2 darab” típusú hamis jelzést ne. Kedvezményt csak akkor javasolj, ha a megadott adatok alapján megéri.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Kézműves szappanokat és gyertyákat készítek, saját webshopban árulom
+- field: MAI DÁTUM
+  value: 2026. november 16.
+- field: UTOLSÓ RENDELÉSI NAP
+  value: December 17., mert a futár 2-3 munkanapra vállal
+- field: KAPACITÁS
+  value: Napi 25 csomagot tudok összekészíteni egyedül; gyertyából 300, szappanból 500 darab van készleten
+- field: CSATORNÁK
+  value: Instagram 4200 követő, hírlevél 900 feliratkozó
+- field: TAVALY
+  value: December 10. után annyi rendelés jött, hogy nem győztem, három csomag késve ért oda
+- field: LEHETŐSÉGEK
+  value: Ajándékcsomagolás, előre összeállított szettek; kedvezményt nem szívesen adnék
+example_tool: Claude
+example_output: |
+  **1. Ütemterv**
+
+  | Szakasz | Mikor | Cél | Fő üzenet |
+  |---|---|---|---|
+  | Felvezetés | nov. 16-29. | korai rendelések, a csúcs széthúzása | „Tudd le most, mi becsomagoljuk” |
+  | Fő időszak | nov. 30. - dec. 10. | szettek eladása | három kész ajándékszett |
+  | Utolsó napok | dec. 11-17. | határidő kommunikálása | „December 17-ig rendelj, hogy odaérjen” |
+  | Határidő után | dec. 18-24. | lekésők megtartása | ajándékutalvány azonnal, e-mailben |
+
+  **2. Ajánlat**
+  - **Igen:** három előre összeállított szett. Gyorsabb csomagolni, mint az egyedi rendelést, és a napi 25 csomagos korlátod a szűk keresztmetszet.
+  - **Igen:** korai rendelőknek ingyenes ajándékcsomagolás november 29-ig. Ez húzza előre a rendeléseket, ami tavaly hiányzott.
+  - **Nem:** általános kedvezmény. A készleted és a kapacitásod véges, a kedvezmény csak a torlódást növelné.
+
+  **4. Határidő-kommunikáció**
+  - *Fejléc a weboldalon december 1-től:* „Karácsonyi szállítás: a december 17-ig leadott rendelések érkeznek meg az ünnepig.”
+  - *A kosárban:* „Ha ma rendelsz, várhatóan (dátum)-ig megkapod.”
+
+  **5. A határidő után**
+  „Lekésted a szállítást? Az ajándékutalványt azonnal megkapod e-mailben, kinyomtatható kártyával. A megajándékozott januárban maga választ.”
+
+  **6. Kockázat: torlódás.** Állíts be napi rendelési plafont, vagy írd ki, ha a feldolgozás 2 napra nő. A tavalyi három késés ebből lett.
+
+  **7. Ne tedd:** ne vállalj egyedi kérést december 10. után; ne ígérj pontos érkezési napot, csak várhatót; ne indíts új terméket a csúcsban.
+why: |
+  A kisvállalkozás karácsonya a kapacitáson múlik. A prompt ezért az utolsó rendelési naptól és a napi teljesítőképességtől számol visszafelé, és olyan ajánlatot javasol, amely előrehúzza a rendeléseket.
+
+  A határidő utáni terv külön érték: aki lekéste a szállítást, az nem veszett el, csak más terméket kell neki ajánlani.
+pitfalls:
+- A futárcégek ünnepi határidejét minden évben nézd meg náluk; a modell abból dolgozik, amit megadtál.
+- A hamis sürgetés (kitalált készlet, visszaszámláló) megtévesztő kereskedelmi gyakorlat, és a bizalmat is rontja.
+- Hírlevelet csak a feliratkozóidnak küldj; az akciók feltételeit (meddig érvényes, mire) pontosan írd ki.
+follow_ups:
+- Írd meg a három szett leírását a webshopba, mindegyikhez egy ajándékozási helyzettel.
+- Készítsd el a december 11. és 17. közötti négy Instagram-bejegyzés szövegét.

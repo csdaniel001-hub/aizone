@@ -1,0 +1,88 @@
+title: Regényszereplő kidolgozása
+summary: "Adatlap helyett élő szereplő: mit akar, mit hisz tévesen magáról, hogyan beszél, és mit tenne nyomás alatt. A modell kérdezve hozza elő, amit már tudsz róla."
+category: regenyiras
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, szereplő, karakter, jellemrajz, kreatív írás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kidolgozni egy regényszereplőt. Kérdezz, és abból építkezz, amit mondok; ne találj ki helyettem életrajzot.
+
+  A szereplő, ahogy most ismerem: [SZEREPLŐ]
+  A szerepe a történetben: [SZEREPE]
+  A történet alaphelyzete: [TÖRTÉNET]
+  Amit a végére el kell érnie vagy el kell veszítenie: [ÍV]
+  Ami még homályos róla: [HOMÁLYOS]
+
+  Így dolgozz:
+  1. Tegyél fel hat kérdést, amelyek nem a külsejére, hanem a döntéseire vonatkoznak: mit tenne, ha…; mit nem bocsát meg magának; mit hazudik a leggyakrabban.
+  2. A válaszaim alapján foglald össze:
+     - Mit akar tudatosan (a cél), és mire van valójában szüksége (amit nem lát).
+     - A téves meggyőződése önmagáról vagy a világról, és honnan ered.
+     - Hogyan viselkedik nyomás alatt: három konkrét reakció.
+     - Miben mond ellent önmagának. Ettől lesz hihető.
+  3. A hangja: milyen szavakat használ, mit nem mond ki soha, hogyan tér ki. Adj három rövid példamondatot, amelyeket mondhatna, különböző helyzetekben.
+  4. Három jelenetötlet, amelyben a jelleme cselekvésből derül ki, nem leírásból.
+  5. Mi a kapcsolata a történet másik fontos szereplőjével, és hol feszül.
+
+  A példamondatok csak mintának szolgálnak, a szöveget én írom. Sztereotípiát ne adj; ha egy vonás közhelyes, mondd meg, és kérdezz rá, mitől egyedi.
+example_input:
+  - field: SZEREPLŐ
+    value: "Ötvenes levéltáros nő egy kisvárosban, pontos, visszahúzódó, mindenki megbízik benne"
+  - field: SZEREPE
+    value: "Főhős"
+  - field: TÖRTÉNET
+    value: "Talál egy naplót, amely megcáfolja a város alapításának legendáját, és a legenda az ő családját is felemelte"
+  - field: ÍV
+    value: "A végére ki kell mondania valamit, amit egész életében elhallgatott"
+  - field: HOMÁLYOS
+    value: "Nem tudom, miért maradt a városban, és mitől fél igazán"
+example_tool: Claude
+example_output: |
+  **Hat kérdés**
+  1. Mit csinál, amikor egy látogató rossz adatot idéz a város történetéből: kijavítja, vagy hagyja?
+  2. Kinek a levelét nem nyitotta ki soha?
+  3. Mit hazudik a leggyakrabban, apróságokban?
+  4. Mikor ment volna el a városból, és ki vagy mi tartotta vissza?
+  5. Mit rendezne át a saját életében, ha az is levéltár lenne?
+  6. Ki előtt szégyelli magát?
+
+  *(a válaszok után)*
+
+  **Cél és szükséglet:** tudatosan azt akarja, hogy rend legyen és minden a helyére kerüljön. Valójában arra van szüksége, hogy egyszer ő is megszólaljon, ne csak mások iratait őrizze.
+
+  **Téves meggyőződése:** hogy aki nem foglal állást, az nem is hibázhat. Onnan ered, hogy fiatalon egyszer kimondott valamit, és egy barátságába került.
+
+  **Nyomás alatt**
+  - Rendezgetni kezd: dobozokat, fiókokat, a saját mondatait.
+  - Túl pontos lesz, adatokba menekül.
+  - Segít annak, aki ellen érvelnie kellene.
+
+  **Ellentmondása:** másoktól megköveteli a forrást, a saját családjáról viszont soha nem kérdezett.
+
+  **A hangja:** teljes mondatokban beszél, kerüli az „én” szót, véleményt kérdésbe csomagol.
+  - „Ezt így szokták mondani. Hogy így volt-e, az más kérdés.”
+  - „Nem az én dolgom eldönteni, csak megmutatom, mi van a dobozban.”
+  - „Biztos, hogy ezt szeretnéd tudni?”
+
+  **Jelenetötletek**
+  1. Az évfordulós beszédhez adatot kérnek tőle, és ő odaadja azt, amelyről már tudja, hogy hamis.
+  2. Éjszaka újraszámozza a naplót tartalmazó dobozt, hogy ne lehessen megtalálni, majd visszaírja.
+  3. Egy gyerek megkérdezi tőle a múzeumban, hogy „ez igaz?”, és nem tud felelni.
+
+  **Feszültség:** a polgármesterrel, aki az unokatestvére, és akinek az évforduló a politikai tőkéje.
+why: |
+  A szereplőlapok hajszínt és kedvenc ételt kérdeznek, pedig az olvasó a szereplőt a döntéseiből ismeri meg. A prompt ezért nyomás alatti viselkedésre, téves meggyőződésre és belső ellentmondásra kérdez rá, mert ezekből lesz jelenet.
+
+  A kérdező módszer azt hozza elő, amit már tudsz a szereplőről, csak még nem mondtál ki. Így nem a modell találja ki helyetted.
+pitfalls:
+  - "A példamondatokat ne emeld át a kéziratba; arra valók, hogy meghalld a hangot, és a sajátodat írd meg."
+  - "A modell hajlik a lélektani sablonokra (gyerekkori trauma mint mindenre magyarázat). Ha túl kerek a magyarázat, tedd bonyolultabbá."
+  - "Valós személyről mintázott szereplőnél figyelj arra, hogy ne legyen felismerhető és sértő."
+tool_tips:
+  - tool: Claude, ChatGPT, Gemini
+    tip: "Kérd meg, hogy játssza el a szereplőt, és készíts vele „interjút”. A válaszokból gyorsan kiderül, hol nem ismered még eléggé."
+follow_ups:
+  - "Kérdezz ugyanígy a polgármesterről, hogy ne csak akadály legyen, hanem igaza is legyen valamiben."
+  - "Mi az a pillanat a történetben, amikor a téves meggyőződése először megrendül?"

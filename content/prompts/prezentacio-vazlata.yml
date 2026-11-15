@@ -1,0 +1,64 @@
+title: Prezentáció vázlata
+summary: "Diánkénti vázlat, ahol minden dia címe egy állítás. A prompt a közönségből és a kívánt döntésből indul ki, és megmondja, melyik diát érdemes kihagyni."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, diák, vázlat, előadás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts prezentációvázlatot.
+
+  A téma: [TÉMA]
+  Kinek adom elő, és mit tudnak már róla: [KÖZÖNSÉG]
+  Mit szeretnék, hogy a végén tegyenek vagy eldöntsenek: [CÉL]
+  Időkeret: [IDŐKERET]
+  A rendelkezésre álló tények, számok, példák: [ALAPANYAG]
+
+  Előbb írd le egyetlen mondatban a prezentáció fő üzenetét. Ha a megadottakból ez nem áll össze, kérdezz, mielőtt folytatod.
+
+  Utána adj diánkénti vázlatot táblázatban: sorszám, a dia címe, mit mutat a dia, mit mondok hozzá, és mennyi idő jut rá.
+
+  Szabályok:
+  - Minden dia címe teljes mondat legyen, ami állít valamit (például „A reklamációk fele szállítási késésből ered”).
+  - Egy dia egy gondolat. Felsorolás legfeljebb három pontból álljon.
+  - Az első két percben hangozzon el, mit kérek a közönségtől.
+  - Csak a megadott alapanyagból dolgozz. Ahol adat kellene és nincs, írd oda: „ide adat kell”.
+  - Az időkeretbe férjen bele, kérdésekre is hagyj időt.
+
+  A végén jelöld meg, melyik két dia hagyható ki, ha fele ennyi időm lesz.
+example_input:
+  - field: TÉMA
+    value: "Javaslat: térjünk át heti egy otthoni munkanapról heti kettőre"
+  - field: KÖZÖNSÉG
+    value: "A cég három vezetője; ismerik a jelenlegi rendszert, de tartanak a hatékonyság romlásától"
+  - field: CÉL
+    value: "Hagyjanak jóvá egy három hónapos próbaidőszakot"
+  - field: IDŐKERET
+    value: "10 perc, plusz 5 perc kérdések"
+  - field: ALAPANYAG
+    value: "Belső kérdőív: 42 kitöltőből 31 kérné a második napot. Az elmúlt fél évben két kolléga erre hivatkozva mondott fel. A projektek határidő-tartása az otthoni napokon nem volt rosszabb az irodainál."
+example_tool: Claude
+example_output: |
+  **Fő üzenet:** Egy három hónapos, mérhető próbaidőszak kis kockázattal megmutatja, megtartható-e a teljesítmény heti két otthoni nappal.
+
+  | # | Cím | A dia tartalma | Amit mondok | Idő |
+  |---|---|---|---|---|
+  | 1 | Három hónapos próbát kérek heti két otthoni nappal | A kérés egy mondatban | Mit kérek, és mit nem: nem végleges döntést | 1 perc |
+  | 2 | 42 kollégából 31 kérné a második napot | Egy szám nagy méretben | A kérdőív eredménye | 1,5 perc |
+  | 3 | Fél év alatt ketten emiatt mentek el | Két felmondás, ok megjelölve | A pótlás költsége: ide adat kell | 1,5 perc |
+  | 4 | A határidő-tartás az otthoni napokon sem romlott | Összehasonlítás | A saját projektadataink | 2 perc |
+  | 5 | A próba alatt három mutatót figyelünk | Mutatók, ki méri, mikor | Mi alapján döntünk a végén | 2 perc |
+  | 6 | Ma a próba indításáról kérek döntést | A kérés megismétlése, kezdő dátum | Következő lépés | 1 perc |
+
+  **Kihagyható:** a 3. és az 5. dia összevonható a 2.-kal és a 6.-kal, ha csak öt perc jut.
+why: |
+  A legtöbb prezentáció témákból áll („Háttér”, „Eredmények”), ezért a közönségnek kell kitalálnia, mit akarsz mondani. Az állító mondatos diacímekből a vázlat önmagában is érthető: ha csak a címeket olvassák el, akkor is átmegy az üzenet.
+
+  Az „ide adat kell” jelölés megmutatja, hol gyenge még az érvelésed, mielőtt a vezetők kérdeznének rá.
+pitfalls:
+  - "A vázlat a szerkezetet adja. A számokat és a megfogalmazást te ellenőrizd; a modell nem tudja, mi érzékeny a cégnél."
+  - "Ne töltsd tele a diákat. Amit elmondasz, annak nem kell a dián is szerepelnie."
+follow_ups:
+  - "Írd meg a szöveget, amit az 1. és a 6. diánál mondok, élőbeszédben."
+  - "Milyen három nehéz kérdést kaphatok, és mit válaszoljak rájuk a megadott adatokból?"

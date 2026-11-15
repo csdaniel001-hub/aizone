@@ -1,0 +1,56 @@
+title: Ismeretlen kód megértése
+summary: "Megörököltél egy fájlt, és nem tudod, mit csinál? Ez a prompt előbb áttekintést ad az egészről, utána a kockázatos részeket és azt, hol érdemes elkezdeni."
+category: fejlesztes
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [kódolvasás, örökölt kód, dokumentáció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Magyarázd el az alábbi kódot valakinek, aki most látja először, és módosítania kell.
+
+  Nyelv és környezet: [KÖRNYEZET]
+  Amit a kódról eddig tudok: [ELŐZMÉNY]
+  Amit módosítani szeretnék rajta: [FELADAT]
+  A kód: [KÓD]
+
+  A válasz felépítése:
+  1. Három mondat: mi a kód feladata, mi megy be, mi jön ki.
+  2. A futás menete lépésenként, a függvények nevével.
+  3. Rejtett feltevések: mire számít a kód a bemenetről vagy a környezetről, ami sehol nincs leírva.
+  4. Kockázatos részek a feladatom szempontjából: mit törhetek el, ha hozzányúlok.
+  5. Hol kezdjem a módosítást, és mit ellenőrizzek utána.
+
+  Csak azt állítsd, ami a kódból látszik. Ha egy függvény máshol van definiálva, és nem látod, írd oda, hogy a viselkedését csak a neve alapján feltételezed.
+example_input:
+  - field: KÖRNYEZET
+    value: "Python 3.11, éjszakai ütemezett feladatként fut."
+  - field: ELŐZMÉNY
+    value: "Egy volt kolléga írta, nincs hozzá dokumentáció."
+  - field: FELADAT
+    value: "A törölt felhasználókat is ki kell hagyni az exportból."
+  - field: KÓD
+    value: "def export_users(db, path):\n    rows = db.query(\"SELECT id, email, status FROM users\")\n    active = [r for r in rows if r[2] != 'inactive']\n    with open(path, 'w') as f:\n        for r in active:\n            f.write(f\"{r[0]};{r[1]}\\n\")\n    return len(active)"
+example_tool: Claude
+example_output: |
+  **1. Mit csinál?** Lekéri az összes felhasználót, kiszűri az inaktívakat, és a maradék azonosítóját és e-mail-címét pontosvesszővel elválasztva fájlba írja. A kiírt sorok számával tér vissza.
+
+  **3. Rejtett feltevések**
+  - A `status` oszlopban az `'inactive'` az egyetlen kizárandó érték. Minden más, így a törölt állapot is, bekerül az exportba.
+  - A fájlt felülírja, nem hozzáfűz.
+  - Az e-mail-címben nincs pontosvessző; ha van, elcsúsznak az oszlopok.
+  - Nincs megadva karakterkódolás, ez a szerver beállításától függ.
+
+  **4. Kockázat:** nem látszik, milyen értékkel jelöli az adatbázis a törölt felhasználót (`'deleted'`, vagy külön oszlop?). Ezt előbb nézd meg az adatokban.
+
+  **5. Hol kezdd:** a szűrő sorában, például `r[2] not in ('inactive', 'deleted')`. Utána hasonlítsd össze az export sorainak számát a módosítás előtt és után. [...]
+why: |
+  A kódmagyarázat akkor hasznos, ha a célodhoz igazodik. A feladat mezője miatt a modell nem sorról sorra mesél, hanem azt emeli ki, ami a módosításnál számít. A rejtett feltevések pontja hozza a legtöbb értéket: ezek azok, amiket a kód írója fejben tartott.
+
+  Az utolsó szabály megakadályozza, hogy a modell magabiztosan leírja egy olyan függvény működését, amelyet nem is látott.
+pitfalls:
+  - "Céges kódot csak akkor másolj be, ha a munkahelyed szabályai engedik. Jelszót, kulcsot, belső címet előtte törölj ki."
+  - "Hosszú fájlnál a modell elnagyolja a közepét. Inkább függvényenként add be, és kérj előbb áttekintést."
+follow_ups:
+  - "Írd meg a módosítást, és mutasd meg a változást diff formában."
+  - "Írj dokumentációs megjegyzést a függvény elé a feltevésekkel együtt."

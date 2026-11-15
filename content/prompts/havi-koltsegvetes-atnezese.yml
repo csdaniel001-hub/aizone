@@ -1,0 +1,62 @@
+title: Havi költségvetés átnézése
+summary: "Bevételeid és kiadásaid alapján áttekinthető havi büdzsé: hova megy a pénz, mi a fix, min lehet változtatni, és mennyi tehető félre."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [pénzügyek, költségvetés, megtakarítás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts átnézni a havi költségvetésemet. Józan, ítélkezéstől mentes pénzügyi coachként válaszolj.
+
+  Havi nettó bevétel: [BEVÉTEL]
+  Fix kiadások (lakhatás, rezsi, törlesztés, előfizetések): [FIX KIADÁSOK]
+  Változó kiadások, becsülve: [VÁLTOZÓ KIADÁSOK]
+  A célom: [CÉL]
+
+  Kérem:
+  1. Táblázatot: kategória, összeg, a bevétel hány százaléka.
+  2. Mennyi marad a hónap végén a megadott számok alapján. A számítást mutasd meg.
+  3. A három legnagyobb változó tételt, és mindegyikhez két reális, konkrét csökkentési ötletet.
+  4. Mit nem adtam meg, pedig a legtöbb háztartásban van ilyen kiadás (például éves díjak, ajándékok, javítások).
+  5. Javaslatot arra, mennyit tegyek félre havonta a célomhoz, és mennyi idő alatt érem el.
+
+  Csak az általam megadott számokkal számolj. Befektetési terméket, hitelt vagy konkrét szolgáltatót ne ajánlj.
+example_input:
+  - field: BEVÉTEL
+    value: "410 000 Ft"
+  - field: FIX KIADÁSOK
+    value: "Albérlet 160 000, rezsi 35 000, telefon és internet 14 000, streaming 9 000, bérlet 9 500."
+  - field: VÁLTOZÓ KIADÁSOK
+    value: "Élelmiszer 80 000, étterem és rendelés 45 000, ruha 20 000, szórakozás 25 000."
+  - field: CÉL
+    value: "Három havi kiadásnak megfelelő tartalék."
+example_tool: Claude
+example_output: |
+  | Kategória | Összeg | Arány |
+  |---|---|---|
+  | Lakhatás és rezsi | 195 000 Ft | 48% |
+  | Egyéb fix | 32 500 Ft | 8% |
+  | Élelmiszer | 80 000 Ft | 20% |
+  | Étterem, rendelés | 45 000 Ft | 11% |
+  | Ruha, szórakozás | 45 000 Ft | 11% |
+
+  **Marad:** 410 000 − 397 500 = 12 500 Ft.
+
+  **Hol lehet mozdulni?**
+  - Étterem és rendelés (45 000): heti egy rendeléssel kevesebb; ebéd otthonról heti három napon.
+  - Streaming (9 000): két szolgáltatás helyett egyszerre egy, havonta váltva.
+
+  **Ami hiányzik:** egészségügyi kiadások, ajándékok, éves díjak (biztosítás), váratlan javítás.
+
+  **A célhoz:** három havi kiadás kb. 1 190 000 Ft. Havi 12 500 Ft-tal ez közel nyolc év; ha a fenti két tételből 30 000 Ft felszabadul, havi 42 500 Ft-tal nagyjából 28 hónap.
+why: |
+  A költségvetés első haszna az áttekintés: a legtöbben meglepődnek, mekkora rész megy el egy-egy kategóriára. A százalékos oszlop ezt teszi láthatóvá, a „mit nem adtam meg” pont pedig az elfelejtett kiadásokra kérdez rá.
+
+  A számítás megmutatása azért kell, hogy ellenőrizni tudd: a modellek néha hibáznak az összeadásban.
+pitfalls:
+  - "Az összegeket mindig számold át magad vagy táblázatkezelővel. A nyelvi modell számtani hibát véthet."
+  - "Ez nem pénzügyi tanácsadás. Hitelről, befektetésről vagy adósságrendezésről független szakemberrel beszélj."
+follow_ups:
+  - "Készíts ebből egyszerű Excel-táblát képletekkel, amit havonta kitölthetek."
+  - "Hogyan változik a kép, ha a lakbér jövő hónaptól 15 000 forinttal nő?"

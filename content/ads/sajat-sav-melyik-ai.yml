@@ -1,0 +1,17 @@
+title: "Saját ajánló, jobb sáv: melyik AI-t válasszam"
+active: true
+slot: rail
+type: banner
+pages: [all]
+categories: []
+weight: 3
+start: ""
+end: ""
+label: Ajánló
+headline: "ChatGPT, Claude vagy Gemini?"
+text: "Így döntöd el a saját feladataidon, melyik való neked."
+url: /utmutatok/melyik-ai-t-valasszam/
+cta: "Megnézem"
+image: ""
+html: ""
+requires_consent: false

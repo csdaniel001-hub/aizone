@@ -1,0 +1,85 @@
+title: Leadminősítő szempontrendszer és pontozás
+summary: 'A megnyert és elvesztett ügyleteidből minősítő rendszert épít: mely jelek számítanak, mennyi pontot érnek, és hol a határ, ami fölött az értékesítő hív. A hiányzó adatra is ad szabályt.'
+category: ertekesites
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- értékesítés
+- lead
+- minősítés
+- pontozás
+- B2B
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:00"
+updated: '2026-11-15'
+prompt: |
+  Építs leadminősítő rendszert tapasztalt értékesítési vezetőként.
+
+  Mit adunk el, és kinek: [TERMÉK ÉS CÉLPIAC]
+  Átlagos ügyletérték és értékesítési ciklus: [ÜGYLETADATOK]
+  Megnyert ügyleteink közös vonásai: [MEGNYERT ÜGYLETEK]
+  Elvesztett vagy elhalt ügyleteink közös vonásai: [ELVESZTETT ÜGYLETEK]
+  Milyen adatot tudunk egy leadről az első kapcsolatnál: [ELÉRHETŐ ADATOK]
+  Értékesítői kapacitás: [KAPACITÁS]
+
+  Ezt kérem:
+  1. Illeszkedési szempontok (ki a cég) és érdeklődési jelek (mit tett) külön listában.
+  2. Pontozótábla: szempont, lehetséges értékek, pontszám, egy mondat indoklás. Legyenek kizáró okok is, amelyek pontszámtól függetlenül kiejtik a leadet.
+  3. Három sáv küszöbértékkel: azonnali hívás, gondozás, elengedés. Mindegyikhez a teendő és a határidő.
+  4. Öt minősítő kérdés az első hívásra, amelyek a táblázat hiányzó adatait pótolják.
+  5. Mit tegyünk, ha egy adat hiányzik: mi az alapértelmezett pontszám, és miért.
+  6. Hogyan ellenőrizzük három hónap múlva, hogy a pontozás tényleg előre jelzi-e a lezárást.
+
+  A pontszámokat az általam megadott mintákból vezesd le. Ahol a megadott adat kevés a következtetéshez, mondd ki, és jelöld feltevésként.
+example_input:
+- field: TERMÉK ÉS CÉLPIAC
+  value: Beléptető- és munkaidő-nyilvántartó rendszer, 50 és 500 fő közötti gyártó és logisztikai cégeknek
+- field: ÜGYLETADATOK
+  value: Átlag 3,2 millió Ft, 2-4 hónap
+- field: MEGNYERT ÜGYLETEK
+  value: Több műszak, több telephely, HR-vezető és üzemvezető együtt ült a bemutatón, volt friss munkaügyi ellenőrzés
+- field: ELVESZTETT ÜGYLETEK
+  value: 50 fő alatti cégek, egyetlen kapcsolattartó, „csak árat kérünk” megkeresések
+- field: ELÉRHETŐ ADATOK
+  value: Létszám, iparág, telephelyek száma, a megkereső beosztása, melyik oldalt nézte meg
+- field: KAPACITÁS
+  value: Két értékesítő, fejenként heti 12 új megkeresés fér bele
+example_tool: Claude
+example_output: |
+  **2. Pontozótábla (részlet)**
+
+  | Szempont | Érték | Pont | Indoklás |
+  |---|---|---|---|
+  | Létszám | 150-500 | 25 | A megnyert ügyletek zöme ide esik |
+  | | 50-149 | 12 | |
+  | Műszakrend | több műszak | 20 | A megnyert ügyletek közös vonása |
+  | Telephelyek | 2 vagy több | 15 | |
+  | Megkereső | HR- vagy üzemvezető | 15 | |
+  | | beszerző, csak árat kér | −10 | Az elvesztettek jellemzője |
+  | Bemutatót kért | igen | 15 | |
+
+  **Kizáró ok:** 50 fő alatt, vagy nincs műszakos munkarend.
+
+  **3. Sávok**
+  - **65 pont felett:** hívás egy munkanapon belül.
+  - **35-64:** gondozás, esettanulmány küldése, újrapontozás 30 nap múlva.
+  - **35 alatt:** udvarias válasz árlistával, értékesítői idő nélkül.
+
+  **5. Hiányzó adat:** ismeretlen műszakrendnél 8 pont, mert a célpiacon a többség többműszakos. *Feltevés*, az első hónap adataiból ellenőrizd.
+
+  Megjegyzés: a „friss munkaügyi ellenőrzés” erős jel, de az első kapcsolatnál nem látszik. Ezt a 4. pont első kérdése pótolja.
+why: |
+  A legtöbb pontozás hasraütésre készül. Ez a prompt a saját megnyert és elvesztett ügyleteidből vezeti le a súlyokat, és a kizáró okokat külön kezeli, mert egy alkalmatlan leadet a sok apró pluszpont se mentsen meg.
+
+  A hiányzó adatra adott szabály azért fontos, mert a valóságban a leadek felénél nincs kitöltve minden mező. A 6. pont pedig emlékeztet, hogy a rendszer feltevés, amíg az adatok vissza nem igazolják.
+pitfalls:
+- A pontszámok a te mintáidból következnek. Néhány ügylet alapján a súlyok csak becslések; negyedévente vesd össze a tényleges lezárásokkal.
+- Ügyfélneveket és kapcsolattartók adatait ne írd be; a mintázat leírása elég.
+- 'A küszöböt a kapacitásodhoz igazítsd: ha túl sok lead jut az „azonnali hívás” sávba, a rendszer semmit nem rangsorol.'
+follow_ups:
+- Írd meg a 4. pont kérdéseit természetes beszélgetésként, hogy ne hangozzék kihallgatásnak.
+- 'Készíts CRM-mezőlistát a pontozáshoz: mezőnév, típus, választható értékek.'

@@ -1,0 +1,76 @@
+title: Rólunk oldal, amit el is olvasnak
+summary: "Nem cégtörténet és nem önéletrajz: rövid, személyes bemutatkozás, amelyből kiderül, ki vagy, miért csinálod, és miért bízhat meg benned a látogató. Kikérdezéssel készül."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [honlapkészítés, rólunk, bemutatkozás, szövegírás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megírni a honlapom Rólunk (vagy Rólam) oldalát. Előbb kérdezz, aztán írj.
+
+  A vállalkozás és amit csinálunk: [VÁLLALKOZÁS]
+  Kik állnak mögötte: [KIK VAGYUNK]
+  Hogyan indult, néhány tényben: [KEZDETEK]
+  Amit másképp csinálunk, mint a többiek: [MÁSKÉPP]
+  Végzettség, eredmények, számok: [BIZONYÍTÉKOK]
+  Hangnem: [HANGNEM]
+
+  Így dolgozz:
+  1. Tegyél fel öt kérdést, amelyekből személyes, konkrét részletek jönnek elő (egy emlékezetes ügyfél, egy hiba, amiből tanultam, amit soha nem vállalok el). Várd meg a válaszomat.
+  2. Írd meg az oldalt 150-250 szóban, ebben a sorrendben: kinek segítünk és miben (a látogatóval kezdd, ne velünk); kik vagyunk; miért csináljuk így; mivel bizonyítjuk; mi a következő lépés.
+  3. Adj egy rövid, 40 szavas változatot is a kezdőlapra vagy a láblécbe.
+  4. Javasolj két-három fotót: mit ábrázoljanak.
+  5. Jelöld, mely mondatok épülnek a válaszaimra, és melyeket fogalmaztad szabadabban, hogy ellenőrizhessem.
+
+  Tilos: „cégünk 20XX-ben alakult” nyitás, küldetésnyilatkozat, „szívvel-lélekkel”, „elhivatott csapat”. Ne találj ki díjat, évszámot vagy történetet. Első személyben írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kis könyvelőiroda egyéni vállalkozóknak és kezdő cégeknek, Pécsen"
+  - field: KIK VAGYUNK
+    value: "Ketten: én (mérlegképes könyvelő) és egy kolléganő"
+  - field: KEZDETEK
+    value: "Tíz évig nagy irodában dolgoztam, 2019-ben lettem önálló"
+  - field: MÁSKÉPP
+    value: "Érthetően magyarázok; minden ügyfélnek negyedévente összefoglalót küldök arról, hogy áll"
+  - field: BIZONYÍTÉKOK
+    value: "Mérlegképes könyvelői végzettség, 85 ügyfél"
+  - field: HANGNEM
+    value: "Közvetlen, tegező, de komoly"
+example_tool: Claude
+example_output: |
+  Öt kérdés: 1. Mi volt az a pillanat a nagy irodában, amikor eldöntötted, hogy másképp csinálnád? 2. Mit kérdeznek tőled a legtöbbször a kezdő vállalkozók? 3. Mi az, amit nem vállalsz el? 4. Mondj egy esetet, amikor egy ügyfél sokat spórolt vagy megúszott egy bajt. 5. Mit látna, aki bejön az irodába?
+
+  *(válaszok után)*
+
+  **Rólunk**
+
+  Ha most indítod a vállalkozásodat, valószínűleg nem a könyvelés miatt vágtál bele. Mi azért vagyunk, hogy ne is kelljen miatta aggódnod, és közben értsd, mi történik a pénzeddel.
+
+  Kovács Edit vagyok, mérlegképes könyvelő. Tíz évig dolgoztam egy nagy irodában, ahol egy ügyfélre havonta néhány perc jutott, és a legtöbben csak akkor hallottak rólunk, ha baj volt. 2019-ben azért lettem önálló, hogy ezt megfordítsam. Ma ketten dolgozunk a kolléganőmmel, 85 egyéni vállalkozóval és kisebb céggel.
+
+  Két dolgot csinálunk másképp. Úgy magyarázunk, hogy szakszavak nélkül is értsd: ha kérdezel, választ kapsz, nem jogszabályszámot. És negyedévente küldünk egy egyoldalas összefoglalót arról, hogy állsz, mire számíts, és min érdemes változtatni.
+
+  Amit nem vállalunk: olyan ügyfelet, akire nem jutna elég időnk. Ezért van, hogy néha várólistát vezetünk.
+
+  Ha szeretnéd megtudni, hogyan dolgoznánk együtt, kérj egy díjmentes, húszperces beszélgetést.
+
+  **Rövid változat (40 szó):** Kovács Edit mérlegképes könyvelő vagyok, kolléganőmmel 85 egyéni vállalkozónak és kis cégnek könyvelünk Pécsen. Érthetően magyarázunk, és negyedévente összefoglalót küldünk arról, hogy állsz. Így nem ér meglepetés.
+
+  **Fotók:** kettőtök az irodában, munka közben; egy kép a negyedéves összefoglalóról (adatok nélkül).
+
+  **Ellenőrizd:** a várólista és a díjmentes beszélgetés a válaszaidból jön; az „egy ügyfélre néhány perc jutott” mondatot szabadabban fogalmaztam, igazítsd a valósághoz.
+why: |
+  A Rólunk oldalt az olvassa el, aki már majdnem döntött, és meg akar győződni róla, hogy valódi emberrel lesz dolga. Ehhez nem évszámok kellenek, hanem konkrét, személyes részletek. A prompt ezeket kérdésekkel hozza elő, mert maguktól ritkán jutnak eszünkbe.
+
+  A látogatóval kezdett első bekezdés azért fontos, mert a legtöbb bemutatkozás az „én” szóval indul, és ott el is veszíti az olvasót.
+pitfalls:
+  - "Csak azt hagyd benne, ami igaz. A modell szívesen kerekít a történeten; a megjelölt mondatokat nézd át."
+  - "Munkatárs nevét és fotóját az ő beleegyezésével tedd ki."
+  - "Ügyfelet névvel vagy felismerhetően csak engedéllyel említs."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "A kérdésekre hangüzenetben is válaszolhatsz; a beszélt válaszból természetesebb szöveg lesz."
+follow_ups:
+  - "Írd át egyszemélyes változatra, „Rólam” címmel."
+  - "Rövidítsd 100 szóra a mobilos nézethez."

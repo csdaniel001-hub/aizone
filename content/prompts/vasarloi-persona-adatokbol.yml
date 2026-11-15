@@ -1,0 +1,54 @@
+title: Vásárlói persona valós adatokból
+summary: "Kitalált „Marketing Mária” helyett olyan vevőprofil, amely a saját interjúidra és véleményeidre épül, és jelzi, mi benne a feltételezés."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [persona, célcsoport, kutatás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts vásárlói personát kizárólag az alább megadott anyagból. Ne egészítsd ki általános piaci tudással: amit az anyag nem támaszt alá, azt külön, feltételezésként jelöld.
+
+  Termék vagy szolgáltatás: [TERMÉK]
+  Nyers anyag (interjúrészletek, vélemények, ügyfélszolgálati üzenetek): [ANYAG]
+  Mire fogom használni a personát: [FELHASZNÁLÁS]
+
+  A kimenet felépítése:
+  1. Egy bekezdés: ki ő, milyen helyzetben keres megoldást.
+  2. Három cél és három akadály, mindegyik mellett egy szó szerinti idézet az anyagból.
+  3. Mi indítja el a vásárlást, és mi tartja vissza az utolsó pillanatban.
+  4. Milyen szavakkal írja le a problémát (legfeljebb nyolc kifejezés, ahogy ő mondja).
+  5. Feltételezések: amit az anyag nem bizonyít, és hogyan tudnám ellenőrizni.
+
+  Ne adj neki nevet, életkort vagy hobbit, ha az anyagból nem derül ki.
+example_input:
+  - field: TERMÉK
+    value: "Online számlázó program egyéni vállalkozóknak, havi 2 900 Ft."
+  - field: ANYAG
+    value: "„Év végén mindig pánikolok, hogy mit adtam ki.” „A könyvelőm kér mindent Excelben, utálom.” „Kipróbáltam egy másikat, de túl sok gomb volt.” „Telefonról kell számláznom, mert a helyszínen fizetnek.”"
+  - field: FELHASZNÁLÁS
+    value: "A nyitóoldal szövegének átírásához."
+example_tool: Claude
+example_output: |
+  **Ki ő?** Egyedül dolgozó vállalkozó, aki a helyszínen, az ügyfélnél kap pénzt, és a számlázás neki kényszerű adminisztráció. Akkor keres új megoldást, amikor a mostani lelassítja vagy év végén káoszt okoz.
+
+  **Célok**
+  - Helyben, telefonról számlázni: „Telefonról kell számláznom, mert a helyszínen fizetnek.”
+  - Év végén átlátni a kiadott számlákat: „Év végén mindig pánikolok, hogy mit adtam ki.”
+  - Könyvelőnek gyorsan adatot adni: „A könyvelőm kér mindent Excelben, utálom.”
+
+  **Ami visszatartja:** a bonyolultság. „Kipróbáltam egy másikat, de túl sok gomb volt.”
+
+  **Az ő szavai:** pánikolok, mit adtam ki, túl sok gomb, telefonról, a könyvelőm kéri.
+
+  **Feltételezések:** az árérzékenységről nincs adat; négy idézet kevés, legalább tíz interjú kellene. [...]
+why: |
+  A legtöbb persona azért használhatatlan, mert a modell a saját általános tudásából tölti ki a hiányokat, és az eredmény bárkire ráillik. Itt a prompt megtiltja ezt, és minden állításhoz idézetet kér, így azonnal látszik, mire van bizonyíték.
+
+  A feltételezések külön listája a legértékesebb rész: megmutatja, mit kell még megkérdezned a vevőktől.
+pitfalls:
+  - "Három-négy idézetből nem lesz megbízható profil. Minél több nyers szöveget adsz, annál kevesebb a feltételezés."
+  - "Ügyfélüzeneteket névvel, e-mail-címmel ne másolj be; előtte töröld a személyes adatokat."
+follow_ups:
+  - "Írj a persona szavaival három nyitóoldali címsort."
+  - "Milyen öt interjúkérdéssel tudnám ellenőrizni a feltételezéseket?"

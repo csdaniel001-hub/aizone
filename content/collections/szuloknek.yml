@@ -1,0 +1,21 @@
+title: "AI promptok szülőknek"
+short: "Szülőknek"
+seo_title: "AI promptok szülőknek: mese, menü, tanulás"
+description: "Esti mese, színező, heti menü, házimunka-beosztás, születésnap és segítség a házi feladatban: válogatott AI promptok családoknak."
+order: 8
+updated: "2026-11-15"
+prompts: [esti-mese-a-gyerekednek, szinezo-gyerekeknek, hazi-feladat-megertese, fogalom-magyarazat-harom-szinten, heti-menu-es-bevasarlolista, recept-abbol-ami-otthon-van, hazimunka-beosztas, szulinapi-buli-szervezese, ajandekotletek-szemelyre-szabva, utazasi-terv-napokra-bontva, havi-koltsegvetes-atnezese]
+intro: |
+  Szülőként egyszerre vagy szakács, logisztikus, korrepetitor és programszervező. Az AI egyiket sem csinálja meg helyetted, de leveszi a válladról a kitalálás terhét: mit főzzek a héten, mit mesélj este, hogyan magyarázd el a törteket.
+
+  ## Mire használhatod otthon?
+
+  - **Esti rutin:** személyre szabott mese a gyerek nevével és kedvenc állatával, kinyomtatható színező.
+  - **Tanulás:** rávezető segítség a házihoz, egy fogalom elmagyarázva a gyerek szintjén.
+  - **Háztartás:** heti menü bevásárlólistával, recept abból, ami otthon van, házimunka-beosztás.
+  - **Ünnepek és programok:** születésnapi buli megszervezése, ajándékötletek, családi utazás terve.
+  - **Pénz:** a havi költségvetés átnézése.
+outro: |
+  ## Gyerekek és adatvédelem
+
+  A gyerek teljes nevét, iskoláját, lakhelyét és fotóját ne add meg; egy meséhez a keresztnév és az életkor bőven elég. Amit a modell a gyereknek ír, azt előbb olvasd el te: ritkán, de előfordul benne nem odaillő szó vagy fordulat. Ha a gyereked maga is használ AI-t a tanuláshoz, az [AI a tanulásban](/utmutatok/ai-a-tanulasban/) útmutató segít jó szokásokat kialakítani.

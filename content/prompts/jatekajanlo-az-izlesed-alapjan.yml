@@ -1,0 +1,63 @@
+title: Játékajánló az ízlésed alapján
+summary: "Nem toplistát kapsz, hanem öt játékot ahhoz, amit eddig szerettél és amit utáltál: mindegyiknél ott az indok, a várható játékidő és az, hogy miért nem fog tetszeni."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [játék, ajánló, gaming, mit játsszak]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Ajánlj nekem játékokat az ízlésem alapján. Ne népszerűségi listát adj, hanem olyat, ami hozzám illik.
+
+  Amiket nagyon szerettem, és miért: [KEDVENCEK]
+  Amiket abbahagytam vagy nem bírtam, és miért: [AMIT NEM SZERETTEM]
+  Min játszom: [PLATFORM]
+  Mennyi időm van rá: [IDŐ]
+  Most ilyen hangulatú játékra vágyom: [HANGULAT]
+  Keret, előfizetések: [KERET]
+
+  Lépések:
+  1. Foglald össze két mondatban, mit szeretek valójában a játékokban (ne műfajt mondj, hanem azt, ami közös a kedvenceimben).
+  2. Ajánlj öt játékot. Mindegyiknél: miért illik hozzám (a kedvenceimre hivatkozva), nagyjából mennyi idő végigjátszani, és egy őszinte mondat arról, mi zavarhat benne.
+  3. Legyen köztük legalább egy, amire magamtól nem gondolnék.
+  4. A végén mondd meg, melyikkel kezdenél a helyemben, és miért.
+
+  Csak olyan játékot ajánlj, amelyről biztosan tudod, hogy megjelent a megadott platformra. Ha egy játék elérhetőségében, árában vagy előfizetéses kínálatában nem vagy biztos, írd oda, hogy ezt ellenőrizzem a boltban. Történetet ne árulj el.
+example_input:
+  - field: KEDVENCEK
+    value: "Hades (pörgős harc, minden kör után fejlődsz), Stardew Valley (megnyugtat, mindig van mit csinálni), Hollow Knight (felfedezés, hangulat)"
+  - field: AMIT NEM SZERETTEM
+    value: "Hatalmas nyílt világú játékok ezer térképjelzővel; hosszú átvezető videók"
+  - field: PLATFORM
+    value: "Nintendo Switch és egy közepes laptop"
+  - field: IDŐ
+    value: "Esténként 30-60 perc"
+  - field: HANGULAT
+    value: "Valami, amit rövid adagokban is lehet játszani"
+  - field: KERET
+    value: "Játékonként legfeljebb 10 000 Ft"
+example_tool: Claude
+example_output: |
+  **Amit valójában szeretsz:** rövid, lezárt köröket, amelyek után érzed a haladást, és kézzel készített, hangulatos világot, ahol te döntöd el, merre mész. A nagy, listát pipálgató játék ennek az ellentéte.
+
+  1. **Dead Cells.** A Hades pörgése a Hollow Knight felfedezésével; egy kör 20-40 perc. *Zavarhat:* az elején sokat halsz meg, mire megnyílnak a jobb fegyverek.
+  2. **Slay the Spire.** Kártyás, körökre osztott, egy menet fél óra, és bármikor letehető. *Zavarhat:* nincs akció, itt gondolkodni kell.
+  3. **Celeste.** Rövid pályák, azonnali újrakezdés, szép történet kevés szöveggel. *Zavarhat:* helyenként nagyon nehéz, bár a segítő mód állítható.
+  4. **A Short Hike** *(amire nem gondolnál).* Két-három óra az egész, apró sziget, felfedezés tét nélkül. *Zavarhat:* nagyon rövid.
+  5. **Dave the Diver.** Nappal búvárkodás, este étterem: a Stardew „mindig van mit csinálni” érzése. *Zavarhat:* sok apró mellékrendszer.
+
+  **Ezzel kezdeném:** Dead Cells, mert a 30-60 perces estékhez illik a legjobban. Az árakat és az akciókat nézd meg a boltban, azok gyakran változnak.
+why: |
+  A „mit játsszak?” kérdésre a modell magától a legismertebb címeket sorolja. A prompt ezért nem műfajt kér, hanem okokat: mit szerettél és miért, mit hagytál abba és miért. Ebből a modell előbb megfogalmazza az ízlésedet, és csak utána ajánl.
+
+  A „mi zavarhat benne” mondat kiszűri a reklámízű ajánlást, és megkímél a csalódástól.
+pitfalls:
+  - "Az AI tudása a megjelenésekről, árakról és az előfizetéses kínálatról elavult lehet. A boltban mindig ellenőrizd."
+  - "Néha összekever hasonló című játékokat, vagy rossz platformot ír. Vásárlás előtt keress rá."
+  - "Gyereknek keresel? Add meg az életkorát, és nézd meg a korhatár-besorolást is."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha be van kapcsolva a webes keresés, kérd meg, hogy nézze meg a friss értékeléseket és az aktuális árat."
+follow_ups:
+  - "Kipróbáltam a [JÁTÉK]-ot, és ez tetszett, ez nem. Finomítsd az ajánlást."
+  - "Ajánlj hármat, amit a párommal ketten, egy kanapéról tudunk játszani."

@@ -1,0 +1,103 @@
+title: Borítókép blogcikkhez
+summary: "Felirat nélküli, fekvő borítókép cikkhez vagy hírlevélhez. A témából egyetlen vizuális metaforát készít, a saját színeiddel, sablonos stockfotó-hangulat nélkül."
+category: kepgeneralas
+ratio: "16:9"
+level: kezdo
+tools:
+- chatgpt
+- gemini
+- midjourney
+tags:
+- borítókép
+- blog
+- illusztráció
+- hírlevél
+published: '2026-11-15'
+updated: '2026-11-15'
+prompt: |
+  Szerkesztőségi stílusú borítóillusztráció egy cikkhez, amelynek témája: [CIKK TÉMÁJA].
+
+  Fő ötlet, egyetlen világos vizuális metafora: [VIZUÁLIS ÖTLET].
+  Stílus: [STÍLUS], kevés színből álló paletta ([SZÍNEK]), letisztult formák, finom textúra.
+  Kompozíció: a fő motívum a jobb oldali harmadban van, a bal oldalon nyugodt, üres terület marad a később ráírt címnek.
+  Hangulat: [HANGULAT].
+
+  Ne legyen a képen: szöveg, betű, szám, logó, képernyőkép, robot, világító agy vagy stockfotós kézfogás.
+prompt_en: |
+  Editorial header illustration for an article about [CIKK TÉMÁJA].
+
+  Main idea: one clear visual metaphor: [VIZUÁLIS ÖTLET].
+  Style: [STÍLUS], limited color palette of [SZÍNEK], clean shapes, subtle texture.
+  Composition: the main subject sits on the right third, calm empty area on the left for a headline to be added later.
+  Mood: [HANGULAT].
+
+  Do not include: any text, letters, numbers, logos, UI screenshots, robots, glowing brains, or stock-photo handshakes.
+fields_en:
+  - field: "CIKK TÉMÁJA"
+    label: "Article topic"
+    value: "how small businesses can save time with AI tools"
+  - field: "VIZUÁLIS ÖTLET"
+    label: "Visual idea"
+    value: "a desk with a tall messy pile of paper on one side and a low, tidy stack on the other"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "flat vector illustration with subtle grain"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "navy blue, coral, cream"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "cheerful and calm"
+example_input:
+- field: CIKK TÉMÁJA
+  value: hogyan spórolhatnak időt a kisvállalkozások AI-eszközökkel
+- field: VIZUÁLIS ÖTLET
+  value: "egy íróasztal, amelynek egyik oldalán magas, rendetlen papírkupac áll, a másikon alacsony, rendezett"
+- field: STÍLUS
+  value: lapos vektoros illusztráció finom szemcsézettséggel
+- field: SZÍNEK
+  value: "sötétkék, korall, krémszín"
+- field: HANGULAT
+  value: derűs és nyugodt
+why: |
+  Az AI-jal készült borítóképek azért hasonlítanak egymásra, mert a téma („AI”, „üzlet”) alapján a modell a legelcsépeltebb képet adja: robotot, világító agyat, kézfogást. A prompt ezért tőled kér egy konkrét vizuális ötletet, és név szerint kitiltja a kliséket.
+
+  A bal oldali üres terület a cím helye, amit utólag, szerkesztőben teszel rá.
+pitfalls:
+- Ne kérj feliratot a képre. A képgenerálók magyar ékezetes szöveggel különösen gyengék.
+- "Ha nincs vizuális ötleted, előbb kérj ötöt egy csevegő AI-tól a cikk címe alapján, és válaszd ki a legkevésbé magától értetődőt."
+tool_tips:
+- tool: Midjourney
+  tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."
+follow_ups:
+- "Ugyanez az illusztráció négyzetes kivágásban, középre helyezett motívummal, közösségi médiához."
+- "A kompozíció maradjon, a paletta legyen erdőzöld, mustársárga és törtfehér."
+images:
+  - src: /assets/samples/blogcikk-boritokep.webp
+    thumb: /assets/samples/blogcikk-boritokep-s.webp
+    alt: "Lapos stílusú illusztráció: elégedetten hátradőlő nő az íróasztalnál, mellette papírhalom, balra üres hely"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 720
+  - src: /assets/samples/blogcikk-boritokep-v1.webp
+    thumb: /assets/samples/blogcikk-boritokep-v1-s.webp
+    alt: "Lapos, szerkesztőségi stílusú illusztráció: egy férfi háttal ül az ablak melletti íróasztalnál a laptopja előtt, mellette csésze tea és szobanövény, a bal oldalon nagy üres falfelület"
+    tool: Midjourney
+    note: "más kitöltéssel készült: otthoni munka, rendezett asztal"
+    width: 1280
+    height: 717
+  - src: /assets/samples/blogcikk-boritokep-v2.webp
+    thumb: /assets/samples/blogcikk-boritokep-v2-s.webp
+    alt: "Lapos illusztráció: érmékkel teli befőttesüveg és mellette cserépben növekvő kis növény egy faasztalon, jobbra nagy üres krémszínű háttér"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: pénzügyek, növekvő megtakarítás"
+    width: 1280
+    height: 720
+  - src: /assets/samples/blogcikk-boritokep-v3.webp
+    thumb: /assets/samples/blogcikk-boritokep-v3-s.webp
+    alt: "Lapos illusztráció esti tanulásról: asztali lámpa fénykúpjában nyitott füzet, mellette könyvek, az ablakpárkányon alvó macska, kint sötétkék éjszaka holdsarlóval"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: tanulás este"
+    width: 1280
+    height: 720

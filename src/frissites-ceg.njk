@@ -1,0 +1,23 @@
+---
+layout: base.njk
+pageType: page
+pagination:
+  data: library.updateVendors
+  size: 1
+  alias: v
+permalink: "{{ v.url }}"
+eleventyComputed:
+  title: "{{ v.seo_title or v.title }}"
+  description: "{{ v.description }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }, { name: v.name, url: v.url }], site.url) }}
+<h1>{{ v.title }}</h1>
+<div class="prose lead-prose">{{ v.introHtml | safe }}</div>
+<ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}"{% if x.slug == v.slug %} aria-current="page"{% endif %}>{{ x.name }}</a></li>{% endfor %}</ul>
+<ul class="news-list news-list--full">
+  {% for u in v.items %}<li><a href="{{ u.url }}"><span class="news-meta">{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><span>{{ u.summary }}</span></a></li>{% endfor %}
+</ul>
+{% if v.tool %}<p class="more-link"><a href="/eszkozok/{{ v.tool }}/">Promptok ehhez az eszközhöz</a></p>{% endif %}
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ v.title | jsonScript | safe }},"inLanguage":"hu","url":"{{ site.url }}{{ v.url }}","mainEntity":{"@type":"ItemList","itemListElement":[{% for u in v.items %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ u.url }}","name":{{ u.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

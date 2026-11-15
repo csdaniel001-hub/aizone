@@ -1,0 +1,17 @@
+title: "Saját ajánló, lábléc fölött (kikapcsolva)"
+active: false
+slot: footer_above
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Rakd össze a saját promptodat"
+text: "A prompt építő végigvezet a jó prompt részein."
+url: /prompt-epito/
+cta: "Megépítem"
+image: ""
+html: ""
+requires_consent: false

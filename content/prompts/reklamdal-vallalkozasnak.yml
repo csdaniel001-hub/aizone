@@ -1,0 +1,87 @@
+title: Reklámdal és szignál vállalkozásnak
+summary: "Rövid, megjegyezhető dallam a vállalkozásod nevére: 15-30 másodperces reklámdal szövege és stílusleírása a Sunóhoz, rádióba, videóba vagy telefonos várakoztatáshoz."
+category: zene
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [Suno, reklámdal, jingle, szignál, vállalkozás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj rövid reklámdalt a vállalkozásomnak, amelyet a Sunóval készítek el.
+
+  A vállalkozás neve, és hogyan ejtik: [NÉV]
+  Mivel foglalkozik, és kinek szól: [TEVÉKENYSÉG]
+  Az egyetlen dolog, amit a hallgatónak meg kell jegyeznie: [ÜZENET]
+  Hol fog szólni (rádió, közösségi videó, telefonos várakoztatás, üzlet): [FELHASZNÁLÁS]
+  Hossz: [HOSSZ]
+  A márka hangneme: [HANGNEM]
+
+  Kérem:
+  1. Három szövegváltozatot, egyenként legfeljebb négy-hat rövid sorral. A név hangozzék el legalább kétszer, a végén mindenképp. Egy sor egy gondolat.
+  2. A sorok legyenek dúdolhatók: rövid szavak, tiszta ritmus, a név hangsúlya a helyén.
+  3. Mindegyikhez angol stílusleírást, a megadott hosszra utalva (rövid, azonnal induló, lecsengés nélkül záródó).
+  4. Jelöld a szerkezetet a Suno angol címkéivel külön sorban (például Chorus és Outro); bevezetés ne legyen, a dal azonnal induljon.
+  5. Mondd meg, melyik változat melyik felhasználáshoz való.
+  6. Írd meg, mit ellenőrizzek a kész dalon: érthető-e a név, nem hasonlít-e ismert reklámdallamra.
+
+  Ne ígérj a szövegben olyat, amit nem adtam meg (legjobb, legolcsóbb). Más cégek szlogenjét és ismert dallamokat ne idézz fel.
+example_input:
+  - field: NÉV
+    value: "Kerekes Bringaszerviz (ejtsd, ahogy írva van)"
+  - field: TEVÉKENYSÉG
+    value: "Kerékpárszerviz Győrben, városi bringásoknak"
+  - field: ÜZENET
+    value: "Egy nap alatt megjavítjuk"
+  - field: FELHASZNÁLÁS
+    value: "Helyi rádió és Instagram-videók vége"
+  - field: HOSSZ
+    value: "15 másodperc"
+  - field: HANGNEM
+    value: "Barátságos, lendületes, nem harsány"
+example_tool: Claude
+example_output: |
+  **1. változat (rádióba)**
+  ```
+  [Chorus]
+  Leengedett, nyikorog, zörög?
+  Kerekes Bringaszerviz!
+  Reggel hozod, este viszed
+  Kerekes, Győrben
+  ```
+  `short upbeat jingle, 15 seconds, bright acoustic guitar and handclaps, 125 BPM, friendly male and female group vocals, starts immediately, clean ending`
+
+  **2. változat (videók végére, csak a név)**
+  ```
+  [Outro]
+  Kerekes Bringaszerviz
+  Egy nap, és gurul
+  ```
+  `very short sonic logo, 6 seconds, bicycle bell accent, warm acoustic pop, single female voice, crisp ending`
+
+  **3. változat (játékosabb)**
+  ```
+  [Chorus]
+  Teker a város, teker a Győr
+  Ha megáll a lánc, mi itt vagyunk
+  Kerekes Bringaszerviz
+  Holnapra kész, Kerekes!
+  ```
+  `playful pop jingle, 15 seconds, bouncy bass, light drums, cheerful group vocals, 120 BPM, punchy ending`
+
+  **Melyik hová:** az 1. a rádióba (elmondja az ígéretet), a 2. minden videó végére, a 3. közösségi médiába.
+
+  **Ellenőrizd:** tisztán érthető-e a „Kerekes Bringaszerviz” mindkét alkalommal; a dallam nem emlékeztet-e ismert reklámra; és az „egy nap alatt” ígéretet tényleg tartani tudjátok-e minden javításnál.
+why: |
+  A reklámdal egyetlen dolgot tud: megjegyezteti a nevet és egy ígéretet. A prompt ezért egy üzenetre korlátoz, a nevet kétszer elmondatja, és azonnal induló, röviden záródó zenét kér, mert tizenöt másodpercben nincs idő bevezetésre.
+
+  Az ígéret visszaellenőrzése nem szőrszálhasogatás: amit a reklám állít, azt a vevő számon kéri.
+pitfalls:
+  - "Reklámcélú felhasználáshoz olyan Suno-csomag kell, amely kereskedelmi jogot ad. Ezt a közzététel előtt ellenőrizd a feltételekben."
+  - "A reklámban tett állításnak igaznak kell lennie; a „legjobb” és a „legolcsóbb” típusú kijelentés bizonyítás nélkül megtévesztő lehet."
+  - "A Suno a neveket félreejtheti. Ha nem érthető, írd le kiejtés szerint, szótagolva."
+tool_tips:
+  - tool: Suno
+    tip: "Rövid dalnál generálj sok változatot, és a legjobb pár másodpercet vágd ki hangszerkesztőben. A pontos hosszt ritkán találja el."
+follow_ups:
+  - "Írj a nyertes változathoz 30 másodperces bővítést, egy plusz sorral az elérhetőségről."
+  - "Készíts ének nélküli változatot telefonos várakoztatáshoz, ugyanezzel a dallamvilággal."

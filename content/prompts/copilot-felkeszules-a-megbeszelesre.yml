@@ -1,0 +1,71 @@
+title: "Copilot: készíts fel a holnapi megbeszélésre"
+summary: "Mielőtt beülsz: a Copilot összeszedi a levelekből, a korábbi megbeszélésekből és a fájlokból, mi történt az ügyben, mit vártak tőled, és miben nincs még döntés."
+category: irodai-munka
+level: kezdo
+tools: [copilot]
+tags: [Copilot, megbeszélés, felkészülés, Teams, Outlook, Microsoft 365]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts fel erre a megbeszélésre: [MEGBESZÉLÉS]. Nézd át a hozzá kapcsolódó leveleimet, a korábbi megbeszélések jegyzeteit és a megosztott fájlokat ebből az időszakból: [IDŐSZAK].
+
+  A szerepem a megbeszélésen: [SZEREPEM]
+  Amit el szeretnék érni: [CÉLOM]
+
+  Adj egyoldalas felkészítőt:
+  1. Miről szól a megbeszélés, és mi történt az ügyben a megadott időszakban. Legfeljebb öt mondat.
+  2. Amit tőlem vártak: mit vállaltam, mi készült el, mi nem. A le nem zárt vállalásoknál írd oda, hol hangzott el.
+  3. Mások vállalásai, amelyekre rá kell kérdeznem.
+  4. Nyitott kérdések és nézeteltérések: ki mit képvisel.
+  5. A három legvalószínűbb kérdés, amit nekem fognak feltenni.
+  6. A releváns fájlok és levelek listája, hogy gyorsan megnyithassam őket.
+
+  Minden állításnál jelöld a forrását (levél tárgya, megbeszélés dátuma, fájl neve). Ha valamiről nem találsz információt, írd oda, hogy nem találtál, ne következtess. A végén javasolj két kérdést, amelyet nekem érdemes feltennem, hogy a célomhoz közelebb jussak.
+example_input:
+  - field: MEGBESZÉLÉS
+    value: "A holnap 10 órás egyeztetés az új ügyfélportál indulásáról"
+  - field: IDŐSZAK
+    value: "Az elmúlt három hét"
+  - field: SZEREPEM
+    value: "Én felelek az ügyfelek tájékoztatásáért"
+  - field: CÉLOM
+    value: "Végleges indulási dátumot szeretnék, mert addig nem tudom kiküldeni az értesítőt"
+example_tool: Claude
+example_output: |
+  **Mi történt?** A portál indulása eredetileg a hónap elejére volt kitűzve, de a belépési hiba miatt elhalasztották (megbeszélés, két héttel ezelőtt). A fejlesztők azóta jelezték, hogy a hiba javítva van, a tesztelés folyamatban (levél: „Portál, tesztállapot”). Új indulási dátum írásban nem született.
+
+  **Amit tőled vártak**
+  - Az ügyfélértesítő szövegének elkészítése: kész, megosztva (fájl: „Értesítő tervezet”).
+  - A gyakori kérdések listája: vállaltad a legutóbbi megbeszélésen, a megosztott fájlok között nem találtam.
+
+  **Mások vállalásai**
+  - Fejlesztés: a tesztelés lezárása; határidőt nem találtam.
+  - Ügyfélszolgálat: a munkatársak felkészítése az indulás előtt (megbeszélés, két héttel ezelőtt).
+
+  **Nyitott kérdések**
+  - Egyszerre vagy ügyfélcsoportonként induljon: a fejlesztés a fokozatos indulást javasolta, az értékesítés az egyszerit (levélváltás: „Indulás módja”).
+
+  **Várható kérdések neked**
+  1. Mennyi idővel az indulás előtt kell kimennie az értesítőnek?
+  2. Elkészült-e a gyakori kérdések listája?
+  3. Fokozatos indulásnál hogyan szólna az értesítő?
+
+  **Fájlok és levelek:** „Értesítő tervezet”; „Portál, tesztállapot”; „Indulás módja”.
+
+  **Kérdések, amelyeket te tegyél fel**
+  1. „Mi az a legkorábbi dátum, amelyet a fejlesztés ma vállalni tud?”
+  2. „Ha fokozatosan indulunk, melyik csoport az első, és mikor?”
+why: |
+  A megbeszélések nagy része azzal megy el, hogy mindenki próbálja felidézni, hol tartott az ügy. A Copilot ezt a levelekből és a jegyzetekből percek alatt összeszedi, ha megmondod, mi a szereped és a célod.
+
+  A „nem találtam” jelölés itt aranyat ér: a példában kiderül, hogy egy vállalásod nem készült el, és ezt jobb a megbeszélés előtt megtudni.
+pitfalls:
+  - "A Copilot csak azt látja, amihez a fiókod hozzáfér; ami telefonon vagy folyosón dőlt el, arról nem tud."
+  - "A felkészítő összefoglaló, nem jegyzőkönyv. Vitás pontnál nyisd meg az eredeti levelet."
+  - "A funkció a licenctől és a cég beállításaitól függ; a korábbi megbeszélésekből csak akkor dolgozik, ha volt leirat."
+tool_tips:
+  - tool: Copilot
+    tip: "A megbeszélést a naptárból választva vagy a pontos nevével add meg, így a meghívó és a csatolt anyagok is bekerülnek."
+follow_ups:
+  - "Írj három mondatot, amellyel a megbeszélés elején elmondom, mit kérek."
+  - "Készíts vázlatot a hiányzó gyakori kérdések listájához a meglévő értesítő alapján."

@@ -1,0 +1,72 @@
+title: Árajánlat vezetői összefoglalója
+summary: "A részletes árajánlat elé egyoldalas összefoglalót ír az ügyfél szemszögéből: a gondja, a javaslatod, mit kap, mennyiért, és mi a következő lépés."
+category: ertekesites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [árajánlat, összefoglaló, b2b, értékesítés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj egyoldalas vezetői összefoglalót egy árajánlat elejére. Olyan döntéshozónak szól, aki a részleteket nem olvassa el.
+
+  Az ügyfél, és amit az igényfelmérésen elmondott a helyzetéről: [ÜGYFÉL HELYZETE]
+  A gond, amit meg akar oldani, az ő szavaival: [ÜGYFÉL GONDJA]
+  A javaslatom röviden: [JAVASLAT]
+  Amit kap, tételesen, árakkal és határidőkkel: [TARTALOM ÉS ÁR]
+  Miért mi, bizonyítékkal: [REFERENCIA]
+  Az ajánlat érvényessége és a következő lépés: [KÖVETKEZŐ LÉPÉS]
+
+  Szerkezet, legfeljebb 250 szó:
+  1. Az Ön helyzete: két-három mondat az ügyfél gondjáról, az ő szavaival. Ebből lássa, hogy megértettük.
+  2. Amit javaslunk: a megoldás lényege egy bekezdésben, szakzsargon nélkül.
+  3. Amit kap: legfeljebb öt pont, eredményként megfogalmazva („minden hónap 5-ig kész a zárás”), nem tevékenységként.
+  4. Befektetés: az ár és a fizetési ütemezés, egyenesen.
+  5. Miért mi: egy konkrét referencia vagy szám.
+  6. Következő lépés: mit kell tennie, meddig.
+
+  Szabályok: csak a megadott tényeket használd. Ne ígérj megtakarítást vagy eredményt, amit nem adtam meg. Ne dicsérd a cégemet általánosságban. Az árat ne rejtsd el és ne mentegesd. Magázódva írj.
+example_input:
+  - field: ÜGYFÉL HELYZETE
+    value: "25 fős gépészeti kivitelező cég; a munkalapokat papíron vezetik, a számlázás hó végén kézzel készül belőlük"
+  - field: ÜGYFÉL GONDJA
+    value: "„Minden hónapban elvész néhány munkalap, és azt a munkát nem tudjuk kiszámlázni.”"
+  - field: JAVASLAT
+    value: "Mobilos munkalapkezelő bevezetése, ami összeköti a helyszíni adatrögzítést a számlázóprogrammal"
+  - field: TARTALOM ÉS ÁR
+    value: "Bevezetés és beállítás 3 hét alatt: 480 000 Ft + áfa. Betanítás 2 alkalommal a szerelőknek. Havi díj 25 felhasználóra: 62 500 Ft + áfa. Az első 3 hónapban heti támogatás."
+  - field: REFERENCIA
+    value: "Egy 30 fős villanyszerelő cégnél a bevezetés után a ki nem számlázott munkalapok aránya 6%-ról 1% alá csökkent"
+  - field: KÖVETKEZŐ LÉPÉS
+    value: "Az ajánlat 30 napig érvényes; aláírás után két héten belül kezdünk"
+example_tool: Claude
+example_output: |
+  **Az Önök helyzete**
+  A szerelők papíron vezetik a munkalapokat, a számlázás pedig hó végén, kézzel készül belőlük. Ahogy fogalmazott: minden hónapban elvész néhány munkalap, és az a munka nem kerül kiszámlázásra.
+
+  **Amit javaslunk**
+  A szerelők a telefonjukon rögzítik a munkát a helyszínen, és az adat azonnal megjelenik a számlázóprogramban. Papír nem készül, így nincs, ami elvesszen.
+
+  **Amit kapnak**
+  - Három hét alatt beállított, a számlázóprogrammal összekötött rendszer.
+  - Minden elvégzett munka nyomon követhető a rögzítéstől a számláig.
+  - Két betanító alkalom a szerelőknek.
+  - Heti támogatás az első három hónapban.
+
+  **Befektetés**
+  Bevezetés: 480 000 Ft + áfa, egyszeri díj. Használat: havi 62 500 Ft + áfa, 25 felhasználóra.
+
+  **Miért mi**
+  Egy 30 fős villanyszerelő cégnél a bevezetés után a ki nem számlázott munkalapok aránya 6%-ról 1% alá csökkent.
+
+  **Következő lépés**
+  Az ajánlat 30 napig érvényes. Az aláírástól számított két héten belül megkezdjük a bevezetést.
+why: |
+  A döntéshozó az első oldalt olvassa el, és abból dönti el, érdemes-e továbblapozni. Ha az a cégedről szól, leteszi. A prompt ezért az ügyfél saját mondatával nyit, és a tételeket eredményként fogalmazza meg.
+
+  Az ár egyenes közlése bizalmat épít: aki a hatodik oldalra rejti, azt a látszatot kelti, hogy maga is sokallja.
+pitfalls:
+  - "A referenciát csak az érintett ügyfél hozzájárulásával használd, és a számnak pontosnak kell lennie."
+  - "Az összefoglaló és a részletes ajánlat számai egyezzenek. Küldés előtt vesd össze őket."
+follow_ups:
+  - "Írj kísérő e-mailt az ajánlathoz, legfeljebb 60 szóban."
+  - "Milyen három kérdést fog feltenni a tulajdonos, és mit válaszoljak?"

@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pageType: page
+pagination:
+  data: library.pages
+  size: 1
+  alias: pg
+permalink: "{{ pg.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: pg.title, url: pg.url }], site.url) }}
+<article class="prose page">
+  <h1>{{ pg.title }}</h1>
+  {{ pg.html | safe }}
+</article>

@@ -1,0 +1,64 @@
+title: Gyakorlókérdések saját jegyzetből
+summary: "A jegyzetedből kérdez, egyszerre egyet, megvárja a válaszodat, kijavít, és a végén megmondja, mit kell még átnézned. Vizsga előtt többet ér az újraolvasásnál."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vizsga, gyakorlás, kvíz, jegyzet]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Kérdezz ki az alábbi jegyzetből. Vizsgára készülök, és azt szeretném megtudni, mit nem tudok még.
+
+  Tantárgy és szint: [TANTÁRGY ÉS SZINT]
+  A vizsga típusa: [VIZSGATÍPUS]
+
+  Jegyzet:
+  """
+  [JEGYZET]
+  """
+
+  Így csináld:
+  1. Egyszerre egy kérdést tegyél fel, és várd meg a válaszomat. Ne add meg előre a megoldást.
+  2. Összesen 8 kérdés legyen: 3 a tények felidézésére, 3 az összefüggések megértésére („miért”, „mi történne, ha”), 2 alkalmazásra, új példán.
+  3. Minden válaszom után mondd meg: helyes, részben helyes vagy hibás. Ha nem teljes, a jegyzet alapján írd le röviden a jó választ.
+  4. Ha „nem tudom”-ot írok, adj egy rávezető segítséget, és csak a második próbálkozás után mondd meg a választ.
+  5. A végén foglald össze: mely részeket tudom biztosan, melyeket kell átnéznem, és melyik három fogalommal kezdjem.
+
+  Csak a jegyzetből kérdezz. Ha a jegyzetben szerinted hiba vagy ellentmondás van, jelezd, de ne írd át magadtól. Kezdd az első kérdéssel.
+example_input:
+  - field: TANTÁRGY ÉS SZINT
+    value: "Biológia, 11. osztály, emelt szintű érettségire készülök"
+  - field: VIZSGATÍPUS
+    value: "Írásbeli, rövid kifejtős kérdésekkel"
+  - field: JEGYZET
+    value: "Fotoszintézis: fényszakasz a gránumban (tilakoid membrán), vízbontás, O2 felszabadul, ATP és NADPH keletkezik. Sötétszakasz (Calvin-ciklus) a sztrómában: CO2 megkötés, RuBisCO enzim, ATP és NADPH felhasználásával glükóz. Korlátozó tényezők: fényerősség, CO2-koncentráció, hőmérséklet."
+example_tool: Claude
+example_output: |
+  **1. kérdés (felidézés):** A kloroplasztisz melyik részében zajlik a fényszakasz, és melyikben a sötétszakasz?
+
+  *A te válaszod:* „A fényszakasz a tilakoidban, a sötét a sztrómában.”
+
+  **Helyes.** A fényszakasz a gránum tilakoidmembránjában, a Calvin-ciklus a sztrómában megy végbe.
+
+  **2. kérdés (összefüggés):** Miért áll le rövid időn belül a sötétszakasz is, ha a növényt sötétbe tesszük, pedig a neve szerint nem kell hozzá fény?
+
+  *A te válaszod:* „Nem tudom.”
+
+  **Segítség:** Nézd meg a jegyzetedben, mit használ fel a Calvin-ciklus, és hol keletkeznek ezek az anyagok. Próbáld meg újra!
+
+  [...]
+
+  **Összefoglaló a 8 kérdés után**
+  - Biztosan tudod: a szakaszok helyszíne, a kiindulási anyagok és a termékek.
+  - Nézd át: a két szakasz kapcsolata (ATP, NADPH), a korlátozó tényezők hatása.
+  - Ezzel kezdd: NADPH szerepe, RuBisCO, korlátozó tényező fogalma.
+why: |
+  Az újraolvasás ismerősségérzetet ad, a felidézés tudást. A prompt ezért megtiltja, hogy a modell előre megadja a választ, és egyesével kérdez, hogy valóban neked kelljen előhívnod az anyagot.
+
+  A háromféle kérdéstípus azt méri, amit a vizsga is: emlékszel-e, érted-e, és tudod-e használni. A záró összefoglalóból pedig kész a következő tanulási alkalom terve.
+pitfalls:
+  - "A modell csak annyira pontos, amennyire a jegyzeted. Ha a jegyzet hiányos, a „helyes válasz” is az lesz, ezért kétes esetben nézd meg a tankönyvet."
+  - "Ne kérd, hogy egyszerre írja ki mind a 8 kérdést a megoldásokkal. Úgy kényelmesebb, de alig tanulsz belőle."
+follow_ups:
+  - "Kérdezz még 5-öt, de csak azokból a részekből, amiket hibáztam."
+  - "Készíts a gyenge pontjaimból 10 tanulókártyát kérdés-válasz formában."

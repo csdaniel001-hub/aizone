@@ -1,0 +1,80 @@
+title: Stream- és videócím játékos tartalomhoz
+summary: "Tíz cím a streamedhez vagy a játékos videódhoz, öt különböző megközelítésben, hozzá leírás és indexkép-szöveg. Kattintásvadász ígéret nélkül, a valódi tartalomból."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [stream, YouTube, Twitch, cím, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj címeket a játékos tartalmamhoz. Olyat szeretnék, amire rákattintanak, de nem ígér többet, mint ami a videóban van.
+
+  Platform és formátum: [PLATFORM]
+  Játék: [JÁTÉK]
+  Mi történik benne pontosan (a legjobb pillanatokkal): [TARTALOM]
+  Kiknek szól: [NÉZŐK]
+  A csatornám hangneme: [HANGNEM]
+  Amit kerülnék: [KERÜLENDŐ]
+
+  Kérem:
+  1. Tíz cím, öt megközelítésben, kettő-kettő: kíváncsiság, kihívás vagy tét, eredmény, humor, hasznosság. Legfeljebb 60 karakter, a játék neve szerepeljen benne vagy a végén.
+  2. Mindegyik mellé egy mondat: mit ígér a cím, és a megadott tartalom teljesíti-e.
+  3. A három legerősebbhez két-három szavas indexkép-felirat, amely nem ismétli a címet.
+  4. Egy rövid leírás (két-három mondat) a legjobb címhez, az első mondatban a lényeggel.
+  5. Jelöld meg, melyik kettőt tesztelnéd egymás ellen, és miért.
+
+  Csupa nagybetűt, hamis ígéretet és olyan fordulatot, ami nincs a tartalomban, ne használj. Spoilert a címbe ne írj.
+example_input:
+  - field: PLATFORM
+    value: "YouTube, 18 perces videó"
+  - field: JÁTÉK
+    value: "Hollow Knight"
+  - field: TARTALOM
+    value: "Először játszom a játékkal, a videó végére legyőzöm az első nagyobb főellenséget, 23 próbálkozásból; közben kétszer eltévedek, és elveszítem az összes pénzem"
+  - field: NÉZŐK
+    value: "Magyar nézők, akik szeretik az első végigjátszásokat, 16-30 évesek"
+  - field: HANGNEM
+    value: "Önironikus, laza, káromkodás nélkül"
+  - field: KERÜLENDŐ
+    value: "„Nem fogod elhinni” típusú címek"
+example_tool: Claude
+example_output: |
+  **Kíváncsiság**
+  1. Először játszom vele. Rossz ötlet volt? | Hollow Knight *(őszinte: a videó megválaszolja)*
+  2. Miért szereti ezt mindenki? Kipróbáltam | Hollow Knight *(teljesül)*
+
+  **Kihívás**
+  3. 23 próba kellett az első főellenséghez | Hollow Knight *(pontos, benne van)*
+  4. Egy főellenség, egy este, nulla türelem | Hollow Knight *(teljesül)*
+
+  **Eredmény**
+  5. Végre legyőztem! Első 18 percem | Hollow Knight *(teljesül)*
+  6. Kezdőből (majdnem) lovag | Hollow Knight *(kicsit túlzó, de önironikus)*
+
+  **Humor**
+  7. Eltévedtem. Kétszer. A pénzem is odalett | Hollow Knight *(szó szerint igaz)*
+  8. A térkép szerint itt vagyok. A térkép hazudik *(a játék neve a leírásba kerüljön)*
+
+  **Hasznosság**
+  9. 5 hiba, amit kezdőként elkövettem | Hollow Knight *(csak akkor, ha a videóban tényleg kiemeled őket)*
+  10. Így NE kezdd el | Hollow Knight *(teljesül)*
+
+  **Indexkép-felirat:** a 3-ashoz „23. PRÓBA”, a 7-eshez „HOL VAGYOK?”, az 1-eshez „ELSŐ NAP”.
+
+  **Leírás a 3-as címhez:** Életemben először játszom a Hollow Knighttal, és az első nagyobb főellenség 23-szor küld vissza a padra. Közben kétszer eltévedek, és elbúcsúzom az összes pénzemtől.
+
+  **Tesztelném:** a 3-ast a 7-es ellen. Az egyik a tétre épít, a másik a humorra, így kiderül, mire kattint inkább a közönséged.
+why: |
+  A jó cím a videó valódi legjobb pillanatából születik, ezért a prompt azt kéri el, nem a témát. Az öt megközelítés miatt nem tíz egyforma címet kapsz, hanem tesztelhető változatokat.
+
+  A „mit ígér, és teljesül-e” oszlop a legfontosabb: a nézők megbocsátják a gyenge címet, a be nem váltott ígéretet nem.
+pitfalls:
+  - "A modell nem tudja, mi megy most a platformon. A végső döntést a saját csatornád adatai alapján hozd meg."
+  - "Más csatornák címét ne másold le; a saját pillanataidból dolgozz."
+  - "Friss megjelenésnél a spoiler a címben vagy az indexképen nézőket veszít."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Indexképhez használd a YouTube-indexkép háttere promptot, és a feliratot utólag tedd rá képszerkesztőben."
+follow_ups:
+  - "Írd át a három legjobbat Twitch-streamcímmé, legfeljebb 140 karakterben."
+  - "Írj a videóhoz öt fejezetcímet időbélyeg-helyekkel."

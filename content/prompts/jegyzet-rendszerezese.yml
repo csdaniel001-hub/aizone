@@ -1,0 +1,65 @@
+title: Órai jegyzet rendszerezése
+summary: "Kapkodva írt, hiányos jegyzetből áttekinthető tanulnivaló: címsorok, kulcsfogalmak, összefüggések és a hiányzó részek megjelölése."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [jegyzetelés, tanulás, rendszerezés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Rendszerezd az órai jegyzetemet úgy, hogy tanulni lehessen belőle. A tartalmat ne bővítsd, csak tedd rendbe.
+
+  Tantárgy és téma: [TÉMA]
+  A nyers jegyzetem: [JEGYZET]
+  Mire kell: [CÉL]
+
+  Kérem:
+  1. A rendezett jegyzetet címsorokkal és rövid pontokkal, logikus sorrendben, a saját szavaimat megtartva.
+  2. A kulcsfogalmakat kiemelve, mindegyik mellett a jegyzetben szereplő meghatározással.
+  3. Az összefüggéseket egy-két mondatban: mi miből következik, mi minek az ellentéte.
+  4. Egy listát arról, ami a jegyzetben félbemaradt, ellentmondásos vagy olvashatatlan rövidítés. Ezeket ne egészítsd ki, csak jelöld.
+  5. Öt ellenőrző kérdést a végére, megoldás nélkül.
+
+  Ha egy rövidítés jelentésében nem vagy biztos, írd mellé kérdőjellel a feltevésedet. Új tényt, példát vagy magyarázatot ne tegyél hozzá.
+example_input:
+  - field: TÉMA
+    value: "Biológia, a fotoszintézis."
+  - field: JEGYZET
+    value: "fotosz. = fényenergia -> kémiai en. kloroplasztisz, zöld színtest, klorofill. 2 szakasz: fényszakasz (tilakoid membr.) víz bontás, O2 felszab, ATP + NADPH. sötétsz (sztróma) CO2 megkötés, Calvin c., glükóz. egyenlet: 6CO2 + 6H2O -> C6H12O6 + 6O2. limitáló tényezők: fény, CO2, hőm. C4 növ?? kukorica"
+  - field: CÉL
+    value: "Témazáró jövő héten."
+example_tool: Claude
+example_output: |
+  **A fotoszintézis**
+
+  **Lényege:** a fényenergia kémiai energiává alakul.
+  **Helye:** a kloroplasztisz (zöld színtest), amelyben klorofill található.
+  **Egyenlete:** 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂
+
+  **A két szakasz**
+
+  | | Fényszakasz | Sötétszakasz |
+  |---|---|---|
+  | Hol? | tilakoid membrán | sztróma |
+  | Mi történik? | a víz bontása, oxigén felszabadulása | a szén-dioxid megkötése (Calvin-ciklus) |
+  | Mi keletkezik? | ATP és NADPH | glükóz |
+
+  **Összefüggés:** a fényszakaszban termelt ATP és NADPH (feltevésem a jegyzet alapján: ezeket használja fel a sötétszakasz?) a glükóz felépítéséhez kell.
+
+  **Limitáló tényezők:** fény, szén-dioxid, hőmérséklet.
+
+  **Amit tisztázni kell**
+  - „C4 növ?? kukorica”: félbemaradt, a jegyzetből nem derül ki, mit kell tudni róla.
+  - A két szakasz közti kapcsolat nincs kimondva, csak sejthető.
+
+  **Ellenőrző kérdések:** 1. Hol zajlik a fényszakasz? 2. Honnan származik a felszabaduló oxigén? [...]
+why: |
+  Az órán írt jegyzet a tanár gondolatmenetét követi, nem a tanulásét. A rendszerezés, vagyis a címsorok, a táblázat és az összefüggések kiemelése már maga is tanulás, és utána sokkal gyorsabb az ismétlés.
+
+  A hiányok listája a leghasznosabb rész: megmutatja, mit kell megkérdezned a tanártól vagy megnézned a tankönyvben, még a dolgozat előtt.
+pitfalls:
+  - "Ha a modell mégis hozzátesz magyarázatot, vesd össze a tankönyvvel. A cél a saját jegyzeted rendbetétele, nem egy új jegyzet."
+  - "Fotózott, kézzel írt jegyzetnél a modell félreolvashat szavakat és számokat. A képleteket és évszámokat ellenőrizd."
+follow_ups:
+  - "Kérdezz ki ebből a jegyzetből, egyszerre egy kérdéssel."
+  - "Készíts ebből egyoldalas összefoglalót, amit a dolgozat előtti este átnézek."

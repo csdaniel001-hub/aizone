@@ -1,0 +1,12 @@
+name: ChatGPT
+seo_title: ChatGPT promptok magyarul
+description: "ChatGPT promptok magyarul, kitölthető mezőkkel. Egy kattintással megnyithatók a ChatGPT-ben, példakimenettel és használati tanácsokkal."
+icon: chat
+order: 1
+site: https://chatgpt.com/
+# A {q} helyére kerül a kitöltött prompt. Ha nincs {q}, a gomb másol és megnyitja az oldalt.
+open_url: "https://chatgpt.com/?q={q}"
+intro: |
+  Az alábbi promptok mind működnek a ChatGPT-ben. A promptoldalon töltsd ki a mezőket, majd a **Megnyitás: ChatGPT** gombbal a kész szöveg egy új beszélgetésbe kerül.
+
+  Ha fájllal dolgozol (jegyzet, táblázat, szerződés), előbb csatold a beszélgetéshez, és a megfelelő mezőbe írd be: „lásd a csatolt fájlt”. Hosszabb munkánál maradj ugyanabban a beszélgetésben, így a modell emlékszik az előzményekre.

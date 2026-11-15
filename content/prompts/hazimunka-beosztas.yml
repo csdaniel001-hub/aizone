@@ -1,0 +1,63 @@
+title: Házimunka-beosztás a családnak
+summary: "Igazságos heti beosztás, amely számol az életkorokkal, az időbeosztással és azzal, ki mit utál, a gyerekeknek életkoruknak megfelelő feladatokkal."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [házimunka, család, beosztás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts házimunka-beosztást a családunknak. A cél, hogy a teher igazságosan oszoljon el, és a terv betartható legyen.
+
+  Kik élnek a háztartásban (életkorral): [CSALÁDTAGOK]
+  Ki mikor ér rá, és ki mit nem tud vagy nagyon nem szeret: [KORLÁTOK]
+  A rendszeres feladatok listája: [FELADATOK]
+  Ami most a legtöbb vitát okozza: [PROBLÉMA]
+
+  Kérem:
+  1. A feladatok csoportosítását gyakoriság szerint: napi, heti, havi, becsült időigénnyel.
+  2. Heti beosztást táblázatban: nap, feladat, felelős. A gyerekek életkoruknak megfelelő feladatot kapjanak.
+  3. Egy összesítést arról, kinek hány perc jut hetente, hogy lássuk, kiegyensúlyozott-e.
+  4. Javaslatot a forgásra, hogy a népszerűtlen feladat ne mindig ugyanannál maradjon.
+  5. Két ötletet arra, hogyan vezessük be úgy, hogy ne parancsnak hangozzék.
+
+  Ne ossz ki olyan feladatot gyereknek, amely az életkorában nem biztonságos (vegyszer, forró sütő, éles kés). Ha a megadott feladatok szerintem túl sokak a rendelkezésre álló időhöz, mondd ki.
+example_input:
+  - field: CSALÁDTAGOK
+    value: "Anya, apa, egy 12 éves és egy 7 éves gyerek."
+  - field: KORLÁTOK
+    value: "Apa hétköznap este hétre ér haza. Anya kedden és csütörtökön dolgozik későig. A 12 éves edzésre jár hétfőn és szerdán."
+  - field: FELADATOK
+    value: "Főzés, mosogatógép be- és kipakolása, mosás és teregetés, porszívózás, fürdőszoba, szemétlevitel, bevásárlás, a kutya sétáltatása."
+  - field: PROBLÉMA
+    value: "A mosogatógépet soha senki nem pakolja ki, és a szemét mindig marad."
+example_tool: Claude
+example_output: |
+  **Gyakoriság és idő**
+  - Napi: főzés (40 perc), mosogatógép (10 perc), kutyasétáltatás (2x20 perc), szemét (5 perc).
+  - Heti: mosás és teregetés (2x30 perc), porszívózás (30 perc), fürdőszoba (30 perc), nagybevásárlás (60 perc).
+
+  | Nap | Feladat | Felelős |
+  |---|---|---|
+  | Hétfő | főzés | anya |
+  | Hétfő | mosogatógép kipakolása | a 7 éves (az evőeszköz és a műanyagok), a többit apa |
+  | Hétfő | esti kutyaséta | apa |
+  | Kedd | főzés | apa (előre megfőzött ételt melegít) |
+  | Kedd | szemét | a 12 éves |
+  [...]
+
+  **Heti összesítés:** anya kb. 260 perc, apa kb. 250 perc, a 12 éves kb. 90 perc, a 7 éves kb. 45 perc.
+
+  **Forgás:** a szemét és a mosogatógép hetente cserélődik a két gyerek között.
+
+  **Bevezetés:** vasárnap közösen nézzétek át, és mindenki választhasson egy feladatot, amit szívesebben csinál. Az első két hét próbaidő, utána közösen igazítotok rajta.
+why: |
+  A házimunka-vita ritkán a munkáról szól, sokkal inkább az igazságérzetről. A percre lebontott összesítés ezt teszi láthatóvá: kiderül, kire mennyi jut valójában, és a beszélgetés érzésekről számokra terelődik.
+
+  A forgás és a közös bevezetés azért része a tervnek, mert a kívülről kiosztott beosztást senki nem tartja be sokáig.
+pitfalls:
+  - "Az időbecslések átlagok. Az első hét után írjátok át a saját tapasztalataitok alapján."
+  - "A gyerekek feladatait igazítsd ahhoz, amit már tudnak. A modell az életkorból indul ki, a gyerekedet nem ismeri."
+follow_ups:
+  - "Készíts ebből kinyomtatható, hűtőre tehető táblázatot pipálható négyzetekkel."
+  - "Adj ötleteket, hogyan motiváljam a gyerekeket zsebpénz nélkül."

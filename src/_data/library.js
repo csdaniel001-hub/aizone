@@ -1,0 +1,135 @@
+// One data file for everything that cross-references: categories, tools, prompts, workflows, pages, ads.
+import { loadDir, loadFile, byOrder, md, placeholders, LEVELS } from '../../lib/content.js';
+
+const fold = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+export default function () {
+  const categories = loadDir('categories').sort(byOrder);
+  const tools = loadDir('tools').sort(byOrder);
+  const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
+  const toolBySlug = Object.fromEntries(tools.map((t) => [t.slug, t]));
+
+  const prompts = loadDir('prompts')
+    .map((p) => {
+      if (!catBySlug[p.category]) throw new Error(`Prompt "${p.slug}": ismeretlen téma "${p.category}"`);
+      if (!LEVELS[p.level]) throw new Error(`Prompt "${p.slug}": ismeretlen szint "${p.level}"`);
+      const example = Object.fromEntries((p.example_input || []).map((e) => [e.field, e.value]));
+      return {
+        ...p,
+        url: `/promptok/${p.slug}/`,
+        cat: catBySlug[p.category],
+        levelName: LEVELS[p.level],
+        toolList: (p.tools || []).map((t) => toolBySlug[t]).filter(Boolean),
+        fields: placeholders(p.prompt),
+        example,
+        // English labels and example values for the fields, shown when the prompt is switched to English.
+        exampleEn: Object.fromEntries((p.fields_en || []).map((e) => [e.field, e.value])),
+        labelsEn: Object.fromEntries((p.fields_en || []).map((e) => [e.field, e.label])),
+        updated: p.updated || p.published,
+      };
+    })
+    // newest first: by date, then by the exact time of adding where it is known, then by title
+    .sort((a, b) => String(b.published).localeCompare(String(a.published)) || String(b.published_at || '').localeCompare(String(a.published_at || '')) || a.title.localeCompare(b.title, 'hu'));
+
+  // Related prompts: same topic first, then shared tags.
+  for (const p of prompts) {
+    p.related = prompts
+      .filter((o) => o !== p)
+      .map((o) => ({ o, score: (o.category === p.category ? 2 : 0) + (o.tags || []).filter((t) => (p.tags || []).includes(t)).length }))
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 4)
+      .map((x) => x.o);
+  }
+
+  const HUES = [['#FF3D71', '#FF8A4C'], ['#7C5CFF', '#C06BFF'], ['#21C8A6', '#3A8DFF'], ['#3A8DFF', '#7C5CFF'], ['#FFB02E', '#FF6B4A'], ['#19B5FE', '#21C8A6'], ['#C06BFF', '#FF5FA2'], ['#FF6B4A', '#C2185B'], ['#F5B700', '#FF5E7E'], ['#2DD4BF', '#84CC16'], ['#60A5FA', '#F472B6']];
+  categories.forEach((c, i) => { c.hues = HUES[i % HUES.length]; });
+  for (const c of categories) {
+    c.url = `/temak/${c.slug}/`;
+    c.prompts = prompts.filter((p) => p.category === c.slug);
+    c.introHtml = md.render(c.intro || '');
+  }
+  for (const t of tools) {
+    t.url = `/eszkozok/${t.slug}/`;
+    t.prompts = prompts.filter((p) => (p.tools || []).includes(t.slug));
+    t.introHtml = md.render(t.intro || '');
+  }
+
+  const promptBySlug = Object.fromEntries(prompts.map((p) => [p.slug, p]));
+  const workflows = loadDir('workflows').sort(byOrder).map((w) => ({ ...w, url: `/munkafolyamatok/${w.slug}/`, relatedPrompts: (w.related || []).map((x) => promptBySlug[x]).filter(Boolean) }));
+  workflows.forEach((w, i) => { w.more = [1, 2, 3].map((k) => workflows[(i + k) % workflows.length]); });
+  // Pages may use {{operator_name}}-style tokens; values come from content/settings.yml. Empty ones show as KITÖLTENDŐ.
+  const settings = loadFile('settings.yml');
+  // {{token?}} marks an optional detail: if it is empty, the whole line is left out (e.g. no company number for a private individual).
+  const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  // Lines with an empty optional token are dropped before rendering; values go in after rendering,
+  // so Markdown never turns part of a value (e.g. "gmail.com" in an obfuscated address) into a link.
+  const dropEmpty = (s) => String(s || '').split('\n').filter((line) => ![...line.matchAll(/\{\{\s*(\w+)\?\s*\}\}/g)].some((m) => !settings[m[1]])).join('\n');
+  const mark = (s) => s.replace(/\{\{\s*(\w+)\??\s*\}\}/g, (_, k) => `\u0001${k}\u0001`);
+  const fillHtml = (h) => h.replace(/\u0001(\w+)\u0001/g, (_, k) => (settings[k] ? esc(settings[k]) : 'KITÖLTENDŐ'));
+  // Headings on text pages get an id (e.g. #szerzoi-jog) so other pages can link to a section.
+  const headingIds = (h) => h.replace(/<h2>([^<]+)<\/h2>/g, (_, t) => `<h2 id="${fold(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${t}</h2>`);
+  const renderPage = (body) => headingIds(fillHtml(md.render(mark(dropEmpty(body)))));
+  // A page that still has an unfilled token is held back from real builds, so nothing half-finished goes live.
+  const pages = loadDir('pages').sort(byOrder)
+    .map((p) => ({ ...p, url: `/${p.slug}/`, html: renderPage(p.body || '') }))
+    .filter((p) => !p.html.includes('KITÖLTENDŐ') || process.env.SHOW_DRAFTS === '1');
+  const ads = loadDir('ads').filter((a) => a.active === true);
+  // AI model news: newest first.
+  const bySlug = Object.fromEntries(prompts.map((p) => [p.slug, p]));
+  const vslug = (v) => fold(String(v || '')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const updates = loadDir('updates')
+    .map((u) => ({ ...u, url: `/ai-ujdonsagok/${u.slug}/`, html: md.render(u.body || ''), toolObj: toolBySlug[u.tool] || null, vendorSlug: vslug(u.vendor), relatedPrompts: (u.related || []).map((s) => bySlug[s]).filter(Boolean) }))
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.title.localeCompare(b.title, 'hu'));
+  // Per-developer news pages (only where there are at least two entries, so no thin pages).
+  const vendorInfo = loadFile('update-vendors.yml').vendors || [];
+  const updateVendors = vendorInfo
+    .map((v) => ({ ...v, url: `/ai-ujdonsagok/${v.slug}/`, introHtml: md.render(v.intro || ''), items: updates.filter((u) => u.vendorSlug === v.slug) }))
+    .filter((v) => v.items.length >= 2);
+  const vendorUrl = Object.fromEntries(updateVendors.map((v) => [v.slug, v]));
+  for (const u of updates) {
+    u.vendorPage = vendorUrl[u.vendorSlug] || null;
+    const same = updates.filter((x) => x !== u && x.vendorSlug === u.vendorSlug);
+    const rest = updates.filter((x) => x !== u && x.vendorSlug !== u.vendorSlug);
+    u.more = [...same, ...rest].slice(0, 3);
+  }
+
+  // Evergreen guides: newest first; "related" lists prompt slugs shown under the article.
+  const guides = loadDir('guides')
+    .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, html: md.render(g.body || ''), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
+    .sort((x, y) => (x.order || 99) - (y.order || 99));
+
+  // Collections: hand-picked prompts for one audience (teachers, shop owners...). Unknown slugs are skipped.
+  const collections = loadDir('collections').sort(byOrder)
+    .map((c) => ({ ...c, url: `/gyujtemenyek/${c.slug}/`, introHtml: md.render(c.intro || ''), outroHtml: md.render(c.outro || ''), items: (c.prompts || []).map((s) => bySlug[s]).filter(Boolean) }))
+    .filter((c) => c.items.length);
+  // Glossary: one page of short definitions.
+  const glossary = (loadFile('glossary.yml').terms || []).map((g) => ({ ...g, html: md.render(g.def || '') })).sort((x, y) => x.term.localeCompare(y.term, 'hu'));
+
+  for (const p of prompts) p.guides = guides.filter((g) => (g.related || []).includes(p.slug));
+
+  return {
+    categories: categories.filter((c) => c.prompts.length),
+    tools: tools.filter((t) => t.prompts.length),
+    prompts,
+    workflows,
+    pages,
+    ads,
+    updates,
+    updateVendors,
+    guides,
+    collections,
+    // every sample image of every prompt, newest prompt first, for the gallery page
+    gallery: (() => {
+      const fromPrompts = prompts.flatMap((p) => (p.images || []).map((im) => ({ ...im, prompt: p })));
+      const free = ((loadFile('gallery.yml') || {}).items || []).map((im) => ({ ...im, prompt: null }));
+      // free pieces are spread among the prompt samples, one after every third picture
+      const all = []; let f = 0;
+      fromPrompts.forEach((g, i) => { all.push(g); if (i % 3 === 2 && f < free.length) all.push(free[f++]); });
+      return all.concat(free.slice(f));
+    })(),
+    glossary,
+    // Small lookup used by the "saved prompts" list in the right rail.
+    promptIndex: prompts.map((p) => ({ s: p.slug, t: p.title, u: p.url, c: p.cat.title, x: fold(`${p.title} ${p.cat.title} ${(p.tags || []).join(' ')}`) })),
+  };
+}

@@ -1,0 +1,30 @@
+title: "SEO témakörből hasznos útmutató"
+topic: "SEO"
+time: "40–60 perc"
+icon: search
+need: "A téma vagy kulcsszó, és amit a saját tapasztalatodból hozzá tudsz tenni."
+result: "Keresési szándékok, cikkvázlat, két megírt szakasz és megjelenés előtti javítási lista."
+related: [cikkbrief-keresesi-szandekra, kulcsszavak-csoportositasa, title-es-meta-description-valtozatok, belso-linkek-terve, meglevo-cikk-frissitese]
+summary: "A keresői kérdésektől a vázlaton és a megírt szakaszokon át a megjelenés előtti ellenőrzésig."
+order: 5
+steps:
+  - phase: "Szándék"
+    title: "Mit keres valójában az olvasó?"
+    prompt: |
+      Gyűjtsd össze, milyen kérdésekkel keresnek rá erre a témára, és rendezd őket három csoportba: tájékozódó, összehasonlító és konkrét feladatot megoldani akaró keresések. Keresési mennyiséget és helyezést ne találj ki. Jelöld, ami csak feltételezés, és mindegyik csoporthoz írd oda, milyen formájú tartalom segítene igazán (útmutató, táblázat, ellenőrzőlista, kalkulátor).
+  - phase: "Tartalmi rés"
+    title: "Mitől lesz más, mint a többi?"
+    prompt: |
+      Írj legalább öt olyan elemet, amitől ez a cikk többet ad a meglévőknél: saját példa, módszert bemutató táblázat, döntési szempontok, tipikus hibák, ellenőrzőlista. Ahol saját adatra vagy szakértő megszólalására lenne szükség, írd oda, hogy ezt nekem kell beszereznem.
+  - phase: "Vázlat"
+    title: "Vázlat az olvasó kérdései szerint"
+    prompt: |
+      Készíts cikkvázlatot H1, H2 és H3 címsorokkal, természetes magyar megfogalmazásban, a keresési szándékhoz igazítva. Ne halmozd a kulcsszót, és ne ismételd ugyanazt több címsor alatt. Minden H2 mellé írd oda, melyik olvasói kérdésre felel, és milyen példa vagy bizonyíték kell a jó válaszhoz.
+  - phase: "Szöveg"
+    title: "A két legfontosabb szakasz megírása"
+    prompt: |
+      Írd meg a vázlat két legfontosabb szakaszát érthető, konkrét magyar nyelven. Csak abból dolgozz, amit megadtam; amit nem tudsz alátámasztani, azt jelöld meg. Legyen benne egy pontos példa és egy gyakorlati ellenőrzőlista. Általános, bárhová beilleszthető bevezetőt ne írj.
+  - phase: "Ellenőrzés"
+    title: "Megjelenés előtti átnézés"
+    prompt: |
+      Nézd át a kész cikket ezek szerint: hasznos-e az olvasónak, alá vannak-e támasztva az állítások, látszik-e a szerző hozzáértése, van-e ismétlés, rendben vannak-e a linkek, érdemes-e strukturált adatot tenni rá, jó-e a title és a meta description. Adj javítási listát, elöl azzal, ami a legtöbbet számít. Google-helyezést ne ígérj.

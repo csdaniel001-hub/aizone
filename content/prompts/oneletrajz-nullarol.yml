@@ -1,0 +1,61 @@
+title: Önéletrajz megírása nulláról
+summary: "Nincs önéletrajzod, vagy évek óta nem frissítetted? A modell kikérdez, és a válaszaidból egyoldalas, eredményeket mutató önéletrajzot ír."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [önéletrajz, CV, álláskeresés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megírni az önéletrajzomat az alapoktól. Tapasztalt toborzóként dolgozz, aki tudja, mit olvasnak el fél perc alatt egy önéletrajzból.
+
+  Milyen állást keresek: [CÉLÁLLÁS]
+  Munkahelyeim időrendben (cég, beosztás, évek, mit csináltam): [TAPASZTALAT]
+  Végzettség, nyelvtudás, egyéb tudás: [VÉGZETTSÉG]
+  Amire büszke vagyok, számokkal vagy konkrét példával: [EREDMÉNYEK]
+
+  Így haladjunk:
+  1. Előbb tegyél fel legfeljebb öt kérdést arról, ami az önéletrajzhoz hiányzik (például eredmények, létszám, eszközök). Várd meg a válaszaimat.
+  2. Utána írd meg az önéletrajzot ezekkel a részekkel: háromsoros szakmai összefoglaló; tapasztalat fordított időrendben, munkahelyenként 3-4 ponttal; végzettség; készségek és nyelvek.
+  3. A tapasztalat pontjai igével kezdődjenek, és eredményt mutassanak, ne feladatkört.
+  4. Legfeljebb egy oldal, közérthető magyar szóhasználattal, közhelyek nélkül.
+
+  Csak azt írd le, amit megadtam. Ne találj ki számot, beosztást vagy végzettséget; ahol hiányzik egy adat, jelöld így: „ide konkrét szám kell”. A végén sorold fel, mivel lehetne még erősíteni.
+example_input:
+  - field: CÉLÁLLÁS
+    value: "Irodavezető vagy ügyvezető asszisztens."
+  - field: TAPASZTALAT
+    value: "2019-től mostanáig: asszisztens egy 30 fős építőipari cégnél (számlák, beszerzés, utazásszervezés, új kollégák beléptetése). 2015-2019: recepciós egy szállodában."
+  - field: VÉGZETTSÉG
+    value: "Érettségi, irodai asszisztens OKJ, középfokú angol, Excel haladó szinten."
+  - field: EREDMÉNYEK
+    value: "Én vezettem be az elektronikus számlakezelést; a beszerzésnél új beszállítóval olcsóbb lett az irodaszer."
+example_tool: Claude
+example_output: |
+  Mielőtt megírom, öt kérdés:
+  1. Az elektronikus számlakezelés bevezetése mennyi időt vagy papírmunkát spórolt meg?
+  2. Mennyivel lett olcsóbb az irodaszer az új beszállítóval?
+  3. Hány új kollégát léptettél be évente?
+  4. Milyen programokat használsz napi szinten az Excelen kívül?
+  5. A szállodában hány vendéggel foglalkoztál egy műszakban?
+
+  (A válaszaid után:)
+
+  **Szakmai összefoglaló**
+  Hat év irodai tapasztalattal rendelkező asszisztens, aki egy 30 fős cég teljes adminisztrációját viszi. Erőssége a folyamatok egyszerűsítése és a beszállítókkal való egyeztetés. Középfokú angol, haladó Excel.
+
+  **Tapasztalat**
+  *Asszisztens, építőipari cég (2019-től)*
+  - Bevezette az elektronikus számlakezelést, amivel a havi zárás (ide konkrét szám kell) nappal rövidült.
+  - Új beszállítót talált, így az irodaszer-költség (ide konkrét szám kell) százalékkal csökkent.
+  - Évente (ide szám kell) új munkatárs beléptetését szervezte meg. [...]
+why: |
+  A gyenge önéletrajz feladatokat sorol („számlák kezelése”), a jó eredményeket („bevezette az elektronikus számlakezelést”). A különbséghez számok kellenek, ezért a prompt előbb kérdez, és csak utána ír.
+
+  A kitalált adatok tiltása itt különösen fontos: amit az önéletrajzodban állítasz, arra az interjún rákérdeznek.
+pitfalls:
+  - "A lakcímedet, a születési dátumodat és a telefonszámodat ne add meg a modellnek, ezeket a kész dokumentumba magad írod be."
+  - "A „(ide konkrét szám kell)” jelzéseket ne töröld ki szó nélkül. Ha nem tudsz pontos számot, írj becslést („nagyjából a felére”), de csak valósat."
+follow_ups:
+  - "Írd meg ugyanezt angolul, a nemzetközi önéletrajzok szokásai szerint."
+  - "Milyen három kérdésre számítsak az interjún ez alapján az önéletrajz alapján?"

@@ -1,0 +1,30 @@
+title: "Prezentáció a nulláról"
+topic: "Prezentációk"
+icon: slides
+time: "45–70 perc"
+summary: "Az üzenettől a kész diasoron és az előadói jegyzeten át a kérdésekre való felkészülésig, egy beszélgetésben."
+need: "A téma, a közönség, a rendelkezésre álló idő és az adataid vagy a forrásanyagod."
+result: "Diánkénti vázlat állító címekkel, vizuális javaslatok, előadói jegyzet időbeosztással és a várható kérdések."
+related: [prezentacio-vazlata, mit-mutasson-a-dia, eloadoi-jegyzet-es-idozites, eloadas-nyitasa-es-zarasa, kerdesek-az-eloadas-utan]
+order: 7
+steps:
+  - phase: "Üzenet"
+    title: "Mit akarok elérni?"
+    prompt: |
+      Segíts tisztázni az előadásom célját, mielőtt diát készítenék. A megadott téma és közönség alapján kérdezz legfeljebb ötöt, majd fogalmazd meg egyetlen mondatban a fő üzenetet, és azt, mit tegyen vagy gondoljon a közönség a végén. Mondd meg, mit tud már a közönség, és mi az, amit nem kell elmagyaráznom. A téma, a közönség és az idő:
+  - phase: "Vázlat"
+    title: "Diasor állító címekkel"
+    prompt: |
+      A fő üzenet alapján készíts diasort a megadott időre. Minden dia címe egy állítás legyen, ne téma. A következtetés kerüljön előre, a részletek hátra. Diánként legfeljebb három rövid pont. Mondd meg, melyik dia hagyható ki, ha kevesebb az idő, és mi kerüljön függelékbe. Csak a megadott tényekből dolgozz; ahol adat hiányzik, jelöld.
+  - phase: "Látvány"
+    title: "Mit mutasson a dia?"
+    prompt: |
+      Minden diához javasolj egy vizuális elemet: nagy szám, diagram (melyik fajta), folyamatábra, összehasonlítás, fotó vagy csak szöveg. Írd meg, pontosan mit mutasson és mi legyen kiemelve. Ahol a puszta szöveg a legjobb, mondd meg. A diagramoknál sorold fel, mit hagyjak le róluk. A végén adj három szabályt az egységes kinézethez.
+  - phase: "Előadás"
+    title: "Jegyzet és időbeosztás"
+    prompt: |
+      Írj előadói jegyzetet: nyitás két mondatban, diánként három-négy kulcsszó és az időtartam, átkötő mondat a diák között, és a zárás, amelyben elhangzik, mit kérek. Kulcsszavakat adj, ne felolvasandó szöveget. Készíts rövidítési tervet arra az esetre, ha öt perccel kevesebb időm marad.
+  - phase: "Kérdések"
+    title: "Felkészülés a kérdésekre"
+    prompt: |
+      Írd össze a tíz legvalószínűbb kérdést, amelyet ez a közönség feltesz, köztük a három legkellemetlenebbet. Mindegyikhez adj rövid választ a megadott tényekből: az első mondat maga a válasz. Jelöld, melyik kérdéshez kell még adatot szereznem, és adj egy tisztességes mondatot arra, ha valamire nem tudom a választ.

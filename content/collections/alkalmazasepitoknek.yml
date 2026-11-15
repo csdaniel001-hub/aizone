@@ -1,0 +1,23 @@
+title: "Vibe coding kezdőknek: első alkalmazás AI-jal"
+short: "Alkalmazásépítőknek"
+seo_title: "Vibe coding kezdőknek: promptok az első alkalmazáshoz"
+description: "Válogatott promptok azoknak, akik programozói tudás nélkül építenének alkalmazást vagy honlapot AI-jal: tervezés, építés, hibák, mentés, biztonság és élesítés."
+order: 10
+updated: "2026-11-15"
+prompts: [elso-prompt-uj-alkalmazashoz, adatok-megtervezese-az-alkalmazashoz, kepernyo-megtervezese-szavakkal, mentes-es-verziok-kezdoknek, szabalyfajl-a-kodolo-ai-nak, uj-funkcio-kis-lepesben, elakadt-ai-ujrainditasa, ai-irta-kod-magyarazata, elesites-elotti-biztonsagi-atnezes, alkalmazas-elesitese-lepesrol-lepesre, automatizalas-megtervezese, honlap-felepitese-es-menuje]
+intro: |
+  Van egy ötleted, és hallottad, hogy ma már kódolás nélkül is meg lehet építeni. Ez igaz, de a siker nem azon múlik, melyik eszközt választod, hanem azon, milyen sorrendben és mekkora lépésekben haladsz. Ez a válogatás az elejétől a végéig végigvisz: a promptok abban a sorrendben állnak, ahogy használni érdemes őket.
+
+  ## Az út, lépésenként
+
+  - **Tervezés:** az első prompt az alkalmazáshoz, az adatok és a képernyők megtervezése.
+  - **Biztonsági háló:** mentési rend és szabályfájl, mielőtt nagyobb munkába kezdesz.
+  - **Építés:** új funkció kérése úgy, hogy a meglévő ne törjön el.
+  - **Ha baj van:** mit tegyél, ha az AI körbe-körbe javít, és hogyan értsd meg, mit írt.
+  - **Élesítés:** biztonsági átnézés, majd a közzététel lépései.
+outro: |
+  ## A három leggyakoribb hiba
+
+  Túl nagy első kérés, mentés nélküli munka, és élesítés biztonsági átnézés nélkül. Mindháromra van minta a válogatásban. Ha csak egyet fogadsz meg: minden működő lépés után ments, és egyszerre egy dolgot kérj.
+
+  A teljes folyamatot egy beszélgetésben is végigviheted az [Ötletből tesztelhető webalkalmazás](/munkafolyamatok/vibe-mvp/) munkafolyamattal. Ha az építés mellett a tartalom is a te dolgod, a [Honlapkészítés](/temak/honlapkeszites/) téma a szövegekben segít.

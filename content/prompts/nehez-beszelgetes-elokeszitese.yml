@@ -1,0 +1,64 @@
+title: Nehéz beszélgetés előkészítése
+summary: "Kényes téma családtaggal, baráttal vagy lakótárssal: végiggondolt nyitómondat, világosan megfogalmazott kérés, és felkészülés a várható reakciókra."
+category: mindennapok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kommunikáció, konfliktus, család]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy nehéz beszélgetésre. Tapasztalt mediátorként gondolkodj: a cél nem a győzelem, hanem az, hogy a másik meghallja, amit mondok, és a kapcsolat megmaradjon.
+
+  Kivel kell beszélnem, és milyen a viszonyunk: [KIVEL]
+  Mi a helyzet, tényszerűen: [HELYZET]
+  Mit érzek emiatt, és mire lenne szükségem: [ÉRZÉSEIM]
+  Mit szeretnék elérni a beszélgetéssel: [CÉL]
+  Mitől tartok: [FÉLELMEIM]
+
+  Kérem:
+  1. A helyzet összefoglalását úgy, ahogy a másik fél láthatja. Jelöld, hogy ez feltevés.
+  2. Három nyitómondatot, amelyek tényt és érzést mondanak, vádaskodás nélkül („amikor ez történik, én így érzek”).
+  3. A kérésemet egyetlen világos, teljesíthető mondatban.
+  4. Három várható reakciót (védekezés, visszatámadás, hallgatás), és mindegyikre egy nyugodt választ.
+  5. Mit ne mondjak semmiképp („te mindig”, „te soha”, régi sérelmek).
+  6. Mi legyen a minimum, amivel már elégedett lehetek, és mikor érdemes szünetet kérni.
+
+  Ne minősítsd a másik felet, és ne állíts fel diagnózist róla. Ha a leírásból az látszik, hogy a helyzet túlmutat egy beszélgetésen (bántalmazás, fenyegetés, függőség), mondd ki, és javasolj szakmai segítséget.
+example_input:
+  - field: KIVEL
+    value: "Az édesanyámmal, közel állunk egymáshoz."
+  - field: HELYZET
+    value: "Amióta megszületett a kisfiam, hetente többször bejelentés nélkül átjön, és átrendezi a konyhát, beleszól az etetésbe."
+  - field: ÉRZÉSEIM
+    value: "Hálás vagyok a segítségért, de feszült leszek, és úgy érzem, nem bízik bennem anyaként."
+  - field: CÉL
+    value: "Jöjjön továbbra is, de előre megbeszélt időpontban, és az etetésről mi döntsünk."
+  - field: FÉLELMEIM
+    value: "Megsértődik, és azt mondja, hogy akkor többet nem jön."
+example_tool: Claude
+example_output: |
+  **Ahogy ő láthatja (feltevés):** segíteni szeretne, a saját tapasztalatát adja át, és valószínűleg fontos neki, hogy része legyen az unokája életének. A beleszólást gondoskodásnak éli meg, nem kritikának.
+
+  **Nyitómondatok**
+  1. „Anya, nagyon sokat jelent, hogy segítesz, és szeretném, ha ez így is maradna. Van valami, amit szeretnék megbeszélni, hogy még jobban menjen.”
+  2. „Amikor váratlanul érkezel, én feszült leszek, mert épp altatok vagy rendetlenség van. Ez nem rólad szól, hanem arról, hogy most tanulom ezt az egészet.”
+
+  **A kérésed egy mondatban:** „Azt szeretném kérni, hogy előtte írj egy üzenetet, mikor jönnél, és az etetésnél hagyd, hogy mi döntsünk.”
+
+  **Várható reakciók**
+  - „Akkor többet nem jövök.” Válasz: „Nem ezt kérem. Azt szeretném, hogy gyere, csak tudjak róla előre. Mit szólnál a keddhez és a péntekhez?”
+  - „Én három gyereket felneveltem.” Válasz: „Tudom, és sokat tanulok tőled. Közben szeretném megtalálni a saját módszeremet is.”
+
+  **Ne mondd:** „Te mindig beleszólsz”, „Ezt apával is így csináltad”.
+
+  **Minimum:** ha abban megegyeztek, hogy előre szól. Az etetés kérdése várhat egy következő beszélgetésig.
+why: |
+  A nehéz beszélgetések azért fordulnak veszekedésbe, mert vádként indulnak, és a másik fél védekezni kezd. A prompt ezért azzal kezd, hogyan láthatja a helyzetet a másik, és a nyitómondatokat tényre és érzésre építi.
+
+  A minimum meghatározása azért fontos, mert egy beszélgetésben ritkán oldódik meg minden. Ha előre tudod, mivel elégedsz meg, nem érzed kudarcnak a részeredményt.
+pitfalls:
+  - "A modell nem ismeri a másik embert. A várható reakciók ötletek a felkészüléshez, a valóság más lehet."
+  - "Mások egészségi állapotáról vagy családi titkokról csak annyit írj le, amennyi feltétlenül kell, név nélkül."
+follow_ups:
+  - "Játsszuk el: te vagy az édesanyám, én kezdem. Reagálj úgy, ahogy egy megbántott szülő tenné."
+  - "Hogyan folytassam, ha a beszélgetés közben elsírja magát?"

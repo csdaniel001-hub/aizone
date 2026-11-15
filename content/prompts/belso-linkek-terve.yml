@@ -1,0 +1,56 @@
+title: Belső linkek megtervezése
+summary: "Cikklistából linkterv: melyik oldalról melyikre mutasson hivatkozás, milyen horgonyszöveggel, és mely oldalak maradtak árván."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [belső linkek, oldalstruktúra, horgonyszöveg]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts belső linkelési tervet az alábbi oldalakhoz. SEO-szakemberként gondolkodj, de az olvasó szempontja az első: csak olyan linket javasolj, amelyre egy valódi látogató is rákattintana.
+
+  Az oldalak listája (cím, URL, fő téma): [OLDALAK]
+  A legfontosabb oldalak, amelyeket erősíteni szeretnék: [KIEMELT OLDALAK]
+  Amit a mostani linkekről tudok: [JELENLEGI ÁLLAPOT]
+
+  Add meg:
+  1. Témacsoportok: mely oldalak tartoznak össze, és melyik a csoport központi oldala.
+  2. Linktáblázat: honnan, hova, javasolt horgonyszöveg, és a szövegkörnyezet, ahol a link természetesen elhelyezhető.
+  3. Árva oldalak: amelyekre a terv szerint sem mutatna elég link, és mit tegyek velük.
+  4. Hiányzó tartalom: olyan téma, amelyről nincs oldal, pedig a csoportból logikusan következne.
+
+  A horgonyszöveg legyen változatos és leíró; ne ismételd ugyanazt a kulcsszót minden linknél, és ne használj „kattints ide” típusú szöveget. Csak a megadott oldalakra hivatkozz, URL-t ne találj ki.
+example_input:
+  - field: OLDALAK
+    value: "1. Kávéfőző vásárlási útmutató (/kavefozo-utmutato) 2. Karos vagy automata kávéfőző? (/karos-vagy-automata) 3. Kávéőrlő választása (/kavedaralo) 4. Tejhabosítás otthon (/tejhab) 5. Vízkőtelenítés lépésről lépésre (/vizkotelenites) 6. Karos kávéfőzők kategória (/karos-kavefozok)"
+  - field: KIEMELT OLDALAK
+    value: "A karos kávéfőzők kategóriaoldala."
+  - field: JELENLEGI ÁLLAPOT
+    value: "A cikkek szinte csak a főoldalról érhetők el, egymásra alig hivatkoznak."
+example_tool: Claude
+example_output: |
+  **1. Témacsoport:** kávéfőzés otthon. Központi oldal: a vásárlási útmutató (1), kereskedelmi cél: a kategóriaoldal (6).
+
+  **2. Linktáblázat**
+
+  | Honnan | Hova | Horgonyszöveg | Hol |
+  |---|---|---|---|
+  | 1 | 2 | karos és automata gépek összehasonlítása | a típusokat bemutató résznél |
+  | 2 | 6 | karos kávéfőzőink | a „kinek való a karos gép” bekezdés végén |
+  | 3 | 6 | őrlőhöz illő karos gépek | az őrlési finomságról szóló résznél |
+  | 4 | 6 | gőzölős karos kávéfőzők | a gőzölőkar említésénél |
+  | 6 | 5 | így vízkőtelenítsd a gépet | a kategóriaszöveg karbantartási mondatában |
+
+  **3. Árva oldal:** a vízkőtelenítés (5) csak egy linket kap. Hivatkozz rá az útmutató karbantartási részéből is.
+
+  **4. Hiányzó tartalom:** nincs oldal a kávébab kiválasztásáról, pedig az őrlős és az útmutató cikk is erre vezetne tovább.
+why: |
+  A belső linkelésnél a modell abban segít, amiben az ember gyorsan elveszik: sok oldal között meglátni a kapcsolatokat. A szövegkörnyezet oszlopa miatt nem lábléces linklistát kapsz, hanem megmondja, a cikk melyik pontján van értelme a hivatkozásnak.
+
+  A kiemelt oldalak mezője irányítja a tervet: a példában négy cikk is a kategóriaoldalra mutat, mert azt kellett erősíteni.
+pitfalls:
+  - "A modell nem látja a weboldaladat, csak a listát. A meglévő linkeket egy feltérképező eszközzel ellenőrizd, mielőtt a tervet végrehajtod."
+  - "Ne tegyél be minden javasolt linket gépiesen. Ha egy hivatkozás a szövegben erőltetett, hagyd ki."
+follow_ups:
+  - "Írd meg a 2. cikkbe azt a két mondatot, amelyben a kategóriaoldalra mutató link természetesen elfér."
+  - "Készíts vázlatot a hiányzó, kávébabról szóló cikkhez."

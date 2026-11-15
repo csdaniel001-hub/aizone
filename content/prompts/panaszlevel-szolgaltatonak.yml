@@ -1,0 +1,68 @@
+title: Panaszlevél szolgáltatónak
+summary: "Hibás számla, késő csomag, rossz szolgáltatás: tárgyszerű, időrendbe szedett reklamáció, amely megmondja, mit kérsz és meddig."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [reklamáció, panasz, levél]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj panaszlevelet egy szolgáltatónak vagy kereskedőnek. A levél legyen határozott és udvarias, indulat nélkül.
+
+  Kinek írok: [CÍMZETT]
+  Mi történt, időrendben, dátumokkal: [ESEMÉNYEK]
+  Azonosítók (rendelésszám, ügyfélszám, számlaszám helye): [AZONOSÍTÓK]
+  Amit eddig tettem az ügyben: [ELŐZMÉNYEK]
+  Amit kérek: [KÉRÉS]
+
+  Felépítés:
+  1. Tárgysor, amelyből kiderül az ügy és az azonosító.
+  2. Első bekezdés: mit kérek, egy mondatban.
+  3. A tények időrendben, pontokba szedve, jelzők nélkül.
+  4. Mit várok pontosan, és milyen határidőre kérek írásos választ.
+  5. Mit csatolok.
+
+  Legfeljebb 200 szó. Jogszabályt, paragrafust és határidőt csak akkor írj, ha én adtam meg; ne találj ki jogi hivatkozást. Fenyegetőzés ne legyen benne. A levél után sorold fel, milyen bizonyítékot érdemes mellékelnem.
+example_input:
+  - field: CÍMZETT
+    value: "Egy webáruház ügyfélszolgálata."
+  - field: ESEMÉNYEK
+    value: "Október 28-án rendeltem egy porszívót, november 2-án megérkezett, a szívócső törött volt. November 3-án e-mailben jeleztem fotókkal, automatikus válasz jött. November 10-én újra írtam, azóta nincs válasz."
+  - field: AZONOSÍTÓK
+    value: "Rendelésszám: a levélben megadom."
+  - field: ELŐZMÉNYEK
+    value: "Két e-mail, mindkettőre csak automatikus visszaigazolás érkezett."
+  - field: KÉRÉS
+    value: "Cserét kérek, vagy ha az nem megoldható, a vételár visszatérítését."
+example_tool: Claude
+example_output: |
+  **Tárgy:** Reklamáció sérülten érkezett termék miatt, rendelésszám: [ide a rendelésszám]
+
+  Tisztelt Ügyfélszolgálat!
+
+  A sérülten kiszállított porszívó cseréjét kérem, vagy ha ez nem megoldható, a vételár visszatérítését.
+
+  Az ügy előzményei:
+  - Október 28.: megrendeltem a terméket.
+  - November 2.: a csomag megérkezett, a szívócső törött volt.
+  - November 3.: e-mailben, fényképekkel jeleztem a hibát. Automatikus visszaigazolást kaptam.
+  - November 10.: ismét írtam. Érdemi válasz azóta sem érkezett.
+
+  Kérem, hogy 8 napon belül írásban tájékoztassanak a csere vagy a visszatérítés módjáról és időpontjáról.
+
+  Mellékelem a sérülésről készült fotókat és a korábbi levelezést.
+
+  Üdvözlettel:
+  [név, elérhetőség]
+
+  **Érdemes mellékelni:** a törött alkatrész és a csomagolás fotóit, a rendelés visszaigazolását, a két korábbi e-mailt a dátumukkal.
+why: |
+  A hatásos reklamáció rövid, és az első bekezdésben megmondja, mit kérsz. Az ügyintéző így nem a harmadik bekezdésből hámozza ki a lényeget. Az időrendes felsorolás a legerősebb érved: megmutatja, hogy te mindent megtettél.
+
+  A jogi hivatkozások tiltása azért kell, mert a modell könnyen ír rossz vagy nem létező paragrafust, ami gyengíti a leveledet.
+pitfalls:
+  - "A határidőket és a jogaidat (elállás, szavatosság, jótállás) hivatalos fogyasztóvédelmi forrásból ellenőrizd. A példában szereplő 8 nap kérés, nem jogszabályi határidő."
+  - "A levélbe ne írd bele a bankkártyaszámodat vagy jelszavadat. Azonosításhoz a rendelésszám elég."
+follow_ups:
+  - "Írd meg a második, határozottabb levelet arra az esetre, ha erre sem válaszolnak."
+  - "Foglald össze az ügyet öt sorban, ha békéltető testülethez vagy fogyasztóvédelemhez fordulnék."

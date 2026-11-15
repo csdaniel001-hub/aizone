@@ -1,0 +1,91 @@
+title: 'Tartalmi audit: megtartani, javítani, összevonni, törölni'
+summary: 'Az oldalaid adataiból döntést javasol minden URL-re: marad, frissíteni kell, össze kell vonni vagy mehet. Előre rögzített szabályok szerint dolgozik, és megmutatja, mely oldalak versenyeznek egymással.'
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- SEO
+- tartalmi audit
+- frissítés
+- kannibalizáció
+- átirányítás
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:06"
+updated: '2026-11-15'
+prompt: |
+  Végezz tartalmi auditot tapasztalt SEO-szakértőként.
+
+  Az oldal témája és üzleti célja: [OLDAL ÉS CÉL]
+  Adatok oldalanként (URL; cím; megjelenés vagy utolsó frissítés; organikus kattintás 12 hónap; megjelenítés; átlagos pozíció; fő lekérdezés; hivatkozó domainek száma, ha van):
+  """
+  [OLDALADATOK]
+  """
+  Időszak és adatforrás: [ADATFORRÁS]
+  Amit semmiképp ne töröljünk (jogi, üzleti ok): [VÉDETT OLDALAK]
+
+  Először írd le a döntési szabályokat, amelyeket alkalmazni fogsz (küszöbök a megadott adatok alapján), és csak utána a döntéseket.
+
+  Minden URL-re:
+  - döntés: megtart, frissít, összevon (mivel), átirányít (hova), töröl vagy noindex;
+  - indok egy mondatban, a konkrét számmal;
+  - frissítésnél: mit kell változtatni.
+
+  Külön kérem:
+  1. Egymással versengő oldalak: ugyanarra a lekérdezésre vagy szándékra több URL.
+  2. Gyors nyereségek: 5-15. pozícióban álló, sok megjelenítésű oldalak.
+  3. Törlés előtti ellenőrzőlista: hivatkozások, belső linkek, átirányítás célja.
+  4. Sorrend: mivel kezdjem, és mit hagyjak a végére.
+
+  Hivatkozással rendelkező vagy védett oldalt ne javasolj törlésre átirányítás nélkül. Ha az adat kevés a döntéshez, írd, hogy „kézi átnézés”.
+example_input:
+- field: OLDAL ÉS CÉL
+  value: Kerti szerszámokat áruló webshop blogja; cél a kategóriaoldalak forgalma
+- field: OLDALADATOK
+  value: '/blog/metszoollo-valasztas; Metszőolló választás; 2023-03; 4100; 88000; 6,2; metszőolló; 5
+
+    /blog/legjobb-metszoollok; A legjobb metszőollók; 2021-04; 310; 41000; 14,8; legjobb metszőolló; 1
+
+    /blog/metszoollo-tipusok; Metszőolló típusok; 2020-02; 95; 12000; 22,1; metszőolló típusok; 0
+
+    /blog/karacsonyi-nyitvatartas-2021; Karácsonyi nyitvatartás 2021; 2021-12; 2; 140; 31,0; nincs; 0
+
+    /blog/gyepszelloztetes; Gyepszellőztetés mikor; 2022-03; 2600; 39000; 8,9; gyepszellőztetés mikor; 3'
+- field: ADATFORRÁS
+  value: Search Console, utolsó 12 hónap
+- field: VÉDETT OLDALAK
+  value: nincs
+example_tool: Claude
+example_output: |
+  **Döntési szabályok**
+  - Megtart vagy frissít: évi 1000 kattintás felett.
+  - Gyors nyereség: 5-15. pozíció és 30 000 megjelenítés felett.
+  - Összevonás: azonos szándék, a gyengébb oldal megy az erősebbe.
+  - Törlés: 10 kattintás alatt, hivatkozás nélkül, elavult tartalom.
+
+  | URL | Döntés | Indok |
+  |---|---|---|
+  | /metszoollo-valasztas | **Frissít** | 4100 kattintás, 6,2. pozíció, 2023-as; ez a fő oldal |
+  | /legjobb-metszoollok | **Összevon** az előzővel, 301 | Azonos szándék, 14,8. pozíció, 1 hivatkozás megmarad |
+  | /metszoollo-tipusok | **Összevon** az elsővel, 301 | 95 kattintás, önállóan gyenge; fejezetként erősít |
+  | /karacsonyi-nyitvatartas-2021 | **Töröl** (410) | 2 kattintás, elavult, nincs hivatkozás |
+  | /gyepszelloztetes | **Frissít** | 8,9. pozíció, 39 000 megjelenítés: gyors nyereség |
+
+  **1. Versengő oldalak:** a három metszőollós cikk ugyanarra a szándékra pályázik, és megosztja a jeleket.
+
+  **4. Sorrend:** 1. a metszőollós összevonás, 2. a gyepszellőztetés frissítése tavasz előtt, 3. törlés.
+why: |
+  Az audit attól lesz következetes, hogy a szabályok előbb születnek meg, mint a döntések. Így ugyanaz a küszöb vonatkozik minden oldalra, és te is látod, min múlt az ítélet.
+
+  Az egymással versengő oldalak külön pontja a legnagyobb hozamú rész: három közepes cikk összevonva gyakran többet hoz, mint külön.
+pitfalls:
+- Törlés és átirányítás előtt mindig nézd meg a hivatkozásokat és a belső linkeket; a modell csak azt látja, amit megadtál.
+- A küszöbök a te oldalad méretéhez igazodjanak. Kis oldalon az évi 1000 kattintás túl szigorú lehet.
+- Szezonális tartalomnál 12 hónapos adat kell, különben a holtszezon alapján törölnél.
+follow_ups:
+- Írd meg az összevont metszőollós cikk vázlatát a három régi oldal tartalmából.
+- 'Készíts átirányítási táblát: régi URL, új URL, állapotkód.'
+seo_title: 'Tartalmi audit SEO-hoz: döntés oldalanként'

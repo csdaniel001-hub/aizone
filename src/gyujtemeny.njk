@@ -1,0 +1,25 @@
+---
+layout: base.njk
+pageType: page
+pagination:
+  data: library.collections
+  size: 1
+  alias: c
+permalink: "{{ c.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Gyűjtemények', url: '/gyujtemenyek/' }, { name: c.title, url: c.url }], site.url) }}
+<h1>{{ c.h1 or c.title }}</h1>
+<p class="lead">{{ c.description }}</p>
+<section class="section prose guide">{{ c.introHtml | safe }}</section>
+<section class="section">
+  <div class="section-head"><h2>A válogatás</h2><a href="/promptok/">Teljes promptkönyvtár</a></div>
+  <div class="cards">{% for p in c.items %}{{ ui.card(p) }}{% if loop.index == 6 %}{{ ui.adslot('list_inline', library.ads, site.url, 'page', '') }}{% endif %}{% endfor %}</div>
+</section>
+{% if c.outroHtml %}<section class="section prose guide">{{ c.outroHtml | safe }}</section>{% endif %}
+<section class="section">
+  <div class="section-head"><h2>További gyűjtemények</h2><a href="/gyujtemenyek/">Mind</a></div>
+  <ul class="pill-list">{% for o in library.collections %}{% if o.slug != c.slug %}<li><a href="{{ o.url }}">{{ o.short or o.title }}</a></li>{% endif %}{% endfor %}</ul>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ c.title | jsonScript | safe }},"description":{{ c.description | jsonScript | safe }},"url":"{{ site.url }}{{ c.url }}","inLanguage":"hu","mainEntity":{"@type":"ItemList","numberOfItems":{{ c.items.length }},"itemListElement":[{% for p in c.items %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

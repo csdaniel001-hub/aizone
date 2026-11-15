@@ -1,0 +1,59 @@
+title: Kötelező olvasmány megértése
+summary: "Nem tartalmi kivonat, hanem kísérő az olvasáshoz: szereplők, szálak, a nehéz részek magyarázata és kérdések, amelyek segítenek véleményt formálni."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kötelező olvasmány, irodalom, olvasónapló]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megérteni egy kötelező olvasmányt. Ne meséld el helyettem: abban segíts, hogy követni tudjam, és legyen róla saját véleményem.
+
+  A mű szerzője és címe: [MŰ]
+  Hol tartok az olvasásban: [HOL TARTOK]
+  Ami nem világos, vagy ami nehezen megy: [NEHÉZSÉG]
+  Mire kell (olvasónapló, dolgozat, órai beszélgetés): [CÉL]
+
+  Kérem:
+  1. A szereplők rövid áttekintését addig a pontig, ahol tartok: ki kicsoda, ki kivel milyen viszonyban van. Ne árulj el semmit abból, ami később történik.
+  2. Magyarázatot arra, ami nem világos: régies szavak, a korabeli háttér, a szerkezet.
+  3. Három dolgot, amire érdemes figyelnem a következő fejezetekben, a cselekmény lelövése nélkül.
+  4. Öt kérdést, amelyen olvasás közben gondolkodhatok. Ne legyen egyetlen jó válaszuk.
+  5. Tanácsot, hogyan jegyzeteljek, hogy a végén könnyen megírjam az olvasónaplót.
+
+  Ha nem vagy biztos egy részletben (név, helyszín, fejezet), mondd meg, és ne találd ki. Idézetet ne írj fejből.
+example_input:
+  - field: MŰ
+    value: "Jókai Mór: A kőszívű ember fiai"
+  - field: HOL TARTOK
+    value: "Az első hat fejezetet olvastam el, a temetésig és a végrendelet megszegéséig."
+  - field: NEHÉZSÉG
+    value: "Sok a régi szó és a hosszú leírás, keverem a három fiút."
+  - field: CÉL
+    value: "Olvasónapló és témazáró."
+example_tool: Claude
+example_output: |
+  **Szereplők eddig**
+  - **Baradlay Kazimir:** a „kőszívű ember”, haldokló főúr, aki végrendeletében megszabja a fiai sorsát.
+  - **Baradlayné:** a felesége, aki megfogadja, hogy mindenben az ellenkezőjét teszi.
+  - **A három fiú:** Ödön a legidősebb (diplomata), Richárd a középső (huszártiszt), Jenő a legfiatalabb (hivatalnok). Könnyebb megjegyezni őket a pályájuk szerint.
+
+  **Ami nehéz:** Jókai hosszú, festői leírásokkal dolgozik. Ezeknél elég, ha a hangulatot érted; a cselekmény a párbeszédekben halad. A régies szavaknál ne állj meg mindegyiknél, csak annál, amely nélkül a mondat érthetetlen.
+
+  **Mire figyelj a folytatásban?**
+  - Hogyan változik az anya szerepe a családban.
+  - A három fiú miben különbözik egymástól jellemben, nem csak foglalkozásban.
+
+  **Kérdések olvasás közben:** Igaza van-e az anyának, amikor megszegi a végrendeletet? Melyik fiú áll hozzád a legközelebb, és miért? [...]
+
+  **Jegyzetelés:** fejezetenként három sor: mi történt, ki változott meg, mi lepett meg.
+why: |
+  A kötelező olvasmányoknál a kísértés az, hogy a mű helyett a kivonatot olvasod el. Ez a prompt mást kínál: lebontja az akadályokat, amelyek miatt nehéz olvasni, vagyis a szereplők keveredését, a régies nyelvet és az ismeretlen korabeli hátteret.
+
+  A nyitott kérdésekből lesz a saját véleményed, amit sem az olvasónaplóban, sem az órán nem lehet kivonatból pótolni.
+pitfalls:
+  - "A modell tévedhet a cselekmény részleteiben, és összekeverhet szereplőket. Amit a dolgozatban leírsz, azt a műből ellenőrizd."
+  - "Az olvasónaplót te írd meg. A tanárod ismeri az AI által írt szövegek stílusát, és a saját véleményedre kíváncsi."
+follow_ups:
+  - "Elolvastam a következő öt fejezetet. Kérdezz ki belőle úgy, hogy nem árulod el a folytatást."
+  - "Magyarázd el röviden a mű történelmi hátterét: mi történt Magyarországon 1848-49-ben?"

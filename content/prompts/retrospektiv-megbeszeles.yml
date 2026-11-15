@@ -1,0 +1,61 @@
+title: Retrospektív megbeszélés levezetése
+summary: "Projektzáró vagy sprintvégi visszatekintés forgatókönyve percre bontva, kérdésekkel, amelyek nem bűnbakot keresnek, hanem tanulságot."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [retrospektív, megbeszélés, csapat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Tervezd meg egy retrospektív megbeszélés forgatókönyvét. Olyan moderátorként gondolkodj, aki tudja, hogy az emberek nem szívesen mondanak kritikát a főnökük előtt.
+
+  Mire tekintünk vissza: [IDŐSZAK]
+  Kik vesznek részt, és milyen a hangulat: [CSAPAT]
+  Mennyi időnk van, és személyesen vagy online leszünk: [KERETEK]
+  Amit vezetőként már sejtek, hogy szóba kerül: [VÁRHATÓ TÉMÁK]
+
+  Add meg:
+  1. Percre bontott menetrendet: nyitás, adatgyűjtés, csoportosítás, megbeszélés, vállalások.
+  2. A nyitómondatot, amellyel megteremtem a biztonságos légkört.
+  3. Öt kérdést az adatgyűjtéshez, amelyek tényekre és folyamatokra kérdeznek, nem személyekre.
+  4. Módszert arra, hogy a csendesebbek is megszólaljanak (például egyéni írás a közös beszélgetés előtt).
+  5. Mit tegyek, ha a beszélgetés hibáztatásba fordul, vagy egy ember uralja.
+  6. A zárás módját: legfeljebb három vállalás, felelőssel és határidővel.
+
+  A menetrend férjen bele a megadott időbe, és hagyj öt perc tartalékot.
+example_input:
+  - field: IDŐSZAK
+    value: "Három hónapos webshopmigráció, amely két hetet csúszott."
+  - field: CSAPAT
+    value: "Hat fő (fejlesztők, marketinges, ügyfélszolgálatos), fáradtak, és van feszültség a fejlesztés és a marketing között."
+  - field: KERETEK
+    value: "60 perc, online."
+  - field: VÁRHATÓ TÉMÁK
+    value: "A késve érkezett termékadatok és az utolsó pillanatos kérések."
+example_tool: Claude
+example_output: |
+  **Menetrend (55 perc + 5 perc tartalék)**
+  - 0-5. perc: nyitás, szabályok.
+  - 5-15.: egyéni írás csendben, közös táblára, név nélkül.
+  - 15-25.: a cédulák csoportosítása, szavazás a három legfontosabb témára.
+  - 25-45.: a három téma megbeszélése, témánként 6-7 perc.
+  - 45-55.: vállalások.
+
+  **Nyitómondat:** „Abból indulunk ki, hogy mindenki a legjobb tudása szerint dolgozott azzal az információval, ami akkor a rendelkezésére állt. Nem felelőst keresünk, hanem azt, mit csináljunk másképp legközelebb.”
+
+  **Kérdések**
+  1. Mikor derült ki először, hogy csúszni fogunk, és miből?
+  2. Milyen információ hiányzott neked, és mikor lett volna rá szükséged?
+  3. Mi működött jól, amit megtartanál? [...]
+
+  **Ha hibáztatásba fordul:** „Álljunk meg egy pillanatra. Mi volt az a pont a folyamatban, ahol ezt észre lehetett volna venni?” [...]
+why: |
+  A retrospektív sikere a szerkezeten múlik: ha rögtön közös beszélgetéssel indul, a leghangosabbak véleménye lesz a csapaté. A prompt ezért kér egyéni, név nélküli írást az elejére, és folyamatra irányuló kérdéseket.
+
+  A várható témák mezője segít előre felkészülni a kényes pontokra, a példában a fejlesztés és a marketing közötti feszültségre.
+pitfalls:
+  - "Ne gyűjts tíz vállalást. Három is sok, ha nincs mellette felelős és határidő."
+  - "Ha te vagy a főnök, fontold meg, hogy más moderáljon. A legjobb forgatókönyv sem pótolja a pszichológiai biztonságot."
+follow_ups:
+  - "Írd meg a meghívó szövegét két mondatban, hogy mindenki tudja, mire készüljön."
+  - "Készíts sablont az összefoglalóhoz: tanulság, vállalás, felelős, határidő."

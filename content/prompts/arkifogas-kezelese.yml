@@ -1,0 +1,59 @@
+title: Árkifogás kezelése
+summary: "„Ez nekünk drága.” A prompt előbb feltárja, mi állhat a kifogás mögött, majd mindegyik esetre ad egy kérdést és egy választ, árengedmény nélkül."
+category: ertekesites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kifogáskezelés, ár, tárgyalás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Egy ügyfél árkifogást emelt. Segíts felkészülni a válaszra.
+
+  Amit kínálok, és az ára: [AJÁNLAT ÉS ÁR]
+  Az ügyfél és a helyzete: [ÜGYFÉL]
+  Pontosan ezt mondta vagy írta: [A KIFOGÁS SZÓ SZERINT]
+  Amit az értékről bizonyítani tudok: [BIZONYÍTHATÓ ÉRTÉK]
+  Amiben engedhetek, és amiben nem: [MOZGÁSTÉR]
+
+  1. Sorold fel a három legvalószínűbb valódi okot a kifogás mögött (például nincs keret, nem látja az értéket, alkupozíciót épít, van olcsóbb ajánlata). Mindegyikhez írd oda, a megadott helyzetből mi utal rá.
+  2. Minden okhoz adj egy tisztázó kérdést, amivel kiderül, valóban erről van-e szó.
+  3. Minden okhoz írj egy legfeljebb háromsoros választ, amit elmondhatok, ha a kérdés megerősítette a gyanút.
+
+  Szabályok: ne ajánlj árengedményt, hacsak a mozgástér ezt kifejezetten meg nem engedi. Ne használj nyomásgyakorlást, mesterséges sürgetést, és ne becsméreld a versenytársat. Élőbeszédben mondható mondatokat írj.
+example_input:
+  - field: AJÁNLAT ÉS ÁR
+    value: "Havi könyvelés és bérszámfejtés 8 fős cégnek, havi 145 000 Ft + áfa"
+  - field: ÜGYFÉL
+    value: "Webfejlesztő kft., a jelenlegi könyvelőjük 95 000 Ft-ot kér, de kétszer késett az áfabevallással"
+  - field: A KIFOGÁS SZÓ SZERINT
+    value: "Ez ötvenezerrel több, mint amit most fizetünk, ezt nem tudom megindokolni a tulajdonosnak."
+  - field: BIZONYÍTHATÓ ÉRTÉK
+    value: "Határidő-garancia szerződésben, késés esetén a bírságot mi álljuk; havi 30 perces pénzügyi áttekintés"
+  - field: MOZGÁSTÉR
+    value: "Árból nem engedek. Az első hónapban ingyen átvesszük és rendbe tesszük az előző könyvelő anyagát."
+example_tool: Claude
+example_output: |
+  **1. Valószínű okok**
+  - **Nem ő dönt, és érv kell neki.** Erre utal: „nem tudom megindokolni a tulajdonosnak”.
+  - **Az értéket nem forintosította.** A késett bevallások költségét nem állította szembe a különbözettel.
+  - **Alkupozíció.** Lehetséges, de a megfogalmazás inkább belső egyeztetési gondra utal.
+
+  **2. Tisztázó kérdések**
+  - „Ha a tulajdonos kérdez, mi lesz az első, amit tudni akar?”
+  - „Mibe került Önöknek a két késett áfabevallás, bírsággal és ráfordított idővel együtt?”
+  - „Az áron kívül van még valami, ami miatt bizonytalan?”
+
+  **3. Válaszok**
+  - *Érv a tulajdonosnak:* „Összeállítok egy egyoldalas összehasonlítást: mit fizetnek most, mibe kerültek a késések, és mit vállalunk mi szerződésben. Ezt egy az egyben továbbküldheti.”
+  - *Érték:* „A különbözet havi ötvenezer. Nálunk a határidő szerződéses garancia: ha késünk, a bírságot mi fizetjük.”
+  - *Alku:* „Az árból nem tudok engedni, mert ebben benne van a garancia. Amit adni tudok: az első hónapban díj nélkül átvesszük és rendbe tesszük a mostani anyagot.”
+why: |
+  Az árkifogás ritkán az árról szól. A prompt ezért nem azonnal válaszol, hanem előbb okokat keres, és a helyzetleírásodból idéz bizonyítékot mindegyikre. A tisztázó kérdés a kulcs: amíg nem tudod, melyik okkal állsz szemben, minden válasz találgatás.
+
+  A mozgástér mezője megvédi az árréseidet: a modell alapból szívesen ad kedvezményt a te pénzedből.
+pitfalls:
+  - "A válaszokat mondd ki hangosan, mielőtt használod. Ami leírva jól hangzik, élőszóban sokszor merev."
+  - "Az ügyfél cégnevét és a pontos szerződéses adatokat nem kell megadnod, a helyzet leírása elég."
+follow_ups:
+  - "Készítsd el az egyoldalas összehasonlítást, amit az ügyfél továbbküldhet a tulajdonosnak."
+  - "Játsszuk el: te vagy az ügyfél, én válaszolok. Egyszerre egy megszólalás, és a végén értékeld, mit csináltam jól és rosszul."

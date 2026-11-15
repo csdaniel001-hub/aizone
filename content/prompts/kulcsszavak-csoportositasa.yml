@@ -1,0 +1,59 @@
+title: Kulcsszavak csoportosítása keresési szándék szerint
+seo_title: "Kulcsszavak csoportosítása: SEO AI prompt"
+summary: "A kulcsszókutató eszközből exportált listát témákra és keresési szándékra bontja, megmondja, melyik csoporthoz milyen oldal kell, és hol ütközne két oldalad."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kulcsszókutatás, keresési szándék, tartalomterv, seo]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Csoportosítsd az alábbi kulcsszólistát.
+
+  A weboldal, és amit kínál: [WEBOLDAL]
+  A meglévő fontosabb oldalaim (URL vagy cím és téma): [MEGLÉVŐ OLDALAK]
+  A kulcsszólista, keresési mennyiséggel, ahogy az eszközből exportáltam: [KULCSSZAVAK]
+
+  1. Rendezd a kulcsszavakat csoportokba úgy, hogy egy csoportot egyetlen oldal tudjon kiszolgálni. Két kulcsszó akkor kerüljön egy csoportba, ha ugyanazt keresi velük az ember, nem csak hasonlítanak a szavak.
+  2. Minden csoporthoz add meg: a fő kulcsszót, a keresési szándékot (tájékozódó, összehasonlító, vásárlási, navigációs), az ehhez illő oldaltípust (útmutató, kategóriaoldal, termékoldal, összehasonlítás, eszköz), és a csoport összesített keresési mennyiségét a megadott számokból.
+  3. Vesd össze a meglévő oldalaimmal: melyik csoportra van már oldalam, melyikre nincs, és hol célozná két meglévő oldal ugyanazt.
+  4. Rangsorold a csoportokat aszerint, hogy mivel érdemes kezdeni; indokold egy mondatban (mennyiség, üzleti érték, van-e már oldal).
+  5. Sorold fel külön azokat a kulcsszavakat, amelyek nem illenek az oldalhoz, vagy amelyeknél a szándékot csak a találati lista megnézésével lehet eldönteni.
+
+  Szabályok: keresési mennyiséget és nehézséget ne találj ki; csak a megadott számokkal dolgozz. Ha egy kulcsszó szándéka bizonytalan, ne tippelj, jelöld ellenőrzendőként. Táblázatban válaszolj.
+example_input:
+  - field: WEBOLDAL
+    value: "Kerékpáros webshop, alkatrészek és kiegészítők"
+  - field: MEGLÉVŐ OLDALAK
+    value: "/kerekpar-lampa (kategória), /blog/kerekpar-lampa-valasztas (útmutató), /kerekpar-zar (kategória)"
+  - field: KULCSSZAVAK
+    value: "kerékpár lámpa 2400; bicikli lámpa 1900; kerékpár lámpa szett 590; legjobb kerékpár lámpa 320; kerékpár lámpa hány lumen 210; kerékpár lámpa kötelező 170; kerékpár zár 1300; u lakat kerékpár 480; kerékpár zár teszt 260; kerékpár lopás elleni védelem 140; kerékpár szerviz budapest 880"
+example_tool: Claude
+example_output: |
+  | Csoport | Fő kulcsszó | Kulcsszavak | Szándék | Oldaltípus | Mennyiség | Van oldal? |
+  |---|---|---|---|---|---|---|
+  | Lámpa, vásárlás | kerékpár lámpa | kerékpár lámpa, bicikli lámpa, kerékpár lámpa szett | vásárlási | kategóriaoldal | 4890 | igen: /kerekpar-lampa |
+  | Lámpa, választás | legjobb kerékpár lámpa | legjobb kerékpár lámpa, hány lumen | összehasonlító | útmutató | 530 | igen: a blogcikk |
+  | Lámpa, szabályok | kerékpár lámpa kötelező | kerékpár lámpa kötelező | tájékozódó | rövid útmutató vagy GYIK | 170 | nincs |
+  | Zár, vásárlás | kerékpár zár | kerékpár zár, u lakat kerékpár | vásárlási | kategóriaoldal | 1780 | igen: /kerekpar-zar |
+  | Zár, választás | kerékpár zár teszt | kerékpár zár teszt, lopás elleni védelem | összehasonlító | útmutató | 400 | nincs |
+
+  **Ütközés:** a blogcikk címe („kerékpár lámpa választás”) a kategóriaoldal fő kulcsszavát is célozza. A cikk maradjon a „legjobb” és a „hány lumen” keresésekre, és linkeljen a kategóriára.
+
+  **Sorrend**
+  1. Zár, választás: 400 keresés, nincs rá oldal, és közvetlenül a zár kategóriára tud linkelni.
+  2. Lámpa, szabályok: kicsi, de gyorsan megírható, és télen időszerű.
+
+  **Nem illik vagy ellenőrzendő**
+  - „kerékpár szerviz budapest”: helyi szolgáltatás; csak akkor releváns, ha van szervizetek.
+  - „u lakat kerékpár”: lehet, hogy saját alkategóriát érdemel; nézd meg, mit mutat rá a találati lista.
+why: |
+  A kulcsszólista önmagában nem terv. A kérdés az, hány oldal kell, és melyik kulcsszó melyikhez tartozik. A prompt a csoportosítást a keresési szándékhoz köti, mert két hasonló kifejezés mögött egészen más igény állhat.
+
+  A meglévő oldalakkal való összevetés mutatja meg a legolcsóbb nyereséget: ahol két oldalad egymással versenyez, és ahol egy keresett témára egyáltalán nincs oldalad.
+pitfalls:
+  - "A szándékot a modell a szavakból következteti ki. A fontosabb csoportoknál nézd meg a tényleges találati listát, mielőtt oldalt építesz rá."
+  - "Az összesített mennyiség felső becslés: az azonos szándékú keresések átfedik egymást."
+follow_ups:
+  - "Készíts cikkbriefet a „Zár, választás” csoporthoz. A találati lista adatait megadom."
+  - "Javasolj belső linkeket a táblázat oldalai között, a horgonyszöveggel együtt."

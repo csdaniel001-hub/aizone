@@ -1,0 +1,71 @@
+title: Alkalmazás élesítése lépésről lépésre
+summary: "A gépeden működik, de hogyan lesz belőle elérhető weboldal? Személyre szabott ellenőrzőlista tárhelytől a saját domainen át az első mentésig, a költségekkel együtt."
+category: vibe-coding
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [vibe coding, élesítés, tárhely, domain, deploy]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts élesíteni az alkalmazásomat, hogy mások is elérjék az interneten. Először csinálok ilyet.
+
+  Mit csinál az alkalmazás, és hányan fogják használni: [ALKALMAZÁS]
+  Mivel készült (eszköz, technológia, adatbázis): [TECHNOLÓGIA]
+  Hol van most a kód: [KÓD HELYE]
+  Van-e már domainem vagy tárhelyem: [MEGLÉVŐ SZOLGÁLTATÁSOK]
+  Mennyit költenék havonta: [KERET]
+  Használ-e az alkalmazás kulcsokat, külső szolgáltatást: [KÜLSŐ SZOLGÁLTATÁSOK]
+
+  Kérem:
+  1. Mondd meg, milyen fajta tárhely kell ehhez az alkalmazáshoz, és miért (statikus oldal, szerver, adatbázis külön). Konkrét szolgáltatót csak példaként említs, és írd oda, hogy az árakat és a feltételeket nekem kell ellenőriznem.
+  2. Adj sorszámozott ellenőrzőlistát az élesítéshez, a sorrend indoklásával: kód feltöltése, környezeti változók, adatbázis, domain, tanúsítvány (https), próba.
+  3. Minden lépésnél írd oda, miből látom, hogy sikerült.
+  4. Sorold fel, mi kerül pénzbe, mi ingyenes egy ideig, és hol jöhet váratlan költség.
+  5. Mit állítsak be az első napon: mentés, hibaértesítés, költségkorlát.
+  6. Mit tegyek, ha az éles oldalon nem működik valami, ami a gépemen igen: a három leggyakoribb ok.
+
+  Ne feltételezd, hogy értem a szakszavakat; az elsőnél magyarázd meg zárójelben. Ha a leírásból nem derül ki, szerver kell-e, kérdezz rá.
+example_input:
+  - field: ALKALMAZÁS
+    value: "Időpontfoglaló egy masszőrnek, napi 10-20 látogató"
+  - field: TECHNOLÓGIA
+    value: "Next.js, Supabase adatbázis"
+  - field: KÓD HELYE
+    value: "GitHubon, privát tárolóban"
+  - field: MEGLÉVŐ SZOLGÁLTATÁSOK
+    value: "Van egy .hu domain egy magyar szolgáltatónál, tárhely nincs"
+  - field: KERET
+    value: "Ha lehet, ingyen, legfeljebb havi pár ezer forint"
+  - field: KÜLSŐ SZOLGÁLTATÁSOK
+    value: "Supabase-kulcsok és egy levélküldő szolgáltatás kulcsa"
+example_tool: Claude
+example_output: |
+  **Milyen tárhely kell?** Ez az alkalmazás szervert is használ (itt fut a foglalás mentése), ezért sima fájltárhely nem elég. Olyan szolgáltatás kell, amely a GitHubról magától felépíti és futtatja; a Next.js-hez ilyen például a Vercel vagy a Netlify. Az adatbázis már megvan külön, a Supabase-ben. Az árakat és az ingyenes csomag határait a szolgáltató oldalán nézd meg, azok változnak.
+
+  **Ellenőrzőlista**
+  1. **Kösd össze a tárhelyet a GitHub-tárolóval.** *Sikerült, ha:* az első felépítés zöld, és kapsz egy ideiglenes címet.
+  2. **Állítsd be a környezeti változókat** (a kulcsok, amelyek a gépeden a `.env` fájlban vannak). *Sikerült, ha:* az ideiglenes címen működik a foglalás.
+  3. **Adatbázis:** a Supabase-ben add hozzá az új címet az engedélyezett címekhez. *Sikerült, ha:* a belépés élesben is megy.
+  4. **Domain:** a domainszolgáltatónál állítsd be a tárhely által megadott DNS-rekordokat (ezek mondják meg, hová mutasson a név). *Sikerült, ha:* egy-két órán belül a saját címen jön be az oldal.
+  5. **Tanúsítvány:** általában magától elkészül. *Sikerült, ha:* a böngészőben lakat látszik.
+  6. **Próba:** foglalj időpontot telefonról, idegen hálózatról.
+
+  **Költség:** a domain éves díja; a tárhely és az adatbázis ilyen forgalomnál jellemzően belefér az ingyenes csomagba; váratlan költséget a levélküldés és a túllépett korlátok okozhatnak.
+
+  **Első napon:** kapcsold be az adatbázis mentését, állíts be e-mail-értesítést a sikertelen felépítésről, és ahol lehet, költségkorlátot.
+
+  **Ha élesben nem megy:** 1. hiányzó vagy elírt környezeti változó; 2. az éles cím nincs engedélyezve a külső szolgáltatásnál; 3. a kód a gépeden lévő fájlra hivatkozik.
+why: |
+  Az élesítésnél nem a kód a nehéz, hanem a sorrend és a sok apró beállítás, amelyet a kódoló eszköz nem lát. A prompt ezért ellenőrzőlistát kér, minden lépésnél a siker jelével, így tudod, hol tartasz, és hol akadt el.
+
+  A konkrét szolgáltatók és árak gyorsan változnak, ezért a modell csak példát mond, a döntést és az ellenőrzést rád hagyja.
+pitfalls:
+  - "Élesítés előtt futtasd le a biztonsági átnézés promptot; a nyitva hagyott adatbázis élesben már valódi kockázat."
+  - "A kulcsokat soha ne írd a kódba; a tárhely beállításaiban add meg őket."
+  - "Ha személyes adatot kezelsz, élesben adatkezelési tájékoztató is kell."
+tool_tips:
+  - tool: Lovable, Bolt, Replit
+    tip: "Ezekben az élesítés egy gomb, de a saját domain és a kulcsok beállítása ugyanúgy a te dolgod. A lista 2-6. pontja rád is érvényes."
+follow_ups:
+  - "Vezess végig a DNS-beállításon; ezt látom a domainszolgáltatóm felületén: [LEÍRÁS]."
+  - "Írj rövid ellenőrzőlistát, amelyet minden későbbi frissítés után végigfutok."

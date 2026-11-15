@@ -1,0 +1,88 @@
+title: Leadkezelési folyamat a kereskedésben
+summary: 'Rendet tesz a beérkező érdeklődések kezelésében: ki válaszol, mennyi időn belül, mit kérdez, mikor adja át, és hogyan követi. A mostani gyakorlatodból kiindulva megmutatja, hol folynak el az érdeklődők.'
+category: autokereskedes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autókereskedés
+- lead
+- folyamat
+- válaszidő
+- értékesítés
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:07"
+updated: '2026-11-15'
+prompt: |
+  Tervezd meg a kereskedésünk leadkezelési folyamatát tapasztalt értékesítési folyamattanácsadóként.
+
+  A kereskedés mérete és csapata: [KERESKEDÉS]
+  Honnan jönnek az érdeklődők, és havonta mennyi: [FORRÁSOK]
+  Hogyan kezeljük most (ki, mikor, mivel): [JELENLEGI GYAKORLAT]
+  Amit mérni tudunk (válaszidő, időpontok, eladások): [ADATOK]
+  Eszközök (CRM, táblázat, közös postafiók, telefon): [ESZKÖZÖK]
+  Ami szerintünk nem működik: [PROBLÉMÁK]
+
+  1. Szivárgási pontok: a leírt gyakorlat alapján hol vesznek el érdeklődők. Jelöld, mi tény a megadott adatokból, és mi feltevés.
+  2. Folyamat lépésenként, beérkezéstől az eladás utáni megkeresésig. Minden lépésnél: ki felel, mennyi időn belül, mi a kimenet.
+  3. Válaszidő-vállalás csatornánként, nyitvatartási időben és azon kívül, a csapat méretéhez igazítva.
+  4. Első válasz szabályai: mit tartalmazzon mindig, mit kérdezzen, mit ne.
+  5. Minősítés: három-négy kérdés, amelyből kiderül, mennyire komoly és sürgős az érdeklődés.
+  6. Követési rend: hányszor, milyen időközzel, milyen csatornán keressük, és mikor zárjuk le.
+  7. Átadás: mi történik, ha az értékesítő szabadnapos, vagy az autó közben elkelt.
+  8. Mérőszámok: legfeljebb öt, heti áttekintésre.
+  9. Bevezetés két hétre bontva, a meglévő eszközökkel.
+
+  Reális legyen a csapat méretéhez. Hozzájárulás nélküli marketingmegkeresést ne építs a folyamatba; jelöld, hol kell az érdeklődő hozzájárulása.
+example_input:
+- field: KERESKEDÉS
+  value: Márkafüggetlen használtautó-kereskedés, három értékesítő, egy adminisztrátor
+- field: FORRÁSOK
+  value: Hirdetési portál üzenetei kb. 90, telefon kb. 120, Facebook-üzenet kb. 30 havonta
+- field: JELENLEGI GYAKORLAT
+  value: A portálos üzenetek közös e-mail-címre jönnek, az válaszol, aki ráér. A Facebookot az adminisztrátor nézi, naponta egyszer. A nem fogadott hívásokat senki nem követi.
+- field: ADATOK
+  value: Havi 22-25 eladás; válaszidőt nem mérünk
+- field: ESZKÖZÖK
+  value: Közös postafiók, Excel-tábla a készletről, mobiltelefonok
+- field: PROBLÉMÁK
+  value: Előfordul, hogy ketten válaszolnak ugyanarra, vagy senki
+example_tool: Claude
+example_output: |
+  **1. Szivárgási pontok**
+  - **Tény:** a nem fogadott hívásokat senki nem követi. Ez a legnagyobb forrásotok (havi 120 hívás).
+  - **Tény:** a közös postafióknak nincs gazdája, ezért fordul elő a kettős vagy elmaradt válasz.
+  - **Tény:** a Facebook-üzenetekre akár 24 óra a válaszidő.
+  - *Feltevés:* a hétvégi és esti érdeklődések nagy része hétfőre kihűl. Mérés kell hozzá.
+
+  **2. Folyamat (részlet)**
+  1. **Beérkezés:** az adminisztrátor minden érdeklődést felvesz egy közös táblába (forrás, autó, elérhetőség, időpont), és kiosztja. *Határidő: 15 perc nyitvatartási időben.*
+  2. **Első válasz:** a kiosztott értékesítő. *Határidő: 1 óra.*
+  3. **Nem fogadott hívás:** visszahívás 30 percen belül; a nap végén az adminisztrátor ellenőrzi a listát.
+
+  **3. Válaszidő**
+  | Csatorna | Nyitvatartásban | Azon kívül |
+  |---|---|---|
+  | Telefon | azonnal vagy 30 perc | másnap 9:30-ig |
+  | Portál | 1 óra | másnap 10-ig |
+  | Facebook | 2 óra | automatikus üzenet, másnap 10-ig |
+
+  **7. Ha az autó elkelt:** ne csak annyit írjunk, hogy elkelt. Kérdezzük meg, mit keres, és ajánljunk két hasonlót a készletből.
+
+  **8. Mérőszámok:** első válasz ideje; megválaszolatlan érdeklődések száma a nap végén; időpontra váltott érdeklődések aránya.
+
+  **Hozzájárulás:** az „értesítsük, ha hasonló autó érkezik” megkereséshez az érdeklődő kifejezett hozzájárulása kell.
+why: |
+  A kereskedések nem azért veszítenek érdeklődőt, mert rosszul válaszolnak, hanem mert későn vagy sehogy. A prompt a mostani gyakorlatból indul, és szétválasztja, mi látszik az adatokból, és mi csak gyanú.
+
+  A folyamat a csapat méretéhez igazodik: három értékesítőnél a közös tábla és a kiosztás többet ér, mint egy bonyolult rendszer, amelyet senki nem tölt.
+pitfalls:
+- A válaszidő-vállalást csak akkor vezesd be, ha a csapat vállalja. A be nem tartott szabály rosszabb, mint ha nem lenne.
+- 'Az érdeklődők adatainak kezelésére az adatvédelmi szabályok vonatkoznak: tárolási idő, hozzájárulás, törlés.'
+- A modell általános gyakorlatot ír le; a saját forgalmi adataidon ellenőrizd, melyik szivárgási pont a legnagyobb.
+follow_ups:
+- Készítsd el a közös érdeklődőtábla oszlopait és a legördülő értékeket Excelhez.
+- 'Írj három első válasz sablont: portálos üzenetre, nem fogadott hívásra, és arra, ha az autó elkelt.'

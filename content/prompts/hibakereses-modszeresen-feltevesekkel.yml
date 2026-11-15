@@ -1,0 +1,90 @@
+title: Hibakeresés módszeresen, feltevésekkel
+summary: 'Megállítja a találgatós javítgatást: a tünetekből rangsorolt feltevéseket állít fel, mindegyikhez egy ellenőrző lépést ad, és csak a bizonyított ok után javít. A javítás a lehető legkisebb marad.'
+category: vibe-coding
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- vibe coding
+- hibakeresés
+- debug
+- hiba
+- módszer
+published: '2026-11-15'
+published_at: "2026-11-15T17:56:01"
+updated: '2026-11-15'
+prompt: |
+  Segíts megkeresni egy hiba okát tapasztalt fejlesztőként. Amíg az ok nincs bizonyítva, ne írj javítást.
+
+  Mit kellene történnie: [ELVÁRT MŰKÖDÉS]
+  Mi történik helyette: [TÉNYLEGES MŰKÖDÉS]
+  Pontos hibaüzenet és naplórészlet:
+  """
+  [HIBAÜZENET]
+  """
+  Az érintett kód:
+  """
+  [KÓD]
+  """
+  Mikor jött elő, mi változott előtte: [MI VÁLTOZOTT]
+  Amit már kipróbáltam: [EDDIGI PRÓBÁLKOZÁSOK]
+  Környezet (nyelv, keretrendszer, verziók, hol fut): [KÖRNYEZET]
+
+  Így dolgozz:
+  1. Foglald össze egy mondatban, mit állít a hibaüzenet, és hol keletkezik.
+  2. Állíts fel legfeljebb négy feltevést az okról, valószínűség szerint rendezve. Mindegyiknél: mi szól mellette, mi ellene a megadott adatokból.
+  3. Minden feltevéshez egy ellenőrző lépést adj, amely egyértelműen megerősíti vagy kizárja (naplósor, egy parancs, egy érték kiíratása). A legolcsóbb, legtöbbet eldöntő lépéssel kezdd.
+  4. Állj meg, és kérd az eredményt.
+  5. Ha megvan az ok: a legkisebb javítás, amely megszünteti. Mutasd a változást soronként, és magyarázd el, miért ez az ok.
+  6. Hogyan ellenőrizzem, hogy a javítás működik, és hogy nem rontott el mást.
+  7. Mi előzné meg a hiba visszatérését (teszt, ellenőrzés, típus).
+
+  Ne írd át a kódot „általános javítás” címén. Ha a megadott részletből nem dönthető el, mondd meg, melyik fájlt vagy adatot kéred még.
+example_input:
+- field: ELVÁRT MŰKÖDÉS
+  value: A kosár végösszege frissül, amikor módosítom a darabszámot
+- field: TÉNYLEGES MŰKÖDÉS
+  value: A darabszám változik, a végösszeg csak oldalfrissítés után
+- field: HIBAÜZENET
+  value: Nincs hibaüzenet a konzolon
+- field: KÓD
+  value: "function Cart({ items }) {\n  const [list, setList] = useState(items);\n  const total = useMemo(() => list.reduce((s, i) => s + i.price * i.qty, 0), []);\n  const setQty = (id, qty) => { const it = list.find(i => i.id === id); it.qty = qty; setList(list); };\n  ...\n}"
+- field: MI VÁLTOZOTT
+  value: Tegnap az AI „teljesítményoptimalizálást” végzett
+- field: EDDIGI PRÓBÁLKOZÁSOK
+  value: Kétszer kértem, hogy javítsa meg; mindkétszer átírta a fél komponenst, a hiba maradt
+- field: KÖRNYEZET
+  value: React 18, Vite
+example_tool: Claude
+example_output: |
+  **1. Összefoglaló:** nincs kivétel; ez állapotfrissítési hiba, a felület nem számol újra.
+
+  **2. Feltevések**
+  1. **A `useMemo` függőségi listája üres** (nagyon valószínű). Mellette: a `[]` miatt a végösszeg csak az első megjelenítéskor számolódik ki. A tegnapi „optimalizálás” is erre utal.
+  2. **Az állapot helyben módosul** (valószínű). `it.qty = qty` után `setList(list)` ugyanazt a tömböt adja át, a React nem lát változást. Ellene: a darabszám a leírásod szerint mégis frissül, tehát valami kivált újrarajzolást.
+  3. A szülő felülírja az `items` értéket (kevéssé valószínű).
+
+  **3. Ellenőrzés, ezzel kezdd:** írd át ideiglenesen a `useMemo` második paraméterét `[list]`-re, és nézd meg, változik-e a végösszeg.
+
+  Írd meg, mi történt, és folytatom.
+
+  *(Eredmény: a végösszeg csak minden második módosításnál frissül.)*
+
+  **5. Ok:** mindkét feltevés igaz. Javítás, két sor:
+  - `useMemo(..., [list])`
+  - `setList(list.map(i => i.id === id ? { ...i, qty } : i));`
+
+  **7. Megelőzés:** az `exhaustive-deps` lint szabály bekapcsolása jelezte volna az üres függőségi listát.
+why: |
+  A kódoló AI-k tipikus hibája, hogy a tünetre azonnal javítást írnak, és ha nem jön be, még többet írnak át. A prompt megtiltja a javítást, amíg az ok nincs bizonyítva, és minden feltevéshez egy olcsó ellenőrzést kér.
+
+  A megállás a 4. pontnál a lényeg: az eredményt te adod vissza, így a következő lépés tényre épül, nem újabb találgatásra.
+pitfalls:
+- A modell csak azt a kódot látja, amit beillesztesz. Ha a hiba máshol van, kérni fogja; add meg, ne találgasson.
+- Hibaüzenetben és naplóban lehet jelszó, kulcs vagy személyes adat. Takard ki, mielőtt beilleszted.
+- A javítás után futtasd le a 6. pont ellenőrzését is; a „most működik” egy esetre igaz.
+follow_ups:
+- Írj tesztet, amely elbukott volna ezen a hibán.
+- Nézd át a komponens többi részét ugyanilyen hibamintát keresve, de ne módosíts semmit, csak listázz.

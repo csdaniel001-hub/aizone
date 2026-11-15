@@ -1,0 +1,91 @@
+title: Keresési szándék elemzése a találati listából
+summary: 'A beillesztett találati listából megmondja, mit vár a kereső: milyen oldaltípus rangsorol, vegyes-e a szándék, mi a közös a legjobbakban, és milyen oldallal van esélyed. Nem találgat, csak abból dolgozik, amit beillesztesz.'
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- SEO
+- keresési szándék
+- SERP
+- tartalomtervezés
+- kulcsszó
+published: '2026-11-15'
+published_at: "2026-11-15T17:53:04"
+updated: '2026-11-15'
+prompt: |
+  Elemezd egy kulcsszó keresési szándékát a találati lista alapján, tapasztalt SEO-szakértőként.
+
+  Kulcsszó: [KULCSSZÓ]
+  Ország és nyelv: [PIAC]
+  Az első tíz találat (cím, URL, leírás), ahogy a keresőben látom:
+  """
+  [TALÁLATOK]
+  """
+  Egyéb elemek a találati oldalon (kiemelt válasz, „Mások ezt is kérdezték”, térkép, videók, termékek, AI-összefoglaló): [SERP ELEMEK]
+  A mi oldalunk típusa és erőssége: [SAJÁT OLDAL]
+
+  Ezt kérem:
+  1. Oldaltípusok megoszlása a tíz találatban (útmutató, lista, termékoldal, kategória, eszköz, fórum, hír), táblázatban.
+  2. Domináns szándék, és vegyes-e. Indokold a találatokkal.
+  3. Mit tartalmaz minden erős találat (közös elemek), és mit egyik sem (rés).
+  4. Milyen formátum és mélység a belépő szint ehhez a kulcsszóhoz.
+  5. Javaslat: milyen oldallal pályázzunk, vagy miért ne pályázzunk erre a kifejezésre. Ha a szándék nem illik az oldalunkhoz, mondd ki, és javasolj rokon kifejezést.
+  6. Címjavaslat és vázlat H2 szinten.
+  7. Mit kellene még megnéznem, amit a beillesztett adatból nem lehet megítélni.
+
+  Csak a beillesztett találatokból következtess. Keresési mennyiséget, nehézségi pontszámot és hivatkozási adatot ne becsülj; ha kell, írd meg, hogy eszközből nézzem meg.
+example_input:
+- field: KULCSSZÓ
+  value: padlófűtés ára
+- field: PIAC
+  value: Magyarország, magyar
+- field: TALÁLATOK
+  value: '1. Padlófűtés árak 2026: mennyibe kerül négyzetméterenként? (kivitelező blogja)
+
+    2. Padlófűtés kalkulátor (gyártói oldal)
+
+    3. Padlófűtés kiépítés árak, szakemberek (közvetítő portál)
+
+    4. Mennyibe kerül a padlófűtés? Anyag és munkadíj (építőipari magazin)
+
+    5. Padlófűtés csomagok (webshop kategória)
+
+    6. Padlófűtés vagy radiátor: költségek összehasonlítása (blog)'
+- field: SERP ELEMEK
+  value: „Mások ezt is kérdezték” blokk; fent AI-összefoglaló ártartománnyal
+- field: SAJÁT OLDAL
+  value: Épületgépészeti webshop, erős kategóriaoldalakkal, blog alig van
+example_tool: Claude
+example_output: |
+  **1. Oldaltípusok**
+
+  | Típus | Darab |
+  |---|---|
+  | Árakat magyarázó útmutató | 3 |
+  | Kalkulátor | 1 |
+  | Szakember-közvetítő | 1 |
+  | Webshop kategória | 1 |
+
+  **2. Szándék:** főként tájékozódó, vásárlás előtti. A kereső négyzetméterárat és bontást vár (anyag, munkadíj). A webshop-kategória egyetlen találat, tehát a tiszta termékoldal nem illik a szándékhoz.
+
+  **3. Közös elemek:** négyzetméterár, anyag és munkadíj külön, évszám a címben. **Rés:** a beillesztett címek alapján egyik sem bontja le típusonként (vizes, elektromos) és lakásméret szerint, példaszámítással.
+
+  **5. Javaslat:** a kategóriaoldallal ne pályázz. Készíts árkalauzt példaszámításokkal, amely a csomagokra mutat. A meglévő erősséged így is hasznosul: a kategória a „padlófűtés csomag” típusú kifejezésekre maradjon.
+
+  **7. Nem látszik:** a találatok frissessége és mélysége, a hivatkozási profil, a keresési mennyiség. Ezeket nyisd meg, illetve eszközből nézd meg.
+why: |
+  A keresési szándékot nem kitalálni kell, hanem leolvasni: a kereső azt rangsorolja, amit a felhasználók szerinte várnak. A prompt ezért a találati lista oldaltípusaiból indul, és kimondja, ha a te oldaltípusod nem illik közéjük.
+
+  A tiltás a mennyiségi adatokra azért kell, mert a modell ezekhez nem fér hozzá, de kérésre magabiztosan mondana egy számot.
+pitfalls:
+- A találati lista személyre szabott és változik. Inkognitó ablakból, a célország beállításával másold ki.
+- A címekből és leírásokból a tartalom mélysége nem látszik; az első három találatot olvasd is el.
+- Keresési mennyiséget és nehézséget SEO-eszközből nézz; a modell ilyet nem tud.
+follow_ups:
+- Írj részletes cikkbriefet a 6. pont vázlatából, a példaszámítások adatigényével.
+- Csoportosítsd szándék szerint ezt a harminc rokon kulcsszót.
+seo_title: Keresési szándék elemzése a SERP alapján

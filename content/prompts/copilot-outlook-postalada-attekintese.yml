@@ -1,0 +1,71 @@
+title: "Copilot az Outlookban: mi vár rám a postaládában?"
+seo_title: "Copilot az Outlookban: postaláda áttekintése"
+summary: "Szabadság vagy egy zsúfolt hét után: a Copilot nem sorban összefoglalja a leveleket, hanem megmondja, mire kell ma válaszolnod, mi várhat, és mi az, amit elég tudomásul venni."
+category: irodai-munka
+level: kezdo
+tools: [copilot]
+tags: [Copilot, Outlook, e-mail, postaláda, Microsoft 365]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Nézd át a postaládámat ebből az időszakból: [IDŐSZAK]. Segíts eldönteni, mivel kezdjem.
+
+  A munkaköröm és a mostani fő feladataim: [FELADATAIM]
+  Akiknek a levele mindig fontos: [FONTOS FELADÓK]
+  Amivel most nem akarok foglalkozni: [MELLŐZHETŐ]
+
+  Rendezd a leveleket négy csoportba:
+  1. Ma válaszolnom kell: határidő van benne, rám várnak, vagy fontos feladó kérdez. Mindegyiknél egy mondat: mit kérnek és mikorra.
+  2. Ezen a héten: teendő van benne, de nem sürgős.
+  3. Elég tudni róla: tájékoztatás, amihez nem kell lépnem. Itt csak a lényeget írd, témánként összevonva.
+  4. Mellőzhető: hírlevelek, automatikus értesítések. Csak a darabszámot írd.
+
+  Minden tételnél add meg a feladót és a levél tárgyát, hogy megtaláljam. Ha egy levélláncban azóta más már válaszolt helyettem vagy megoldódott az ügy, jelezd. Ne dönts helyettem arról, mi fontos, ha nem egyértelmű: ezeket tedd külön „nem tudom eldönteni” csoportba, egy mondatos indokkal.
+
+  A végén javasolj sorrendet az első öt levélhez.
+example_input:
+  - field: IDŐSZAK
+    value: "Az elmúlt két hét, szabadságon voltam"
+  - field: FELADATAIM
+    value: "Beszerző vagyok; a fő ügyem most az éves csomagolóanyag-szerződés megújítása"
+  - field: FONTOS FELADÓK
+    value: "A főnököm, a pénzügyi vezető és a két fő beszállító kapcsolattartója"
+  - field: MELLŐZHETŐ
+    value: "Belső hírlevelek, rendszerértesítések"
+example_tool: Claude
+example_output: |
+  **Ma válaszolnod kell (3)**
+  - **A beszállító kapcsolattartója**, „Árajánlat 2027, módosított”: új árat küldött, és péntekig kér visszajelzést.
+  - **Pénzügyi vezető**, „Keret a csomagolóanyagra”: megkérdezi, tartható-e az idei összeg; a főnököd másolatban van.
+  - **Főnök**, „Hétfői egyeztetés”: kéri, hogy hozd a két ajánlat összevetését.
+
+  **Ezen a héten (4)**
+  - Raktár: jelzik, hogy az egyik dobozméretből fogy a készlet.
+  - Jog: megjegyzések a szerződéstervezethez, két pontban kérnek döntést.
+  - *(további kettő)*
+
+  **Elég tudni róla**
+  - Az irodai átköltözés időpontja megváltozott (három levél).
+  - Új utazási szabályzat lépett életbe.
+
+  **Mellőzhető:** 46 hírlevél és rendszerértesítés.
+
+  **Már megoldódott:** a szállítási késésről szóló levelezést a kollégád lezárta, nincs teendőd.
+
+  **Nem tudom eldönteni (1):** egy ismeretlen feladó „Együttműködési ajánlat” tárgyú levele; lehet értékesítési megkeresés, de a csomagolóanyagról szól.
+
+  **Javasolt sorrend:** 1. a főnök levele (hétfőre anyag kell), 2. a beszállítói ajánlat (ebből készül az összevetés), 3. a pénzügyi kérdés, 4. a jog megjegyzései, 5. a raktár.
+why: |
+  Kétheti levelezést sorban végigolvasni órákig tart, és a fontos levél a huszadik helyen bújik meg. A prompt megmondja a Copilotnak, mi alapján rangsoroljon: a feladataid, a fontos feladók és a határidők szerint.
+
+  A „nem tudom eldönteni” csoport azért kell, hogy az asszisztens ne söpörjön a mellőzhetők közé olyat, ami valójában számít.
+pitfalls:
+  - "A rangsor segítség, nem ítélet. A „mellőzhető” csoportot fusd át, mielőtt archiválod."
+  - "A Copilot csak azt látja, amihez a fiókod hozzáfér, és a funkciók a licenctől függenek."
+  - "Válasz elküldése előtt mindig olvasd el az eredeti levelet; az összefoglalóból árnyalatok kimaradhatnak."
+tool_tips:
+  - tool: Copilot
+    tip: "A csoportosítás után kérhetsz válaszvázlatot is: „Írj rövid választ az első levélre, köszönöm meg, és kérjek hétfőig haladékot.”"
+follow_ups:
+  - "Írj válaszvázlatot a három mai levélre, mindegyiket legfeljebb öt mondatban."
+  - "Mely leveleknél vagyok csak másolatban, és van-e köztük, ahol mégis tőlem várnak valamit?"

@@ -1,0 +1,101 @@
+title: Portré kitalált személyről
+summary: "Profi hatású portré nem létező emberről weboldalra vagy prezentációba: megjelenés, objektív, fényséma és háttér külön megadva."
+category: kepgeneralas
+ratio: "4:5"
+level: profi
+tools: [chatgpt, gemini, midjourney]
+tags: [portré, fotó, világítás, illusztráció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Stúdióban készült portréfotó egy kitalált, nem létező személyről.
+
+  A SZEMÉLY (kor, haj, öltözet): [SZEMÉLY]
+  ARCKIFEJEZÉS ÉS TEKINTET: [ARCKIFEJEZÉS]
+  KÉPKIVÁGÁS ÉS TARTÁS: [KÉPKIVÁGÁS]
+
+  KAMERA: [OBJEKTÍV]; a szemek élesek, a háttér lágyan életlen.
+  FÉNYSÉMA: [FÉNYSÉMA]
+  HÁTTÉR: [HÁTTÉR]
+
+  STÍLUS: [STÍLUS]
+  BŐR ÉS RÉSZLETEK: természetes bőrtextúra pórusokkal, apró egyenetlenségekkel; a haj szálai kivehetők; nincs erős retus, nincs műanyag hatás.
+
+  NE LEGYEN A KÉPEN: felirat, logó, vízjel, ékszer vagy kiegészítő, amit nem írtam le, torz fül vagy fog, aszimmetrikus szempár, további ember.
+  A személy ne hasonlítson egyetlen ismert emberre sem.
+prompt_en: |
+  Studio portrait photograph of a fictional person who does not exist.
+
+  THE PERSON (age, hair, clothing): [SZEMÉLY]
+  EXPRESSION AND GAZE: [ARCKIFEJEZÉS]
+  FRAMING AND POSE: [KÉPKIVÁGÁS]
+
+  CAMERA: [OBJEKTÍV]; eyes in sharp focus, background softly out of focus.
+  LIGHTING SETUP: [FÉNYSÉMA]
+  BACKGROUND: [HÁTTÉR]
+
+  STYLE: [STÍLUS]
+  SKIN AND DETAIL: natural skin texture with pores and small imperfections; individual hair strands visible; no heavy retouching, no plastic look.
+
+  DO NOT INCLUDE: text, logos, watermark, jewelry or accessories not described, distorted ears or teeth, mismatched eyes, additional people.
+  The person must not resemble any known individual.
+fields_en:
+  - field: "SZEMÉLY"
+    label: "Person"
+    value: "a woman in her late twenties, shoulder-length dark wavy hair, navy blazer"
+  - field: "ARCKIFEJEZÉS"
+    label: "Expression"
+    value: "confident, friendly smile, looking at the camera"
+  - field: "KÉPKIVÁGÁS"
+    label: "Framing"
+    value: "head and shoulders, body slightly turned"
+  - field: "OBJEKTÍV"
+    label: "Lens"
+    value: "85mm, f/2.8"
+  - field: "FÉNYSÉMA"
+    label: "Lighting setup"
+    value: "large softbox from the front left, subtle fill from the right, soft shadow on the right cheek"
+  - field: "HÁTTÉR"
+    label: "Background"
+    value: "plain warm grey"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "business portrait, as it would appear on the team page of a company website"
+example_input:
+  - field: SZEMÉLY
+    value: "húszas évei végén járó nő, vállig érő sötét, hullámos haj, sötétkék blézer"
+  - field: ARCKIFEJEZÉS
+    value: "magabiztos, barátságos mosoly, a kamerába néz"
+  - field: KÉPKIVÁGÁS
+    value: "fej és váll, a test enyhén elfordítva"
+  - field: OBJEKTÍV
+    value: "85 mm, f/2.8"
+  - field: FÉNYSÉMA
+    value: "nagy softbox elölről balról, finom derítés jobbról, lágy árnyék a jobb arcfélen"
+  - field: HÁTTÉR
+    value: "egyszínű, meleg szürke"
+  - field: STÍLUS
+    value: "üzleti portré, ahogy egy céges weboldal csapatoldalán szerepelne"
+why: |
+  Portrénál az objektív és a fényséma dönti el, hogy a kép profinak vagy amatőrnek hat. A 85 milliméter körüli gyújtótávolság nem torzítja az arcot, az oldalról érkező nagy, lágy fényforrás pedig formát ad neki. A prompt ezért ezeket külön sorban kéri, nem a „szép portré” kifejezésre bízza.
+
+  A bőrre vonatkozó rész a legfontosabb a hitelességhez: enélkül a modellek hajlamosak viaszosan sima, túlretusált arcot adni.
+pitfalls:
+  - "Kitalált ember képét ne mutasd be valódi munkatársként, ügyfélként vagy véleményezőként. Ez megtévesztő, és több országban jogi következménye is lehet."
+  - "Valós, megnevezett személyről ne kérj képet, és ne tölts fel másról fotót az engedélye nélkül."
+tool_tips:
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. A végére írt --style raw természetesebb bőrt és kevésbé „szépített” arcot ad."
+  - tool: ChatGPT és Gemini
+    tip: "Ha több képen ugyanazt a kitalált személyt szeretnéd látni, az első képre hivatkozva kérd a folytatást: „ugyanez a személy, más ruhában és háttérrel”."
+follow_ups:
+  - "Ugyanez a személy természetes fényben, irodai környezetben, derékig érő képkivágással."
+  - "Készíts ugyanezzel a fénysémával és háttérrel egy portrét egy harmincas évei elején járó férfiról."
+images:
+  - src: /assets/samples/portre-kitalalt-szemelyrol.webp
+    thumb: /assets/samples/portre-kitalalt-szemelyrol-s.webp
+    alt: "Stúdióportré egy sötét, hullámos hajú, sötétkék blézert viselő, mosolygó fiatal nőről szürke háttér előtt"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1024
+    height: 1280

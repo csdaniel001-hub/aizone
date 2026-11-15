@@ -1,0 +1,69 @@
+title: Grafikai beállítások hangolása a gépedhez
+summary: "Akad a játék, vagy többet hoznál ki belőle? Megadod a gépedet és a mostani beállításokat, a modell pedig sorrendet ad: mit vegyél lejjebb először, és mit hagyj békén."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [játék, FPS, grafikai beállítások, teljesítmény, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts beállítani egy játék grafikáját a gépemhez. Azt szeretném érteni, melyik beállítás mit csinál, nem csak egy listát kapni.
+
+  Játék: [JÁTÉK]
+  A gépem (processzor, videokártya, memória, monitor felbontása és frissítése): [GÉP]
+  A mostani beállításaim és a képkockaszám: [JELENLEGI ÁLLAPOT]
+  Mi zavar pontosan (alacsony FPS, akadozás, késleltetés, homályos kép): [PROBLÉMA]
+  Mi fontosabb nekem: látvány vagy folyamatosság: [PRIORITÁS]
+
+  Kérem:
+  1. Mondd meg a tünetek alapján, mi lehet a szűk keresztmetszet (videokártya, processzor, memória, videómemória), és hogyan tudom ezt ellenőrizni.
+  2. Adj sorrendet: mely beállítások visszavétele hozza általában a legtöbb képkockát a legkisebb látványveszteséggel. Mindegyiknél egy mondat arról, mit csinál.
+  3. Mit ne vegyek lejjebb, mert alig segít, vagy csúnyább lesz tőle a kép.
+  4. Felskálázás (DLSS, FSR, XeSS): érdemes-e bekapcsolni az én gépemen, és melyik fokozaton.
+  5. Három dolgot a játékon kívül, amit megnézzek (illesztőprogram, háttérben futó programok, energiagazdálkodás).
+  6. Mérési módszert: hogyan hasonlítsam össze a változtatás előtti és utáni állapotot.
+
+  A játék pontos menüpontjait és a várható képkockaszámot ne találd ki; általános elveket mondj, és írd oda, hogy a hatást mérjem meg. Ha a tünet inkább hibára utal, mint beállításra, szólj.
+example_input:
+  - field: JÁTÉK
+    value: "Egy nyílt világú akció-szerepjáték"
+  - field: GÉP
+    value: "Hatmagos processzor, 8 GB videómemóriás középkategóriás kártya, 16 GB RAM, 1440p 144 Hz monitor"
+  - field: JELENLEGI ÁLLAPOT
+    value: "Minden magason, 1440p, felskálázás nélkül: 45-55 FPS, városban 35"
+  - field: PROBLÉMA
+    value: "Városban akadozik, forduláskor megrándul a kép"
+  - field: PRIORITÁS
+    value: "Stabil 60 FPS, a látványból engedek"
+example_tool: Claude
+example_output: |
+  **Mi lehet a szűk keresztmetszet?** Két jel két irányba mutat. A városi visszaesés gyakran processzorhatár (sok szereplő, sok objektum). A forduláskor megránduló kép viszont tipikusan betelő videómemória: 1440p-n, magas textúrákkal a 8 GB hamar megtelik. *Ellenőrzés:* kapcsolj be teljesítménykijelzőt, és nézd a videómemória telítettségét és a videokártya kihasználtságát. Ha a kártya 95% fölött van, ő a határ; ha 70% körül, a processzor.
+
+  **Ezeket vedd vissza, ebben a sorrendben**
+  1. **Textúraminőség: eggyel lejjebb.** A videómemóriát tehermentesíti; a rángatást ez szünteti meg a legnagyobb eséllyel.
+  2. **Árnyékok: közepesre.** Az egyik legdrágább beállítás, a különbség mozgás közben alig látszik.
+  3. **Térfogati köd és felhők: közepesre.**
+  4. **Tömeg és forgalom sűrűsége** (ha van ilyen): ez a processzort terheli, a városban ez segít.
+  5. **Tükröződések: közepesre.**
+
+  **Ne bántsd:** az anizotróp szűrést (szinte ingyen van) és a felbontást, amíg van más lehetőség.
+
+  **Felskálázás:** 1440p-n a „minőség” fokozat általában jó csere: érezhetően több képkocka, kevés látványveszteséggel. Próbáld ki, a te szemed dönt.
+
+  **A játékon kívül:** friss videokártya-illesztőprogram; böngésző és képernyőfelvevő bezárása; „nagy teljesítmény” energiaséma.
+
+  **Mérés:** válassz egy fix útvonalat a városban, és minden változtatás után ugyanazt járd be. Egyszerre egy beállítást módosíts.
+why: |
+  A „mindent közepesre” megoldás sok látványt áldoz fel fölöslegesen. A beállítások hatása nagyon eltérő: néhány sokat hoz, a legtöbb alig valamit. A prompt ezért előbb a szűk keresztmetszetet keresi, és ahhoz igazítja a sorrendet.
+
+  A konkrét menüpontok és képkockaszámok kitalálását szándékosan tiltja, mert ezekben a modell gyakran téved; az elvek viszont játéktól függetlenül érvényesek.
+pitfalls:
+  - "A modell nem ismeri a játék legfrissebb verzióját és a pontos menüket. Ha egy beállítást nem találsz, keresd a rokon nevűt."
+  - "Rendszerfájlok szerkesztését vagy „varázsprogramok” telepítését ne fogadd el tanácsként; ezek ritkán segítenek, és kárt okozhatnak."
+  - "Kompetitív játékban a külső módosítások tiltást vonhatnak maguk után."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "A beállítások képernyőjéről feltölthetsz képernyőképet, így a saját menüdre kapsz tanácsot."
+follow_ups:
+  - "A mérés eredménye: [SZÁMOK]. Mi a következő lépés?"
+  - "Laptopon játszom: mit állítsak be a melegedés és a zaj miatt?"

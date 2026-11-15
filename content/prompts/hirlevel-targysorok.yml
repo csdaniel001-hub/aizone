@@ -1,0 +1,56 @@
+title: Hírlevél-tárgysorok és előnézeti szöveg
+summary: "Tíz tárgysor öt különböző megközelítésben, mindegyikhez előnézeti szöveggel. A prompt kiszűri a spamgyanús fordulatokat, és megmondja, melyik kettőt érdemes tesztelni."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hírlevél, tárgysor, email, megnyitási arány]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj tárgysorokat egy hírlevélhez.
+
+  A hírlevél tartalma és fő üzenete: [TARTALOM]
+  Kinek megy: [CÍMZETTEK]
+  A márka hangja: [HANGNEM]
+  Amit a levél kínál vagy kér az olvasótól: [AJÁNLAT]
+
+  Készíts 10 tárgysort, legfeljebb 45 karakterben, öt megközelítésben, mindegyikből kettőt: konkrét haszon, kíváncsiság (átverés nélkül), kérdés, szám vagy adat, személyes hang.
+  Mindegyik mellé írj előnézeti szöveget (preheader) legfeljebb 80 karakterben, ami folytatja a tárgysort, és nem ismétli meg.
+
+  Tilos: csupa nagybetű, több felkiáltójel, „ingyen”, „utolsó esély”, „ne maradj le” típusú sürgetés, ha a tartalom nem indokolja, és bármi, amit a levél nem teljesít.
+
+  A végén válaszd ki azt a kettőt, amelyet A/B tesztre javasolsz, és egy mondatban indokold, mit tudnék meg a tesztből.
+example_input:
+  - field: TARTALOM
+    value: "Őszi kertápolási útmutató: mit kell metszeni novemberben, és mit tilos"
+  - field: CÍMZETTEK
+    value: "Hobbikertészek, akik korábban vásároltak a kertészeti webshopunkból"
+  - field: HANGNEM
+    value: "Közvetlen, szakértő, tegező"
+  - field: AJÁNLAT
+    value: "Az útmutató elolvasása; a végén 3 ajánlott metszőolló"
+example_tool: Claude
+example_output: |
+  **Konkrét haszon**
+  1. Mit metssz meg novemberben, és mit ne
+     *Előnézet:* Öt növény, amihez most nyúlj, és három, amit hagyj békén tavaszig.
+  2. Novemberi metszés: a teljes lista
+     *Előnézet:* Növényenként, egy mondatban. Két perc alatt átfutod.
+
+  **Kérdés**
+  5. Te is levágnád most a levendulát?
+     *Előnézet:* Sokan megteszik, és tavasszal bánják. Megmutatjuk, miért.
+
+  [...]
+
+  **A/B tesztre:** az 1. és az 5. Az első tényszerű, a második egy gyakori hibára kérdez rá. A tesztből kiderül, hogy az olvasóid inkább útmutatóért vagy a hibák elkerüléséért nyitják meg a levelet.
+why: |
+  A tárgysornál a változatosság számít: tíz hasonló sorból nem tanulsz semmit. A prompt ezért megközelítéseket ír elő, és a tesztjavaslatnál azt is megkérdezi, mit tudsz meg az eredményből.
+
+  Az előnézeti szöveg sokszor üresen marad, pedig a postafiókban a tárgysor mellett ez látszik; itt mindegyik sorhoz jár egy.
+pitfalls:
+  - "A karakterszámot ellenőrizd, a modellek gyakran tévednek benne. Mobilon nagyjából 35-40 karakter látszik a tárgysorból."
+  - "A megnyitási arány önmagában félrevezető lehet. Azt nézd, melyik tárgysor hozott több kattintást."
+follow_ups:
+  - "Az 1. tárgysor stílusában írj még öt változatot."
+  - "Írd meg a levél első bekezdését úgy, hogy beváltsa az 5. tárgysor ígéretét."

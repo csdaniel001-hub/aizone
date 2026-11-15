@@ -1,0 +1,72 @@
+title: Karakter háttértörténete szerepjátékhoz
+summary: "Nem tízoldalas regény, hanem egy játszható karakter: mit akar, mitől fél, kihez kötődik, és milyen szálakat adhat a mesélő kezébe. Asztali és online szerepjátékhoz."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [szerepjáték, karakter, háttértörténet, TTRPG, gaming]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts háttértörténetet írni a szerepjátékos karakteremhez. Olyat szeretnék, ami a játékban használható, nem csak szép olvasmány.
+
+  Rendszer és világ: [VILÁG]
+  A karakter alapjai (faj, kaszt vagy foglalkozás, kor): [KARAKTER]
+  Amit már tudok róla: [ÖTLETEIM]
+  A kampány hangulata és a csapat többi tagja: [KAMPÁNY]
+  Amit nem szeretnék (elcsépelt elemek, kényes témák): [KERÜLENDŐ]
+
+  Így dolgozz:
+  1. Előbb kérdezz hármat, amitől a karakter az enyém lesz, nem egy sablon.
+  2. Utána add meg a háttért legfeljebb 200 szóban, egyszerű mondatokkal.
+  3. Külön, pontokban:
+     - Mit akar most (rövid távú cél) és mit akar igazán (hosszú távú).
+     - Egy félelem és egy hiba, amely a játékban bajt okozhat.
+     - Két kötődés: egy személy, akit szeret, és egy, akivel elszámolnivalója van.
+     - Egy titok, amelyet a többi játékos nem tud.
+     - Három apróság, amelyről felismerhető (szokás, szavajárás, tárgy).
+  4. Adj három „horgot” a mesélőnek: nyitott szálat, amelybe belekapaszkodhat.
+  5. Írd meg, hogyan kapcsolódhat a karakter a csapat egy másik tagjához.
+
+  Ne legyen árva, kiválasztott vagy bosszúálló, hacsak nem kértem. Kiadott világok szereplőit és eseményeit ne írd át; a nevek legyenek sajátok.
+example_input:
+  - field: VILÁG
+    value: "Fantasy szerepjáték, kikötőváros és környéke"
+  - field: KARAKTER
+    value: "Félszerzet tolvaj, harmincas"
+  - field: ÖTLETEIM
+    value: "Régen révkalauz volt, szereti a térképeket"
+  - field: KAMPÁNY
+    value: "Nyomozós, humoros; a csapatban van egy pap és egy zsoldos"
+  - field: KERÜLENDŐ
+    value: "Ne legyen tragikus múltja, és ne legyen árva"
+example_tool: Claude
+example_output: |
+  Három kérdés: 1. Miért hagyta ott a révkalauz-munkát: kirúgták, megunta, vagy elszúrt valamit? 2. Kinek tartozik (pénzzel vagy szívességgel)? 3. Mit lop a legszívesebben, és mit soha?
+
+  *(válaszok: elszúrt valamit; a nagynénjének; térképeket lop, élelmet soha)*
+
+  **Háttér**
+  Perje Hínár tíz évig vezette be a hajókat a kikötőbe, és büszke volt rá, hogy fejből tudja a zátonyokat. Aztán egy ködös hajnalon rossz csatornát választott, és egy fűszerszállító megfeneklett. Senki nem halt meg, de a rakomány odalett, a céh pedig visszavette a jelvényét. Azóta abból él, amihez ért: tudja, melyik raktár mikor üres, és melyik ablak nyílik a víz felől. A nagynénje kocsmája fölött lakik, és minden hónapban megígéri, hogy kifizeti a tartozását. A lopott térképeket a matraca alatt gyűjti; egyszer saját hajót akar, és olyan helyre menni, amelyik egyiken sincs rajta.
+
+  - **Most azt akarja:** kifizetni a nagynénjét. **Igazán azt:** visszakapni a céhjelvényt.
+  - **Félelem:** a köd. **Hiba:** nem tud nemet mondani egy jó térképre.
+  - **Kötődés:** Boróka néni, a kocsmáros. **Elszámolnivaló:** Sótörő kapitány, akinek a hajója megfeneklett.
+  - **Titok:** aznap nem tévedett; valaki áthelyezte a bójákat.
+  - **Ismertetőjegyek:** kötelet csomóz, ha ideges; mindent lépésben mér; rézből vert iránytű a nyakában.
+
+  **Horgok a mesélőnek:** 1. Ki helyezte át a bójákat? 2. Az egyik lopott térképen ismeretlen sziget van. 3. Sótörő kapitány munkát ajánl.
+
+  **Kapcsolat a csapattal:** a zsoldos egyszer őrként dolgozott abban a raktárban, amelyet Perje kifosztott. Ezt egyikük tudja, a másik nem.
+why: |
+  A hosszú, lezárt háttértörténet a mesélőnek nem ad semmit: minden megtörtént már benne. A játszható karakternek céljai, hibái és nyitott kérdései vannak. A prompt ezért rövid prózát kér, és külön listában azt, amit az asztalnál használni lehet.
+
+  A három kérdés az elején teszi a karaktert a tiéddé; nélkülük a modell a legvalószínűbb sablont írná meg.
+pitfalls:
+  - "Mielőtt titkot vagy nagy fordulatot építesz a karakterbe, egyeztess a mesélővel, hogy illik-e a kampányba."
+  - "Kényes témákat (bántalmazás, veszteség) csak akkor vegyél be, ha a csapat is rendben van vele."
+tool_tips:
+  - tool: ChatGPT, Claude, Gemini
+    tip: "A kész háttérből kérhetsz portréleírást is a képgeneráló promptokhoz, például a Karakter-illusztráció prompthoz."
+follow_ups:
+  - "Írj öt mondatot, amit a karakter jellemzően mondana, különböző helyzetekben."
+  - "Hogyan változhat a karakter a kampány során? Adj két lehetséges ívet."

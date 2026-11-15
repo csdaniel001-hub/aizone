@@ -1,0 +1,73 @@
+title: Felkészülés egyéni megbeszélésre
+summary: "Rövid felkészítő a kollégáddal tartott egyéni megbeszélésre: nyitott kérdések a munkáról, az akadályokról és a fejlődésről, hogy ne státuszjelentés legyen belőle."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [one-on-one, vezetés, csapat, megbeszélés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy 30 perces egyéni megbeszélésre az egyik kollégámmal.
+
+  A kolléga szerepe, és mióta dolgozik a csapatban (név nélkül): [KOLLÉGA]
+  Min dolgozik most, hogy halad: [JELENLEGI MUNKA]
+  Amit az előző megbeszélésen megbeszéltünk vagy vállaltunk: [ELŐZŐ MEGÁLLAPODÁSOK]
+  Amit az utóbbi hetekben megfigyeltem (jó és kevésbé jó): [MEGFIGYELÉSEK]
+  Amit én szeretnék szóba hozni: [SAJÁT TÉMÁM]
+
+  Készíts rövid tervet:
+  1. Nyitás: egy kérdés, amivel a kolléga témái kerülnek előre, nem az enyémek.
+  2. Hat-nyolc nyitott kérdés három témában: a mostani munka és az akadályok; együttműködés a csapattal és velem; fejlődés és a következő fél év. Ne legyen köztük státuszkérdés („hol tartasz?”), azt máshol megbeszéljük.
+  3. Hogyan hozzam szóba a saját témámat a megbeszélés második felében, két mondatban.
+  4. Az előző megállapodásokra hogyan kérdezzek vissza számonkérés nélkül.
+  5. Zárás: egy kérdés, amivel rólam kérek visszajelzést.
+
+  A megfigyeléseimből válaszd ki azt az egy elismerést, amit érdemes konkrétan kimondanom, és fogalmazd meg tényszerűen. A kérdések legyenek élőbeszédben kimondhatók, pszichologizálás nélkül.
+example_input:
+  - field: KOLLÉGA
+    value: "Junior marketinges, 8 hónapja van a csapatban"
+  - field: JELENLEGI MUNKA
+    value: "A hírlevelek összeállítását önállóan viszi, most egy új automatizált sorozaton dolgozik, ami két hete áll"
+  - field: ELŐZŐ MEGÁLLAPODÁSOK
+    value: "Vállaltam, hogy szerzek neki hozzáférést az elemzőeszközhöz (megvan); ő vállalta, hogy megnéz egy tanfolyamot"
+  - field: MEGFIGYELÉSEK
+    value: "Az októberi kampánylevele a legjobb megnyitási arányt hozta idén. A megbeszéléseken ritkán szólal meg."
+  - field: SAJÁT TÉMÁM
+    value: "Szeretném, ha januártól ő vinné az egyik kisebb ügyfél teljes hírlevelezését"
+example_tool: Claude
+example_output: |
+  **Nyitás**
+  „Mi az, amiről te a leginkább szeretnél ma beszélni?”
+
+  **Kérdések**
+  *Munka és akadályok*
+  - Az automatizált sorozatnál mi az, ami most a leginkább lassít?
+  - Miben tudnék segíteni, hogy továbblendüljön?
+
+  *Együttműködés*
+  - A csapatmegbeszéléseken mi segítene, hogy könnyebben elmondd, amit gondolsz?
+  - Miben kapsz tőlem túl sok vagy túl kevés iránymutatást?
+
+  *Fejlődés*
+  - Melyik munkádat élvezted a legjobban az elmúlt hónapokban, és miért?
+  - Mit szeretnél fél év múlva magabiztosan tudni, amit ma még nem?
+
+  **Elismerés**
+  „Az októberi kampányleveled hozta az idei legjobb megnyitási arányt. A tárgysor és az időzítés a te döntésed volt.”
+
+  **A saját témám**
+  „Januártól szeretném rád bízni az egyik ügyfelünk teljes hírlevelezését. Mit gondolsz erről, és mire lenne szükséged hozzá?”
+
+  **Visszakérdezés:** „A hozzáférés megvan az elemzőeszközhöz. A tanfolyammal hogy állsz, belefért az idődbe?”
+
+  **Zárás:** „Mit csináljak másképp a következő hónapban, ami neked segítene?”
+why: |
+  Az egyéni megbeszélés könnyen státuszjelentéssé válik, mert a vezető kérdez, és a feladatokról kérdez. A prompt megfordítja a sorrendet: a kolléga témája az első, a tiéd a második félidőben jön, a státuszkérdések pedig ki vannak zárva.
+
+  Az egyetlen, tényszerűen megfogalmazott elismerés többet ér, mint egy általános „jól dolgozol”; a záró kérdés pedig neked ad visszajelzést.
+pitfalls:
+  - "Nevet, egészségi vagy magánéleti információt ne írj be. A szerep és a megfigyelt tények elegendők."
+  - "A lista segédlet. Ha a kolléga fontos témát hoz, engedd el a tervet, és arról beszéljetek."
+follow_ups:
+  - "A megbeszélés jegyzetei alapján írj háromsoros összefoglalót a megállapodásokról, amit elküldhetek neki."
+  - "Hogyan adjam át a januári feladatot fokozatosan, négy hét alatt?"

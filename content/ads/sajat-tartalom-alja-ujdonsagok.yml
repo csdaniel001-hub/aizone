@@ -1,0 +1,17 @@
+title: "Saját ajánló, tartalom alja: AI újdonságok"
+active: true
+slot: content_bottom
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Mi változott az AI-eszközökben?"
+text: "Közérthető hírek a ChatGPT, a Claude és a Gemini újdonságairól, forrással."
+url: /ai-ujdonsagok/
+cta: "Megnézem"
+image: ""
+html: ""
+requires_consent: false

@@ -1,0 +1,33 @@
+name: AIZone
+url: https://aizone.hu
+tagline: Magyar AI promptok, kitölthető mezőkkel
+description: "Magyar AI promptok ChatGPT-hez, Claude-hoz, Geminihez és képgenerálókhoz: mindennapok, tanulás, munka, képek. Töltsd ki a mezőket, és másold."
+featured_prompt: kenyes-email-megirasa
+featured_prompts: [kenyes-email-megirasa, oneletrajz-allashirdetesre-szabva, heti-menu-es-bevasarlolista, excel-keplet-magyar-excelre, filmes-jelenet, szemelyes-dal-ajandekba, jatekajanlo-az-izlesed-alapjan]
+# Sütisáv: kapcsold be, ha hozzájárulást igénylő hirdetést vagy mérőkódot használsz.
+consent_banner: true
+# Hozzájárulás NÉLKÜL is betöltődő kód minden oldal <head> részében. Csak olyat írj ide, ami nem követ
+# és nem tesz le sütit: pl. webhely-ellenőrző meta címke vagy a Google által tanúsított sütikezelő (CMP) kódja.
+head_html: ""
+# Hozzájárulás UTÁN betöltődő kód: mérőkód (Analytics), hirdetési script. Csak akkor fut le, ha a látogató
+# elfogadta a sütiket; visszavonáskor az oldal újratölt, és a kód többé nem töltődik be.
+head_html_consent: ""
+# Az ads.txt fájl tartalma (pl. google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0). Üresen nem készül ads.txt.
+ads_txt: ""
+
+# Az üzemeltető adatai. Az Impresszum, az Adatvédelem és a Rólunk oldal innen veszi őket.
+# Amíg egy mező üres, az oldalakon KITÖLTENDŐ jelenik meg, és a build ellenőrzése hibát jelez, ha az oldal nem piszkozat.
+operator_name: "Csáki Dániel"
+# Jogállás, pl. magánszemély, egyéni vállalkozó. Üresen a sor kimarad.
+operator_status: "magánszemély"
+# Az üzemeltető címe. Üresen a sor kimarad az oldalakról; élesítés előtt érdemes tisztázni, kell-e (lásd README).
+operator_address: ""
+# Cégjegyzékszám vagy nyilvántartási szám; magánszemélynél hagyd üresen, a sor kimarad.
+operator_reg: ""
+# Adószám (cég vagy egyéni vállalkozó). Az adóazonosító jelet NE írd ide: az személyes azonosító.
+operator_tax: ""
+# A (kukac) írásmód a címgyűjtő robotok ellen véd; ha kattintható címet szeretnél, írd @ jellel.
+contact_email: "csdaniel001(kukac)gmail.com"
+hosting_name: "Rackhost Zrt."
+hosting_address: "6722 Szeged, Tisza Lajos körút 41."
+hosting_email: "info@rackhost.hu"

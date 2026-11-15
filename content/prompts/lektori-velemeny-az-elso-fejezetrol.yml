@@ -1,0 +1,88 @@
+title: Lektori vélemény az első fejezetről
+summary: "Őszinte, kiadói szemmel írt visszajelzés a regényed nyitányáról: megfogja-e az olvasót, kiderül-e, kiről és miről szól, és hol tenné le egy lektor. Hízelgés nélkül."
+category: regenyiras
+level: profi
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, lektor, első fejezet, kézirat, visszajelzés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj lektori véleményt a regényem első fejezetéről. Úgy olvasd, ahogy egy kiadói lektor tenné, akinek aznap ez a huszadik kézirat. Legyél őszinte; a dicséret csak akkor ér valamit, ha a kritika is elhangzik.
+
+  Az első fejezet:
+  """
+  [FEJEZET]
+  """
+  Műfaj és célközönség: [MŰFAJ ÉS OLVASÓK]
+  A regény alaphelyzete egy mondatban: [ALAPHELYZET]
+  Mit szeretnék kezdeni a kézirattal (kiadó, pályázat, magánkiadás): [CÉLOM]
+  Amiben a leginkább bizonytalan vagyok: [KÉTELYEIM]
+
+  A vélemény szerkezete:
+  1. Első benyomás három mondatban: mit ígér ez a nyitány, és tovább olvasnád-e.
+  2. Hol tennéd le, ha letennéd: idézd a pontos helyet, és mondd meg, miért.
+  3. Az első oldal: megtudjuk-e, kinek a fejében vagyunk, hol, és mi nincs rendben? Mikor jön az első kérdés, amelyre az olvasó választ akar?
+  4. Hang és stílus: mi benne az egyéni, és mi a megszokott. Idézz mindkettőre.
+  5. Tipikus nyitányhibák, ha vannak: ébredéssel, időjárással vagy tükörbe nézéssel kezdés; hosszú előtörténet; túl sok név; a főhős egyedül töpreng.
+  6. Információadagolás: mit tudunk meg túl korán, és mit kellene már tudnunk.
+  7. Három erősség idézettel, és a három legfontosabb javítanivaló fontossági sorrendben.
+  8. Illik-e a fejezet a megadott műfaj és közönség elvárásaihoz.
+
+  Ne írd át a szöveget, és ne javasolj új cselekményt. Piaci esélyt, kiadói döntést ne jósolj; azt nem tudhatod. Ha a fejezet jó, azt is mondd meg, de indokold. A végén kérdezz hármat, amelyet az átírás előtt érdemes végiggondolnom.
+example_input:
+  - field: FEJEZET
+    value: "(a regény első fejezete, kb. 2000 szó: a levéltáros reggele, a város leírása, a hagyaték megérkezése, a fejezet végén kinyitja a dobozt)"
+  - field: MŰFAJ ÉS OLVASÓK
+    value: "Kortárs szépirodalom, felnőtt olvasók"
+  - field: ALAPHELYZET
+    value: "Egy levéltáros a város 300 éves évfordulója előtt talál egy naplót, amely megcáfolja az alapítás legendáját"
+  - field: CÉLOM
+    value: "Kiadónak szeretném beküldeni"
+  - field: KÉTELYEIM
+    value: "Nem túl lassú-e az eleje"
+example_tool: Claude
+example_output: |
+  **Első benyomás.** A nyitány nyugodt, pontos megfigyelésekkel dolgozó regényt ígér, egy olyan elbeszélővel, aki többet lát, mint amennyit mond. A hang megvan, a történet viszont csak az utolsó bekezdésben indul el. Tovább olvasnám, de csak azért, mert tudom az alaphelyzetet; a fejezetből magából ez nem derülne ki.
+
+  **Ahol letenném:** a harmadik oldalon, a város történetének összefoglalásánál. Addigra még nem történt semmi, ami miatt kíváncsi lennék a múltra, így ez tananyagnak hat.
+
+  **Az első oldal.** Megtudjuk, kinek a fejében vagyunk és hol. Azt nem, hogy mi nincs rendben. Az első valódi kérdés (mi van a dobozban?) a fejezet legvégén érkezik.
+
+  **Hang és stílus**
+  - *Egyéni:* a tárgyakon keresztül jellemez; a dobozok számozásáról szóló rész többet mond a főhősről, mint bármilyen leírás.
+  - *Megszokott:* a reggeli rutin (kávé, kulcs, kapu) és a ködös utca. Ez a leggyakoribb nyitánytípusok egyike.
+
+  **Nyitányhibák:** reggeli ébredés jellegű kezdés; hosszú előtörténet a harmadik oldalon; a főhős az egész fejezetben egyedül van, senkivel nem beszél.
+
+  **Információadagolás.** Túl korán: a város alapításának teljes legendája. Elég lenne egy mondat, a többi később, amikor már tétje van. Hiányzik: az évforduló közelsége és az, hogy a főhősnek köze van a legendához.
+
+  **Erősségek**
+  1. A dobozok rendjének leírása.
+  2. Az elbeszélő száraz, visszafogott iróniája.
+  3. A záró kép a doboz kinyitásáról.
+
+  **Javítanivaló, sorrendben**
+  1. A hagyaték érkezzen meg az első oldalon; a rutin és a város közben, munka során derüljön ki.
+  2. A legenda maradjon egy mondat; a részletek akkor jöjjenek, amikor a napló ellentmond nekik.
+  3. Legyen a fejezetben még egy ember, akivel a főhős beszél.
+
+  **Műfaj és közönség:** a szépirodalmi olvasó elviseli a lassú kezdést, de a hangon túl kell egy kérdés is, amely viszi.
+
+  **Kérdések**
+  1. Mi az a legkésőbbi pont, ahol a regény elkezdődhet úgy, hogy még érthető?
+  2. Mit kell az olvasónak a legendáról tudnia az első fejezet végére, és mit elég sejtenie?
+  3. Ki lép be elsőként a levéltárba, és mit akar?
+why: |
+  A kiadói lektor az első oldalak alapján dönt, és a legtöbb kézirat ugyanazokon a hibákon bukik el: későn induló történet, előtörténet-halom, magányosan töprengő főhős. A prompt ezeket nevén nevezve keresi, és megkérdezi, hol tenné le az olvasó, idézettel.
+
+  A hízelgés tiltása azért fontos, mert a modell alapból dicsér. A „huszadik kézirat aznap” helyzet szigorúbb, valósághűbb olvasatot ad.
+pitfalls:
+  - "A modell nem kiadó és nem piackutató. A vélemény a szövegről szól, nem arról, hogy kiadják-e."
+  - "Egyetlen olvasat, ráadásul gépi. Kérj véleményt valódi olvasóktól is, mielőtt nagyot változtatsz."
+  - "Kiadatlan kéziratot csak olyan eszközbe illessz be, amelynek az adatkezelését ismered. Nézd meg a kiadó vagy a pályázat szabályait az AI használatáról."
+tool_tips:
+  - tool: Claude
+    tip: "Hosszabb fejezetet is egyben be tud fogadni; kérd, hogy a megállapításokhoz mindig idézzen a szövegből."
+follow_ups:
+  - "Átírtam a fejezetet: [FEJEZET]. Hasonlítsd össze az elsővel: mi javult, és mi veszett el a hangból?"
+  - "Írj a regényhez háromféle fülszöveget az alaphelyzet alapján, a befejezés elárulása nélkül."

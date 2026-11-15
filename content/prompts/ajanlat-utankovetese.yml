@@ -1,0 +1,61 @@
+title: Ajánlat utánkövetése
+summary: "Elküldted az ajánlatot, és csend van? A prompt három rövid utánkövető üzenetet ír eltérő időpontokra, mindegyik hoz valami újat, és egyik sem nyomul."
+category: ertekesites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [utánkövetés, ajánlat, email, értékesítés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts utánkövetni egy elküldött ajánlatot, amire nem érkezett válasz.
+
+  Mit ajánlottam, kinek, mikor: [AJÁNLAT]
+  Az utolsó beszélgetésen ezt mondta az ügyfél, ez volt neki fontos: [ÜGYFÉL SZEMPONTJAI]
+  A megbeszélt következő lépés vagy határidő, ha volt: [MEGÁLLAPODÁS]
+  Amit új információként tudok adni (referencia, válasz egy kérdésére, pontosítás): [ÚJ ÉRTÉK]
+
+  Írj három rövid üzenetet:
+  1. A 3. munkanapra: emlékeztető, amely az ügyfél egyik szempontjára utal vissza.
+  2. A 8. munkanapra: valami újat ad, ami kérés nélkül is hasznos.
+  3. A 15. munkanapra: udvarias lezáró üzenet, amely megkönnyíti a nemet, és nyitva hagyja az ajtót.
+
+  Mindegyik legfeljebb 70 szó, tárgysorral, egyetlen kérdéssel a végén. Ne legyen benne „csak érdeklődöm”, „remélem, megkapta”, bűntudatkeltés vagy kitalált határidő és kedvezmény. Magázódva írj.
+example_input:
+  - field: AJÁNLAT
+    value: "Irodai takarítás heti 3 alkalommal egy 20 fős ügyvédi irodának, 9 napja küldtem el"
+  - field: ÜGYFÉL SZEMPONTJAI
+    value: "Fontos, hogy mindig ugyanaz a takarító jöjjön, mert bizalmas iratok vannak az irodában"
+  - field: MEGÁLLAPODÁS
+    value: "Azt mondta, a hónap végéig döntenek"
+  - field: ÚJ ÉRTÉK
+    value: "Egy másik ügyvédi irodánál 4 éve ugyanaz a kolléga dolgozik; kérésre referenciát adnak"
+example_tool: Claude
+example_output: |
+  **1. üzenet (3. munkanap)**
+  Tárgy: Állandó takarító az irodában
+
+  Tisztelt Dr. Varga!
+
+  A megbeszélésünkön azt emelte ki, hogy a bizalmas iratok miatt mindig ugyanaz a személy takarítson. Az ajánlatban ezt külön pontban rögzítettem, helyettesítés esetére is. Van olyan része az ajánlatnak, amit érdemes pontosítanom a döntés előtt?
+
+  **2. üzenet (8. munkanap)**
+  Tárgy: Referencia egy ügyvédi irodától
+
+  Tisztelt Dr. Varga!
+
+  Egy hasonló méretű ügyvédi irodánál négy éve ugyanaz a kollégánk dolgozik. Az iroda vezetője szívesen elmondja a tapasztalatait. Elküldjem az elérhetőségét?
+
+  **3. üzenet (15. munkanap)**
+  Tárgy: Lezárjam az ajánlatot?
+
+  [...]
+why: |
+  Az „érdeklődnék, megkapta-e” típusú levél semmit nem ad az ügyfélnek, ezért könnyű nem válaszolni rá. A prompt minden üzenethez más szerepet rendel: visszautalás az ő szempontjára, új információ, végül egy tisztességes lezárás.
+
+  A lezáró üzenet sokszor a leghatékonyabb, mert a „nem” kimondását könnyíti meg, és a csendnél az is jobb válasz.
+pitfalls:
+  - "Az új értéknek valódinak kell lennie. Referenciát csak az érintett engedélyével ígérj."
+  - "Ha az ügyfél határidőt mondott, az első üzenetet ne küldd el előtte; a sürgetés rontja az esélyeidet."
+follow_ups:
+  - "Írd át a második üzenetet telefonos hangüzenet szövegévé, 20 másodpercre."
+  - "Mit válaszoljak, ha azt írja: „még nem jutottunk döntésre”?"

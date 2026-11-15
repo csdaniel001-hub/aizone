@@ -1,0 +1,30 @@
+title: "Saját dal a Sunóval"
+topic: "Zene (Suno)"
+icon: music
+time: "30–50 perc"
+summary: "Az ötlettől a kész dalig: hangulat, stílusleírás, magyar dalszöveg, az első eredmény javítása és a felhasználás."
+need: "Egy téma vagy alkalom, néhány személyes részlet, és egy Suno-fiók."
+result: "Három stílusleírás, énekelhető dalszöveg szerkezeti címkékkel, és egy javítási terv, ha az első változat nem tetszik."
+related: [suno-stilusleiras, dalszoveg-suno-szerkezettel, szemelyes-dal-ajandekba, suno-dal-javitasa, hatterzene-videohoz]
+order: 9
+steps:
+  - phase: "Ötlet"
+    title: "Miről szóljon, és hogyan szóljon?"
+    prompt: |
+      Segíts megtervezni egy dalt, amelyet a Sunóval készítek. Kérdezz legfeljebb ötöt a témáról, az alkalomról, a hangulatról és arról, milyen zenét szeretek. Utána foglald össze három mondatban: miről szól a dal, kinek a szemszögéből, és milyen érzést hagyjon. Javasolj három különböző zenei irányt, egy-egy mondatban. Az ötletem:
+  - phase: "Stílus"
+    title: "Stílusleírás angolul"
+    prompt: |
+      A kiválasztott irányhoz írj három angol stílusleírást a Suno Style mezőjébe, egyenként legfeljebb 200 karakterben. Sorrend: műfaj, hangulat, tempó, hangszerek, énekhang, hangzás. Előadó nevét ne használd. A három változat térjen el egymástól, és mindegyik alá írd oda magyarul, milyen dalra számíthatok.
+  - phase: "Szöveg"
+    title: "Énekelhető magyar dalszöveg"
+    prompt: |
+      Írj magyar dalszöveget két versszakkal, refrénnel és átvezetéssel. A szerkezetet angol címkékkel jelöld külön sorban, szögletes zárójelben (Verse 1, Chorus, Verse 2, Bridge). A sorok 6-9 szótagosak legyenek, az egymásra felelő sorok szótagszáma egyezzen. A refrén legyen egyszerű és minden alkalommal ugyanaz. Konkrét képekkel dolgozz, közhelyek nélkül, és létező dal sorait ne vedd át.
+  - phase: "Javítás"
+    title: "Ha nem olyan lett"
+    prompt: |
+      Elkészült az első változat, és leírom, mit hallok benne, mi tetszik és mi zavar. Mondd meg, a hiba a stílusleírásból, a szövegből vagy a véletlenből ered-e. Javasolj egyetlen változtatást elsőre, add meg a módosított stílusleírást vagy sort, és írd meg, mit figyeljek a következő változatban. Amit hallok:
+  - phase: "Felhasználás"
+    title: "Cím, leírás, jogok"
+    prompt: |
+      Adj öt címötletet a dalhoz, és egy kétmondatos leírást, ha megosztanám. Sorold fel, mit ellenőrizzek, mielőtt nyilvánosan vagy üzleti célra használom: a Suno felhasználási feltételeit az előfizetésemhez, a platform szabályait, és azt, hogy szerepel-e benne más ember neve vagy személyes adata. Jogi tanácsot ne adj, csak azt mondd meg, minek nézzek utána.

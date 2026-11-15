@@ -1,0 +1,12 @@
+title: Értékesítés
+seo_title: Értékesítési AI promptok magyarul
+description: "AI promptok értékesítőknek magyarul: első megkeresés, kifogáskezelés, ajánlat utáni utánkövetés. Kitölthető mezőkkel és példával."
+teaser: "ajánlat, megkeresés"
+icon: trending
+image: /assets/topics/ertekesites.png
+order: 2
+group: munka
+intro: |
+  Az értékesítésben az AI a felkészülést gyorsítja: megkeresés vázlata, kifogásokra adható válaszok, hívás előtti kérdéslista. Az ügyfelet továbbra is te ismered.
+
+  A promptok mind azt kérik a modelltől, hogy csak a megadott tényekre építsen, és ne ígérjen olyat, amit te nem írtál le.

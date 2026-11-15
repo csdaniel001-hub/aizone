@@ -1,0 +1,30 @@
+title: "Vizsgafelkészülés forrásokból"
+topic: "Tanulás"
+time: "25–45 perc"
+icon: cap
+need: "A tananyag szövege vagy a jegyzeteid, és a vizsga időpontja."
+result: "Fogalomtérkép, érthető magyarázatok, önellenőrző kérdések megoldókulccsal és kétnapos ismétlési terv."
+related: [gyakorlokerdesek-sajat-jegyzetbol, fogalom-magyarazat-harom-szinten, feynman-modszer, tanulasi-terv-vizsgaig, jegyzet-rendszerezese]
+summary: "A tananyagból fogalomtérkép, magyarázat, önellenőrző kérdések és kétnapos ismétlési terv."
+order: 3
+steps:
+  - phase: "Áttekintés"
+    title: "Mi a lényeg, és mi mivel függ össze?"
+    prompt: |
+      A megadott tananyagból emeld ki az öt legfontosabb fogalmat, és mutasd meg, hogyan kapcsolódnak egymáshoz. Csak a tananyagból dolgozz; ha valamire nincs benne válasz, mondd meg. Írj három rövid tanulási célt: mit kell tudnom a vizsgán.
+  - phase: "Magyarázat"
+    title: "A nehéz részek megértése"
+    prompt: |
+      Magyarázd el a három legnehezebb fogalmat érthetően, mindegyiket egy hétköznapi hasonlattal és egy ellenpéldával. Mutasd meg azt is, hol sántít a hasonlat. A szakszavakat külön határozd meg, és ahol tudod, jelöld, a tananyag melyik részéhez tartoznak.
+  - phase: "Gyakorlás"
+    title: "Kérdések fejből"
+    prompt: |
+      Írj tíz önellenőrző kérdést, egyre nehezebbeket: négy rövid választ kér, négy alkalmazni kell a tanultakat, kettő összehasonlítást vár. A válaszokat ne írd rögtön a kérdés alá, hanem a végére, külön megoldókulcsba, hogy le tudjam takarni. Mindegyiknél jelöld, melyik gyakori félreértést szűri ki.
+  - phase: "Hibák"
+    title: "Mit rontottam el, és miért?"
+    prompt: |
+      Javítsd ki az alábbi válaszaimat a megoldókulcs alapján. Minden hibánál írd le egy mondatban, mi volt a tévedés, add meg a helyes magyarázatot, és tegyél fel egy új, hasonló kérdést. Ami részben jó, azt ne minősítsd teljesen rossznak.
+  - phase: "Ismétlés"
+    title: "Az utolsó két nap"
+    prompt: |
+      Készíts betartható kétnapos ismétlési tervet 25 perces tanulási szakaszokkal és rövid szünetekkel, sok fejből felidézéssel. Kezdd azzal, ami a leggyengébben megy, de maradjon idő pihenésre és önellenőrzésre is. Biztos eredményt ne ígérj.

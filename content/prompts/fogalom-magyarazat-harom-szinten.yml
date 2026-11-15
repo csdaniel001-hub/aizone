@@ -1,0 +1,63 @@
+title: Fogalom magyarázata három szinten
+summary: "Nem értesz egy fogalmat? A prompt három egyre mélyebb magyarázatot ad, megmutatja, hol sántít a hasonlat, és a végén ellenőrzi, tényleg megértetted-e."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [magyarázat, megértés, fogalom]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Magyarázd el nekem ezt a fogalmat: [FOGALOM]
+
+  Amit már tudok a témáról: [ELŐZETES TUDÁS]
+  Amire használni szeretném: [CÉL]
+
+  Három szinten magyarázd el, egymás után:
+  1. Hétköznapi hasonlattal, szakszavak nélkül, 3-4 mondatban.
+  2. Pontosan, a szükséges szakszavakkal; minden új szakszót egy fél mondatban határozz meg.
+  3. Egy konkrét, számokkal vagy lépésekkel végigvitt példán.
+
+  Az első szint után írd meg egy mondatban, hol sántít a hasonlat, vagyis miben más a valóság.
+
+  A végén tegyél fel két ellenőrző kérdést, amelyekre csak az tud válaszolni, aki megértette, nem elég bemagolni. A megoldásukat ne írd le; várd meg a válaszomat.
+
+  Ha a fogalomnak több jelentése van, vagy a tudományterületen vita van róla, ezt az elején jelezd egy mondatban.
+example_input:
+  - field: FOGALOM
+    value: "Kamatos kamat"
+  - field: ELŐZETES TUDÁS
+    value: "Tudom, mi a kamat és a százalékszámítás"
+  - field: CÉL
+    value: "Meg akarom érteni, miért számít, hogy mikor kezdek el megtakarítani"
+example_tool: Claude
+example_output: |
+  **1. Hétköznapi hasonlat**
+  Képzelj el egy hógolyót, amit legurítasz a domboldalon. Ahogy gurul, hó tapad rá, és minél nagyobb, annál több hó tapad rá egy fordulat alatt. A kamatos kamatnál a pénzed a hógolyó: a kamat is elkezd kamatozni.
+
+  *Hol sántít:* a hógolyó magától gyorsul, a pénz viszont csak akkor nő így, ha a kamatot nem veszed ki, és a hozam minden évben megvan, ami a valóságban nem garantált.
+
+  **2. Pontosan**
+  Kamatos kamatnál az időszak végén kapott kamatot hozzáadják a tőkéhez (ez a tőkésítés), így a következő időszakban már a megnövelt összeg kamatozik. A végösszeg: kezdőtőke × (1 + kamatláb)^évek száma.
+
+  **3. Példa**
+  100 000 Ft, évi 5%:
+  - 1. év vége: 105 000 Ft
+  - 2. év vége: 110 250 Ft (az 5 000 Ft kamat is hozott 250 Ft-ot)
+  - 10. év vége: kb. 162 889 Ft
+  - 30. év vége: kb. 432 194 Ft
+
+  Az első 10 évben kb. 63 ezer forintot nőtt, az utolsó 10 évben kb. 167 ezret, ugyanabból a befizetésből.
+
+  **Ellenőrző kérdések**
+  1. Ha valaki 10 évvel később kezd, de kétszer annyit tesz be, utoléri-e 30 év alatt azt, aki korábban kezdte? Számolás nélkül indokold.
+  2. Mi történik a hógolyóval, ha minden évben kiveszed a kamatot?
+why: |
+  Egy magyarázat ritkán talál elsőre: van, akinek a hasonlat kell, van, akinek a képlet, és szinte mindenkinek a példa. A három szint mindhármat megadja, a „hol sántít” mondat pedig megelőzi, hogy a hasonlatot túl szó szerint vedd.
+
+  Az ellenőrző kérdések nélkül csak azt éreznéd, hogy érted. Velük kiderül.
+pitfalls:
+  - "A számolásos példákat ellenőrizd számológéppel. A modellek a szöveges magyarázatban erősebbek, mint a pontos aritmetikában."
+  - "Ha az iskolában vagy egyetemen más jelölést, definíciót használtok, írd be az előzetes tudás mezőbe, különben a magyarázat eltérhet a tananyagtól."
+follow_ups:
+  - "A második szintet nem értettem ennél a résznél: [idézd be]. Magyarázd el máshogy."
+  - "Adj három gyakorlófeladatot nehezedő sorrendben, megoldás nélkül."

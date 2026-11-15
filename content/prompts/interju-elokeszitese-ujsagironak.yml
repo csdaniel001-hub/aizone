@@ -1,0 +1,76 @@
+title: Interjú előkészítése
+summary: "Felkészülés interjúalanyra: mit tudunk róla, mi a beszélgetés célja, milyen sorrendben kérdezz, és hogyan kérdezz vissza, ha kitér. Nyitott kérdések, sablonok nélkül."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, interjú, kérdések, felkészülés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy interjúra. Újságíróként kérdezek.
+
+  Az interjúalany, és miért ő: [INTERJÚALANY]
+  A cikk témája és a műfaja (hír, portré, szakmai interjú, számonkérő): [TÉMA ÉS MŰFAJ]
+  Amit az alanyról és az ügyről biztosan tudok, forrással: [AMIT TUDOK]
+  Amit meg akarok tudni tőle: [CÉLOM]
+  Mennyi időm van, és milyen formában (személyes, telefon, írásban): [KERET]
+  Amitől tartok (kitérő válaszok, betanult mondatok, időhúzás): [NEHÉZSÉG]
+
+  Kérem:
+  1. A beszélgetés ívét: bemelegítő, fő rész, nehéz kérdések, lezárás, időbeosztással.
+  2. Tizenkét-tizenöt kérdést fontossági sorrendben. Nyitott kérdések legyenek, egy kérdés egy dologra kérdezzen. Jelöld a hármat, amelyet mindenképp fel kell tennem.
+  3. A nehéz kérdésekhez: hogyan vezessem fel tényre hivatkozva, és két-három visszakérdezést arra az esetre, ha kitér vagy általánosságban válaszol.
+  4. Kérdéseket, amelyek történetet, példát vagy számot hoznak elő („Mondjon egy esetet, amikor…”).
+  5. Mit nézzek még utána az interjú előtt, hogy ne lehessen félrevezetni.
+  6. Egy zárókérdést, amely gyakran a legjobb választ hozza („Mit nem kérdeztem meg, amit fontosnak tart?”).
+
+  Ne adj a számba állítást, amit nem adtam meg forrással. Ne írj eldöntendő vagy sugalmazó kérdést. Az alanyról a saját tudásodból csak ellenőrizendő tippként írj.
+example_input:
+  - field: INTERJÚALANY
+    value: "Egy megyei kórház gazdasági igazgatója"
+  - field: TÉMA ÉS MŰFAJ
+    value: "Miért nőtt egy év alatt a várólista a szürkehályog-műtéteknél; számonkérő, de tisztességes interjú"
+  - field: AMIT TUDOK
+    value: "A kórház saját honlapja szerint a várakozási idő 4 hónapról 9-re nőtt; két szemész távozott tavaly (helyi lap beszámolója); a kórház új műtőt adott át tavasszal (közlemény)"
+  - field: CÉLOM
+    value: "Megtudni, mi okozza a növekedést, és mikorra várható javulás, konkrét dátummal"
+  - field: KERET
+    value: "30 perc, személyesen"
+  - field: NEHÉZSÉG
+    value: "Várhatóan a forráshiányra és az országos helyzetre hivatkozik"
+example_tool: Claude
+example_output: |
+  **Ív (30 perc):** 3 perc bemelegítés, 12 perc az okok, 10 perc a megoldás és a határidők, 5 perc lezárás.
+
+  **Kérdések** (★ = mindenképp)
+  1. Hogyan írná le egy betegnek, aki most kerül a listára, mire számíthat?
+  2. ★ A kórház honlapja szerint a várakozás egy év alatt négy hónapról kilencre nőtt. Mi történt ez alatt az egy év alatt?
+  3. Tavaly két szemész távozott. Hány orvos operál ma, és hány kellene?
+  4. Tavasszal új műtőt adtak át. Hány szürkehályog-műtétet végeznek benne hetente?
+  5. ★ Mi az az egy dolog, ami ma a leginkább korlátozza a műtétek számát: orvos, asszisztens, műtőidő vagy pénz?
+  6. Mondjon egy konkrét lépést, amelyet az elmúlt fél évben tettek a lista rövidítésére. Mi lett az eredménye?
+  7. ★ Mikorra csökken a várakozás hat hónap alá? Mit kell ehhez megtenni, és ki dönt róla?
+  8. Ha ez nem teljesül, miből fogják a betegek megtudni?
+
+  **Ha az országos helyzetre hivatkozik**
+  - „Értem, hogy ez országos gond. Ebben a kórházban mi az, amin Önök tudnak változtatni?”
+  - „A szomszéd megyében mennyi a várakozás? Miben más ott a helyzet?”
+  - „Maradjunk a számoknál: hány műtét volt tavaly, és hány idén?”
+
+  **Nézz utána előtte:** a szomszédos megyék várólistaadatai; hány szemészeti állás van meghirdetve a kórháznál; mennyibe került az új műtő.
+
+  **Zárókérdés:** „Mit nem kérdeztem meg, amit a betegeknek tudniuk kellene?”
+why: |
+  A rossz interjú kérdéslistából áll, a jó interjúnak íve van: a nehéz kérdés akkor működik, ha addigra tények vannak az asztalon. A prompt ezért sorrendet és időbeosztást ad, a kényes pontokhoz pedig előre megírja a visszakérdezéseket, mert élesben ezek jutnak a legnehezebben eszünkbe.
+
+  A kérdések a megadott, forrással bíró tényekre épülnek, így az alany nem tudja azzal lesöpörni őket, hogy „ez nem így van”.
+pitfalls:
+  - "A modell az alanyról tévedhet vagy elavult adatot mondhat. Csak azt használd tényként, aminek magad utánanéztél."
+  - "A kérdéssor váz, nem forgatókönyv. Ha az alany érdekeset mond, kövesd azt, ne a listát."
+  - "Nem nyilvános forrásból származó információt ne írj be a modellbe; a forrásvédelem fontosabb."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Kérd meg, hogy játssza el a kitérő interjúalanyt, és gyakorold a visszakérdezést hangosan."
+follow_ups:
+  - "Rövidítsd tíz percre: csak a három legfontosabb kérdés, visszakérdezésekkel."
+  - "Írj megkereső e-mailt az interjúra, amelyből kiderül a téma, de nem lövöm le a nehéz kérdéseket."

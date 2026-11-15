@@ -1,0 +1,83 @@
+title: Álló készlet értékesítési terve
+summary: 'A régóta bent álló autókra egyenként tervet ad: mi lehet az ok, mit érdemes változtatni a hirdetésen, kinek szóljon, és mikor jön az árlépés. Árat nem talál ki, a te piaci adataidból dolgozik.'
+category: autokereskedes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autókereskedés
+- készlet
+- marketing
+- hirdetés
+- árazás
+published: '2026-11-15'
+published_at: "2026-11-15T17:59:06"
+updated: '2026-11-15'
+prompt: |
+  Készíts értékesítési tervet a régóta készleten álló autókra, tapasztalt használtautó-értékesítési vezetőként.
+
+  A kereskedés profilja és vevőköre: [KERESKEDÉS]
+  Az álló autók (típus, évjárat, km, motor és váltó, felszereltség, szín, hirdetett ár, hány napja áll, megtekintések és érdeklődések száma, ha van):
+  """
+  [KÉSZLET]
+  """
+  Piaci összehasonlítás, ha van (hasonló autók hirdetett árai): [PIACI ADATOK]
+  Csatornák, amelyeket használunk: [CSATORNÁK]
+  Mozgástér (árengedmény, szerviz, garancia, beszámítás, finanszírozás): [MOZGÁSTÉR]
+
+  1. Diagnózis autónként: a megadott adatok alapján mi lehet az ok (ár, hirdetés minősége, kevés megtekintés, sok megtekintés de nincs érdeklődő, nehezen eladható konfiguráció). Jelöld, mennyire biztos a következtetés.
+  2. Kinek való az autó: a legvalószínűbb vevő és az ő szempontjai.
+  3. Hirdetés: mit emeljen ki a cím és az első két mondat, milyen fotók hiányozhatnak, mit kell őszintén megírni.
+  4. Aktivitás: csatornánként egy-egy konkrét lépés (meglévő érdeklődők megkeresése, közösségi poszt, kirakat, partnerek).
+  5. Árlépcső: mikor és milyen feltétellel érdemes árat mozdítani, illetve mit adjunk az árengedmény helyett. Konkrét összeget csak a megadott piaci adatokból vezess le.
+  6. Döntési pont: hány nap után érdemes más csatornán (kereskedői értékesítés, aukció) túladni rajta.
+  7. Heti teendőlista prioritás szerint.
+
+  Az autó hibáit és előéletét ne hallgasd el és ne szépítsd. Sürgetésre vagy megtévesztésre építő fordulatot ne javasolj. Piaci árat ne becsülj; ha nincs adat, írd meg, mit kell megnézni.
+example_input:
+- field: KERESKEDÉS
+  value: Vidéki használtautó-kereskedés, 40 autó, családos és ingázó vevők
+- field: KÉSZLET
+  value: '1) 2017-es kombi, 1.6 dízel, kézi váltó, 212 000 km, ezüst, 4 290 000 Ft, 96 napja áll, 2100 megtekintés, 3 érdeklődő
+
+    2) 2019-es kisautó, 1.0 benzin, automata, 48 000 km, narancssárga, 4 650 000 Ft, 74 napja áll, 310 megtekintés, 1 érdeklődő'
+- field: PIACI ADATOK
+  value: Hasonló kombik 3,7 és 4,1 millió Ft között; hasonló kisautók kézi váltóval 3,9 és 4,3 millió, automatából alig van hirdetés
+- field: CSATORNÁK
+  value: Hirdetési portál, Facebook-oldal, telephelyi kirakat
+- field: MOZGÁSTÉR
+  value: Legfeljebb 5% árengedmény; ingyenes átvizsgálás és egy év garancia adható
+example_tool: Claude
+example_output: |
+  **1. Diagnózis**
+
+  **Kombi:** 2100 megtekintés, 3 érdeklődő. Az autót megtalálják, de nem lépnek. A hirdetett ár 190 ezer forinttal a megadott piaci sáv teteje fölött van. *Következtetés: valószínűleg ár, közepesen biztos.*
+
+  **Kisautó:** 310 megtekintés 74 nap alatt. Nem az árral van gond, hanem nem találják meg. Az automata ritkaság a megadott adatok szerint, és ezt a hirdetés valószínűleg nem hozza előre. *Következtetés: láthatóság, elég biztos.*
+
+  **3. Hirdetés (kisautó)**
+  - Cím eleje: „Automata váltós”, ez a keresési szempont.
+  - Első mondat: városi használat, alacsony futás.
+  - A színt ne rejtsd el, legyen az első fotón.
+
+  **5. Árlépcső**
+  - **Kombi:** igazítás a sáv tetejére, 4 090 000 Ft-ra (ez a megadott piaci adatból jön, és belefér az 5%-ba). Mellé az egyéves garancia.
+  - **Kisautó:** árhoz ne nyúlj két hétig; előbb a hirdetést javítsd.
+
+  **6. Döntési pont:** kombi 120 napnál, ha az igazítás után sem jön érdeklődő.
+
+  **7. Heti teendők:** 1. kisautó hirdetésének átírása és új fotók; 2. a kombi három korábbi érdeklődőjének megkeresése az új árral.
+why: |
+  Az álló autónál az első reflex az árcsökkentés, pedig a megtekintések és érdeklődések aránya megmutatja, hol a gond. Sok megtekintés érdeklődő nélkül árra utal, kevés megtekintés láthatóságra.
+
+  A prompt ezért előbb diagnosztizál, és csak utána nyúl az árhoz, konkrét összeget pedig kizárólag a te piaci adataidból vezet le.
+pitfalls:
+- A piaci összehasonlítást te add meg friss hirdetésekből; a modell nem ismeri az aktuális árakat.
+- A hirdetésben az autó állapotáról és előéletéről valós, ellenőrizhető adatnak kell szerepelnie.
+- A megtekintési adatok portálonként mást jelentenek; a saját korábbi autóidhoz viszonyíts.
+follow_ups:
+- Írd meg a kisautó új hirdetésszövegét a 3. pont alapján.
+- Fogalmazz rövid üzenetet a kombi három korábbi érdeklődőjének az új árról, rámenősség nélkül.

@@ -1,0 +1,67 @@
+title: Tanulási terv a vizsgáig
+summary: "Reális, napokra bontott terv a vizsgáig a valódi szabadidőd alapján: ismétlésekkel, pihenőnappal, tartalékkal és azzal, mit hagyj el, ha kifutsz az időből."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vizsga, tanulási terv, időbeosztás, ismétlés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts tanulási tervet a vizsgámig.
+
+  Tantárgy és a vizsga típusa: [VIZSGA]
+  A vizsga dátuma, és a mai dátum: [DÁTUMOK]
+  A tananyag témakörei, és hogy melyik hogy megy: [TÉMAKÖRÖK]
+  Ennyi időm van naponta ténylegesen (hétköznap és hétvégén): [SZABADIDŐ]
+  Egyéb kötöttségek ebben az időszakban: [KÖTÖTTSÉGEK]
+
+  A terv legyen táblázat: nap, témakör, mit csinálok pontosan (új anyag, feladatmegoldás, ismétlés), időtartam.
+
+  Szabályok:
+  - A gyenge témakörök kerüljenek előre, és kapjanak több időt.
+  - Minden témakört legalább kétszer ismételjek: 1-2 nappal az első tanulás után, majd a vizsga előtti héten.
+  - Legyen benne heti egy pihenőnap és összesen legalább két tartaléknap.
+  - A vizsga előtti nap csak átnézés legyen, új anyag nélkül.
+  - Egy tanulási blokk legfeljebb 50 perc, utána szünet.
+
+  Ha a megadott idő nem elég a teljes anyagra, mondd meg őszintén, és javasold, mit hagyjak ki vagy csak fussak át. A terv után írd meg egy mondatban, mi a legnagyobb kockázata.
+example_input:
+  - field: VIZSGA
+    value: "Mikroökonómia kollokvium, írásbeli, számolós feladatokkal és elméleti kérdésekkel"
+  - field: DÁTUMOK
+    value: "A vizsga december 3-án lesz, ma november 19. van"
+  - field: TÉMAKÖRÖK
+    value: "Kereslet-kínálat (megy), rugalmasság (közepes), fogyasztói döntés (gyenge), költségek (gyenge), piacszerkezetek (még nem néztem)"
+  - field: SZABADIDŐ
+    value: "Hétköznap 2 óra, hétvégén 4 óra"
+  - field: KÖTÖTTSÉGEK
+    value: "November 27-én zárthelyi másik tárgyból, előtte két nap arra kell"
+example_tool: Claude
+example_output: |
+  14 napod van. A zárthelyire szánt két nap, a pihenőnapok és a tartalék után nagyjából nyolc tanulónap marad. Ez elég, de szoros.
+
+  | Nap | Témakör | Mit csinálok | Idő |
+  |---|---|---|---|
+  | nov. 19. (cs) | Fogyasztói döntés | Új anyag: elmélet és 2 mintafeladat | 2 × 50 perc |
+  | nov. 20. (p) | Költségek | Új anyag, képletlap készítése | 2 × 50 perc |
+  | nov. 21. (szo) | Fogyasztói döntés, költségek | Ismétlés feladatokkal; majd piacszerkezetek 1. rész | 4 × 50 perc |
+  | nov. 22. (v) | Pihenő | | |
+  | nov. 25-26. | Másik tárgy | | |
+
+  [...]
+
+  | dec. 2. (sze) | Minden | Képletlap átnézése, 1 próbafeladatsor | 2 × 50 perc |
+
+  **Ha kifutsz az időből:** a kereslet-kínálat ismétlését hagyd el, az megy.
+
+  **Legnagyobb kockázat:** a piacszerkezetek a zárthelyi utánra maradnak; ha ott csúszol, nincs több tartalék.
+why: |
+  A legtöbb tanulási terv azért bukik meg a második napon, mert a rendelkezésre álló időt túlbecsüli. Itt a modell először összeadja, mennyi időd van valójában, és ki is mondja, ha kevés.
+
+  Az ismétlések beépítése és a gyenge témák előrehozása a két szabály, amely a legtöbbet hozza egy átlagos „sorban végigmegyek az anyagon” tervhez képest.
+pitfalls:
+  - "A dátumokat és a hét napjait ellenőrizd, a modellek néha elszámolják a naptárat."
+  - "A terv becslés. Ha egy témakör tovább tart, húzd át a tartaléknapra, és ne az alvásból vedd el."
+follow_ups:
+  - "Csúsztam egy napot. Tervezd újra a hátralévő időt a kész részek megtartásával."
+  - "A mai blokkhoz adj öt gyakorlófeladatot fogyasztói döntésből, megoldás nélkül."

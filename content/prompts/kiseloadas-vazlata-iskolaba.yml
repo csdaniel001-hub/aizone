@@ -1,0 +1,74 @@
+title: Kiselőadás vázlata iskolába
+summary: "Diákoknak: a témából és a saját forrásaidból áttekinthető kiselőadás lesz, diánkénti vázlattal és kulcsszavakkal. A szöveget te mondod el, nem felolvasod."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kiselőadás, iskola, prezentáció, diák, tanulás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts kiselőadást készíteni az iskolába. Nem kész szöveget kérek, hanem vázlatot, amiből én magam tudok beszélni.
+
+  Tantárgy és téma: [TÉMA]
+  Évfolyam: [ÉVFOLYAM]
+  Hány percet kell beszélnem, és kell-e diát vetíteni: [KERET]
+  Amit a tanár kért vagy pontoz: [ELVÁRÁSOK]
+  A forrásaim (tankönyv, jegyzet, cikk), a lényeges részekkel: [FORRÁSAIM]
+  Ami engem érdekel a témában: [AMI ÉRDEKEL]
+
+  Kérem:
+  1. Egy mondatot: mi a kiselőadásom fő gondolata.
+  2. Vázlatot bevezetéssel, három-négy fő résszel és befejezéssel. Minden résznél: miről beszélek, mennyi ideig, és három-négy kulcsszó (nem mondat), amiből fejből el tudom mondani.
+  3. Ha diát kell készítenem: diánként cím és legfeljebb három rövid pont vagy egy kép ötlete. A dián kevesebb legyen, mint amit elmondok.
+  4. Egy érdekességet vagy kérdést az elejére, amitől az osztály figyelni fog.
+  5. Három kérdést, amit a tanár vagy az osztály feltehet, és hogy a forrásaim alapján mit válaszolhatok.
+  6. Azt, hogy a forrásaimból mi hiányzik, és minek érdemes még utánanéznem.
+
+  Csak abból dolgozz, amit megadtam. Ha saját tudásodból teszel hozzá, jelöld meg „ellenőrizd!” megjegyzéssel, mert tévedhetsz. Évszámot, nevet és adatot ne találj ki. Az évfolyamomnak megfelelő nyelven írj.
+example_input:
+  - field: TÉMA
+    value: "Földrajz: a vulkánok működése"
+  - field: ÉVFOLYAM
+    value: "7. osztály"
+  - field: KERET
+    value: "5-6 perc, 5 diával"
+  - field: ELVÁRÁSOK
+    value: "Szabadon kell elmondani, legyen benne ábra, és a végén mondjak forrást"
+  - field: FORRÁSAIM
+    value: "A tankönyv fejezete: a vulkán részei (magmakamra, kürtő, kráter), a kitörés oka, pajzs- és rétegvulkán, példaként az Etna"
+  - field: AMI ÉRDEKEL
+    value: "Hogy előre lehet-e jelezni a kitörést"
+example_tool: Claude
+example_output: |
+  **Fő gondolat:** a vulkán ott tör ki, ahol a föld mélyéből az olvadt kőzet utat talál a felszínre, és a formája attól függ, milyen sűrű ez az anyag.
+
+  | Rész | Idő | Kulcsszavak | Dia |
+  |---|---|---|---|
+  | Bevezetés | 30 mp | kérdés az osztálynak; Etna; ma is működik | 1. Cím és egy fotó az Etnáról |
+  | A vulkán részei | 1,5 perc | magmakamra; kürtő; kráter; magma és láva különbsége | 2. Keresztmetszeti ábra, három felirattal |
+  | Miért tör ki? | 1,5 perc | nyomás; gázok; „felrázott üdítő” hasonlat | 3. Egyetlen mondat: a nyomás utat keres |
+  | Két típus | 1,5 perc | pajzsvulkán: híg láva, lapos; rétegvulkán: sűrű, meredek, robbanásos | 4. Két rajz egymás mellett |
+  | Befejezés | 30 mp | előrejelzés; összefoglaló mondat; forrás | 5. Forrás és köszönet |
+
+  **Nyitókérdés:** „Szerintetek hány vulkán működik most Európában?” (A választ a forrásodból mondd; ha nincs benne, nézz utána.)
+
+  **Várható kérdések**
+  1. *Mi a különbség a magma és a láva között?* A magma a föld alatt van, a láva már a felszínen. (Benne van a tankönyvben.)
+  2. *Melyik a veszélyesebb típus?* A rétegvulkán, mert robbanásszerűen tör ki.
+  3. *Magyarországon van vulkán?* Ez nincs a forrásodban; **ellenőrizd!** A tankönyv más fejezete vagy a tanárod segít.
+
+  **Ami hiányzik:** az előrejelzésről, ami téged érdekel, a megadott forrásban nincs semmi. Nézz utána megbízható helyen (tankönyv, ismeretterjesztő oldal), és két mondatban tedd a befejezésbe.
+why: |
+  A kész szöveg felolvasása a leggyengébb kiselőadás, és a tanárok azonnal észreveszik, ha nem a diák szavai. A prompt ezért kulcsszavakat ad, amelyekből fejből kell beszélni, a diákra pedig kevesebb kerül, mint amit elmondasz.
+
+  A forrásokhoz kötés két okból fontos: a modell tévedhet a tényekben, és a kiselőadás végén úgyis meg kell mondanod, honnan dolgoztál.
+pitfalls:
+  - "Az AI-jal készült vázlat segítség, de a kiselőadás akkor a tiéd, ha a saját szavaiddal mondod el. Kérdezd meg a tanárodat, mit enged meg."
+  - "Minden „ellenőrizd!” megjegyzésnek nézz utána; a modell magabiztosan is tévedhet."
+  - "Gyakorold el hangosan, órával. A csendben átolvasott előadás élesben mindig hosszabb vagy rövidebb."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Mondd el neki a kiselőadást, és kérd meg, hogy tegyen fel kérdéseket, ahogy az osztály tenné."
+follow_ups:
+  - "Kérdezz ki a vázlatból: tegyél fel öt kérdést egyesével, és javítsd ki a válaszaimat."
+  - "Hogyan rajzoljam le egyszerűen a vulkán keresztmetszetét a 2. diához?"

@@ -1,0 +1,12 @@
+title: Fejlesztés
+seo_title: AI promptok programozáshoz magyarul
+description: "Magyar AI promptok fejlesztéshez: hibakeresés hibaüzenetből, funkció specifikálása kódolás előtt. ChatGPT-hez, Claude-hoz, kódasszisztensekhez."
+teaser: "hibakeresés, kód, teszt"
+icon: code
+image: /assets/topics/fejlesztes.png
+order: 4
+group: epites
+intro: |
+  A kódoló AI annyira jó, amennyire pontos a feladat, amit kap. Ezek a promptok két dolgot kényszerítenek ki: a modell előbb értse meg a helyzetet, és csak utána írjon kódot.
+
+  Kódasszisztensben (Cursor, Claude Code, Copilot) ugyanúgy használhatók, mint csevegőablakban.

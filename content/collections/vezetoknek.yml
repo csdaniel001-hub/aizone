@@ -1,0 +1,22 @@
+title: "AI promptok vezetőknek"
+short: "Vezetőknek"
+seo_title: "AI promptok vezetőknek: visszajelzés, célok, döntés"
+description: "Egyéni megbeszélés, nehéz visszajelzés, delegálás, negyedéves célok, döntési memó: válogatott AI promptok csapat- és cégvezetőknek."
+order: 9
+updated: "2026-11-15"
+prompts: [egy-az-egyben-megbeszeles, nehez-visszajelzes-elokeszitese, feladat-delegalasa, negyedeves-celok-okr, retrospektiv-megbeszeles, dontesi-memo, allashirdetes-megirasa, heti-statuszjelentes, targyalas-elokeszitese, kerdoiv-szoveges-valaszok, prezentacio-vazlata]
+intro: |
+  A vezetői munka legnehezebb részei beszélgetések: visszajelzést adni, feladatot átadni, döntést megindokolni. Ezeket nem lehet kiszervezni, de fel lehet rájuk készülni. Az itt összegyűjtött promptok felkészülő társként működnek: segítenek végiggondolni a helyzetet, mielőtt belemész.
+
+  ## Mit találsz a válogatásban?
+
+  - **Emberek:** egyéni megbeszélés előkészítése, nehéz visszajelzés megfogalmazása, feladat delegálása úgy, hogy világos legyen az elvárás.
+  - **Irány:** negyedéves célok mérhető kulcseredményekkel, retrospektív megbeszélés levezetése.
+  - **Döntések:** döntési memó lehetőségekkel és kockázatokkal, tárgyalás előkészítése.
+  - **Csapatépítés:** álláshirdetés, amely valódi feladatokat ír le, kérdőív szöveges válaszainak elemzése.
+
+  A modell nem ismeri a csapatodat, és nem viseli a döntés következményeit. Arra jó, hogy strukturálja a gondolataidat, és rákérdezzen arra, amit kihagytál.
+outro: |
+  ## Bizalmas információk
+
+  Munkatársak nevét, teljesítményértékelését és személyes körülményeit ne írd be. A helyzet leírásához elég a szerep („egy tapasztalt fejlesztő, aki az utóbbi hónapban kétszer csúszott”). Ha a céged üzleti előfizetést használ, nézd meg, milyen adatkezelést vállal a szolgáltató, mielőtt belső számokat adsz meg.

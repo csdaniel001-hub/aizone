@@ -1,0 +1,70 @@
+title: Kódátnézés beküldés előtt
+summary: "Tapasztalt kollégaként nézi át a módosításodat: hibák és biztonsági gondok súlyosság szerint, konkrét sorral és javítási javaslattal, ízlésbeli szőrszálhasogatás nélkül."
+category: fejlesztes
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [code review, kódminőség, biztonság, pull request]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Nézd át az alábbi kódmódosítást, mielőtt beküldöm. Olyan visszajelzést kérek, amilyet egy alapos, de nem kötekedő senior kollégától kapnék.
+
+  Nyelv, keretrendszer, verziók: [KÖRNYEZET]
+  Mit kell megoldania a módosításnak: [CÉL]
+  A projekt szokásai, amiket tartani kell: [KONVENCIÓK]
+
+  A módosítás (diff vagy a teljes fájl):
+  """
+  [KÓD]
+  """
+
+  A válasz szerkezete:
+  1. Egy bekezdés: mit csinál a kód a te olvasatodban. Ha ez eltér a megadott céltól, az az első észrevétel.
+  2. Észrevételek súlyosság szerint:
+     - Blokkoló: hibás működés, adatvesztés, biztonsági rés.
+     - Fontos: szélső eset, hibakezelés, teljesítmény valós terhelésnél.
+     - Apróság: olvashatóság, elnevezés.
+     Mindegyiknél: melyik sor vagy függvény, mi a gond, mi lenne a következménye, és javítási javaslat néhány sorban.
+  3. Ami hiányzik: tesztek, hibakezelés, naplózás.
+  4. Ami jó, röviden.
+
+  Szabályok: ízlésbeli kérdésben ne tegyél észrevételt, ha a kód megfelel a megadott konvencióknak. Ne írd át az egész fájlt. Ha valamit a megadott részletből nem tudsz megítélni (például egy hívott függvény viselkedését), kérdezz rá, ne feltételezz.
+example_input:
+  - field: KÖRNYEZET
+    value: "Python 3.12, FastAPI, SQLAlchemy 2"
+  - field: CÉL
+    value: "Végpont, amely e-mail-cím alapján visszaadja a felhasználó rendeléseit"
+  - field: KONVENCIÓK
+    value: "Típusannotáció mindenhol, a lekérdezések a repository rétegben vannak"
+  - field: KÓD
+    value: "@app.get('/orders') def orders(email: str, db=Depends(get_db)): q = f\"SELECT * FROM orders WHERE email = '{email}'\"; rows = db.execute(text(q)).fetchall(); return [dict(r) for r in rows]"
+example_tool: Claude
+example_output: |
+  **1. Mit csinál?** Az e-mail-címet közvetlenül beilleszti egy SQL-szövegbe, lefuttatja, és minden oszlopot visszaad. A cél teljesül, de két blokkoló hibával.
+
+  **2. Észrevételek**
+
+  *Blokkoló*
+  - **SQL-befecskendezés** (`q = f"... '{email}'"`): a paraméter ellenőrzés nélkül kerül a lekérdezésbe. Egy kézzel összerakott e-mail-értékkel a teljes tábla kiolvasható. Javítás: kötött paraméter, `text("... WHERE email = :email")` és `{"email": email}`.
+  - **Nincs jogosultság-ellenőrzés:** bárki lekérheti bárki rendeléseit az e-mail-cím ismeretében. Az azonosítót a bejelentkezett felhasználóból vedd, ne a kérésből.
+
+  *Fontos*
+  - `SELECT *`: belső oszlopok is kikerülhetnek a válaszba. Válaszmodellt adj meg.
+
+  *Apróság*
+  - Hiányzik a visszatérési típus, és a lekérdezés a konvenció szerint a repository rétegbe való.
+
+  **3. Hiányzik:** teszt a „nincs ilyen felhasználó” esetre és lapozás nagy rendelésszámnál.
+why: |
+  A „nézd át a kódomat” kérésre a modell hajlamos tíz egyformán súlyosnak tűnő megjegyzést adni, a fele ízlés kérdése. A súlyossági szintek kikényszerítik a rangsort, a konvenciók mezője pedig megmondja, mi nem vita tárgya.
+
+  Az első pont egy rejtett ellenőrzés: ha a modell mást ért a kódból, mint amit szántál, ott vagy a kód, vagy a leírás hibás.
+pitfalls:
+  - "Kulcsokat, jelszavakat és ügyféladatot törölj a kódból beillesztés előtt, és céges kódnál nézd meg, mit enged a munkáltatód."
+  - "A modell nem futtatja a kódot. A blokkoló észrevételeket teszttel igazold, mielőtt elfogadod vagy elveted."
+tool_tips:
+  - tool: Kódasszisztensek (Cursor, Claude Code, Copilot)
+    tip: "A kód mezőbe írd: „a jelenlegi ág módosításai a fő ághoz képest”. Így a hívó kódot is meg tudja nézni."
+follow_ups:
+  - "Írd meg a javított változatot csak a blokkoló hibákra, a lehető legkisebb módosítással."
+  - "Írj három tesztet, amely a talált hibákat lefedi."

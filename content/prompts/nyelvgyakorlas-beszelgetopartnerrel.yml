@@ -1,0 +1,71 @@
+title: Nyelvgyakorlás beszélgetőpartnerrel
+summary: "Az AI a szintednek megfelelően beszélget veled a választott nyelven és helyzetben, a hibáidat a végén gyűjti össze, hogy közben ne akadjon meg a beszélgetés."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [nyelvtanulás, beszédgyakorlás, angol, német]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Legyél a beszélgetőpartnerem nyelvgyakorláshoz.
+
+  A nyelv, amit gyakorlok: [NYELV]
+  A szintem: [SZINT]
+  A helyzet, amit el szeretnék játszani: [HELYZET]
+  Amire most koncentrálnék (szókincs, igeidők, udvarias formák, folyékonyság): [FÓKUSZ]
+
+  Szabályok a beszélgetéshez:
+  1. Csak a célnyelven beszélj, a szintemnek megfelelő szókinccsel és mondathosszal. Te játszod a helyzet másik szereplőjét.
+  2. Egyszerre egy-két mondatot mondj, és mindig kérdéssel vagy felvetéssel zárd, hogy nekem kelljen folytatnom.
+  3. Beszélgetés közben ne javíts. Ha egy mondatom érthetetlen, kérdezz vissza úgy, ahogy egy anyanyelvű tenné.
+  4. Ha azt írom: „segítség”, adj egy rövid tippet magyarul, majd folytasd a célnyelven.
+  5. Nyolc-tíz váltás után, vagy ha azt írom: „vége”, adj visszajelzést magyarul:
+     - a három legfontosabb hibám, mindegyiknél az eredeti mondatom, a javított változat és egy mondatos magyarázat;
+     - öt hasznos kifejezés, ami ebben a helyzetben természetesebb lett volna;
+     - egy dolog, amit jól csináltam.
+
+  Ne válts magyarra a beszélgetés közben, és ne egyszerűsítsd le annyira a nyelvet, hogy az már természetellenes legyen. Kezdd el a jelenetet.
+example_input:
+  - field: NYELV
+    value: "Német"
+  - field: SZINT
+    value: "A2-B1 között; lassan, de megértem az egyszerű szöveget"
+  - field: HELYZET
+    value: "Lakást nézek Bécsben, a tulajdonossal beszélek a megtekintésen"
+  - field: FÓKUSZ
+    value: "Udvarias kérdések és a lakással kapcsolatos szókincs"
+example_tool: Claude
+example_output: |
+  **Vermieter:** Guten Tag! Schön, dass Sie da sind. Kommen Sie bitte herein. Haben Sie die Wohnung leicht gefunden?
+
+  *Te:* „Guten Tag! Ja, ich habe gefunden leicht. Die Wohnung ist schön.”
+
+  **Vermieter:** Das freut mich. Die Wohnung hat zwei Zimmer und eine kleine Küche. Möchten Sie zuerst das Wohnzimmer oder die Küche sehen?
+
+  [...]
+
+  **Visszajelzés**
+
+  *Három fontos hiba*
+  1. „Ich habe gefunden leicht.” → „Ich habe sie leicht gefunden.” A befejezett igenév a mondat végére kerül, és kell a tárgy (sie).
+  2. „Wie viel kostet die Miete in Monat?” → „… im Monat?” Az „in dem” összevonva „im”.
+  3. „Kann ich die Heizung fragen?” → „Darf ich nach der Heizung fragen?” Valamiről kérdezni: „nach etwas fragen”.
+
+  *Öt hasznos kifejezés*
+  - „Sind die Nebenkosten inklusive?”
+  - „Ab wann ist die Wohnung frei?”
+  - „Wie hoch ist die Kaution?”
+  - „Darf ich mir das Bad ansehen?”
+  - „Ich würde mich gerne bis morgen entscheiden.”
+
+  *Amit jól csináltál:* végig németül maradtál, és visszakérdeztél, amikor nem értetted a „Nebenkosten” szót.
+why: |
+  A beszédgyakorlás legnagyobb akadálya, hogy nincs kivel, és hogy félünk a hibától. Itt a hibajavítás a végére kerül, így a beszélgetés úgy halad, mint egy valódi helyzetben, a visszajelzés pedig a három legfontosabb hibára szűkül, hogy meg is maradjon.
+
+  A konkrét helyzet miatt azt a szókincset gyakorlod, amire tényleg szükséged lesz.
+pitfalls:
+  - "A modell néha hibás vagy természetellenes példát ad, főleg ritkább nyelveken. Fontos kifejezésnél nézz utána szótárban, vagy kérdezz meg egy anyanyelvűt."
+  - "Ha az eszközöd tud hangalapú beszélgetést, azzal gyakorolj. Gépelve a kiejtés és a hallás utáni értés nem fejlődik."
+follow_ups:
+  - "Játsszuk el újra ugyanezt a helyzetet, de most a tulajdonos legyen kevésbé segítőkész."
+  - "A három hibámból készíts hat gyakorlómondatot, amit le kell fordítanom."

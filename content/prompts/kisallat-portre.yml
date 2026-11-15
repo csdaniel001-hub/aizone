@@ -1,0 +1,96 @@
+title: Kisállatportré festményként
+summary: "Kutyád vagy macskád klasszikus olajfestményen, korabeli ruhában: fajta, jelmez, festői stílus és fény megadva. Ajándéknak, falra."
+category: kepgeneralas
+ratio: "4:5"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [kisállat, portré, festmény, ajándék]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Klasszikus olajfestmény-portré egy háziállatról.
+
+  AZ ÁLLAT: [ÁLLAT]
+  Jellegzetességei, amelyeknek látszaniuk kell: [JELLEGZETESSÉGEK]
+  JELMEZ ÉS SZEREP: [JELMEZ]
+  TARTÁS: [TARTÁS]
+
+  FESTŐI STÍLUS: [STÍLUS]; látható ecsetvonások, a vászon finom textúrája, mély, gazdag színek.
+  FÉNY: oldalról érkező meleg fény, amely kiemeli a fejet, a háttér sötétbe vész.
+  HÁTTÉR: [HÁTTÉR]
+  KOMPOZÍCIÓ: mellkép, az állat feje a kép felső harmadában.
+
+  Az állat arca maradjon valódi állatarc, ne emberi vonásokkal. A jelmez illeszkedjen a testére, a mancsok állati mancsok.
+
+  NE LEGYEN A KÉPEN: felirat, aláírás, képkeret, ember, második állat.
+prompt_en: |
+  Classical oil painting portrait of a pet.
+
+  THE ANIMAL: [ÁLLAT]
+  Distinctive features that must be visible: [JELLEGZETESSÉGEK]
+  COSTUME AND ROLE: [JELMEZ]
+  POSE: [TARTÁS]
+
+  PAINTING STYLE: [STÍLUS]; visible brushstrokes, fine canvas texture, deep rich colors.
+  LIGHTING: warm light from the side highlighting the head, background fading into darkness.
+  BACKGROUND: [HÁTTÉR]
+  COMPOSITION: bust portrait, the animal's head in the upper third.
+
+  The animal's face stays a real animal face without human features. The costume fits its body, paws remain animal paws.
+
+  DO NOT INCLUDE: text, signature, picture frame, people, a second animal.
+fields_en:
+  - field: "ÁLLAT"
+    label: "Animal"
+    value: "golden retriever"
+  - field: "JELLEGZETESSÉGEK"
+    label: "Distinctive features"
+    value: "light golden coat, friendly dark eyes"
+  - field: "JELMEZ"
+    label: "Costume"
+    value: "an 18th-century nobleman: navy velvet coat with gold buttons, white lace collar"
+  - field: "TARTÁS"
+    label: "Pose"
+    value: "sitting with dignity, looking slightly to the side"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "baroque court portrait"
+  - field: "HÁTTÉR"
+    label: "Background"
+    value: "dark brown, painterly"
+example_input:
+  - field: ÁLLAT
+    value: "golden retriever"
+  - field: JELLEGZETESSÉGEK
+    value: "világos aranyszínű bunda, barátságos, sötét szemek"
+  - field: JELMEZ
+    value: "18. századi nemesúr: sötétkék bársonykabát aranygombokkal, fehér csipkegallér"
+  - field: TARTÁS
+    value: "méltóságteljesen ül, kissé oldalra néz"
+  - field: STÍLUS
+    value: "barokk udvari portré"
+  - field: HÁTTÉR
+    value: "sötétbarna, festői"
+why: |
+  A humor abból jön, hogy az állat teljesen komoly, a jelmez pedig túlzó. Ehhez két dolog kell: a festői stílus következetes leírása és az, hogy az állat arca állati maradjon. Az utóbbit a prompt külön mondatban kéri, mert a modellek hajlamosak emberi szemet és szájat rajzolni.
+
+  Ha a saját kedvencedet szeretnéd viszontlátni, tölts fel róla fotót; leírásból csak a fajtára fog hasonlítani.
+pitfalls:
+  - "Leírás alapján a kép egy átlagos példányt mutat a fajtából. A foltok, a fülállás és a tekintet csak feltöltött fotóból lesz a tiéd."
+  - "Nyomtatáshoz ellenőrizd a felbontást; 30x40 centis képhez a legtöbb generált kép felskálázást igényel."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Töltsd fel a kedvenced fotóját, és az első sort cseréld erre: „A feltöltött fotón látható állatról készíts klasszikus olajfestmény-portrét”."
+  - tool: Midjourney
+    tip: "Angol változat; a képarány kapcsolója magától a végére kerül. A --stylize magasabb értékével festőibb, alacsonyabbal visszafogottabb az eredmény."
+follow_ups:
+  - "Ugyanez az állat tengerésztiszti egyenruhában, viharos tengeri háttérrel."
+  - "Készítsd el párban: mellette egy macska udvarhölgyként, ugyanebben a stílusban."
+images:
+  - src: /assets/samples/kisallat-portre.webp
+    thumb: /assets/samples/kisallat-portre-s.webp
+    alt: "Golden retriever klasszikus olajfestményen, sötétkék bársonykabátban és csipkés nyakravalóban"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1031
+    height: 1280

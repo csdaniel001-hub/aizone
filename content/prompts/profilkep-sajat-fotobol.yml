@@ -1,0 +1,103 @@
+title: Profi profilkép saját fotóból
+summary: "LinkedIn-re vagy önéletrajzba való profilkép egy hétköznapi szelfiből: az arcod marad, a fény, a háttér és az öltözet lesz rendezett."
+category: kepgeneralas
+ratio: "1:1"
+level: kezdo
+tools: [chatgpt, gemini]
+tags: [profilkép, linkedin, portré, fotószerkesztés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  A feltöltött fotóm alapján készíts professzionális profilképet.
+
+  AMI NEM VÁLTOZHAT: az arcvonásaim, az arcformám, a szemem színe, a bőrtónusom, a hajam színe és hossza, a korom. Ne szépíts, ne fiatalíts, ne változtass az arcarányokon; a képnek rám kell hasonlítania.
+
+  AMI VÁLTOZZON
+  - Öltözet: [ÖLTÖZET]
+  - Háttér: [HÁTTÉR]
+  - Fény: [FÉNY]
+  - Arckifejezés: [ARCKIFEJEZÉS]
+
+  KÉPKIVÁGÁS: fej és váll, a szemek a kép felső harmadában, a fej fölött kevés hely.
+  STÍLUS: valósághű fotó 85 mm-es portréobjektív hatásával, természetes bőrtextúra, éles szemek, lágyan életlen háttér.
+
+  NE LEGYEN A KÉPEN: felirat, logó, ékszer vagy szemüveg, ami az eredetin nincs, túlretusált vagy műanyag hatású bőr.
+prompt_en: |
+  Create a professional profile photo based on my uploaded photo.
+
+  MUST NOT CHANGE: my facial features, face shape, eye color, skin tone, hair color and length, my age. Do not beautify, do not make me look younger, do not alter facial proportions; the picture must look like me.
+
+  WHAT TO CHANGE
+  - Clothing: [ÖLTÖZET]
+  - Background: [HÁTTÉR]
+  - Lighting: [FÉNY]
+  - Expression: [ARCKIFEJEZÉS]
+
+  FRAMING: head and shoulders, eyes in the upper third, little space above the head.
+  STYLE: realistic photo with an 85mm portrait lens look, natural skin texture, sharp eyes, softly blurred background.
+
+  DO NOT INCLUDE: text, logos, jewelry or glasses that are not in the original, over-retouched or plastic-looking skin.
+fields_en:
+  - field: "ÖLTÖZET"
+    label: "Clothing"
+    value: "a charcoal blazer over a white t-shirt"
+  - field: "HÁTTÉR"
+    label: "Background"
+    value: "a blurred, bright, modern office"
+  - field: "FÉNY"
+    label: "Lighting"
+    value: "soft window light from the left"
+  - field: "ARCKIFEJEZÉS"
+    label: "Expression"
+    value: "a relaxed, confident smile"
+example_input:
+  - field: ÖLTÖZET
+    value: "sötétszürke zakó fehér pólóval"
+  - field: HÁTTÉR
+    value: "életlen, világos, modern iroda"
+  - field: FÉNY
+    value: "balról érkező lágy ablakfény"
+  - field: ARCKIFEJEZÉS
+    value: "laza, magabiztos mosoly"
+why: |
+  A profilkép-generálás leggyakoribb hibája, hogy a végeredmény egy szebb, de idegen ember. A prompt ezért azzal kezdi, mi nem változhat, és csak utána sorolja, mit kell cserélni. Ez a sorrend számít: a modell az elöl álló kikötéseket veszi a legkomolyabban.
+
+  Jó kiinduló fotó kell hozzá: szemből készült, éles, egyenletesen megvilágított kép, napszemüveg és erős szűrő nélkül.
+pitfalls:
+  - "Ha a kép nem rád hasonlít, ne használd. Állásinterjún vagy személyes találkozón feltűnő, ha másképp nézel ki, mint a profilképeden."
+  - "Hivatalos okmányba (személyi, útlevél, jogosítvány) generált vagy átszerkesztett kép nem való, ott valódi fotó a követelmény."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Tölts fel két-három különböző fotót magadról, így pontosabban megmarad az arcod. Ha az eredmény túl sima, írd utána: „add vissza a bőr természetes textúráját”."
+follow_ups:
+  - "Ugyanez a kép világos, egyszínű háttérrel, önéletrajzba."
+  - "Készíts egy lazább változatot is ingben, zakó nélkül, szabadtéri háttérrel."
+images:
+  - src: /assets/samples/profilkep-sajat-fotobol.webp
+    thumb: /assets/samples/profilkep-sajat-fotobol-s.webp
+    alt: "Profilkép egy rövid barna hajú, sötét zakót viselő, mosolygó fiatal férfiról életlen irodai háttér előtt"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1254
+    height: 1254
+  - src: /assets/samples/profilkep-sajat-fotobol-v1.webp
+    thumb: /assets/samples/profilkep-sajat-fotobol-v1-s.webp
+    alt: "Profi profilkép egy kitalált, harmincas éveiben járó nőről: vállig érő barna haj, sötétkék blézer fehér felsővel, természetes mosoly, világosszürke stúdióháttér"
+    tool: Gemini
+    note: "más kitöltéssel készült: üzleti, világos háttér (kitalált nő)"
+    width: 1280
+    height: 1280
+  - src: /assets/samples/profilkep-sajat-fotobol-v2.webp
+    thumb: /assets/samples/profilkep-sajat-fotobol-v2-s.webp
+    alt: "Profi profilkép egy kitalált, húszas évei végén járó férfiról: rövid sötét haj, enyhe borosta, mustársárga pulóver, egyszínű türkiz stúdióháttér"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: kreatív szakma, színes háttér (kitalált férfi)"
+    width: 1254
+    height: 1254
+  - src: /assets/samples/profilkep-sajat-fotobol-v3.webp
+    thumb: /assets/samples/profilkep-sajat-fotobol-v3-s.webp
+    alt: "Szabadtéri profilkép egy kitalált, ötvenes éveiben járó nőről: rövid ezüstös haj, bézs ballonkabát, barátságos mosoly, elmosódó zöld park a háttérben"
+    tool: ChatGPT
+    note: "más kitöltéssel készült: szabadtéri, természetes fény (kitalált nő)"
+    width: 1254
+    height: 1254

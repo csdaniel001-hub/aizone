@@ -1,0 +1,61 @@
+title: Fogalmazás és esszé vázlata
+summary: "Üres lap helyett érvekre épülő vázlat: tételmondat, bekezdések sorrendje, példák helye. A szöveget utána te írod meg."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fogalmazás, esszé, érvelés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts megtervezni egy fogalmazást vagy esszét. A szöveget én írom meg; tőled a szerkezethez kérek segítséget.
+
+  A feladat pontos szövege: [FELADAT]
+  Évfolyam, tantárgy, terjedelem: [KERETEK]
+  Amit én gondolok a témáról: [VÉLEMÉNYEM]
+  Példák, olvasmányok, tapasztalatok, amelyeket felhasználhatok: [ANYAGOM]
+
+  Így segíts:
+  1. Fogalmazd meg egy mondatban, mit kér pontosan a feladat, és milyen műfajt vár (érvelés, elemzés, élménybeszámoló).
+  2. A véleményemből készíts két-három lehetséges tételmondatot; válasszak közülük.
+  3. A kiválasztáshoz adj vázlatot: bevezetés, három-négy bekezdés (mindegyiknél egy mondat arról, mit állít, és melyik példám támasztja alá), befejezés.
+  4. Mutasd meg, hol gyenge az érvelésem, és milyen ellenérvre érdemes kitérnem.
+  5. Adj két ötletet a kezdő mondatra, de ne írd meg a bevezetést.
+
+  Bekezdést, kész mondatokat vagy teljes szöveget ne írj. Ha a megadott anyagom kevés egy bekezdéshez, jelezd, hogy oda még példa kell.
+example_input:
+  - field: FELADAT
+    value: "Érvelő fogalmazás: „A közösségi média inkább összeköti vagy inkább elválasztja az embereket?”"
+  - field: KERETEK
+    value: "10. osztály, magyar nyelv, 300-400 szó."
+  - field: VÉLEMÉNYEM
+    value: "Szerintem mindkettő igaz: a távoli barátokkal könnyebb tartani a kapcsolatot, de egy társaságban mindenki a telefonját nézi."
+  - field: ANYAGOM
+    value: "A nagymamámmal videóhívásban beszélünk, mert külföldön él. Az osztálykiránduláson a buszon senki nem beszélgetett. Olvastam, hogy a túl sok görgetés szorongást okozhat."
+example_tool: Claude
+example_output: |
+  **Mit kér a feladat?** Érvelő fogalmazást: állást kell foglalnod, és érvekkel alátámasztanod. A „mindkettő igaz” vélemény is lehet álláspont, de ki kell mondanod, mitől függ.
+
+  **Lehetséges tételmondatok**
+  1. A közösségi média összeköti a távol élőket, de elválasztja azokat, akik egy szobában ülnek.
+  2. Nem az eszköz dönti el, hanem az, hogy mire használjuk.
+
+  **Vázlat (az 1. tételmondathoz)**
+  - Bevezetés: a kérdés felvetése és a tételmondat.
+  - 1. bekezdés: távolság áthidalása. Példa: videóhívás a nagymamával.
+  - 2. bekezdés: jelenlét elvesztése. Példa: az osztálykirándulás busza.
+  - 3. bekezdés: egyéni hatás. Példa: a görgetés és a szorongás. Ide forrás kell: hol olvastad?
+  - Befejezés: mitől függ, hogy melyik hatás érvényesül.
+
+  **Gyenge pont:** a 3. bekezdés csak egy homályos olvasmányélményre épül. **Ellenérv, amire térj ki:** a buszon régen is volt, aki inkább olvasott vagy zenét hallgatott.
+
+  **Kezdő mondat ötletek:** egy konkrét jelenettel (a busz csendje), vagy egy kérdéssel az olvasónak.
+why: |
+  Fogalmazásnál a nehézség ritkán a mondatok megírása, sokkal inkább az, hogy mit állítasz, és milyen sorrendben. A prompt ezért a tételmondattal kezd, és minden bekezdést egy példához köt, mert példa nélkül az érv üres marad.
+
+  A szöveg megírásának tiltása szándékos: így a munka és az érdem is a tiéd.
+pitfalls:
+  - "Ha a modell mégis ír kész bekezdést, ne másold be. A tanárok hamar észreveszik az idegen stílust."
+  - "A felhasznált tényeknek (például kutatási eredménynek) nézz utána, és nevezd meg a forrást."
+follow_ups:
+  - "Megírtam a fogalmazást, itt a szöveg. Adj visszajelzést az érvelésre és a szerkezetre."
+  - "Milyen kötőszavakkal tudom jobban összekapcsolni a bekezdéseket?"

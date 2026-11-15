@@ -1,0 +1,17 @@
+title: "Saját ajánló, főoldal: promptellenőrző"
+active: true
+slot: home_mid
+type: banner
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Ajánló
+headline: "Van már saját promptod?"
+text: "A promptellenőrző megmutatja, mi hiányzik belőle, és hol mondasz ellent magadnak."
+url: /prompt-ellenorzo/
+cta: "Kipróbálom"
+image: ""
+html: ""
+requires_consent: false

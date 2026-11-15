@@ -1,0 +1,65 @@
+title: Excel-képlet magyar Excelre
+summary: "Írd le szavakkal, mit kell kiszámolni, és működő képletet kapsz magyar függvénynevekkel és pontosvesszővel, lépésenkénti magyarázattal és tesztadattal."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [excel, képlet, táblázat, google sheets]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj nekem táblázatkezelő-képletet.
+
+  Program és nyelv: [PROGRAM ÉS NYELV]
+  A táblázat felépítése (oszlopok, mi van bennük, hányadik sortól indulnak az adatok): [TÁBLÁZAT]
+  Két-három mintasor: [MINTASOROK]
+  Amit ki szeretnék számolni: [FELADAT]
+  Hová kerül a képlet: [CÉLCELLA]
+
+  Kérem:
+  1. A képletet másolható formában, a megadott program és nyelv függvényneveivel és argumentumelválasztójával (magyar Excelben pontosvessző, tizedesvessző).
+  2. Rövid magyarázatot: melyik rész mit csinál, belülről kifelé.
+  3. Hogy a mintasorokra mit ad eredményül, hogy ellenőrizni tudjam.
+  4. Mire romlik el: üres cella, szövegként tárolt szám, eltérő dátumformátum; és hogyan védjem ki.
+
+  Ha több megoldás van, a legegyszerűbbet add, és egy mondatban említsd meg a másikat. Ha a leírásom nem egyértelmű, előbb kérdezz. Ha egy függvény csak újabb Excel-verzióban érhető el, jelezd.
+example_input:
+  - field: PROGRAM ÉS NYELV
+    value: "Microsoft 365 Excel, magyar nyelvű"
+  - field: TÁBLÁZAT
+    value: "A oszlop: dátum, B oszlop: értékesítő neve, C oszlop: régió, D oszlop: összeg forintban. Az adatok a 2. sortól a 500. sorig tartanak."
+  - field: MINTASOROK
+    value: "2026.10.03 | Nagy Éva | Dél | 120000; 2026.10.17 | Tóth Pál | Észak | 80000; 2026.11.02 | Nagy Éva | Dél | 50000"
+  - field: FELADAT
+    value: "Nagy Éva októberi eladásainak összege"
+  - field: CÉLCELLA
+    value: "G2"
+example_tool: Claude
+example_output: |
+  **Képlet (G2):**
+
+  ```
+  =SZUMHATÖBB(D2:D500;B2:B500;"Nagy Éva";A2:A500;">="&DÁTUM(2026;10;1);A2:A500;"<"&DÁTUM(2026;11;1))
+  ```
+
+  **Magyarázat**
+  - `SZUMHATÖBB` a D oszlop értékeit adja össze ott, ahol minden feltétel teljesül.
+  - Első feltétel: a B oszlopban „Nagy Éva” áll.
+  - Második és harmadik feltétel: a dátum október 1. vagy későbbi, és november 1. előtti. A `DÁTUM` függvény miatt a képlet nem függ a dátum megjelenítési formátumától.
+
+  **A mintasorokra:** 120 000 (az október 3-i sor). A november 2-i sor kimarad, Tóth Pálé is.
+
+  **Mire romlik el?**
+  - Ha a dátumok szövegként vannak tárolva (balra igazodnak), a feltétel nem találja őket. Ellenőrzés: `=SZÁM(A2)` legyen IGAZ.
+  - Szóköz a név végén („Nagy Éva ”) nem egyezik. Tisztítás: `KIMETSZ`.
+
+  **Másik megoldás:** kimutatással (pivot) ugyanez képlet nélkül megoldható, és minden értékesítőre egyszerre látszik.
+why: |
+  A magyar Excel-felhasználók visszatérő gondja, hogy az AI angol függvénynevet és vesszőt ad, ami magyar beállítás mellett hibát dob. A prompt első mezője ezt előre rendezi.
+
+  A mintasorok kérése a másik fontos rész: a modell így ki tudja számolni, mit kell kapnod, te pedig azonnal látod, ha a képlet mást ad.
+pitfalls:
+  - "A magyar függvénynevek fordítását a modellek néha eltévesztik. Ha #NÉV? hibát kapsz, kezdd el begépelni a függvényt, és az Excel felkínálja a helyes nevet."
+  - "Valódi ügyféladatok helyett kitalált mintasorokat adj meg; a képlethez csak a szerkezet kell."
+follow_ups:
+  - "Alakítsd át úgy, hogy a nevet a F2, a hónapot a F3 cellából vegye."
+  - "Magyarázd el ezt a képletet, amit a kollégámtól kaptam: [illeszd be a képletet]"

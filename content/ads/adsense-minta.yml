@@ -1,0 +1,21 @@
+title: Google AdSense minta (kapcsold be, ha megvan a saját kódod)
+active: false
+slot: content_bottom
+type: code
+pages: [all]
+categories: []
+weight: 1
+start: ""
+end: ""
+label: Hirdetés
+headline: ""
+text: ""
+url: ""
+cta: ""
+image: ""
+# Ide illeszd be a hirdetési egység kódját. A ca-pub és a slot azonosítót cseréld a sajátodra.
+html: |
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0000000000000000" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+# true: csak akkor töltődik be, ha a látogató elfogadta a sütisávot. Ha a Google saját hozzájárulás-kezelőjét használod, állítsd false-ra.
+requires_consent: true

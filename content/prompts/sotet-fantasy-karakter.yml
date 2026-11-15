@@ -1,0 +1,94 @@
+title: Sötét fantasy karakterillusztráció
+seo_title: 'Sötét fantasy karakter: AI képprompt'
+summary: 'Dinamikus, festői hatású illusztráció egy saját sötét fantasy hősről: kaszt, viselet, mozdulat, mágikus effekt és gótikus háttér. Szerepjátékhoz, regényborítóhoz.'
+category: kepgeneralas
+ratio: '3:4'
+level: halado
+tools:
+- midjourney
+- chatgpt
+- gemini
+tags:
+- fantasy
+- karakter
+- illusztráció
+- szerepjáték
+- gótikus
+published: '2026-11-15'
+published_at: '2026-11-15T20:52:05'
+updated: '2026-11-15'
+prompt: |
+  Részletgazdag, festői hatású sötét fantasy karakterillusztráció egy saját, kitalált hősről, egész alakos, dinamikus pózban.
+
+  A KARAKTER: [KARAKTER]
+  VISELET ÉS FEGYVER: [VISELET]
+  MOZDULAT: [MOZDULAT]
+  MÁGIKUS VAGY TERMÉSZETFÖLÖTTI ELEM: [MÁGIA]
+  HÁTTÉR: [HÁTTÉR]
+  SZÍNVILÁG: [SZÍNVILÁG]
+
+  A ruha és a köpeny lobogjon a mozdulat irányában. Erős sziluett, a háttér ködbe vész. Látható ecsetvonások, játékillusztrációk minősége.
+
+  NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
+prompt_en: |
+  Highly detailed, painterly dark fantasy character illustration of an original, fictional hero, full body, in a dynamic pose.
+
+  THE CHARACTER: [KARAKTER]
+  OUTFIT AND WEAPON: [VISELET]
+  MOVEMENT: [MOZDULAT]
+  MAGICAL OR SUPERNATURAL ELEMENT: [MÁGIA]
+  BACKGROUND: [HÁTTÉR]
+  COLOR PALETTE: [SZÍNVILÁG]
+
+  Clothing and coat trail in the direction of the movement. Strong silhouette, background fading into mist. Visible brushwork, game splash art quality.
+
+  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+fields_en:
+- field: KARAKTER
+  label: Character
+  value: a pale, confident gunslinger
+- field: VISELET
+  label: Outfit
+  value: a wide-brimmed hat, a long black coat with tattered edges, chains, an ornate revolver
+- field: MOZDULAT
+  label: Movement
+  value: firing sideways in mid-leap, the other hand reaching forward
+- field: MÁGIA
+  label: Magic
+  value: a towering armored spirit glowing teal behind them
+- field: HÁTTÉR
+  label: Background
+  value: gothic spires and rooftops in smoke
+- field: SZÍNVILÁG
+  label: Palette
+  value: grey-green and black with teal and red accents
+example_input:
+- field: KARAKTER
+  value: sápadt arcú, magabiztos fegyverforgató
+- field: VISELET
+  value: széles karimájú kalap, szakadt szélű hosszú fekete kabát, láncok, díszes revolver
+- field: MOZDULAT
+  value: ugrás közben oldalra lő, a másik keze előrenyúl
+- field: MÁGIA
+  value: mögötte türkizen izzó, páncélos szellemalak magasodik
+- field: HÁTTÉR
+  value: gótikus tornyok és háztetők füstben
+- field: SZÍNVILÁG
+  value: szürkészöld és fekete, türkiz és vörös kiemelésekkel
+why: |
+  A karakterillusztráció a sziluetten és a mozdulaton múlik. A prompt külön kéri a pózt és a természetfölötti elemet, a lobogó ruha pedig azt a lendületet adja, amitől a kép játékgrafikának hat.
+pitfalls:
+- Saját karaktert írj le; létező játék, film vagy könyv szereplőjét és egy konkrét művész stílusát ne kérd név szerint.
+- A kezek, a fegyver és a láncok részletei gyakran hibásak; nagyítva ellenőrizd.
+- Vér és erőszak ábrázolását a legtöbb eszköz korlátozza, és a hirdetési rendszerek sem szeretik.
+follow_ups:
+- Készítsd el ugyanezt három másik színvilággal.
+- Tartsd meg a stílust, de cseréld le a helyszínt.
+images:
+- src: /assets/samples/g-sotet-fantasy-fegyverforgato.webp
+  thumb: /assets/samples/g-sotet-fantasy-fegyverforgato-s.webp
+  alt: Széles karimájú kalapot és szakadt hosszú kabátot viselő alak díszes revolverrel, mögötte türkiz fényű szellemalak, alatta gótikus város
+  tool: Midjourney
+  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  width: 1123
+  height: 1500

@@ -1,0 +1,70 @@
+title: Önéletrajz álláshirdetésre szabva
+summary: "A meglévő önéletrajzodat a konkrét hirdetéshez igazítja: mit emelj ki, mit fogalmazz át, mi hiányzik. Csak a valódi tapasztalatodból dolgozik, kitalálás nélkül."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [önéletrajz, cv, álláskeresés, álláshirdetés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts az önéletrajzomat egy konkrét álláshirdetéshez igazítani.
+
+  Az álláshirdetés szövege:
+  """
+  [ÁLLÁSHIRDETÉS]
+  """
+
+  A jelenlegi önéletrajzom:
+  """
+  [ÖNÉLETRAJZ]
+  """
+
+  Amit még tudnod kell rólam, de nincs benne az önéletrajzban: [TOVÁBBI TAPASZTALAT]
+
+  1. Sorold fel a hirdetés öt legfontosabb elvárását, és mindegyik mellé írd oda, hol látszik ez az önéletrajzomban: jól látszik, benne van, de el van rejtve, vagy hiányzik.
+  2. Az „elrejtett” pontoknál javasolj átfogalmazást: idézd a mostani mondatot, és add meg az új változatot, a hirdetés szóhasználatához közelítve.
+  3. A hiányzó pontoknál ne írj semmit a nevemben. Kérdezz rá, van-e ilyen tapasztalatom, és ha nincs, javasold, hogyan kezeljem ezt őszintén.
+  4. Javasolj sorrendet: mi kerüljön az első harmadba, és mit rövidítsek vagy hagyjak el.
+  5. Írj egy háromsoros szakmai összefoglalót az önéletrajz elejére, kizárólag az igazolható tényekből.
+
+  Szabályok: ne találj ki munkahelyet, eredményt, számot, végzettséget vagy készséget. Ahol szám kellene, és nem adtam meg, írd oda szögletes zárójelben, hogy pótoljam. Ne használj üres jelzőket („dinamikus”, „csapatjátékos”, „proaktív”).
+example_input:
+  - field: ÁLLÁSHIRDETÉS
+    value: "Marketing koordinátor egy webshopnál. Feladatok: hírlevelek összeállítása, közösségi média kezelése, kampányok eredményeinek riportolása. Elvárás: 1-2 év tapasztalat, Meta hirdetéskezelő ismerete, önálló munkavégzés."
+  - field: ÖNÉLETRAJZ
+    value: "2024-től: irodai asszisztens egy sportbolt-hálózatnál. Feladatok: adminisztráció, a cég Facebook-oldalának kezelése, havi hírlevél kiküldése, beszállítói kapcsolattartás. Végzettség: kommunikáció BA."
+  - field: TOVÁBBI TAPASZTALAT
+    value: "A hírlevélre feliratkozók száma másfél év alatt 800-ról 2100-ra nőtt. Kétszer futtattam fizetett Facebook-hirdetést kis kerettel."
+example_tool: Claude
+example_output: |
+  **1. A hirdetés elvárásai**
+
+  | Elvárás | Az önéletrajzodban |
+  |---|---|
+  | Hírlevelek összeállítása | Benne van, de el van rejtve („havi hírlevél kiküldése”) |
+  | Közösségi média kezelése | Benne van, részletek nélkül |
+  | Kampányriport | Hiányzik |
+  | Meta hirdetéskezelő | Hiányzik az önéletrajzból, de említetted |
+  | Önálló munkavégzés | Nem látszik |
+
+  **2. Átfogalmazás**
+  - *Most:* „havi hírlevél kiküldése”
+    *Javaslat:* „A havi hírlevél önálló összeállítása és kiküldése; a feliratkozók száma másfél év alatt 800-ról 2100-ra nőtt.”
+  - *Most:* „a cég Facebook-oldalának kezelése”
+    *Javaslat:* „A cég Facebook-oldalának önálló kezelése, két fizetett kampány futtatása a Meta hirdetéskezelőben [keret és eredmény, ha megvan].”
+
+  **3. Kérdés a hiányzó ponthoz**
+  Készítettél valaha összefoglalót a hírlevelek vagy a posztok eredményeiről, akár csak a vezetődnek, e-mailben? Ha igen, az riportolásnak számít. Ha nem, ne írjuk bele; az interjún elmondhatod, hogy a számokat követted, és ezt szívesen tanulnád tovább.
+
+  **5. Szakmai összefoglaló**
+  Kommunikáció szakos végzettséggel másfél éve önállóan viszem egy sportbolt-hálózat hírlevelét és Facebook-oldalát. A feliratkozók száma ez idő alatt 800-ról 2100-ra nőtt. Marketing koordinátorként ezt a munkát szeretném főállásban, kampányszinten folytatni.
+why: |
+  A legtöbb önéletrajzban megvan a kért tapasztalat, csak más szavakkal és rossz helyen. A prompt első lépése ezt teszi láthatóvá egy táblázatban, a második a hirdetés nyelvére fordítja.
+
+  A harmadik lépés a legfontosabb: a hiányzó pontnál a modell kérdez, és nem ír helyetted. Ami így kerül az önéletrajzba, azt az interjún is meg tudod védeni.
+pitfalls:
+  - "Az önéletrajzodból töröld a lakcímet, a születési dátumot és az azonosítókat, mielőtt beilleszted. A feladathoz nincs rájuk szükség."
+  - "Ne küldd el a szöveget ellenőrzés nélkül. Minden mondatról tudnod kell példát mondani, ha rákérdeznek."
+follow_ups:
+  - "Írd át a teljes szakmai tapasztalat részt a javaslatok alapján, egy oldalra."
+  - "Milyen három kérdést fognak feltenni az interjún a gyenge pontjaimról, és hogyan válaszoljak őszintén?"

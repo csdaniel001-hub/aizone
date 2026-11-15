@@ -1,0 +1,65 @@
+title: Rövid videó forgatókönyve
+summary: "Reels-, TikTok- vagy Shorts-videó másodpercre bontva: az első három másodperc, ami megfogja a nézőt, a látvány, a szöveg és a feliratok."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [videó, reels, tiktok, forgatókönyv]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj forgatókönyvet egy rövid, álló formátumú videóhoz.
+
+  A videó témája és egyetlen üzenete: [ÜZENET]
+  Ki beszél vagy szerepel, és mivel veszünk fel: [SZEREPLŐ]
+  Kinek szól: [NÉZŐK]
+  Hossz és platform: [HOSSZ]
+  Mit tegyen a néző a végén: [CÉL]
+
+  A forgatókönyv táblázatban: időkód, mi látszik, mit mondunk, képernyőfelirat.
+
+  Szabályok:
+  - Az első 3 másodperc fogja meg a nézőt: a néző problémája vagy a végeredmény, bemutatkozás és köszönés nélkül. Adj rá három változatot.
+  - 3-5 másodpercenként változzon a kép (vágás, közeli, más szög, kézben tartott tárgy).
+  - A kimondott szöveg élőbeszéd, rövid mondatokkal; a teljes szöveg férjen bele a megadott időbe (másodpercenként nagyjából két és fél szó).
+  - A felirat nem ismétli szó szerint a beszédet, hanem a lényeget emeli ki 3-5 szóban.
+  - A végén egyetlen felszólítás.
+
+  A forgatókönyv után adj egy listát: mit kell előkészíteni a forgatáshoz, és milyen hibát kerüljek el felvétel közben.
+example_input:
+  - field: ÜZENET
+    value: "A cserepes bazsalikom azért pusztul el, mert túlöntözik; alulról kell itatni."
+  - field: SZEREPLŐ
+    value: "Én, a kertészet tulajdonosa, telefonnal, a pult mögött."
+  - field: NÉZŐK
+    value: "Hobbikertészek és akik a konyhában tartanak fűszernövényt."
+  - field: HOSSZ
+    value: "30 másodperc, Instagram Reels."
+  - field: CÉL
+    value: "Mentse el a videót."
+example_tool: Claude
+example_output: |
+  **Nyitómondatok**
+  1. „Ezért halt meg a bazsalikomod egy hét alatt.”
+  2. (Kókadt növény közelről) „Nem a napfény hiányzik neki.”
+  3. „Egy mozdulat, amivel hónapokig él a bolti bazsalikom.”
+
+  | Idő | Kép | Szöveg | Felirat |
+  |---|---|---|---|
+  | 0-3 mp | Közeli egy kókadt bazsalikomról | „Ezért halt meg a bazsalikomod egy hét alatt.” | Egy hét alatt vége? |
+  | 3-8 mp | Te a pult mögött, a kezedben a cserép | „A legtöbben felülről öntözik, minden nap. Ettől a gyökér megrothad.” | Túlöntözés |
+  | 8-15 mp | Felülnézet: a cserepet egy tál vízbe teszed | „Állítsd inkább tíz percre egy ujjnyi vízbe. Annyit iszik, amennyi kell neki.” | Alulról itasd |
+  | 15-23 mp | Közeli: megnyomod a földet az ujjaddal | „Akkor öntözz újra, ha a föld teteje száraz.” | Ujjpróba |
+  | 23-30 mp | Egészséges, dús növény, te mosolyogsz | „Mentsd el, mielőtt megveszed a következőt.” | Mentsd el |
+
+  **Előkészítés:** egy kókadt és egy egészséges növény, egy tál víz, természetes fény az ablak mellett.
+  **Kerüld:** a hosszú bevezetőt és a háttérzajt. A szöveget mondd el egyben, és vágásnál rövidíts.
+why: |
+  A rövid videók sorsa az első három másodpercben dől el, ezért a prompt külön, három változatban kéri a nyitómondatot. A táblázat négy oszlopa a forgatást is megkönnyíti: egyszerre látod, mit kell felvenni és mit kell mondani.
+
+  A szószám-korlát a leggyakoribb hibát előzi meg: a túl hosszú szöveget, amely nem fér bele harminc másodpercbe.
+pitfalls:
+  - "Mondd el hangosan, stopperrel. A leírt szöveg szinte mindig hosszabb, mint amilyennek tűnik."
+  - "A szakmai állításokért te felelsz. Amit a modell tesz hozzá a témádhoz, azt ellenőrizd, mielőtt kamerába mondod."
+follow_ups:
+  - "Írd át 15 másodpercesre, csak a nyitómondat és a megoldás maradjon."
+  - "Adj öt további videóötletet ugyanebből a témakörből, egy-egy mondatban."

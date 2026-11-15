@@ -1,0 +1,61 @@
+title: Negatív értékelés megválaszolása
+summary: "Nyilvános válasz egy rossz Google- vagy Facebook-értékelésre: higgadt, rövid, a leendő vevőknek is szól, és nem megy bele vitába vagy személyes adatok kiadásába."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [értékelés, vélemény, google, hírnév]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj nyilvános választ egy negatív értékelésre.
+
+  Hol jelent meg, és hány csillagos: [PLATFORM ÉS ÉRTÉKELÉS]
+  Az értékelés szövege:
+  """
+  [ÉRTÉKELÉS SZÖVEGE]
+  """
+  Amit az esetről tudunk: [TÉNYEK]
+  Jogos-e a kritika, részben vagy egészben: [JOGOS-E]
+  Amit azóta változtattunk, vagy amit fel tudunk ajánlani: [MEGOLDÁS]
+  Hogyan érhet el minket közvetlenül: [ELÉRHETŐSÉG]
+
+  A válasz szerkezete, legfeljebb 80 szó:
+  1. Köszönd meg a visszajelzést, és nevezd meg a konkrét gondot.
+  2. Ha jogos: ismerd el röviden, és mondd el, mit változtattunk. Ha nem jogos: mondd el higgadtan a tényeket egy mondatban, vádaskodás és irónia nélkül.
+  3. Hívd közvetlen egyeztetésre a megadott elérhetőségen.
+
+  Szabályok: a választ a leendő vevők is olvassák, nekik is szóljon. Ne adj ki személyes adatot vagy rendelési részletet. Ne vitatkozz, ne minősítsd az értékelőt, ne kérd az értékelés törlését. Ne ajánlj nyilvánosan kompenzációt. Ne használj sablonmondatot.
+
+  Adj két változatot: egy tárgyszerűt és egy melegebb hangút. Utána írd meg egy mondatban, érdemes-e egyáltalán válaszolni, vagy jobb jelenteni az értékelést (például ha sértő vagy nyilvánvalóan hamis).
+example_input:
+  - field: PLATFORM ÉS ÉRTÉKELÉS
+    value: "Google, 1 csillag"
+  - field: ÉRTÉKELÉS SZÖVEGE
+    value: "40 percet vártunk az ételre szombat este, a pincér ránk se nézett. Soha többet."
+  - field: TÉNYEK
+    value: "Azon a szombaton két felszolgáló betegség miatt hiányzott, tele volt az étterem"
+  - field: JOGOS-E
+    value: "Igen, a várakozás tényleg hosszú volt, és nem szóltunk előre"
+  - field: MEGOLDÁS
+    value: "Azóta beugrós felszolgálót szerződtettünk hétvégére, és telt háznál érkezéskor jelezzük a várható várakozási időt"
+  - field: ELÉRHETŐSÉG
+    value: "E-mail: az étterem központi címe"
+example_tool: Claude
+example_output: |
+  **Tárgyszerű változat**
+  Köszönjük, hogy megírta. A 40 perces várakozás és a figyelem hiánya valóban hiba volt: aznap este két kollégánk hiányzott, és erről érkezéskor szólnunk kellett volna. Azóta hétvégére beugrós felszolgálóval dolgozunk, telt háznál pedig előre jelezzük a várakozási időt. Ha ad még egy esélyt, kérjük, írjon nekünk e-mailben, hogy személyesen fogadhassuk.
+
+  **Melegebb változat**
+  Sajnáljuk, hogy így alakult a szombat estéjük, és köszönjük, hogy őszintén megírta. Igaza van: negyven perc sok, és senkinek sem jó, ha közben rá sem néznek. Aznap két kollégánk hiányzott, de ez nem mentség; szólnunk kellett volna. Azóta változtattunk a hétvégi beosztáson. Szeretnénk jóvátenni: írjon nekünk e-mailben, és megbeszéljük.
+
+  **Érdemes válaszolni?** Igen. Az értékelés konkrét és jogos, a válasz pedig megmutatja a többi olvasónak, hogy változtattatok.
+why: |
+  A nyilvános válasz valódi közönsége a következő száz ember, aki elolvassa az értékeléseket. A prompt ezért rövid, higgadt szöveget kér, amely megmutatja, mit tanultatok az esetből, és a részleteket privát csatornára tereli.
+
+  A tiltólista azokat a hibákat zárja ki, amelyekből a legnagyobb baj lesz: a vitát, a személyes adatok kiadását és a nyilvánosan felajánlott kompenzációt.
+pitfalls:
+  - "Ne válaszolj dühösen, aznap este. Írasd meg a választ, aludj rá egyet, és másnap küldd el."
+  - "Ha az értékelés sértő, valótlan vagy nem a vállalkozásodról szól, a platform jelentési lehetőségét használd; a válasz ilyenkor ronthat a helyzeten."
+follow_ups:
+  - "Írj választ egy ötcsillagos értékelésre is, ami nem sablonos köszönet."
+  - "Az elmúlt hónap negatív értékelései alapján mi a három visszatérő gond? [illeszd be az értékeléseket]"

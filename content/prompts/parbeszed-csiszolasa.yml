@@ -1,0 +1,86 @@
+title: Párbeszéd csiszolása
+summary: "A szereplőid túl szépen, túl egyformán vagy túl nyíltan beszélnek? A prompt megmutatja, hol hangzik írottnak a párbeszéd, hol mond ki túl sokat, és hogyan különüljenek el a hangok."
+category: regenyiras
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [regényírás, párbeszéd, szerkesztés, hang, stílus]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Adj visszajelzést az alábbi párbeszédre. A szöveg az enyém; mutasd meg a gyenge pontokat, és csak mintaként írj át egy-két sort.
+
+  A párbeszéd:
+  """
+  [PÁRBESZÉD]
+  """
+  Kik beszélnek, és mi a viszonyuk: [SZEREPLŐK]
+  Mit akar az egyik, mit a másik ebben a jelenetben: [SZÁNDÉKOK]
+  Amit egyikük sem mond ki, de ott van a levegőben: [KIMONDATLAN]
+  Kor, helyszín, nyelvi közeg: [KÖZEG]
+
+  Kérem:
+  1. Jelöld meg idézettel azokat a sorokat, ahol a szereplő kimondja, amit érez vagy akar, pedig egy valódi ember ilyenkor kerülgetné.
+  2. Hol magyaráz a párbeszéd az olvasónak (a szereplők olyat mondanak egymásnak, amit mindketten tudnak)?
+  3. Külön hang: le lehetne-e takarni a neveket, és tudnám-e, ki beszél? Mondd meg, miben különbözhetne a két szereplő beszéde (mondathossz, szókincs, ki kérdez, ki tér ki).
+  4. Ritmus: hol túl szabályos a váltakozás; hol lehetne félbeszakítás, hallgatás, kitérő válasz.
+  5. A mondta-igék és határozók: hol fölösleges a „mondta dühösen” típusú megjegyzés, mert a mondatból úgyis kiderül.
+  6. Hol hangzik írottnak: túl teljes mondatok, túl választékos szavak ehhez a szereplőhöz.
+  7. Mutass mintát két soron: az eredeti és egy változat, amely elhallgat valamit.
+
+  A szereplők stílusát ne egységesítsd, és ne tedd őket szellemesebbé, mint amilyenek. Tájszólást, szlenget csak akkor javasolj, ha megadtam a közeget. A végén kérdezz hármat, ami segít az átírásban.
+example_input:
+  - field: PÁRBESZÉD
+    value: "– Gábor, beszélnünk kell az alapító naplójáról, amit a múlt héten találtam a Horváth-hagyatékban. – Milyen naplóról beszélsz, Anna? – Arról, amelyből kiderül, hogy az ősünk nem megmentette a falut, hanem elárulta. Nagyon félek attól, mi lesz, ha ez kiderül. – Én is aggódom, de az évforduló három hét múlva lesz, és nem engedhetem meg, hogy ez tönkretegye, amiért dolgoztam. – Értem, hogy neked ez fontos, de szerintem az igazság fontosabb – mondta Anna határozottan."
+  - field: SZEREPLŐK
+    value: "Anna levéltáros és Gábor polgármester, unokatestvérek, gyerekkoruk óta ismerik egymást"
+  - field: SZÁNDÉKOK
+    value: "Anna azt szeretné, hogy Gábor mondja meg, mit tegyen; Gábor azt, hogy a napló eltűnjön, de ne neki kelljen kimondania"
+  - field: KIMONDATLAN
+    value: "Gábor mindig megvédte Annát gyerekkorukban, és most ezt a tartozást hajtja be"
+  - field: KÖZEG
+    value: "Mai dunántúli kisváros, mindketten ötvenesek, tegeződnek"
+example_tool: Claude
+example_output: |
+  **Túl nyíltan kimondva**
+  - „Nagyon félek attól, mi lesz, ha ez kiderül.”
+  - „nem engedhetem meg, hogy ez tönkretegye, amiért dolgoztam”: a megadott szándék szerint Gábor éppen ezt nem akarja kimondani.
+  - „szerintem az igazság fontosabb”: Anna a szándéka szerint nem állást foglal, hanem döntést vár.
+
+  **Magyarázat az olvasónak**
+  - „az alapító naplójáról, amit a múlt héten találtam a Horváth-hagyatékban”: Gábornak nem így mondaná, az olvasó pedig már tudja.
+  - „az évforduló három hét múlva lesz”: mindketten tudják.
+
+  **Külön hang:** a nevek letakarásával nem lehetne megkülönböztetni őket; mindketten teljes, kiegyensúlyozott mondatokban beszélnek. Lehetőség: Anna pontos, körülményes, kérdésbe csomagol; Gábor rövid, gyakorlatias, témát vált, és Annát a becenevén szólítja, amikor nyomást gyakorol.
+
+  **Ritmus:** hat sor, szabályosan váltakozva, mindenki végigmondja a mondatát. Hiányzik egy hallgatás és egy kitérő.
+
+  **Fölösleges:** „mondta Anna határozottan”. Ráadásul a megszólítások („Gábor,” „Anna?”) írottá teszik; két unokatestvér négyszemközt ritkán mondja ki a másik nevét.
+
+  **Minta két soron**
+
+  *Eredeti:*
+  – Én is aggódom, de az évforduló három hét múlva lesz, és nem engedhetem meg, hogy ez tönkretegye, amiért dolgoztam.
+
+  *Változat:*
+  – Ki látta még?
+  – Senki.
+  – Akkor jó. – Gábor az ablakhoz ment, lenézett a térre, ahol már állt az emelvény váza. – Emlékszel, amikor leestél a Szabóék diófájáról?
+
+  **Kérdések**
+  1. Mi az a gyerekkori emlék, amellyel Gábor a tartozásra utal, anélkül hogy kimondaná?
+  2. Hogyan kér Anna döntést úgy, hogy ne kelljen kérnie?
+  3. Ki hagyja abba előbb a beszélgetést, és mivel?
+why: |
+  A gyenge párbeszédben a szereplők azt mondják, amit gondolnak. Az erősben mást mondanak, és az olvasó a kettő közti résből érti meg a helyzetet. A prompt ezért elkéri a szándékokat és a kimondatlan tartalmat, majd ezekhez méri a sorokat.
+
+  A mintaváltozat azt mutatja meg, hogyan lehet a nyomást egy kérdéssel és egy emlékkel érzékeltetni, de csak két soron: a többit neked kell megtalálnod a saját hangodon.
+pitfalls:
+  - "A modell párbeszédei hajlamosak túl csiszoltak és szellemesek lenni. A valódi beszéd töredezettebb; ne hagyd, hogy mindenki riposztokban beszéljen."
+  - "A mintasorokat ne emeld át változtatás nélkül; a szereplőid a te fejedben szólalnak meg hitelesen."
+  - "A magyar párbeszédjelölés (gondolatjel) szabályait a végső kéziratban nézd át; a modell következetlen lehet benne."
+tool_tips:
+  - tool: ChatGPT és Gemini hangmóddal
+    tip: "Olvasd fel hangosan a párbeszédet. Ami kimondva furcsán hangzik, az leírva is az."
+follow_ups:
+  - "Átírtam: [PÁRBESZÉD]. Meg lehet már különböztetni a két hangot név nélkül?"
+  - "Hogyan jelezzem a hallgatást és a félbeszakítást úgy, hogy ne legyen modoros?"

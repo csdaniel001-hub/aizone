@@ -1,0 +1,60 @@
+title: Nehéz ügyfélhívás forgatókönyve
+summary: "Felkészülés dühös vagy csalódott ügyfél visszahívására: nyitómondat, a meghallgatás lépései, amit ígérhetsz, és amit nem."
+category: ugyfelszolgalat
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [telefonos ügyfélszolgálat, panaszkezelés, deeszkaláció]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy nehéz ügyfélhívásra. Tapasztalt ügyfélszolgálati vezetőként adj forgatókönyvet, amely mondatokat is tartalmaz, de nem hangzik betanultnak.
+
+  Mi történt, tényszerűen: [ESET]
+  Mit tudok az ügyfél állapotáról és korábbi megkereséseiről: [ÜGYFÉL]
+  Amit felajánlhatok, és ami a hatáskörömön kívül esik: [MOZGÁSTÉR]
+  A hívás célja: [CÉL]
+
+  A forgatókönyv:
+  1. Nyitás: két mondat, amelyben megmondom, ki vagyok, miért hívom, és hogy végig fogom hallgatni.
+  2. Meghallgatás: három kérdés, amellyel megértem, mi a legnagyobb gondja. Jelöld, mikor kell csendben maradnom.
+  3. Elismerés: két mondat, amely elismeri a kellemetlenséget anélkül, hogy olyan hibát vállalnék magamra, ami nem bizonyított.
+  4. Megoldás: hogyan mondom el, mit tudok tenni, és mit nem, kerülve a „sajnos a szabályzat szerint” fordulatot.
+  5. Három nehéz reakció (kiabál, a vezetőt kéri, jogi lépéssel fenyeget), és mit mondok rájuk.
+  6. Zárás: mit foglalok össze, és mit ígérek pontos időponttal.
+
+  Csak olyan kompenzációt vagy határidőt írj a szövegbe, amely a megadott mozgástérben szerepel.
+example_input:
+  - field: ESET
+    value: "Az ügyfél mosógépét kétszer próbáltuk kiszállítani, mindkétszer elmaradt értesítés nélkül; két szabadnapot vett ki miatta."
+  - field: ÜGYFÉL
+    value: "Háromszor írt e-mailt, az utolsó nagyon indulatos. Eddig csak sablonválaszt kapott."
+  - field: MOZGÁSTÉR
+    value: "Ingyenes szállítás és beüzemelés, 10 000 Ft értékű kupon, választható kétórás idősáv szombaton is. A vételárból nem engedhetek."
+  - field: CÉL
+    value: "Új, biztos szállítási időpont, és az ügyfél ne mondja le a rendelést."
+example_tool: Claude
+example_output: |
+  **1. Nyitás**
+  „Jó napot kívánok, Kovács Petra vagyok a vevőszolgálattól. Azért hívom, mert kétszer nem érkezett meg a mosógépe, és ezt szeretném rendbe tenni. Előbb szívesen meghallgatnám, hogyan élte ezt meg.”
+
+  **2. Meghallgatás** (itt hallgass, ne szakítsd félbe, akkor sem, ha téved egy részletben)
+  - „Mi okozta Önnek a legnagyobb gondot ebben?”
+  - „Mikorra lenne a leginkább szüksége a gépre?”
+
+  **3. Elismerés**
+  „Kétszer vett ki szabadnapot, és egyikszer sem kapott értesítést. Ez a mi hibánk, és megértem, hogy dühös.”
+
+  **4. Megoldás**
+  „A következőt tudom biztosan vállalni: Ön választ egy kétórás idősávot, akár szombaton, a szállítást és a beüzemelést pedig mi álljuk. Emellett küldök egy 10 000 forintos kupont. A vételárból nem tudok engedni, ezt őszintén megmondom.”
+
+  **5. Ha a vezetőt kéri:** „Természetesen kapcsolom. Annyit kérek, hogy előtte rögzíthessem az új időpontot, hogy a gép addig is biztosan megérkezzen.” [...]
+why: |
+  Nehéz hívásnál a legtöbben rögtön megoldást kínálnak, pedig a dühös ügyfél előbb azt akarja, hogy meghallgassák. A forgatókönyv sorrendje ezért kötött: meghallgatás, elismerés, és csak utána megoldás.
+
+  A mozgástér mezője védi meg attól, hogy a szöveg olyat ígérjen, amit nem tudsz teljesíteni. A példában a modell ki is mondatja veled, mit nem tudsz megadni.
+pitfalls:
+  - "Ne olvasd fel. A mondatok kapaszkodók; a saját szavaiddal mondd el, különben gépiesnek hat."
+  - "Fenyegetés, jogi lépés vagy sértő hangnem esetén a céged eljárásrendje az irányadó, nem ez a forgatókönyv."
+follow_ups:
+  - "Játsszuk el a hívást: te vagy az ügyfél, kezdj indulatosan."
+  - "Írd meg a hívás utáni összefoglaló e-mailt a megbeszélt időponttal."

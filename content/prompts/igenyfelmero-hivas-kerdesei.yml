@@ -1,0 +1,64 @@
+title: Igényfelmérő hívás kérdései
+summary: "Felkészülés az első ügyfélhívásra: kérdések a helyzetről, a probléma áráról, a döntés menetéről és a keretről, logikus sorrendben, kihallgatás-hangulat nélkül."
+category: ertekesites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [igényfelmérés, hívás, kérdések, b2b]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Készíts fel egy 30 perces igényfelmérő hívásra egy leendő ügyféllel.
+
+  Amit kínálok: [SZOLGÁLTATÁS]
+  Amit az ügyfélről eddig tudok: [ÜGYFÉL]
+  Miért keresett meg, vagy miért kerestem meg: [ELŐZMÉNY]
+  Amit a hívás végére tudnom kell ahhoz, hogy jó ajánlatot adjak: [SZÜKSÉGES INFORMÁCIÓ]
+
+  Állíts össze kérdéssort négy blokkban:
+  1. Helyzet: hogyan csinálják most (legfeljebb 3 kérdés).
+  2. Probléma és tét: mi nem működik, mibe kerül ez nekik időben vagy pénzben (3-4 kérdés).
+  3. Döntés: ki dönt, mi alapján, mikorra (2-3 kérdés).
+  4. Keret és következő lépés (2 kérdés).
+
+  Minden kérdés nyitott legyen, élőbeszédben kimondható, és ne lehessen rá igennel vagy nemmel felelni. Minden blokkhoz adj egy mélyítő kérdést arra az esetre, ha a válasz felszínes.
+
+  Írd meg azt is: a nyitó mondatot, amivel elmondom a hívás menetét; és két figyelmeztető jelet, amelyeknél érdemes udvariasan kiszállni. Ne írj termékbemutatót, és ne adj a számba olyan állítást az ügyfélről, amit nem adtam meg.
+example_input:
+  - field: SZOLGÁLTATÁS
+    value: "Webshopok ügyfélszolgálatának kiszervezése (e-mail és chat), magyar nyelven"
+  - field: ÜGYFÉL
+    value: "Sportruházati webshop, kb. 15 fő, a honlapjuk szerint hétköznap 9-17 között válaszolnak"
+  - field: ELŐZMÉNY
+    value: "Ők töltötték ki az érdeklődő űrlapot, a megjegyzésben: „szezonban nem bírjuk”"
+  - field: SZÜKSÉGES INFORMÁCIÓ
+    value: "Havi megkeresésszám, csúcsidőszakok, milyen rendszert használnak, ki dönt"
+example_tool: Claude
+example_output: |
+  **Nyitó mondat**
+  „Az első húsz percben szeretném megérteni, hogyan működik most Önöknél az ügyfélszolgálat. A végén elmondom, látok-e olyat, amiben segíteni tudunk, és ha nem, azt is megmondom.”
+
+  **1. Helyzet**
+  - Hogyan néz ki most egy átlagos nap az ügyfélszolgálaton?
+  - Milyen csatornákon érkeznek a megkeresések, és milyen rendszerben kezelik őket?
+  - *Mélyítő:* Végigvezetne egy tegnapi megkeresés útján az elejétől a végéig?
+
+  **2. Probléma és tét**
+  - Az űrlapon azt írták, szezonban nem bírják. Mi történik olyankor pontosan?
+  - Mi lett a következménye legutóbb, amikor torlódtak a válaszok?
+  - *Mélyítő:* Ha ezt számokban kellene kifejezni, mibe került?
+
+  [...]
+
+  **Figyelmeztető jelek**
+  - Nem tudják megmondani, ki dönt, és a döntéshozó nem érhető el.
+  - Csak árat kérnek, a jelenlegi működésről nem akarnak beszélni.
+why: |
+  Az első hívás akkor sikeres, ha te kérdezel és az ügyfél beszél. A négy blokk sorrendje a bizalom felépülését követi: a keretről csak a végén esik szó, amikor a tét már kiderült.
+
+  A mélyítő kérdések és a figyelmeztető jelek azt a két helyzetet kezelik, ahol a hívások félre szoktak menni: a felszínes válaszokat, és azt az ügyfelet, akire kár több időt szánni.
+pitfalls:
+  - "Ne olvasd fel a listát. Válassz ki blokkonként egy-két kérdést, a többit a válaszok alapján tedd fel."
+  - "A hívásról készült jegyzetbe ne kerüljön olyan személyes adat, amire az ajánlathoz nincs szükség."
+follow_ups:
+  - "A hívás jegyzetei alapján foglald össze az ügyfél helyzetét öt pontban, és írd meg, mi hiányzik még az ajánlathoz."
+  - "Írj a hívás utánra egy háromsoros köszönő e-mailt a megbeszélt következő lépéssel."

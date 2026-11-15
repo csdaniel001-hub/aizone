@@ -1,0 +1,68 @@
+title: Lakáshirdetés megírása
+summary: "Eladó vagy kiadó ingatlan hirdetése, amely tényekkel indul, az érdeklődő kérdéseire felel, és nem ígér olyat, amit a lakás nem tud."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ingatlan, hirdetés, albérlet]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj ingatlanhirdetést. Olyan stílusban, ahogy egy korrekt tulajdonos mutatná be a lakását: konkrétan, túlzások nélkül.
+
+  Eladó vagy kiadó, és milyen ingatlan: [INGATLAN]
+  Alapadatok (alapterület, szobák, emelet, állapot, fűtés, rezsi): [ADATOK]
+  Elhelyezkedés és környék: [KÖRNYÉK]
+  Amit a legjobban szeretek benne, és ami a hátránya: [ERŐSSÉGEK ÉS GYENGÉK]
+  Kinek való leginkább: [CÉLCSOPORT]
+  Ár és feltételek: [FELTÉTELEK]
+
+  Készíts:
+  1. Három címsort, legfeljebb 60 karakterben, a legfontosabb adattal és egy valódi előnnyel.
+  2. A hirdetés szövegét 120-160 szóban: az első mondat mondja meg, mi ez, és kinek való; utána a lakás, a környék, a feltételek.
+  3. Felsorolást a kemény adatokról.
+  4. Egy őszinte mondatot a hátrányról, előnyös, de igaz megfogalmazásban.
+  5. Listát arról, milyen fotók kellenek, és milyen sorrendben.
+
+  Ne használd ezeket: „igényes”, „ritka lehetőség”, „azonnal lecsapnak rá”, „álomotthon”. Csak a megadott adatokból dolgozz; alapterületet, távolságot vagy felszereltséget ne találj ki.
+example_input:
+  - field: INGATLAN
+    value: "Kiadó tégla lakás."
+  - field: ADATOK
+    value: "48 nm, másfél szoba, 2. emelet, lift nincs, cirkó, új ablakok, a fürdő régi, de tiszta. Rezsi télen kb. 45 ezer, nyáron 20 ezer Ft."
+  - field: KÖRNYÉK
+    value: "Szeged, Felsőváros, 5 perc séta a villamoshoz, a ház mögött játszótér, a közelben nagy bevásárlóközpont."
+  - field: ERŐSSÉGEK ÉS GYENGÉK
+    value: "Nagyon világos, csendes belső udvarra néz. Hátrány: nincs erkély, és a fürdőszoba kicsi."
+  - field: CÉLCSOPORT
+    value: "Egyedülálló vagy pár, nemdohányzó."
+  - field: FELTÉTELEK
+    value: "140 000 Ft/hó + rezsi, két hónap kaució, legalább egy évre, kisállat megbeszélés szerint."
+example_tool: Claude
+example_output: |
+  **Címsorok**
+  1. Világos, csendes másfél szobás téglalakás Felsővároson
+  2. Kiadó 48 nm-es lakás, 5 percre a villamostól
+  3. Belső udvarra néző, cirkós lakás párnak vagy egyedülállónak
+
+  **Hirdetés**
+  Kiadó egy 48 négyzetméteres, másfél szobás téglalakás Szeged-Felsővároson, egy vagy két fő részére.
+
+  A lakás a második emeleten van, belső udvarra néz, ezért napközben világos, éjjel pedig csendes. Az ablakok újak, a fűtés cirkó, így a rezsi kiszámítható: télen nagyjából 45 ezer, nyáron 20 ezer forint. A fürdőszoba kicsi és régebbi, de tiszta és jól használható.
+
+  A villamosmegálló öt perc séta, a közelben nagy bevásárlóközpont, a ház mögött játszótér található.
+
+  A bérleti díj 140 000 Ft havonta, plusz rezsi. Két hónap kauciót kérek, a szerződés legalább egy évre szól. Nemdohányzó bérlőt keresek; kisállat megbeszélés szerint.
+
+  **Őszintén:** a házban nincs lift, a lakásnak pedig nincs erkélye; cserébe csendes, és a játszótér egy percre van.
+
+  **Fotók sorrendben:** nappali az ablak felől, félszoba, konyha, fürdő, a kilátás az udvarra, a ház bejárata.
+why: |
+  Az ingatlanhirdetések tele vannak ugyanazokkal a jelzőkkel, ezért az érdeklődők átugorják őket, és az adatokat keresik. Ez a prompt megfordítja a sorrendet: tényekkel kezd, a jelzőket pedig tiltólistára teszi.
+
+  A hátrány kimondása időt spórol: nem jön el megnézni az, akinek a lift vagy az erkély alapfeltétel.
+pitfalls:
+  - "A pontos címet, a nevedet és a telefonszámodat ne add meg a modellnek; ezeket a hirdetési oldalon írod be."
+  - "Az alapterület és a rezsi legyen pontos. A valótlan adat nemcsak csalódást okoz, hanem vitához is vezethet."
+follow_ups:
+  - "Írd meg rövidebben, 60 szóban, közösségi csoportba."
+  - "Milyen kérdéseket tegyek fel a jelentkezőknek, mielőtt megmutatom a lakást?"

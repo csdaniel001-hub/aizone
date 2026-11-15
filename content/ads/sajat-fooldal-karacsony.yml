@@ -1,0 +1,17 @@
+title: "Szezonális ajánló, főoldal: karácsonyi promptok (dec. 26-ig)"
+active: true
+slot: home_mid
+type: banner
+pages: [home]
+categories: []
+weight: 6
+start: "2026-11-15"
+end: "2026-12-26"
+label: Ünnepi ajánló
+headline: "Karácsonyi promptok: ajándék, menü, üdvözlet"
+text: "Ajándéklista a keretedből, ünnepi menü ütemtervvel, adventi naptár és levél a Jézuskától."
+url: /temak/unnepek/
+cta: "Megnézem"
+image: "/assets/topics/unnepek.png"
+html: ""
+requires_consent: false

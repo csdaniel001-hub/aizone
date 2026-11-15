@@ -1,0 +1,60 @@
+title: Nehéz visszajelzés előkészítése
+summary: "Kritikus visszajelzést kell adnod egy kollégának? A prompt segít tényekre építeni, megírja a nyitómondatokat, és felkészít a várható reakciókra."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [visszajelzés, vezetés, beszélgetés, csapat]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Segíts felkészülni egy nehéz visszajelző beszélgetésre. Nem kész szöveget akarok felolvasni, hanem tudni, mit mondok és milyen sorrendben.
+
+  A kolléga szerepe, és mióta dolgozunk együtt (név nélkül): [KOLLÉGA]
+  Mi történt pontosan, mikor, hányszor: [MEGFIGYELT VISELKEDÉS]
+  Milyen hatása volt a csapatra, az ügyfélre, a munkára: [HATÁS]
+  Amit eddig tettem vagy mondtam az ügyben: [ELŐZMÉNY]
+  Amit a beszélgetés végére el akarok érni: [CÉL]
+
+  1. Nézd át, amit leírtam. Jelöld meg, ha valami megfigyelés helyett minősítés vagy feltételezés a szándékról (például „hanyag”, „nem érdekli”), és javasolj helyette megfigyelhető megfogalmazást.
+  2. Írd meg a beszélgetés első 3-4 mondatát: konkrét helyzet, viselkedés, hatás, majd egy nyitott kérdés, ami a kollégának adja a szót.
+  3. Sorold fel a három legvalószínűbb reakciót (például védekezés, magyarázat külső okkal, hallgatás), és mindegyikhez egy mondatot, amivel a beszélgetést a megoldás felé viszem, vita nélkül.
+  4. Javasolj egy konkrét, ellenőrizhető megállapodást a végére, határidővel.
+
+  Szabályok: tisztelettudó, egyenes hangnem; nincs „szendvics” dicsérettel körülvéve, nincs diagnózis vagy pszichologizálás. Ha a leírásból az látszik, hogy a gondhoz én is hozzájárultam (például nem voltak világos elvárások), mondd meg.
+example_input:
+  - field: KOLLÉGA
+    value: "Senior fejlesztő, két éve a csapatban, szakmailag erős"
+  - field: MEGFIGYELT VISELKEDÉS
+    value: "Az elmúlt hónapban háromszor adott le munkát a megbeszélt határidő után 2-4 nappal, és egyszer sem szólt előre. Szerintem nem veszi komolyan a határidőket."
+  - field: HATÁS
+    value: "A tesztelő kétszer hétvégén dolgozott emiatt, egy ügyfélnek pedig csúszást kellett bejelentenünk."
+  - field: ELŐZMÉNY
+    value: "Egyszer megemlítettem a folyosón, azt mondta, rendben. A határidőket szóban szoktuk megbeszélni."
+  - field: CÉL
+    value: "Előre szóljon, ha csúszás várható, és tartsuk a megbeszélt dátumokat"
+example_tool: Claude
+example_output: |
+  **1. Megfigyelés vagy minősítés?**
+  - „Nem veszi komolyan a határidőket”: ez feltételezés a szándékáról. Helyette: „háromszor érkezett a munka 2-4 nappal a megbeszélt dátum után, előzetes jelzés nélkül.”
+  - A te részed: a határidők csak szóban hangzottak el, és az első jelzés a folyosón történt. Lehet, hogy ő nem ugyanazt a dátumot értette vállalásnak. Ezt érdemes kimondanod.
+
+  **2. Nyitómondatok**
+  „Az elmúlt hónap három leadásáról szeretnék beszélni. Mindhárom 2-4 nappal a megbeszélt dátum után készült el, és előtte nem tudtam róla, hogy csúszni fog. Emiatt a tesztelő kétszer hétvégén dolgozott, és egy ügyfélnek csúszást jelentettünk be. Te hogy látod, mi történt ezeknél?”
+
+  **3. Várható reakciók**
+  - *Védekezés („a becslés volt irreális”):* „Lehet, erről is beszéljünk. Ami nekem most a legfontosabb: mikor derült ki számodra, hogy nem fér bele?”
+  - *Külső ok („a specifikáció változott”):* „Értem. Mi kellene ahhoz, hogy ilyenkor aznap szólj?”
+  - *Hallgatás:* „Nem kell most azonnal válaszolnod. Mi az, amit én csinálhatnék másképp a határidők kijelölésénél?”
+
+  **4. Megállapodás**
+  A határidőket írásban rögzítitek a feladatkezelőben; ha csúszás várható, legkésőbb a határidő előtt két nappal jelzi. Négy hét múlva közösen visszanézitek.
+why: |
+  A visszajelzés ott szokott félremenni, hogy a vezető következtetést mond megfigyelés helyett, a másik pedig joggal vitatja. Az első lépés ezt szűri ki, és arra is rákérdez, mi a te részed a helyzetben.
+
+  A nyitómondatok kérdéssel zárulnak, így a beszélgetés párbeszédként indul. A várható reakciókra adott mondatok pedig azért kellenek, mert élesben ezeknél a pontoknál a legnehezebb higgadtnak maradni.
+pitfalls:
+  - "Nevet, egészségi vagy magánéleti részletet ne írj be. A szerep és a megfigyelt viselkedés elég."
+  - "Ez felkészülés, nem forgatókönyv. Ha felolvasod, gépiesen hat; a nyitómondatokat fogalmazd át a saját szavaidra."
+follow_ups:
+  - "Játsszuk el: te vagy a kolléga, védekezően reagálsz. Egyszerre egy megszólalás, a végén adj visszajelzést arról, hogyan vezettem a beszélgetést."
+  - "Írj egy rövid, tényszerű összefoglaló e-mailt a megállapodásról, amit a beszélgetés után küldhetek."

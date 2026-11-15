@@ -1,0 +1,55 @@
+title: "Copilot az Excelben: kérdezz a táblázatodtól"
+summary: "Öt kérés, amelyet a megnyitott táblázatban a Copilotnak írhatsz: áttekintés, kiugró értékek, összesítés, képlet és diagram. Úgy megfogalmazva, hogy az eredmény ellenőrizhető legyen."
+category: excel
+level: kezdo
+tools: [copilot]
+tags: [Copilot, Excel, Microsoft 365, elemzés]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Ebben a munkafüzetben dolgozz, a(z) [TÁBLA VAGY MUNKALAP] adataival. Az adat erről szól: [MIRŐL SZÓL AZ ADAT].
+
+  Amire kíváncsi vagyok: [KÉRDÉS]
+
+  Így válaszolj:
+  1. Előbb mondd meg, mely oszlopokat és hány sort használtál, és van-e bennük üres vagy furcsa érték, ami torzíthatja az eredményt.
+  2. Add meg a választ röviden, számokkal.
+  3. Mutasd meg a képletet vagy a kimutatást, amellyel kiszámoltad, hogy magam is ellenőrizhessem.
+  4. Az eredményt új munkalapra tedd, az eredeti adatot ne módosítsd.
+  5. Javasolj egy diagramot, ha attól érthetőbb lesz, és mondd meg, miért azt a típust.
+
+  A megbeszélésen ezt szeretném megmutatni belőle: [MIRE HASZNÁLOM]. Ha a kérdésem az adatokból nem válaszolható meg biztosan, mondd meg, mi hiányzik.
+example_input:
+  - field: TÁBLA VAGY MUNKALAP
+    value: "Értékesítés nevű táblázat"
+  - field: MIRŐL SZÓL AZ ADAT
+    value: "2026 első három negyedévének eladásai: dátum, régió, termékcsoport, darab, bevétel"
+  - field: KÉRDÉS
+    value: "Melyik régióban esett vissza a bevétel a második negyedévről a harmadikra, és melyik termékcsoport okozta?"
+  - field: MIRE HASZNÁLOM
+    value: "Egy dia a hétfői vezetői megbeszélésre"
+example_tool: Claude
+example_output: |
+  **Felhasznált adat:** az Értékesítés táblázat Dátum, Régió, Termékcsoport és Bevétel oszlopa, 4 812 sor. A Régió oszlopban 37 sor üres; ezeket kihagytam, a bevételük az összes 0,6 százaléka.
+
+  **Válasz:** a harmadik negyedévben két régió bevétele csökkent a másodikhoz képest: Dél-Dunántúl (11%-kal) és Észak-Alföld (4%-kal). Dél-Dunántúlon a visszaesés nagy része egyetlen termékcsoportból, a kerti gépekből jön; a többi csoport nagyjából szinten maradt.
+
+  **Így számoltam:** kimutatás az „Elemzés” nevű új munkalapon; sorokban a régió és a termékcsoport, oszlopokban a negyedév, értékként a bevétel összege. A változást a kimutatás melletti oszlop számolja: `=(Q3-Q2)/Q2`.
+
+  **Diagram:** csoportosított oszlopdiagram régiónként, a két negyedév egymás mellett. Két időszak összevetésére ez olvasható a legkönnyebben egy dián.
+
+  **Mi hiányzik:** az adatokból nem derül ki az ok (készlethiány, szezon, árváltozás). Ehhez a készlet- vagy az árlista kellene.
+why: |
+  A Copilot gyorsan ad választ, de a beépített asszisztensnél is igaz, hogy az eredményt neked kell tudnod megvédeni a megbeszélésen. A prompt ezért elkéri, mely sorokból dolgozott, mit hagyott ki, és milyen képlettel számolt.
+
+  Az „új munkalapra tedd” szabály megóv attól, hogy az eredeti adat észrevétlenül megváltozzon.
+pitfalls:
+  - "A Copilot az Excelben akkor működik megbízhatóan, ha az adat táblázatként van formázva, fejléccel. Előtte: Beszúrás > Táblázat."
+  - "A funkciók a licenctől és a verziótól függenek; nem biztos, hogy nálad minden elérhető, és a magyar nyelvű működés is eltérhet."
+  - "A százalékokat és az összegeket egy-két soron ellenőrizd kézzel, mielőtt diára teszed."
+tool_tips:
+  - tool: Copilot
+    tip: "Egyszerre egy kérdést tegyél fel. A következőt az előző eredményére építve kérd: „bontsd tovább a kerti gépeket hónapokra”."
+follow_ups:
+  - "Bontsd a visszaeső termékcsoportot hónapokra, és jelöld a legnagyobb esést."
+  - "Írj a diához egymondatos címet, amely az állítást mondja ki, nem a témát."

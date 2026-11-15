@@ -1,0 +1,64 @@
+title: Instagram-poszt szövege
+summary: "Képaláírás, amely az első sorával megállítja a görgetést, egy dolgot mond el, és világos, mit tegyen az olvasó. Három változatban."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [instagram, közösségi média, képaláírás]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Írj Instagram-poszthoz képaláírást. Úgy írj, ahogy egy ember beszél, ne reklámszövegként.
+
+  Miről szól a poszt, és mi látszik a képen vagy videón: [TÉMA]
+  Ki a márka vagy a fiók, és milyen a hangja: [FIÓK]
+  Kinek szól: [KÖVETŐK]
+  Mit szeretnék elérni ezzel a poszttal: [CÉL]
+  Tények, amiket felhasználhatsz: [TÉNYEK]
+
+  Készíts három változatot más-más nyitással: egy kérdéssel, egy meglepő állítással és egy rövid történettel indulót.
+
+  Mindegyik:
+  - első sora legfeljebb 10 szó, mert a többit levágja az alkalmazás;
+  - 40-80 szó, rövid bekezdésekben;
+  - egyetlen dolgot kér az olvasótól a végén;
+  - legfeljebb két emojit tartalmaz, és egyet sem a mondatok közepén.
+
+  A végén adj 8 hashtaget: 3 tág, 3 szűkebb szakmai, 2 helyi vagy saját. Ne írj olyan állítást, árat vagy eredményt, amely nincs a megadott tények között, és kerüld ezeket: „fedezd fel”, „ne maradj le”, „prémium minőség”.
+example_input:
+  - field: TÉMA
+    value: "Új őszi sütemény: sütőtökös-fahéjas csiga, a képen egy tálcányi frissen sült csiga."
+  - field: FIÓK
+    value: "Kis családi pékség Egerben, közvetlen, tegező, kicsit önironikus."
+  - field: KÖVETŐK
+    value: "Helyiek, főleg 25-45 éves nők."
+  - field: CÉL
+    value: "Jöjjenek be hétvégén megkóstolni."
+  - field: TÉNYEK
+    value: "Csak szombaton és vasárnap sütjük, amíg a készlet tart; a sütőtök egy környékbeli termelőtől van."
+example_tool: Claude
+example_output: |
+  **1. Kérdéssel**
+  Fahéjas csiga vagy sütőtökös pite? Nem kell választani.
+
+  Összegyúrtuk a kettőt. A sütőtök egy környékbeli termelőtől jön, a fahéj illata pedig már reggel hatkor betölti az utcát.
+
+  Csak szombaton és vasárnap sütjük, amíg a készlet tart. Gyere be érte a hétvégén! 🍂
+
+  **2. Meglepő állítással**
+  Ebből a csigából hétfőn már nem kapsz.
+
+  Nem azért, mert titkoljuk. Egyszerűen csak hétvégén sütjük, és tavaly minden alkalommal elfogyott délre. [...]
+
+  **Hashtagek:** #sütemény #ősz #pékség #fahéjascsiga #sütőtök #kézműves #eger #egripékség
+
+  **Megjegyzés:** a 2. változatban a „tavaly elfogyott délre” nem szerepelt a tényeid között. Csak akkor hagyd benne, ha igaz.
+why: |
+  Instagramon az első sor dönti el, hogy valaki rákattint-e a „tovább” gombra, ezért a három változat éppen a nyitásban különbözik. Így nem egy szöveget kapsz, hanem tesztelhető irányokat.
+
+  A tények mezője és a tiltott fordulatok listája a két leggyakoribb hibát szűri: a kitalált állítást és a reklámízű közhelyet. A példában a modell maga jelzi, hol lépte túl a megadott tényeket.
+pitfalls:
+  - "A hashtagek népszerűsége gyorsan változik, és a modell nem látja az aktuális adatokat. Nézd meg őket az alkalmazásban, mielőtt használod."
+  - "Nyereményjátéknál, akciónál és egészségre vonatkozó állításnál a platform szabályai és a reklámjog is kötelez; ezeket ne a modellre bízd."
+follow_ups:
+  - "Írj a kedvenc változatból rövidebb, 25 szavas történet-feliratot."
+  - "Adj öt ötletet, milyen képpel vagy videóval lenne erősebb ez a poszt."

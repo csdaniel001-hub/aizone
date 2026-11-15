@@ -1,0 +1,70 @@
+title: Táblázat első elemzése
+summary: "Kaptál egy ismeretlen adattáblát? A prompt előbb az adatminőséget nézi meg, aztán elemzési kérdéseket javasol, és csak a megadott adatokból von le következtetést."
+category: excel
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [adatelemzés, csv, adatminőség, riport]
+published: "2026-11-15"
+updated: "2026-11-15"
+prompt: |
+  Adatelemzőként segíts megismerni egy adattáblát, amit most látok először.
+
+  Honnan származik az adat, és mit tartalmaz egy sor: [ADAT EREDETE]
+  Az üzleti kérdés, amire választ keresek: [ÜZLETI KÉRDÉS]
+
+  Adat (csatolt fájl, vagy a fejléc és néhány sor beillesztve):
+  """
+  [ADAT]
+  """
+
+  Három részben válaszolj:
+
+  1. Adatminőség. Oszloponként: mit jelenthet, milyen típusú, és milyen gondot látsz (hiányzó értékek, duplikátumok, vegyes formátum, gyanús szélső értékek). Ha csak mintát kaptál, ne állíts semmit a teljes tábláról; írd meg, mit ellenőrizzek a teljes adaton.
+
+  2. Mielőtt elemeznénk: sorold fel azokat a kérdéseket, amelyekre az adat gazdájától kell választ kapnom (például mit jelent egy kód, bruttó vagy nettó az összeg, mi számít egy sornak).
+
+  3. Elemzési terv: 4-5 konkrét vizsgálat az üzleti kérdés megválaszolásához, fontossági sorrendben. Mindegyiknél: mit számolunk, melyik oszlopokból, és mi lenne a félrevezető értelmezés.
+
+  Ha a teljes fájlt megkaptad és tudsz számolni rajta, végezd el az első vizsgálatot, és mutasd a számítás módját is. Összefüggésből ne következtess ok-okozatra, hacsak az adat ezt nem támasztja alá.
+example_input:
+  - field: ADAT EREDETE
+    value: "Webshop rendelések exportja 2026 harmadik negyedévéről, egy sor egy rendelési tétel"
+  - field: ÜZLETI KÉRDÉS
+    value: "Miért csökkent az átlagos kosárérték szeptemberben?"
+  - field: ADAT
+    value: "rendeles_id;datum;termek;kategoria;menny;ar;kupon | 10231;2026.07.02;Jógamatrac;Sport;1;12990; | 10231;2026.07.02;Kulacs;Sport;2;3490; | 10498;2026-09-14;Jógamatrac;sport;1;12990;OSZ20 | 10499;14/09/2026;Kulacs;Sport;1;0;OSZ20"
+example_tool: Claude
+example_output: |
+  **1. Adatminőség (4 mintasor alapján)**
+
+  | Oszlop | Jelentés, típus | Amit látok |
+  |---|---|---|
+  | rendeles_id | rendelésazonosító | A 10231 kétszer szerepel: egy rendelés több tételből áll. A kosárértéket rendelésenként kell összegezni. |
+  | datum | dátum | Három különböző formátum (2026.07.02, 2026-09-14, 14/09/2026). Egységesíteni kell. |
+  | kategoria | szöveg | „Sport” és „sport” külön kategóriának számítana. |
+  | ar | szám | Az egyik sorban 0. Ingyenes ajándék, hiba, vagy a kupon nullázta? |
+  | kupon | szöveg, gyakran üres | Mindkét szeptemberi sorban OSZ20 szerepel. |
+
+  A teljes adaton nézd meg: hány sorban 0 az ár, és hány rendelésnél van kupon havonta.
+
+  **2. Kérdések az adat gazdájának**
+  - Az `ar` egységár vagy a tétel teljes ára? Kupon előtti vagy utáni?
+  - Mit ad az OSZ20 kupon, és mikortól volt érvényes?
+
+  **3. Elemzési terv**
+  1. Kosárérték rendelésenként, havonta, kuponos és kupon nélküli bontásban. *Félrevezető lenne* tételsoronként átlagolni.
+  2. Tételszám rendelésenként, havonta: kevesebbet vesznek, vagy olcsóbbat?
+  3. [...]
+why: |
+  Az elemzések többsége nem a számolásnál csúszik el, hanem előtte: rossz az alapadat, vagy mást jelent egy oszlop, mint gondoltad. A prompt ezért kötelezővé teszi az adatminőségi kört és a tisztázó kérdéseket, mielőtt bármilyen szám születne.
+
+  A „félrevezető értelmezés” sor minden vizsgálatnál megmutatja, hol lehet a legkönnyebben téves következtetésre jutni.
+pitfalls:
+  - "Beillesztett szövegből a modell nem tud megbízhatóan összegezni több száz sort. Számoláshoz töltsd fel a fájlt olyan eszközbe, amely kódot futtat rajta, vagy számolj Excelben."
+  - "Személyes adatokat (név, e-mail, cím, telefonszám) tartalmazó oszlopot törölj vagy álnevesíts feltöltés előtt."
+tool_tips:
+  - tool: Fájlfeltöltés
+    tip: "Ha az eszközöd tud fájlt elemezni, a CSV-t vagy Excelt csatold, az Adat mezőbe pedig írd: „lásd a csatolt fájlt”. Így valódi számítást kapsz, nem becslést."
+follow_ups:
+  - "Végezd el a terv 1. pontját, és mutasd meg táblázatban havonta."
+  - "Foglald össze az eredményt a vezetőmnek 5 mondatban, külön jelölve, mi tény és mi feltételezés."

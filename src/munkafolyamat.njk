@@ -1,0 +1,54 @@
+---
+layout: base.njk
+pageType: page
+ogType: article
+pagination:
+  data: library.workflows
+  size: 1
+  alias: w
+permalink: "{{ w.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munkafolyamatok', url: '/munkafolyamatok/' }, { name: w.title, url: w.url }], site.url) }}
+<article data-workflow="{{ w.slug }}">
+  <p class="flow-eyebrow"><span class="flow-ico">{{ ui.icon(w.icon or 'flow') }}</span>{{ w.topic }}</p>
+  <h1>{{ w.title }}</h1>
+  <p class="lead">{{ w.summary }}</p>
+  <p class="meta-row"><span>{{ w.steps.length }} lépés</span><span>{{ w.time }}</span><span data-wf-progress hidden></span></p>
+  {% if w.need or w.result %}
+  <dl class="flow-facts">
+    {% if w.need %}<div><dt>Amire szükséged lesz</dt><dd>{{ w.need }}</dd></div>{% endif %}
+    {% if w.result %}<div><dt>Amit a végén kapsz</dt><dd>{{ w.result }}</dd></div>{% endif %}
+  </dl>
+  {% endif %}
+  <nav class="flow-rail" aria-label="A lépések áttekintése">
+    {% for s in w.steps %}<a href="#lepes-{{ loop.index }}" data-wf-rail="{{ loop.index }}"><b>{{ loop.index }}</b>{{ s.phase }}</a>{% endfor %}
+  </nav>
+  <div class="prose"><p>Nyiss egy új beszélgetést a kedvenc AI-csevegődben. Az első lépésnél másold be a promptot, és írd utána a saját helyzetedet. A további lépéseket ugyanabban a beszélgetésben küldd el, a válasz után, így a modell az előzőekre épít. A jegyzeteidet és a pipákat csak ez a böngésző tárolja.</p></div>
+  <ol class="steps">
+    {% for s in w.steps %}
+    <li id="lepes-{{ loop.index }}" data-wf-step="{{ loop.index }}">
+      <p class="step-phase">{{ s.phase }}</p>
+      <h2>{{ s.title }}</h2>
+      <div class="sheet" id="step-{{ loop.index }}">{{ s.prompt }}</div>
+      <p class="step-actions"><button type="button" class="btn btn--primary" data-copy-from="step-{{ loop.index }}">Lépés másolása</button><label class="step-done"><input type="checkbox" data-wf-done="{{ loop.index }}"> Ez a lépés kész</label></p>
+      <label class="note"><span>Jegyzet ehhez a lépéshez</span><textarea rows="3" data-note="{{ loop.index }}" placeholder="Mit viszel tovább a következő lépésbe?"></textarea></label>
+    </li>
+    {% endfor %}
+  </ol>
+</article>
+{% if w.relatedPrompts.length %}
+<section class="section">
+  <div class="section-head"><h2>A lépések külön, részletesebben</h2><a href="/promptok/">Promptkönyvtár</a></div>
+  <p class="section-note">Ha egy lépésnél elakadnál, ezek a promptok ugyanazt a feladatot kitölthető mezőkkel és példával mutatják meg.</p>
+  <div class="cards">{% for p in w.relatedPrompts %}{{ ui.card(p) }}{% endfor %}</div>
+</section>
+{% endif %}
+<section class="section">
+  <div class="section-head"><h2>További munkafolyamatok</h2><a href="/munkafolyamatok/">Mind a {{ library.workflows.length }}</a></div>
+  <ul class="flow-cards flow-cards--3">
+    {% for m in w.more %}<li><a href="{{ m.url }}"><span class="flow-card-top"><span class="flow-ico">{{ ui.icon(m.icon or 'flow') }}</span><span class="flow-topic">{{ m.topic }}</span><span class="flow-time">{{ m.time }}</span></span><strong>{{ m.title }}</strong><span class="flow-sum">{{ m.summary }}</span></a></li>{% endfor %}
+  </ul>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":{{ w.title | jsonScript | safe }},"description":{{ w.summary | jsonScript | safe }},"inLanguage":"hu","step":[{% for s in w.steps %}{"@type":"HowToStep","position":{{ loop.index }},"name":{{ s.title | jsonScript | safe }},"text":{{ s.prompt | jsonScript | safe }},"url":"{{ site.url }}{{ w.url }}#lepes-{{ loop.index }}"}{% if not loop.last %},{% endif %}{% endfor %}]}</script>

@@ -1,0 +1,30 @@
+title: "Álláshirdetéstől az interjúig"
+topic: "Álláskeresés"
+icon: idcard
+time: "40–60 perc"
+summary: "Egy konkrét állásra készülsz fel: a hirdetés elemzése, az önéletrajz hozzáigazítása, motivációs levél, interjúkérdések és a bérigény."
+need: "Az álláshirdetés szövege és a mostani önéletrajzod."
+result: "A hirdetésre szabott önéletrajz, rövid motivációs levél, begyakorolt válaszok és egy indokolható bérsáv."
+related: [allashirdetes-elemzese, oneletrajz-allashirdetesre-szabva, motivacios-level, allasinterju-probainterju, berigeny-es-bertargyalas]
+order: 6
+steps:
+  - phase: "Hirdetés"
+    title: "Mit keresnek valójában?"
+    prompt: |
+      Elemezd az alábbi álláshirdetést egy tapasztalt toborzó szemével. Válaszd szét, mi a kötelező feltétel, és mi csak kívánság. Sorold fel a kulcsszavakat, amelyeket a kiválasztók keresni fognak, és mondd meg, mi derül ki a hirdetésből a munkáról és a cégről, ami nincs kimondva. A végén kérdezd meg tőlem, amit a tapasztalatomról tudnod kell a következő lépéshez. A hirdetés és az önéletrajzom:
+  - phase: "Önéletrajz"
+    title: "Az önéletrajz hozzáigazítása"
+    prompt: |
+      Az elemzés alapján mondd meg, hogyan igazítsam az önéletrajzomat ehhez az álláshoz. Mit emeljek ki, mit fogalmazzak át eredményként, mit hagyjak ki. Csak a valódi tapasztalatomból dolgozz, semmit ne találj ki. Jelöld, ahol a hirdetés olyat kér, amim nincs, és javasolj tisztességes megfogalmazást. A végén add meg az átírt szakmai összefoglalót és a legutóbbi munkahelyem pontjait.
+  - phase: "Levél"
+    title: "Rövid motivációs levél"
+    prompt: |
+      Írj motivációs levelet ehhez az álláshoz, legfeljebb 200 szóban. Három dolog legyen benne: miért ez a cég, mit hozok, és egy konkrét eredmény bizonyítékként. Ne ismételd az önéletrajzot, és hagyd ki a közhelyeket („csapatjátékos”, „kihívásokat keresek”). Magázó, természetes hangon írj. Ahol a cégről nincs elég információd, kérdezz rá.
+  - phase: "Interjú"
+    title: "Kérdések és válaszok"
+    prompt: |
+      Írd össze a nyolc legvalószínűbb interjúkérdést erre az állásra, köztük kettőt, amely a gyenge pontomra kérdez rá. Mindegyikhez adj válaszvázlatot a saját tapasztalatomból: helyzet, amit tettem, eredmény. Utána tegyél fel egy kérdést élesben, várd meg a válaszomat, és mondd meg, mi volt benne erős és mi hiányzott.
+  - phase: "Bér"
+    title: "Bérigény és zárás"
+    prompt: |
+      Segíts felkészülni a bérigény kérdésére. A megadott adataimból (mostani bér, tapasztalat, a pozíció szintje) javasolj sávot, és mondd meg, hogyan indokoljam. Piaci adatot ne találj ki; ha szükség van rá, mondd meg, hol nézzek utána. Írj két-három kimondható mondatot a bérigényre és arra, ha alacsonyabb ajánlatot kapok. Végül adj három kérdést, amelyet én tegyek fel az interjú végén.
