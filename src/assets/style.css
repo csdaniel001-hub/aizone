@@ -747,3 +747,18 @@ body{background:var(--app)}
 /* széles kijelzők: tágabb tartalmi terület */
 @media (min-width:1700px){.app{max-width:1720px;grid-template-columns:264px minmax(0,1fr) 320px}}
 @media (min-width:2200px){.app{max-width:2040px;grid-template-columns:280px minmax(0,1fr) 340px}}
+/* mobil hero: cím, rövid szöveg, feladatok, majd a gombok */
+@media (max-width:900px){.topbar{background:var(--app)}}
+@media (max-width:700px){
+  .pitch-top{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0 1.4rem}
+  .pitch-text,.pitch-right{display:contents}
+  .pitch h1{order:1;font-size:1.95rem;margin:0 0 .5rem}
+  .pitch-lead{order:2;font-size:.95rem;line-height:1.5;margin:0 0 1.1rem;color:var(--soft)}
+  .pitch-sets{order:3}
+  .pitch-more{order:4;margin:.9rem 0 1.1rem}
+  .pitch-actions{order:5;display:grid;grid-template-columns:1fr;gap:.2rem}
+  .pitch-actions .btn{justify-content:center;padding:.7rem 1rem}
+  .pitch-actions .btn:not(.btn--primary){background:none;clip-path:none;color:var(--accent-2);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:.6rem 1rem}
+  .pitch-asks{gap:.45rem .4rem}
+  .pitch-asks a{font-size:.95rem}
+}
