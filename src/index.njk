@@ -10,6 +10,46 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 {% if not featuredList.length %}{% set featuredList = [library.prompts[0]] %}{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ site.name }}","url":"{{ site.url }}/","inLanguage":"hu","description":{{ site.description | jsonScript | safe }},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/logo.svg"},"potentialAction":{"@type":"SearchAction","target":"{{ site.url }}/promptok/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 
+<section class="feature" data-feature aria-label="Kiemelt promptok">
+  {% for p in featuredList %}
+  <div class="feature-in" data-slide{% if not loop.first %} hidden{% endif %}>
+    <div class="feature-bg" data-typer aria-hidden="true">{{ p.prompt | markPrompt | safe }}</div>
+    <script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script>
+    <p class="feature-eyebrow"><span>Kiemelt prompt</span></p>
+    <h2><a href="{{ p.url }}">{{ p.title }}</a></h2>
+    <p class="feature-sum">{{ p.summary | clip(150) }}</p>
+    <p class="feature-by"><span>{{ p.fields.length }} kitöltendő mező</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
+    <p class="feature-actions"><a class="btn btn--primary" href="{{ p.url }}">Megnézem</a></p>
+  </div>
+  {% endfor %}
+  <div class="feature-nav" data-feature-nav hidden>
+    <button type="button" data-feature-prev aria-label="Előző kiemelt prompt">‹</button>
+    <div class="feature-dots">{% for p in featuredList %}<button type="button" data-feature-dot="{{ loop.index0 }}" aria-label="{{ loop.index }}. kiemelt prompt: {{ p.title }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+    <button type="button" data-feature-next aria-label="Következő kiemelt prompt">›</button>
+  </div>
+</section>
+
+<div class="how how--top" aria-label="Így működik">
+  <ol class="how-steps">
+    <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
+    <li data-how-step="1"><b>2</b><span><strong>Töltsd ki a mezőket</strong><em>a saját szavaiddal, magyarul</em></span></li>
+    <li data-how-step="2"><b>3</b><span><strong>Másold az AI-ba</strong><em>ChatGPT, Claude, Gemini, Copilot</em></span></li>
+  </ol>
+  <div class="how-demo" data-how aria-hidden="true">
+    <span class="how-topic" data-how-topic>Mindennapok</span>
+    <p class="how-line" data-how-line>Tervezz ebédet abból, ami otthon van. Hozzávalók: <mark class="is-typed">krumpli, tojás, kolbász</mark> Ennyi időm van: <mark class="is-typed">30 perc</mark> Ennyi főre főzök: <mark class="is-typed">4 fő</mark> Írd le lépésenként, és szólj, ha valami hiányzik.</p>
+    <span class="how-copied" data-how-copied>Másolva</span>
+  </div>
+  <script type="application/json" data-how-data>[
+    {"t":"Mindennapok","s":["Tervezz ebédet abból, ami otthon van. Hozzávalók: ",["HOZZÁVALÓK","krumpli, tojás, kolbász"],". Ennyi időm van: ",["IDŐ","30 perc"],". Ennyi főre főzök: ",["HÁNY FŐ","4 fő"],". Írd le lépésenként, és szólj, ha valami hiányzik."]},
+    {"t":"Levelezés","s":["Írj udvarias, de határozott e-mailt. Címzett: ",["CÍMZETT","a szolgáltató ügyfélszolgálata"],". A helyzet: ",["HELYZET","kétszer vonták le a havidíjat"],". Amit kérek: ",["KÉRÉS","visszautalás nyolc napon belül"],". Maradjon rövid és tárgyilagos."]},
+    {"t":"Excel és adatok","s":["Írj képletet magyar nyelvű Excelre. Mit számoljon: ",["MIT SZÁMOLJON","a B oszlop összegét áfával"],". Hol vannak az adatok: ",["TARTOMÁNY","B2:B120"],". Magyarázd el egy mondatban, mit csinál."]},
+    {"t":"Álláskeresés","s":["Szabd az önéletrajzomat erre az állásra. Pozíció: ",["POZÍCIÓ","ügyfélszolgálati csoportvezető"],". Amit kiemelnék: ",["ERŐSSÉG","öt év tapasztalat, tízfős csapat"],". Maradjon egy oldal, és ne találj ki semmit."]},
+    {"t":"Ünnepek","s":["Állíts össze karácsonyi menüt ütemtervvel. Vendégek: ",["VENDÉGEK","8 fő, ebből 2 gyerek"],". Keret: ",["KERET","40 000 Ft"],". Amit előre el lehet készíteni, azt jelöld meg."]},
+    {"t":"Képgenerálás","s":["Készíts portrét. Ki van a képen: ",["SZEREPLŐ","fiatal órásmester a műhelyében"],". Fény: ",["FÉNY","meleg lámpafény"],". Stílus: ",["STÍLUS","filmes, sekély mélységélesség"]]}
+  ]</script>
+</div>
+
 <section class="pitch">
   <div class="pitch-top">
     <div class="pitch-text">
@@ -29,26 +69,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
       </div>
     </div>
   </div>
-<div class="how how--in" aria-label="Így működik">
-  <ol class="how-steps">
-    <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
-    <li data-how-step="1"><b>2</b><span><strong>Töltsd ki a mezőket</strong><em>a saját szavaiddal, magyarul</em></span></li>
-    <li data-how-step="2"><b>3</b><span><strong>Másold az AI-ba</strong><em>ChatGPT, Claude, Gemini, Copilot</em></span></li>
-  </ol>
-  <div class="how-demo" data-how aria-hidden="true">
-    <span class="how-topic" data-how-topic>Mindennapok</span>
-    <p class="how-line" data-how-line>Főzz ebédet abból, ami otthon van: <mark>krumpli, tojás, kolbász</mark>. Ennyi időm van: <mark>30 perc</mark>.</p>
-    <span class="how-copied" data-how-copied>Másolva</span>
-  </div>
-  <script type="application/json" data-how-data>[
-    {"t":"Mindennapok","s":["Főzz ebédet abból, ami otthon van: ",["HOZZÁVALÓK","krumpli, tojás, kolbász"],". Ennyi időm van: ",["IDŐ","30 perc"],"."]},
-    {"t":"Excel és adatok","s":["Írj képletet magyar Excelre, amely kiszámolja: ",["MIT SZÁMOLJON","a B oszlop összegét áfával"],"."]},
-    {"t":"Zene (Suno)","s":["Írj stílusleírást egy dalhoz. Hangulat: ",["HANGULAT","nyári, autózós"],", ének: ",["ÉNEK","női hang, magyarul"],"."]},
-    {"t":"Álláskeresés","s":["Szabd az önéletrajzomat erre az állásra: ",["POZÍCIÓ","ügyfélszolgálati csoportvezető"],"."]},
-    {"t":"Képgenerálás","s":["Készíts portrét. Ki van a képen: ",["SZEREPLŐ","fiatal órásmester a műhelyében"],", fény: ",["FÉNY","meleg lámpafény"],"."]},
-    {"t":"Gaming","s":["Ajánlj játékot. Ezeket szerettem: ",["KEDVENCEK","felfedezős, rövid körös játékok"],", ennyi időm van: ",["IDŐ","esténként fél óra"],"."]}
-  ]</script>
-</div>
 </section>
 
 <section class="today" aria-label="A mai prompt">

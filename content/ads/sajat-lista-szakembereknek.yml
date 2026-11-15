@@ -8,10 +8,10 @@ weight: 1
 start: ""
 end: ""
 label: Ajánló
-headline: "Szakmai munkához keresel?"
+headline: "Szakmai munkához keresel promptot?"
 text: "Auditok, elemzések és tervek marketingre, értékesítésre, SEO-ra, vezetésre."
 url: /gyujtemenyek/szakembereknek/
-cta: "Mutasd"
+cta: "Megnézem"
 image: ""
 html: ""
 requires_consent: false

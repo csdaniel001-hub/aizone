@@ -762,3 +762,69 @@ body{background:var(--app)}
   .pitch-asks{gap:.45rem .4rem}
   .pitch-asks a{font-size:.95rem}
 }
+/* a kártyarácsban a teljes szélességű hirdetés ne hagyjon üres cellát */
+.cards{grid-auto-flow:dense}
+/* főoldal: felül a kiemelt promptok panelje, alatta a "Mit kérnél" rész */
+.feature{margin:0 0 2.2rem}
+.feature h2{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:700;line-height:1.08;margin:2.5rem 0 .6rem;max-width:14ch;text-shadow:0 2px 24px #0F0F12}
+.feature h2 a{color:#fff;text-decoration:none}.feature h2 a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.how--in .how-demo{min-height:5.4rem}
+/* mobil: a feladatok oldalra úszó sorokban */
+@media (max-width:700px){
+  .feature{margin:0 0 1.6rem}
+  .pitch-top .pitch-more{display:none}
+  .pitch-sets.is-rows{display:flex;flex-direction:column;gap:.55rem;margin:0 calc(-1*clamp(1rem,2.4vw,2rem));overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+  .pitch-sets.is-rows .pitch-asks{grid-area:auto;flex-wrap:nowrap;width:max-content;padding:0 1.2rem;gap:.5rem;opacity:1;visibility:visible;pointer-events:auto;transition:none;animation:asks-slide 40s ease-in-out infinite alternate}
+  .pitch-sets.is-rows .pitch-asks:nth-child(2){animation-duration:48s;animation-direction:alternate-reverse}
+  .pitch-sets.is-rows .pitch-asks:nth-child(3){animation-duration:44s;animation-delay:-9s}
+  .pitch-sets.is-rows .pitch-asks a{font-size:1.02rem;padding:.3em .6em}
+  .pitch-sets.is-rows:active .pitch-asks{animation-play-state:paused}
+  .pitch-top .pitch-actions{margin-top:1.3rem}
+}
+@keyframes asks-slide{from{transform:translateX(0)}to{transform:translateX(calc(-100% + 100vw))}}
+@media (max-width:700px) and (prefers-reduced-motion:reduce){.pitch-sets.is-rows{overflow-x:auto}.pitch-sets.is-rows .pitch-asks{animation:none}}
+@media (max-width:700px){.feature-bg{opacity:.38}.feature-sum{max-width:none}}
+/* a kiemelt panel töltse ki a tartalmi oszlopot: nincs rés fölötte és kétoldalt */
+.feature{margin:-1.6rem calc(-1*clamp(1rem,2.4vw,2rem)) 2.2rem;padding:0 0 4px;clip-path:none}
+.feature-in{clip-path:none;min-height:24rem}
+.feature-nav{right:clamp(1rem,2.4vw,2rem)}
+@media (max-width:700px){.feature{margin-bottom:1.6rem}.feature-in{min-height:21rem}}
+.feature-in{padding-inline:clamp(1rem,2.4vw,2rem)}
+/* "Kiemelt" fül a panel alján, a lila vonalból kiemelkedve */
+.feature-tab{position:absolute;left:clamp(1rem,2.4vw,2rem);bottom:0;z-index:2;padding:.42rem 1.5rem .38rem .95rem;background:var(--accent);color:#fff;font:700 .82rem/1.2 var(--display);letter-spacing:.02em;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.feature-in{padding-bottom:3.9rem}
+.feature h2{margin-top:1.2rem}
+.feature-nav{bottom:1.2rem}
+@media (max-width:46rem){.feature-actions{padding-bottom:0}.feature-nav{bottom:.9rem}}
+/* a háromlépéses bemutató a kiemelt panel és a "Mit kérnél" rész között */
+.how--top{margin:0 0 2.2rem}
+.how--top .how-demo{min-height:5.4rem}
+@media (max-width:700px){.how--top{margin-bottom:1.6rem}}
+.feature-tab{left:0;padding:.6rem 2.2rem .55rem clamp(1rem,2.4vw,2rem);font-size:1.05rem;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.feature-in{padding-bottom:4.6rem}
+@media (max-width:700px){.feature-tab{font-size:.95rem;padding:.5rem 1.8rem .45rem 1rem}.feature-in{padding-bottom:4.2rem}}
+/* kiemelt panel: lapozó alul középen, vékony csíkokkal */
+.feature-nav{left:50%;right:auto;bottom:1.25rem;transform:translateX(-50%);gap:0}
+.feature-nav>button{display:none}
+.feature-dots{gap:.45rem}
+.feature-dots button{width:auto;height:1.6rem;padding:0 .05rem}
+.feature-dots button::before{width:1.5rem;height:3px;border-radius:2px;background:rgba(255,255,255,.3);transition:width .25s,background .25s}
+.feature-dots button[aria-current]::before{width:2.6rem;background:var(--accent-2)}
+.feature-dots button:hover::before{background:#fff}
+@media (max-width:46rem){.feature-nav{left:auto;right:1rem;transform:none;bottom:1rem}.feature-dots{gap:.3rem}.feature-dots button::before{width:1rem}.feature-dots button[aria-current]::before{width:1.8rem}}
+/* "Kiemelt prompt" címke a cím fölött, döntött keretben */
+.feature-eyebrow{margin:0 0 1rem .35rem;display:flex}
+.feature-eyebrow span{display:inline-block;padding:.34rem 1rem .3rem;border:1.5px solid var(--accent-2);background:rgba(139,92,246,.14);box-shadow:0 0 18px rgba(139,92,246,.35),inset 0 0 12px rgba(139,92,246,.18);color:#E3D9FF;font:700 .8rem/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;transform:skewX(-14deg)}
+.feature-eyebrow span::first-line{letter-spacing:.14em}
+.feature h2{margin-top:0}
+.feature-in{padding-bottom:3.2rem}
+@media (max-width:700px){.feature-in{padding-bottom:3rem}.feature-eyebrow span{font-size:.74rem}}
+/* a "Kiemelt prompt" címke egyenes dobozban, mozgó fénnyel */
+.feature-eyebrow{margin-left:0}
+.feature-eyebrow span{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:.55rem;transform:none;padding:.4rem .95rem .36rem .8rem;animation:eyebrow-glow 2.6s ease-in-out infinite}
+.feature-eyebrow span::before{content:"";flex:none;width:.5rem;height:.5rem;background:var(--mark);animation:eyebrow-dot 1.3s steps(1) infinite}
+.feature-eyebrow span::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);animation:eyebrow-sweep 3.4s ease-in-out infinite}
+@keyframes eyebrow-glow{0%,100%{box-shadow:0 0 12px rgba(139,92,246,.25),inset 0 0 10px rgba(139,92,246,.14)}50%{box-shadow:0 0 26px rgba(139,92,246,.6),inset 0 0 14px rgba(139,92,246,.3)}}
+@keyframes eyebrow-dot{50%{opacity:.25}}
+@keyframes eyebrow-sweep{0%,55%{left:-60%}100%{left:120%}}
+@media (prefers-reduced-motion:reduce){.feature-eyebrow span,.feature-eyebrow span::before,.feature-eyebrow span::after{animation:none}.feature-eyebrow span::after{display:none}}

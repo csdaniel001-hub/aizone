@@ -651,21 +651,32 @@ document.addEventListener('click', (e) => {
   const box = document.querySelector('[data-ask-sets]'); if (!box) return;
   const sets = [...box.querySelectorAll('.pitch-asks')], dots = [...document.querySelectorAll('[data-ask-dots] i')];
   if (sets.length < 2) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // phones: no swapping; all sets are shown as rows that drift sideways (styled in CSS).
+  // The mode follows the window width, so resizing never leaves several sets stacked on each other.
+  const narrow = window.matchMedia ? window.matchMedia('(max-width: 700px)') : { matches: false };
+  const calmAsk = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let cur = 0, paused = false;
-  const area = box.parentElement;
-  area.addEventListener('mouseenter', () => { paused = true; }); area.addEventListener('mouseleave', () => { paused = false; });
-  area.addEventListener('focusin', () => { paused = true; }); area.addEventListener('focusout', () => { paused = false; });
-  setInterval(() => {
-    if (paused || document.hidden) return;
-    cur = (cur + 1) % sets.length;
+  const paint = () => {
+    const rows = narrow.matches;
+    box.classList.toggle('is-rows', rows);
     sets.forEach((u, i) => {
-      const on = i === cur;
+      const on = rows || i === cur;
       u.classList.toggle('is-off', !on);
       if (on) u.removeAttribute('aria-hidden'); else u.setAttribute('aria-hidden', 'true');
       u.querySelectorAll('a').forEach((a) => { if (on) a.removeAttribute('tabindex'); else a.setAttribute('tabindex', '-1'); });
     });
     dots.forEach((d, i) => d.classList.toggle('is-on', i === cur));
+  };
+  paint();
+  if (narrow.addEventListener) narrow.addEventListener('change', paint);
+  if (calmAsk) return;
+  const area = box.parentElement;
+  area.addEventListener('mouseenter', () => { paused = true; }); area.addEventListener('mouseleave', () => { paused = false; });
+  area.addEventListener('focusin', () => { paused = true; }); area.addEventListener('focusout', () => { paused = false; });
+  setInterval(() => {
+    if (paused || document.hidden || narrow.matches) return;
+    cur = (cur + 1) % sets.length;
+    paint();
   }, 5200);
 })();
 

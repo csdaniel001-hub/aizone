@@ -67,7 +67,7 @@ Ha hozzájárulsz, a hirdetési szolgáltató sütiket helyezhet el, és ezek se
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
 - **Visszavonás:** a döntésedet bármikor megváltoztathatod a menü alján található **Sütibeállítások** pontban. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
 
-Az oldal látogatottságmérő (analitikai) kódot jelenleg nem használ. Ha ez változik, a tájékoztatót frissítjük, és a mérés csak hozzájárulással indul el.
+Az oldal a mérő- és hirdetési kódok kezelésére a **Google Tag Manager** szolgáltatást használja (szolgáltató: Google Ireland Limited). A Tag Manager és az általa betöltött kódok, például a látogatottságmérés, **kizárólag a hozzájárulásod után** töltődnek be; hozzájárulás nélkül az oldal semmilyen külső mérőkódot nem futtat. A visszavonás ugyanúgy működik, mint a hirdetéseknél.
 
 ### 5. Megnyitás külső AI-eszközben
 
