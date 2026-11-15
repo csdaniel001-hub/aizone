@@ -29,10 +29,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
       </div>
     </div>
   </div>
-<div class="pitch-strip">
-  <p class="pitch-strip-head"><span>Képek a promptjainkból</span><a href="/kepgaleria/">Mind a {{ library.gallery.length }} kép</a></p>
-  <ul>{% for g in library.gallery %}{% if g.tool != 'Midjourney' and loop.index0 < 22 %}<li><a href="{{ g.prompt.url if g.prompt else '/kepgaleria/' }}"><img src="{{ g.thumb or g.src }}" alt="{{ g.alt }}" loading="lazy" width="{{ g.width or 768 }}" height="{{ g.height or 768 }}"></a></li>{% endif %}{% endfor %}</ul>
-</div>
 <div class="how how--in" aria-label="Így működik">
   <ol class="how-steps">
     <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>

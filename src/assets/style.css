@@ -762,16 +762,3 @@ body{background:var(--app)}
   .pitch-asks{gap:.45rem .4rem}
   .pitch-asks a{font-size:.95rem}
 }
-/* mobil: képsáv a hero alatt */
-.pitch-strip{display:none}
-@media (max-width:700px){
-  .pitch-strip{display:block;margin:0 0 1.5rem}
-  .pitch-strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:0 0 .6rem;font-size:.92rem}
-  .pitch-strip-head span{font:700 1rem var(--display);color:var(--text)}
-  .pitch-strip-head a{color:var(--accent-2);font-weight:600}
-  .pitch-strip ul{list-style:none;margin:0 calc(-1*clamp(1rem,2.4vw,2rem));padding:0 clamp(1rem,2.4vw,2rem);display:flex;gap:.55rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-  .pitch-strip ul::-webkit-scrollbar{display:none}
-  .pitch-strip li{flex:none;scroll-snap-align:start}
-  .pitch-strip li a{display:block;width:7.6rem;height:10rem;--cut:12px;clip-path:var(--cut-shape);background:var(--panel)}
-  .pitch-strip img{width:100%;height:100%;object-fit:cover;display:block}
-}
