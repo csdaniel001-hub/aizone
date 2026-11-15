@@ -13,7 +13,7 @@ Az oldal azért jött létre, mert a legtöbb magyar promptlista angol minták s
 
 ## Ki áll mögötte?
 
-Csáki Dániel vagyok, az AIZone-t egyedül szerkesztem.
+Csáki Dániel vagyok, az AIZone-t egyedül szerkesztem. Több mint nyolc éve dolgozom digitális marketingben és online értékesítésben, nemzetközi cégek magyarországi csapataiban. Az AIZone a saját, munkán kívüli projektem.
 
 Nem cég és nem szerkesztőség áll az oldal mögött, hanem egy ember, aki szeretné, ha magyarul is könnyű lenne jól kérdezni az AI-tól. Ha hibát találsz, vagy hiányzik egy téma, szólj, mert abból lesz jobb a gyűjtemény.
 
