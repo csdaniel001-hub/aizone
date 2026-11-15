@@ -13,7 +13,9 @@ Az oldal azért jött létre, mert a legtöbb magyar promptlista angol minták s
 
 ## Ki áll mögötte?
 
-Az oldalt egy keresőoptimalizálással és online tartalommal foglalkozó magyar szakember szerkeszti, aki a saját ügyfélmunkáiban évek óta dolgozik AI-eszközökkel. A gyűjteménybe azok a kérések kerültek, amelyek a gyakorlatban beváltak, és amelyeket másnak is nyugodt szívvel ajánlanánk.
+Csáki Dániel vagyok, az AIZone-t egyedül szerkesztem. Keresőoptimalizálással és online tartalommal foglalkozom, az ügyfélmunkáimban pedig évek óta használok AI-eszközöket.
+
+Nem cég és nem szerkesztőség áll az oldal mögött, hanem egy ember, aki szeretné, ha magyarul is könnyű lenne jól kérdezni az AI-tól. Ha hibát találsz, vagy hiányzik egy téma, szólj, mert abból lesz jobb a gyűjtemény.
 
 ## Hogyan készülnek a tartalmak?
 
