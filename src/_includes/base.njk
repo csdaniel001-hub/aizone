@@ -71,11 +71,14 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   <div class="main-col">
     <header class="topbar">
       <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Menü: témák és eszközök">{{ ui.icon('menu') }}<span class="menu-btn-label">Menü</span></button>
+      <a class="top-brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo() }}</a>
       <form class="top-search" action="/promptok/" method="get" role="search" data-side-search>
         <label><span class="sr">Keresés a promptok között</span><input type="search" name="q" placeholder="Keresés: e-mail, képlet, vizsga…   ( / )" autocomplete="off"></label>{{ ui.icon('search') }}
+        <button type="button" class="top-search-close" data-search-close aria-label="Keresés bezárása">×</button>
         <div class="search-drop" data-search-drop hidden></div>
       </form>
       <div class="top-actions">
+        <button type="button" class="icon-btn top-search-open" data-search-open aria-label="Keresés megnyitása" title="Keresés">{{ ui.icon('search') }}</button>
         <a class="icon-btn" href="/promptok/" data-random aria-label="Véletlen prompt" title="Véletlen prompt">{{ ui.icon('dice') }}</a>
         <button type="button" class="icon-btn" data-share-page aria-label="Oldal megosztása" title="Oldal megosztása">{{ ui.icon('share') }}</button>
         <a class="icon-btn" href="/promptok/?mentett=1" data-saved-link aria-label="Mentett promptok" title="Mentett promptok">{{ ui.icon('heart') }}<span class="badge badge--hot" data-fav-count hidden>0</span></a>
