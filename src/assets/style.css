@@ -828,8 +828,8 @@ body{background:var(--app)}
 @keyframes eyebrow-dot{50%{opacity:.25}}
 @keyframes eyebrow-sweep{0%,55%{left:-60%}100%{left:120%}}
 @media (prefers-reduced-motion:reduce){.feature-eyebrow span,.feature-eyebrow span::before,.feature-eyebrow span::after{animation:none}.feature-eyebrow span::after{display:none}}
-/* mobil felső sáv: menügomb, logó, keresés ikonból nyílva, mentettek */
-.top-brand,.top-search-open,.top-search-close{display:none}
+/* mobil felső sáv: logó balra, mentettek és menügomb jobbra, alatta külön sorban a kereső */
+.top-brand,.top-search-row{display:none}
 @media (max-width:900px){
   .top-brand{display:flex;align-items:center;gap:.5rem;flex:none;text-decoration:none;color:#fff}
   .top-brand .logo-mark{width:32px;height:32px}
@@ -837,14 +837,16 @@ body{background:var(--app)}
   .top-brand .logo-d{animation:none}
 }
 @media (max-width:640px){
-  .topbar{position:sticky;gap:.6rem}
-  .top-search{display:none}
-  .top-search-open{display:grid}
+  .topbar{flex-wrap:wrap;height:auto;min-height:var(--bar,4.4rem);row-gap:.6rem;column-gap:.6rem;padding-block:.7rem}
+  .top-brand{order:1}
+  .top-actions{order:2;margin-left:auto}
+  .menu-btn{order:3;margin-left:0}
+  .topbar .top-search{order:4;flex:1 0 100%;max-width:none}
   .top-actions [data-random],.top-actions [data-share-page]{display:none}
-  .topbar.is-search .top-search{display:block;position:absolute;inset:0;z-index:40;max-width:none;padding:0 clamp(1rem,2.4vw,2rem);background:var(--app);display:flex;align-items:center;gap:.5rem}
-  .topbar.is-search .top-search label{flex:1;min-width:0}
-  .topbar.is-search .top-search .ico{left:calc(clamp(1rem,2.4vw,2rem) + .85rem)}
-  .topbar.is-search .top-search-close{display:grid;place-items:center;flex:none;width:2.6rem;height:2.6rem;border:0;background:var(--panel);color:var(--text);font:400 1.6rem/1 var(--display);cursor:pointer}
-  .topbar.is-search .search-drop{left:clamp(1rem,2.4vw,2rem);right:clamp(1rem,2.4vw,2rem)}
+  .top-brand .logo-mark{width:36px;height:36px}
+  .top-brand .logo-word{width:105px;height:22px}
+  .top-search-row{display:block;padding-block:.7rem;background:var(--app);border-bottom:1px solid var(--line)}
+  .top-search-row:empty{display:none}
+  .top-search-row .top-search{max-width:none}
 }
-@media (max-width:372px){.menu-btn-label{display:none}.menu-btn{padding:0 .7rem}}
+@media (max-width:350px){.menu-btn-label{display:none}.menu-btn{padding:0 .7rem}}
