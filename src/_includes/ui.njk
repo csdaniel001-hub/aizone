@@ -126,3 +126,7 @@
 
 {# one of our own tools as a card (menu group "Eszközök", /eszkoztar/, home page) #}
 {% macro kitcard(k) %}<a class="kit-card" href="{{ k.url }}"><span class="kit-ico">{{ icon(k.icon) }}</span><span class="kit-body"><strong>{{ k.title }}{% if k.isNew %}<span class="kit-new">új</span>{% endif %}</strong><em>{{ k.text }}</em></span><span class="kit-go" aria-hidden="true">→</span></a>{% endmacro %}
+
+{# Gyakori kérdések egy eszközoldal alján, FAQPage strukturált adattal. #}
+{% macro kitfaq(kits, url) %}{% for k in kits %}{% if k.url == url and k.faq.length %}<section class="section prose kit-faq"><h2>Gyakori kérdések</h2>{% for f in k.faq %}<h3>{{ f[0] }}</h3><p>{{ f[1] }}</p>{% endfor %}</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in k.faq %}{"@type":"Question","name":{{ f[0] | jsonScript | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1] | jsonScript | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}{% endfor %}{% endmacro %}

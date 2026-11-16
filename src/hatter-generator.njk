@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /hatter-generator/
 pageType: page
-title: "Háttér- és mintagenerátor, csempézhető textúrákkal"
-description: "Ingyenes háttér- és mintagenerátor: low poly, hullámos, hálózatos, szintvonalas és más modern hátterek, 15 mintával, tetszőleges méretben. A böngésződben készül, letölthető PNG-ben, csempézhető textúraként is, AI és regisztráció nélkül."
+title: "Háttérgenerátor: low poly, hullámos, mintás háttérképek"
+description: "Ingyenes háttérgenerátor: low poly, hullámos, hálózatos és még 12 minta a saját színeidben, 4K-ig, csempézhető textúraként is. PNG, regisztráció nélkül."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Háttér- és mintagenerátor', url: '/hatter-generator/' }], site.url) }}
@@ -60,3 +60,4 @@ description: "Ingyenes háttér- és mintagenerátor: low poly, hullámos, hál�
   <h2>Miben más, mint egy AI-képgenerátor?</h2>
   <p>Az AI-képgenerátor szövegből rajzol, és másodpercekig dolgozik. Ez az eszköz geometriai szabályokból épít mintát, azonnal, tetszőleges felbontásban, és a színeket pontosan te adod meg. Ha fotószerű vagy egyedi illusztrált hátteret szeretnél, ahhoz a <a href="/temak/kepgeneralas/">képgeneráló promptok</a> valók.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}

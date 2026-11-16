@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /szinpaletta/
 pageType: page
-title: "Színpaletta-generátor: harmonikus színek, ingyen"
-description: "Ingyenes színpaletta-generátor magyarul: analóg, komplementer, triád és monokróm paletták, színkódokkal, olvashatósági jelzéssel, és egy kattintással háttér is készülhet belőlük."
+title: "Színpaletta generátor: színkódok, kontraszt, ingyen"
+description: "Ingyenes színpaletta generátor: analóg, komplementer, triád és monokróm paletták HEX kódokkal, kontrasztjelzéssel, CSS és prompt exporttal."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Színpaletta-generátor', url: '/szinpaletta/' }], site.url) }}
@@ -41,3 +41,4 @@ description: "Ingyenes színpaletta-generátor magyarul: analóg, komplementer, 
   <h2>Színek az AI-képekhez</h2>
   <p>A „Másolás promptba” gomb olyan sort ad, amelyet egy képgeneráló prompt végére tehetsz, hogy a kép a te színeidet használja. A <a href="/temak/kepgeneralas/">képgeneráló promptjaink</a> „Színek” mezőjébe is beillesztheted.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}

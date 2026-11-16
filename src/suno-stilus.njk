@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /suno-stilus/
 pageType: page
-title: "Suno stílusépítő: stílusleírás kattintással"
-description: "Ingyenes Suno stílusépítő magyarul: műfaj, korszak, hangulat, tempó, hangszerek és ének kiválasztásával kész angol stílusleírást kapsz a Suno Style mezőjébe."
+title: "Suno prompt generátor: stílusleírás kattintással"
+description: "Ingyenes Suno prompt generátor: műfaj, tempó, hangulat, hangszerek és ének kattintással, kész angol stílusleírás a Suno Style mezőjébe."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Suno stílusépítő', url: '/suno-stilus/' }], site.url) }}
@@ -38,3 +38,4 @@ description: "Ingyenes Suno stílusépítő magyarul: műfaj, korszak, hangulat,
   <h2>Mire figyelj?</h2>
   <p>Ne írj a stílusba előadó- vagy dalcímet. A Suno ezt jellemzően elutasítja, és egy létező dal utánzása szerzői jogi gondot is okozhat. A műfaj, a korszak és a hangszerek leírása ugyanazt a hatást eléri.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}

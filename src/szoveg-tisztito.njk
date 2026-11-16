@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /szoveg-tisztito/
 pageType: page
-title: "AI-szöveg tisztító: csillagok és kettőskeresztek nélkül"
-description: "Ingyenes AI-szöveg tisztító magyarul: a ChatGPT és más AI-k válaszából eltünteti a csillagokat, kettőskereszteket, hivatkozásjeleket, és magyar idézőjelet, gondolatjelet tesz a helyükre."
+title: "ChatGPT szöveg Wordbe csillagok nélkül: szövegtisztító"
+description: "ChatGPT-, Claude- és Gemini-válasz Wordbe és e-mailbe: eltünteti a csillagokat és kettőskereszteket, magyar idézőjelet, gondolatjelet tesz. Ingyen."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'AI-szöveg tisztító', url: '/szoveg-tisztito/' }], site.url) }}
@@ -45,3 +45,4 @@ description: "Ingyenes AI-szöveg tisztító magyarul: a ChatGPT és más AI-k v
   <h2>Mire figyelj?</h2>
   <p>Az eszköz a szöveg formáját javítja, a tartalmát nem ellenőrzi. Ha az AI válaszában szám, név vagy forrás szerepel, azt a <a href="/utmutatok/ai-valasz-ellenorzese/">válasz ellenőrzéséről szóló útmutató</a> szerint nézd át, mielőtt továbbküldöd.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}

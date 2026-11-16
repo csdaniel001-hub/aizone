@@ -1,0 +1,30 @@
+title: "Karácsonyi AI promptok: ajándék, képeslap, menü, üdvözlet"
+h1: "Karácsony AI-jal"
+short: "Karácsonyra"
+seo_title: "Karácsonyi AI promptok: ajándékötlet, képeslap, menü"
+description: "Ajándékötletek keretből, saját képeslap, karácsonyi menü ütemtervvel, üdvözlet ügyfeleknek és családnak, adventi naptár: kitölthető AI promptok magyarul, ingyen."
+order: 0
+updated: "2026-11-16"
+prompts: [karacsonyi-ajandeklista-keretbol, ajandekotletek-szemelyre-szabva, karacsonyi-kepeslap-sajat-stilusban, karacsonyi-udvozlet-tobb-cimzettnek, valaszlevel-a-gyerek-kivansaglistajara, karacsonyi-menu-utemtervvel, adventi-naptar-24-otlettel, decemberi-teendok-visszaszamolassal, hol-toltsuk-a-karacsonyt-csaladi-egyeztetes, ceges-karacsonyi-udvozlet-ugyfeleknek, evzaro-beszed-vagy-karacsonyi-koszonto-a-csapatnak, karacsonyi-kampany-kisvallalkozasnak]
+intro: |
+  A december a legzsúfoltabb hónap: ajándékok, menü, képeslapok, céges üdvözletek, családi egyeztetés, és közben a munka sem áll meg. Az AI ebből nem veszi el az ünnepet, de leveszi a válladról a kitalálás és a fogalmazás terhét. Az alábbi promptokat csak ki kell tölteni, és bemásolni a ChatGPT-be, a Claude-ba vagy a Geminibe.
+
+  ## Mire használhatod karácsonykor?
+
+  - **Ajándék:** ötletlista a keretedhez és a megajándékozott érdeklődéséhez igazítva, nem a szokásos zokni-bögre-gyertya hármas.
+  - **Képeslap és üdvözlet:** saját stílusú karácsonyi kép, és személyes üdvözlet több címzettnek, hogy ne mindenki ugyanazt a szöveget kapja.
+  - **A gyerekeknek:** válaszlevél a Jézuskától vagy a Mikulástól a kívánságlistára, adventi naptár 24 apró programmal.
+  - **Konyha:** karácsonyi menü bevásárlólistával és visszaszámlálós ütemtervvel, hogy szentestén ne minden egyszerre legyen kész.
+  - **Szervezés:** decemberi teendőlista, és ha kell, egy kulturált javaslat arra, hol töltse a család az ünnepet.
+  - **Munkában:** üdvözlet ügyfeleknek, évzáró köszöntő a csapatnak, karácsonyi kampány kisvállalkozásnak.
+outro: |
+  ## Karácsonyi képek AI-jal
+
+  A képeslaphoz, a közösségi posztokhoz és a webshop ünnepi képeihez a [karácsonyi képeslap](/promptok/karacsonyi-kepeslap-sajat-stilusban/) prompt a kiindulópont. Ha vállalkozásod van, és a termékeidet ünnepi környezetben mutatnád, olvasd el a [fotorealisztikus marketingképekről](/utmutatok/fotorealisztikus-marketingkepek-ai-val/) szóló útmutatót: a lényeg, hogy a terméket fotózd le, és csak a karácsonyi díszletet generáld. Egységes ünnepi színekhez a [színpaletta-generátor](/szinpaletta/), csomagolópapírszerű mintához és háttérhez a [háttér- és mintagenerátor](/hatter-generator/) ad gyors megoldást.
+
+  ## Mire figyelj?
+
+  - **Személyes adat:** ajándékötlethez elég a megajándékozott kora, érdeklődése és a keret. Nevet, címet, egészségügyi adatot ne adj meg.
+  - **Ellenőrizd az árakat és a készletet:** az AI nem tudja, mi kapható ma, és mennyibe kerül. Az ötleteket a boltban vagy a webshopban nézd meg.
+  - **Az üdvözlet legyen a tiéd:** egy AI-jal megírt szöveg akkor hat személyesnek, ha beleírsz egy közös emléket vagy egy konkrét eseményt az évből.
+  - **Recept és allergia:** a menünél add meg, ha valaki valamire érzékeny, és a recepteket olvasd át főzés előtt.

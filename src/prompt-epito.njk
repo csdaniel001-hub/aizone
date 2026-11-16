@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /prompt-epito/
 pageType: page
-title: "Prompt építő: írj jó AI promptot lépésről lépésre"
-description: "Ingyenes prompt építő magyarul: add meg a feladatot, a hátteret és a kért formátumot, és kész, másolható promptot kapsz ChatGPT-hez, Claude-hoz, Geminihez."
+title: "Prompt generátor magyarul: jó ChatGPT prompt lépésenként"
+description: "Ingyenes prompt generátor magyarul: add meg a feladatot, a hátteret és a kért formát, és kész, másolható promptot kapsz ChatGPT-hez, Claude-hoz, Geminihez."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Prompt építő', url: '/prompt-epito/' }], site.url) }}
@@ -38,3 +38,4 @@ description: "Ingyenes prompt építő magyarul: add meg a feladatot, a háttere
   <p>A modell csak abból dolgozik, amit leírsz neki. A négy legfontosabb rész: <strong>a feladat</strong> (mit kérsz), <strong>a háttér</strong> (amit egy új kollégának is elmondanál), <strong>a forma</strong> (hogyan nézzen ki a válasz), és <strong>a korlátok</strong> (mit ne csináljon). Ha visszatérő feladatról van szó, nézd meg a <a href="/promptok/">promptkönyvtárat</a>: ott kész, kipróbált mintákat találsz példával együtt.</p>
 </section>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+{{ ui.kitfaq(kits, page.url) }}

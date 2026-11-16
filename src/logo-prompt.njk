@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /logo-prompt/
 pageType: page
-title: "Logóprompt-építő: logóötlet AI-val, kattintással"
-description: "Ingyenes logóprompt-építő magyarul: iparág, logótípus, stílus, forma, színek és hangulat kiválasztásával kész képgeneráló promptot kapsz a logóötletedhez."
+title: "Logó prompt generátor: logóötlet AI-val, kattintással"
+description: "Ingyenes logó prompt generátor: iparág, logótípus, stílus, forma és színek kattintással, kész prompt ChatGPT-hez, Geminihez, Midjourneyhez."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Logóprompt-építő', url: '/logo-prompt/' }], site.url) }}
@@ -36,3 +36,4 @@ description: "Ingyenes logóprompt-építő magyarul: iparág, logótípus, stí
   <p>Mielőtt egy logót használni kezdesz, nézd meg, nem hasonlít-e egy már létező márkára. Magyarországon a Szellemi Tulajdon Nemzeti Hivatalának védjegykeresőjében, az EU-ban az EUIPO adatbázisában tudsz keresni. Ez nem jogi tanács: ha a logót védjegyként is lajstromoztatnád, kérj szakértői segítséget.</p>
   <p>Ha inkább szövegesen, több irányban gondolkodnál, a <a href="/promptok/logootletek-vazlat/">Logóötletek vázlata</a> prompt segít.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}

@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /prompt-ellenorzo/
 pageType: page
-title: "Promptellenőrző: nézesd át az AI promptodat"
-description: "Ingyenes promptellenőrző magyarul: jelzi az üres mezőket, a hiányzó hátteret és formátumot, az egymásnak ellentmondó kéréseket és a bent felejtett személyes adatot."
+title: "Promptellenőrző: nézesd át a ChatGPT promptodat"
+description: "Ingyenes promptellenőrző magyarul: jelzi az üres mezőket, a hiányzó hátteret és formátumot, az ellentmondó kéréseket és a bent felejtett személyes adatot."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Promptellenőrző', url: '/prompt-ellenorzo/' }], site.url) }}
@@ -38,3 +38,4 @@ description: "Ingyenes promptellenőrző magyarul: jelzi az üres mezőket, a hi
   <p>Ha nulláról írnál promptot, a <a href="/prompt-epito/">prompt építő</a> végigvezet a részein. A leggyakoribb hibákról a <a href="/utmutatok/gyakori-prompthibak/">Gyakori prompthibák</a> útmutató szól.</p>
 </section>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+{{ ui.kitfaq(kits, page.url) }}

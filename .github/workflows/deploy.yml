@@ -14,6 +14,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx eleventy
+      - run: node lib/og.js
       - run: node lib/check.js
       - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:

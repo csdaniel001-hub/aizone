@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ECECEE">
 <title>{{ title }} | {{ site.name }}</title>
 <meta name="description" content="{{ description | metaDesc }}">
-{% if noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex,follow">{% else %}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">{% endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:locale" content="hu_HU">
@@ -14,7 +14,7 @@
 <meta property="og:title" content="{{ ogTitle or title }}">
 <meta property="og:description" content="{{ description | metaDesc }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta property="og:image" content="{{ site.url }}{{ ('/assets/og.png' if noindex else page.url | ogImage) }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">

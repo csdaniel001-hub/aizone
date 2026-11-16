@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /karakter-epito/
 pageType: page
-title: "Karakterépítő: AI-prompt és karakterlap kattintással"
-description: "Ingyenes karakterépítő magyarul: válaszd ki a világot, a fajt, a szerepet és a stílust, és kész képgeneráló promptot meg karakterlapot kapsz. Egy gombbal véletlen karakter is kérhető."
+title: "Karaktergenerátor: AI karakterprompt kattintással"
+description: "Ingyenes karaktergenerátor: világ, faj, szerep, külső és stílus kattintással, kész képprompt és karakterlap ChatGPT-hez, Geminihez, Midjourneyhez."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Karakterépítő', url: '/karakter-epito/' }], site.url) }}
@@ -41,3 +41,4 @@ description: "Ingyenes karakterépítő magyarul: válaszd ki a világot, a fajt
   <h2>Mire figyelj?</h2>
   <p>A prompt minden esetben kitalált, eredeti karaktert kér. Ne írj bele létező személyt vagy védett figurát: valós emberről csak az ő beleegyezésével készíts képet, ismert karaktert pedig a képgenerátorok többnyire el is utasítanak.</p>
 </section>
+{{ ui.kitfaq(kits, page.url) }}
