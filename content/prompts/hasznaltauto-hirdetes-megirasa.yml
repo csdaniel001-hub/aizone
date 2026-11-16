@@ -42,7 +42,7 @@ example_tool: Claude
 example_output: |
   **Ötajtós kompakt, 2018, 1.4 turbó benzin, végig szervizelt**
 
-  Annak ajánljuk, aki megbízható, takarékos autót keres mindennapi ingázásra vagy első családi autónak, és fontos neki, hogy az előélet papírral követhető legyen.
+  Annak ajánljuk, aki mindennapi ingázásra vagy első családi autónak keres kompaktot, és fontos neki, hogy az előélet szervizkönyvvel követhető legyen.
 
   **Adatok**
   - 2018-as évjárat, 142 000 km
@@ -52,7 +52,7 @@ example_output: |
   **Előélet**
   - Magyarországi autó, második tulajdonostól
   - Végig márkaszervizben karbantartva, a szervizkönyv megvan
-  - A bal hátsó ajtó fényezve van (parkolási kár); más sérülésről nincs tudomásunk
+  - A bal hátsó ajtó fényezve van (parkolási kár)
 
   **Állapot, szépítés nélkül**
   - A motor és a váltó rendben van.
@@ -62,7 +62,9 @@ example_output: |
 
   **Ár:** 4 390 000 Ft, a helyszínen kisebb alku lehetséges. Autóbeszámítás megoldható. A motorra és a váltóra 12 hónap garanciát adunk.
 
-  **Megtekintés:** előre egyeztetett időpontban, próbaúttal. Beszámításhoz hozza el az autó forgalmi engedélyét és a szervizkönyvét.
+  **Megtekintés:** előre egyeztetett időpontban. Beszámításhoz hozza el az autó forgalmi engedélyét és a szervizkönyvét.
+
+  **Kérdés hozzád, mielőtt közzéteszed:** van-e lehetőség próbaútra, és hol tekinthető meg az autó? Ezt nem adtad meg, ezért nem írtam bele.
 
   **Amit igazolnod kell tudni:** a kilométeróra-állást és a szervizmúltat (szervizkönyv, számlák), a fényezés okát és mértékét, valamint a garancia pontos feltételeit írásban.
 why: |

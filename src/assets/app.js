@@ -6,6 +6,8 @@ document.documentElement.setAttribute('data-theme', 'light');
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fold = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  // search words: punctuation is dropped, so 'excel képlet?' finds the same as 'excel képlet'
+  const qWords = (s) => fold(String(s || '')).replace(/[^\p{L}\p{N}\s]+/gu, ' ').split(/\s+/).filter(Boolean);
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } },
@@ -89,7 +91,7 @@ document.documentElement.setAttribute('data-theme', 'light');
   if (sForm && drop) {
     const input = sForm.q;
     const show = () => {
-      const words = fold(input.value.trim()).split(/\s+/).filter(Boolean);
+      const words = qWords(input.value);
       if (!words.length) { drop.hidden = true; return; }
       const hits = INDEX.filter((p) => words.every((w) => p.x.includes(w))).slice(0, 6);
       drop.innerHTML = hits.length
@@ -355,7 +357,7 @@ document.documentElement.setAttribute('data-theme', 'light');
     if (params.get('tema')) form.cat.value = params.get('tema');
     if (params.get('mentett')) form.fav.checked = true;
     const apply = () => {
-      const q = fold(form.q.value.trim()).split(/\s+/).filter(Boolean), f = favs();
+      const q = qWords(form.q.value), f = favs();
       let n = 0;
       cards.forEach((c) => {
         const ok = (!form.cat.value || c.dataset.cat === form.cat.value)
@@ -550,7 +552,8 @@ document.documentElement.setAttribute('data-theme', 'light');
     if (limits.length || has(/(röviden|tömören|egy mondatban|részletesen|hosszan|kimerítően)/iu, t)) out.push({ lvl: 'ok', title: 'Van terjedelmi kérés' });
     else out.push({ lvl: 'tip', title: 'Nincs terjedelmi kérés', text: 'Írd meg, mennyit kérsz: „legfeljebb 120 szó”, „öt pontban”. Ettől lesz a válasz akkora, amekkorát használni tudsz.' });
     // 7. contradictions
-    const pair = (a, b, title, text) => { const ha = all(a, t), hb = all(b, t); if (ha.length && hb.length) out.push({ lvl: 'err', title, text, hits: [...ha, ...hb].map((h) => [h[0], h[1], 'clash']) }); return ha.length && hb.length; };
+    const inside = (h, list) => list.some((o) => o[0] <= h[0] && h[1] <= o[1] && (o[1] - o[0]) > (h[1] - h[0]));
+    const pair = (a, b, title, text) => { const ra = all(a, t), rb = all(b, t), ha = ra.filter((h) => !inside(h, rb)), hb = rb.filter((h) => !inside(h, ra)); if (ha.length && hb.length) out.push({ lvl: 'err', title, text, hits: [...ha, ...hb].map((h) => [h[0], h[1], 'clash']) }); return ha.length && hb.length; };
     let clash = 0;
     clash += pair(/tege[zs][őöo]\w*|tegezz\w*|tegezve/giu, /magáz\w*|önöz\w*/giu, 'Tegező és magázó forma egyszerre', 'Válassz egyet. Ha a szöveg egy részében idézel, tedd idézőjelbe, és írd mellé, hogy az csak példa.') ? 1 : 0;
     clash += pair(/(?<![\p{L}\p{N}])(röviden|tömören|rövid(?:en| legyen)?|lényegre törő\w*|egy mondatban)(?![\p{L}\p{N}])/giu, /(?<![\p{L}\p{N}])(részletesen|hosszan|kimerítően|alaposan fejtsd ki|fejtsd ki részletesen|minden részletre)(?![\p{L}\p{N}])/giu, 'Rövid és részletes választ kérsz egyszerre', 'A modell valamelyiket feláldozza. Döntsd el, melyik fontosabb, vagy bontsd szét: „röviden az összefoglalót, alatta részletesen az okokat”.') ? 1 : 0;
@@ -619,9 +622,10 @@ document.addEventListener('click', (e) => {
   const input = form.q, drop = form.querySelector('[data-ask-drop]');
   let idx = []; try { idx = JSON.parse(document.getElementById('prompt-index').textContent); } catch (e) { /* no index */ }
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const qWords = (t) => fold(String(t || '')).replace(/[^\p{L}\p{N}\s]+/gu, ' ').split(/\s+/).filter(Boolean);
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const show = () => {
-    const words = fold(input.value.trim()).split(/\s+/).filter(Boolean);
+    const words = qWords(input.value);
     if (!words.length) { drop.hidden = true; return; }
     const hits = idx.filter((p) => words.every((w) => p.x.includes(w))).slice(0, 6);
     drop.innerHTML = hits.length

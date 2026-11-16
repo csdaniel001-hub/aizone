@@ -1409,3 +1409,5 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
   .np-list--guides .np-min{grid-column:2}
   .np-num{font-size:1.5rem}
 }
+
+.gal-rel{position:absolute;right:.45rem;top:.45rem;font:600 .66rem/1 var(--display);letter-spacing:.04em;padding:.3rem .45rem;background:#121214;color:#EC5800;border-radius:3px}

@@ -3,7 +3,7 @@ layout: base.njk
 permalink: /kepgaleria/
 pageType: page
 title: "AI képgaléria: képek és a promptok, amelyekkel készültek"
-description: "AI-val készült képek galériája magyar promptokkal. Minden kép mellett ott a prompt, amellyel készült: kitöltöd a saját ötleteddel, és te is legenerálhatod."
+description: "AI-val készült képek galériája magyar promptokkal. A képek mellett ott a kapcsolódó prompt: kitöltöd a saját ötleteddel, és te is legenerálhatod."
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Képgaléria', url: '/kepgaleria/' }], site.url) }}
@@ -22,9 +22,10 @@ description: "AI-val készült képek galériája magyar promptokkal. Minden ké
   {% for g in library.gallery %}
   {% set gUrl = g.prompt.url if g.prompt else '/temak/kepgeneralas/' %}{% set gTitle = g.prompt.title if g.prompt else g.title %}
   <figure class="gal-item" data-tool="{{ g.tool }}">
-    <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ gTitle }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="{{ gUrl }}" data-cat="{{ g.prompt.cat.title if g.prompt else 'Szabad alkotás' }}" data-cta="{{ 'Kérem ezt a promptot' if g.prompt else 'Képgeneráló promptok' }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %}>
+    <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ gTitle }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="{{ gUrl }}" data-cat="{{ g.prompt.cat.title if g.prompt else 'Szabad alkotás' }}" data-cta="{{ ('Hasonló prompt megnyitása' if (g.note and g.note.indexOf('hasonló stílusú') == 0) else 'Kérem ezt a promptot') if g.prompt else 'Képgeneráló promptok' }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %}>
       <img src="{{ g.thumb or g.src }}" alt="{{ g.alt }}" loading="lazy" width="{{ g.width or 768 }}" height="{{ g.height or 768 }}">
       <span class="gal-tool">{{ g.tool or 'AI képgenerátor' }}</span>
+      {% if g.prompt and g.note and g.note.indexOf('hasonló stílusú') == 0 %}<span class="gal-rel">Kapcsolódó prompt</span>{% endif %}
     </a>
     <figcaption>
       {% if g.prompt %}<a class="gal-title" href="{{ gUrl }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %}>{{ gTitle }}</a>{% else %}<span class="gal-title">{{ gTitle }}</span>{% endif %}
