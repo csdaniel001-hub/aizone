@@ -50,7 +50,7 @@ example_output: |
   - Tejtermék: 2 tejföl, 1 l tej, 200 g trappista
   - Tartós: 2 paradicsomszósz, 2 babkonzerv, 1 kg liszt
 
-  **Vasárnap:** főzd meg előre a bolognai szószt dupla adagban, így csütörtökön és pénteken is csak melegítened kell.
+  **Tipp:** csütörtökön dupla adag szószt főzz, így pénteken csak melegítened kell.
 why: |
   A menütervezés nehezebb fele nem a receptek kitalálása, hanem az, hogy a hét összeálljon: ne maradjon ki alapanyag, és legyen nap, amikor alig kell főzni. A prompt ezért kéri a maradékra épülő napokat és a készlet levonását.
 

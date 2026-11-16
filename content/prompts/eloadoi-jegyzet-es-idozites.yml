@@ -37,20 +37,20 @@ example_input:
     value: "Túl sokáig maradok a problémánál, és nem jut idő a kérésre"
 example_tool: Claude
 example_output: |
-  **Nyitás (30 mp):** „Minden tíz rendelésünkből három később érkezik meg, mint amit ígértünk. Ma megmutatom, miért, és mit kérek ahhoz, hogy ez a szám tíz alá menjen.”
+  **Nyitás (30 mp):** „Minden tíz rendelésünkből három később érkezik meg, mint amit ígértünk. Ma megmutatom, miért, és mit kérek ahhoz, hogy ez a szám csökkenjen.”
 
   | Dia | Idő | Emlékeztető | Átkötés |
   |---|---|---|---|
-  | 2. Probléma | 1 perc | 30% késik; ügyfélpanaszok; két elvesztett nagy vevő | „Megnéztük, hol akad el.” |
-  | 3. Okok | 2 perc | komissiózás; kézi címkézés; délutáni torlódás | „A háromból kettő ugyanoda vezet.” |
-  | 4. Javaslat | 2 perc | zónás szedés; címkenyomtató; két műszak átfedése | „Ennek persze ára van.” |
+  | 2. Probléma | 1 perc | 30% késik; egy konkrét eset a következményre (a tiéd) | „Megnéztük, hol akad el.” |
+  | 3. Okok | 2 perc | a három ok egy-egy szóval, ahogy a dián áll | „A háromból kettő ugyanoda vezet.” |
+  | 4. Javaslat | 2 perc | az új folyamat lényege két-három szóban | „Ennek persze ára van.” |
   | 5. Költség, haszon | 2 perc | egyszeri költség; megtérülés; kevesebb panasz | „Ez nem holnapra lesz kész.” |
-  | 6. Ütemterv | 1 perc | három lépés; első eredmény hat hét múlva | „Amihez most döntés kell:” |
+  | 6. Ütemterv | 1 perc | a fő lépések; az első eredmény várható ideje | „Amihez most döntés kell:” |
   | 7. Kérés | 1,5 perc | keret jóváhagyása; egy felelős kijelölése | |
 
   **Zárás:** „Azt kérem, hogy ma döntsünk a keretről, és jelöljünk ki egy felelőst, hogy hétfőn elindulhassunk.”
 
-  **Ha öt perccel kevesebb van:** a 3. és a 6. dia kimarad. Helyettük: „Három okot találtunk, a részletek a kiküldött anyagban vannak; az első eredmény hat hét múlva várható.”
+  **Ha öt perccel kevesebb van:** a 3. és a 6. dia kimarad. Helyettük: „Három okot találtunk, a részletek a kiküldött anyagban vannak; az első eredmény időpontját az ütemtervben látják.”
 
   **Szünet:** a nyitómondat után két másodperc csend; az 5. dia után kérdezz rá: „Van, ami a számokban nem világos?”
 

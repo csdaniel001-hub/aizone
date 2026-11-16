@@ -39,8 +39,8 @@ example_output: |
   - A számlák oldal 80%-on áll; a PDF-letöltés még hiányzik.
 
   **Kockázatok**
-  - Banki integráció: hozzáférés nélkül nem tudjuk elkezdeni. Hatás: minden várakozással töltött nap csúszás. Ma újra megkerestem a bankot.
-  - Zsuzsa jövő héten szabadságon lesz, a számlák oldal emiatt lassabban készül el.
+  - Banki integráció: hozzáférés nélkül nem tudjuk elkezdeni. Hatás: minden várakozással töltött nap csúszás.
+  - Zsuzsa jövő héten szabadságon lesz. (A jegyzetből nem derül ki, ez melyik feladatot érinti.)
 
   **Amiben segítséget kérek**
   - Péntekre három tesztelő az ügyfélszolgálatról.

@@ -37,17 +37,17 @@ example_input:
     value: "Legfeljebb két perc."
 example_tool: Claude
 example_output: |
-  Sziasztok, Réka vagyok, Dóri nővére. Harmincegy éve ismerem őt, úgyhogy van némi rálátásom.
+  Sziasztok, [a neved] vagyok, a menyasszony nővére. Születése óta ismerem, úgyhogy van némi rálátásom.
 
-  Dóri gyerekkorában minden kóbor macskát hazahozott. Anyáék minden alkalommal nemet mondtak, a macska pedig minden alkalommal maradt. Akkor még nem tudtuk, de ez nem a macskákról szólt. Dóri egyszerűen nem tud elmenni valaki mellett, akinek segítség kell.
+  A húgom gyerekkorában minden kóbor macskát hazahozott. Akkor még nem tudtuk, de ez nem a macskákról szólt. Ő egyszerűen nem tud elmenni valaki mellett, akinek segítség kell.
 
-  Én is voltam ilyen kóbor macska. A felvételim előtti éjjel hajnalig kérdezett ki, pedig neki másnap iskola volt.
+  Én is voltam ilyen kóbor macska. A felvételim előtti éjjel hajnalig kérdezett ki.
 
-  Úgyhogy cseppet sem lepett meg, hogyan ismerte meg Balázst. Elromlott a biciklije, és Balázs megállt segíteni. Dóri azonnal tudta, hogy megtalálta a saját fajtáját.
+  Úgyhogy cseppet sem lepett meg, hogyan ismerte meg Balázst. Elromlott a biciklije, és Balázs megállt segíteni. A húgom azonnal tudta, hogy megtalálta a saját fajtáját.
 
-  Balázs, köszönjük, hogy megálltál. Emeljük poharunkat Dórira és Balázsra!
+  Balázs, köszönjük, hogy megálltál. Emeljük poharunkat [a húgod neve] és Balázs egészségére!
 
-  **Szünet:** a „maradt” után és a „saját fajtáját” után. **Fejből:** az utolsó két mondat, azokat a vendégekre nézve mondd.
+  **Szünet:** a „nem a macskákról szólt” után és a „saját fajtáját” után. **Fejből:** az utolsó két mondat, azokat a vendégekre nézve mondd.
 why: |
   A jó köszöntő egy-két konkrét történetből áll, nem jelzőkből. A prompt ezért történeteket kér tőled, és megtiltja, hogy a modell újakat találjon ki: egy kitalált emlék a beszédben azonnal lelepleződik.
 

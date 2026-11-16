@@ -33,10 +33,10 @@ example_input:
 example_tool: Claude
 example_output: |
   **Facebook**
-  Egy év alatt 1300-zal kevesebb lett a regisztrált álláskereső a megyében, a 25 év alattiak között viszont 190-nel többen keresnek munkát. Megnéztük a kormányhivatal friss adatait.
+  Egy év alatt 1300-zal kevesebb lett a regisztrált álláskereső a megyében, a 25 év alattiak között viszont 190-nel többen keresnek munkát. Megnéztük a friss adatokat.
 
   **Rövid poszt**
-  Kevesebb az álláskereső a megyében, de a fiatalok között nőtt a számuk: minden hatodik-hetedik regisztrált álláskereső 25 év alatti.
+  Kevesebb az álláskereső a megyében, de a fiatalok között nőtt a számuk: csaknem minden ötödik regisztrált álláskereső 25 év alatti.
 
   **LinkedIn**
   A megyében 12 900 regisztrált álláskeresőt tartanak nyilván, 9,2 százalékkal kevesebbet, mint egy éve. A 25 év alattiak aránya közben 15-ről 18 százalékra nőtt. Aki pályakezdőket toboroz, annak ez több jelentkezőt jelenthet. Az adat a regisztráltakra vonatkozik, a teljes munkaerőpiacról önmagában nem mond ítéletet.
