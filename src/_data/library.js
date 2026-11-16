@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 // One data file for everything that cross-references: categories, tools, prompts, workflows, pages, ads.
 import { loadDir, loadFile, byOrder, md, placeholders, LEVELS } from '../../lib/content.js';
 
@@ -44,6 +46,8 @@ export default function () {
 
   const HUES = [['#FF3D71', '#FF8A4C'], ['#7C5CFF', '#C06BFF'], ['#21C8A6', '#3A8DFF'], ['#3A8DFF', '#7C5CFF'], ['#FFB02E', '#FF6B4A'], ['#19B5FE', '#21C8A6'], ['#C06BFF', '#FF5FA2'], ['#FF6B4A', '#C2185B'], ['#F5B700', '#FF5E7E'], ['#2DD4BF', '#84CC16'], ['#60A5FA', '#F472B6']];
   categories.forEach((c, i) => { c.hues = HUES[i % HUES.length]; });
+  // optional 3D glass icon: src/assets/topics/<slug>-3d.webp (+ -3d-s.webp small); used on the home topic cards when present
+  categories.forEach((c) => { if (fs.existsSync(path.join(process.cwd(), 'src/assets/topics', `${c.slug}-3d.webp`))) { c.art = `/assets/topics/${c.slug}-3d.webp`; c.artSmall = `/assets/topics/${c.slug}-3d-s.webp`; } });
   for (const c of categories) {
     c.url = `/temak/${c.slug}/`;
     c.prompts = prompts.filter((p) => p.category === c.slug);

@@ -105,13 +105,13 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     </div>
     <ul class="topic-cards">
       {% for c in library.categories | limit(3) %}
-      <li><a href="{{ c.url }}"><span class="tc-no">0{{ loop.index }}</span><span class="tc-plus" aria-hidden="true">+</span><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em><span class="tc-go" aria-hidden="true">→</span><span class="tc-art" aria-hidden="true">{{ ui.icon(c.icon) }}</span></a></li>
+      <li><a href="{{ c.url }}"><span class="tc-no">0{{ loop.index }}</span><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em><span class="tc-go" aria-hidden="true">→</span>{% if c.art %}<img class="tc-img" src="{{ c.art }}" alt="" width="420" height="420" loading="lazy">{% else %}<span class="tc-art" aria-hidden="true">{{ ui.icon(c.icon) }}</span>{% endif %}</a></li>
       {% endfor %}
     </ul>
   </div>
   <ul class="topic-grid">
     {% for c in library.categories %}{% if loop.index > 3 %}
-    <li><a href="{{ c.url }}"><span class="tg-ico" aria-hidden="true">{{ ui.icon(c.icon) }}</span><span class="topic-grid-text"><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em></span></a></li>
+    <li><a href="{{ c.url }}">{% if c.art %}<img class="tg-img" src="{{ c.artSmall }}" alt="" width="140" height="140" loading="lazy">{% else %}<span class="tg-ico" aria-hidden="true">{{ ui.icon(c.icon) }}</span>{% endif %}<span class="topic-grid-text"><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em></span></a></li>
     {% endif %}{% endfor %}
   </ul>
 </section>
