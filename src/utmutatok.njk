@@ -22,12 +22,11 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
     <span class="band-go">Elolvasom <i aria-hidden="true">→</i></span>
     <span class="band-lines" aria-hidden="true"></span>
   </a>
-  <ul class="band-stats"><li><strong>{{ library.guides.length }}</strong><span>útmutató</span></li><li><strong>{% set total = 0 %}{% for g in library.guides %}{% set total = total + g.minutes %}{% endfor %}{{ total }}</strong><span>perc az összes</span></li><li><strong>0 Ft</strong><span>regisztráció nélkül</span></li></ul>
 </section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
 <p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Minden útmutató</span><i></i></p>
-<ul class="hub-grid">
-  {% for g in library.guides %}{% if not loop.first %}<li><a href="{{ g.url }}"><span class="hub-no">{{ '0' if loop.index < 10 }}{{ loop.index }}</span><span class="hub-meta">{{ g.minutes }} perc</span><strong>{{ g.title }}</strong><em>{{ g.summary }}</em><span class="tc-go" aria-hidden="true">→</span></a></li>{% endif %}{% endfor %}
+<ul class="np-list np-list--guides">
+  {% for g in library.guides %}{% if not loop.first %}<li><a href="{{ g.url }}"><span class="np-num">{{ '0' if loop.index0 < 10 }}{{ loop.index0 }}</span><span class="np-body"><strong>{{ g.title }}</strong><em>{{ g.summary }}</em></span><span class="np-min">{{ g.minutes }} perc</span></a></li>{% endif %}{% endfor %}
 </ul>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI útmutatók","url":"{{ site.url }}/utmutatok/","inLanguage":"hu"}</script>

@@ -25,9 +25,12 @@ description: "A legújabb AI modellek és funkciók magyarul, röviden: mi vált
   </a>
 </section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
-<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Korábbi hírek</span><i></i></p>
-<ul class="hub-grid hub-grid--news">
-  {% for u in library.updates %}{% if not loop.first %}<li><a href="{{ u.url }}"><span class="hub-no">{{ u.vendor }}</span><span class="hub-meta"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><em>{{ u.summary }}</em><span class="tc-go" aria-hidden="true">→</span></a></li>{% endif %}{% endfor %}
+<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>További hírek</span><i></i></p>
+<ul class="np-top">
+  {% for u in library.updates %}{% if loop.index == 2 or loop.index == 3 %}<li><a href="{{ u.url }}"><span class="np-meta"><b>{{ u.vendor }}</b><time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><em>{{ u.summary }}</em></a></li>{% endif %}{% endfor %}
+</ul>
+<ul class="np-list">
+  {% for u in library.updates %}{% if loop.index > 3 %}<li><a href="{{ u.url }}"><span class="np-date"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time><b>{{ u.vendor }}</b></span><span class="np-body"><strong>{{ u.title }}</strong><em>{{ u.summary }}</em></span><span class="np-go" aria-hidden="true">→</span></a></li>{% endif %}{% endfor %}
 </ul>
 <section class="section prose news-about">
   <h2>Hogyan készülnek ezek a cikkek?</h2>

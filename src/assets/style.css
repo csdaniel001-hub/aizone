@@ -1383,3 +1383,29 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
 .band-in:hover .band-title{color:#EC5800}
 .band a.band-in .band-title{color:#fff!important}
 .band a.band-in:hover .band-title{color:#EC5800!important}
+/* ===== hírportálos cikklisták: nincs kártya, hajszálvonalak, dátumoszlop, erős címek ===== */
+.np-top{list-style:none;margin:0 0 .4rem;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.2rem}
+.np-top a{display:block;padding:1rem 0 1.6rem;border-top:3px solid #121214;text-decoration:none;color:var(--strong)}
+.np-meta{display:flex;gap:.8rem;align-items:baseline;margin-bottom:.7rem;font:600 .7rem/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.np-meta b,.np-date b{color:#EC5800;font-weight:700}
+.np-top strong{display:block;font:800 clamp(1.3rem,2vw,1.7rem)/1.15 var(--display);letter-spacing:-.02em;margin-bottom:.6rem;transition:color .15s}
+.np-top em,.np-body em{display:block;font-style:normal;color:var(--soft);line-height:1.55;font-size:.95rem}
+.np-list{list-style:none;margin:0 0 2.6rem;padding:0;border-bottom:1px solid rgba(14,16,26,.22)}
+.np-list a{display:grid;grid-template-columns:9.5rem minmax(0,1fr) auto;gap:1.4rem;align-items:start;padding:1.15rem 0;border-top:1px solid rgba(14,16,26,.22);text-decoration:none;color:var(--strong)}
+.np-date{display:grid;gap:.3rem;font:600 .7rem/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
+.np-body strong{display:block;font:700 1.2rem/1.25 var(--display);letter-spacing:-.015em;margin-bottom:.35rem;transition:color .15s}
+.np-go{align-self:center;font-size:1.1rem;color:var(--muted);transition:transform .15s,color .15s}
+.np-list a:hover strong,.np-top a:hover strong{color:#EC5800}
+.np-list a:hover .np-go{transform:translateX(4px);color:#EC5800}
+.np-num{font:300 2rem/1 var(--display);letter-spacing:-.04em;color:#8B8D97}
+.np-min{align-self:center;font:600 .7rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.np-list--guides a{grid-template-columns:4rem minmax(0,1fr) auto}
+@media (max-width:700px){
+  .np-top{grid-template-columns:1fr}
+  .np-list a{grid-template-columns:1fr;gap:.4rem;padding:1rem 0}
+  .np-date{display:flex;gap:.8rem;padding:0}
+  .np-go{display:none}
+  .np-list--guides a{grid-template-columns:2.6rem minmax(0,1fr)}
+  .np-list--guides .np-min{grid-column:2}
+  .np-num{font-size:1.5rem}
+}
