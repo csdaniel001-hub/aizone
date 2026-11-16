@@ -3,11 +3,11 @@ title: Adatvédelem és sütik
 seo_title: "Adatvédelmi tájékoztató és sütik"
 description: "Milyen adatokat kezel az AIZone, mit tárol a böngésződ, milyen sütiket használunk a hirdetésekhez, és hogyan élhetsz a jogaiddal."
 order: 4
-updated: "2026-11-15"
+updated: "2026-11-16"
 ---
-Ez a tájékoztató azt mutatja be, milyen adatok keletkeznek, amikor az AIZone oldalt használod, ki kezeli őket, és milyen jogaid vannak. Röviden: az oldal nem kér regisztrációt, nem gyűjt rólad profilt, és a legtöbb beállításod kizárólag a saját böngésződben marad.
+Ez a tájékoztató azt mutatja be, milyen adatok keletkeznek, amikor az AIZone oldalt használod, ki kezeli őket, és milyen jogaid vannak. Röviden: az oldal nem kér regisztrációt, saját célra nem készít rólad profilt, és a legtöbb beállításod kizárólag a saját böngésződben marad.
 
-Hatályos: 2026. november 15-től.
+Hatályos: 2026. november 16-tól.
 
 ## Az adatkezelő
 
@@ -32,16 +32,17 @@ Amikor megnyitsz egy oldalt, a tárhelyszolgáltató kiszolgálója technikai ok
 
 Az oldal kényelmi funkciói a böngésződ helyi tárolóját használják. Ezek az adatok **nem kerülnek el hozzánk,** a saját eszközödön maradnak:
 
-| Mit tárol | Mire való |
-|---|---|
-| mentett promptok listája | hogy később megtaláld a kedvenceidet |
-| legutóbb megnézett promptok | gyors visszatéréshez |
-| a mezőkbe beírt szöveged | hogy ne vesszen el, ha újra megnyitod a promptot |
-| munkafolyamat-jegyzetek | a lépések közti eredmények megőrzéséhez |
-| ellenőrzésre átadott prompt | hogy a promptellenőrző megkapja a szöveget; a lap megnyitása után azonnal törlődik |
-| sütibeállításod | hogy ne kérdezzük meg minden alkalommal |
+| Mit tárol | Mire való | Meddig |
+|---|---|---|
+| mentett promptok listája | hogy később megtaláld a kedvenceidet | amíg nem törlöd |
+| legutóbb megnézett promptok | gyors visszatéréshez | amíg nem törlöd |
+| a mezőkbe beírt szöveged | hogy ne vesszen el, ha újra megnyitod a promptot | amíg nem törlöd |
+| munkafolyamat-jegyzetek | a lépések közti eredmények megőrzéséhez | amíg nem törlöd |
+| ellenőrzésre vagy a galériából átadott prompt | hogy a következő oldal megkapja a szöveget | a következő oldal megnyitásáig, legfeljebb a böngészőlap bezárásáig |
+| jelzés arról, hogy láttad a menüt | hogy a menüre mutató segítség csak egyszer jelenjen meg | amíg nem törlöd |
+| sütibeállításod | hogy ne kérdezzük meg minden alkalommal | amíg nem törlöd vagy nem módosítod |
 
-Ezeket bármikor törölheted a böngésződ beállításaiban a webhelyadatok törlésével. Közös vagy nyilvános gépen ne hagyj a mezőkben személyes adatot.
+Ezek nem sütik: a böngésző egyetlen kérésnél sem küldi el őket a szervernek. Bármikor törölheted őket a böngésződ beállításaiban a webhelyadatok törlésével. Közös vagy nyilvános gépen ne hagyj a mezőkben személyes adatot.
 
 **Megosztás.** A prompt oldalán a megosztás alapból olyan linket ad, amelyben a beírt szöveged nincs benne, csak a beállítások (például a nyelv vagy a képarány). Ha kifejezetten a kitöltött változatot osztod meg, a beírt szöveg a link # jel utáni részébe kerül. Ezt a részt a böngésző nem küldi el a szervernek, így a tárhelyszolgáltató naplójába sem kerül be. A link viszont maga tartalmazza a szöveget: bárki elolvashatja, akihez eljut, és megmarad ott, ahová beilleszted (csevegés, e-mail). Bizalmas adatot, ügyfélnevet vagy jelszót ezért ne ossz meg így.
 
@@ -50,8 +51,9 @@ Ezeket bármikor törölheted a böngésződ beállításaiban a webhelyadatok t
 Ha e-mailt írsz nekünk, kezeljük a nevedet, az e-mail-címedet és az üzeneted tartalmát.
 
 - **Cél:** a megkeresésed megválaszolása.
-- **Jogalap:** az üzemeltető jogos érdeke, illetve a te kezdeményezésed.
+- **Jogalap:** az üzemeltető jogos érdeke a megkeresések fogadásához és megválaszolásához (GDPR 6. cikk (1) bekezdés f) pont). Ha a megkeresésed szerződés megkötésére irányul, például hirdetni szeretnél, a jogalap a GDPR 6. cikk (1) bekezdés b) pontja.
 - **Megőrzés:** az ügy lezárásától számított legfeljebb egy évig, hacsak jogszabály hosszabb megőrzést nem ír elő.
+- **Levelezőszolgáltató:** a leveleket a Gmail szolgáltatásban fogadjuk (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország). A Google a leveleket az Európai Unión kívül is tárolhatja; erről az Adattovábbítás részben olvashatsz.
 
 ### 4. Hirdetések és sütik
 
@@ -62,7 +64,13 @@ Az oldalon kétféle hirdetés jelenhet meg:
 
 A hozzájárulásodat a menü alján található **Sütibeállítások** gombbal bármikor visszavonhatod. Ilyenkor az oldal újratölt, és a külső hirdetési vagy mérőkód többé nem töltődik be. A szolgáltató által korábban elhelyezett sütiket az oldal nem tudja törölni; ezeket a böngésződ beállításaiban távolíthatod el.
 
-Ha hozzájárulsz, a hirdetési szolgáltató sütiket helyezhet el, és ezek segítségével személyre szabott hirdetést jeleníthet meg, valamint mérheti a hirdetések teljesítményét. Ebben a körben a szolgáltató önálló adatkezelőként is eljár; az adatkezeléséről a saját adatvédelmi tájékoztatójában olvashatsz.
+Ha hozzájárulsz, a hirdetési szolgáltató sütiket helyezhet el, és ezek segítségével személyre szabott hirdetést jeleníthet meg, valamint mérheti a hirdetések teljesítményét. Ebben a körben a szolgáltató önálló adatkezelőként is eljár.
+
+A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyitott oldal címét, a böngésződ és az eszközöd azonosítóit, valamint a hirdetésekkel kapcsolatos műveleteidet (megjelenítés, kattintás) kezeli. A promptok mezőibe beírt szövegedet az oldal nem adja át sem a mérő-, sem a hirdetési kódnak. Részletek a Google saját oldalain:
+
+- [A Google adatvédelmi irányelvei](https://policies.google.com/privacy?hl=hu)
+- [Hogyan használja a Google a partneroldalakról származó adatokat?](https://policies.google.com/technologies/partner-sites?hl=hu)
+- [A hirdetések személyre szabásának beállítása (Saját hirdetésközpont)](https://myadcenter.google.com/)
 
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
 - **Visszavonás:** a döntésedet bármikor megváltoztathatod a menü alján található **Sütibeállítások** pontban. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
@@ -71,17 +79,28 @@ Az oldal a mérő- és hirdetési kódok kezelésére a **Google Tag Manager** s
 
 ### 5. Megnyitás külső AI-eszközben
 
-A promptoknál található „Megnyitás” gombok a kitöltött szöveget átadják a kiválasztott szolgáltatásnak (például a ChatGPT-nek, a Claude-nak vagy a Gemininek). Ettől a ponttól az adott szolgáltató saját adatkezelési szabályai érvényesek, amelyekre nincs ráhatásunk. Ezért azt javasoljuk, hogy a mezőkbe ne írj jelszót, azonosítót, egészségügyi adatot vagy mások személyes adatait. Erről bővebben a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutatóban olvashatsz.
+A promptoknál található „Megnyitás” gombok a kitöltött szöveget átadják a kiválasztott szolgáltatásnak (például a ChatGPT-nek, a Claude-nak vagy a Gemininek).
+
+**Hogyan történik az átadás?** A ChatGPT és a Claude esetében a szöveg a megnyitott link részeként jut el a szolgáltatóhoz. Ez azt jelenti, hogy a prompt a szolgáltató kiszolgálójának naplójában és a saját böngésződ előzményei között is megjelenhet. A mi szerverünkhöz a szöveg ilyenkor sem kerül el. Hosszabb promptnál, valamint a Gemininél az oldal a szöveget a vágólapra másolja, és te illeszted be az új lapon. Ha nem szeretnéd, hogy a szöveg a linkbe kerüljön, használd a „Másolás” gombot, és nyisd meg az eszközt külön.
+
+Az átadástól kezdve az adott szolgáltató saját adatkezelési szabályai érvényesek, amelyekre nincs ráhatásunk. A szolgáltatók a beállításaidtól és az előfizetésedtől függően a beírt szöveget a modelljeik fejlesztésére is felhasználhatják; ezt a saját fiókodban tudod szabályozni. A tájékoztatóik:
+
+- [OpenAI (ChatGPT)](https://openai.com/policies/privacy-policy/)
+- [Anthropic (Claude)](https://www.anthropic.com/legal/privacy)
+- [Google (Gemini)](https://policies.google.com/privacy?hl=hu)
+ Ezért azt javasoljuk, hogy a mezőkbe ne írj jelszót, azonosítót, egészségügyi adatot vagy mások személyes adatait. Erről bővebben a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutatóban olvashatsz.
 
 ## Amit nem teszünk
 
 - Nem kérünk regisztrációt, és nem tárolunk rólad felhasználói fiókot.
-- Nem adjuk el és nem adjuk át az adataidat harmadik félnek marketing célra.
-- Nem hozunk rólad automatizált döntést, és nem készítünk profilt.
+- Nem adjuk el az adataidat.
+- Saját célra nem készítünk rólad profilt, és nem hozunk rólad automatizált döntést.
+
+Fontos kivétel: ha a sütisávon hozzájárulsz, a külső hirdetési és mérőszolgáltató a 4. pontban leírt módon kezelhet rólad adatot, akár a hirdetések személyre szabásához is. Hozzájárulás nélkül ez nem történik meg.
 
 ## Adattovábbítás
 
-Az oldal tárhelye Magyarországon található. A külső hirdetési szolgáltató az Európai Unión kívül is kezelhet adatot; ilyen esetben a továbbítás az Európai Bizottság megfelelőségi határozata vagy általános szerződési feltételek alapján történik; a részleteket az érintett szolgáltató tájékoztatója tartalmazza.
+Az oldal tárhelye Magyarországon található. A Google (levelezés, Tag Manager, hirdetések) az Európai Unión kívül, elsősorban az Egyesült Államokban is kezelhet adatot. A Google közlése szerint ezt a továbbítást az Európai Bizottság megfelelőségi határozatára (EU–USA adatvédelmi keret), ahol pedig ez nem alkalmazható, az Európai Bizottság által elfogadott általános adatvédelmi kikötésekre alapozza. Az éppen alkalmazott garanciákról a Google [adattovábbítási keretekről szóló oldalán](https://policies.google.com/privacy/frameworks?hl=hu) olvashatsz.
 
 ## A jogaid
 
@@ -93,7 +112,9 @@ Az adatvédelmi rendelet alapján kérheted, hogy:
 - korlátozzuk az adatkezelést;
 - adjuk ki az adataidat hordozható formában, ahol ez értelmezhető.
 
-Tiltakozhatsz a jogos érdeken alapuló adatkezelés ellen, és a hozzájárulásodat bármikor visszavonhatod. A kérésedet a fenti e-mail-címre küldd el; legkésőbb egy hónapon belül válaszolunk.
+Tiltakozhatsz a jogos érdeken alapuló adatkezelés ellen, és a hozzájárulásodat bármikor visszavonhatod. A tiltakozás után az adatkezelést megszüntetjük, kivéve, ha annak folytatását olyan kényszerítő erejű jogos ok indokolja, amely elsőbbséget élvez az érdekeiddel szemben, vagy jogi igény érvényesítéséhez szükséges.
+
+A kérésedet a fenti e-mail-címre küldd el; legkésőbb egy hónapon belül válaszolunk. Ha a kérés összetett, ez a határidő legfeljebb két hónappal meghosszabbítható, erről az első hónapon belül értesítünk.
 
 ## Jogorvoslat
 
