@@ -1,0 +1,72 @@
+title: "Honlap megrendelése: brief a készítőnek"
+summary: "Honlapot rendelnél, de nem tudod, mit mondj? Egyoldalas brief, amelyből a fejlesztő pontos árajánlatot tud adni."
+category: honlapkeszites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [brief, árajánlat, honlap]
+published: "2026-11-16"
+published_at: '2026-11-16T07:03:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts briefet írni egy honlapkészítőnek, hogy összehasonlítható árajánlatokat kapjak.
+
+  A vállalkozásom: [VÁLLALKOZÁS]
+  Mire kell a honlap, mit csináljon rajta a látogató: [CÉL]
+  Amim már megvan (domain, logó, szövegek, képek): [MEGLÉVŐ]
+  Keret és határidő: [KERET]
+  Honlapok, amelyek tetszenek, és miért: [MINTÁK]
+
+  Írd meg a briefet ezekkel a részekkel:
+  1. A vállalkozás két mondatban.
+  2. A honlap célja és a siker mércéje.
+  3. Oldalak listája, mindegyiknél egy sorban, mi lesz rajta.
+  4. Funkciók: kötelező, jó lenne, nem kell.
+  5. Tartalom: ki írja a szöveget, ki adja a képeket.
+  6. Technikai elvárások közérthetően (mobil, sebesség, szerkeszthetőség, ki fér hozzá).
+  7. Üzemeltetés: tárhely, domain, karbantartás, kinek a nevén lesz.
+  8. Keret, határidő, az ajánlat kért bontása.
+
+  Ahol nem adtam elég adatot, tegyél fel kérdést a brief végén, ne találgass. A végén írj 5 kérdést, amelyet én tegyek fel a készítőnek.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Háromfős könyvelőiroda Szegeden, kisvállalkozásoknak dolgozunk."
+  - field: CÉL
+    value: "Új ügyfelek kérjenek ajánlatot, a meglévők találják meg a határidőket és a letölthető nyomtatványokat."
+  - field: MEGLÉVŐ
+    value: "Domain és logó van, szöveg és fotó nincs."
+  - field: KERET
+    value: "Körülbelül 400 000 Ft, két hónapon belül."
+  - field: MINTÁK
+    value: "Egyszerű, világos oldalak tetszenek, kevés szöveggel és jól látható telefonszámmal."
+example_tool: Claude
+example_output: |
+  **Honlap brief: könyvelőiroda, Szeged**
+
+  **Rólunk:** Háromfős könyvelőiroda, kisvállalkozásoknak dolgozunk.
+
+  **Cél:** új ügyfelek ajánlatkérése; a meglévők gyorsan megtalálják a határidőket és a nyomtatványokat. **Siker:** havonta legalább néhány ajánlatkérés az űrlapról.
+
+  **Oldalak:** Kezdőlap (kinek dolgozunk, ajánlatkérő gomb), Szolgáltatások, Rólunk (a három munkatárs), Határidők, Letölthető nyomtatványok, Kapcsolat, Adatvédelem.
+
+  **Funkciók:** kötelező: ajánlatkérő űrlap, letölthető fájlok, mobilon jól használható. Jó lenne: hírlevél-feliratkozás. Nem kell: ügyfélkapu, webshop.
+
+  **Tartalom:** a szöveget és a fotókat nem tudjuk elkészíteni; kérünk rá külön tételt az ajánlatban.
+
+  **Technika:** a határidőket és a nyomtatványokat magunk szeretnénk frissíteni, programozó nélkül.
+
+  **Üzemeltetés:** a domain és a tárhely a mi nevünkön legyen; kérünk havi karbantartási ajánlatot.
+
+  **Keret:** kb. 400 000 Ft, két hónap. Az ajánlatot tervezés, fejlesztés, szövegírás, fotó és üzemeltetés bontásban kérjük.
+
+  **Nyitott kérdések:** Hány nyomtatvány lesz? Kell-e angol változat?
+
+  **Kérdezd meg a készítőtől:** Kié lesz a forráskód és a hozzáférés? Mi történik, ha később más üzemelteti? Mennyi egy későbbi módosítás óradíja? Mit tartalmaz a havidíj? Mutat-e hasonló referenciát?
+why: |
+  A legtöbb rossz honlapprojekt ott romlik el, hogy a megrendelő nem mondja meg előre, mit akar, a készítő pedig mást áraz be. A brief közös nevezőre hozza az ajánlatokat. A tulajdonjogra és a hozzáférésre vonatkozó kérdések a leggyakoribb későbbi vitát előzik meg.
+pitfalls:
+  - "A brief nem szerződés: a megállapodást, a határidőket és a tulajdonjogot írásban rögzítsétek."
+  - "A keretet nem muszáj megadnod, de nélküle nagyon eltérő ajánlatokat fogsz kapni."
+follow_ups:
+  - "Rövidítsd le egy e-mailre, amelyet három készítőnek küldhetek el."
+  - "Készíts táblázatot, amelyben a beérkező ajánlatokat összehasonlíthatom."

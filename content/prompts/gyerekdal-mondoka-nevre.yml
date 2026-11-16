@@ -1,0 +1,71 @@
+title: "Gyerekdal és mondóka a gyerek nevére"
+summary: "Altató, fogmosó dal vagy öltözős mondóka, amelyben a gyereked a főszereplő. Rövid, ismételhető, könnyen megjegyezhető."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [gyerekdal, mondóka, altató]
+published: "2026-11-16"
+published_at: '2026-11-16T07:08:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj rövid gyerekdalt vagy mondókát, amelyet a szülő maga énekel vagy mond.
+
+  A gyerek keresztneve és kora: [GYEREK]
+  Mire való (altatás, fogmosás, öltözés, rendrakás, indulás): [HELYZET]
+  Amit szeret (állat, játék, mese): [KEDVENC]
+  Hossz: [HOSSZ]
+
+  Szabályok:
+  1. Rövid sorok, 5-8 szótag, páros rím.
+  2. Legyen egy visszatérő sor, amelyet a gyerek hamar megtanul és vele mond.
+  3. A helyzet lépéseit kövesse sorban, hogy közben csinálni is lehessen.
+  4. Csak a gyerek keresztneve szerepeljen; más személyes adat ne.
+  5. Ne legyen benne ijesztő kép, fenyegetés és megszégyenítés.
+
+  Adj két változatot: egy nyugodtat és egy játékosat. Mindkettő után írd le két sorban, milyen egyszerű, saját dallamra vagy ritmusra mondható (például tapsolva, ringatva).
+
+  Ha a Sunóval szeretném megzenésíteni, adj hozzá egy angol stílusleírást is, legfeljebb 150 karakterben.
+example_input:
+  - field: GYEREK
+    value: "Bence, 3 éves."
+  - field: HELYZET
+    value: "Esti fogmosás, amit nem szeret."
+  - field: KEDVENC
+    value: "Krokodilok és vonatok."
+  - field: HOSSZ
+    value: "Két rövid versszak."
+example_tool: Claude
+example_output: |
+  **Nyugodt változat**
+
+  Bence fogja a kefét,
+  megmossa a fogát szép.
+  Fent és lent, kívül, belül,
+  a krokodil is örül.
+
+  Súrol, súrol a kefe,
+  tiszta lesz a fog hegye.
+  Fent és lent, kívül, belül,
+  a kisvonat hazarepül.
+
+  *Hogyan mondd:* lassan, ringató ütemben; a „Fent és lent, kívül, belül" sornál mutasd a mozdulatot.
+
+  **Játékos változat**
+
+  Zakatol a fogkefe,
+  si-hu-hu, megy befele!
+  Bence száján alagút,
+  ott megy át a fogas út.
+
+  *Hogyan mondd:* gyorsuló vonatritmusra, a „si-hu-hu"-t mondja a gyerek.
+
+  **Suno stílusleírás:** gentle children's lullaby, soft acoustic guitar, warm female vocal, slow tempo, simple melody
+why: |
+  A kisgyerek azt a dalt szereti, amelyben benne van a neve, és amelyiknek egy sorát ő is mondhatja. A lépéseket követő szöveg a rutint segíti: a dal végére a fogmosás is kész. A megszégyenítés tiltása fontos, mert a modell hajlamos „aki nem mos fogat, annak..." típusú sorokat írni.
+pitfalls:
+  - "A gyerek teljes nevét, lakhelyét vagy fotóját ne add meg az AI-nak; a keresztnév bőven elég."
+  - "Ha megosztod a dalt, gondold át, hogy a gyerek neve és napirendje nyilvános lesz-e."
+follow_ups:
+  - "Írj hozzá reggeli, öltözős változatot is."
+  - "Rövidítsd egyetlen négysoros mondókára."

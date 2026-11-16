@@ -1,0 +1,65 @@
+title: "Kapcsolat oldal és űrlap szövege"
+summary: "Mit írj a Kapcsolat oldalra, hogy tényleg írjanak? Rövid bevezető, űrlapmezők, gombfelirat és visszaigazoló üzenet egyben."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kapcsolat, űrlap, honlap]
+published: "2026-11-16"
+published_at: '2026-11-16T07:02:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írd meg egy honlap Kapcsolat oldalának teljes szövegét.
+
+  A vállalkozás: [VÁLLALKOZÁS]
+  Miért keresnek meg általában: [MEGKERESÉSEK]
+  Elérhetőségek és nyitvatartás: [ELÉRHETŐSÉG]
+  Mennyi időn belül válaszolok: [VÁLASZIDŐ]
+
+  Add meg sorban:
+  1. Címsor és egy-két mondatos bevezető, amely megmondja, mivel érdemes írni.
+  2. Az űrlap mezői: mezőnév, segítő szöveg, kötelező-e. Legfeljebb 5 mező; indokold, ha valamit kihagynál.
+  3. A küldés gomb felirata (ne „Küldés" legyen, hanem az, ami történik).
+  4. A sikeres küldés utáni üzenet, benne a válaszidővel.
+  5. Hibaüzenet hiányzó e-mail-címre és túl rövid üzenetre.
+  6. Egy mondat az adatkezelésről, amely az adatvédelmi tájékoztatóra mutat.
+
+  Rövid, hétköznapi mondatok. Ne ígérj olyat, amit nem adtam meg.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kétfős festő-mázoló vállalkozás Győrben."
+  - field: MEGKERESÉSEK
+    value: "Árajánlatot kérnek lakásfestésre, időpontot egyeztetnének."
+  - field: ELÉRHETŐSÉG
+    value: "Telefon hétköznap 8 és 17 óra között, e-mail bármikor."
+  - field: VÁLASZIDŐ
+    value: "Egy munkanapon belül."
+example_tool: Claude
+example_output: |
+  **Kérj árajánlatot**
+  Írd meg, mit festenél, és egy munkanapon belül visszaírunk. Ha sürgős, hétköznap 8 és 17 óra között telefonon is elérsz minket.
+
+  **Űrlap**
+  - Neved (kötelező)
+  - E-mail-címed (kötelező): ide küldjük a választ.
+  - Telefonszámod (nem kötelező): ha szívesebben beszélnél.
+  - Mit festenénk? (kötelező): például „két szoba és előszoba, kb. 50 m²".
+  - Mikorra szeretnéd? (nem kötelező)
+
+  A címet nem kérjük el az első körben: árajánlathoz a város és a méret elég.
+
+  **Gomb:** Árajánlatot kérek
+
+  **Sikeres küldés:** Megkaptuk, köszönjük! Egy munkanapon belül válaszolunk az e-mail-címedre.
+
+  **Hibaüzenetek:** „Add meg az e-mail-címedet, különben nem tudunk válaszolni." „Írj egy-két mondatot arról, mit festenénk."
+
+  **Adatkezelés:** Az adataidat csak az ajánlatadáshoz használjuk; részletek az adatvédelmi tájékoztatóban.
+why: |
+  A Kapcsolat oldal a legtöbb honlapon három sor és egy űrlap, pedig itt dől el, ír-e a látogató. A prompt minden apró szöveget egyszerre kér, a gombtól a hibaüzenetig, mert ezek együtt adják az élményt, és külön-külön szinte mindenki elfelejti őket.
+pitfalls:
+  - "Minden bekért adat adatkezelés: csak azt kérd el, amire tényleg szükséged van, és legyen hozzá tájékoztatód."
+  - "A válaszidőt csak akkor írd ki, ha tartani is tudod."
+follow_ups:
+  - "Írj automatikus válasz e-mailt, amely az űrlap elküldése után megy ki."
+  - "Add meg ugyanezt egy éttermi asztalfoglaláshoz."

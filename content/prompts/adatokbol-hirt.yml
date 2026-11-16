@@ -1,0 +1,62 @@
+title: "Adatokból hír: mit mond a táblázat?"
+summary: "Friss statisztika vagy jelentés került eléd? Kiszűri a hírértékű állításokat, és megmutatja, mit nem lehet belőle kijelenteni."
+category: ujsagiras
+level: profi
+tools: [chatgpt, claude, gemini, copilot]
+tags: [adatújságírás, statisztika, hír]
+published: "2026-11-16"
+published_at: '2026-11-16T07:05:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts hírt írni egy adatközlésből. Óvatos elemzőként dolgozz: inkább mondj kevesebbet, de az legyen igaz.
+
+  Az adatok, bemásolva: [ADATOK]
+  Ki adta ki, mikor, mire vonatkozik: [FORRÁS]
+  Kiknek írok: [OLVASÓK]
+
+  Feladat:
+  1. Foglald össze egy mondatban, mit mér ez az adat, és mit nem.
+  2. Sorold fel a 3 legerősebb, számmal alátámasztott állítást. Mindegyiknél add meg a számítást.
+  3. Külön listában írd le, mit NEM lehet ebből kijelenteni (ok-okozat, trend két adatpontból, összehasonlítás eltérő módszertannal).
+  4. Jelöld, hol kell százalék helyett százalékpontot írni, és hol félrevezető az arány abszolút szám nélkül.
+  5. Írj hírvázlatot: cím, lead, három bekezdés. Minden szám mellé kerüljön a forrás.
+  6. Sorold fel, mit kérdeznék meg az adat kiadójától.
+
+  Számolni csak a megadott számokból számolj. Ha valami nem derül ki az adatokból, írd oda, hogy nem derül ki.
+example_input:
+  - field: ADATOK
+    value: "Regisztrált álláskeresők a megyében: 2025. szeptember 14 200 fő, 2026. szeptember 12 900 fő. Közülük 25 év alatti: 2025-ben 2130, 2026-ban 2320."
+  - field: FORRÁS
+    value: "A megyei kormányhivatal havi közlése, 2026. október. A regisztrált álláskeresőkre vonatkozik."
+  - field: OLVASÓK
+    value: "Megyei hírportál olvasói."
+example_tool: Claude
+example_output: |
+  **Mit mér:** a hivatalnál regisztrált álláskeresők számát. Nem méri a munkanélküliséget általában: aki nem regisztrált, nincs benne.
+
+  **Erős állítások:**
+  1. Egy év alatt 1300 fővel, 9,2 százalékkal csökkent a regisztrált álláskeresők száma (14 200 → 12 900; 1300 / 14 200).
+  2. A 25 év alattiaké 190 fővel, 8,9 százalékkal nőtt (2130 → 2320).
+  3. A fiatalok aránya 15,0 százalékról 18,0 százalékra emelkedett, ez 3 százalékpont.
+
+  **Nem jelenthető ki:**
+  - Hogy „csökkent a munkanélküliség": csak a regisztráltak száma csökkent.
+  - Hogy mi okozta a változást.
+  - Hogy ez tartós trend: két adatpontunk van.
+
+  **Figyelj:** az arányváltozás 3 százalékpont, nem 3 százalék.
+
+  **Hírvázlat**
+  *Cím:* Kevesebb az álláskereső a megyében, de a fiatalok között nőtt a számuk
+  *Lead:* Egy év alatt 9,2 százalékkal, 12 900-ra csökkent a regisztrált álláskeresők száma, a 25 év alattiaké viszont emelkedett a kormányhivatal októberi adatai szerint.
+
+  **Megkérdezném:** Változott a regisztráció feltétele az elmúlt évben? Mi áll a fiatalok számának növekedése mögött? Hogy alakultak az országos adatok?
+why: |
+  Az adatokból írt hírek leggyakoribb hibája a túl erős állítás. A prompt külön listát kér arról, mit nem bizonyít az adat, és kiíratja a számítást, így ellenőrizni tudod. A százalék és a százalékpont megkülönböztetése az egyik leggyakoribb sajtóhiba.
+pitfalls:
+  - "A modell számolási hibát véthet. Minden százalékot számolj utána, mielőtt megjelenik."
+  - "A módszertani megjegyzést (mit mér az adat) ne hagyd ki a cikkből, akkor sem, ha rontja a címet."
+follow_ups:
+  - "Írj egy tárgyilagos és egy figyelemfelkeltő, de pontos címet."
+  - "Javasolj egy egyszerű ábrát: mi legyen a tengelyeken?"

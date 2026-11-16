@@ -1,0 +1,52 @@
+title: "Közösségi poszt a megjelent cikkhez"
+summary: "A cikk kész, de ki fogja elolvasni? Három posztváltozat különböző felületekre, kattintásvadászat és túlzás nélkül."
+category: ujsagiras
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [közösségi média, poszt, cikk]
+published: "2026-11-16"
+published_at: '2026-11-16T07:06:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj közösségi posztokat egy megjelent cikkhez. A poszt nem ígérhet többet, mint amit a cikk tartalmaz.
+
+  A cikk címe és leadje: [CÍM ÉS LEAD]
+  A cikk három legfontosabb állítása: [ÁLLÍTÁSOK]
+  Kiknek szól: [OLVASÓK]
+
+  Írj három változatot:
+  1. Facebook: 2-3 mondat, a legérdekesebb konkrétummal kezdve, a végén kérdés nélkül.
+  2. Rövid poszt (X, Threads): legfeljebb 250 karakter, egyetlen állítás.
+  3. LinkedIn: 4-5 mondat, szakmai szemszögből, mit jelent ez az olvasó munkájában.
+
+  Szabályok: ne legyen „Nem fogod elhinni", „Ezt látnod kell", csupa nagybetű, és több felkiáltójel. A számokat és a neveket pontosan vedd át a megadott szövegből. Emoji legfeljebb egy posztonként, vagy egy sem.
+
+  A végén írd le, melyik állítást hagytad ki a posztokból, és miért.
+example_input:
+  - field: CÍM ÉS LEAD
+    value: "Kevesebb az álláskereső a megyében, de a fiatalok között nőtt a számuk. Egy év alatt 9,2 százalékkal csökkent a regisztrált álláskeresők száma."
+  - field: ÁLLÍTÁSOK
+    value: "12 900 regisztrált álláskereső van a megyében. A 25 év alattiak száma 190 fővel nőtt. A fiatalok aránya 15-ről 18 százalékra emelkedett."
+  - field: OLVASÓK
+    value: "Megyei hírportál követői."
+example_tool: Claude
+example_output: |
+  **Facebook**
+  Egy év alatt 1300-zal kevesebb lett a regisztrált álláskereső a megyében, a 25 év alattiak között viszont 190-nel többen keresnek munkát. Megnéztük a kormányhivatal friss adatait.
+
+  **Rövid poszt**
+  Kevesebb az álláskereső a megyében, de a fiatalok között nőtt a számuk: minden hatodik-hetedik regisztrált álláskereső 25 év alatti.
+
+  **LinkedIn**
+  A megyében 12 900 regisztrált álláskeresőt tartanak nyilván, 9,2 százalékkal kevesebbet, mint egy éve. A 25 év alattiak aránya közben 15-ről 18 százalékra nőtt. Aki pályakezdőket toboroz, annak ez több jelentkezőt jelenthet. Az adat a regisztráltakra vonatkozik, a teljes munkaerőpiacról önmagában nem mond ítéletet.
+
+  **Kihagytam:** a 12 900-as teljes létszámot a rövid posztból, mert egy állításnál több nem fér bele úgy, hogy érthető maradjon.
+why: |
+  A cikk és a poszt közti különbség a figyelem: a posztnak egyetlen konkrétummal kell megállítania az olvasót. A tiltólista kiszűri a kattintásvadász fordulatokat, amelyek rövid távon hoznak kattintást, hosszú távon rontják a lap hitelét.
+pitfalls:
+  - "A poszt nem állíthat mást, mint a cikk. Ha a rövidítés miatt torzulna az állítás, inkább válassz másik állítást."
+  - "Érzékeny témánál (tragédia, bűnügy, kiskorúak) a könnyed hang és az emoji nem fér bele."
+follow_ups:
+  - "Írj hozzá egy 60 karakteres értesítésszöveget a mobilalkalmazásba."
+  - "Készíts egy változatot egy nappal későbbre, új szemszögből."

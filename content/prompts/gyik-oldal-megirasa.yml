@@ -1,0 +1,65 @@
+title: "GYIK oldal megírása"
+summary: "A vevőid újra és újra ugyanazt kérdezik? Rendezett, érthető gyakori kérdések oldal a valódi kérdéseidből, kitalált ígéretek nélkül."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [GYIK, honlap, szöveg]
+published: "2026-11-16"
+published_at: '2026-11-16T07:01:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj Gyakori kérdések (GYIK) oldalt egy vállalkozás honlapjára.
+
+  A vállalkozás: [VÁLLALKOZÁS]
+  Kérdések, amelyeket a vevők tényleg feltesznek: [KÉRDÉSEK]
+  A válaszokhoz szükséges tények (árak, határidők, feltételek): [TÉNYEK]
+  Hangnem: [HANGNEM]
+
+  Feladat:
+  1. Csoportosítsd a kérdéseket 2-4 témába, mindegyik kapjon rövid címet.
+  2. Minden kérdést úgy fogalmazz meg, ahogy egy vevő kérdezné, ne ahogy a cég mondaná.
+  3. A válasz első mondata legyen maga a válasz; a részletek csak utána jöjjenek. Legfeljebb 60 szó válaszonként.
+  4. Csak a megadott tényekből dolgozz. Ha egy kérdésre nincs elég adat, a válasz helyére írd zárójelben: (HIÁNYZIK: mit kell megadnom).
+  5. A végén sorolj fel 3 kérdést, amelyet a vevők valószínűleg még feltesznek, de nem adtam meg.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kézműves szappanokat árusító webshop, egyszemélyes vállalkozás."
+  - field: KÉRDÉSEK
+    value: "Mennyi a szállítás? Mikor ér ide? Vissza lehet küldeni? Érzékeny bőrre jó? Van ajándékcsomagolás?"
+  - field: TÉNYEK
+    value: "Szállítás 1490 Ft, 15 000 Ft felett ingyenes. Feladás 2 munkanapon belül, futárral. 14 napon belül visszaküldhető, bontatlanul. Ajándékcsomagolás 500 Ft."
+  - field: HANGNEM
+    value: "Közvetlen, tegező."
+example_tool: Claude
+example_output: |
+  **Rendelés és szállítás**
+
+  **Mennyibe kerül a szállítás?**
+  1490 Ft. 15 000 Ft feletti rendelésnél ingyenes.
+
+  **Mikor érkezik meg a csomagom?**
+  A rendelésedet 2 munkanapon belül adjuk fel, futár viszi házhoz.
+
+  **Visszaküldés**
+
+  **Visszaküldhetem, ha nem tetszik?**
+  Igen, 14 napon belül, ha a terméket nem bontottad fel.
+
+  **Termékek**
+
+  **Használhatom érzékeny bőrre?**
+  (HIÁNYZIK: melyik szappanokat ajánlod érzékeny bőrre, és van-e olyan összetevő, amelyre figyelmeztetni kell)
+
+  **Kérhetek ajándékcsomagolást?**
+  Igen, 500 Ft-ért.
+
+  **Amit valószínűleg még megkérdeznek:** Hogyan fizethetek? Meddig áll el a szappan? Rendelhetek nagyobb mennyiséget céges ajándéknak?
+why: |
+  A GYIK akkor hasznos, ha a vevő szavaival kérdez, és az első mondatban válaszol. A „csak a megadott tényekből" szabály és a HIÁNYZIK jelölés megakadályozza, hogy a modell kitaláljon egy szállítási határidőt vagy egy bőrgyógyászati állítást, amelyért aztán te felelsz.
+pitfalls:
+  - "Az árakat és a határidőket közzététel előtt vesd össze az ÁSZF-fel; a két szövegnek egyeznie kell."
+  - "Egészségre vonatkozó állítást (például „érzékeny bőrre jó\") csak akkor írj ki, ha alá tudod támasztani."
+follow_ups:
+  - "Rövidítsd minden választ egyetlen mondatra, mobilra."
+  - "Írd meg ugyanezt magázó hangnemben."

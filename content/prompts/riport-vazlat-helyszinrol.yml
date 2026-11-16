@@ -1,0 +1,63 @@
+title: "Riport felépítése helyszíni jegyzetekből"
+summary: "A jegyzetfüzet tele van, a szerkezet még sehol. Jelenetekre bontott riportvázlat a saját megfigyeléseidből és idézeteidből."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [riport, szerkezet, vázlat]
+published: "2026-11-16"
+published_at: '2026-11-16T07:04:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts felépíteni egy riportot a helyszíni jegyzeteimből. A szöveget én írom meg, tőled szerkezetet kérek.
+
+  A riport témája és tétje: [TÉMA]
+  Jegyzeteim: megfigyelések, jelenetek, részletek: [JEGYZETEK]
+  Idézetek, kitől származnak: [IDÉZETEK]
+  Háttértények, forrással: [HÁTTÉR]
+  Terjedelem és hol jelenik meg: [TERJEDELEM]
+
+  Feladat:
+  1. Fogalmazd meg egy mondatban, miről szól a riport azon túl, ami történt.
+  2. Javasolj 2 nyitójelenetet a jegyzeteimből, és indokold, melyik erősebb.
+  3. Adj jelenetekre bontott vázlatot: jelenet, mit mutat meg, melyik idézet és háttértény kerül oda.
+  4. Jelöld, hol kell a háttér, hogy az olvasó értse a tétet.
+  5. Javasolj zárást, amely nem tanulság és nem összefoglalás.
+  6. Sorold fel, mi hiányzik: kit kellene még megkérdezni, mit kellene még látni.
+
+  Csak abból dolgozz, amit megadtam. Ne találj ki jelenetet, idézetet, részletet vagy adatot.
+example_input:
+  - field: TÉMA
+    value: "Az utolsó falusi kisbolt bezárása egy zsáktelepülésen; a tét az, hogyan jutnak élelmiszerhez az idősek."
+  - field: JEGYZETEK
+    value: "A boltos utolsó nap is kiírta krétával az árakat. Egy néni hat kiló lisztet vett. A polc fele üres. A busz naponta kétszer jár a városba."
+  - field: IDÉZETEK
+    value: "Boltos: „Harminc éve minden reggel hatkor nyitok.\" Vásárló: „Most majd a lányom hoz mindent szombaton.\""
+  - field: HÁTTÉR
+    value: "A polgármester szerint a faluban 212-en élnek, a többség 60 év feletti."
+  - field: TERJEDELEM
+    value: "8000 karakter, megyei hírportál."
+example_tool: Claude
+example_output: |
+  **Miről szól:** arról, mi történik egy közösséggel, amikor megszűnik az utolsó hely, ahol naponta találkoznak.
+
+  **Nyitójelenet:**
+  1. A boltos az utolsó napon is felírja krétával az árakat. Erősebb: egy mozdulatban benne van a harminc év és az, hogy nincs tovább.
+  2. A néni hat kiló liszttel. Jó jelenet, de inkább a közepére való, mert magyarázat kell hozzá.
+
+  **Vázlat:**
+  1. Krétás tábla, reggel hat. Idézet: „Harminc éve minden reggel hatkor nyitok."
+  2. A félig üres polcok. Itt a háttér: 212 lakos, többségük 60 év feletti (forrás: polgármester).
+  3. A néni és a hat kiló liszt: az emberek készletet halmoznak. Idézet: „Most majd a lányom hoz mindent szombaton."
+  4. A buszmegálló: naponta két járat. Mit jelent ez annak, aki egyedül él?
+  5. Zárás: a boltos letörli a táblát.
+
+  **Hiányzik:** Miért zár be a bolt (a boltos szavaival)? Mit mond az önkormányzat, lesz-e mozgóbolt? Egy lakos, akinek nincs, aki szombaton hozzon. A buszmenetrend pontos adatai. Hány ilyen bolt zárt be a megyében (forrással)?
+why: |
+  A riport jelenetekből épül, és a legtöbb kezdő ott akad el, hogy kronológiát ír helyette. A prompt a meglévő anyagból válogat és rendez, a hiánylista pedig megmondja, miért kell még egyszer visszamenni. A kitalálás tiltása itt szakmai alapkérdés: a riportban minden részletnek igaznak kell lennie.
+pitfalls:
+  - "A modell szívesen „szépít\" a jeleneteken. Ha a vázlatban olyan részlet van, amelyet nem te írtál fel, húzd ki."
+  - "Az idézeteket szó szerint, a jegyzeted vagy a felvétel alapján használd, ne a modell átfogalmazásában."
+follow_ups:
+  - "Írj három címváltozatot ehhez a szerkezethez."
+  - "Mutasd meg, hol lassul le a vázlat, és mit húznál ki."

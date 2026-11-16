@@ -1,0 +1,60 @@
+title: "Podcast- és videószignál a Sunóval"
+summary: "Öt-tíz másodperces felismerhető szignál a műsorod elejére: stílusleírás, szerkezet és három változat a Sunóhoz."
+category: zene
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [szignál, podcast, Suno]
+published: "2026-11-16"
+published_at: '2026-11-16T07:09:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts szignált (intro zenét) készíteni a Sunóval egy podcasthoz vagy videócsatornához.
+
+  A műsor: [MŰSOR]
+  Hangulat, amit az első másodpercben érezzen a hallgató: [HANGULAT]
+  Hossz: [HOSSZ]
+  Legyen-e benne énekelt vagy mondott név: [NÉV]
+
+  Add meg:
+  1. Három eltérő irányt (például akusztikus, elektronikus, zenekari), mindegyikhez angol Suno stílusleírást legfeljebb 180 karakterben: műfaj, hangszerek, tempó (BPM), hangulat.
+  2. Mindegyikhez a szerkezetet a Suno szögletes zárójeles szerkezeti jelöléseivel (Intro, Hook, Outro) úgy, hogy a megadott hosszba beleférjen.
+  3. Ha kell név: egy rövid, énekelhető sort, legfeljebb 6 szótaggal.
+  4. Tanácsot, hogyan vágjam meg, ha a Suno hosszabbat ad: hol legyen a vágás és a lecsengés.
+  5. Egy rövidebb, 3 másodperces „stinger" változat leírását a részek közé.
+
+  Ne hivatkozz ismert előadóra vagy dalra; a hangzást hangszerekkel és jelzőkkel írd le.
+example_input:
+  - field: MŰSOR
+    value: "Heti podcast kisvállalkozóknak pénzügyekről, két műsorvezetővel."
+  - field: HANGULAT
+    value: "Barátságos, lendületes, nem komolykodó."
+  - field: HOSSZ
+    value: "8 másodperc."
+  - field: NÉV
+    value: "Nem kell név, csak zene."
+example_tool: Claude
+example_output: |
+  **1. Akusztikus**
+  *Style:* upbeat acoustic pop, bright acoustic guitar strum, handclaps, light shaker, warm bass, 112 BPM, friendly and optimistic, instrumental
+  *Szerkezet:* [Intro] [Hook] [Outro]
+
+  **2. Elektronikus**
+  *Style:* modern lo-fi funk, punchy synth bass, clean electric piano chords, crisp drums, 104 BPM, confident and playful, instrumental
+  *Szerkezet:* [Hook] [Outro]
+
+  **3. Kis zenekari**
+  *Style:* light jazzy brass sting, muted trumpet, upright bass, brushed drums, 120 BPM, witty and warm, instrumental
+  *Szerkezet:* [Intro] [Hook]
+
+  **Vágás:** a Suno többnyire hosszabb részletet ad. Keresd meg a legerősebb két ütemet, vágj az ütem elején, és a végére tegyél fél másodperces lecsengést. A beszéd a hatodik másodperc körül indulhat rá, miközben a zene halkul.
+
+  **Stinger (3 mp):** ugyanaz a hangszerelés, egyetlen felfelé lépő akkordmenet és egy záró ütés.
+why: |
+  A szignál feladata a felismerhetőség: nyolc másodpercben egy hangszín és egy motívum fér el. A három irány azért kell, mert a szöveges leírásból nehéz előre megjósolni, mi szól jól. Az előadók nevének tiltása a jogi kockázat és a Suno saját szabályai miatt fontos.
+pitfalls:
+  - "Mielőtt a műsorodban használod, nézd meg a Suno aktuális feltételeit: a kereskedelmi felhasználás az előfizetésedtől függhet."
+  - "A generált zene hasonlíthat létező dalra. Ha ismerősnek hangzik, inkább generálj újat."
+follow_ups:
+  - "Írj hozzá 20 másodperces zárózenét ugyanebben a hangzásban."
+  - "Adj változatot, amelyben a műsor nevét egy női hang énekli."

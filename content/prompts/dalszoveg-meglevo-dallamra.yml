@@ -1,0 +1,67 @@
+title: "Új szöveg ismerős dallamra"
+summary: "Köszöntő a nagyinak, búcsúztató a kollégának: saját szöveg egy közismert dal ritmusára, szótagszámra pontosan."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini]
+tags: [dalszöveg, köszöntő, átírás]
+published: "2026-11-16"
+published_at: '2026-11-16T07:07:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj új, saját szöveget egy ismert dal ritmusára, alkalmi előadásra. Az eredeti dalszöveget NE idézd és ne írd le; csak a ritmusképletét kövesd.
+
+  Melyik dal dallamára: [DAL]
+  Kinek szól és milyen alkalomra: [ALKALOM]
+  Történetek, jellemző dolgok, belső poénok róla: [SZTORIK]
+  Hangulat: [HANGULAT]
+
+  Feladat:
+  1. Írd le soronként a szótagszámot, amelyet követni fogsz (például 8-7-8-7), a dal szövege nélkül.
+  2. Írj két versszakot és egy refrént erre a képletre. Minden sor után zárójelben add meg a szótagszámot.
+  3. A rímek legyenek tiszták, a hangsúly essen a szavak első szótagjára, ahogy magyarul természetes.
+  4. Minden versszakban legyen legalább egy megadott sztori vagy jellemző.
+  5. A végén jelöld, melyik sor a leggyengébb, és adj rá egy másik változatot.
+
+  Ha nem ismered biztosan a dal ritmusát, mondd meg, és kérd, hogy adjam meg soronként a szótagszámot.
+example_input:
+  - field: DAL
+    value: "Egy közismert, lassú születésnapi köszöntő dallama, 6-6-7-6 szótagos sorokkal."
+  - field: ALKALOM
+    value: "A nagymamám, Ilonka 80. születésnapja, a család énekli."
+  - field: SZTORIK
+    value: "A rétese híres, mindig a kertben van, hat unokája van, soha nem ül le."
+  - field: HANGULAT
+    value: "Meleg, kicsit vicces."
+example_tool: Claude
+example_output: |
+  **Szótagképlet:** 6-6-7-6
+
+  **1. versszak**
+  Ilonka nagymama (6)
+  ma nyolcvanéves lett, (6)
+  a kertből is behívtuk már, (7... egy szótaggal több)
+  mert ünnepel a ház. (6)
+
+  **Javítva a 3. sor:** „a kertből behívtuk már," (7)
+
+  **Refrén**
+  Éljen, éljen sokáig, (7... a képlet szerint 6 kellene)
+  **Javítva:** „Éljen még sokáig," (6)
+  süssön még rétest, (5... kevés)
+  **Javítva:** „süssön sok-sok rétest," (6)
+  hat unoka kiabálja: (8... sok)
+  **Javítva:** „hat unoka kéri már," (7)
+  egy percre üljön le! (6)
+
+  **Leggyengébb sor:** „mert ünnepel a ház" (általános). Másik változat: „hat unoka várt rá" (6).
+
+  Megjegyzés: a szótagszámot én is elvétettem első körben; éneklés előtt számold végig, és próbáld el hangosan.
+why: |
+  Az alkalmi dalnál minden a ritmuson múlik: ha egy sorban eggyel több szótag van, az éneklők megbicsaklanak. Ezért kéri a prompt a szótagszámot minden sor mellé. Az eredeti szöveg idézésének tiltása a szerzői jog miatt kell; a saját szöveged a tiéd.
+pitfalls:
+  - "A nyelvi modellek gyakran rosszul számolják a szótagokat. Minden sort énekelj el hangosan, mielőtt kinyomtatod."
+  - "Családi körben az átköltés belefér; nyilvános előadás vagy közzététel előtt az eredeti dal jogait tisztázni kell."
+follow_ups:
+  - "Írj még egy versszakot a nyaralásokról."
+  - "Tedd az egészet viccesebbé, de maradjon szeretetteljes."
