@@ -1291,3 +1291,15 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
 [data-theme=light] .side-nav a[aria-current]::before{display:block;content:"";position:absolute;left:0;top:.5rem;bottom:.5rem;width:3px;border-radius:0 3px 3px 0;background:#EC5800}
 .side-nav a[aria-current]::after{display:none}
 .side-nav a[aria-current]{padding-right:.7rem}
+/* mobil: a három nagy témakártya is tömör sor (ikon balra, szöveg, nyíl jobbra), üres tér nélkül */
+@media (max-width:700px){
+  .topic-cards{gap:.6rem}
+  .topic-cards a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:.9rem;align-items:center;min-height:0;padding:.7rem .8rem}
+  .topic-cards .tc-no{display:none}
+  .topic-cards .tc-art{position:relative;right:auto;bottom:auto;grid-column:1;grid-row:1/3;width:3.6rem;height:3.6rem;border-radius:14px}
+  .topic-cards .tc-art .ico{width:1.8rem;height:1.8rem;stroke-width:1.5}
+  .topic-cards strong{grid-column:2;grid-row:1;margin:0;font-size:1.1rem;align-self:end}
+  .topic-cards em{grid-column:2;grid-row:2;margin:.1rem 0 0;align-self:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .topic-cards .tc-go{grid-column:3;grid-row:1/3;margin:0}
+  .topics-top{margin-bottom:.6rem}
+}
