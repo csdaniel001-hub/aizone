@@ -57,7 +57,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <li><a href="/ai-szotar/"{% if page.url == '/ai-szotar/' %} aria-current="page"{% endif %}>{{ ui.icon('tag') }}AI-szótár</a></li>
         <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI hírek</a></li>
       </ul>
-      <ul class="side-nav"><li><a href="/promptok/" data-random>{{ ui.icon('dice') }}Véletlen prompt</a></li></ul>
+      <ul class="side-nav"><li><a href="/promptok/" data-random>{{ ui.icon('dice') }}Random prompt</a></li></ul>
       <h2 class="side-h-kit"><a href="/eszkoztar/">Eszközök</a>{% if kits | selectattr('isNew') | length %}<span class="badge badge--hot">új</span>{% endif %}</h2>
       <ul class="side-nav side-nav--kit">
         {% for k in kits %}<li><a href="{{ k.url }}"{% if page.url == k.url %} aria-current="page"{% endif %}>{{ ui.icon(k.icon) }}{{ k.title }}{% if k.isNew %}<span class="kit-dot" title="Új"></span>{% endif %}</a></li>{% endfor %}
@@ -90,7 +90,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <div class="search-drop" data-search-drop hidden></div>
       </form>
       <div class="top-actions">
-        <a class="icon-btn" href="/promptok/" data-random aria-label="Véletlen prompt" title="Véletlen prompt">{{ ui.icon('dice') }}</a>
+        <a class="icon-btn" href="/promptok/" data-random aria-label="Random prompt" title="Random prompt">{{ ui.icon('dice') }}</a>
         <button type="button" class="icon-btn" data-share-page aria-label="Oldal megosztása" title="Oldal megosztása">{{ ui.icon('share') }}</button>
         <a class="icon-btn" href="/promptok/?mentett=1" data-saved-link aria-label="Mentett promptok" title="Mentett promptok">{{ ui.icon('heart') }}<span class="badge badge--hot" data-fav-count hidden>0</span></a>
       </div>
