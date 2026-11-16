@@ -1198,3 +1198,18 @@ h1,h2{overflow-wrap:anywhere;hyphens:auto}
 .site-foot .footer-legal a{color:#C5C6CE}
 .closer{border-bottom:0}
 @media (max-width:700px){.site-foot{margin-top:4.6rem}}
+/* témaikonok: sötét, lekerekített csempe, világító narancs jellel és alulról jövő fénnyel */
+.tg-ico,.tc-art{position:relative;overflow:hidden;display:grid;place-items:center;background:linear-gradient(180deg,#1E1E23,#0E0E11);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),inset 0 1px 0 rgba(255,255,255,.16),0 6px 14px -8px rgba(14,16,26,.55);transition:background .15s}
+.tg-ico{width:3.1rem;height:3.1rem;border-radius:13px}
+.tc-art{right:1rem;bottom:1rem;width:5.4rem;height:5.4rem;border-radius:20px}
+.tg-ico::after,.tc-art::after{content:"";position:absolute;left:24%;right:24%;bottom:-7px;height:13px;border-radius:50%;background:#EC5800;filter:blur(7px);opacity:.95;transition:opacity .15s}
+.tc-art::after{bottom:-10px;height:18px;filter:blur(10px)}
+.tg-ico .ico,.tc-art .ico{position:relative;z-index:1;color:#EC5800;stroke-width:2;transform:none;filter:drop-shadow(0 0 5px rgba(236,88,0,.55))}
+.tg-ico .ico{width:1.45rem;height:1.45rem}
+.tc-art .ico{width:2.5rem;height:2.5rem;stroke-width:1.8}
+.topic-grid a:hover .tg-ico,.topic-cards a:hover .tc-art{background:#EC5800}
+.topic-grid a:hover .tg-ico .ico,.topic-cards a:hover .tc-art .ico{color:#fff;filter:none}
+.topic-grid a:hover .tg-ico::after,.topic-cards a:hover .tc-art::after{opacity:0}
+@media (max-width:700px){.tc-art{width:4.4rem;height:4.4rem;border-radius:16px}.tc-art .ico{width:2rem;height:2rem}}
+@media (prefers-reduced-motion:reduce){.tg-ico,.tc-art,.tg-ico::after,.tc-art::after{transition:none}}
+.tc-art{position:absolute}
