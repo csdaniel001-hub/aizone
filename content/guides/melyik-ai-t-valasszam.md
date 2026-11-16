@@ -8,7 +8,7 @@ minutes: 3
 order: 7
 related: [kenyes-email-megirasa, tablazat-elso-elemzese, filmes-jelenet]
 ---
-Hetente jelenik meg új rangsor arról, melyik AI a legokosabb. Ezek a listák gyorsan elavulnak: a nagy szolgáltatók néhány havonta új modellt adnak ki, és a sorrend minden alkalommal változik. Az [AI újdonságok](/ai-ujdonsagok/) rovatban követjük az újdonságokat, de a választáshoz nem a legfrissebb hír kell, hanem egy módszer, amely fél év múlva is működik.
+Hetente jelenik meg új rangsor arról, melyik AI a legokosabb. Ezek a listák gyorsan elavulnak: a nagy szolgáltatók néhány havonta új modellt adnak ki, és a sorrend minden alkalommal változik. Az [AI hírek](/ai-ujdonsagok/) rovatban követjük a változásokat, de a választáshoz nem a legfrissebb hír kell, hanem egy módszer, amely fél év múlva is működik.
 
 ## Amiben a nagy csevegők ma hasonlítanak
 
