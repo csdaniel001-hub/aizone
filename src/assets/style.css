@@ -1166,3 +1166,7 @@ main{counter-reset:sec 3}
 h1,h2{overflow-wrap:anywhere;hyphens:auto}
 .pitch h1{hyphens:manual}
 @media (max-width:560px){main h1{font-size:clamp(1.55rem,7vw,2rem);line-height:1.08}.pitch h1{font-size:2.3rem}}
+/* a kiemelt prompt címe rámutatáskor nem kap aláhúzást, hanem narancsra vált */
+.feature h2 a,.feature h2 a:hover{text-decoration:none}
+.feature h2 a{transition:color .15s}
+.feature h2 a:hover{color:#EC5800}
