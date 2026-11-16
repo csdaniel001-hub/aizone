@@ -6,6 +6,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 export default function (config) {
   config.addPassthroughCopy({ 'src/assets': 'assets' });
   config.addPassthroughCopy({ 'src/admin': 'admin' });
+  config.addPassthroughCopy({ 'src/apple-touch-icon.png': 'apple-touch-icon.png', 'src/favicon.ico': 'favicon.ico' });
   config.addGlobalData('buildId', Date.now().toString(36));
   config.addPassthroughCopy({ 'src/htaccess.txt': '.htaccess' });
   for (const f of ['inter-latin-wght-normal.woff2', 'inter-latin-ext-wght-normal.woff2']) {
@@ -15,7 +16,7 @@ export default function (config) {
 
   config.addFilter('md', (s) => md.render(String(s || '')));
   // Megosztási kép útvonala: minden oldalnak saját kártya (lib/og.js készíti a build után), a főoldal a közös képet kapja.
-  config.addFilter('ogImage', (url) => (!url || url === '/' ? '/og/home.png' : '/og' + String(url).replace(/\/$/, '') + '.png'));
+  config.addFilter('ogImage', (url) => (!url || url === '/' ? '/og/home.png' : '/og' + String(url).replace(/\/$/, '') + '.png') + '?v=2');
   config.addFilter('fold', fold);
   // 2026-11-12 -> 2026. november 12.
   const MONTHS = ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];

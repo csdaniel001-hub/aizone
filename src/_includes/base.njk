@@ -14,12 +14,15 @@
 <meta property="og:title" content="{{ ogTitle or title }}">
 <meta property="og:description" content="{{ description | metaDesc }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:image" content="{{ site.url }}{{ ('/og/home.png' if noindex else page.url | ogImage) }}">
+<meta property="og:image" content="{{ site.url }}{{ ('/og/home.png?v=2' if noindex else page.url | ogImage) }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}: útmutatók és AI újdonságok" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image:alt" content="{{ ogTitle or title }}">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.setAttribute('data-theme','light')</script>
