@@ -1,0 +1,62 @@
+title: "Ajánlás kérése volt főnöktől"
+summary: "Kínos megkérni? Rövid, udvarias üzenet, amely megkönnyíti a volt vezetődnek az igent, és meg is mondja, mit emeljen ki."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ajánlás, referencia, LinkedIn]
+published: "2026-11-16"
+published_at: '2026-11-16T07:27:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj üzenetet, amelyben ajánlást vagy referenciát kérek egy volt vezetőmtől vagy kollégámtól.
+
+  Kitől kérem, és honnan ismerjük egymást: [KITŐL]
+  Mire kell (LinkedIn-ajánlás, referencialevél, telefonos referencia): [CÉL]
+  Milyen állásra pályázom: [ÁLLÁS]
+  Közös munkák, amelyekre emlékezhet: [KÖZÖS MUNKA]
+  Határidő: [HATÁRIDŐ]
+
+  Feladat:
+  1. Írj rövid üzenetet (legfeljebb 110 szó): emlékeztető a közös munkára, a kérés, mire kell, határidő, és egy mondat, amely megkönnyíti a nemet.
+  2. Adj 3 pontot, amelyet megemlíthet, ha segítséget kér; mindegyik a megadott közös munkából származzon.
+  3. Írj rövid emlékeztetőt arra az esetre, ha egy hét múlva sem válaszol.
+  4. Írj köszönő üzenetet, ha megírta.
+
+  Ne írd meg helyette az ajánlást, és ne adj a szájába olyan dicséretet, amelyet nem ő mondott.
+example_input:
+  - field: KITŐL
+    value: "Volt csoportvezetőm, két évig dolgoztunk együtt, három éve nem beszéltünk."
+  - field: CÉL
+    value: "LinkedIn-ajánlás."
+  - field: ÁLLÁS
+    value: "Ügyfélszolgálati csoportvezető."
+  - field: KÖZÖS MUNKA
+    value: "Az új jegykezelő bevezetése, ahol én tanítottam be a csapatot; a karácsonyi csúcs megszervezése."
+  - field: HATÁRIDŐ
+    value: "Két hét."
+example_tool: Claude
+example_output: |
+  **Üzenet**
+  Szia Gábor! Rég beszéltünk, remélem, jól vagy. Sokszor eszembe jut a jegykezelő bevezetése és az a karácsonyi csúcs, amit együtt vittünk végig.
+
+  Most csoportvezetői állásra pályázom, és sokat segítene, ha írnál rólam pár sort a LinkedInen. Ha belefér, két héten belül lenne jó.
+
+  Ha most nem alkalmas, teljesen megértem, akkor is örülök, ha beszélünk. Köszönöm!
+
+  **Amit megemlíthet:**
+  - Én tanítottam be a csapatot az új jegykezelőre.
+  - A karácsonyi csúcs beosztását együtt szerveztük meg.
+  - Két évig dolgoztunk egy csapatban.
+
+  **Emlékeztető egy hét múlva:** Szia Gábor! Csak jelzem, hogy az ajánlás még aktuális, ha van rá pár perced. Ha nem, az is rendben van.
+
+  **Köszönet:** Nagyon köszönöm, Gábor, sokat jelent! Szólok, hogy alakult.
+why: |
+  Az ajánláskérés azért marad el, mert kínosnak érezzük. A rövid üzenet a közös emlékkel indít, megmondja, mire kell, és nyitva hagyja a nemet, ami paradox módon növeli az igen esélyét. A megemlíthető pontok a másik fél munkáját könnyítik meg.
+pitfalls:
+  - "Ne írd meg az ajánlást a másik nevében: ha kiderül, mindkettőtök hitele sérül."
+  - "Telefonos referenciát csak annak a nevével adj meg, aki előtte beleegyezett."
+follow_ups:
+  - "Írd meg magázva, egy idősebb vezetőnek."
+  - "Rövidítsd két mondatra, csevegőüzenetnek."

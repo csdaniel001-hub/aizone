@@ -1,0 +1,55 @@
+title: "Hosszú ügyféllevél összefoglalása"
+summary: "Kusza, többoldalas ügyféllevél három sorban: mit kér, mi a tét, mi a következő lépés. Az érzelmek és a tények külön."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [összefoglaló, ügyféllevél, triázs]
+published: "2026-11-16"
+published_at: '2026-11-16T07:24:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Foglald össze egy ügyfél hosszú levelét az ügyintézőnek.
+
+  A levél, személyes adatok nélkül: [LEVÉL]
+  A cég és a termék vagy szolgáltatás: [CÉG]
+
+  Add meg:
+  1. Egy mondatban: mit kér az ügyfél.
+  2. Tények időrendben, pontokba szedve (dátum, esemény), csak ami a levélben szerepel.
+  3. Hangulat: egy szó és egy mondat indoklás. Ne minősítsd az ügyfelet.
+  4. Sürgősség: alacsony, közepes vagy magas, indoklással (határidő, anyagi kár, ismételt megkeresés).
+  5. Mi hiányzik a válaszhoz: milyen adatot kell bekérni vagy belül ellenőrizni.
+  6. Javasolt következő lépés, egy mondat.
+
+  Ne adj jogi értékelést, és ne ígérj semmit az ügyfélnek a cég nevében. Ha a levélben ellentmondás van, jelezd.
+example_input:
+  - field: LEVÉL
+    value: "Már harmadszor írok. Szeptemberben kötöttem internet-előfizetést, azóta hetente többször megszakad. Október 3-án kint volt a szerelő, azt mondta, a modem hibás, cserélik. Azóta semmi. Otthonról dolgozom, a múlt héten két megbeszélésről estem ki. Ha a hónap végéig nem oldják meg, felmondom, és visszakérem az októberi díjat."
+  - field: CÉG
+    value: "Internetszolgáltató, lakossági előfizetés."
+example_tool: Claude
+example_output: |
+  **Kérés:** modemcserét kér a hónap végéig, különben felmond, és visszakéri az októberi díjat.
+
+  **Tények:**
+  - Szeptember: előfizetés indul; azóta heti többszöri megszakadás.
+  - Október 3.: szerelő a helyszínen, hibás modemet állapít meg, cserét ígér.
+  - Azóta: a csere nem történt meg.
+  - Ez a harmadik megkeresése.
+
+  **Hangulat:** frusztrált. Három megkeresés után sincs megoldás, és a munkáját érinti.
+
+  **Sürgősség:** magas. Ismételt megkeresés, konkrét határidő (hónap vége), felmondási szándék.
+
+  **Hiányzik:** az ügyfél azonosítója; a szerelői munkalap október 3-ról; miért nem indult el a modemcsere; mi a díjjóváírás belső szabálya.
+
+  **Következő lépés:** még ma keresd elő a munkalapot, és adj konkrét időpontot a modemcserére.
+why: |
+  Az ügyintéző a hosszú levélből a kérést, a határidőt és a hiányzó adatot keresi. A prompt a tényeket leválasztja az indulatról, így a válasz a problémára felel. A minősítés és az ígéret tiltása a két leggyakoribb hibát előzi meg.
+pitfalls:
+  - "Az ügyfél nevét, címét, azonosítóját és telefonszámát töröld a levélből, mielőtt bemásolod."
+  - "A sürgősségi besorolás javaslat; a döntés a cég szabályai szerint a tiéd."
+follow_ups:
+  - "Írj erre választ, amely konkrét időpontot ajánl."
+  - "Készíts belső átadó jegyzetet a műszaki csapatnak."

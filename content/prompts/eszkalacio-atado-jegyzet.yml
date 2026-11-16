@@ -1,0 +1,65 @@
+title: "Ügy átadása másik csapatnak"
+summary: "Ne kelljen az ügyfélnek negyedszer elmondania: tömör átadó jegyzet, amelyből a következő kolléga azonnal dolgozni tud."
+category: ugyfelszolgalat
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [eszkaláció, átadás, belső jegyzet]
+published: "2026-11-16"
+published_at: '2026-11-16T07:25:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj belső átadó jegyzetet egy ügyfélügyről, amelyet másik csapatnak adok tovább.
+
+  Az ügy előzménye, a saját jegyzeteim alapján: [ELŐZMÉNY]
+  Mit próbáltunk már, és mi lett az eredménye: [PRÓBÁLKOZÁSOK]
+  Kinek adom át, és mit kérek tőle: [CÍMZETT]
+  Mit ígértünk az ügyfélnek, és mikorra: [ÍGÉRET]
+
+  Felépítés:
+  1. Egy mondat: mi a probléma és mit kérek.
+  2. Ügyfél és azonosító helye (az adatot magát ne írd ki, csak azt, hol található).
+  3. Idővonal, legfeljebb 6 pont.
+  4. Amit már kizártunk, hogy ne próbálják újra.
+  5. Amit az ügyfélnek ígértünk, határidővel.
+  6. Mit kérek pontosan, és mikorra.
+  7. Ki tájékoztatja az ügyfelet a fejleményről.
+
+  Legfeljebb 180 szó. Tárgyilagos hang; az ügyfélről ne írj minősítést. Ami a jegyzeteimből nem derül ki, azt jelöld kérdésként.
+example_input:
+  - field: ELŐZMÉNY
+    value: "Az ügyfél internetje szeptember óta akadozik. Október 3-án a szerelő hibás modemet talált, cserét ígért. A csere nem történt meg, az ügyfél háromszor írt."
+  - field: PRÓBÁLKOZÁSOK
+    value: "Távoli újraindítás kétszer, nem segített. Vonalmérés rendben."
+  - field: CÍMZETT
+    value: "Helyszíni műszaki csapat: modemcsere időpontot kérek."
+  - field: ÍGÉRET
+    value: "Ma azt írtuk, hogy két munkanapon belül időpontot adunk."
+example_tool: Claude
+example_output: |
+  **Kérés:** modemcsere-időpontot kérek két munkanapon belül, hibás modem miatt.
+
+  **Ügyfél:** az azonosító a jegy fejlécében.
+
+  **Idővonal:**
+  - Szeptember: akadozó internet az előfizetés kezdete óta.
+  - Október 3.: helyszíni kiszállás, a szerelő hibás modemet állapított meg, cserét ígért.
+  - Azóta: a csere nem történt meg; az ügyfél háromszor írt.
+
+  **Már kizártuk:** távoli újraindítás kétszer (nem segített), vonalmérés (rendben).
+
+  **Ígéret az ügyfélnek:** két munkanapon belül időpontot kap.
+
+  **Mit kérek:** időpontot a cserére holnap délig, hogy tartani tudjuk az ígéretet.
+
+  **Tájékoztatás:** az időpontról én értesítem az ügyfelet.
+
+  **Kérdés:** miért nem indult el a csere október 3. után? Volt rá munkalap?
+why: |
+  Az átadásnál vész el a legtöbb információ, és ilyenkor kérdezik meg az ügyfelet újra mindenről. A „már kizártuk" rész megkíméli a következő csapatot a felesleges köröktől, az ígéret rögzítése pedig azt biztosítja, hogy a határidő ne vesszen el a kézváltásnál.
+pitfalls:
+  - "Belső jegyzetbe se írj olyat az ügyfélről, amit nem mutatnál meg neki: adatkikérésnél megkaphatja."
+  - "A határidőt csak akkor írd le ígéretként, ha valóban elhangzott."
+follow_ups:
+  - "Írd meg hozzá az ügyfélnek szóló rövid tájékoztatót."
+  - "Rövidítsd öt sorra, csevegőbe."

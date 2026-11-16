@@ -1,0 +1,56 @@
+title: "Sablonválaszok emberibbé tétele"
+summary: "A meglévő sablonjaid ridegek vagy túl hosszúak? Átírja őket a cég hangján úgy, hogy a tartalom és a jogi rész érintetlen marad."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [sablon, hangnem, átírás]
+published: "2026-11-16"
+published_at: '2026-11-16T07:26:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írd át az ügyfélszolgálati sablonválaszt barátságosabbra és érthetőbbre. A tartalmán ne változtass.
+
+  A jelenlegi sablon: [SABLON]
+  A cég hangja három szóban: [HANG]
+  Tegezés vagy magázás: [MEGSZÓLÍTÁS]
+  Ami szó szerint maradjon (jogi szöveg, határidő, összeg): [KÖTELEZŐ]
+
+  Feladat:
+  1. Írd át a sablont. Az első mondat a lényeget mondja; a mondatok rövidek; hivatali fordulatok („tájékoztatjuk, hogy", „amennyiben", „a fentiek értelmében") ne maradjanak.
+  2. A kötelezőként megadott részeket változatlanul hagyd.
+  3. Ne tegyél bele új ígéretet, bocsánatkérést vagy kedvezményt, amely az eredetiben nincs.
+  4. A végén sorold fel, mit változtattál, és ha valamit nem lehetett egyszerűsíteni, miért.
+  5. Adj egy még rövidebb változatot csevegőfelületre.
+
+  Ha az eredeti szöveg kétértelmű, jelezd, és ne döntsd el helyettem.
+example_input:
+  - field: SABLON
+    value: "Tájékoztatjuk, hogy megrendelése feldolgozás alatt áll. Amennyiben a termék raktáron van, úgy a kiszállítás 3-5 munkanapon belül megtörténik. A fentiek értelmében kérjük szíves türelmét."
+  - field: HANG
+    value: "Közvetlen, tiszta, segítőkész."
+  - field: MEGSZÓLÍTÁS
+    value: "Tegezés."
+  - field: KÖTELEZŐ
+    value: "3-5 munkanapon belül."
+example_tool: Claude
+example_output: |
+  **Átírt sablon**
+  Megkaptuk a rendelésedet, már dolgozunk rajta. Ha a termék raktáron van, 3-5 munkanapon belül megérkezik hozzád.
+
+  **Mit változtattam:**
+  - A „Tájékoztatjuk, hogy" és „A fentiek értelmében" fordulatokat kihagytam.
+  - A „kérjük szíves türelmét" kimaradt: nem ad információt.
+  - A határidő szó szerint megmaradt.
+
+  **Kétértelmű az eredetiben:** nem derül ki, mi történik, ha a termék nincs raktáron. Ezt nem pótoltam; érdemes egy mondattal kiegészítened.
+
+  **Csevegőbe:** Megvan a rendelésed! Ha raktáron van, 3-5 munkanapon belül nálad lesz.
+why: |
+  A sablonok azért ridegek, mert hivatali nyelven íródtak, pedig az ügyfél hétköznapi választ vár. A „ne tegyél bele új ígéretet" szabály kulcsfontosságú: a modell hajlamos bocsánatot kérni és kárpótlást felajánlani, amit a cégnek aztán tartania kellene.
+pitfalls:
+  - "A jogilag kötött szövegeket (ÁSZF-hivatkozás, elállási tájékoztató) ne írasd át; azokat hagyd változatlanul."
+  - "Az átírt sablont élesítés előtt olvassa el valaki, aki a folyamatot ismeri."
+follow_ups:
+  - "Írd át ugyanezt magázva."
+  - "Készíts változatot arra az esetre, ha a termék nincs raktáron."

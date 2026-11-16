@@ -1,0 +1,70 @@
+title: "SQL-lekérdezés magyarázattal"
+summary: "Leírod magyarul, mit szeretnél tudni az adatbázisból, és megkapod a lekérdezést soronkénti magyarázattal és ellenőrző kérdésekkel."
+category: fejlesztes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [SQL, adatbázis, lekérdezés]
+published: "2026-11-16"
+published_at: '2026-11-16T07:22:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Írj SQL-lekérdezést a leírásom alapján, és magyarázd el.
+
+  Adatbázis típusa: [ADATBÁZIS]
+  A táblák és oszlopok, amelyek kellenek: [TÁBLÁK]
+  Mit szeretnék megtudni: [KÉRDÉS]
+  Szűrések és feltételek: [FELTÉTELEK]
+
+  Feladat:
+  1. Mielőtt lekérdezést írsz, sorold fel, mit feltételeztél (kapcsolatok, kulcsok, mit jelent egy oszlop). Ha valami kétértelmű, kérdezz rá.
+  2. Írd meg a lekérdezést olvashatóan tördelve.
+  3. Magyarázd el részenként, hétköznapi szavakkal.
+  4. Írd le, milyen hibás eredményt adhat (duplázódó sorok összekapcsolásnál, kimaradó NULL értékek, időzóna).
+  5. Adj egy egyszerű ellenőrző lekérdezést, amellyel megnézhetem, hihető-e az eredmény.
+
+  Csak olvasó lekérdezést írj (SELECT). Módosító vagy törlő utasítást ne adj, akkor sem, ha a kérdés úgy hangzik.
+example_input:
+  - field: ADATBÁZIS
+    value: "PostgreSQL."
+  - field: TÁBLÁK
+    value: "rendelesek (id, vevo_id, datum, osszeg, statusz), vevok (id, nev, varos)."
+  - field: KÉRDÉS
+    value: "Városonként mennyi volt a bevétel tavaly, és hány vevőtől származott."
+  - field: FELTÉTELEK
+    value: "Csak a teljesített rendelések számítsanak."
+example_tool: Claude
+example_output: |
+  **Feltételezések:** a rendelesek.vevo_id a vevok.id-re mutat; a teljesített rendelés státusza 'teljesitve'; a „tavaly" a 2025-ös naptári év.
+
+  ```sql
+  SELECT v.varos,
+         SUM(r.osszeg)             AS bevetel,
+         COUNT(DISTINCT r.vevo_id) AS vevok_szama
+  FROM rendelesek r
+  JOIN vevok v ON v.id = r.vevo_id
+  WHERE r.statusz = 'teljesitve'
+    AND r.datum >= DATE '2025-01-01'
+    AND r.datum <  DATE '2026-01-01'
+  GROUP BY v.varos
+  ORDER BY bevetel DESC;
+  ```
+
+  **Magyarázat:** a rendeléseket összekapcsoljuk a vevőkkel, megtartjuk a 2025-ös teljesített rendeléseket, városonként összeadjuk az összeget, és megszámoljuk, hány különböző vevő rendelt.
+
+  **Mire figyelj:** ha a varos üres (NULL), azok a sorok külön csoportba kerülnek. A dátumhatárt nem BETWEEN-nel írtam, hogy az év utolsó napjának rendelései se maradjanak ki, ha a datum időpontot is tárol.
+
+  **Ellenőrzés:**
+  ```sql
+  SELECT SUM(osszeg) FROM rendelesek
+  WHERE statusz = 'teljesitve' AND datum >= DATE '2025-01-01' AND datum < DATE '2026-01-01';
+  ```
+  Ennek egyeznie kell a városonkénti bevételek összegével.
+why: |
+  Az SQL-nél a lekérdezés gyakran lefut, csak rossz számot ad. Ezért kéri a prompt előre a feltételezéseket, a tipikus hibákat és egy ellenőrző lekérdezést. A csak olvasó megkötés biztonsági háló: egy elgépelt törlés éles adatbázison nem visszavonható.
+pitfalls:
+  - "Éles adatbázison csak olvasási joggal futtasd, és ha lehet, előbb egy másolaton."
+  - "Valódi ügyféladatot ne másolj be a csevegőbe; a táblák és oszlopok neve elég."
+follow_ups:
+  - "Bontsd ugyanezt havi szintre."
+  - "Írd át úgy, hogy csak az 5 legnagyobb város jelenjen meg."

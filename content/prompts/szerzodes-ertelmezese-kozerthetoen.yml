@@ -1,0 +1,59 @@
+title: "Szerződés vagy ÁSZF közérthetően"
+summary: "Apró betűs szöveg, amit alá kell írnod? Hétköznapi nyelvű összefoglaló arról, mit vállalsz, mit kapsz, és mire kérdezz rá."
+category: mindennapok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szerződés, ÁSZF, értelmezés]
+published: "2026-11-16"
+published_at: '2026-11-16T07:29:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Magyarázd el közérthetően egy szerződés vagy ÁSZF szövegét. Nem jogi tanácsot kérek, hanem segítséget a megértéshez és a jó kérdésekhez.
+
+  A szöveg vagy a kérdéses részek, személyes adatok nélkül: [SZÖVEG]
+  Milyen szerződés ez: [TÍPUS]
+  Mi a legfontosabb nekem: [SZEMPONT]
+
+  Add meg:
+  1. Három mondatban: miről szól, mit vállalok, mit kapok.
+  2. Táblázatban: pont vagy rész, mit jelent hétköznapi nyelven, miért fontos nekem.
+  3. Pénz: mit, mikor, mennyit fizetek; lehet-e emelni a díjat, és hogyan.
+  4. Kilépés: hogyan mondhatom fel, mennyi a felmondási idő, van-e kötbér vagy hűségidő.
+  5. Szokatlan vagy rám nézve hátrányosnak tűnő pontok, idézettel a szövegből.
+  6. Öt kérdés, amelyet aláírás előtt tegyek fel a másik félnek.
+
+  Csak a megadott szövegből dolgozz. Ha valamire a szöveg nem tér ki, írd oda, hogy a szöveg erről nem rendelkezik. Jogszabályra ne hivatkozz, és ne mondd meg, hogy a szerződés érvényes-e vagy jogszerű-e.
+example_input:
+  - field: SZÖVEG
+    value: "A szerződés 24 hónapra szól. A havi díj 9 990 Ft, amelyet a Szolgáltató évente egyszer, az infláció mértékével módosíthat. A határozott idő lejárta előtti felmondás esetén az Előfizető a hátralévő hónapok díjának 50 százalékát köteles megfizetni."
+  - field: TÍPUS
+    value: "Edzőtermi bérlet szerződése."
+  - field: SZEMPONT
+    value: "Mennyibe kerül, ha fél év után abbahagynám."
+example_tool: Claude
+example_output: |
+  **Röviden:** két évre köteleződsz el havi 9 990 Ft-ért. A díj évente emelkedhet. Ha korábban kilépsz, a hátralévő díj felét ki kell fizetned.
+
+  | Rész | Hétköznapi nyelven | Miért fontos |
+  |---|---|---|
+  | 24 hónap | Két évig tart a szerződés | Nem mondhatod fel szabadon |
+  | Díjmódosítás | Évente egyszer emelhetik az infláció mértékével | A 9 990 Ft nem végleges ár |
+  | Korai felmondás | A hátralévő hónapok díjának felét kell megfizetni | Ez a kilépés ára |
+
+  **A te kérdésedre:** fél év után 18 hónap van hátra. 18 × 9 990 Ft = 179 820 Ft, ennek a fele 89 910 Ft. Ez a mostani díjjal számolt összeg; ha közben emelik a díjat, több lehet.
+
+  **Hátrányosnak tűnő pont:** „a hátralévő hónapok díjának 50 százalékát köteles megfizetni". A szöveg nem ír kivételt betegségre vagy költözésre.
+
+  **Amiről a szöveg nem rendelkezik:** szüneteltetés, átruházás másra, mi történik a lejárat után.
+
+  **Kérdezd meg:** Szüneteltethető a bérlet? Átadható másnak? Mi történik 24 hónap után, automatikusan megújul? Hol nézhető meg, mennyi az idei emelés? Van kivétel betegség vagy költözés esetén?
+why: |
+  A legtöbben azért írnak alá olvasatlanul, mert a szöveg érthetetlen. A prompt a két legfontosabb kérdést emeli ki: mennyibe kerül valójában, és hogyan lehet kilépni. A kérdéslista aláírás előtt ad alkupozíciót. A jogi értékelés tiltása a modell korlátait tartja tiszteletben.
+pitfalls:
+  - "Ez megértést segít, nem jogi tanács. Nagy tétnél (lakás, hitel, munkaszerződés) kérd ügyvéd vagy fogyasztóvédelmi tanácsadó segítségét."
+  - "A modell kihagyhat vagy félreérthet pontokat. Az összeget és a határidőket az eredeti szövegben ellenőrizd."
+  - "A nevedet, címedet, azonosítóidat és a bankszámlaszámodat töröld a szövegből, mielőtt bemásolod."
+follow_ups:
+  - "Számold ki, mennyibe kerülne a kilépés 12 hónap után."
+  - "Írj udvarias e-mailt, amelyben a szüneteltetés lehetőségére kérdezek rá."

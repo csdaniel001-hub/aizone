@@ -1,0 +1,67 @@
+title: "Hibajelentés, amit a fejlesztő megért"
+summary: "„Nem működik\" helyett pontos hibajegy: mit csináltál, mit vártál, mi történt. Fejlesztőknek és bejelentőknek egyaránt."
+category: fejlesztes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hibajegy, bug report, tesztelés]
+published: "2026-11-16"
+published_at: '2026-11-16T07:21:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts hibajelentést írni egy szoftverhibáról úgy, hogy a fejlesztő elsőre reprodukálni tudja.
+
+  Mit tapasztaltam, a saját szavaimmal: [TAPASZTALAT]
+  Hol történt (alkalmazás, oldal, eszköz, böngésző, verzió): [KÖRNYEZET]
+  Mit csináltam közvetlenül előtte: [LÉPÉSEK]
+  Hibaüzenet vagy ami a képernyőn látszott: [HIBAÜZENET]
+
+  Írd meg a hibajegyet ezekkel a részekkel:
+  1. Cím: egy mondat, amelyből kiderül, mi romlik el és hol.
+  2. Környezet.
+  3. Lépések a reprodukáláshoz, számozva, egy lépés egy művelet.
+  4. Elvárt működés.
+  5. Tényleges működés.
+  6. Gyakoriság és súlyosság, indoklással.
+  7. Mellékletek: mit érdemes csatolni.
+
+  Csak azt írd le, amit megadtam. Ha egy lépés hiányzik vagy nem egyértelmű, a jegy végén tedd fel kérdésként. A hiba okát ne találgasd.
+example_input:
+  - field: TAPASZTALAT
+    value: "A webshopban a kosárnál nem lehet fizetni, csak pörög a gomb."
+  - field: KÖRNYEZET
+    value: "Telefon, Android, Chrome böngésző, ma délelőtt."
+  - field: LÉPÉSEK
+    value: "Két terméket tettem a kosárba, beírtam egy kuponkódot, aztán a Fizetés gombra nyomtam."
+  - field: HIBAÜZENET
+    value: "Nincs üzenet, a gomb pörög, és semmi nem történik."
+example_tool: Claude
+example_output: |
+  **Cím:** Kuponkód beváltása után a Fizetés gomb végtelenül tölt a kosárban (Android, Chrome)
+
+  **Környezet:** Android telefon, Chrome böngésző. A pontos verziók hiányoznak.
+
+  **Lépések:**
+  1. Tegyél két terméket a kosárba.
+  2. Nyisd meg a kosarat.
+  3. Írj be egy kuponkódot, és érvényesítsd.
+  4. Nyomd meg a Fizetés gombot.
+
+  **Elvárt működés:** megnyílik a fizetési oldal.
+
+  **Tényleges működés:** a gombon töltésjelző jelenik meg, és nem történik semmi. Hibaüzenet nincs.
+
+  **Gyakoriság:** egyszer próbáltam; nem tudni, hogy minden alkalommal előjön-e.
+  **Súlyosság:** magas, mert a vásárlás nem fejezhető be.
+
+  **Mellékletek:** képernyőfelvétel a lépésekről, a használt kuponkód, a rendelés időpontja.
+
+  **Kérdések a bejelentőhöz:** Kupon nélkül működik a fizetés? Melyik kuponkódot használtad? Be voltál jelentkezve? Más eszközön is előjön?
+why: |
+  A fejlesztő ideje nagy része azzal megy el, hogy kitalálja, mit csinált a bejelentő. A számozott lépések és az elvárt–tényleges pár ezt spórolja meg. Az ok találgatásának tiltása azért fontos, mert a rossz tipp rossz irányba viszi a hibakeresést.
+pitfalls:
+  - "Képernyőfotón és naplóban maradhat személyes adat, jelszó vagy kártyaszám. Csatolás előtt takard ki."
+  - "A modell nem látja a rendszert: amit nem írtál le, azt ne hagyd, hogy kitöltse helyetted."
+follow_ups:
+  - "Rövidítsd le három sorra, csevegőüzenetnek."
+  - "Írd át úgy, hogy egy ügyfélszolgálatos is megértse."

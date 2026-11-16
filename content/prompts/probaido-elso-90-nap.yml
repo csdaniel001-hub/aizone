@@ -1,0 +1,65 @@
+title: "Az első 90 nap terve új munkahelyen"
+summary: "Új helyen kezdesz? Heti bontású terv az első három hónapra: kit ismerj meg, mit tanulj meg, mit mutass fel a próbaidő végére."
+category: allaskereses
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [próbaidő, beilleszkedés, terv]
+published: "2026-11-16"
+published_at: '2026-11-16T07:28:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Készíts tervet az első 90 napomra egy új munkahelyen.
+
+  Az új munkaköröm és a cég: [MUNKAKÖR]
+  Amit a felvételin elvártak tőlem: [ELVÁRÁSOK]
+  Amiben erős vagyok, és amiben még bizonytalan: [ERŐSSÉGEK]
+  A próbaidő hossza: [PRÓBAIDŐ]
+
+  Bontsd három szakaszra (1-30., 31-60., 61-90. nap), és mindegyikhez add meg:
+  1. A szakasz célját egy mondatban.
+  2. Kiket ismerjek meg, és mit kérdezzek tőlük (szerepek szerint, nevek nélkül).
+  3. Mit tanuljak meg a rendszerekről, folyamatokról, szokásokról.
+  4. Egy kézzelfogható eredményt, amelyet a szakasz végére felmutathatok.
+  5. Mit kérdezzek a vezetőmtől a visszajelzéshez.
+
+  A végén adj 5 kérdést az első hétre, és sorolj fel 3 gyakori hibát, amelyet új belépők elkövetnek. A terv legyen reális egy teljes munkaidős álláshoz; ne zsúfold túl.
+example_input:
+  - field: MUNKAKÖR
+    value: "Marketingkoordinátor egy 40 fős kereskedőcégnél."
+  - field: ELVÁRÁSOK
+    value: "A hírlevél és a közösségi oldalak önálló vitele, a kampányok eredményeinek havi összefoglalása."
+  - field: ERŐSSÉGEK
+    value: "Jól írok; az elemzőeszközökben és a táblázatkezelésben bizonytalan vagyok."
+  - field: PRÓBAIDŐ
+    value: "Három hónap."
+example_tool: Claude
+example_output: |
+  **1-30. nap: megérteni**
+  *Cél:* megismerni a céget, a vevőket és az eddigi kommunikációt.
+  - *Kiket:* a közvetlen vezetőt, az értékesítőket, az ügyfélszolgálatot. Kérdés: „Mit kérdeznek a vevők a leggyakrabban?"
+  - *Mit tanulj:* a hírlevélküldő és a közösségi oldalak kezelése; az elmúlt fél év kampányai.
+  - *Eredmény:* egyoldalas összefoglaló arról, mi működött eddig.
+  - *Kérdés a vezetőnek:* „Miből látod majd a próbaidő végén, hogy jól dolgozom?"
+
+  **31-60. nap: átvenni**
+  *Cél:* önállóan vinni a hírlevelet és a posztokat.
+  - *Mit tanulj:* az elemzőeszköz alapjai; kérj rá egy órát egy kollégától.
+  - *Eredmény:* az első saját havi kampány-összefoglaló.
+
+  **61-90. nap: javítani**
+  *Cél:* egy mérhető javulást felmutatni.
+  - *Eredmény:* egy kipróbált változtatás a hírlevélben, előtte-utána számokkal.
+  - *Kérdés a vezetőnek:* „Mit csináljak másképp a következő negyedévben?"
+
+  **Kérdések az első hétre:** Ki dönt a kampányokról? Hol vannak a korábbi anyagok? Milyen gyakran egyeztetünk? Mi a legfontosabb határidő a hónapban? Kihez forduljak, ha elakadok?
+
+  **Gyakori hibák:** túl korán javasolni nagy változást; nem kérdezni, mert kínos; nem kérni visszajelzést a próbaidő vége előtt.
+why: |
+  A próbaidő alatt a legtöbben várják, hogy megmondják nekik, mit csináljanak. A szakaszokra bontott terv és a szakaszonkénti kézzelfogható eredmény láthatóvá teszi a munkádat. A bizonytalan terület beépítése a tervbe azt jelenti, hogy a hiányosságot kezeled, nem rejtegeted.
+pitfalls:
+  - "A terv általános: az első héten egyeztesd a vezetőddel, és igazítsd a valós elvárásokhoz."
+  - "A cég belső adatait, számait és neveit ne írd be a csevegőbe."
+follow_ups:
+  - "Bontsd le az első hónapot hetekre."
+  - "Írj rövid e-mailt, amelyben a 30. napon visszajelzést kérek a vezetőmtől."

@@ -31,7 +31,7 @@ Ha a Geminit használod, valószínűleg nem kell semmit tenned: a mindennapi k�
 
 Két dolgot érdemes kipróbálni. Az egyik a több lépéses feladat, például egy [munkafolyamat](/munkafolyamatok/) végigvitele egy beszélgetésben. A másik a tényellenőrzés: a kevesebb téves állítás ígéret, nem garancia, ezért számokat, idézeteket és jogi vagy pénzügyi kijelentéseket továbbra is nézz meg megbízható forrásban.
 
-Ugyanezen a héten jelent meg a Gemini 4 Carbon is; a család legerősebb tagja a korábban kiadott Gemini 4 Argon.
+Ugyanezen a héten vált szélesebb körben elérhetővé a [Gemini 4 Carbon](/ai-ujdonsagok/gemini-4-carbon/) is, amelyet a Google a beszámolók szerint a korábban kiadott Argon fölé, a legnehezebb feladatokra szán.
 
 ## Gyors próba öt percben
 

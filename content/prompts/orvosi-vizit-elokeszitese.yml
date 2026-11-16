@@ -1,0 +1,67 @@
+title: "Felkészülés orvosi vizitre"
+summary: "Tíz perced lesz a rendelőben. Rendezett tünetnapló és kérdéslista, hogy semmi fontos ne maradjon ki. Diagnózist nem ad."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [orvos, vizit, kérdéslista]
+published: "2026-11-16"
+published_at: '2026-11-16T07:30:00'
+updated: "2026-11-16"
+tested: []
+prompt: |
+  Segíts felkészülni egy orvosi vizitre. Ne állíts fel diagnózist, és ne javasolj kezelést vagy gyógyszert; abban segíts, hogy rendezetten tudjam elmondani a panaszomat, és jó kérdéseket tegyek fel.
+
+  Milyen orvoshoz megyek: [ORVOS]
+  A panaszom, a saját szavaimmal: [PANASZ]
+  Mióta tart, mikor erősebb, mi enyhíti: [LEFOLYÁS]
+  Amit az orvosnak tudnia kell (más betegség, szedett szerek, korábbi vizsgálat): [ELŐZMÉNY]
+  Ami a leginkább aggaszt: [AGGODALOM]
+
+  Add meg:
+  1. A panasz összefoglalását három mondatban, ahogy az orvosnak elmondhatom.
+  2. Rövid tünetnaplót időrendben, a megadott adatokból.
+  3. Mit vigyek magammal (leletek, gyógyszerlista).
+  4. 6 kérdést, amelyet feltehetek, a legfontosabbal kezdve.
+  5. Mit jegyezzek fel a vizit alatt.
+
+  Ha a leírásomban olyan tünet van, amely sürgős ellátást igényelhet, ezt jelezd a válasz legelején, és javasold, hogy ne várjak az időpontig.
+example_input:
+  - field: ORVOS
+    value: "Háziorvos."
+  - field: PANASZ
+    value: "Hetek óta fáj a fejem délutánonként."
+  - field: LEFOLYÁS
+    value: "Körülbelül egy hónapja, főleg munkanapokon délután, a tarkómnál. Pihenés és séta enyhíti."
+  - field: ELŐZMÉNY
+    value: "Új munkahelyen sokat ülök monitor előtt. Gyógyszert nem szedek rendszeresen."
+  - field: AGGODALOM
+    value: "Hogy valami komolyabb áll a háttérben."
+example_tool: Claude
+example_output: |
+  **Így mondd el:** „Körülbelül egy hónapja fáj a fejem, főleg munkanapokon délután, a tarkómnál. Pihenésre és sétára enyhül. Azóta van, hogy új munkahelyen sokat ülök monitor előtt."
+
+  **Tünetnapló:**
+  - Kb. egy hónapja kezdődött.
+  - Jellemzően munkanapokon, délután.
+  - Helye: tarkótájék.
+  - Enyhíti: pihenés, séta.
+
+  **Vidd magaddal:** korábbi leleteidet, ha vannak; a szemüveged adatait, ha hordasz; felírva, hogy mit vettél be a fájdalomra, és segített-e.
+
+  **Kérdések:**
+  1. Mi okozhatja, és milyen vizsgálat kell a tisztázásához?
+  2. Van-e olyan tünet, amelynél azonnal jelentkeznem kell?
+  3. Összefügghet az ülőmunkával vagy a monitorral?
+  4. Érdemes szemészhez mennem?
+  5. Mit tehetek addig is a mindennapokban?
+  6. Mikor jöjjek vissza, ha nem javul?
+
+  **Jegyezd fel a viziten:** mit mondott az okról, milyen vizsgálatot kért, mikor és hogyan kapod meg az eredményt, mikor kell visszamenned.
+why: |
+  A rövid viziten az marad ki, amit izgalmában az ember elfelejt elmondani. Az előre megfogalmazott három mondat és a rangsorolt kérdéslista a legtöbbet hozza ki a tíz percből. A diagnózis tiltása itt nem formaság: a modell nem vizsgál meg, és a találgatása megnyugtathat vagy megijeszthet ok nélkül.
+pitfalls:
+  - "Ez nem orvosi tanács. Hirtelen, erős vagy szokatlan tünetnél ne az AI-t kérdezd: hívd az orvost, az ügyeletet vagy a 112-t."
+  - "Az egészségügyi adat különösen érzékeny. Nevet, TAJ-számot és leletet ne tölts fel; a panasz leírása elég."
+follow_ups:
+  - "Rövidítsd egy cetlire, amit a telefonomon mutatok meg."
+  - "Írd át úgy, hogy a szülőmet kísérem el, és én kérdezek helyette."
