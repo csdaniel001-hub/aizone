@@ -1,7 +1,7 @@
 name: AIZone
 url: https://aizone.hu
 tagline: Magyar AI promptok, kitölthető mezőkkel
-description: "Magyar AI promptok ChatGPT-hez, Claude-hoz, Geminihez és képgenerálókhoz: mindennapok, tanulás, munka, képek. Töltsd ki a mezőket, és másold."
+description: "Magyar AI promptok ChatGPT-hez, Claude-hoz és Geminihez, képgaléria, AI-hírek és ingyenes eszközök: háttérgenerátor, karakterépítő, színpaletta."
 featured_prompt: kenyes-email-megirasa
 featured_prompts: [kenyes-email-megirasa, oneletrajz-allashirdetesre-szabva, heti-menu-es-bevasarlolista, excel-keplet-magyar-excelre, filmes-jelenet, szemelyes-dal-ajandekba, jatekajanlo-az-izlesed-alapjan]
 # Sütisáv: kapcsold be, ha hozzájárulást igénylő hirdetést vagy mérőkódot használsz.
