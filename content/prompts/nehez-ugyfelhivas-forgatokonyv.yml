@@ -35,7 +35,7 @@ example_input:
 example_tool: Claude
 example_output: |
   **1. Nyitás**
-  „Jó napot kívánok, Kovács Petra vagyok a vevőszolgálattól. Azért hívom, mert kétszer nem érkezett meg a mosógépe, és ezt szeretném rendbe tenni. Előbb szívesen meghallgatnám, hogyan élte ezt meg.”
+  „Jó napot kívánok, [a neved] vagyok a vevőszolgálattól. Azért hívom, mert kétszer nem érkezett meg a mosógépe, és ezt szeretném rendbe tenni. Előbb szívesen meghallgatnám, hogyan élte ezt meg.”
 
   **2. Meghallgatás** (itt hallgass, ne szakítsd félbe, akkor sem, ha téved egy részletben)
   - „Mi okozta Önnek a legnagyobb gondot ebben?”

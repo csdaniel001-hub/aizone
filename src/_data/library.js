@@ -24,6 +24,15 @@ export default function () {
         toolList: (p.tools || []).map((t) => toolBySlug[t]).filter(Boolean),
         fields: placeholders(p.prompt),
         example,
+        // The sample answer is often shortened. If the prompt asks for numbered points and the sample skips some
+        // of them (or says so itself), the page says that the sample is an excerpt.
+        examplePartial: (() => {
+          const out = p.example_output || ''; if (!out) return false;
+          if (/\(részlet\)/i.test(out)) return true;
+          const asked = new Set([...String(p.prompt).matchAll(/^\s*(\d{1,2})\.\s/gm)].map((m) => +m[1]));
+          const shown = new Set([...out.matchAll(/^\s*(?:\*\*|#+\s*)?(\d{1,2})\./gm)].map((m) => +m[1]).filter((n) => asked.has(n)));
+          return asked.size >= 3 && shown.size >= 2 && shown.size < asked.size;
+        })(),
         // English labels and example values for the fields, shown when the prompt is switched to English.
         exampleEn: Object.fromEntries((p.fields_en || []).map((e) => [e.field, e.value])),
         labelsEn: Object.fromEntries((p.fields_en || []).map((e) => [e.field, e.label])),

@@ -33,7 +33,7 @@ example_input:
     value: "E-mail, tegező, barátságos."
 example_tool: Claude
 example_output: |
-  Szia Dóri!
+  Szia [keresztnév]!
 
   Köszönöm, hogy megírtad, és sajnálom, hogy szűk lett a cipő.
 
@@ -46,7 +46,7 @@ example_output: |
   Írd meg, melyiket választod, és ha a cserét, akkor milyen méretet kérsz, még ma küldöm a teendőket.
 
   Üdv,
-  Bence
+  [a neved]
 
   **Megjegyzés:** az indok szabályszerű, de az ügyfélnek ridegnek hathat, hogy a határidőre hivatkozol. Az enyhíti, hogy rögtön két lehetőséget kap.
 why: |

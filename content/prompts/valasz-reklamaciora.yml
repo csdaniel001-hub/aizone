@@ -42,7 +42,7 @@ example_input:
     value: "Magázó, közvetlen"
 example_tool: Claude
 example_output: |
-  Tisztelt Horváth Úr!
+  Tisztelt [név]!
 
   Két hete vár egy asztalra, amit öt munkanapra ígértünk, és közben telefonon sem ért el minket. Ezért elnézést kérek; ez a mi hibánk.
 

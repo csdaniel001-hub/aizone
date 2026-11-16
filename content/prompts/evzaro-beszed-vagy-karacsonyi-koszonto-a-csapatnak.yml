@@ -54,22 +54,22 @@ example_input:
   value: Három perc, közvetlen, kevés pátosz
 example_tool: Claude
 example_output: |
-  Március tizennegyedike, hajnali kettő. Peti ül a szerverszobában egy hideg pizzával, és azt mondja: „Még egy óra, és megvan.” *(szünet)* Négykor lett meg.
+  Március, egy éjszaka. Mi alszunk, Peti és a csapata pedig egyetlen éjjel alatt átköltözteti a teljes szervert. *(szünet)* Reggelre a helyén volt minden.
 
-  Reggel nyolckor az ügyfelek semmit nem vettek észre. Ennél nagyobb dicséret egy költöztetésre nincs. Peti, köszönöm.
+  Egy költöztetésnél az a legnagyobb dicséret, ha senki nem vesz észre semmit. Peti, köszönöm, hogy végigvezetted.
 
-  Aztán jött a június. Elvesztettük a legnagyobb ügyfelünket, és két hónapig nem tudtam megmondani nektek, mi lesz. Ez nem volt jó időszak, és nem akarok úgy tenni, mintha az lett volna. *(szünet)*
+  Aztán jött a június. Elvesztettük a legnagyobb ügyfelünket, és két hónapig nem tudtam megmondani nektek, lesz-e létszámcsökkentés. Ez nem volt jó időszak, és nem akarok úgy tenni, mintha az lett volna. *(szünet)*
 
-  Azt viszont elmondom, mi történt közben. Anikó augusztusban behozta az első új szerződést. Nem volt nagy. De az volt az első nap, amikor újra előre néztünk. Anikó, köszönöm.
+  Azt viszont elmondom, mi történt utána. Anikó behozta az első új szerződést. Az volt az a nap, amikor újra előre néztünk. Anikó, köszönöm.
 
   És hogy ne csak a munkáról legyen szó: Zsófi idén bebizonyította, hogy odaégett lecsóval is lehet főzőversenyt nyerni. *(szünet)* Azóta sem értjük, hogyan.
 
-  Jövőre egy dolgot kívánok magunknak: kevesebb hajnali kettőt.
+  Jövőre egy dolgot kívánok magunknak: nyugodtabb évet, kevesebb átdolgozott éjszakával.
 
   Köszönöm ezt az évet mindenkinek. Boldog karácsonyt! Egészségetekre!
 
   **Egyperces változat**
-  Idén volt egy hajnali szerverköltöztetés, egy nehéz nyár és egy odaégett lecsó, amely díjat nyert. Peti, Anikó, köszönöm, amit tettetek, és köszönöm mindenkinek, hogy maradtatok. Jövőre kevesebb hajnali kettőt kívánok. Boldog karácsonyt!
+  Idén volt egy éjszakai szerverköltöztetés, egy nehéz nyár és egy odaégett lecsó, amely díjat nyert. Peti, Anikó, köszönöm, amit tettetek, és köszönöm mindenkinek, hogy maradtatok. Jövőre nyugodtabb évet kívánok. Boldog karácsonyt!
 why: |
   Az évzáró beszédből az marad meg, ami konkrét: egy jelenet, egy név, egy nevetés. A prompt ezért pillanatokat kér, és a köszönetnél megköveteli, hogy kiderüljön, mit tett az illető.
 

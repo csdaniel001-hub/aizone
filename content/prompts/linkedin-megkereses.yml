@@ -32,7 +32,7 @@ example_tool: Claude
 example_output: |
   **1. Kapcsolatfelvétel (235 karakter)**
 
-  Szia Gábor! Láttam, hogy Tatabányán új raktárat nyittok, és 12 embert kerestek. Raktári műszakbeosztással foglalkozom, és kíváncsi vagyok, egy ekkora bővülésnél hogyan oldjátok meg a beosztást. Szívesen követném, amit a nyitásról írsz.
+  Szia [keresztnév]! Láttam, hogy Tatabányán új raktárat nyittok, és 12 embert kerestek. Raktári műszakbeosztással foglalkozom, és kíváncsi vagyok, egy ekkora bővülésnél hogyan oldjátok meg a beosztást. Szívesen követném, amit a nyitásról írsz.
 
   **2. Követés, ha visszaigazolt**
 
