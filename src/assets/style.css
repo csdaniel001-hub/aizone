@@ -1163,7 +1163,7 @@ main{counter-reset:sec 3}
 .feature-in{padding-bottom:2.4rem}
 @media (max-width:46rem){.feature-nav,.feature-nav:not([hidden]){left:calc(1rem + 15.2rem);right:1rem;top:-1.95rem;bottom:auto}.feature-dots{gap:.25rem}.feature-dots button::before,.feature-dots button[aria-current]::before{width:100%}}
 /* hosszú nagybetűs címek ne lógjanak ki keskeny kijelzőn */
-h1,h2{overflow-wrap:anywhere;hyphens:auto}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual;text-wrap:balance}
 .pitch h1{hyphens:manual}
 @media (max-width:560px){main h1{font-size:clamp(1.55rem,7vw,2rem);line-height:1.08}.pitch h1{font-size:2.3rem}}
 /* a kiemelt prompt címe rámutatáskor nem kap aláhúzást, hanem narancsra vált */
@@ -1587,3 +1587,6 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
 .kit-chip-t strong{display:flex;align-items:center;gap:.45rem;font:700 .95rem/1.2 var(--display)}
 .kit-chip-t em{display:block;font-style:normal;font-size:.8rem;color:var(--soft);margin-top:.15rem}
 @media (prefers-reduced-motion:reduce){.kit-marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.kit-track{animation:none}.kit-track li[aria-hidden]{display:none}}
+
+/* keskeny kijelzőn a széles táblázat görgethető, ne tolja szét az oldalt */
+@media (max-width:560px){.prose table,.guide table{display:block;overflow-x:auto;width:auto;max-width:100%;font-size:.88rem}}
