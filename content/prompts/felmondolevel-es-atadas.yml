@@ -1,0 +1,99 @@
+title: 'Felmondás kulturáltan: levél és átadási terv'
+seo_title: Felmondólevél minta és átadási terv AI-val
+summary: 'Rövid, korrekt felmondólevél vázlata és átadási terv: mit mondj a vezetődnek, mit adj át kinek, és mire figyelj az utolsó hetekben, hogy jó viszonyban válj el.'
+category: allaskereses
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- felmondás
+- munkahely
+- levél
+- átadás
+- karrier
+published: '2026-11-16'
+published_at: '2026-11-16T17:38:00'
+updated: '2026-11-16'
+prompt: |-
+  Segíts kulturáltan felmondani. Jogi tanácsot nem kérek, a szöveget és a tervet szeretném rendbe tenni.
+
+  A helyzetem (beosztás, mióta dolgozom ott, miért megyek): [HELYZETEM]
+  Amit a szerződésem a felmondásról mond, ha tudom: [FELMONDÁSI FELTÉTELEK]
+  A folyamatban lévő munkáim:
+  """
+  [FOLYAMATBAN LÉVŐ MUNKÁK]
+  """
+  Milyen viszonyban vagyok a vezetőmmel: [VISZONY]
+
+  Ezt kérem:
+  1. Rövid, tárgyszerű felmondólevél vázlata. Az indoklás maradjon ki vagy legyen egy semleges mondat. A dátumoknak és a felmondási időnek hagyj szögletes zárójelet.
+  2. Mit mondjak a vezetőmnek személyesen, mielőtt átadom: három-négy mondat.
+  3. Válasz három várható kérdésre (miért mész, mi kellene, hogy maradj, hová mész), úgy, hogy ne égessek fel hidat.
+  4. Átadási terv táblázatban: feladat, állapot, kinek adom át, mi kell hozzá.
+  5. Teendők az utolsó napra.
+
+  Jelöld meg, mit kell a munkaszerződésemben vagy a HR-nél ellenőriznem. Jogszabályi határidőt ne állíts biztosan.
+core_fields:
+- HELYZETEM
+- FOLYAMATBAN LÉVŐ MUNKÁK
+example_input:
+- field: HELYZETEM
+  value: Marketingkoordinátor, négy éve, jobb ajánlatot kaptam egy másik cégtől
+- field: FELMONDÁSI FELTÉTELEK
+  value: Úgy emlékszem, 30 nap, de nem néztem meg
+- field: FOLYAMATBAN LÉVŐ MUNKÁK
+  value: 'Karácsonyi kampány, december közepéig fut
+
+    Ügynökségi szerződés megújítása januárban
+
+    Heti hírlevél, én írom'
+- field: VISZONY
+  value: Jó, a vezetőm sokat segített
+example_tool: Claude
+example_output: |-
+  **1. Felmondólevél (vázlat)**
+
+  Tisztelt [vezető neve]!
+
+  Ezúton bejelentem, hogy a [cég neve]-nél fennálló munkaviszonyomat felmondással megszüntetem. A felmondási idő [időtartam, a szerződés szerint], így az utolsó munkanapom [dátum].
+
+  A felmondási idő alatt mindent megteszek a feladataim rendezett átadásáért. Köszönöm az elmúlt négy év közös munkáját.
+
+  Üdvözlettel:
+  [név], [dátum]
+
+  *Ellenőrizd: a felmondási idő pontos hosszát és azt, hogy a szerződésed vagy a HR milyen formát kér (papír, aláírás).*
+
+  **2. Amit személyesen mondj**
+
+  „Szeretnék valamit elmondani, mielőtt írásban is beadom. Elfogadtam egy ajánlatot egy másik cégnél, ezért felmondok. Nem volt könnyű döntés, mert sokat tanultam itt, és tőled külön is. Azt szeretném, hogy az átadás rendben menjen: hoztam egy tervet.”
+
+  **3. Várható kérdések (részlet)**
+
+  *„Mi kellene, hogy maradj?”* „Köszönöm, hogy megkérdezed. Végiggondoltam, és ez nem pénz kérdése: a döntésem végleges.”
+
+  **4. Átadási terv**
+
+  | Feladat | Állapot | Kinek | Mi kell hozzá |
+  |---|---|---|---|
+  | Karácsonyi kampány | Fut, december közepéig | [kolléga] | Ütemterv, hozzáférések, ügynökségi kapcsolattartó |
+  | Ügynökségi szerződés | Januárban újítandó | [vezető] | A mostani szerződés, az idei eredmények összefoglalója |
+  | Heti hírlevél | Folyamatos | [kolléga] | Sablon, lista, kétheti közös írás |
+
+  **5. Utolsó nap**
+
+  Hozzáférések és eszközök leadása, személyes fájlok törlése a gépről, búcsúüzenet a csapatnak, elérhetőség megadása annak, akivel tartanád a kapcsolatot.
+why: |-
+  Felmondáskor két dolog marad meg rólad: hogyan mondtad el, és milyen állapotban hagytad a munkádat. A prompt ezért a levél mellé kéri a személyes mondatokat és az átadási táblázatot is.
+
+  A dátumok és határidők szándékosan szögletes zárójelben maradnak: ezek a szerződésedtől függenek, és a modell tévedhet bennük.
+pitfalls:
+- Ez nem jogi tanács. A felmondási időt, a formai követelményeket és a szabadság kiadását a munkaszerződésedben és a HR-nél ellenőrizd, vitás helyzetben kérj jogi segítséget.
+- A felmondást ne küldd el addig, amíg az új helyen nincs aláírt szerződésed vagy írásos ajánlatod.
+- A cég belső adatait, ügyfélneveket ne másolj be a csevegőbe az átadási tervhez.
+follow_ups:
+- Írj búcsúüzenetet a csapatnak az utolsó napra, három-négy mondatban.
+- Mit válaszoljak, ha ellenajánlatot kapok? Adj három szempontot a döntéshez.

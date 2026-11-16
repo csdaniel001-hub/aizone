@@ -1,0 +1,81 @@
+title: Karácsonyi dal a családnak, Sunóhoz
+seo_title: 'Karácsonyi dal írása AI-val: saját családi dal'
+summary: 'Saját karácsonyi dal a család neveivel és közös emlékeivel: énekelhető magyar dalszöveg Suno-szerkezettel és hozzá illő stílusleírással.'
+category: zene
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- karácsony
+- dal
+- dalszöveg
+- család
+published: '2026-11-16'
+published_at: '2026-11-16T17:36:00'
+updated: '2026-11-16'
+prompt: |-
+  Írj saját karácsonyi dalt a családomnak, amelyet a Sunóval megzenésíthetek.
+  Kiknek szól, és mit érdemes tudni róluk: [CSALÁDTAGOK]
+  Közös emlékek, szokások, belső poénok:
+  """
+  [EMLÉKEK]
+  """
+  Milyen hangulatú legyen: [HANGULAT]
+  Zenei stílus, ha van elképzelésem: [STÍLUS]
+  Ezt kérem:
+  1. Magyar dalszöveg Suno-szerkezettel, a szakaszok elején szögletes zárójeles angol címkével, ebben a sorrendben: Verse 1, Chorus, Verse 2, Chorus, Bridge, Chorus. A refrén legyen rövid és könnyen énekelhető.
+  2. Figyelj a magyar hangsúlyra: a sorok szótagszáma versszakonként egyezzen, a rímek ne legyenek erőltetettek.
+  3. Minden versszakban legyen egy konkrét részlet az emlékekből.
+  4. Egy angol stílusleírás a Suno Style mezőjébe, legfeljebb 200 karakter.
+  5. Két címjavaslat.
+  Ismert karácsonyi dalok sorait és dallamára utaló fordulatait ne használd, teljesen saját szöveg legyen.
+core_fields:
+- CSALÁDTAGOK
+- EMLÉKEK
+example_input:
+- field: CSALÁDTAGOK
+  value: Szüleim, a húgom és a két kisgyereke
+- field: EMLÉKEK
+  value: 'Apa minden évben ferdén állítja fel a fát
+    Anya bejglije mindig megreped, és mindig az a legfinomabb
+    A gyerekek ajtó alatt lesik a csengőt'
+- field: HANGULAT
+  value: Meleg, kicsit vicces
+- field: STÍLUS
+  value: Akusztikus gitár, csengők
+example_tool: Claude
+example_output: |-
+  **Cím:** Ferde fa, egyenes szív *(vagy: A mi karácsonyunk)*
+  [Verse 1]
+  Apa méri, nézi, tolja,
+  mégis ferdén áll a fa,
+  anya nevet a konyhából:
+  „Így szép, hagyd csak, jó lesz ma!”
+  [Chorus]
+  Ez a mi karácsonyunk,
+  nem tökéletes, de a miénk,
+  ferde fa és repedt bejgli,
+  és együtt ül az egész nép.
+  [Verse 2]
+  Reped megint a bejgli,
+  anya sóhajt: „Na, megint…”,
+  de elfogy az utolsó szelet,
+  mielőtt bárki körbetekint.
+  [Bridge]
+  Két kis árnyék az ajtónál,
+  fülük a résre tapad,
+  csengőszóra berobbannak,
+  és az év egy percre megáll.
+  **Suno Style:** warm acoustic christmas folk, fingerpicked guitar, sleigh bells, soft male and female vocals, cozy, playful, mid-tempo, 95 bpm
+why: |-
+  A személyes dal attól működik, hogy olyan részletek vannak benne, amelyeken csak a család nevet. A prompt ezért versszakonként egy konkrét emléket kér, és rövid, ismételhető refrént.
+  A szótagszám egyeztetése a magyar szövegnél különösen fontos: a Suno akkor énekli természetesen, ha a sorok ritmusa versszakról versszakra ugyanaz.
+pitfalls:
+- A Suno a magyar hangsúlyt néha elrontja. Generálj több változatot, és ha egy szó rosszul hangzik, cseréld rövidebbre.
+- Teljes nevet, címet ne írj a dalba, a keresztnév vagy a „Mama”, „Apa” bőven elég.
+- A dal felhasználására a Suno saját feltételei vonatkoznak, az ingyenes és a fizetős csomagnál eltérően.
+follow_ups:
+- 'Írj hozzá egy harmadik versszakot a nagyszülőkről: [emlék].'
+- Készíts gyerekkórusos, lassabb változathoz stílusleírást.

@@ -1,0 +1,85 @@
+title: Szilveszteri buli programterve otthonra
+seo_title: 'Szilveszteri buli otthon: program, játék, menü'
+summary: 'Házibuli szilveszterre: időrend estétől éjfélig, játékok a társasághoz igazítva, egyszerű büfé és bevásárlólista, hogy a házigazda is szórakozzon.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szilveszter
+- buli
+- program
+- játék
+- vendégség
+published: '2026-11-16'
+published_at: '2026-11-16T17:31:00'
+updated: '2026-11-16'
+prompt: |-
+  Tervezd meg a szilveszteri bulimat úgy, hogy házigazdaként én is jól érezzem magam.
+
+  Kik jönnek (létszám, életkor, mennyire ismerik egymást): [VENDÉGEK]
+  Helyszín és adottságok: [HELYSZÍN]
+  Keret az egészre: [KERET]
+  Amit szeretnénk vagy biztosan nem: [KÍVÁNSÁGOK]
+
+  Ezt kérem:
+  1. Időrend az érkezéstől éjfél utánig, félórás-órás blokkokban, egy-egy mondattal.
+  2. Négy játék vagy program a társasághoz igazítva: egy jégtörő, egy csapatjáték, egy nyugodtabb, egy éjfél elé. Mindegyikhez: mi kell hozzá, meddig tart.
+  3. Büfémenü, amit előre el lehet készíteni, és éjfél utánra valami meleg. Vedd figyelembe, amit az étkezésről írtam.
+  4. Bevásárlólista csoportosítva, a létszámra számolva.
+  5. Mit készítsek elő előző nap, és mit bízhatok a vendégekre.
+
+  Ha gyerekek is jönnek, legyen nekik külön program az este első felére.
+core_fields:
+- VENDÉGEK
+- HELYSZÍN
+example_input:
+- field: VENDÉGEK
+  value: 12 felnőtt, 30-40 évesek, két baráti kör, akik alig ismerik egymást, és 3 gyerek 5-9 éves
+- field: HELYSZÍN
+  value: Panellakás nappalija és konyhája, erkély van
+- field: KERET
+  value: 40 000 Ft, a vendégek italt hoznak
+- field: KÍVÁNSÁGOK
+  value: Ne legyen ivós játék, két vendég vegetáriános
+example_tool: Claude
+example_output: |-
+  **1. Időrend**
+
+  | Mikor | Mi történik |
+  |---|---|
+  | 19:00 | Érkezés, pogácsa és üdítő, névcímkék egy vicces kérdéssel |
+  | 19:45 | Jégtörő: „Két igaz, egy hamis” vegyes párokban |
+  | 20:30 | Büfé nyit, a gyerekeknek pizzasarok |
+  | 21:30 | Csapatjáték: évkvíz 2026-ról, három vegyes csapat |
+  | 22:30 | Gyerekeknek mese a hálóban, felnőtteknek zene és beszélgetés |
+  | 23:30 | Kívánságcetlik megírása, pezsgő előkészítése |
+  | 00:00 | Koccintás az erkélyen, Himnusz |
+  | 00:20 | Virsli és lencsesaláta |
+
+  **2. Játékok (részlet)**
+
+  - **Jégtörő (20 perc):** mindenki mond magáról két igaz és egy hamis állítást. Azért jó, mert a két baráti kör tagjai kérdezni kezdenek egymástól. Nem kell hozzá semmi.
+  - **Évkvíz (40 perc):** 15 kérdés az évről, vegyes csapatokban. Kell: papír, toll, apró nyeremény.
+
+  **3. Büfé**
+
+  Előre elkészíthető: pogácsa, kétféle szendvicskrém (az egyik padlizsánkrém a vegetáriánusoknak), zöldséghasábok mártogatóssal, sajttál. Éjfél után: virsli, mellé lencsesaláta, ami hús nélkül is teljes.
+
+  **5. Előző nap**
+
+  Szendvicskrémek, lencsesaláta, kvízkérdések kinyomtatása. A vendégekre bízható: ital, jég, egy-egy sütemény.
+why: |-
+  A házibulik két ponton szoktak megbicsaklani: az elején, amikor a társaság még nem oldódott fel, és éjfél előtt, amikor mindenki az órát nézi. A prompt mindkettőre külön programot kér.
+
+  A létszám és az, hogy mennyire ismerik egymást a vendégek, azért kötelező mező, mert ettől függ, milyen játék működik.
+pitfalls:
+- A mennyiségeket és az árakat a modell becsli. A bevásárlólistát nézd át, mielőtt elindulsz.
+- Tűzijátékot, petárdát a helyi szabályok szerint lehet csak használni. Erről az önkormányzatnál tájékozódj.
+- Az ételallergiát és az érzékenységet mindig add meg, és a recepteket ellenőrizd.
+follow_ups:
+- Írd meg a 15 kérdéses évkvízt 2026-ról, válaszokkal. Csak olyat kérdezz, amiben biztos vagy, és jelöld, amit ellenőriznem kell.
+- Készíts alkoholmentes koktéllapot három itallal, hozzávalókkal.

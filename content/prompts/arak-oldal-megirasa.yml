@@ -1,0 +1,98 @@
+title: Árak oldal megírása szolgáltatónak
+seo_title: 'Árak oldal megírása: csomagok, árak, GYIK'
+summary: 'Átlátható árak oldal vázlata: csomagok érthető nevekkel, mi van benne és mi nincs, kinek melyik való, gyakori kérdések az árról.'
+category: honlapkeszites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- honlap
+- árak
+- csomagok
+- szolgáltatás
+- weboldal
+published: '2026-11-16'
+published_at: '2026-11-16T17:34:00'
+updated: '2026-11-16'
+prompt: |-
+  Írd meg az Árak oldalam szövegét úgy, hogy a látogató fél perc alatt megértse, mit kap és mennyiért.
+
+  A vállalkozásom és amit kínálok: [VÁLLALKOZÁS ÉS SZOLGÁLTATÁS]
+  A csomagjaim vagy tételeim, árakkal:
+  """
+  [CSOMAGOK ÉS ÁRAK]
+  """
+  Kik a tipikus ügyfeleim: [ÜGYFELEK]
+  Amit gyakran kérdeznek az árról: [GYAKORI KÉRDÉSEK]
+
+  Ezt kérem:
+  1. Egy rövid bevezető (két mondat) arról, hogyan áraztok, hivalkodás nélkül.
+  2. Csomagonként: érthető név, egy mondat arról, kinek való, felsorolás arról, mi van benne, és külön sor arról, mi nincs benne.
+  3. Javaslat, melyik csomagot emeljem ki, és miért.
+  4. Öt gyakori kérdés rövid válasszal (fizetés, határidő, módosítás, lemondás, rejtett költség).
+  5. Egy egyértelmű gombszöveg csomagonként.
+
+  Csak a megadott árakat használd. Kedvezményt, garanciát, határidőt ne ígérj a nevemben: ahol ilyen kellene, hagyj szögletes zárójelet. Jelezd, hol kell kiírnom, hogy az ár tartalmazza-e az áfát.
+core_fields:
+- VÁLLALKOZÁS ÉS SZOLGÁLTATÁS
+- CSOMAGOK ÉS ÁRAK
+example_input:
+- field: VÁLLALKOZÁS ÉS SZOLGÁLTATÁS
+  value: Egyszemélyes könyvelőiroda, egyéni vállalkozóknak és kis kft.-knek
+- field: CSOMAGOK ÉS ÁRAK
+  value: 'Átalányadós egyéni vállalkozó: 15 000 Ft/hó
+
+    Kis kft. havi 30 számláig: 35 000 Ft/hó
+
+    Kft. havi 30 számla fölött, bérszámfejtéssel: egyedi ár'
+- field: ÜGYFELEK
+  value: Kezdő vállalkozók, akik félnek a NAV-tól és nem értik a határidőket
+- field: GYAKORI KÉRDÉSEK
+  value: Benne van-e a bevallás, mi van ha év közben váltok, kell-e személyesen bemenni
+example_tool: Claude
+example_output: |-
+  **Bevezető**
+
+  Havi fix díjjal dolgozom, hogy előre tudd, mennyit fizetsz. A díj a vállalkozásod formájától és a számláid számától függ.
+
+  **Egyéni vállalkozó (átalányadós): 15 000 Ft / hó** *[áfa megjelölése]*
+  *Neked való, ha egyedül dolgozol, és azt szeretnéd, hogy a határidők ne a te fejedben legyenek.*
+  - Havi és éves bevallások elkészítése és beküldése
+  - Emlékeztető a fizetendő adókról, összeggel és határidővel
+  - Válasz a kérdéseidre e-mailben [válaszidő]
+
+  Nincs benne: a NAV előtti képviselet ellenőrzés esetén [egyedi díj].
+
+  **Kis kft. (havi 30 számláig): 35 000 Ft / hó** *[áfa megjelölése]* ← *ezt emeld ki*
+  *Neked való, ha most alapítottál céget, és az első évet biztonságban szeretnéd végigvinni.*
+  - Teljes körű könyvelés, áfa- és járulékbevallások
+  - Éves beszámoló
+  - Negyedévente rövid áttekintés arról, hogy áll a céged
+
+  Nincs benne: bérszámfejtés alkalmazottak után [díj fejenként].
+
+  **Nagyobb kft.: egyedi ár**
+  Havi 30 számla fölött vagy bérszámfejtéssel előbb felmérem a munkát, és írásos ajánlatot adok.
+
+  **Miért a középsőt emeld ki?** A legtöbb érdeklődőd kezdő cég, és ennél a csomagnál a legkönnyebb megérteni, mit kap a pénzéért.
+
+  **Gyakori kérdések (részlet)**
+
+  **Benne van a bevallás a díjban?** Igen, a csomagnál felsorolt bevallások mindegyike.
+  **Be kell mennem személyesen?** Nem, a számlákat online küldheted. [Ha van személyes lehetőség, itt írd meg.]
+
+  **Gombszöveg:** „Kérek egy visszahívást” (az egyedi árnál: „Ajánlatot kérek”).
+why: |-
+  Az árak oldalt azért hagyják el a látogatók, mert nem derül ki, mi van az árban és mi nincs. A prompt ezért minden csomagnál külön sort kér a kimaradó tételekre: ez bizalmat épít, és megelőzi a későbbi vitát.
+
+  Az ígéretek tiltása azért fontos, mert a modell szívesen ír „pénzvisszafizetési garanciát” vagy „24 órás választ”, amit aztán neked kellene betartanod.
+pitfalls:
+- Az árak feltüntetésére jogszabályi előírások vonatkoznak (például az áfa jelölése). Kérdezd meg a könyvelődet, ez itt nem jogi tanács.
+- 'Minden ígéretet, határidőt és kedvezményt te írj be: a szögletes zárójeleket ne hagyd az oldalon.'
+- Ne írj az oldalra olyan ügyfélvéleményt, amit nem valódi ügyfél mondott.
+follow_ups:
+- Írd meg ugyanezt táblázatos összehasonlításként, soronként egy-egy szolgáltatással.
+- 'Rövidítsd le mobilra: csomagonként legfeljebb négy sor.'

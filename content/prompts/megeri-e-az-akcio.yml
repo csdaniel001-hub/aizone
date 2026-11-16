@@ -1,0 +1,88 @@
+title: Megéri-e az akció? Ajánlat ellenőrzése vásárlás előtt
+seo_title: Megéri-e az akció? Black Friday ellenőrzőlista
+summary: 'Black Friday vagy más akció előtt végigkérdezi, amit érdemes: valódi-e a kedvezmény, kell-e a termék, mi a teljes költség, és mit nézz meg, mielőtt fizetsz.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vásárlás
+- akció
+- black friday
+- pénz
+- döntés
+published: '2026-11-16'
+published_at: '2026-11-16T17:30:00'
+updated: '2026-11-16'
+prompt: |-
+  Segíts eldönteni, megéri-e megvennem ezt az akciós terméket. Légy őszinte, ne rábeszélj.
+
+  A termék és az ajánlat: [TERMÉK ÉS AJÁNLAT]
+  Mire használnám, és mi van most helyette: [MIRE KELL]
+  A keretem erre: [KERET]
+  Amit az árról eddig tudok (korábbi ár, más boltok): [ÁRELŐZMÉNY]
+
+  Ezt kérem:
+  1. Öt kérdés, amelyre őszintén válaszolnom kell, mielőtt megveszem (szükség, használat gyakorisága, van-e már hasonló).
+  2. Mit ellenőrizzek az ajánlaton: az elmúlt 30 nap legalacsonyabb ára, szállítási díj, garancia, visszaküldés, pontos típusszám.
+  3. A teljes költség: mi jöhet még az árhoz (kiegészítő, előfizetés, fogyóeszköz).
+  4. Figyelmeztető jelek, ha a webshop ismeretlen: mit nézzek meg, mielőtt kártyaadatot adok meg.
+  5. Egy rövid mérleg: mi szól mellette, mi ellene, és milyen ár alatt érné meg biztosan.
+
+  Árat és készletet ne találj ki: amit nem adtam meg, azt jelöld úgy, hogy nekem kell megnéznem.
+core_fields:
+- TERMÉK ÉS AJÁNLAT
+- MIRE KELL
+example_input:
+- field: TERMÉK ÉS AJÁNLAT
+  value: Robotporszívó felmosó funkcióval, 89 990 Ft, a bolt szerint 40% kedvezmény
+- field: MIRE KELL
+  value: 75 nm-es lakás, kutya, most hetente kétszer porszívózom kézi géppel
+- field: KERET
+  value: Legfeljebb 100 000 Ft
+- field: ÁRELŐZMÉNY
+  value: Nem néztem utána, csak a hirdetést láttam
+example_tool: Claude
+example_output: |-
+  **1. Öt kérdés magadnak**
+
+  1. A kutyaszőr miatt naponta kellene porszívózni, vagy a heti kettő elég, csak kényelmetlen?
+  2. Szabad-e a padló? A robot a kábeleket, zoknit, vizestálat nem kerüli ki megbízhatóan.
+  3. Van-e küszöb vagy vastag szőnyeg, amin elakadhat?
+  4. Ki üríti és tisztítja hetente? Kutya mellett ez nem marad el.
+  5. Megvennéd-e 89 990 Ft-ért akkor is, ha nem állna mellette a 40%?
+
+  **2. Amit ellenőrizz az ajánlaton**
+
+  - **A kedvezmény alapja:** a boltnak fel kell tüntetnie az akció előtti 30 nap legalacsonyabb árát. Ha a 40% egy régi listaárhoz képest értendő, a valódi engedmény kisebb. *Ezt neked kell megnézned.*
+  - **Pontos típusszám:** akciókra gyakran külön, gyengébb változat készül. Keress rá a típusszámra más boltokban is.
+  - **Garancia és szerviz:** hány év, és hol javítják.
+  - **Visszaküldés:** online vásárlásnál 14 napod van elállni, de nézd meg, ki fizeti a visszaszállítást.
+
+  **3. A teljes költség**
+
+  Szűrő, oldalkefe, felmosókendő: ezeket rendszeresen cserélni kell. Nézd meg az árukat és azt, hogy kaphatók-e. Ha a gép alkalmazása előfizetést kér egyes funkciókért, az is ide tartozik.
+
+  **4. Ha nem ismered a webshopot**
+
+  Cégnév és adószám az oldalon, valódi elérhetőség, független vélemények, biztonságos fizetés. Ha csak előre utalással lehet fizetni, az intő jel.
+
+  **5. Mérleg**
+
+  *Mellette:* kutya mellett a napi porszívózás valódi segítség, és belefér a keretbe.
+  *Ellene:* nem tudod, valódi-e a kedvezmény, és a felmosó funkció ebben az árkategóriában gyakran csak nedves törlés.
+  *Javaslat:* előbb nézd meg az árelőzményt. Ha az elmúlt hónapban is 90 000 Ft körül volt, nincs miért sietned.
+why: |-
+  Az akciók a sürgetésre építenek, a prompt ezért lelassít: előbb a szükségletet kérdezi, csak utána az árat. Az öt kérdés közül az utolsó a legfontosabb, mert leválasztja a döntést a kedvezmény érzéséről.
+
+  A modell nem lát rá az aktuális árakra, ezért a prompt kifejezetten megtiltja, hogy árat találjon ki. Így a válasz ellenőrzőlista marad, nem hamis biztonság.
+pitfalls:
+- Az AI nem tudja, mennyibe került a termék tegnap. Az árelőzményt ár-összehasonlító oldalon vagy a bolt saját feltüntetésében nézd meg.
+- A jogi részletek (elállás, garancia) általános tájékoztatásként szerepelnek. Vitás esetben a fogyasztóvédelem vagy a bolt ÁSZF-je a mérvadó.
+- Kártyaadatot, rendelésszámot ne írj be a csevegőbe.
+follow_ups:
+- 'Hasonlítsd össze ezzel a másik típussal: [típus és ár]. Melyik illik jobban ahhoz, amit leírtam?'
+- Írj egy rövid üzenetet az ügyfélszolgálatnak, amelyben rákérdezek a garanciára és a visszaküldés költségére.

@@ -1,0 +1,83 @@
+title: Újévi köszöntő üzenetek több címzettnek
+seo_title: 'Újévi köszöntő üzenet: BÚÉK személyre szabva'
+summary: 'Személyes újévi üzenet családnak, barátoknak, kollégáknak és ügyfeleknek: mindenkinek más hangnemben, röviden, közhelyek nélkül.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- újév
+- búék
+- üzenet
+- köszöntő
+- szilveszter
+published: '2026-11-16'
+published_at: '2026-11-16T17:32:00'
+updated: '2026-11-16'
+prompt: |-
+  Írj újévi köszöntő üzeneteket, amelyek nem hangzanak körüzenetnek.
+
+  Kinek írok, és mit érdemes tudni róluk vagy a közös évünkről:
+  """
+  [CÍMZETTEK]
+  """
+  A hangnemem általában: [HANGNEM]
+  Hol küldöm (SMS, Messenger, e-mail, képeslap): [CSATORNA]
+
+  Ezt kérem:
+  1. Minden címzettnek két változat: egy rövid (egy-két mondat) és egy hosszabb (három-négy mondat).
+  2. Mindegyikben legyen egy konkrét utalás arra, amit róla vagy a közös évünkről írtam.
+  3. Kerüld a közhelyeket („sikerekben gazdag”, „minden álmod váljon valóra”).
+  4. Az üzleti címzetteknél maradj udvarias és rövid, ajánlat és reklám nélkül.
+
+  Amit nem írtam meg, azt ne találd ki: hagyj szögletes zárójelet, ahová nekem kell beírnom egy részletet.
+core_fields:
+- CÍMZETTEK
+example_input:
+- field: CÍMZETTEK
+  value: 'Nagymamám, 84, idén tanult meg videótelefonálni
+
+    Gábor, egyetemi barátom, idén született kisfia
+
+    A csapatom a munkahelyen, nehéz évünk volt egy átszervezés miatt
+
+    Egy régi ügyfél, akivel három éve dolgozunk'
+- field: HANGNEM
+  value: Közvetlen, kicsit humoros
+- field: CSATORNA
+  value: Messenger, az ügyfélnek e-mail
+example_tool: Claude
+example_output: |-
+  **Nagymama**
+
+  *Rövid:* Boldog új évet, Mama! Jövőre is hívlak videón, most már te is hívhatsz engem.
+  *Hosszabb:* Boldog új évet, Mama! Idén az volt az egyik legjobb dolog, hogy megtanultál videótelefonálni, és hetente látlak. Jövőre szeretnék többször személyesen is menni: [mikor tudsz legközelebb]. Vigyázz magadra!
+
+  **Gábor**
+
+  *Rövid:* BÚÉK, Gábor! Az első újév apaként: aludj, amikor ő alszik.
+  *Hosszabb:* BÚÉK, Gábor! Nagy év volt ez nektek. Jövőre szeretném végre rendesen megismerni a kisfiadat, és veled is leülni egy kávéra, amikor már több alvás jut. Ölelés mindhármótoknak!
+
+  **A csapat**
+
+  *Rövid:* Boldog új évet mindenkinek! Köszönöm, hogy ebben az évben is számíthattunk egymásra.
+  *Hosszabb:* Boldog új évet! Nem volt könnyű évünk, az átszervezés mindenkitől sokat kért. Köszönöm, hogy közben is segítettétek egymást. Jövőre [egy konkrét dolog, amit ígérni tudsz]. Pihenjetek sokat az ünnepek alatt!
+
+  **Ügyfél (e-mail)**
+
+  *Rövid:* Boldog új évet kívánok! Köszönöm az idei közös munkát.
+  *Hosszabb:* Boldog új évet kívánok! Három éve dolgozunk együtt, és ezt nagyra értékelem. Köszönöm az idei bizalmat, és jó pihenést kívánok az ünnepekre.
+why: |-
+  Egy köszöntő attól személyes, hogy van benne valami, ami csak arra az emberre igaz. A prompt ezért címzettenként kér egy-egy részletet, és megtiltja a kitalálást: ahol nincs adat, ott szögletes zárójel marad.
+
+  A két hossz azért hasznos, mert más fér egy SMS-be, és más egy képeslapra.
+pitfalls:
+- 'Olvasd át, mielőtt elküldöd: a modell néha túl ünnepélyes vagy túl bizalmas.'
+- Mások érzékeny adatait (betegség, anyagi helyzet) ne írd be a címzettek leírásába.
+- 'Az ügyfélnek szánt üzenetbe ne kerüljön ajánlat: az újévi köszöntő nem hírlevél.'
+follow_ups:
+- A nagymamának szánt üzenetet írd át úgy, hogy képeslapra kézzel is kiférjen.
+- Fordítsd le a csapatnak szóló üzenetet angolra, ugyanilyen közvetlen hangon.

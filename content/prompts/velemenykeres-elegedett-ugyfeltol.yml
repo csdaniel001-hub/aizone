@@ -1,0 +1,81 @@
+title: Véleménykérés elégedett ügyféltől
+seo_title: 'Véleménykérő üzenet ügyfélnek: Google-értékelés'
+summary: 'Udvarias, rövid üzenet, amelyben valódi értékelést kérsz egy elégedett ügyféltől: mikor küldd, mit kérdezz, és hogyan könnyítsd meg neki, nyomásgyakorlás nélkül.'
+category: honlapkeszites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vélemény
+- értékelés
+- ügyfél
+- google
+- referencia
+published: '2026-11-16'
+published_at: '2026-11-16T17:35:00'
+updated: '2026-11-16'
+prompt: |-
+  Segíts véleményt kérni egy elégedett ügyfelemtől úgy, hogy ne legyen tolakodó, és a válasza a saját szavaival szóljon.
+
+  A vállalkozásom: [VÁLLALKOZÁS]
+  Az ügyfél és a közös munka: [ÜGYFÉL ÉS MUNKA]
+  Hol szeretném a véleményt (Google, Facebook, saját honlap): [HOL JELENJEN MEG]
+  Hogyan szoktam vele beszélni (tegeződünk-e, milyen csatornán): [KAPCSOLAT]
+
+  Ezt kérem:
+  1. Egy rövid kérő üzenet (legfeljebb öt mondat), a megadott hangnemben.
+  2. Három segítő kérdés, amelyre az ügyfél válaszolhat, ha nem tudja, mit írjon. Ne adj szavakat a szájába.
+  3. Egy udvarias emlékeztető egy hét múlvára, két mondatban.
+  4. Egy köszönő üzenet arra az esetre, ha megírta.
+  5. Javaslat, mikor a legjobb elküldeni a kérést.
+
+  Ne írj kész véleményt az ügyfél nevében. Ne ajánlj kedvezményt vagy ajándékot az értékelésért cserébe.
+core_fields:
+- VÁLLALKOZÁS
+- ÜGYFÉL ÉS MUNKA
+example_input:
+- field: VÁLLALKOZÁS
+  value: Fürdőszoba-felújítással foglalkozó kétfős vállalkozás
+- field: ÜGYFÉL ÉS MUNKA
+  value: Egy család, akiknek két hét alatt újítottuk fel a fürdőt, a végén megdicsérték a tisztaságot és a pontosságot
+- field: HOL JELENJEN MEG
+  value: Google-értékelés
+- field: KAPCSOLAT
+  value: Magázódunk, Viberen szoktunk írni
+example_tool: Claude
+example_output: |-
+  **1. Kérő üzenet**
+
+  Jó napot kívánok! Remélem, jól szolgál az új fürdőszoba. Nagyon örültünk, hogy a végén elégedettek voltak a munkával. Sokat segítene nekünk, ha néhány mondatban megírnák a tapasztalatukat a Google-ön: [link]. Két perc az egész, és előre is köszönjük, ha szánnak rá időt.
+
+  **2. Segítő kérdések (ha kell)**
+
+  - Mi alapján döntöttek mellettünk?
+  - Mi volt más, mint amire számítottak?
+  - Kinek ajánlanának minket?
+
+  **3. Emlékeztető egy hét múlva**
+
+  Jó napot! Csak jelzem, hogy az értékelés linkje itt van, ha lesz rá két percük: [link]. Ha nem alkalmas, semmi gond, köszönjük a közös munkát!
+
+  **4. Köszönet**
+
+  Nagyon köszönjük az értékelést, sokat jelent nekünk! Ha bármi kérdés adódna a fürdővel, keressenek bátran.
+
+  **5. Mikor küldd?**
+
+  Az átadás után egy-két héttel, amikor már használják a fürdőt, de még friss az élmény. Ne az utolsó számlával együtt küldd, mert úgy elvárásnak hat.
+why: |-
+  A legtöbb elégedett ügyfél szívesen írna véleményt, csak nem tudja, mit, és elfelejti. A prompt ezért három dolgot ad: rövid kérést, segítő kérdéseket és egyetlen emlékeztetőt.
+
+  A kész vélemény megírásának tiltása nem szőrszálhasogatás: a más nevében írt vagy ellenszolgáltatásért kért értékelés megtévesztő, és a platformok szabályait is sérti.
+pitfalls:
+- Csak valódi ügyféltől, valódi tapasztalatról kérj véleményt. Kitalált értékelést közzétenni megtévesztő kereskedelmi gyakorlat.
+- Egy emlékeztető elég. Ha nem válaszol, ne írj többet.
+- A honlapodra csak akkor tedd ki névvel a véleményt, ha az ügyfél ehhez hozzájárult.
+follow_ups:
+- Írd át tegeződő, lazább hangnemre, Messengerre.
+- Írj választ egy háromcsillagos értékelésre, amely a határidő csúszását kifogásolja.

@@ -1,0 +1,92 @@
+title: Téli rezsicsökkentési terv a saját otthonodra
+seo_title: 'Rezsi csökkentése télen: személyes spórolási terv'
+summary: 'A lakásod adottságaiból kiindulva rangsorolja, mivel spórolhatsz a legtöbbet a fűtésen és az áramon: ingyenes szokások, olcsó megoldások, és ami már beruházás.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- rezsi
+- fűtés
+- spórolás
+- tél
+- otthon
+published: '2026-11-16'
+published_at: '2026-11-16T17:39:00'
+updated: '2026-11-16'
+prompt: |-
+  Készíts személyes téli rezsicsökkentési tervet. Csak olyat javasolj, ami az én otthonomra illik.
+
+  A lakásom vagy házam (méret, kor, fűtés módja, nyílászárók): [OTTHONOM]
+  Hányan lakunk itt, és mikor vagyunk otthon: [ÉLETVITEL]
+  A havi számláim nagyjából, ha tudom: [SZÁMLÁK]
+  Amit már megcsináltam: [EDDIGI LÉPÉSEK]
+  Bérlő vagyok vagy tulajdonos, és mennyit tudok rákölteni: [LEHETŐSÉGEK]
+
+  Ezt kérem:
+  1. Három csoportban a javaslatok: ingyenes szokások, olcsó megoldások (pár ezer forint), nagyobb beruházások. Csoportonként legfeljebb öt.
+  2. Mindegyik mellé: mennyire számít (kicsi, közepes, nagy), és miért pont nálam.
+  3. Rangsor: melyik hárommal kezdjem a héten.
+  4. Mit mérjek, hogy lássam az eredményt (óraállás, hőmérséklet), és milyen gyakran.
+  5. Mire vigyázzak: páratartalom, penész, szellőztetés, gázkészülék biztonsága.
+
+  Forintra pontos megtakarítást ne ígérj, csak nagyságrendet, és jelöld, hogy becslés. Gáz- és villanyszerelést igénylő munkánál írd oda, hogy szakember kell.
+core_fields:
+- OTTHONOM
+- ÉLETVITEL
+example_input:
+- field: OTTHONOM
+  value: 54 nm-es panellakás, távfűtés radiátoronkénti szabályozóval, 15 éves műanyag ablakok, az erkélyajtó huzatos
+- field: ÉLETVITEL
+  value: Ketten, napközben 8-tól 17-ig nincs otthon senki
+- field: SZÁMLÁK
+  value: Nem tudom pontosan, a fűtés a legnagyobb tétel
+- field: EDDIGI LÉPÉSEK
+  value: LED-izzók mindenhol
+- field: LEHETŐSÉGEK
+  value: Tulajdonos, most legfeljebb 20 000 Ft
+example_tool: Claude
+example_output: |-
+  **Ingyenes szokások**
+
+  | Mit | Mennyire számít | Miért nálad |
+  |---|---|---|
+  | Napközben vedd lejjebb a radiátorszelepeket (ne zárd el teljesen) | Nagy | Kilenc órán át üres a lakás |
+  | Rövid, intenzív szellőztetés bukóra nyitás helyett | Közepes | Bukó ablaknál a radiátor az utcát fűti |
+  | A radiátor elé ne kerüljön bútor, függöny | Közepes | Panelben gyakran a kanapé takarja |
+  | Éjszakára a hálóban egy fokkal hűvösebb | Kicsi | Kevés munka, biztos eredmény |
+
+  **Olcsó megoldások (a 20 000 Ft-os keretből)**
+
+  - **Az erkélyajtó tömítése** öntapadó szigetelőcsíkkal: *nagy*, mert ezt nevezted meg huzatosnak.
+  - **Hőtükör fólia** a külső falon lévő radiátorok mögé: *kicsi-közepes*.
+  - **Hőmérő és páramérő** a nappaliba: nem spórol, de látod, mit csinálsz.
+
+  **Nagyobb beruházás (később)**
+
+  Az ablakok beállíttatása vagy tömítéscseréje szakemberrel: 15 éves ablaknál gyakran olcsóbb és majdnem annyit ér, mint a csere.
+
+  **Ezzel kezdd a héten**
+
+  1. Erkélyajtó tömítése.
+  2. Szelepek lejjebb reggel, vissza este: egy hétig figyeld, kényelmes-e.
+  3. Szellőztetési szokás átállítása.
+
+  **Mit mérj?** Hetente egyszer, ugyanazon a napon írd fel a hőmennyiségmérő vagy a költségosztók állását és a nappali hőmérsékletét.
+
+  **Mire vigyázz?** Ha a tömítés után párásodik az ablak, szellőztess gyakrabban: a penész drágább, mint a megspórolt fűtés. *A megtakarítás becslés, a tényleges eredmény a háztól és az időjárástól is függ.*
+why: |-
+  Az általános rezsitippek fele nem érvényes egy adott lakásra. A prompt ezért az adottságokból indul, és minden javaslat mellé odakéri, miért pont nálad számít.
+
+  A három csoport és a „mivel kezdjem a héten” rangsor abban segít, hogy a listából tényleg legyen cselekvés.
+pitfalls:
+- A megtakarítás mértéke becslés. A valós eredményt csak a saját óraállásaid mutatják meg.
+- 'Gázkészülékhez, kéményhez, elektromos hálózathoz ne nyúlj magad: ezekhez szakember kell.'
+- A túlzott szigetelés és a kevés szellőztetés penészhez vezet. A páratartalmat figyeld.
+- Támogatásokról és díjszabásról a szolgáltatódnál tájékozódj, a modell adatai elavultak lehetnek.
+follow_ups:
+- Készíts kinyomtatható heti mérőtáblázatot a fenti mérésekhez.
+- Bérlőként mit tudok megtenni a tulajdonos engedélye nélkül? Szűkítsd erre a listát.

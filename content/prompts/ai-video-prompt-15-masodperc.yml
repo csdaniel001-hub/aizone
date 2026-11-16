@@ -1,0 +1,82 @@
+title: 15 másodperces AI-videó promptja termékhez vagy poszthoz
+seo_title: 'AI videó prompt magyarul: 15 másodperces klip'
+summary: 'Rövid AI-videó leírása jelenetről jelenetre: mi látszik, hogyan mozog a kamera, milyen a fény és a hang. Google Vidshez, Geminihez és más videógenerátorokhoz.'
+category: marketing
+level: halado
+tools:
+- gemini
+- chatgpt
+tags:
+- videó
+- ai videó
+- reels
+- google vids
+- hirdetés
+published: '2026-11-16'
+published_at: '2026-11-16T17:40:00'
+updated: '2026-11-16'
+prompt: |-
+  Írj promptot egy 15 másodperces AI-videóhoz, amelyet videógenerátorba másolhatok.
+
+  Miről szól a videó, és mi a célja: [TÉMA ÉS CÉL]
+  Hol jelenik meg (Reels, TikTok, YouTube Shorts, weboldal): [CSATORNA]
+  A látványvilág, amit szeretnék: [LÁTVÁNY]
+  Kell-e bele ember, és milyen hang legyen (zene, zörejek, narráció): [EMBER ÉS HANG]
+
+  Ezt kérem:
+  1. Egy egybefüggő videóprompt, amely sorban leírja: a helyszínt és a fényt, a főszereplő tárgyat vagy alakot, a mozgást, a kameramozgást, a hangot. Legfeljebb három vágás vagy egyetlen folyamatos snitt.
+  2. A képarány a csatornához igazítva, és jelöld, hová kerül majd a felirat.
+  3. Ugyanez angolul, mert a legtöbb videógenerátor angolul pontosabb.
+  4. Három dolog, amit a tiltólistára írjak (például felirat a képen, torz kezek, márkajelzés).
+  5. Két javítókérés arra az esetre, ha az első eredmény nem jó.
+
+  Valós személyt, ismert márkát és védett karaktert ne írj a promptba. A képen megjelenő szöveget ne generáltasd: azt utólag teszem rá.
+core_fields:
+- TÉMA ÉS CÉL
+- CSATORNA
+example_input:
+- field: TÉMA ÉS CÉL
+  value: Kézműves szappanjaim új, levendulás változatának bemutatása, hangulatkeltés
+- field: CSATORNA
+  value: Instagram Reels
+- field: LÁTVÁNY
+  value: Természetes, reggeli fény, fa és len anyagok
+- field: EMBER ÉS HANG
+  value: Csak egy kéz látszódjon, halk akusztikus zene és vízcsobogás
+example_tool: Claude
+example_output: |-
+  **1. Videóprompt (magyarul)**
+
+  Álló, 9:16 formátumú, 15 másodperces, valósághű videó. Reggeli napfény szűrődik be oldalról egy világos fürdőszobába, a fény meleg és lágy. Világos fa polcon lenvászon kendő, rajta egy halványlila, kézműves szappan, mellette néhány szál szárított levendula.
+
+  Első snitt (0–5 mp): lassú közelítés a szappanra, a felületén látszik a kézi vágás nyoma. Második snitt (5–11 mp): egy kéz felemeli a szappant, és folyó víz alá tartja, finom hab képződik, a vízcseppek megcsillannak a fényben. Harmadik snitt (11–15 mp): a szappan visszakerül a kendőre, a kamera lassan távolodik, a háttér életlen.
+
+  Hang: halk akusztikus gitár, alatta vízcsobogás. Beszéd nincs.
+
+  **2. Képarány és felirat**
+
+  9:16. A kép felső ötöde és alsó negyede maradjon nyugodt, egyszínű: oda kerül utólag a felirat, és ott takarnak a Reels gombjai.
+
+  **3. English prompt**
+
+  Vertical 9:16, 15-second realistic video. Soft warm morning light from the side in a bright bathroom. A pale lilac handmade soap bar on a linen cloth on a light wooden shelf, dried lavender sprigs beside it. Shot 1 (0–5s): slow push-in on the soap, hand-cut texture visible. Shot 2 (5–11s): a hand lifts the soap under running water, gentle lather forms, droplets catch the light. Shot 3 (11–15s): the soap is placed back, slow pull-out, blurred background. Audio: quiet acoustic guitar with running water, no speech.
+
+  **4. Tiltólista**
+
+  Felirat vagy logó a képen; torz vagy hatujjú kéz; más márkák termékei a polcon.
+
+  **5. Javítókérések**
+
+  - „Ugyanez, de a kéz mozgása legyen lassabb, és a szappan színe maradjon végig halványlila.”
+  - „A második snittben a kamera ne mozogjon, csak a kéz és a víz.”
+why: |-
+  A videógenerátor ugyanúgy kitölti a hiányzó részleteket, mint a képgenerátor, csak itt a mozgás és a hang is elcsúszhat. A prompt ezért időre bontva írja le, mi történik, és külön mondatot ad a kamerának és a hangnak.
+
+  A kevés vágás szándékos: 15 másodpercben három snittnél több kapkodóvá teszi a videót, és a generátorok is ott hibáznak a legtöbbet.
+pitfalls:
+- A generált termék nem a te terméked, csak hasonlít rá. Ha a pontos kinézet számít, a saját fotódból indulj, és azt mozgasd meg.
+- Az AI-jal készült, valósághű videót hirdetésben jelölnöd kell. Erről az AI-képek jogi tudnivalóiról szóló útmutató ír.
+- Az ingyenes keretek és a klip hossza eszközönként eltér, és gyakran változik.
+follow_ups:
+- Írd át ugyanezt 16:9 formátumra, weboldal fejlécébe, hang nélkül, végtelenítve.
+- Adj három feliratjavaslatot a videóra, egyenként legfeljebb öt szóval.

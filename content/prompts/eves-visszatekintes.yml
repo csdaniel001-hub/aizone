@@ -1,0 +1,82 @@
+title: 'Éves visszatekintés: mit hozott az évem, és mit viszek tovább'
+seo_title: 'Éves visszatekintés kérdésekkel: évértékelő magadnak'
+summary: 'Vezetett évértékelő: kérdésekkel segít összeszedni, mi sikerült, mi nem, mit tanultál, és ebből három konkrét dolgot visz át a következő évre.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- évértékelés
+- visszatekintés
+- célok
+- önismeret
+- újév
+published: '2026-11-16'
+published_at: '2026-11-16T17:33:00'
+updated: '2026-11-16'
+prompt: |-
+  Segíts végiggondolni az évemet. Ne dicsérj és ne vigasztalj feleslegesen: kérdezz, és segíts tisztán látni.
+
+  Az évem röviden, ahogy most eszembe jut:
+  """
+  [AZ ÉVEM RÖVIDEN]
+  """
+  Amire a legtöbb időm ment: [MIRE MENT AZ IDŐ]
+  Ami miatt most értékelek: [MIÉRT MOST]
+
+  Így haladjunk:
+  1. Tegyél fel egyszerre legfeljebb három kérdést abból, amit leírtam, és várd meg a válaszomat. Két kör elég.
+  2. Utána foglald össze négy pontban: mi sikerült, mi nem ment, mit tanultam, mi lepett meg.
+  3. Mutass rá egy mintára, amit a válaszaimban látsz, és jelezd, ha ez csak feltevés.
+  4. Javasolj három dolgot a következő évre: egyet, amit folytatok, egyet, amit abbahagyok, egyet, amit elkezdek. Mindegyik legyen konkrét és ellenőrizhető.
+
+  Diagnózist, pszichológiai címkét ne adj. Ha valami komolyabb nehézség kerül elő, mondd meg, hogy erről érdemes emberrel beszélnem.
+core_fields:
+- AZ ÉVEM RÖVIDEN
+example_input:
+- field: AZ ÉVEM RÖVIDEN
+  value: Munkahelyet váltottam tavasszal, jobb a fizetés, de többet túlórázom. Lefutottam egy félmaratont. A barátaimmal alig találkoztam. Elkezdtem egy angoltanfolyamot, októberben abbahagytam.
+- field: MIRE MENT AZ IDŐ
+  value: Munka, ingázás, edzés
+- field: MIÉRT MOST
+  value: Év vége, és úgy érzem, elrohant az év
+example_tool: Claude
+example_output: |-
+  Köszönöm, ebből már lehet dolgozni. Három kérdés az első körre:
+
+  1. **A munkahelyváltás:** ha ma kellene döntened, újra meglépnéd? Mi az, ami jobb lett, és mi az, amiért a túlóra az ára?
+  2. **A félmaraton:** mi tartott edzésben hónapokig? Ez azért érdekes, mert az angolnál pont a kitartás fogyott el.
+  3. **A barátok:** rajtad múlt, hogy ritkán találkoztatok, vagy mindenkinél ez volt a helyzet?
+
+  *(A válaszaid után jön a második kör, majd az összefoglaló.)*
+
+  ---
+
+  **Összefoglaló a két kör után (minta)**
+
+  - **Ami sikerült:** a váltás és a félmaraton. Mindkettőnél volt határidő és valaki, aki számon kérte.
+  - **Ami nem ment:** az angol és a baráti kapcsolatok. Egyiknek sem volt fix helye a hetedben.
+  - **Amit tanultál:** nálad az működik, aminek dátuma és társa van.
+  - **Ami meglepett:** a magasabb fizetés kevésbé számít, mint hitted.
+
+  **Egy minta (feltevés):** amit naptárba írsz és mással együtt csinálsz, az megvalósul; amit „majd ha lesz időm” alapon hagysz, az elmarad.
+
+  **Három dolog jövőre**
+
+  - *Folytatod:* a futást, egy tavaszi versenyre nevezéssel január végéig.
+  - *Abbahagyod:* a hétköznapi túlórát heti két napnál többször. Januárban beszélsz erről a vezetőddel.
+  - *Elkezded:* havi egy fix baráti estét, az elsőt még decemberben leszervezed.
+why: |-
+  Az évértékelés könnyen lesz vagy önostorozás, vagy kipipálós lista. A prompt ezért kérdezni kéri a modellt, és csak a válaszaid után összegez: így a saját szavaidból dolgozik, nem általánosságokból.
+
+  A „folytatom, abbahagyom, elkezdem” hármas azért jó, mert az abbahagyás is benne van, ami a fogadalmakból rendszerint kimarad.
+pitfalls:
+- Csak annyit írj le magadról, amennyit egy ismerősnek is elmondanál. Mások nevét, egészségi adatot ne adj meg.
+- A „minta”, amit a modell lát, feltevés a leírtak alapján, nem szakvélemény.
+- Ha az év nagyon nehéz volt, egy beszélgetés baráttal vagy szakemberrel többet ad, mint egy csevegő.
+follow_ups:
+- A három dologból csinálj januári heti tervet, konkrét napokkal.
+- Írd meg az összefoglalót egy rövid levélként, amelyet a jövő decemberi magamnak címzek.
