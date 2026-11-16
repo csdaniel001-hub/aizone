@@ -15,7 +15,7 @@ export default function (config) {
 
   config.addFilter('md', (s) => md.render(String(s || '')));
   // Megosztási kép útvonala: minden oldalnak saját kártya (lib/og.js készíti a build után), a főoldal a közös képet kapja.
-  config.addFilter('ogImage', (url) => (!url || url === '/' ? '/assets/og.png' : '/og' + String(url).replace(/\/$/, '') + '.png'));
+  config.addFilter('ogImage', (url) => (!url || url === '/' ? '/og/home.png' : '/og' + String(url).replace(/\/$/, '') + '.png'));
   config.addFilter('fold', fold);
   // 2026-11-12 -> 2026. november 12.
   const MONTHS = ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];
