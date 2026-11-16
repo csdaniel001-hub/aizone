@@ -44,6 +44,8 @@ example_output: |
   [...]
 
   **A/B tesztre:** az 1. és az 5. Az első tényszerű, a második egy gyakori hibára kérdez rá. A tesztből kiderül, hogy az olvasóid inkább útmutatóért vagy a hibák elkerüléséért nyitják meg a levelet.
+
+  **Megjegyzés:** az előnézetekben szereplő számok és a levendula példák. Az útmutató tartalmát nem láttam, igazítsd hozzá őket.
 why: |
   A tárgysornál a változatosság számít: tíz hasonló sorból nem tanulsz semmit. A prompt ezért megközelítéseket ír elő, és a tesztjavaslatnál azt is megkérdezi, mit tudsz meg az eredményből.
 

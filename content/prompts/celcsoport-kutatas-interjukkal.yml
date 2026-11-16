@@ -50,7 +50,7 @@ example_input:
   value: magázó
 example_tool: Claude
 example_output: |
-  **1. Terv:** 12 interjú. 7 lemondott (a 2. és 5. hét között), 3 aktív, aki legalább 8 hete rendel, 2 olyan, aki regisztrált, de sosem rendelt. A lemondottak adják a választ, az aktívak mutatják meg, mi tartja bent az embert.
+  **1. Terv:** 12 interjú. 8 lemondott (aki a 2. és 5. hét között mondta le) és 4 aktív, aki legalább 8 hete rendel. A lemondottak adják a választ, az aktívak mutatják meg, mi tartja bent az embert.
 
   **3. Interjúvezető (részlet)**
   - „Meséljen arról a hétről, amikor először rendelt. Mi történt előtte otthon?”

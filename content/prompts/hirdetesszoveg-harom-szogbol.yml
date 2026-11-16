@@ -37,7 +37,7 @@ example_input:
 example_tool: Claude
 example_output: |
   **A) Probléma**
-  Főszöveg: A bolti kávéd hónapokkal ezelőtt pörkölték. A miénk öt napon belül a postaládádban van. (87)
+  Főszöveg: Tudod, mikor pörkölték a kávédat? A miénken rajta a dátum, és 5 napon belül nálad van. (86)
   Címsor: Friss kávé, postaládába (23)
   Kinél működhet: aki érzi, hogy az otthoni kávé „valahogy lapos”, de nem tudja, miért.
 

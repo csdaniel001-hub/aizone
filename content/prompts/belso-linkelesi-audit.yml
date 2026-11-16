@@ -77,6 +77,8 @@ example_output: |
   | /tihany-latnivalok | /tihany-levendula | a tihanyi levendulamezők | a Belső-tó környéke résznél |
   | /tihany-latnivalok | /balaton-szallas | szállás Tihany közelében | a cikk végén |
 
+  **Megjegyzés:** a „Hol” oszlop feltevés, a cikkek szövegét nem láttam; a pontos helyet a tényleges bekezdésekhez igazítsd.
+
   **6. Szerkezet:** a cikkek alatti kapcsolódó blokk település szerint szűrve belefér a korlátokba, és a tihanyi cikkeket egy lépésben összeköti.
 why: |
   A belső linkelés hibái adatból látszanak: nulla bejövő link, öt kattintás mélység, „itt” horgonyszöveg. A prompt ezekből konkrét forrás-cél párokat állít össze, és megmondja, a szöveg melyik részébe illik a link.

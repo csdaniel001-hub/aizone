@@ -43,12 +43,12 @@ example_output: |
 
   **Bizonyíték:** 212 résztvevő, 4,8-as átlagos értékelés. (Ide a két vélemény névvel és munkakörrel.)
 
-  **Kifogások:** „Nincs időm.” Heti kétszer 60 perc, a felvétel visszanézhető. [...]
+  **Kifogások:** „Nincs időm.” Négy hét, heti két élő alkalom (ide az alkalmak hossza kerül). [...]
 
   **Gomb:** Jelentkezem az ingyenes alkalomra
-  **Alatta:** Bankkártya nem kell, és nem jár kötelezettséggel.
+  **Alatta:** Az első alkalom ingyenes.
 
-  **Alátámasztandó:** a címsorban szereplő „napi egy óra” megtakarításra nincs adatod. Vagy kérdezd meg a volt résztvevőket, vagy írd át.
+  **Alátámasztandó:** a címsorban szereplő „napi egy óra” megtakarításra nincs adatod. Vagy kérdezd meg a volt résztvevőket, vagy írd át. Az alkalmak hosszát és azt, hogy visszanézhetők-e, nem adtad meg, ezért kihagytam.
 why: |
   A prompt a látogató érkezési helyzetét is megkapja, ezért a szöveg ahhoz igazodik, amit a hirdetés ígért. A bizonyíték mezője korlátozza a modellt: nem talál ki véleményt vagy számot, hanem megjelöli a hiányt.
 

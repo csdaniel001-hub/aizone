@@ -38,7 +38,7 @@ example_input:
 example_tool: Claude
 example_output: |
   **Üzenet**
-  Szia Gábor! Rég beszéltünk, remélem, jól vagy. Sokszor eszembe jut a jegykezelő bevezetése és az a karácsonyi csúcs, amit együtt vittünk végig.
+  Szia [keresztnév]! Rég beszéltünk, remélem, jól vagy. Sokszor eszembe jut a jegykezelő bevezetése és az a karácsonyi csúcs, amit együtt vittünk végig.
 
   Most csoportvezetői állásra pályázom, és sokat segítene, ha írnál rólam pár sort a LinkedInen. Ha belefér, két héten belül lenne jó.
 
@@ -49,9 +49,9 @@ example_output: |
   - A karácsonyi csúcs beosztását együtt szerveztük meg.
   - Két évig dolgoztunk egy csapatban.
 
-  **Emlékeztető egy hét múlva:** Szia Gábor! Csak jelzem, hogy az ajánlás még aktuális, ha van rá pár perced. Ha nem, az is rendben van.
+  **Emlékeztető egy hét múlva:** Szia [keresztnév]! Csak jelzem, hogy az ajánlás még aktuális, ha van rá pár perced. Ha nem, az is rendben van.
 
-  **Köszönet:** Nagyon köszönöm, Gábor, sokat jelent! Szólok, hogy alakult.
+  **Köszönet:** Nagyon köszönöm, sokat jelent! Szólok, hogy alakult.
 why: |
   Az ajánláskérés azért marad el, mert kínosnak érezzük. A rövid üzenet a közös emlékkel indít, megmondja, mire kell, és nyitva hagyja a nemet, ami paradox módon növeli az igen esélyét. A megemlíthető pontok a másik fél munkáját könnyítik meg.
 pitfalls:
