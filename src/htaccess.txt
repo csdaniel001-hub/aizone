@@ -19,7 +19,7 @@ AddOutputFilterByType DEFLATE text/html text/css application/javascript applicat
 
 <IfModule mod_expires.c>
 ExpiresActive On
-ExpiresByType text/html "access plus 10 minutes"
+ExpiresByType text/html "access plus 0 seconds"
 ExpiresByType application/xml "access plus 1 hour"
 ExpiresByType text/css "access plus 1 hour"
 ExpiresByType application/javascript "access plus 1 hour"
@@ -32,4 +32,11 @@ ExpiresByType font/woff2 "access plus 1 year"
 <IfModule mod_headers.c>
 Header set X-Content-Type-Options "nosniff"
 Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# A HTML-oldalakat a böngésző minden megnyitáskor egyeztesse a szerverrel, így feltöltés után azonnal a friss változat látszik.
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
 </IfModule>

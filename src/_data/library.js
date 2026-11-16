@@ -26,6 +26,9 @@ export default function () {
         example,
         // The sample answer is often shortened. If the prompt asks for numbered points and the sample skips some
         // of them (or says so itself), the page says that the sample is an excerpt.
+        // The sample works from material that is not shown here (the user's mailbox, an attached file, pasted code),
+        // so the details in it are invented stand-ins. The page says so under the sample.
+        exampleStandIn: !!p.example_output && (p.slug.startsWith('copilot-') || (p.example_input || []).some((e) => /^\(|csatolva\)|lásd a (csatolt|beillesztett)/.test(String(e.value)))),
         examplePartial: (() => {
           const out = p.example_output || ''; if (!out) return false;
           if (/\(részlet\)/i.test(out)) return true;
@@ -66,6 +69,9 @@ export default function () {
     t.url = `/eszkozok/${t.slug}/`;
     t.prompts = prompts.filter((p) => (p.tools || []).includes(t.slug));
     t.introHtml = md.render(t.intro || '');
+    // tips written for exactly this tool, each with the prompt it belongs to: this is what makes a tool page its own
+    t.tips = prompts.flatMap((p) => (p.tool_tips || []).filter((x) => String(x.tool).split(',').map((n) => n.trim()).includes(t.name)).map((x) => ({ tip: x.tip, prompt: p })));
+    t.tipPrompts = new Set(t.tips.map((x) => x.prompt.slug));
   }
 
   const promptBySlug = Object.fromEntries(prompts.map((p) => [p.slug, p]));
@@ -94,6 +100,7 @@ export default function () {
   const updates = loadDir('updates')
     .map((u) => ({ ...u, url: `/ai-ujdonsagok/${u.slug}/`, html: md.render(u.body || ''), toolObj: toolBySlug[u.tool] || null, vendorSlug: vslug(u.vendor), relatedPrompts: (u.related || []).map((s) => bySlug[s]).filter(Boolean) }))
     .sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.title.localeCompare(b.title, 'hu'));
+  for (const t of tools) t.news = updates.filter((u) => u.tool === t.slug).slice(0, 3);
   // Per-developer news pages (only where there are at least two entries, so no thin pages).
   const vendorInfo = loadFile('update-vendors.yml').vendors || [];
   const updateVendors = vendorInfo

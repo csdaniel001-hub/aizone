@@ -14,6 +14,14 @@ permalink: "{{ t.url }}"
 
 {{ ui.adslot('list_top', library.ads, site.url, 'tool', '') }}
 
+{% if t.news.length %}
+<section class="section">
+  <p class="sec-no sec-no--row hub-label"><b>/ 01</b><span>Friss hírek: {{ t.name }}</span><i></i></p>
+  <ul class="np-list">
+    {% for u in t.news %}<li><a href="{{ u.url }}"><span class="np-date"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time><b>{{ u.vendor }}</b></span><span class="np-body"><strong>{{ u.title }}</strong><em>{{ u.summary }}</em></span><span class="np-go" aria-hidden="true">→</span></a></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
 {% set own = [] %}{% for p in library.prompts %}{% if p.tools[0] == t.slug and (p.tools.length == 1 or t.order > 1) %}{% set own = (own.push(p), own) %}{% endif %}{% endfor %}
 {% if own.length %}
 <section class="section">

@@ -91,7 +91,7 @@ example_output: |
 
   **9. Működik:** a befejezés erkölcsi súlya; a nyomozó nem ússza meg.
 
-  **10. Nem megítélhető:** a próza minősége öt mondatból, a párbeszédek, a mellékszereplők.
+  **10. Nem megítélhető:** a próza minősége két mondatból, a párbeszédek, a mellékszereplők.
 why: |
   A szerkezeti gondok a fejezetlistából és a szinopszisból látszanak a legjobban, mert ott nem takarja el őket a szép mondat. A prompt ezért a vázat kéri, és a fordulópontok helyét a terjedelem arányában nézi.
 
