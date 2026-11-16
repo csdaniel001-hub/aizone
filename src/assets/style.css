@@ -1278,3 +1278,16 @@ h1,h2{overflow-wrap:anywhere;hyphens:auto}
 .feature-in{padding-bottom:5rem}
 @media (max-width:1100px){.feature-stats{display:flex;gap:.4rem 1.4rem}.feature-in{padding-bottom:5.6rem}}
 @media (max-width:700px){.feature-stats{gap:.35rem 1.1rem;padding-block:.7rem}.feature-stats strong{font-size:1rem}.feature-stats span{font-size:.58rem}.feature-in{padding-bottom:6rem}}
+/* saját kép csatolása: becsukott, nem kötelező rész a mezők alatt */
+details.ref-box{margin:1rem 0 0;padding:.7rem .85rem;border:1px solid var(--line-2);border-radius:8px;background:none}
+details.ref-box summary{cursor:pointer;list-style:none;font-size:.9rem}
+details.ref-box summary::-webkit-details-marker{display:none}
+details.ref-box summary::before{content:"+";font-weight:400;margin-right:.1rem}
+details.ref-box[open] summary::before{content:"–"}
+details.ref-box[open] summary{margin-bottom:.4rem}
+details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
+.from-gal{margin:0 0 .9rem;padding:.6rem .8rem;border-left:3px solid #EC5800;background:rgba(236,88,0,.1);font-size:.88rem;line-height:1.45;color:var(--text)}
+/* aktív menüpont: narancs vonal a bal szélen */
+[data-theme=light] .side-nav a[aria-current]::before{display:block;content:"";position:absolute;left:0;top:.5rem;bottom:.5rem;width:3px;border-radius:0 3px 3px 0;background:#EC5800}
+.side-nav a[aria-current]::after{display:none}
+.side-nav a[aria-current]{padding-right:.7rem}

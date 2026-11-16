@@ -222,11 +222,11 @@ document.documentElement.setAttribute('data-theme', 'light');
     }
     if (data.imgRef) {
       // Sits at the top of the fields panel so it is seen before filling in.
-      const box = document.createElement('div'); box.className = 'ref-box';
-      box.innerHTML = '<span class="ref-title">Csatolt kép alapján <em>nem kötelező</em></span><p class="ref-help">Ha feltöltesz egy képet a csevegőbe, válaszd ki, mit vegyen át belőle a modell.</p><div class="ref-opts"></div>';
+      const box = document.createElement('details'); box.className = 'ref-box';
+      box.innerHTML = '<summary class="ref-title">Saját képet is feltöltesz az AI-nak? <em>nem kötelező</em></summary><p class="ref-help">Csak akkor kell, ha a prompt mellé egy saját fotót vagy képet is csatolsz a csevegőben. Válaszd ki, mit vegyen át belőle az AI. Ha nincs képed, hagyd ki.</p><div class="ref-opts"></div>';
       const opts = $('.ref-opts', box);
       const btns = IMGREF.map((m, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'mod'; b.textContent = m[0]; b.setAttribute('aria-pressed', 'false'); b.addEventListener('click', () => { imgRef = imgRef === i ? -1 : i; btns.forEach((x, k) => x.setAttribute('aria-pressed', k === imgRef)); box.classList.toggle('is-on', imgRef >= 0); render(); }); opts.append(b); return b; });
-      fieldsEl.before(box);
+      fieldsEl.after(box);
     }
     if (data.imgRef) {
       const sel = (key, label, list) => `<label class="img-opt"><span>${label}</span><select data-img="${key}">${list.map((o) => `<option value="${o[0]}"${o[0] === img[key] ? ' selected' : ''}>${esc(key === 'ratio' ? o[0] + ' (' + o[1] + ')' : o[1])}</option>`).join('')}</select></label>`;
@@ -276,6 +276,16 @@ document.documentElement.setAttribute('data-theme', 'light');
     if (exBtn && data.example && Object.keys(data.example).length) {
       exBtn.hidden = false;
       exBtn.addEventListener('click', () => { const ex = exFor(); inputs.forEach((ta) => { const k = keys[+ta.dataset.key]; ta.value = ex[k] || ''; values[k] = ta.value; grow(ta); }); render(); remember(); });
+      // Arriving from the gallery: the fields come pre-filled with the example, with a short note on top.
+      const fromGallery = (note) => {
+        exBtn.click();
+        let n = $('.from-gal', root); if (!n) { n = document.createElement('p'); n.className = 'from-gal'; fieldsEl.before(n); }
+        const exact = note && note.indexOf('a prompt példakitöltésével') === 0, similar = note && note.indexOf('hasonló stílusú') === 0;
+        n.textContent = (exact ? 'Betöltöttük azt a kitöltést, amellyel a kép készült. ' : similar ? 'A galéria képe nem ezzel a prompttal készült, csak hasonló stílusú. Mintának betöltöttük a prompt példáját. ' : 'A galéria képe más kitöltéssel készült. Mintának betöltöttük a prompt példáját. ') + 'Írd át a mezőket a saját ötletedre.';
+        setTimeout(() => inputs.forEach(grow), 120);
+      };
+      document.addEventListener('aik:fill', (e) => { if (e.detail && e.detail.id === data.id) fromGallery(e.detail.note); });
+      try { const w = JSON.parse(sessionStorage.getItem('aik_fill') || 'null'); if (w && w.id === data.id) { sessionStorage.removeItem('aik_fill'); fromGallery(w.note); } } catch (e) { /* no session storage */ }
     }
     const clearBtn = $('[data-clear]', root);
     if (clearBtn) clearBtn.addEventListener('click', () => { inputs.forEach((ta) => { ta.value = ''; values[keys[+ta.dataset.key]] = ''; grow(ta); }); render(); remember(); });
@@ -704,6 +714,7 @@ document.addEventListener('click', (e) => {
     img.src = a.getAttribute('href'); img.alt = a.querySelector('img').alt;
     title.textContent = a.dataset.title; meta.textContent = a.dataset.cat + ', ' + a.dataset.tool;
     link.setAttribute('href', a.dataset.prompt);
+    link.dataset.fill = a.dataset.fill || ''; link.dataset.fillNote = a.dataset.fillNote || '';
     const cta = box.querySelector('[data-lb-cta]'); if (cta) cta.textContent = a.dataset.cta || 'Kérem ezt a promptot';
   };
   gal.addEventListener('click', (e) => {
@@ -745,3 +756,11 @@ document.addEventListener('click', (e) => {
   };
   place(); if (phone.addEventListener) phone.addEventListener('change', place);
 })();
+
+// Gallery -> prompt page: remember which prompt was asked for, so its fields arrive filled in.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-fill]'); if (!a || !a.dataset.fill) return;
+  const w = { id: a.dataset.fill, note: a.dataset.fillNote || '' };
+  try { sessionStorage.setItem('aik_fill', JSON.stringify(w)); } catch (err) { /* private mode */ }
+  document.dispatchEvent(new CustomEvent('aik:fill', { detail: w }));
+});

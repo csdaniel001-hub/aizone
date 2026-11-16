@@ -22,15 +22,15 @@ description: "AI-val készült képek galériája magyar promptokkal. Minden ké
   {% for g in library.gallery %}
   {% set gUrl = g.prompt.url if g.prompt else '/temak/kepgeneralas/' %}{% set gTitle = g.prompt.title if g.prompt else g.title %}
   <figure class="gal-item" data-tool="{{ g.tool }}">
-    <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ gTitle }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="{{ gUrl }}" data-cat="{{ g.prompt.cat.title if g.prompt else 'Szabad alkotás' }}" data-cta="{{ 'Kérem ezt a promptot' if g.prompt else 'Képgeneráló promptok' }}">
+    <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ gTitle }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="{{ gUrl }}" data-cat="{{ g.prompt.cat.title if g.prompt else 'Szabad alkotás' }}" data-cta="{{ 'Kérem ezt a promptot' if g.prompt else 'Képgeneráló promptok' }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %}>
       <img src="{{ g.thumb or g.src }}" alt="{{ g.alt }}" loading="lazy" width="{{ g.width or 768 }}" height="{{ g.height or 768 }}">
       <span class="gal-tool">{{ g.tool or 'AI képgenerátor' }}</span>
     </a>
     <figcaption>
-      {% if g.prompt %}<a class="gal-title" href="{{ gUrl }}">{{ gTitle }}</a>{% else %}<span class="gal-title">{{ gTitle }}</span>{% endif %}
+      {% if g.prompt %}<a class="gal-title" href="{{ gUrl }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %}>{{ gTitle }}</a>{% else %}<span class="gal-title">{{ gTitle }}</span>{% endif %}
       <span class="gal-acts">
         <a href="{{ g.src }}" data-gal-open-proxy aria-label="Nagyítás: {{ gTitle }}" title="Nagyítás">{{ ui.icon('expand') }}</a>
-        {% if g.prompt %}<a href="{{ gUrl }}" aria-label="A prompt megnyitása: {{ gTitle }}" title="A prompt megnyitása">{{ ui.icon('wand') }}</a>{% endif %}
+        {% if g.prompt %}<a href="{{ gUrl }}"{% if g.prompt %} data-fill="{{ g.prompt.slug }}" data-fill-note="{{ g.note }}"{% endif %} aria-label="A prompt megnyitása kitöltve: {{ gTitle }}" title="A prompt megnyitása kitöltve">{{ ui.icon('wand') }}</a>{% endif %}
       </span>
     </figcaption>
   </figure>
