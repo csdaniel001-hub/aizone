@@ -1,0 +1,86 @@
+---
+layout: base.njk
+permalink: /qr-kod-generator/
+pageType: page
+title: "QR-kód generátor ingyen: nem jár le, saját színekkel"
+description: "Ingyenes QR-kód generátor: link, Wi-Fi, névjegy, WhatsApp. Kész stílusok, színátmenet, ikon, keret, PNG és SVG. Nem jár le, nincs vízjel, nincs regisztráció."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'QR-kód generátor', url: '/qr-kod-generator/' }], site.url) }}
+<h1>QR-kód generátor</h1>
+<p class="lead">Link, Wi-Fi, névjegy, WhatsApp vagy helyszín: válassz kész stílust, vagy állítsd be a színeket, a formát, a középső ikont és a keretet. Nem jár le, nincs rajta vízjel, és amit beírsz, az a böngésződben marad.</p>
+
+<div class="bgtool qrtool" data-qrtool>
+  <div class="bgtool-side">
+    <fieldset class="bg-group"><legend>Mit tartalmazzon?</legend>
+      <div class="ch-chips" data-qr-types></div>
+    </fieldset>
+    <fieldset class="bg-group qr-fields" data-qr-fields></fieldset>
+    <fieldset class="bg-group"><legend>Színek</legend>
+      <div class="qr-colors"><label>Kód <input type="color" data-qr-fg value="#121214" aria-label="A kód színe"></label><label data-qr-fg2-wrap hidden>Második szín <input type="color" data-qr-fg2 value="#EC5800" aria-label="Az átmenet második színe"></label><label>Háttér <input type="color" data-qr-bg value="#FFFFFF" aria-label="A háttér színe"></label></div>
+      <div class="ch-chips" data-qr-grads></div>
+      <label class="bg-check"><input type="checkbox" data-qr-eyeown> Külön szín a sarokjeleknek</label>
+      <div class="qr-colors" data-qr-eyecolor-wrap hidden><label>Sarokjelek <input type="color" data-qr-eyecolor value="#EC5800" aria-label="A sarokjelek színe"></label></div>
+      <label class="bg-check"><input type="checkbox" data-qr-transparent> Átlátszó háttér</label>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Minta formája</legend>
+      <div class="ch-chips" data-qr-shapes></div>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Sarokjelek formája</legend>
+      <div class="ch-chips" data-qr-eyes></div>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Középen</legend>
+      <div class="ch-chips" data-qr-centers></div>
+      <div class="qr-icons" data-qr-icons hidden></div>
+      <label class="qr-field" data-qr-ctext-wrap hidden><span>Legfeljebb 4 karakter</span><input type="text" class="qr-input" maxlength="4" placeholder="AI" data-qr-ctext></label>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Keret és felirat</legend>
+      <div class="ch-chips" data-qr-frames></div>
+      <label class="qr-field" data-qr-caption-wrap hidden><span>Felirat</span><input type="text" class="qr-input" maxlength="28" placeholder="Olvasd be!" data-qr-caption></label>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Hibatűrés és méret</legend>
+      <select data-qr-ecc aria-label="Hibatűrés"><option value="L">Alacsony (kisebb kód)</option><option value="M" selected>Közepes (ajánlott)</option><option value="Q">Magas</option><option value="H">Legmagasabb (nyomtatáshoz)</option></select>
+      <select data-qr-size aria-label="Letöltési méret"><option value="512">PNG: 512 képpont széles</option><option value="1024" selected>PNG: 1024 képpont széles</option><option value="2048">PNG: 2048 képpont széles</option><option value="4096">PNG: 4096 képpont széles</option></select>
+    </fieldset>
+  </div>
+  <div class="bgtool-main">
+    <div class="qr-stage"><canvas data-qr-canvas width="840" height="840" role="img" aria-label="A generált QR-kód"></canvas></div>
+    <p class="qr-warn" data-qr-warn hidden></p>
+    <div class="bg-actions">
+      <button type="button" class="btn btn--primary" data-qr-png>Letöltés PNG-ben</button>
+      <button type="button" class="btn btn--primary" data-qr-svg>Letöltés SVG-ben</button>
+      <button type="button" class="mod" data-qr-copy>Kép másolása</button>
+      <span class="bg-info" data-qr-info></span>
+    </div>
+    <h2 class="qr-styles-h">Kész stílusok</h2>
+    <div class="qr-styles" data-qr-styles></div>
+    <p class="bg-hint">Egy kattintással átveszi a színeket, a formát és a keretet, a tartalmad megmarad. Nyomtatás előtt mindig olvasd be a kódot a saját telefonoddal. Nyomtatáshoz az SVG a jó választás: bármekkorára nagyítható.</p>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Miért nem jár le ez a kód?</h2>
+  <p>Sok „ingyenes” QR-generátor nem a te linkedet teszi a kódba, hanem a saját átirányító címét. Amíg fizetsz, továbbküld a te oldaladra; ha lejár a próbaidő, a kinyomtatott kódod egy fizetős oldalra visz. Az itt készült kód <strong>közvetlenül</strong> azt a szöveget tartalmazza, amit beírsz. Nincs mögötte szolgáltatás, így nincs, ami lejárjon, és azt sem követi senki, hányszor olvasták be.</p>
+  <p>Ennek az ára, hogy a kód utólag nem szerkeszthető: ha megváltozik a link, új kódot kell készítened. Ezért olyan címet tegyél bele, amely hosszú távon megmarad.</p>
+  <h2>Mire jó?</h2>
+  <ul>
+    <li><strong>Link:</strong> étlap, időpontfoglaló, webshop, Google-értékelés, Instagram-oldal az asztalra, a kirakatba vagy a szórólapra.</li>
+    <li><strong>Wi-Fi:</strong> a vendégek beolvassák, és jelszó begépelése nélkül csatlakoznak. Kávézóba, rendelőbe, szálláshelyre, otthonra.</li>
+    <li><strong>Névjegy:</strong> beolvasás után a neved, a számod és az e-mail-címed egy mozdulattal menthető a telefonba.</li>
+    <li><strong>E-mail, telefon, SMS, WhatsApp:</strong> plakátra, kirakatba, hogy azonnal írhassanak vagy hívhassanak.</li>
+    <li><strong>Helyszín:</strong> a kód a térképen nyitja meg a címet, meghívóra vagy szórólapra.</li>
+    <li><strong>Szöveg:</strong> rövid üzenet, kuponkód, kincskereső játék állomása a gyerekeknek.</li>
+  </ul>
+  <h2>Hogy biztosan beolvasható legyen</h2>
+  <ul>
+    <li><strong>Sötét kód, világos háttér.</strong> Fordítva sok telefon nem ismeri fel. Ha a kontraszt kevés, az eszköz figyelmeztet.</li>
+    <li><strong>Hagyd meg a szegélyt.</strong> A kód körüli üres sáv a kód része, ne vágd le, és ne tegyél rá semmit.</li>
+    <li><strong>Legyen elég nagy.</strong> Kézből olvasva legalább 2 × 2 centiméter; plakáton a beolvasási távolság nagyjából tizede.</li>
+    <li><strong>Rövid tartalom, egyszerűbb kód.</strong> Minél hosszabb a link, annál sűrűbb a minta, és annál nehezebb beolvasni kis méretben.</li>
+    <li><strong>A díszes formák</strong> jól néznek ki, de a legbiztosabb a négyzetes minta szögletes sarokjelekkel. Nyomtatás előtt próbáld ki két telefonnal.</li>
+    <li><strong>Középső ikonnál</strong> az eszköz magától a legmagasabb hibatűrésre vált, hogy a kitakart rész ne rontsa az olvashatóságot.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p>A QR-kódról nem látszik, hová visz. Csak olyan linket tegyél bele, amelyet te kezelsz, és a kihelyezett kódot időnként ellenőrizd: előfordul, hogy csalók a sajátjukat ragasztják rá. Ha AI-jal készítesz hozzá plakátot vagy szórólapot, a <a href="/promptok/plakat-hatter-szoveghellyel/">plakát háttér szöveghellyel</a> prompt hagy helyet a kódnak, egységes színekhez pedig a <a href="/szinpaletta/">színpaletta-generátor</a> segít.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}

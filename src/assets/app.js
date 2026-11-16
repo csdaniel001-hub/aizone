@@ -1384,3 +1384,181 @@ AIK.flash = (el, msg) => { if (!el) return; el.textContent = msg; clearTimeout(e
   q('[data-pl-prompt]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy('Use only this colour palette: ' + hexes().join(', ') + '.')) ? 'Promptsor kimásolva, tedd a képprompt végére.' : 'Nem sikerült másolni.'));
   gen(false);
 })();
+
+// QR code generator: static codes (the payload itself, no redirect). One SVG builder is the single source of the
+// picture; the preview canvas and the PNG download are that SVG drawn onto a canvas, so the outputs cannot differ.
+// The encoder (qrcode-generator, MIT) is loaded only on this page. Centre icons: Feather (MIT).
+(() => {
+  const root = document.querySelector('[data-qrtool]'); if (!root) return;
+  const q = (s) => root.querySelector(s), cv = q('[data-qr-canvas]'), warn = q('[data-qr-warn]'), info = q('[data-qr-info]'), box = q('[data-qr-fields]');
+  const TYPES = [
+    ['Link', [['url', 'Webcím', 'url', 'https://aizone.hu/']]],
+    ['Szöveg', [['text', 'Szöveg', 'area', '']]],
+    ['Wi-Fi', [['ssid', 'Hálózat neve', 'text', ''], ['pass', 'Jelszó', 'text', ''], ['enc', 'Titkosítás', 'select', 'WPA', [['WPA', 'WPA/WPA2/WPA3'], ['WEP', 'WEP'], ['nopass', 'Nincs jelszó']]]]],
+    ['Névjegy', [['vn', 'Név', 'text', ''], ['vt', 'Telefonszám', 'tel', ''], ['ve', 'E-mail-cím', 'email', ''], ['vo', 'Cég (nem kötelező)', 'text', ''], ['vu', 'Weboldal (nem kötelező)', 'url', '']]],
+    ['E-mail', [['to', 'E-mail-cím', 'email', ''], ['subject', 'Tárgy (nem kötelező)', 'text', '']]],
+    ['Telefon', [['tel', 'Telefonszám', 'tel', '+36']]],
+    ['SMS', [['sn', 'Telefonszám', 'tel', '+36'], ['sm', 'Üzenet (nem kötelező)', 'text', '']]],
+    ['WhatsApp', [['wn', 'Telefonszám országkóddal', 'tel', '+36'], ['wm', 'Előre megírt üzenet (nem kötelező)', 'text', '']]],
+    ['Helyszín', [['loc', 'Cím vagy hely neve', 'text', '']]],
+  ];
+  const SHAPES = ['Négyzetes', 'Lekerekített', 'Pöttyös', 'Összefolyó', 'Csíkos'], EYES = ['Szögletes', 'Lekerekített', 'Kör', 'Levél'];
+  const GRADS = ['Egyszínű', 'Átlós átmenet', 'Körkörös átmenet'], FRAMES = ['Nincs', 'Felirat', 'Szalag alul', 'Szalag felül', 'Keret'], CENTERS = ['Üres', 'Ikon', 'Szöveg'];
+  const C = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`;
+  const ICONS = [
+    ['Wi-Fi', 'M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0' + C(12, 20, 0.6)],
+    ['Link', 'M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'],
+    ['Földgömb', C(12, 12, 10) + 'M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'],
+    ['Levél', 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6'],
+    ['Telefon', 'M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'],
+    ['Személy', 'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2' + C(12, 7, 4)],
+    ['Hely', 'M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z' + C(12, 10, 3)],
+    ['Étlap', 'M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7'],
+    ['Kosár', 'M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6' + C(9, 21, 1) + C(20, 21, 1)],
+    ['Kamera', 'M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z' + C(12, 13, 4)],
+    ['Szív', 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'],
+    ['Csillag', 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'],
+  ];
+  const BASE = { fg: '#121214', fg2: '#EC5800', grad: 0, bg: '#FFFFFF', transparent: false, eyeOwn: false, eyeColor: '#EC5800', shape: 0, eye: 0, center: 0, icon: 0, ctext: '', frame: 0, caption: '' };
+  const STYLES = [
+    ['Klasszikus', {}],
+    ['AIZone', { shape: 1, eye: 1, eyeOwn: true, eyeColor: '#EC5800' }],
+    ['Narancs', { shape: 2, eye: 2, grad: 1, fg: '#D94E00', fg2: '#8F1D00', bg: '#FFF8F2' }],
+    ['Óceán', { shape: 3, eye: 1, grad: 1, fg: '#0B4F8A', fg2: '#0A7F86', bg: '#F3F8FC' }],
+    ['Erdő', { shape: 4, eye: 3, fg: '#14532D', bg: '#F2F8F3', eyeOwn: true, eyeColor: '#3F7D20' }],
+    ['Naplemente', { shape: 2, eye: 2, grad: 2, fg: '#C0266B', fg2: '#5B21B6', bg: '#FFFFFF' }],
+    ['Kávézó', { shape: 3, eye: 3, fg: '#4A2C17', bg: '#FBF5EC', frame: 2, caption: 'Wi-Fi', center: 1, icon: 0 }],
+    ['Bordó', { shape: 0, eye: 3, fg: '#6B1028', bg: '#FBF3F5', frame: 4, caption: 'Olvasd be!' }],
+    ['Éjkék', { shape: 1, eye: 2, fg: '#172554', bg: '#EEF2FF', eyeOwn: true, eyeColor: '#1D4ED8', frame: 3, caption: 'Olvasd be!' }],
+    ['Menta', { shape: 2, eye: 1, grad: 1, fg: '#0F766E', fg2: '#155E75', bg: '#F0FDFA', center: 1, icon: 10 }],
+  ];
+  const st = { type: 0, vals: {}, ...BASE };
+  const esc = (s) => String(s).replace(/([\;,:"])/g, '\\$1'), digits = (s) => String(s || '').replace(/[^\d+]/g, '');
+  const payload = () => {
+    const v = st.vals, t = TYPES[st.type][0];
+    if (t === 'Link') { const u = (v.url || '').trim(); return u && !/^[a-z][a-z0-9+.-]*:/i.test(u) ? 'https://' + u : u; }
+    if (t === 'Szöveg') return v.text || '';
+    if (t === 'Wi-Fi') return v.ssid ? `WIFI:T:${v.enc || 'WPA'};S:${esc(v.ssid)};${(v.enc || 'WPA') === 'nopass' ? '' : 'P:' + esc(v.pass || '') + ';'};` : '';
+    if (t === 'Névjegy') { if (!(v.vn || '').trim()) return ''; const n = v.vn.trim(), l = ['BEGIN:VCARD', 'VERSION:3.0', 'N:' + esc(n) + ';;;;', 'FN:' + esc(n)]; if (v.vo) l.push('ORG:' + esc(v.vo)); if (digits(v.vt).length > 3) l.push('TEL;TYPE=CELL:' + digits(v.vt)); if (v.ve) l.push('EMAIL:' + v.ve.trim()); if (v.vu) l.push('URL:' + v.vu.trim()); l.push('END:VCARD'); return l.join('\n'); }
+    if (t === 'E-mail') return v.to ? 'mailto:' + v.to.trim() + (v.subject ? '?subject=' + encodeURIComponent(v.subject) : '') : '';
+    if (t === 'Telefon') return digits(v.tel).length > 3 ? 'tel:' + digits(v.tel) : '';
+    if (t === 'SMS') return digits(v.sn).length > 3 ? 'SMSTO:' + digits(v.sn) + ':' + (v.sm || '') : '';
+    if (t === 'WhatsApp') { const d = digits(v.wn).replace(/\+/g, ''); return d.length > 5 ? 'https://wa.me/' + d + (v.wm ? '?text=' + encodeURIComponent(v.wm) : '') : ''; }
+    return (v.loc || '').trim() ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(v.loc.trim()) : '';
+  };
+  const f = (x) => +x.toFixed(2), xml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  // Rounded rectangle with a radius per corner (tl, tr, br, bl).
+  const rect4 = (x, y, w, h, r) => { const [a, b, c, d] = r; return `M${f(x + a)} ${f(y)}H${f(x + w - b)}${b ? `A${b} ${b} 0 0 1 ${f(x + w)} ${f(y + b)}` : ''}V${f(y + h - c)}${c ? `A${c} ${c} 0 0 1 ${f(x + w - c)} ${f(y + h)}` : ''}H${f(x + d)}${d ? `A${d} ${d} 0 0 1 ${f(x)} ${f(y + h - d)}` : ''}V${f(y + a)}${a ? `A${a} ${a} 0 0 1 ${f(x + a)} ${f(y)}` : ''}Z`; };
+  const rr = (x, y, w, h, r) => rect4(x, y, w, h, [r, r, r, r]);
+  const render = (g, o) => {
+    const n = g.getModuleCount(), U = 10, M = 4, Q = (n + M * 2) * U, cap = (o.caption || '').trim() || 'Olvasd be!';
+    const bandH = o.frame === 2 || o.frame === 3 ? Q * 0.17 : 0, capH = o.frame === 1 || o.frame === 4 ? Q * 0.13 : 0, bd = o.frame === 4 ? Q * 0.035 : 0;
+    const W = Q + bd * 2, H = Q + bd * 2 + bandH + capH, ox = bd + M * U, oy = bd + (o.frame === 3 ? bandH : 0) + M * U, qx = bd, qy = oy - M * U;
+    let k = 0, c0 = 0; if (o.center) { k = Math.max(5, Math.round(n * 0.26)); if (k % 2 === 0) k++; c0 = (n - k) / 2; }
+    const eyeAt = (x, y) => x < 7 && y < 7 || x >= n - 7 && y < 7 || x < 7 && y >= n - 7;
+    const dark = (x, y) => x >= 0 && y >= 0 && x < n && y < n && g.isDark(y, x) && !eyeAt(x, y) && !(k && x >= c0 && x < c0 + k && y >= c0 && y < c0 + k);
+    let d = '';
+    if (o.shape === 4) { for (let x = 0; x < n; x++) for (let y = 0; y < n; y++) if (dark(x, y)) { let e = y; while (dark(x, e + 1)) e++; d += rr(ox + x * U + 1, oy + y * U + 0.4, 8, (e - y + 1) * U - 0.8, 4); y = e; } }
+    else for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+      if (!dark(x, y)) continue; const X = ox + x * U, Y = oy + y * U;
+      if (o.shape === 0) d += `M${X} ${Y}h${U}v${U}h-${U}z`;
+      else if (o.shape === 1) d += rr(X + 0.4, Y + 0.4, 9.2, 9.2, 3);
+      else if (o.shape === 2) d += C(X + 5, Y + 5, 4.6);
+      else { const u = dark(x, y - 1), dn = dark(x, y + 1), l = dark(x - 1, y), r = dark(x + 1, y); d += rect4(X - 0.05, Y - 0.05, U + 0.1, U + 0.1, [!u && !l ? 5 : 0, !u && !r ? 5 : 0, !dn && !r ? 5 : 0, !dn && !l ? 5 : 0]); }
+    }
+    let eyes = '';
+    [[0, 0], [n - 7, 0], [0, n - 7]].forEach(([ex, ey]) => {
+      const X = ox + ex * U, Y = oy + ey * U;
+      if (o.eye === 0) eyes += rr(X, Y, 70, 70, 0) + rr(X + 10, Y + 10, 50, 50, 0) + rr(X + 20, Y + 20, 30, 30, 0);
+      else if (o.eye === 1) eyes += rr(X, Y, 70, 70, 20) + rr(X + 10, Y + 10, 50, 50, 11) + rr(X + 20, Y + 20, 30, 30, 9);
+      else if (o.eye === 2) eyes += C(X + 35, Y + 35, 35) + C(X + 35, Y + 35, 25) + C(X + 35, Y + 35, 15);
+      else eyes += rect4(X, Y, 70, 70, [26, 3, 26, 3]) + rect4(X + 10, Y + 10, 50, 50, [17, 2, 17, 2]) + rect4(X + 20, Y + 20, 30, 30, [11, 2, 11, 2]);
+    });
+    const paint = o.grad ? 'url(#qg)' : o.fg, eyePaint = o.eyeOwn ? o.eyeColor : paint, bg = o.transparent ? null : o.bg, rad = o.frame >= 2 ? Q * 0.05 : 0;
+    let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${f(W)} ${f(H)}" width="${f(W)}" height="${f(H)}">`;
+    s += '<defs>' + (o.grad === 1 ? `<linearGradient id="qg" gradientUnits="userSpaceOnUse" x1="${f(qx)}" y1="${f(qy)}" x2="${f(qx + Q)}" y2="${f(qy + Q)}"><stop offset="0" stop-color="${o.fg}"/><stop offset="1" stop-color="${o.fg2}"/></linearGradient>` : o.grad === 2 ? `<radialGradient id="qg" gradientUnits="userSpaceOnUse" cx="${f(qx + Q / 2)}" cy="${f(qy + Q / 2)}" r="${f(Q * 0.62)}"><stop offset="0" stop-color="${o.fg}"/><stop offset="1" stop-color="${o.fg2}"/></radialGradient>` : '') + (rad ? `<clipPath id="qc"><rect width="${f(W)}" height="${f(H)}" rx="${f(rad)}"/></clipPath>` : '') + '</defs>';
+    s += rad ? '<g clip-path="url(#qc)">' : '<g>';
+    if (bg) s += `<rect width="${f(W)}" height="${f(H)}" fill="${bg}"${o.frame === 4 ? ` rx="${f(Q * 0.06)}"` : ''}/>`;
+    if (o.frame === 4) s += `<rect x="${f(bd * 0.45)}" y="${f(bd * 0.45)}" width="${f(W - bd * 0.9)}" height="${f(H - bd * 0.9)}" rx="${f(Q * 0.05)}" fill="none" stroke="${o.fg}" stroke-width="${f(bd * 0.6)}"/>`;
+    s += `<path d="${d}" fill="${paint}"${o.shape === 0 ? ' shape-rendering="crispEdges"' : ''}/><path d="${eyes}" fill="${eyePaint}" fill-rule="evenodd"/>`;
+    if (k) {
+      const bx = ox + c0 * U, by = oy + c0 * U, bw = k * U, ic = bw * 0.6;
+      if (bg) s += `<rect x="${f(bx + 3)}" y="${f(by + 3)}" width="${f(bw - 6)}" height="${f(bw - 6)}" rx="${f(bw * 0.2)}" fill="${bg}"/>`;
+      if (o.center === 1) s += `<g transform="translate(${f(bx + (bw - ic) / 2)} ${f(by + (bw - ic) / 2)}) scale(${f(ic / 24)})" fill="none" stroke="${o.fg}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${ICONS[o.icon][1]}"/></g>`;
+      else { const t = (o.ctext || '').trim().slice(0, 4) || 'AI'; s += `<text x="${f(bx + bw / 2)}" y="${f(by + bw / 2)}" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="${f(Math.min(bw * 0.52, bw * 0.86 / (t.length * 0.62)))}" fill="${o.fg}">${xml(t)}</text>`; }
+    }
+    const fit = (h, w) => f(Math.min(h * 0.5, w * 0.9 / (cap.length * 0.56)));
+    if (bandH) { const y = o.frame === 3 ? 0 : H - bandH; s += `<rect x="0" y="${f(y)}" width="${f(W)}" height="${f(bandH)}" fill="${o.fg}"/><text x="${f(W / 2)}" y="${f(y + bandH / 2)}" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="${fit(bandH, W)}" fill="${o.bg}">${xml(cap)}</text>`; }
+    if (capH) s += `<text x="${f(W / 2)}" y="${f(qy + Q + capH * 0.36)}" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="${fit(capH, W)}" fill="${o.fg}">${xml(cap)}</text>`;
+    return { svg: s + '</g></svg>', W, H, n };
+  };
+  const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4))); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+  const toCanvas = (canvas, pic, S) => new Promise((ok) => { const im = new Image(); im.onload = () => { canvas.width = S; canvas.height = Math.round(S * pic.H / pic.W); const c = canvas.getContext('2d'); c.clearRect(0, 0, canvas.width, canvas.height); c.drawImage(im, 0, 0, canvas.width, canvas.height); ok(canvas); }; im.onerror = () => ok(canvas); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(pic.svg); });
+  let qr = null, pic = null, eccUsed = 'M';
+  const build = () => {
+    const data = payload(); qr = null;
+    if (!data) return 'Írd be, mit tartalmazzon a kód.';
+    eccUsed = st.center ? 'H' : q('[data-qr-ecc]').value;
+    try { const g = window.qrcode(0, eccUsed); g.addData(data, 'Byte'); g.make(); qr = g; } catch (e) { return 'Ez túl hosszú egy QR-kódhoz. Rövidítsd a szöveget' + (st.center ? ', vagy vedd ki a középső ikont.' : ', vagy válassz alacsonyabb hibatűrést.'); }
+    return '';
+  };
+  const draw = () => {
+    const err = build(), msgs = [];
+    root.classList.toggle('is-empty', !qr);
+    if (!qr) { pic = null; const c = cv.getContext('2d'); cv.width = 840; cv.height = 840; c.clearRect(0, 0, 840, 840); info.textContent = ''; warn.hidden = false; warn.textContent = err; return; }
+    pic = render(qr, st); toCanvas(cv, pic, 840);
+    const bgL = lum(st.transparent ? '#FFFFFF' : st.bg), cols = [st.fg].concat(st.grad ? [st.fg2] : [], st.eyeOwn ? [st.eyeColor] : []);
+    const worst = Math.min(...cols.map((h) => { const a = lum(h); return a > bgL ? 0 : (bgL + 0.05) / (a + 0.05); }));
+    if (worst === 0) msgs.push('Valamelyik kódszín világosabb a háttérnél: a fordított színű kódot sok telefon nem olvassa be.');
+    else if (worst < 4) msgs.push('Kevés a kontraszt a kód és a háttér között. Válassz sötétebb kódszínt vagy világosabb hátteret.');
+    if (st.transparent) msgs.push('Átlátszó háttérnél a kód csak világos felületen olvasható.');
+    if (pic.n > 57) msgs.push('Sűrű a minta, mert hosszú a tartalom. Kis méretben nehezen olvasható, rövidítsd, ha tudod.');
+    warn.hidden = !msgs.length; warn.textContent = msgs.join(' ');
+    info.textContent = `${pic.n} × ${pic.n} modul` + (st.center ? ', legmagasabb hibatűrés a középső elem miatt' : '');
+  };
+  const fields = () => {
+    box.innerHTML = '<legend>' + TYPES[st.type][0] + '</legend>';
+    TYPES[st.type][1].forEach(([id, label, kind, def, opts]) => {
+      if (st.vals[id] === undefined) st.vals[id] = def;
+      const l = document.createElement('label'); l.className = 'qr-field'; l.innerHTML = `<span>${label}</span>`;
+      let el;
+      if (kind === 'area') { el = document.createElement('textarea'); el.rows = 4; el.maxLength = 900; }
+      else if (kind === 'select') { el = document.createElement('select'); opts.forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; el.append(o); }); }
+      else { el = document.createElement('input'); el.type = kind; el.maxLength = 600; el.autocomplete = 'off'; el.spellcheck = false; }
+      el.className = 'qr-input'; el.value = st.vals[id];
+      el.addEventListener('input', () => { st.vals[id] = el.value; draw(); });
+      l.append(el); box.append(l);
+    });
+  };
+  const syncs = [];
+  const chips = (sel, labels, key, after) => { const el = q(sel); labels.forEach((t, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.addEventListener('click', () => { st[key] = i; if (after) after(); sync(); draw(); }); el.append(b); }); syncs.push(() => el.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', st[key] === i))); };
+  const bind = (sel, key, kind) => { const el = q(sel); el.addEventListener('input', () => { st[key] = kind === 'check' ? el.checked : el.value; sync(); draw(); }); syncs.push(() => { if (kind === 'check') el.checked = st[key]; else if (el.value !== st[key]) el.value = st[key]; }); };
+  const sync = () => {
+    syncs.forEach((fn) => fn());
+    q('[data-qr-fg2-wrap]').hidden = !st.grad; q('[data-qr-eyecolor-wrap]').hidden = !st.eyeOwn;
+    q('[data-qr-icons]').hidden = st.center !== 1; q('[data-qr-ctext-wrap]').hidden = st.center !== 2; q('[data-qr-caption-wrap]').hidden = !st.frame;
+    q('[data-qr-ecc]').disabled = !!st.center;
+  };
+  const save = (blob, name) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+  const png = (S) => toCanvas(document.createElement('canvas'), pic, S).then((c) => new Promise((ok) => c.toBlob(ok, 'image/png')));
+  const start = () => {
+    window.qrcode.stringToBytes = window.qrcode.stringToBytesFuncs['UTF-8'];
+    chips('[data-qr-types]', TYPES.map((t) => t[0]), 'type', fields);
+    chips('[data-qr-grads]', GRADS, 'grad'); chips('[data-qr-shapes]', SHAPES, 'shape'); chips('[data-qr-eyes]', EYES, 'eye'); chips('[data-qr-centers]', CENTERS, 'center'); chips('[data-qr-frames]', FRAMES, 'frame');
+    bind('[data-qr-fg]', 'fg'); bind('[data-qr-fg2]', 'fg2'); bind('[data-qr-bg]', 'bg'); bind('[data-qr-eyecolor]', 'eyeColor'); bind('[data-qr-transparent]', 'transparent', 'check'); bind('[data-qr-eyeown]', 'eyeOwn', 'check'); bind('[data-qr-caption]', 'caption'); bind('[data-qr-ctext]', 'ctext');
+    q('[data-qr-ecc]').addEventListener('input', draw);
+    const icons = q('[data-qr-icons]');
+    ICONS.forEach(([name, path], i) => { const b = document.createElement('button'); b.type = 'button'; b.title = name; b.setAttribute('aria-label', name); b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`; b.addEventListener('click', () => { st.icon = i; sync(); draw(); }); icons.append(b); });
+    syncs.push(() => icons.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', st.icon === i)));
+    // Ready-made styles: each thumbnail is the same renderer on a fixed sample code.
+    const sample = window.qrcode(0, 'H'); sample.addData('https://aizone.hu/', 'Byte'); sample.make();
+    const strip = q('[data-qr-styles]');
+    STYLES.forEach(([name, o]) => { const b = document.createElement('button'); b.type = 'button'; const p = render(sample, { ...BASE, ...o }); b.innerHTML = `<img alt="" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(p.svg)}"><span>${name}</span>`; b.addEventListener('click', () => { Object.assign(st, BASE, o); sync(); draw(); }); strip.append(b); });
+    q('[data-qr-png]').addEventListener('click', () => { if (pic) png(+q('[data-qr-size]').value).then((b) => save(b, 'aizone-qr-kod.png')); });
+    q('[data-qr-svg]').addEventListener('click', () => { if (pic) save(new Blob([pic.svg], { type: 'image/svg+xml' }), 'aizone-qr-kod.svg'); });
+    q('[data-qr-copy]').addEventListener('click', () => { if (!pic) return; png(1024).then(async (b) => { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': b })]); AIK.flash(info, 'Kép kimásolva.'); } catch (e) { AIK.flash(info, 'A böngésző nem engedi a másolást, töltsd le PNG-ben.'); } setTimeout(draw, 3600); }); });
+    fields(); sync(); draw();
+  };
+  if (window.qrcode) start();
+  else { const s = document.createElement('script'); s.src = '/assets/qrcode.js'; s.onload = start; s.onerror = () => { warn.hidden = false; warn.textContent = 'A QR-kód készítő nem töltődött be. Frissítsd az oldalt.'; }; document.head.append(s); }
+})();

@@ -6,6 +6,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 export default function (config) {
   config.addPassthroughCopy({ 'src/assets': 'assets' });
   config.addPassthroughCopy({ 'src/admin': 'admin' });
+  config.addPassthroughCopy({ 'node_modules/qrcode-generator/dist/qrcode.js': 'assets/qrcode.js' });
   config.addPassthroughCopy({ 'src/apple-touch-icon.png': 'apple-touch-icon.png', 'src/favicon.ico': 'favicon.ico' });
   config.addGlobalData('buildId', Date.now().toString(36));
   config.addPassthroughCopy({ 'src/htaccess.txt': '.htaccess' });

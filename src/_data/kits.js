@@ -35,6 +35,14 @@ const FAQ = {
     ['Milyen formátumban kapom a színkódokat?', 'HEX színkódként, és egy kattintással másolhatod CSS-változóként, listaként vagy képgeneráló promptba illeszthető szövegként.'],
     ['Mit jelent a kontrasztjelzés?', 'Megmutatja, hogy fehér vagy fekete szöveg olvasható-e az adott színen a WCAG akadálymentességi ajánlás szerint.'],
   ],
+  'qr-kod-generator': [
+    ['Lejár a QR-kód, amit itt készítek?', 'Nem. A kód közvetlenül a megadott linket vagy szöveget tartalmazza, nincs mögötte átirányító szolgáltatás, ezért addig működik, amíg maga a link él.'],
+    ['Ingyenes a QR-kód generátor?', 'Igen, regisztráció, vízjel és darabszámkorlát nélkül. A kódot üzleti célra is szabadon használhatod.'],
+    ['Milyen formátumban tölthetem le?', 'PNG-ben 512 és 4096 képpont közötti szélességben, átlátszó háttérrel is, és SVG-ben, amely nyomtatáshoz bármekkorára nagyítható.'],
+    ['Biztonságos megadni a Wi-Fi jelszavamat?', 'A kód a böngésződben készül, a beírt adat nem megy fel szerverre. A kész kódot viszont bárki beolvashatja, aki látja, ezért csak oda tedd ki, ahol a vendégeidnek szánod.'],
+    ['Tehetek logót a QR-kód közepére?', 'Saját kép feltöltésére nincs lehetőség, mert az eszköz semmit nem tölt fel. Választhatsz viszont tizenkét beépített ikon közül, vagy beírhatsz legfeljebb négy karaktert, például a márkád kezdőbetűit.'],
+    ['Miért nem olvassa be a telefon a színes kódot?', 'Többnyire a kevés kontraszt miatt. A kód legyen sötét, a háttér világos, és nyomtatás előtt mindig próbáld ki két különböző telefonnal.'],
+  ],
   'prompt-epito': [
     ['Mitől lesz jó egy ChatGPT prompt?', 'Attól, hogy benne van a feladat, a háttér (kinek, mire kell), a kért forma és a hangnem. A prompt építő ezeket kérdezi végig, és kész szöveget rak össze belőlük.'],
     ['Claude-hoz és Geminihez is jó a prompt?', 'Igen, a felépítés minden nagy csevegő AI-nál működik.'],
@@ -71,6 +79,8 @@ export default [
     text: 'Öt egymáshoz illő szín egy kattintással, színkódokkal és olvashatósági jelzéssel, és belőlük rögtön háttér is készülhet.',
     hint: 'Ha nincs még színed, a színpaletta-generátor ad öt egymáshoz illőt, színkódokkal.',
     prompts: ['logootletek-vazlat', 'ikonkeszlet-egyseges-stilusban', 'kozossegi-poszt-hatterkep', 'plakat-hatter-szoveghellyel'] },
+  { slug: 'qr-kod-generator', line: 'Stílusok, ikon, keret, nem jár le', short: 'QR-kód', title: 'QR-kód generátor', icon: 'qr', isNew: true,
+    text: 'QR-kód linkhez, Wi-Fihez, névjegyhez, WhatsApphoz: kész stílusok, színátmenet, középső ikon, keret felirattal. PNG és SVG, nem jár le, nincs vízjel.', prompts: [] },
   { slug: 'prompt-epito', line: 'Saját prompt lépésenként', short: 'Prompt építő', title: 'Prompt építő', icon: 'wand',
     text: 'Feladat, háttér, forma, hangnem: lépésenként összerakja a saját promptodat, ha a könyvtárban nincs pont olyan.', prompts: [] },
   { slug: 'prompt-ellenorzo', line: 'Átnézés elküldés előtt', short: 'Ellenőrző', title: 'Promptellenőrző', icon: 'check',

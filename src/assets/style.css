@@ -1590,3 +1590,32 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
 
 /* keskeny kijelzőn a széles táblázat görgethető, ne tolja szét az oldalt */
 @media (max-width:560px){.prose table,.guide table{display:block;overflow-x:auto;width:auto;max-width:100%;font-size:.88rem}}
+
+/* QR-kód generátor */
+.qr-stage{background:var(--panel);border-radius:10px;padding:1.2rem;display:flex;justify-content:center;background-image:linear-gradient(45deg,rgba(18,18,20,.05) 25%,transparent 25%,transparent 75%,rgba(18,18,20,.05) 75%),linear-gradient(45deg,rgba(18,18,20,.05) 25%,transparent 25%,transparent 75%,rgba(18,18,20,.05) 75%);background-size:20px 20px;background-position:0 0,10px 10px}
+.qr-stage canvas{display:block;width:min(100%,26rem);height:auto;border-radius:6px}
+.qrtool.is-empty .qr-stage canvas{aspect-ratio:1;background:rgba(255,255,255,.6)}
+.qr-field{display:block;margin-bottom:.6rem;font-size:.84rem;color:var(--soft)}
+.qr-field span{display:block;margin-bottom:.25rem}
+.qr-input,.qrtool select{width:100%;font:inherit;font-size:.92rem;padding:.5rem .6rem;border:1px solid var(--line-2);border-radius:6px;background:var(--bg,#fff);color:var(--text)}
+.qrtool select{margin-bottom:.45rem}
+.qr-input:focus-visible,.qrtool select:focus-visible{outline:2px solid #121214;outline-offset:1px}
+textarea.qr-input{resize:vertical;min-height:5.5rem}
+.qr-warn{margin:.8rem 0 0;padding:.6rem .8rem;border-left:3px solid #EC5800;background:var(--panel);font-size:.9rem;color:var(--text);border-radius:0 6px 6px 0}
+.qr-colors{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.6rem;font-size:.86rem;color:var(--soft)}
+.qr-colors label{display:inline-flex;align-items:center;gap:.4rem}
+.qr-colors input[type=color]{width:2.2rem;height:1.9rem;padding:0;border:1px solid var(--line-2);border-radius:6px;background:none;cursor:pointer}
+.qrtool .bg-check{display:flex;align-items:center;gap:.45rem;margin-top:.55rem;font-size:.86rem}
+.qrtool .ch-chips+.qr-field,.qrtool .ch-chips+.qr-icons{margin-top:.6rem}
+.qr-icons{display:grid;grid-template-columns:repeat(6,1fr);gap:.3rem}
+.qr-icons[hidden],.qr-colors[hidden],.qr-colors label[hidden],.qr-field[hidden]{display:none}
+.qr-icons button{aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:8px;background:none;cursor:pointer;color:var(--text);padding:0}
+.qr-icons svg{width:55%;height:55%}
+.qr-icons button[aria-pressed=true]{background:#121214;color:#fff;border-color:#121214}
+.qr-styles-h{font:700 .78rem/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:1.6rem 0 .6rem}
+.qr-styles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem}
+.qr-styles button{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.45rem .35rem .5rem;border:1px solid var(--line-2);border-radius:10px;background:var(--bg,#fff);cursor:pointer;font:600 .7rem/1.1 var(--display);color:var(--text);overflow:hidden}
+.qr-styles button:hover,.qr-styles button:focus-visible{border-color:#121214;box-shadow:inset 0 0 0 1px #121214}
+.qr-styles img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:6px}
+.qrtool select:disabled{opacity:.5}
+@media (max-width:560px){.qr-styles{grid-template-columns:repeat(4,minmax(0,1fr))}.qr-styles button{font-size:.68rem}}
