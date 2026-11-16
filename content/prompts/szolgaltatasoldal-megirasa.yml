@@ -93,3 +93,4 @@ tool_tips:
 follow_ups:
   - "Írd meg ugyanilyen szerkezetben a másik szolgáltatásom oldalát: [SZOLGÁLTATÁS]."
   - "Készíts ebből rövid összefoglaló kártyát a kezdőlapra, 40 szóban."
+core_fields: ["SZOLGÁLTATÁS", "KINEK VALÓ", "MIT KAP"]

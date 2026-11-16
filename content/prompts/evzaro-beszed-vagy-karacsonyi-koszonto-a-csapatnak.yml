@@ -81,3 +81,4 @@ pitfalls:
 follow_ups:
 - Írd át úgy, hogy mindenkit megemlítek egy-egy mondatban; megadom a neveket és a pillanatokat.
 - Adj három koccintó mondatot a végére, választhatóan.
+core_fields: ["ALKALOM", "PILLANATOK", "KÖSZÖNET"]

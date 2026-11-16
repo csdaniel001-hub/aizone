@@ -1,0 +1,47 @@
+---
+layout: base.njk
+permalink: /szoveg-tisztito/
+pageType: page
+title: "AI-szöveg tisztító: csillagok és kettőskeresztek nélkül"
+description: "Ingyenes AI-szöveg tisztító magyarul: a ChatGPT és más AI-k válaszából eltünteti a csillagokat, kettőskereszteket, hivatkozásjeleket, és magyar idézőjelet, gondolatjelet tesz a helyükre."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'AI-szöveg tisztító', url: '/szoveg-tisztito/' }], site.url) }}
+<h1>AI-szöveg tisztító</h1>
+<p class="lead">Kimásoltad a választ az AI-ból, és tele van csillaggal, kettőskereszttel, furcsa idézőjellel? Illeszd be ide, és egy kattintással rendes szöveget kapsz: Wordbe és e-mailbe formázva, vagy tisztán, jelölés nélkül. A szöveg a böngésződben marad.</p>
+
+<div class="cltool" data-cltool>
+  <div class="cl-col">
+    <label class="cl-label" for="cl-in">Az AI válasza</label>
+    <textarea id="cl-in" class="cl-area" data-cl-in placeholder="Illeszd be ide a szöveget…"></textarea>
+    <div class="cl-opts">
+      <div class="ch-group"><h3>Mire kell?</h3><div class="ch-chips" data-cl-mode>
+        <button type="button" data-v="rich" aria-pressed="true">Wordbe, e-mailbe (formázva)</button><button type="button" data-v="plain" aria-pressed="false">Tiszta szöveg</button>
+      </div></div>
+      <div class="ch-group"><h3>Gondolatjel (—)</h3><div class="ch-chips" data-cl-dash>
+        <button type="button" data-v="hu" aria-pressed="true">Magyar gondolatjel ( – )</button><button type="button" data-v="comma" aria-pressed="false">Vessző</button><button type="button" data-v="keep" aria-pressed="false">Maradjon</button>
+      </div></div>
+      <label class="bg-check"><input type="checkbox" data-cl-quotes checked> Magyar idézőjel („…”)</label>
+      <label class="bg-check"><input type="checkbox" data-cl-refs checked> Hivatkozásjelek törlése ([1], 【…】)</label>
+      <label class="bg-check"><input type="checkbox" data-cl-emoji> Emojik törlése</label>
+    </div>
+  </div>
+  <div class="cl-col">
+    <div class="cl-label">Tisztított szöveg <span class="cl-stats" data-cl-stats></span></div>
+    <div class="cl-out" data-cl-out aria-live="polite"><p class="cl-empty">Itt jelenik meg a rendbe tett szöveg.</p></div>
+    <div class="ch-actions cl-actions"><button type="button" class="btn btn--primary" data-cl-copy>Másolás</button><button type="button" class="mod" data-cl-clear>Ürítés</button><span class="cl-note" data-cl-note></span></div>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Mit javít?</h2>
+  <ul>
+    <li><strong>Csillagok és kettőskeresztek:</strong> a <code>**félkövér**</code> valódi félkövér lesz, a <code>## címsor</code> valódi címsor, formázott módban. Tiszta szövegnél a jelölés egyszerűen eltűnik.</li>
+    <li><strong>Felsorolások és táblázatok:</strong> Wordben rendes lista és táblázat lesz belőlük, tiszta szövegnél egyszerű sorok.</li>
+    <li><strong>Gondolatjel:</strong> az AI-k angolos, szóköz nélküli hosszú vonást (—) használnak. Magyarul a gondolatjel rövidebb, és szóköz veszi körül ( – ).</li>
+    <li><strong>Idézőjel:</strong> az angol "…" és “…” helyett magyar „…”.</li>
+    <li><strong>Láthatatlan karakterek és hivatkozásjelek:</strong> nem törő szóközök, nulla szélességű jelek, [1] és 【…】 típusú forrásjelek.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p>Az eszköz a szöveg formáját javítja, a tartalmát nem ellenőrzi. Ha az AI válaszában szám, név vagy forrás szerepel, azt a <a href="/utmutatok/ai-valasz-ellenorzese/">válasz ellenőrzéséről szóló útmutató</a> szerint nézd át, mielőtt továbbküldöd.</p>
+</section>

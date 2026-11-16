@@ -1,0 +1,40 @@
+---
+layout: base.njk
+permalink: /suno-stilus/
+pageType: page
+title: "Suno stílusépítő: stílusleírás kattintással"
+description: "Ingyenes Suno stílusépítő magyarul: műfaj, korszak, hangulat, tempó, hangszerek és ének kiválasztásával kész angol stílusleírást kapsz a Suno Style mezőjébe."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Suno stílusépítő', url: '/suno-stilus/' }], site.url) }}
+<h1>Suno stílusépítő</h1>
+<p class="lead">Kattintással rakod össze, milyen dalt szeretnél, és kész stílusleírást kapsz a Suno „Style” mezőjébe, angolul, ahogy a Suno a legjobban érti. Ha nincs ötleted, dobj egyet véletlenszerűen.</p>
+
+<div class="chtool" data-sutool>
+  <div class="chtool-side">
+    <div class="ch-top"><button type="button" class="btn btn--primary" data-su-random>Véletlen stílus</button><button type="button" class="mod" data-su-reset>Alaphelyzet</button></div>
+    <div data-su-groups></div>
+  </div>
+  <div class="chtool-main">
+    <div class="ch-card">
+      <p class="sec-no sec-no--row"><b>/ 01</b><span>Amit választottál</span><i></i></p>
+      <p class="su-sum" data-su-sum></p>
+    </div>
+    <div class="ch-card ch-card--dark">
+      <p class="su-label">Style mező (angolul)</p>
+      <pre class="ch-out su-out" data-su-out></pre>
+      <div class="ch-actions"><button type="button" class="btn btn--primary" data-su-copy>Stílus másolása</button><span class="ch-note" data-su-note></span></div>
+      <p class="su-label su-label--2">Szerkezet a dalszöveg mezőbe</p>
+      <pre class="ch-out su-out su-out--small" data-su-struct></pre>
+      <div class="ch-actions"><button type="button" class="mod mod--dark" data-su-copy2>Szerkezet másolása</button></div>
+    </div>
+    <p class="bg-hint">Kevesebb néha több: ha a Suno összevissza keveri a stílust, hagyj ki egy hangszert vagy egy hangulatot. A Suno csomagjai és felhasználási feltételei változnak; ha a dalt üzleti célra használnád, nézd meg az aktuális szabályokat.</p>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Magyar dalszöveghez</h2>
+  <p>A stílusleírás maradjon angol, a dalszöveg lehet magyar. Ha a Suno rosszul hangsúlyoz, rövidítsd a sorokat, és kerüld a hosszú, mássalhangzó-torlódásos szavakat. Részletesen a <a href="/promptok/dalszoveg-suno-szerkezettel/">Magyar dalszöveg a Sunóhoz</a> és a <a href="/promptok/suno-dal-javitasa/">Nem tetszik a dal?</a> prompt segít.</p>
+  <h2>Mire figyelj?</h2>
+  <p>Ne írj a stílusba előadó- vagy dalcímet. A Suno ezt jellemzően elutasítja, és egy létező dal utánzása szerzői jogi gondot is okozhat. A műfaj, a korszak és a hangszerek leírása ugyanazt a hatást eléri.</p>
+</section>

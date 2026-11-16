@@ -93,3 +93,4 @@ tool_tips:
 follow_ups:
   - "A második versszak gyenge. Írj helyette hármat, ugyanazzal a szótagszámmal."
   - "Írd át a szöveget női nézőpontra, a refrén maradjon."
+core_fields: ["TÉMA", "HANGULAT ÉS MŰFAJ"]

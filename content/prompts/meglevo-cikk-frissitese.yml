@@ -70,3 +70,4 @@ pitfalls:
 follow_ups:
   - "Készítsd el a négyhetes terv vázlatát a meglévő nyolc gyakorlatból, heti bontásban."
   - "Írj új title-t és meta descriptiont a frissített cikkhez, a megváltozott keresési szándékra."
+core_fields: ["CIKK ADATAI", "TELJESÍTMÉNYADATOK", "SZÖVEG"]

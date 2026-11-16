@@ -75,3 +75,4 @@ tool_tips:
 follow_ups:
   - "Ugyanez fordítva: mely számlákhoz nincs megrendelés?"
   - "Az azonosítók végén szóköz van. Hogyan tisztítsam meg az egész oszlopot?"
+core_fields: ["ELSŐ LISTA", "MÁSODIK LISTA", "CÉL"]

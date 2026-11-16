@@ -58,3 +58,4 @@ pitfalls:
 follow_ups:
   - "Játsszuk el a hívást: te vagy az ügyfél, kezdj indulatosan."
   - "Írd meg a hívás utáni összefoglaló e-mailt a megbeszélt időponttal."
+core_fields: ["ESET", "MOZGÁSTÉR", "CÉL"]

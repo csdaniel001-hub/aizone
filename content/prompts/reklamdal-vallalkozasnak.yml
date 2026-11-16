@@ -85,3 +85,4 @@ tool_tips:
 follow_ups:
   - "Írj a nyertes változathoz 30 másodperces bővítést, egy plusz sorral az elérhetőségről."
   - "Készíts ének nélküli változatot telefonos várakoztatáshoz, ugyanezzel a dallamvilággal."
+core_fields: ["NÉV", "TEVÉKENYSÉG", "ÜZENET"]

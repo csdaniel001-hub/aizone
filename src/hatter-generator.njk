@@ -1,0 +1,62 @@
+---
+layout: base.njk
+permalink: /hatter-generator/
+pageType: page
+title: "Háttér- és mintagenerátor, csempézhető textúrákkal"
+description: "Ingyenes háttér- és mintagenerátor: low poly, hullámos, hálózatos, szintvonalas és más modern hátterek, 15 mintával, tetszőleges méretben. A böngésződben készül, letölthető PNG-ben, csempézhető textúraként is, AI és regisztráció nélkül."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Háttér- és mintagenerátor', url: '/hatter-generator/' }], site.url) }}
+<h1>Háttér- és mintagenerátor</h1>
+<p class="lead">Válassz mintát és színeket, és tölts le egy éles, nagy felbontású hátteret prezentációhoz, weboldalhoz, borítóképhez vagy telefonra. A kép a böngésződben készül: nem AI rajzolja, nincs várakozás, és semmi nem megy fel sehova.</p>
+
+<div class="bgtool" data-bgtool>
+  <div class="bgtool-side">
+    <fieldset class="bg-group"><legend>Minta</legend>
+      <div class="bg-types" data-bg-types></div>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Színek</legend>
+      <div class="bg-pals" data-bg-pals></div>
+      <div class="bg-custom"><label>Saját: <input type="color" data-bg-c1 value="#EC5800" aria-label="Első szín"></label><input type="color" data-bg-c2 value="#121214" aria-label="Második szín"><input type="color" data-bg-c3 value="#F2F2F4" aria-label="Harmadik szín"><button type="button" class="mod" data-bg-usecustom>Ezekkel</button></div>
+    </fieldset>
+    <fieldset class="bg-group"><legend>Finomhangolás</legend>
+      <label class="bg-range"><span>Elemek mérete</span><input type="range" min="1" max="100" value="45" data-bg-size></label>
+      <label class="bg-range"><span>Változatosság</span><input type="range" min="0" max="100" value="60" data-bg-var></label>
+      <label class="bg-check"><input type="checkbox" data-bg-grain> Finom szemcse a tetején</label>
+      <label class="bg-check bg-seam"><input type="checkbox" data-bg-seam> <b>Csempézhető textúra</b> <em data-bg-seamnote></em></label>
+    </fieldset>
+    <fieldset class="bg-group" data-bg-tilebox hidden><legend>Csempe mérete</legend>
+      <select data-bg-tile aria-label="Csempe mérete"><option value="512">512 × 512 képpont</option><option value="1024" selected>1024 × 1024 képpont</option><option value="2048">2048 × 2048 képpont</option></select>
+    </fieldset>
+    <fieldset class="bg-group" data-bg-dimbox><legend>Méret</legend>
+      <select data-bg-dim aria-label="Kép mérete"></select>
+      <div class="bg-wh"><input type="number" min="200" max="8000" value="1920" data-bg-w aria-label="Szélesség képpontban"><span>×</span><input type="number" min="200" max="8000" value="1080" data-bg-h aria-label="Magasság képpontban"><span>képpont</span></div>
+    </fieldset>
+  </div>
+  <div class="bgtool-main">
+    <div class="bg-stage"><canvas data-bg-canvas width="1920" height="1080" role="img" aria-label="A generált háttér előnézete"></canvas></div>
+    <div class="bg-actions">
+      <button type="button" class="btn btn--primary" data-bg-new>Új változat</button>
+      <button type="button" class="btn btn--primary" data-bg-dl>Letöltés PNG-ben</button>
+      <span class="bg-info" data-bg-info></span>
+    </div>
+    <div class="bg-tileprev" data-bg-tileprev hidden><p class="bg-hint"><b>Így ismétlődik:</b> a letöltött csempe egymás mellé rakva, varrat nélkül.</p><canvas data-bg-prev width="720" height="360" aria-label="A csempe ismétlődve"></canvas></div>
+    <p class="bg-hint">Ugyanaz a beállítás minden „Új változat” gombnyomásra más elrendezést ad. Ha megtetszik egy, töltsd le, mert a következő kattintás lecseréli.</p>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Mire jó?</h2>
+  <ul>
+    <li><strong>Prezentáció és dokumentum:</strong> címdia vagy fejezetnyitó háttér a saját színeidben.</li>
+    <li><strong>Weboldal és közösségi média:</strong> fejléc, borítókép, poszt háttere, amelyre szöveget írsz.</li>
+    <li><strong>Telefon és monitor:</strong> háttérkép pontosan a kijelződ méretében.</li>
+    <li><strong>AI-képek mellé:</strong> ha a generált képhez nyugodt, egységes keret vagy háttér kell.</li>
+  </ul>
+  <h2>Mi a csempézhető textúra?</h2>
+  <p>Olyan kép, amelynek a jobb széle illeszkedik a balhoz, a teteje az aljához. Egymás mellé rakva végtelen, varrat nélküli felületet ad: weboldal-háttérnek, 3D-modellre, játékba, nyomtatott mintának. Bekapcsolva négyzetes csempét kapsz, és alatta látod, hogyan ismétlődik. Kilenc mintánál érhető el: hatszögek, kockák, mozaik, raszter, cikcakk, sávok, formák, bokeh és hálózat.</p>
+  <h2>Szabadon használható?</h2>
+  <p>Igen. A képet a saját géped állítja elő véletlenszerű elrendezésből, ezért a letöltött háttér a tiéd: felhasználhatod személyes és üzleti célra is, forrásmegjelölés nélkül.</p>
+  <h2>Miben más, mint egy AI-képgenerátor?</h2>
+  <p>Az AI-képgenerátor szövegből rajzol, és másodpercekig dolgozik. Ez az eszköz geometriai szabályokból épít mintát, azonnal, tetszőleges felbontásban, és a színeket pontosan te adod meg. Ha fotószerű vagy egyedi illusztrált hátteret szeretnél, ahhoz a <a href="/temak/kepgeneralas/">képgeneráló promptok</a> valók.</p>
+</section>

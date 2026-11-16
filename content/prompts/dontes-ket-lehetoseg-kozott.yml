@@ -63,3 +63,4 @@ pitfalls:
 follow_ups:
   - "Segíts megfogalmazni, hogyan hozzam szóba ezt a párommal."
   - "Milyen kérdéseket tegyek fel az új munkáltatónak a rugalmasságról?"
+core_fields: ["DÖNTÉS", "A LEHETŐSÉG", "B LEHETŐSÉG"]

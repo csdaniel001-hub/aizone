@@ -86,3 +86,4 @@ pitfalls:
 follow_ups:
 - Készítsd el a közös érdeklődőtábla oszlopait és a legördülő értékeket Excelhez.
 - 'Írj három első válasz sablont: portálos üzenetre, nem fogadott hívásra, és arra, ha az autó elkelt.'
+core_fields: ["KERESKEDÉS", "JELENLEGI GYAKORLAT", "PROBLÉMÁK"]

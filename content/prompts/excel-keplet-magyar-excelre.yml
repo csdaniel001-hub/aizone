@@ -63,3 +63,4 @@ pitfalls:
 follow_ups:
   - "Alakítsd át úgy, hogy a nevet a F2, a hónapot a F3 cellából vegye."
   - "Magyarázd el ezt a képletet, amit a kollégámtól kaptam: [illeszd be a képletet]"
+core_fields: ["TÁBLÁZAT", "FELADAT"]

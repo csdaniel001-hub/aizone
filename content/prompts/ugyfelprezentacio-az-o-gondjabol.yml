@@ -77,3 +77,4 @@ tool_tips:
 follow_ups:
   - "Írd meg a tartalék diákat részletesen a két kifogásra."
   - "Írj rövid e-mailt, amelyben a bemutató előtt bekérem a hiányzó adatot."
+core_fields: ["ÜGYFÉL HELYZETE", "AJÁNLATUNK"]

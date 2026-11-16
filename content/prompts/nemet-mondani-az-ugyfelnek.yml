@@ -59,3 +59,4 @@ pitfalls:
 follow_ups:
   - "Írd meg magázódva, hivatalosabb hangon."
   - "Mit válaszoljak, ha azt írja, hogy rossz értékelést fog adni?"
+core_fields: ["KÉRÉS", "OK", "ALTERNATÍVA"]

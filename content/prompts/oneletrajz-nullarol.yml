@@ -59,3 +59,4 @@ pitfalls:
 follow_ups:
   - "Írd meg ugyanezt angolul, a nemzetközi önéletrajzok szokásai szerint."
   - "Milyen három kérdésre számítsak az interjún ez alapján az önéletrajz alapján?"
+core_fields: ["CÉLÁLLÁS", "TAPASZTALAT", "VÉGZETTSÉG"]

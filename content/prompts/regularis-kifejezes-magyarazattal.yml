@@ -77,3 +77,4 @@ pitfalls:
 follow_ups:
   - "Írd át úgy, hogy a körzetszámot és a hét számjegyet külön csoportban adja vissza."
   - "Magyarázd el ezt a kifejezést, amit a kódban találtam: [illeszd be]"
+core_fields: ["FELADAT", "ILLESZKEDŐ PÉLDÁK", "NEM ILLESZKEDŐ PÉLDÁK"]

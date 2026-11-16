@@ -1,0 +1,38 @@
+---
+layout: base.njk
+permalink: /logo-prompt/
+pageType: page
+title: "Logóprompt-építő: logóötlet AI-val, kattintással"
+description: "Ingyenes logóprompt-építő magyarul: iparág, logótípus, stílus, forma, színek és hangulat kiválasztásával kész képgeneráló promptot kapsz a logóötletedhez."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Logóprompt-építő', url: '/logo-prompt/' }], site.url) }}
+<h1>Logóprompt-építő</h1>
+<p class="lead">Kattintással megadod, milyen logót képzelsz el, és kész promptot kapsz egy képgenerátorhoz. A prompt eredeti, egyszerű, kicsiben is működő logót kér, nem bonyolult látványképet.</p>
+
+<div class="chtool" data-lgtool>
+  <div class="chtool-side">
+    <div class="ch-top"><button type="button" class="btn btn--primary" data-lg-random>Véletlen ötlet</button></div>
+    <div class="ch-group"><h3>A vállalkozás neve <em>(nem kötelező)</em></h3><input class="lg-name" type="text" maxlength="40" placeholder="pl. Mókus Kávézó" data-lg-name></div>
+    <div data-lg-groups></div>
+  </div>
+  <div class="chtool-main">
+    <div class="ch-card ch-card--dark">
+      <div class="ch-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-lg-tab="en">Prompt angolul</button><button type="button" role="tab" aria-selected="false" data-lg-tab="hu">Prompt magyarul</button></div>
+      <pre class="ch-out" data-lg-out></pre>
+      <div class="ch-actions"><button type="button" class="btn btn--primary" data-lg-copy>Prompt másolása</button><span class="ch-note" data-lg-note></span></div>
+    </div>
+    <div class="ch-card">
+      <p class="sec-no sec-no--row"><b>/ 01</b><span>Tippek</span><i></i></p>
+      <ul class="lg-tips" data-lg-tips></ul>
+    </div>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Kész logó lesz belőle?</h2>
+  <p>Ötlet és vázlat lesz belőle, nem kész arculat. A képgenerátor jó kiindulópontot ad, de a logót érdemes vektorosan újrarajzoltatni (vagy magad újrarajzolni), mielőtt nyomdába vagy weboldalra kerül, mert a generált kép pixeles, és a szöveg gyakran hibás rajta.</p>
+  <h2>Mire figyelj?</h2>
+  <p>Mielőtt egy logót használni kezdesz, nézd meg, nem hasonlít-e egy már létező márkára. Magyarországon a Szellemi Tulajdon Nemzeti Hivatalának védjegykeresőjében, az EU-ban az EUIPO adatbázisában tudsz keresni. Ez nem jogi tanács: ha a logót védjegyként is lajstromoztatnád, kérj szakértői segítséget.</p>
+  <p>Ha inkább szövegesen, több irányban gondolkodnál, a <a href="/promptok/logootletek-vazlat/">Logóötletek vázlata</a> prompt segít.</p>
+</section>

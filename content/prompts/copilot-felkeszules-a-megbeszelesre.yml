@@ -69,3 +69,4 @@ tool_tips:
 follow_ups:
   - "Írj három mondatot, amellyel a megbeszélés elején elmondom, mit kérek."
   - "Készíts vázlatot a hiányzó gyakori kérdések listájához a meglévő értesítő alapján."
+core_fields: ["MEGBESZÉLÉS", "CÉLOM"]

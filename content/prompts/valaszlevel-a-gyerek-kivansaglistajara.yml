@@ -83,3 +83,4 @@ pitfalls:
 follow_ups:
 - Írd át rövidebbre, nyomtatott nagybetűs olvasásra, mert már ismeri a betűket.
 - Írj hasonló levelet a Mikulás nevében december 6-ra, cipőbe való méretben.
+core_fields: ["GYEREK", "KÍVÁNSÁGOK"]

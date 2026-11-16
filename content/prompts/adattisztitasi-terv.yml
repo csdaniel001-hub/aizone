@@ -65,3 +65,4 @@ pitfalls:
 follow_ups:
   - "Írd meg a dátumok átalakítását lépésről lépésre mind a négy formátumra."
   - "Ugyanezt a tisztítást hogyan csinálnám meg Power Queryvel, hogy legközelebb egy kattintás legyen?"
+core_fields: ["EREDET ÉS CÉL", "OSZLOPOK", "MINTASOROK"]

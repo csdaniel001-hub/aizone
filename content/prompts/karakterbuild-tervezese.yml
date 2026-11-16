@@ -70,3 +70,4 @@ tool_tips:
 follow_ups:
   - "Ezeket a tárgyakat találtam: [LISTA]. Melyik illik a buildhez, és miért?"
   - "Alakítsd át csapatjátékra, ahol én vagyok a tömegkezelő."
+core_fields: ["JÁTÉK ÉS VERZIÓ", "KARAKTER", "KÉPESSÉGEK"]

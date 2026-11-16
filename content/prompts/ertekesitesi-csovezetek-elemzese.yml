@@ -93,3 +93,4 @@ pitfalls:
 follow_ups:
 - Írj Excel-képleteket, amelyek az álló ügyleteket és a súlyozott előrejelzést automatikusan számolják.
 - Fogalmazz rövid, őszinte helyzetjelentést a vezetőségnek az előrejelzésről.
+core_fields: ["CRM ADATOK", "MAI DÁTUM", "CÉL"]

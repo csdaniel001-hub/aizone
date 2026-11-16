@@ -18,6 +18,7 @@ permalink: "{{ p.url }}"
   </header>
 
   {{ ui.prompttool(p) }}
+  {% for k in kits %}{% if p.slug in k.prompts or (k.cats and p.category in k.cats) %}<a class="kit-hint" href="{{ k.url }}"><span class="kit-ico">{{ ui.icon(k.icon) }}</span><span><b>{{ k.title }}</b>{{ k.hint }}</span><span class="kit-go" aria-hidden="true">→</span></a>{% endif %}{% endfor %}
 
   {{ ui.adslot('prompt_after', library.ads, site.url, 'prompt', p.category) }}
 

@@ -88,3 +88,4 @@ pitfalls:
 follow_ups:
 - Írj tesztet, amely elbukott volna ezen a hibán.
 - Nézd át a komponens többi részét ugyanilyen hibamintát keresve, de ne módosíts semmit, csak listázz.
+core_fields: ["ELVÁRT MŰKÖDÉS", "TÉNYLEGES MŰKÖDÉS", "KÓD"]

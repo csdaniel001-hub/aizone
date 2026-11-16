@@ -72,3 +72,4 @@ tool_tips:
 follow_ups:
   - "Írd meg a köszönő levél szövegét, rövid és személyes hangon."
   - "Hogyan bővítsem úgy, hogy ha öt nap múlva sincs válaszom az ajánlatra, újabb emlékeztetőt kapjak?"
+core_fields: ["KÉZI FOLYAMAT", "ALKALMAZÁSOK"]

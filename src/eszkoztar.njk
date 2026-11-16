@@ -1,0 +1,17 @@
+---
+layout: base.njk
+permalink: /eszkoztar/
+pageType: page
+title: "Ingyenes eszközök: háttérgenerátor, karakterépítő és más"
+description: "Az AIZone ingyenes eszközei magyarul: háttérgenerátor, karakterépítő, prompt építő és promptellenőrző. Regisztráció nélkül, a böngésződben futnak."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }], site.url) }}
+<h1>Eszközök</h1>
+<p class="lead">Kis, ingyenes eszközök ahhoz, ami az AI használata előtt és után kell. Regisztráció nélkül működnek, a böngésződben futnak, és semmit nem töltesz fel hozzánk.</p>
+<div class="kit-grid">{% for k in kits %}{{ ui.kitcard(k) }}{% endfor %}</div>
+<section class="section prose">
+  <h2>Hogyan kapcsolódnak a promptokhoz?</h2>
+  <p>Az eszközök ott segítenek, ahol egy prompt kevés vagy lassú lenne. A háttérgenerátor azonnal ad mintás hátteret, amit egy képgenerátortól hosszabb próbálgatással kapnál meg. A karakterépítő kattintással rakja össze azt a leírást, amit különben neked kellene megfogalmaznod. A prompt építő és a promptellenőrző pedig a saját, könyvtáron kívüli kéréseidhez való.</p>
+  <p>Hiányzik valami, amit gyakran csinálnál? Írd meg a <a href="/impresszum/">kapcsolati címünkre</a>, és felkerülhet a listára.</p>
+</section>

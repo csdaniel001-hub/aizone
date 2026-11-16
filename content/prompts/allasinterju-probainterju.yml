@@ -59,3 +59,4 @@ pitfalls:
 follow_ups:
   - "Kérdezz még hármat, csak a szakmaváltásról és a hiányzó tapasztalatról, keményebben."
   - "Milyen három kérdést tegyek fel én az interjú végén, ami mutatja, hogy készültem?"
+core_fields: ["POZÍCIÓ", "HÁTTEREM"]

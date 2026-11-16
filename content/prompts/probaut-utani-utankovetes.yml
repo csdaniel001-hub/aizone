@@ -67,3 +67,4 @@ tool_tips:
 follow_ups:
   - "Azt válaszolta, hogy a férje szerint drága. Írj választ, árengedmény nélkül."
   - "Készíts rövid jegyzetet az ügyfélnyilvántartásba erről az érdeklődőről."
+core_fields: ["AUTÓ", "VISSZAJELZÉS", "KÉTELY"]

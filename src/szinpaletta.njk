@@ -1,0 +1,43 @@
+---
+layout: base.njk
+permalink: /szinpaletta/
+pageType: page
+title: "Színpaletta-generátor: harmonikus színek, ingyen"
+description: "Ingyenes színpaletta-generátor magyarul: analóg, komplementer, triád és monokróm paletták, színkódokkal, olvashatósági jelzéssel, és egy kattintással háttér is készülhet belőlük."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Színpaletta-generátor', url: '/szinpaletta/' }], site.url) }}
+<h1>Színpaletta-generátor</h1>
+<p class="lead">Öt egymáshoz illő szín egy kattintással, weboldalhoz, prezentációhoz, logóhoz vagy egy AI-kép promptjához. Amelyik szín tetszik, azt rögzítsd, és a többit dobd újra.</p>
+
+<div class="pltool" data-pltool>
+  <div class="pl-bar">
+    <div class="ch-chips" data-pl-harm></div>
+    <label class="pl-base">Alapszín <input type="color" value="#EC5800" data-pl-base aria-label="Alapszín"></label>
+  </div>
+  <div class="pl-swatches" data-pl-sw></div>
+  <div class="ch-actions pl-actions">
+    <button type="button" class="btn btn--primary" data-pl-new>Új paletta</button>
+    <button type="button" class="mod" data-pl-css>Másolás CSS-ként</button>
+    <button type="button" class="mod" data-pl-list>Másolás listaként</button>
+    <button type="button" class="mod" data-pl-prompt>Másolás promptba</button>
+    <a class="mod" href="/hatter-generator/" data-pl-bg>Háttér ezekből a színekből</a>
+    <span class="ch-note pl-note" data-pl-note></span>
+  </div>
+  <p class="bg-hint">Tipp: a szóköz billentyű is új palettát dob. A színkódra kattintva kimásolod, a lakatra kattintva rögzíted a színt.</p>
+</div>
+
+<section class="section prose">
+  <h2>Melyik harmónia mire jó?</h2>
+  <ul>
+    <li><strong>Analóg:</strong> egymás melletti színek a színkörön. Nyugodt, egységes hatás, háttérnek és prezentációnak.</li>
+    <li><strong>Komplementer:</strong> egymással szemközti színek. Erős kontraszt, kiemeléshez, gombokhoz.</li>
+    <li><strong>Triád:</strong> három, egyenlő távolságra lévő szín. Élénk, játékos, de óvatosan kell adagolni.</li>
+    <li><strong>Osztott komplementer:</strong> a komplementer szelídebb változata, kevésbé harsány.</li>
+    <li><strong>Monokróm:</strong> egyetlen szín világos és sötét árnyalatai. Elegáns, nehéz elrontani.</li>
+  </ul>
+  <h2>Mit jelent az olvashatósági jelzés?</h2>
+  <p>Minden színnél azt mutatjuk, hogy fekete vagy fehér szöveg olvasható-e rajta jobban, és hogy ez a párosítás megfelel-e a webes akadálymentességi ajánlás (WCAG) szerinti 4,5:1-es kontrasztnak normál méretű szövegnél. Ha a jelzés hiányzik, arra a színre ne írj apró betűs szöveget.</p>
+  <h2>Színek az AI-képekhez</h2>
+  <p>A „Másolás promptba” gomb olyan sort ad, amelyet egy képgeneráló prompt végére tehetsz, hogy a kép a te színeidet használja. A <a href="/temak/kepgeneralas/">képgeneráló promptjaink</a> „Színek” mezőjébe is beillesztheted.</p>
+</section>

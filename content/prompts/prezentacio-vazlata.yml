@@ -62,3 +62,4 @@ pitfalls:
 follow_ups:
   - "Írd meg a szöveget, amit az 1. és a 6. diánál mondok, élőbeszédben."
   - "Milyen három nehéz kérdést kaphatok, és mit válaszoljak rájuk a megadott adatokból?"
+core_fields: ["TÉMA", "KÖZÖNSÉG", "CÉL"]

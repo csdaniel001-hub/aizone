@@ -61,3 +61,4 @@ pitfalls:
 follow_ups:
   - "Készíts ebből kinyomtatható, hűtőre tehető táblázatot pipálható négyzetekkel."
   - "Adj ötleteket, hogyan motiváljam a gyerekeket zsebpénz nélkül."
+core_fields: ["CSALÁDTAGOK", "FELADATOK"]

@@ -65,3 +65,4 @@ pitfalls:
 follow_ups:
   - "Csúsztam egy napot. Tervezd újra a hátralévő időt a kész részek megtartásával."
   - "A mai blokkhoz adj öt gyakorlófeladatot fogyasztói döntésből, megoldás nélkül."
+core_fields: ["VIZSGA", "DÁTUMOK", "TÉMAKÖRÖK"]

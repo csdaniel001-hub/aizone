@@ -69,3 +69,4 @@ pitfalls:
 follow_ups:
   - "Játsszuk el újra ugyanezt a helyzetet, de most a tulajdonos legyen kevésbé segítőkész."
   - "A három hibámból készíts hat gyakorlómondatot, amit le kell fordítanom."
+core_fields: ["NYELV", "SZINT", "HELYZET"]

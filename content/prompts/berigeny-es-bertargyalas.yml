@@ -68,3 +68,4 @@ pitfalls:
 follow_ups:
   - "Játsszuk el: te vagy a HR-es, és az összegemet sokallod. Egyszerre egy megszólalás."
   - "Írj egy rövid e-mailt, amelyben megköszönöm az ajánlatot, és jelzem, hogy az összegről még szeretnék egyeztetni."
+core_fields: ["POZÍCIÓ", "PIACI ADATOK", "SAJÁT HELYZETEM"]

@@ -55,3 +55,4 @@ pitfalls:
 follow_ups:
   - "Írd meg az SMS szövegét a linkkel, legfeljebb 160 karakterben."
   - "Hogyan összesítsem az eredményeket egy egyszerű táblázatban?"
+core_fields: ["SZOLGÁLTATÁS", "DÖNTÉS"]

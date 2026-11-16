@@ -91,3 +91,4 @@ pitfalls:
 follow_ups:
 - Írd meg az egyidejű beváltás tesztjét adatbázissal, és javasolj megkötést, amely megvédi.
 - 'Alakítsd a kézi ellenőrzőlistát kitölthető táblázattá: lépés, elvárt eredmény, rendben vagy hiba.'
+core_fields: ["ALKALMAZÁS", "FŐ UTAK"]

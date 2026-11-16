@@ -86,3 +86,4 @@ tool_tips:
 follow_ups:
   - "Kérdezz ugyanígy a polgármesterről, hogy ne csak akadály legyen, hanem igaza is legyen valamiben."
   - "Mi az a pillanat a történetben, amikor a téves meggyőződése először megrendül?"
+core_fields: ["SZEREPLŐ", "TÖRTÉNET"]

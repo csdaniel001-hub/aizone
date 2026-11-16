@@ -164,8 +164,32 @@ document.documentElement.setAttribute('data-theme', 'light');
     const exFor = () => (lang === 'en' && data.exampleEn && Object.keys(data.exampleEn).length ? data.exampleEn : (data.example || {}));
     const labelFor = (k) => (lang === 'en' && data.labelsEn && data.labelsEn[k]) || label(k);
     const hintFor = (k) => { const v = exFor()[k]; return v ? (lang === 'en' ? 'e.g. ' : 'pl. ') + (v.length > 34 ? v.slice(0, 32).trim() + '…' : v) : ''; };
-    fieldsEl.innerHTML = keys.map((k, i) => `<label class="field"><span>${esc(labelFor(k))}</span><textarea rows="1" data-key="${i}" placeholder="${esc(hintFor(k))}"></textarea></label>`).join('');
+    // Only the core fields are asked up front; the rest sit in a closed "optional" block and may stay empty.
+    const core = new Set(Array.isArray(data.core) && data.core.length ? data.core.filter((k) => keys.includes(k)) : keys);
+    if (!core.size) keys.forEach((k) => core.add(k));
+    const optKeys = keys.filter((k) => !core.has(k));
+    const fieldHtml = (k) => `<label class="field"><span>${esc(labelFor(k))}</span><textarea rows="1" data-key="${keys.indexOf(k)}" placeholder="${esc(hintFor(k))}"></textarea></label>`;
+    fieldsEl.innerHTML = keys.filter((k) => core.has(k)).map(fieldHtml).join('')
+      + (optKeys.length ? `<details class="more-fields" data-more><summary>Pontosítanád? <b>${optKeys.length} további mező</b> <em>nem kötelező</em></summary><p class="more-help">Ha üresen hagyod őket, az AI általánosabban fogalmaz, és jelzi, mit kell még pótolnod.</p>${optKeys.map(fieldHtml).join('')}</details>` : '');
+    const moreBox = $('[data-more]', fieldsEl);
     const inputs = $$('textarea', fieldsEl);
+    const has = (k) => !!(values[k] && values[k].trim());
+    // Builds the prompt text. An optional field left empty: its "Label: [FIELD]" line is dropped; inside a sentence
+    // the token becomes "(nincs megadva)". If anything was left open, one closing line asks the model to state its assumptions.
+    const shape = (fill, mark) => {
+      let open = false;
+      const lines = data.text.replace(/\s+$/, '').split('\n').map((line) => {
+        const toks = [...line.matchAll(PH)].map((m) => m[1]);
+        const emptyOpt = toks.filter((k) => !core.has(k) && !has(k));
+        if (!emptyOpt.length) return line.replace(PH, (m, k) => (has(k) ? fill(k) : mark(k, m)));
+        open = true;
+        const rest = line.replace(PH, '').trim();
+        if (toks.length === emptyOpt.length && /:$/.test(rest) && !/[.!?]\s/.test(rest)) return null;
+        return line.replace(PH, (m, k) => (has(k) ? fill(k) : (core.has(k) ? mark(k, m) : (lang === 'en' ? '(not specified)' : '(nincs megadva)'))));
+      }).filter((l) => l !== null);
+      const note = open ? '\n\n' + (lang === 'en' ? 'Do not invent what I left out: keep it general, mark in square brackets what I need to fill in, and list your assumptions in one line at the start of your answer.' : 'Amit nem adtam meg, azt ne találd ki: fogalmazz általánosan, szögletes zárójellel jelöld, amit nekem kell pótolnom, és a válasz elején egy sorban írd le, mit feltételeztél.') : '';
+      return lines.join('\n').replace(/\n{3,}/g, '\n\n') + note;
+    };
     // In English mode an empty field shows its English name in the prompt, e.g. [STYLE] instead of [STÍLUS].
     const token = (k, m) => (lang === 'en' && data.labelsEn && data.labelsEn[k] ? '[' + data.labelsEn[k].toUpperCase() + ']' : m);
     const grow = (ta) => { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight + 2, 260) + 'px'; };
@@ -195,13 +219,14 @@ document.documentElement.setAttribute('data-theme', 'light');
     let imgRef = -1;
     const refText = () => (imgRef < 0 ? '' : IMGREF[imgRef][lang === 'en' ? 2 : 1] + '\n\n');
     const modsText = () => (mods.size ? '\n\nTovábbi kérések:\n' + [...mods].sort().map((i) => '- ' + MODS[i][1]).join('\n') : '');
-    const filled = () => (refText() + data.text.replace(PH, (m, k) => (values[k] && values[k].trim()) || token(k, m))).replace(/\s+$/, '') + modsText() + techText();
+    const filled = () => (refText() + shape((k) => values[k].trim(), (k, m) => token(k, m))).replace(/\s+$/, '') + modsText() + techText();
     const remember = () => { if (data.id) store.set('aik_in_' + data.id, values); };
     const render = () => {
-      preview.innerHTML = (imgRef < 0 ? '' : `<span class="filled filled--ref">${esc(refText().trim())}</span>\n`) + esc(data.text.replace(/\s+$/, '')).replace(PH, (m, k) => (values[k] && values[k].trim()) ? `<span class="filled">${esc(values[k].trim())}</span>` : `<mark>${esc(token(k, m))}</mark>`) + esc(modsText()) + (techText() ? `\n\n<span class="filled filled--ref">${esc(techText().trim())}</span>` : '');
-      const left = keys.filter((k) => !(values[k] && values[k].trim())).length;
-      if (hint) hint.textContent = keys.length ? (left ? `${left} mező még üres. Így is másolhatod, és a csevegőben pótolhatod.` : 'Minden mező kitöltve.') + (lang === 'en' ? ' Az angol változathoz a mezőket is angolul töltsd ki.' : '') + (imgRef < 0 ? '' : ' Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.') : (imgRef < 0 ? '' : 'Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.');
-      const clear = $('[data-clear]', root); if (clear) clear.hidden = left === keys.length;
+      preview.innerHTML = (imgRef < 0 ? '' : `<span class="filled filled--ref">${esc(refText().trim())}</span>\n`) + shape((k) => '\u0001' + k + '\u0002', (k, m) => '\u0003' + k + '\u0004').split(/(\u0001[^\u0002]*\u0002|\u0003[^\u0004]*\u0004)/).map((part) => part.charCodeAt(0) === 1 ? `<span class="filled">${esc(values[part.slice(1, -1)].trim())}</span>` : part.charCodeAt(0) === 3 ? `<mark>${esc(token(part.slice(1, -1), '[' + part.slice(1, -1) + ']'))}</mark>` : esc(part)).join('') + esc(modsText()) + (techText() ? `\n\n<span class="filled filled--ref">${esc(techText().trim())}</span>` : '');
+      const left = keys.filter((k) => core.has(k) && !has(k)).length; const anyFilled = keys.some(has);
+      if (moreBox && optKeys.some(has)) moreBox.open = true;
+      if (hint) hint.textContent = keys.length ? (left ? `${left} mező még üres. Így is másolhatod, és a csevegőben pótolhatod.` : (optKeys.length && !optKeys.every(has) ? 'Kész, másolhatod. A további mezők nem kötelezők.' : 'Minden mező kitöltve.')) + (lang === 'en' ? ' Az angol változathoz a mezőket is angolul töltsd ki.' : '') + (imgRef < 0 ? '' : ' Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.') : (imgRef < 0 ? '' : 'Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.');
+      const clear = $('[data-clear]', root); if (clear) clear.hidden = !anyFilled;
     };
     inputs.forEach((ta) => ta.addEventListener('input', () => { values[keys[+ta.dataset.key]] = ta.value; grow(ta); render(); remember(); }));
     // Restore what was typed last time, or the values carried by a shared link.
@@ -793,3 +818,569 @@ document.addEventListener('click', (e) => {
   timer = setTimeout(tick, 1200);
 })();
 
+
+// Background generator: geometric backgrounds drawn in the browser (no AI, nothing is uploaded).
+(() => {
+  const root = document.querySelector('[data-bgtool]'); if (!root) return;
+  const q = (s) => root.querySelector(s);
+  const cv = q('[data-bg-canvas]'), ctx = cv.getContext('2d');
+  const TYPES = [['lowpoly', 'Low poly'], ['waves', 'Hullámok'], ['aurora', 'Színfelhő'], ['mesh', 'Hálózat'], ['contour', 'Szintvonalak'], ['lines', 'Vonalhullám'], ['hex', 'Hatszögek'], ['cubes', 'Kockák'], ['mosaic', 'Mozaik'], ['dots', 'Raszter'], ['bokeh', 'Bokeh'], ['rays', 'Sugarak'], ['zigzag', 'Cikcakk'], ['shapes', 'Formák'], ['stripes', 'Sávok']];
+  const PALS = [['#121214', '#3A1C0A', '#EC5800', '#FFB27A'], ['#0B132B', '#1C2541', '#3A86FF', '#9BD1FF'], ['#0F2A1D', '#1F5F3F', '#52B788', '#D8F3DC'], ['#2D1B4E', '#B5179E', '#F72585', '#FFBE0B'],
+    ['#F2F5F9', '#C9D6E8', '#8FA8C9', '#4F6D94'], ['#0E0E11', '#2A2B31', '#6B6E78', '#D9DADF'], ['#073B3A', '#0B6E4F', '#21D19F', '#E8FFF7'], ['#FFF4E0', '#F2CC8F', '#E07A5F', '#3D405B']];
+  const DIMS = [['1920x1080', 'Full HD, fekvő (1920 × 1080)'], ['2560x1440', '2K monitor (2560 × 1440)'], ['3840x2160', '4K (3840 × 2160)'], ['1080x1920', 'Telefon, álló (1080 × 1920)'], ['1080x1080', 'Négyzet, poszt (1080 × 1080)'],
+    ['1080x1350', 'Instagram, álló (1080 × 1350)'], ['1280x720', 'YouTube indexkép (1280 × 720)'], ['1584x396', 'LinkedIn borító (1584 × 396)'], ['2480x3508', 'A4 nyomtatás, 300 DPI (2480 × 3508)'], ['custom', 'Egyéni méret']];
+  const st = { type: 'lowpoly', pal: PALS[0], seed: (Math.random() * 1e9) | 0 };
+  const rng = (seed) => { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
+  const rgb = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+  const css = (c, a) => (a == null ? `rgb(${c[0] | 0},${c[1] | 0},${c[2] | 0})` : `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a})`);
+  const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+  // colour at position t (0..1) along the palette, with an optional lightness shift
+  const ramp = (cols, t, shift) => { t = Math.max(0, Math.min(0.9999, t)) * (cols.length - 1); const i = Math.floor(t); let c = mix(cols[i], cols[i + 1], t - i); if (shift) c = shift > 0 ? mix(c, [255, 255, 255], shift) : mix(c, [0, 0, 0], -shift); return c; };
+
+  const draw = () => {
+    const W = cv.width, H = cv.height, r = rng(st.seed), cols = st.pal.map(rgb);
+    const size = +q('[data-bg-size]').value / 100, vary = +q('[data-bg-var]').value / 100, m = Math.min(W, H);
+    if (seamOn()) { drawSeam(W, H, r, cols, size, vary); grain(W, H, true); q('[data-bg-info]').textContent = W + ' × ' + H + ' képpontos csempe'; showPrev(); return; }
+    const ang = r() * Math.PI * 2, dx = Math.cos(ang), dy = Math.sin(ang);
+    const along = (x, y) => ((x / W - 0.5) * dx + (y / H - 0.5) * dy) / (Math.abs(dx) + Math.abs(dy)) + 0.5; // 0..1 across the image in a random direction
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = css(cols[0]); ctx.fillRect(0, 0, W, H);
+
+    if (st.type === 'lowpoly') {
+      const cell = m * (0.05 + size * 0.2), nx = Math.ceil(W / cell) + 2, ny = Math.ceil(H / cell) + 2, pts = [];
+      for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) pts.push([(i - 1) * cell + (r() - 0.5) * cell * (0.25 + vary * 0.7), (j - 1) * cell + (r() - 0.5) * cell * (0.25 + vary * 0.7)]);
+      const tri = (a, b, c) => { const cx = (a[0] + b[0] + c[0]) / 3, cy = (a[1] + b[1] + c[1]) / 3; const col = css(ramp(cols, along(cx, cy) + (r() - 0.5) * 0.12, (r() - 0.5) * (0.08 + vary * 0.22))); ctx.fillStyle = col; ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(c[0], c[1]); ctx.closePath(); ctx.fill(); ctx.stroke(); };
+      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const p = pts[j * (nx + 1) + i], p2 = pts[j * (nx + 1) + i + 1], p3 = pts[(j + 1) * (nx + 1) + i], p4 = pts[(j + 1) * (nx + 1) + i + 1]; if (r() < 0.5) { tri(p, p2, p3); tri(p2, p4, p3); } else { tri(p, p2, p4); tri(p, p4, p3); } }
+    } else if (st.type === 'waves') {
+      const layers = Math.round(4 + (1 - size) * 9);
+      for (let l = 0; l < layers; l++) {
+        const t = l / (layers - 1), base = H * (0.12 + t * 0.9), amp = H * (0.03 + vary * 0.09) * (0.6 + r()), f1 = (1 + r() * 2) * Math.PI * 2 / W, f2 = (2 + r() * 4) * Math.PI * 2 / W, o1 = r() * 9, o2 = r() * 9;
+        ctx.fillStyle = css(ramp(cols, t * 0.999 + 0.0005)); ctx.beginPath(); ctx.moveTo(0, H);
+        for (let x = 0; x <= W; x += Math.max(2, W / 400)) ctx.lineTo(x, base + Math.sin(x * f1 + o1) * amp + Math.sin(x * f2 + o2) * amp * 0.35);
+        ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+      }
+    } else if (st.type === 'aurora') {
+      const g0 = ctx.createLinearGradient(W / 2 - dx * W / 2, H / 2 - dy * H / 2, W / 2 + dx * W / 2, H / 2 + dy * H / 2); cols.forEach((c, i) => g0.addColorStop(i / (cols.length - 1), css(c))); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+      const n = Math.round(6 + vary * 12);
+      for (let i = 0; i < n; i++) { const x = r() * W, y = r() * H, rad = Math.max(W, H) * (0.25 + size * 0.55) * (0.6 + r() * 0.7), c = cols[Math.floor(r() * cols.length)], g = ctx.createRadialGradient(x, y, 0, x, y, rad); g.addColorStop(0, css(c, 0.75)); g.addColorStop(0.5, css(c, 0.3)); g.addColorStop(1, css(c, 0)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+    } else if (st.type === 'hex') {
+      const R = m * (0.025 + size * 0.11), hw = Math.sqrt(3) * R, vh = 1.5 * R;
+      for (let j = -1; j * vh < H + R; j++) for (let i = -1; i * hw < W + hw; i++) {
+        const cx = i * hw + (j & 1 ? hw / 2 : 0), cy = j * vh; ctx.fillStyle = css(ramp(cols, along(cx, cy) + (r() - 0.5) * 0.1, (r() - 0.5) * (0.06 + vary * 0.3))); ctx.beginPath();
+        for (let k = 0; k < 6; k++) { const a = Math.PI / 180 * (60 * k - 30); ctx.lineTo(cx + (R + 0.6) * Math.cos(a), cy + (R + 0.6) * Math.sin(a)); } ctx.closePath(); ctx.fill();
+      }
+    } else if (st.type === 'cubes') {
+      const R = m * (0.03 + size * 0.11), hw = Math.sqrt(3) * R, vh = 1.5 * R;
+      const face = (pts, c) => { ctx.fillStyle = css(c); ctx.strokeStyle = css(c); ctx.lineWidth = 1; ctx.beginPath(); pts.forEach((p, k) => (k ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.closePath(); ctx.fill(); ctx.stroke(); };
+      for (let j = -1; j * vh < H + 2 * R; j++) for (let i = -1; i * hw < W + hw; i++) {
+        const cx = i * hw + (j & 1 ? hw / 2 : 0), cy = j * vh, c = ramp(cols, along(cx, cy) + (r() - 0.5) * (0.05 + vary * 0.3)), P = (k) => { const a = Math.PI / 180 * (60 * k - 30); return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; }, O = [cx, cy];
+        face([P(4), P(5), O, P(3)], mix(c, [255, 255, 255], 0.16)); face([P(5), P(0), P(1), O], mix(c, [0, 0, 0], 0.12)); face([O, P(1), P(2), P(3)], mix(c, [0, 0, 0], 0.3));
+      }
+    } else if (st.type === 'dots') {
+      // halftone: staggered dots that grow along one direction, in a single accent colour
+      const gap = m * (0.012 + size * 0.05), row = gap * 0.866, acc = cols[cols.length - 2] || cols[1], fx = (0.6 + r() * 1.2) * Math.PI * 2 / W, o1 = r() * 9;
+      ctx.fillStyle = css(acc);
+      for (let j = 0, y = 0; y < H + gap; j++, y = j * row) for (let x = (j & 1 ? gap / 2 : 0); x < W + gap; x += gap) {
+        const t = Math.max(0, Math.min(1, along(x, y) + Math.sin(x * fx + y * fx * 0.6 + o1) * 0.18 * vary)), rad = gap * 0.56 * t * t;
+        if (rad > 0.4) { ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill(); }
+      }
+    } else if (st.type === 'stripes') {
+      const diag = Math.hypot(W, H); ctx.translate(W / 2, H / 2); ctx.rotate(ang); let x = -diag / 2, k = 0;
+      while (x < diag / 2) { const w = m * (0.012 + size * 0.09) * (1 - vary * 0.75 + r() * vary * 1.5); ctx.fillStyle = css(ramp(cols, (x + diag / 2) / diag + (r() - 0.5) * vary * 0.25, k % 2 ? 0.05 : -0.05)); ctx.fillRect(x, -diag / 2, w + 1, diag); x += w; k++; }
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+    } else if (st.type === 'mesh') {
+      // network: scattered points, joined when they are close
+      const g0 = ctx.createLinearGradient(0, 0, W * Math.abs(dx), H * Math.abs(dy) + 1); g0.addColorStop(0, css(cols[0])); g0.addColorStop(1, css(mix(cols[0], cols[1], 0.8))); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+      const reach = m * (0.08 + size * 0.2), n = Math.min(1100, Math.round((W * H) / (reach * reach) * (2.2 + vary * 3))), P = [];
+      for (let i = 0; i < n; i++) P.push([r() * W, r() * H, 0.5 + r()]);
+      const line = cols[cols.length - 1], dot = cols[cols.length - 2] || line; ctx.lineWidth = Math.max(1.2, m / 480);
+      for (let i = 0; i < n; i++) for (let k = i + 1; k < n; k++) { const d = Math.hypot(P[i][0] - P[k][0], P[i][1] - P[k][1]); if (d < reach) { ctx.strokeStyle = css(line, 0.8 * (1 - d / reach)); ctx.beginPath(); ctx.moveTo(P[i][0], P[i][1]); ctx.lineTo(P[k][0], P[k][1]); ctx.stroke(); } }
+      P.forEach((p) => { ctx.fillStyle = css(dot, 0.9); ctx.beginPath(); ctx.arc(p[0], p[1], m / 230 * p[2] + 1.5, 0, Math.PI * 2); ctx.fill(); });
+    } else if (st.type === 'contour' || st.type === 'lines') {
+      // smooth random field shared by the two line patterns
+      const gs = 4, G = []; for (let i = 0; i < (gs + 2) * (gs + 2); i++) G.push(r());
+      const sm = (t) => t * t * (3 - 2 * t), field = (x, y) => { const fx = x / W * gs, fy = y / H * gs, i = Math.floor(fx), j = Math.floor(fy), u = sm(fx - i), v = sm(fy - j), at = (a, b) => G[(b % (gs + 2)) * (gs + 2) + (a % (gs + 2))]; return (at(i, j) * (1 - u) + at(i + 1, j) * u) * (1 - v) + (at(i, j + 1) * (1 - u) + at(i + 1, j + 1) * u) * v; };
+      ctx.lineWidth = Math.max(1.5, m / 330); ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      if (st.type === 'contour') {
+        const step = Math.max(6, m / 110), nx = Math.ceil(W / step), ny = Math.ceil(H / step), V = [], levels = Math.round(8 + (1 - size) * 26);
+        for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) V.push(field(Math.min(W, i * step), Math.min(H, j * step)));
+        for (let l = 1; l < levels; l++) {
+          const lv = l / levels; ctx.strokeStyle = css(ramp(cols.slice(1), lv), 0.9); ctx.beginPath();
+          for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+            const a = V[j * (nx + 1) + i], b = V[j * (nx + 1) + i + 1], c = V[(j + 1) * (nx + 1) + i + 1], d = V[(j + 1) * (nx + 1) + i], x = i * step, y = j * step, pt = [];
+            if ((a < lv) !== (b < lv)) pt.push([x + step * (lv - a) / (b - a), y]);
+            if ((b < lv) !== (c < lv)) pt.push([x + step, y + step * (lv - b) / (c - b)]);
+            if ((d < lv) !== (c < lv)) pt.push([x + step * (lv - d) / (c - d), y + step]);
+            if ((a < lv) !== (d < lv)) pt.push([x, y + step * (lv - a) / (d - a)]);
+            for (let k = 0; k + 1 < pt.length; k += 2) { ctx.moveTo(pt[k][0], pt[k][1]); ctx.lineTo(pt[k + 1][0], pt[k + 1][1]); }
+          }
+          ctx.stroke();
+        }
+      } else {
+        const rows = Math.round(14 + (1 - size) * 60), amp = H / rows * (1 + vary * 7);
+        for (let k = 0; k <= rows + 6; k++) { const y0 = (k - 3) / rows * H; ctx.strokeStyle = css(ramp(cols.slice(1), k / (rows + 6)), 0.95); ctx.beginPath(); for (let x = 0; x <= W; x += Math.max(3, W / 300)) { const y = y0 + (field(x, y0 < 0 ? 0 : y0 > H ? H : y0) - 0.5) * amp * 2; x ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); }
+      }
+    } else if (st.type === 'mosaic') {
+      const c = m * (0.02 + size * 0.1);
+      for (let y = 0; y < H; y += c) for (let x = 0; x < W; x += c) { ctx.fillStyle = css(ramp(cols, along(x + c / 2, y + c / 2) + (r() - 0.5) * (0.06 + vary * 0.35), (r() - 0.5) * (0.04 + vary * 0.2))); ctx.fillRect(x, y, c + 0.6, c + 0.6); }
+    } else if (st.type === 'bokeh') {
+      const g0 = ctx.createLinearGradient(0, 0, W, H); g0.addColorStop(0, css(cols[0])); g0.addColorStop(1, css(cols[1])); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+      const n = Math.round(25 + vary * 110);
+      for (let i = 0; i < n; i++) { const rad = m * (0.015 + size * 0.11) * (0.35 + r()), x = r() * W, y = r() * H, c = cols[1 + Math.floor(r() * (cols.length - 1))], a = 0.08 + r() * 0.3; ctx.fillStyle = css(c, a); ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = css(c, a + 0.2); ctx.lineWidth = Math.max(1, rad * 0.06); ctx.stroke(); }
+    } else if (st.type === 'rays') {
+      const cx = W * (0.15 + r() * 0.7), cy = H * (r() < 0.5 ? -0.1 + r() * 0.3 : 0.8 + r() * 0.3), n = Math.round(10 + (1 - size) * 60), far = Math.hypot(W, H) * 1.6; let a = r() * 6.28;
+      for (let i = 0; i < n; i++) { const w = (Math.PI * 2 / n) * (1 - vary * 0.6 + r() * vary * 1.2); ctx.fillStyle = css(ramp(cols, (i % 2 ? 0.25 : 0.75) + (r() - 0.5) * (0.15 + vary * 0.5))); ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * far, cy + Math.sin(a) * far); ctx.lineTo(cx + Math.cos(a + w) * far, cy + Math.sin(a + w) * far); ctx.closePath(); ctx.fill(); a += w; }
+      const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, m * 0.9); g.addColorStop(0, css(cols[cols.length - 1], 0.55)); g.addColorStop(1, css(cols[cols.length - 1], 0)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    } else if (st.type === 'zigzag') {
+      const hgt = m * (0.03 + size * 0.11), wid = hgt * (1.1 + vary * 1.4), rows = Math.ceil(H / hgt) + 3;
+      for (let j = -1; j <= rows; j++) { const y = j * hgt; ctx.fillStyle = css(ramp(cols, (j + 1) / (rows + 1), j % 2 ? 0.05 : -0.05)); ctx.beginPath(); ctx.moveTo(0, H + hgt); ctx.lineTo(0, y); for (let x = 0, k = 0; x <= W + wid; x += wid / 2, k++) ctx.lineTo(x, y + (k % 2 ? -hgt * 0.5 : 0)); ctx.lineTo(W + wid, H + hgt); ctx.closePath(); ctx.fill(); }
+    } else if (st.type === 'shapes') {
+      // scattered flat shapes on a calm ground
+      ctx.fillStyle = css(mix(cols[0], cols[1], 0.25)); ctx.fillRect(0, 0, W, H);
+      const u = m * (0.03 + size * 0.1), n = Math.round((W * H) / (u * u) * (0.12 + vary * 0.3));
+      for (let i = 0; i < n; i++) {
+        const x = r() * W, y = r() * H, s2 = u * (0.4 + r() * 0.9), c = cols[1 + Math.floor(r() * (cols.length - 1))], kind = Math.floor(r() * 5);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(r() * 6.28); ctx.fillStyle = css(c); ctx.strokeStyle = css(c); ctx.lineWidth = Math.max(2, s2 * 0.16); ctx.lineCap = 'round'; ctx.beginPath();
+        if (kind === 0) { ctx.arc(0, 0, s2 * 0.5, 0, 6.29); ctx.fill(); }
+        else if (kind === 1) { ctx.arc(0, 0, s2 * 0.45, 0, 6.29); ctx.stroke(); }
+        else if (kind === 2) { ctx.moveTo(0, -s2 * 0.55); ctx.lineTo(s2 * 0.5, s2 * 0.4); ctx.lineTo(-s2 * 0.5, s2 * 0.4); ctx.closePath(); ctx.fill(); }
+        else if (kind === 3) { ctx.rect(-s2 * 0.4, -s2 * 0.4, s2 * 0.8, s2 * 0.8); ctx.stroke(); }
+        else { for (let k = 0; k <= 4; k++) ctx.lineTo(-s2 * 0.7 + k * s2 * 0.35, k % 2 ? -s2 * 0.2 : s2 * 0.2); ctx.stroke(); }
+        ctx.restore();
+      }
+    }
+    grain(W, H, false);
+    q('[data-bg-info]').textContent = W + ' × ' + H + ' képpont';
+    showPrev();
+  };
+
+  // Fine grain. On a tile the noise covers the whole canvas, so it repeats with the tile without a seam.
+  function grain(W, H, whole) {
+    if (!q('[data-bg-grain]').checked) return;
+    const n = whole ? W : 160, t = document.createElement('canvas'); t.width = whole ? W : n; t.height = whole ? H : n;
+    const tc = t.getContext('2d'), d = tc.createImageData(t.width, t.height), g = rng(st.seed + 7);
+    for (let i = 0; i < d.data.length; i += 4) { const v = g() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 22; }
+    tc.putImageData(d, 0, 0); ctx.fillStyle = ctx.createPattern(t, 'repeat'); ctx.fillRect(0, 0, W, H);
+  }
+
+  // ---- seamless (tileable) textures: everything wraps around the edges of a square canvas ----
+  const SEAM = ['hex', 'cubes', 'mosaic', 'dots', 'zigzag', 'stripes', 'shapes', 'bokeh', 'mesh'];
+  const seamBox = q('[data-bg-seam]');
+  const seamOn = () => seamBox.checked && SEAM.includes(st.type);
+  function drawSeam(W, H, r, cols, size, vary) {
+    const hsh = (a, b) => { const x = Math.sin(a * 127.1 + b * 311.7 + (st.seed % 1000) * 0.731) * 43758.5453; return x - Math.floor(x); };
+    const mod = (a, n) => ((a % n) + n) % n;
+    const cc = (i, j) => ramp(cols, hsh(i, j), (hsh(j + 7, i + 3) - 0.5) * (0.06 + vary * 0.3));
+    const at = (x, y, fn) => { for (const ox of [-W, 0, W]) for (const oy of [-H, 0, H]) fn(x + ox, y + oy); };
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = css(cols[0]); ctx.fillRect(0, 0, W, H);
+    const t = st.type;
+    if (t === 'hex' || t === 'cubes') {
+      const nI = Math.max(2, Math.round(1 / (0.04 + size * 0.16))), hw = W / nI, R = hw / Math.sqrt(3), nJ = Math.max(1, Math.round(H / (3 * R))), vh = H / (2 * nJ), sy = vh / (1.5 * R);
+      const P = (cx, cy, k, rr) => { const a = Math.PI / 180 * (60 * k - 30); return [cx + rr * Math.cos(a), cy + rr * sy * Math.sin(a)]; };
+      const face = (pts, c) => { ctx.fillStyle = css(c); ctx.strokeStyle = css(c); ctx.lineWidth = 1; ctx.beginPath(); pts.forEach((p, k) => (k ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.closePath(); ctx.fill(); ctx.stroke(); };
+      for (let j = -1; j <= 2 * nJ + 1; j++) for (let i = -1; i <= nI + 1; i++) {
+        const cx = i * hw + (mod(j, 2) ? hw / 2 : 0), cy = j * vh, c = cc(mod(i, nI), mod(j, 2 * nJ));
+        if (t === 'hex') face([0, 1, 2, 3, 4, 5].map((k) => P(cx, cy, k, R + 0.6)), c);
+        else { const O = [cx, cy]; face([P(cx, cy, 4, R), P(cx, cy, 5, R), O, P(cx, cy, 3, R)], mix(c, [255, 255, 255], 0.16)); face([P(cx, cy, 5, R), P(cx, cy, 0, R), P(cx, cy, 1, R), O], mix(c, [0, 0, 0], 0.12)); face([O, P(cx, cy, 1, R), P(cx, cy, 2, R), P(cx, cy, 3, R)], mix(c, [0, 0, 0], 0.3)); }
+      }
+    } else if (t === 'mosaic') {
+      const n = Math.max(2, Math.round(1 / (0.02 + size * 0.1))), c = W / n, ch = H / n;
+      for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { ctx.fillStyle = css(cc(i, j)); ctx.fillRect(i * c, j * ch, c + 0.6, ch + 0.6); }
+    } else if (t === 'dots') {
+      const n = Math.max(4, Math.round(1 / (0.012 + size * 0.05))), gap = W / n, nJ = Math.max(2, Math.round(H / (gap * 0.866) / 2) * 2), row = H / nJ, acc = cols[cols.length - 2] || cols[1];
+      const k1 = 1 + Math.floor(r() * 2), k2 = 1 + Math.floor(r() * 2), o1 = r() * 6.28, o2 = r() * 6.28; ctx.fillStyle = css(acc);
+      for (let j = 0; j < nJ; j++) for (let i = 0; i < n; i++) {
+        const x = i * gap + (j % 2 ? gap / 2 : 0), y = j * row, f = (Math.sin(x / W * 6.2832 * k1 + o1) + Math.sin(y / H * 6.2832 * k2 + o2) + 2) / 4, rad = gap * 0.5 * (0.18 + 0.82 * Math.pow(f, 0.6 + vary * 1.6));
+        at(x, y, (px, py) => { ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2); ctx.fill(); });
+      }
+    } else if (t === 'zigzag') {
+      const nR = Math.max(2, Math.round(1 / (0.03 + size * 0.11))), hgt = H / nR, nZ = Math.max(2, Math.round(W / (hgt * (1.1 + vary * 1.4)))), wid = W / nZ;
+      for (let j = -1; j <= nR + 1; j++) { const y = j * hgt; ctx.fillStyle = css(ramp(cols, mod(j, nR) / nR, mod(j, 2) ? 0.05 : -0.05)); ctx.beginPath(); ctx.moveTo(0, H + hgt); ctx.lineTo(0, y); for (let k = 0; k <= nZ * 2; k++) ctx.lineTo(k * wid / 2, y + (k % 2 ? -hgt * 0.5 : 0)); ctx.lineTo(W, H + hgt); ctx.closePath(); ctx.fill(); }
+    } else if (t === 'stripes') {
+      const n = Math.max(3, Math.round(1 / (0.012 + size * 0.09))), w = []; let sum = 0;
+      for (let i = 0; i < n; i++) { const v = 1 - vary * 0.75 + r() * vary * 1.5; w.push(v); sum += v; }
+      let x = 0; w.forEach((v, i) => { const ww = v / sum * W; ctx.fillStyle = css(ramp(cols, hsh(i, 3) * 0.9 + 0.05, i % 2 ? 0.05 : -0.05)); ctx.fillRect(x, 0, ww + 0.6, H); x += ww; });
+    } else if (t === 'shapes') {
+      ctx.fillStyle = css(mix(cols[0], cols[1], 0.25)); ctx.fillRect(0, 0, W, H);
+      const u = W * (0.03 + size * 0.1), n = Math.round((W * H) / (u * u) * (0.12 + vary * 0.3));
+      for (let i = 0; i < n; i++) {
+        const x = r() * W, y = r() * H, s2 = u * (0.4 + r() * 0.9), c = cols[1 + Math.floor(r() * (cols.length - 1))], kind = Math.floor(r() * 5), rot = r() * 6.28;
+        at(x, y, (px, py) => { ctx.save(); ctx.translate(px, py); ctx.rotate(rot); ctx.fillStyle = css(c); ctx.strokeStyle = css(c); ctx.lineWidth = Math.max(2, s2 * 0.16); ctx.lineCap = 'round'; ctx.beginPath();
+          if (kind === 0) { ctx.arc(0, 0, s2 * 0.5, 0, 6.29); ctx.fill(); } else if (kind === 1) { ctx.arc(0, 0, s2 * 0.45, 0, 6.29); ctx.stroke(); } else if (kind === 2) { ctx.moveTo(0, -s2 * 0.55); ctx.lineTo(s2 * 0.5, s2 * 0.4); ctx.lineTo(-s2 * 0.5, s2 * 0.4); ctx.closePath(); ctx.fill(); } else if (kind === 3) { ctx.rect(-s2 * 0.4, -s2 * 0.4, s2 * 0.8, s2 * 0.8); ctx.stroke(); } else { for (let k = 0; k <= 4; k++) ctx.lineTo(-s2 * 0.7 + k * s2 * 0.35, k % 2 ? -s2 * 0.2 : s2 * 0.2); ctx.stroke(); }
+          ctx.restore(); });
+      }
+    } else if (t === 'bokeh') {
+      ctx.fillStyle = css(mix(cols[0], cols[1], 0.45)); ctx.fillRect(0, 0, W, H);
+      const n = Math.round(25 + vary * 110);
+      for (let i = 0; i < n; i++) { const rad = W * (0.015 + size * 0.11) * (0.35 + r()), x = r() * W, y = r() * H, c = cols[1 + Math.floor(r() * (cols.length - 1))], a = 0.08 + r() * 0.3; at(x, y, (px, py) => { ctx.fillStyle = css(c, a); ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = css(c, a + 0.2); ctx.lineWidth = Math.max(1, rad * 0.06); ctx.stroke(); }); }
+    } else if (t === 'mesh') {
+      const reach = W * (0.08 + size * 0.2), n = Math.min(700, Math.round((W * H) / (reach * reach) * (2.2 + vary * 3))), P = [];
+      for (let i = 0; i < n; i++) P.push([r() * W, r() * H, 0.5 + r()]);
+      const line = cols[cols.length - 1], dot = cols[cols.length - 2] || line; ctx.lineWidth = Math.max(1.2, W / 480);
+      for (let i = 0; i < n; i++) for (let k = i + 1; k < n; k++) {
+        let ddx = P[k][0] - P[i][0], ddy = P[k][1] - P[i][1]; if (ddx > W / 2) ddx -= W; else if (ddx < -W / 2) ddx += W; if (ddy > H / 2) ddy -= H; else if (ddy < -H / 2) ddy += H;
+        const d = Math.hypot(ddx, ddy); if (d < reach) { ctx.strokeStyle = css(line, 0.8 * (1 - d / reach)); at(P[i][0], P[i][1], (px, py) => { ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px + ddx, py + ddy); ctx.stroke(); }); }
+      }
+      P.forEach((p) => at(p[0], p[1], (px, py) => { ctx.fillStyle = css(dot, 0.9); ctx.beginPath(); ctx.arc(px, py, W / 230 * p[2] + 1.5, 0, Math.PI * 2); ctx.fill(); }));
+    }
+  }
+  // the tile repeated next to itself, so the visitor sees there is no seam
+  function showPrev() {
+    const box = q('[data-bg-tileprev]'), on = seamOn(); box.hidden = !on; if (!on) return;
+    const pc = q('[data-bg-prev]'), pctx = pc.getContext('2d'), sc = 180 / cv.width;
+    pctx.setTransform(1, 0, 0, 1, 0, 0); pctx.clearRect(0, 0, pc.width, pc.height);
+    for (let y = 0; y < pc.height; y += 180) for (let x = 0; x < pc.width; x += 180) pctx.drawImage(cv, x, y, 180, 180);
+  }
+
+  const press = (box, el) => [...box.children].forEach((b) => b.setAttribute('aria-pressed', b === el));
+  const tb = q('[data-bg-types]'); TYPES.forEach(([id, name]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = name; b.setAttribute('aria-pressed', id === st.type); b.addEventListener('click', () => { st.type = id; press(tb, b); draw(); }); tb.append(b); });
+  const pb = q('[data-bg-pals]'); PALS.forEach((p, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', (i + 1) + '. színösszeállítás'); b.setAttribute('aria-pressed', i === 0); b.innerHTML = p.map((c) => `<i style="background:${c}"></i>`).join(''); b.addEventListener('click', () => { st.pal = p; press(pb, b); draw(); }); pb.append(b); });
+  const custom = () => { st.pal = [q('[data-bg-c2]').value, q('[data-bg-c1]').value, q('[data-bg-c3]').value]; press(pb, null); draw(); };
+  q('[data-bg-usecustom]').addEventListener('click', custom);
+  ['[data-bg-c1]', '[data-bg-c2]', '[data-bg-c3]'].forEach((s) => q(s).addEventListener('input', custom));
+  const dim = q('[data-bg-dim]'), wi = q('[data-bg-w]'), hi = q('[data-bg-h]');
+  dim.innerHTML = DIMS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
+  const resize = () => { cv.width = Math.max(200, Math.min(8000, +wi.value || 1920)); cv.height = Math.max(200, Math.min(8000, +hi.value || 1080)); draw(); };
+  dim.addEventListener('change', () => { if (dim.value !== 'custom') { const [w, h] = dim.value.split('x'); wi.value = w; hi.value = h; } resize(); });
+  [wi, hi].forEach((el) => el.addEventListener('change', () => { dim.value = 'custom'; resize(); }));
+  ['[data-bg-size]', '[data-bg-var]', '[data-bg-grain]'].forEach((s) => q(s).addEventListener('input', draw));
+  const seamSync = () => {
+    const ok = SEAM.includes(st.type), on = seamBox.checked && ok;
+    seamBox.disabled = !ok; q('[data-bg-seamnote]').textContent = ok ? '' : '(ennél a mintánál nem érhető el)';
+    q('[data-bg-tilebox]').hidden = !on; q('[data-bg-dimbox]').hidden = on;
+    if (on) { const t = +q('[data-bg-tile]').value; cv.width = t; cv.height = t; } else { cv.width = Math.max(200, Math.min(8000, +wi.value || 1920)); cv.height = Math.max(200, Math.min(8000, +hi.value || 1080)); }
+    draw();
+  };
+  seamBox.addEventListener('change', seamSync); q('[data-bg-tile]').addEventListener('change', seamSync);
+  tb.addEventListener('click', () => setTimeout(seamSync, 0));
+  q('[data-bg-new]').addEventListener('click', () => { st.seed = (Math.random() * 1e9) | 0; draw(); });
+  try { const c = new URLSearchParams(location.search).get('c'); if (c) { const list = c.split(',').filter((x) => /^[0-9a-fA-F]{6}$/.test(x)).map((x) => '#' + x); if (list.length >= 2) { st.pal = list; press(pb, null); ['[data-bg-c2]', '[data-bg-c1]', '[data-bg-c3]'].forEach((sel, i) => { if (list[i]) q(sel).value = list[i]; }); } } } catch (e) { /* no palette in the link */ }
+  q('[data-bg-dl]').addEventListener('click', () => cv.toBlob((blob) => { if (!blob) return; const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `aizone-${seamOn() ? 'textura' : 'hatter'}-${st.type}-${cv.width}x${cv.height}.png`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png'));
+  draw();
+})();
+
+// Character builder: pick traits by clicking, get an image prompt (HU and EN), a character sheet and a backstory prompt.
+(() => {
+  const root = document.querySelector('[data-chtool]'); if (!root) return;
+  const q = (s) => root.querySelector(s);
+  // every option: [Hungarian label, English phrase used in the prompt, Hungarian phrase used in the prompt]
+  const G = [
+    ['world', 'Világ', [['Fantasy', 'high fantasy', 'fantasy világ'], ['Sötét fantasy', 'dark fantasy', 'sötét fantasy világ'], ['Sci-fi', 'science fiction', 'sci-fi világ'], ['Cyberpunk', 'cyberpunk', 'cyberpunk nagyváros'], ['Steampunk', 'steampunk', 'steampunk világ'], ['Posztapokaliptikus', 'post-apocalyptic', 'posztapokaliptikus világ'], ['Történelmi', 'historical', 'történelmi korszak'], ['Mai, modern', 'modern day', 'mai, modern világ']]],
+    ['race', 'Faj', [['Ember', 'human', 'ember'], ['Elf', 'elf', 'elf'], ['Törpe', 'dwarf', 'törpe'], ['Félszerzet', 'halfling', 'félszerzet'], ['Ork', 'orc', 'ork'], ['Démonvérű', 'tiefling-like horned humanoid', 'szarvas, démonvérű'], ['Sárkányvérű', 'dragonborn-like scaled humanoid', 'pikkelyes, sárkányvérű'], ['Android', 'android', 'android'], ['Macskaszerű', 'feline humanoid', 'macskaszerű']]],
+    ['gender', 'Megjelenés', [['Nő', 'female', 'nő'], ['Férfi', 'male', 'férfi'], ['Semleges', 'androgynous', 'androgün megjelenésű']]],
+    ['age', 'Életkor', [['Fiatal felnőtt', 'young adult', 'fiatal felnőtt'], ['Felnőtt', 'adult', 'felnőtt'], ['Középkorú', 'middle-aged', 'középkorú'], ['Idős', 'elderly', 'idős']]],
+    ['role', 'Szerep', [['Harcos', 'warrior', 'harcos'], ['Varázsló', 'mage', 'varázsló'], ['Tolvaj', 'rogue', 'tolvaj'], ['Íjász', 'ranger with a bow', 'íjász'], ['Pap, gyógyító', 'healer cleric', 'gyógyító pap'], ['Lovag', 'knight', 'lovag'], ['Feltaláló', 'inventor engineer', 'feltaláló'], ['Nyomozó', 'detective', 'nyomozó'], ['Pilóta', 'pilot', 'pilóta'], ['Zsoldos', 'mercenary', 'zsoldos'], ['Kereskedő', 'travelling merchant', 'vándorkereskedő'], ['Bárd', 'bard with an instrument', 'bárd']]],
+    ['build', 'Testalkat', [['Vékony', 'slim', 'vékony'], ['Átlagos', 'average', 'átlagos'], ['Izmos', 'muscular', 'izmos'], ['Zömök', 'stocky', 'zömök'], ['Magas, nyúlánk', 'tall and lanky', 'magas, nyúlánk']]],
+    ['hair', 'Haj', [['Rövid fekete', 'short black', 'rövid fekete'], ['Hosszú fekete', 'long black', 'hosszú fekete'], ['Barna, kócos', 'messy brown', 'kócos barna'], ['Szőke, fonott', 'braided blonde', 'fonott szőke'], ['Vörös, hullámos', 'wavy red', 'hullámos vörös'], ['Ősz', 'grey', 'ősz'], ['Fehér, hosszú', 'long white', 'hosszú fehér'], ['Kopasz', 'bald, no', 'kopasz, nincs'], ['Színes, festett', 'dyed neon-coloured', 'élénk színűre festett']]],
+    ['mark', 'Ismertetőjegy', [['Sebhely az arcon', 'a scar across the face', 'sebhely az arcán'], ['Tetoválások', 'visible tattoos', 'látható tetoválások'], ['Szemüveg', 'round glasses', 'kerek szemüveg'], ['Szemkötő', 'an eyepatch', 'szemkötő'], ['Művégtag', 'a mechanical prosthetic arm', 'gépi műkar'], ['Világító szem', 'faintly glowing eyes', 'halványan világító szemek'], ['Szeplők', 'freckles', 'szeplők'], ['Nincs', '', '']]],
+    ['outfit', 'Öltözet', [['Bőrpáncél', 'worn leather armour', 'kopott bőrpáncél'], ['Lemezpáncél', 'plate armour', 'lemezpáncél'], ['Csuklyás köpeny', 'a hooded cloak', 'csuklyás köpeny'], ['Díszes talár', 'ornate robes', 'díszes talár'], ['Hosszú kabát', 'a long coat', 'hosszú kabát'], ['Egyenruha', 'a uniform', 'egyenruha'], ['Utcai ruha', 'casual streetwear', 'hétköznapi utcai ruha'], ['Munkásruha, szerszámöv', 'work clothes with a tool belt', 'munkásruha szerszámövvel']]],
+    ['mood', 'Jellem', [['Bátor', 'brave', 'bátor'], ['Cinikus', 'cynical', 'cinikus'], ['Kíváncsi', 'curious', 'kíváncsi'], ['Higgadt', 'calm', 'higgadt'], ['Vidám', 'cheerful', 'vidám'], ['Mogorva', 'gruff', 'mogorva'], ['Ravasz', 'cunning', 'ravasz'], ['Szelíd', 'gentle', 'szelíd'], ['Büszke', 'proud', 'büszke'], ['Fáradt', 'weary', 'fáradt']], 2],
+    ['style', 'Képstílus', [['Digitális festmény', 'detailed digital painting', 'részletes digitális festmény'], ['Realisztikus', 'photorealistic character portrait', 'fotórealisztikus karakterkép'], ['Anime', 'anime style illustration', 'anime stílusú illusztráció'], ['Képregény', 'comic book illustration with bold ink lines', 'képregényes rajz erős kontúrokkal'], ['Akvarell', 'watercolour illustration', 'akvarell illusztráció'], ['3D render', 'stylised 3D render', 'stilizált 3D render'], ['Pixel art', 'pixel art sprite', 'pixel art figura'], ['Tusrajz', 'black and white ink drawing', 'fekete-fehér tusrajz']]],
+    ['shot', 'Képkivágás', [['Portré', 'head and shoulders portrait', 'portré, fej és váll'], ['Félalakos', 'waist-up shot', 'félalakos kép'], ['Egész alakos', 'full body shot, standing pose', 'egész alakos, álló póz'], ['Akció közben', 'dynamic action pose, full body', 'egész alakos, mozgás közben'], ['Karakterlap több nézetből', 'character turnaround sheet with front, side and back views, neutral pose', 'karakterlap elölről, oldalról és hátulról, semleges pózban']]],
+    ['light', 'Fény', [['Lágy, természetes', 'soft natural light', 'lágy, természetes fény'], ['Drámai oldalfény', 'dramatic side lighting', 'drámai oldalfény'], ['Tábortűz fénye', 'warm firelight', 'meleg tábortűzfény'], ['Neonfények', 'neon rim lighting', 'neon ellenfény'], ['Ködös, borús', 'overcast, misty atmosphere', 'ködös, borús hangulat'], ['Aranyóra', 'golden hour light', 'aranyórás fény']]],
+  ];
+  const NAMES = { fantasy: ['Mirell Hollókő', 'Dorgan Vaskéz', 'Ysolde Szürkevíz', 'Tavik Rőtág', 'Brenna Ködjáró', 'Orlin Háromtoll', 'Sziléna Parázs', 'Kaddo Mélygyökér'], tech: ['Vex Arden', 'Nomi Kessler', 'Rho Tanaka-Bell', 'Juno Varga', 'Ilya Stroud', 'Kai Dorne', 'Mara Quill', 'Zed Okoro'], real: ['Kerekes Ilka', 'Bátor Vince', 'Sólyom Ágota', 'Révész Áron', 'Füzes Liza', 'Hadnagy Bálint', 'Tarján Emese', 'Csorba Dénes'] };
+  const R = {
+    goal: ['visszaszerezni valamit, amit elvettek tőle', 'megtalálni a testvérét, aki évek óta eltűnt', 'törleszteni egy tartozást, mielőtt lejár', 'bebizonyítani, hogy nem ő volt a hibás', 'eljutni egy helyre, amely egyetlen térképen sincs rajta', 'megvédeni valakit, aki erről nem tud', 'megtudni, ki áll a megbízója mögött', 'végre letelepedni valahol'],
+    strong: ['hidegvérű marad, amikor mások pánikolnak', 'bárkivel szóba elegyedik, és megjegyzi, amit hall', 'fejből ismeri a környék minden ösvényét', 'bármit megjavít, ami a keze ügyébe kerül', 'pontosan tudja, mikor kell hallgatni', 'gyorsabban tanul, mint ahogy beismeri'],
+    weak: ['nem tud nemet mondani egy jó fogadásra', 'senkiben sem bízik igazán', 'fél a mély víztől', 'túl büszke ahhoz, hogy segítséget kérjen', 'a haragja gyorsabb, mint az esze', 'gyűjt valamit, amit nem kellene'],
+    secret: ['egyszer cserben hagyott valakit, és ezt senki nem tudja', 'a neve nem az igazi neve', 'valakinek jelentést ír mindenről, amit lát', 'pontosan tudja, hol van az, amit mindenki keres', 'a hírneve egy félreértésen alapul', 'titokban hazaküldi a keresete felét'],
+    quirk: ['csomót köt egy zsinórra, ha ideges', 'mindenkinek becenevet ad', 'evés előtt mindig megszagolja az ételt', 'dúdol, amikor koncentrál', 'lépésben méri a távolságot', 'soha nem ül háttal az ajtónak'],
+  };
+  const pick = (a) => a[Math.floor(Math.random() * a.length)];
+  const st = {}, sheet = {}; let tab = 'en';
+  const opt = (id) => { const g = G.find((x) => x[0] === id), v = st[id]; return Array.isArray(v) ? v.map((i) => g[2][i]) : g[2][v]; };
+  const rollSheet = () => { const w = st.world, pool = (w <= 1 || w === 4) ? NAMES.fantasy : (w === 2 || w === 3 || w === 5) ? NAMES.tech : NAMES.real; sheet.name = pick(pool); ['goal', 'strong', 'weak', 'secret', 'quirk'].forEach((k) => { sheet[k] = pick(R[k]); }); };
+  const texts = () => {
+    const o = (id) => opt(id), moods = o('mood'), mark = o('mark');
+    const en = `${o('style')[1]} of an original character: a ${o('age')[1]} ${o('gender')[1]} ${o('race')[1]} ${o('role')[1]} in a ${o('world')[1]} setting. ${o('build')[1]} build, ${o('hair')[1]} hair${mark[1] ? ', ' + mark[1] : ''}. Wearing ${o('outfit')[1]}. Personality shown in pose and expression: ${moods.map((m) => m[1]).join(' and ')}. ${o('shot')[1]}, ${o('light')[1]}, plain uncluttered background. Consistent, coherent design, correct anatomy and hands. Original design only: not based on any existing character, franchise or real person. No text, no watermark.`;
+    const hu = `Készíts ${o('style')[2]} formájában egy eredeti karaktert: ${o('age')[2]}, ${o('gender')[2]} ${o('race')[2]} ${o('role')[2]}, a helyszín ${o('world')[2]}. Testalkata ${o('build')[2]}, haja ${o('hair')[2]}${mark[2] ? ', ismertetőjegye: ' + mark[2] : ''}. Öltözete: ${o('outfit')[2]}. A tartása és az arckifejezése ezt a jellemet mutassa: ${moods.map((m) => m[2]).join(' és ')}. Képkivágás: ${o('shot')[2]}. Fény: ${o('light')[2]}. A háttér legyen egyszerű, nyugodt. A figura legyen következetes, helyes anatómiával és kezekkel. Csak eredeti terv készüljön: ne hasonlítson létező karakterre, játék- vagy filmszereplőre, sem valós személyre. Ne legyen a képen szöveg vagy vízjel.`;
+    const story = `Írj háttértörténetet ennek a szerepjátékos karakternek, legfeljebb 200 szóban, magyarul.\n\nNév: ${sheet.name}\nVilág: ${o('world')[0]}\nFaj és szerep: ${o('race')[0].toLowerCase()} ${o('role')[0].toLowerCase()}, ${o('age')[0].toLowerCase()}\nJellem: ${moods.map((m) => m[0].toLowerCase()).join(', ')}\nCélja: ${sheet.goal}\nErőssége: ${sheet.strong}\nGyengesége: ${sheet.weak}\nTitka: ${sheet.secret}\nSzokása: ${sheet.quirk}\n\nA történet magyarázza meg, honnan ered a célja és a gyengesége, és adjon a mesélőnek két nyitva hagyott szálat. Ne legyen árva, és ne legyen tragikus múltja, hacsak külön nem kérem. Csak a megadott adatokra építs; amit hozzáteszel, azt a végén sorold fel.`;
+    const cap = (t) => t.replace(/(^|[.:] )([a-záéíóöőúüű])/g, (m, a2, b) => a2 + b.toUpperCase());
+    return { en: cap(en), hu: cap(hu), story };
+  };
+  const render = () => {
+    const o = (id) => opt(id), moods = o('mood');
+    const rows = [['Név', sheet.name, 'ch-name'], ['Ki ő?', `${o('age')[0]} ${o('race')[0].toLowerCase()} ${o('role')[0].toLowerCase()}, ${o('world')[0].toLowerCase()} világ`], ['Külső', `${o('build')[0]} testalkat, ${o('hair')[0].toLowerCase()} haj${o('mark')[1] ? ', ' + o('mark')[0].toLowerCase() : ''}; ${o('outfit')[0].toLowerCase()}`], ['Jellem', moods.map((m) => m[0]).join(', ')], ['Célja', sheet.goal], ['Erőssége', sheet.strong], ['Gyengesége', sheet.weak], ['Titka', sheet.secret], ['Szokása', sheet.quirk]];
+    q('[data-ch-sheet]').innerHTML = rows.map((r) => `<dt>${r[0]}</dt><dd${r[2] ? ` class="${r[2]}"` : ''}>${String(r[1]).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))}</dd>`).join('');
+    q('[data-ch-out]').textContent = texts()[tab];
+    root.querySelectorAll('[data-ch-tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.chTab === tab));
+    G.forEach(([id]) => root.querySelectorAll(`[data-ch-g="${id}"] button`).forEach((b, i) => b.setAttribute('aria-pressed', Array.isArray(st[id]) ? st[id].includes(i) : st[id] === i)));
+  };
+  const box = q('[data-ch-groups]');
+  G.forEach(([id, title, opts, multi]) => {
+    st[id] = multi ? [0, 2] : 0;
+    const wrap = document.createElement('div'); wrap.className = 'ch-group'; wrap.innerHTML = `<h3>${title}${multi ? ' (legfeljebb ' + multi + ')' : ''}</h3><div class="ch-chips" data-ch-g="${id}"></div>`;
+    const chips = wrap.lastChild;
+    opts.forEach((o, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o[0]; b.addEventListener('click', () => {
+      if (multi) { const a = st[id]; if (a.includes(i)) { if (a.length > 1) a.splice(a.indexOf(i), 1); } else { a.push(i); if (a.length > multi) a.shift(); } }
+      else { st[id] = i; if (id === 'world') sheet.name = pick((i <= 1 || i === 4) ? NAMES.fantasy : (i === 2 || i === 3 || i === 5) ? NAMES.tech : NAMES.real); }
+      render(); }); chips.append(b); });
+    box.append(wrap);
+  });
+  const randomAll = () => { G.forEach(([id, , opts, multi]) => { if (multi) { const a = Math.floor(Math.random() * opts.length); let b = Math.floor(Math.random() * opts.length); if (b === a) b = (a + 1) % opts.length; st[id] = [a, b]; } else st[id] = Math.floor(Math.random() * opts.length); }); rollSheet(); render(); };
+  q('[data-ch-random]').addEventListener('click', randomAll);
+  q('[data-ch-reroll]').addEventListener('click', () => { rollSheet(); render(); });
+  root.querySelectorAll('[data-ch-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.chTab; render(); }));
+  q('[data-ch-copy]').addEventListener('click', async () => { const t = q('[data-ch-out]').textContent; try { await navigator.clipboard.writeText(t); } catch (e) { const ta = document.createElement('textarea'); ta.value = t; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove(); } const n = q('[data-ch-note]'); n.textContent = 'Kimásolva. Illeszd be a képgenerátorba.'; setTimeout(() => { n.textContent = ''; }, 3500); });
+  randomAll();
+})();
+
+// Shared helpers for the click-to-build tools (Suno style, logo prompt).
+const AIK = window.AIK || (window.AIK = {});
+AIK.chips = (box, groups, st, onChange) => {
+  groups.forEach(([id, title, opts, multi, min]) => {
+    if (st[id] === undefined) st[id] = multi ? [] : 0;
+    const wrap = document.createElement('div'); wrap.className = 'ch-group';
+    wrap.innerHTML = `<h3>${title}${multi ? ' <em>(legfeljebb ' + multi + ')</em>' : ''}</h3><div class="ch-chips" data-g="${id}"></div>`;
+    const chips = wrap.lastChild;
+    opts.forEach((o, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = o[0];
+      b.addEventListener('click', () => {
+        if (multi) { const a = st[id], at = a.indexOf(i); if (at > -1) { if (a.length > (min ?? 1)) a.splice(at, 1); } else { a.push(i); if (a.length > multi) a.shift(); } }
+        else st[id] = i;
+        AIK.paint(box, groups, st); onChange();
+      });
+      chips.append(b);
+    });
+    box.append(wrap);
+  });
+  AIK.paint(box, groups, st);
+};
+AIK.paint = (box, groups, st) => groups.forEach(([id]) => box.querySelectorAll(`[data-g="${id}"] button`).forEach((b, i) => b.setAttribute('aria-pressed', Array.isArray(st[id]) ? st[id].includes(i) : st[id] === i)));
+AIK.random = (groups, st) => groups.forEach(([id, , opts, multi, min]) => {
+  if (!multi) { st[id] = Math.floor(Math.random() * opts.length); return; }
+  const n = Math.max(min ?? 1, Math.min(multi, 1 + Math.floor(Math.random() * multi))), pool = opts.map((_, i) => i).sort(() => Math.random() - 0.5);
+  st[id] = pool.slice(0, n);
+});
+AIK.copy = async (text, html) => {
+  try {
+    if (html && window.ClipboardItem) { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([text], { type: 'text/plain' }) })]); return true; }
+    await navigator.clipboard.writeText(text); return true;
+  } catch (e) {
+    const ta = document.createElement('textarea'); ta.value = text; document.body.append(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok;
+  }
+};
+AIK.flash = (el, msg) => { if (!el) return; el.textContent = msg; clearTimeout(el._t); el._t = setTimeout(() => { el.textContent = ''; }, 3500); };
+
+// AI text cleaner: markdown and AI artefacts out, Hungarian punctuation in. Runs locally on paste.
+(() => {
+  const root = document.querySelector('[data-cltool]'); if (!root) return;
+  const q = (s) => root.querySelector(s), inp = q('[data-cl-in]'), out = q('[data-cl-out]'), note = q('[data-cl-note]');
+  const opt = { mode: 'rich', dash: 'hu' };
+  let last = { text: '', html: '' };
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const count = (s, re) => (s.match(re) || []).length;
+  const inline = (s, rich) => {
+    // links, bold, italic, inline code
+    s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (rich ? `<a href="${u}">${t}</a>` : `${t} (${u})`));
+    s = s.replace(/`([^`]+)`/g, '$1');
+    s = s.replace(/(\*\*|__)(?=\S)(.+?)(?<=\S)\1/g, (m, d, t) => (rich ? `<b>${t}</b>` : t));
+    s = s.replace(/(^|[^*\w])\*(?=\S)([^*\n]+?)(?<=\S)\*(?!\*)/g, (m, a, t) => a + (rich ? `<i>${t}</i>` : t));
+    s = s.replace(/(^|[^_\w])_(?=\S)([^_\n]+?)(?<=\S)_(?![_\w])/g, (m, a, t) => a + (rich ? `<i>${t}</i>` : t));
+    return s;
+  };
+  const clean = (src) => {
+    const stats = {};
+    const fix = (key, re, rep) => { const n = count(t, re); if (n) { stats[key] = (stats[key] || 0) + n; t = t.replace(re, rep); } };
+    let t = src.replace(/\r\n?/g, '\n');
+    fix('láthatatlan karakter', /[​-‍⁠﻿]/g, '');
+    t = t.replace(/[  ]/g, ' ');
+    if (q('[data-cl-refs]').checked) {
+      fix('hivatkozásjel', /:?contentReference\[[^\]]*\](\{[^}]*\})?/g, '');
+      fix('hivatkozásjel', /【[^】]*】/g, '');
+      fix('hivatkozásjel', /\s?\[\d+(?:[,–-]\s*\d+)*\](?!\()/g, '');
+    }
+    if (q('[data-cl-emoji]').checked) fix('emoji', /[\p{Extended_Pictographic}]️?\s?/gu, '');
+    if (opt.dash === 'hu') fix('gondolatjel', /\s*—\s*/g, ' – ');
+    else if (opt.dash === 'comma') fix('gondolatjel', /\s*—\s*/g, ', ');
+    if (q('[data-cl-quotes]').checked) fix('idézőjel', /["“”„]([^"“”„\n]{1,300}?)["“”]/g, '„$1”');
+    stats['jelölés'] = count(t, /\*\*|__|^#{1,6}\s|^\s*[-*+•]\s|^\s*\|.*\|\s*$/gm);
+    const rich = opt.mode === 'rich', lines = t.split('\n'), html = [], plain = [];
+    let list = null, table = null;
+    const closeList = () => { if (list) { html.push(`<${list.tag}>${list.items.map((x) => `<li>${x}</li>`).join('')}</${list.tag}>`); list = null; } };
+    const closeTable = () => { if (table) { html.push('<table>' + table.map((r, i) => '<tr>' + r.map((c) => (i ? `<td>${c}</td>` : `<th>${c}</th>`)).join('') + '</tr>').join('') + '</table>'); table = null; } };
+    for (const raw of lines) {
+      const line = raw.replace(/\s+$/, '');
+      let m;
+      if (/^\s*\|.*\|\s*$/.test(line)) {
+        closeList();
+        if (/^\s*\|[\s:|-]+\|\s*$/.test(line)) continue; // separator row
+        const cells = line.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+        (table || (table = [])).push(cells.map((c) => inline(esc(c), true)));
+        plain.push(cells.map((c) => inline(c, false)).join('\t'));
+        continue;
+      }
+      closeTable();
+      if (/^\s*([-*_])\s*\1\s*\1[\s\1]*$/.test(line)) { closeList(); continue; } // horizontal rule
+      if ((m = line.match(/^(#{1,6})\s+(.*?)\s*#*$/))) { closeList(); const lv = Math.min(4, m[1].length + 1); html.push(`<h${lv}>${inline(esc(m[2]), true)}</h${lv}>`); plain.push(inline(m[2], false).replace(/<\/?[bi]>/g, '')); continue; }
+      if ((m = line.match(/^(\s*)([-*+•]|\d{1,3}[.)])\s+(.*)$/))) {
+        const ord = /\d/.test(m[2]), tag = ord ? 'ol' : 'ul';
+        if (!list || list.tag !== tag) { closeList(); list = { tag, items: [] }; }
+        list.items.push(inline(esc(m[3]), true));
+        plain.push((m[1].length >= 2 ? '   ' : '') + (ord ? m[2].replace(')', '.') + ' ' : '– ') + inline(m[3], false));
+        continue;
+      }
+      if ((m = line.match(/^\s*>\s?(.*)$/))) { closeList(); html.push(`<p>${inline(esc(m[1]), true)}</p>`); plain.push(inline(m[1], false)); continue; }
+      if (!line.trim()) { closeList(); if (plain.length && plain[plain.length - 1] !== '') plain.push(''); continue; }
+      closeList(); html.push(`<p>${inline(esc(line), true)}</p>`); plain.push(inline(line, false));
+    }
+    closeList(); closeTable();
+    if (!stats['jelölés']) delete stats['jelölés'];
+    const text = plain.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+    return { text, html: html.join('\n'), stats, rich };
+  };
+  const run = () => {
+    const src = inp.value;
+    if (!src.trim()) { out.innerHTML = '<p class="cl-empty">Itt jelenik meg a rendbe tett szöveg.</p>'; q('[data-cl-stats]').textContent = ''; last = { text: '', html: '' }; return; }
+    const r = clean(src); last = r;
+    if (r.rich) out.innerHTML = `<div class="cl-rich">${r.html}</div>`; else { out.innerHTML = ''; const pre = document.createElement('pre'); pre.className = 'cl-plain'; pre.textContent = r.text; out.append(pre); }
+    const parts = Object.entries(r.stats).map(([k, n]) => `${n} ${k}`);
+    q('[data-cl-stats]').textContent = parts.length ? 'Javítva: ' + parts.join(', ') : 'Nem volt mit javítani';
+  };
+  const radio = (sel, key) => root.querySelectorAll(sel + ' button').forEach((b) => b.addEventListener('click', () => { opt[key] = b.dataset.v; root.querySelectorAll(sel + ' button').forEach((x) => x.setAttribute('aria-pressed', x === b)); run(); }));
+  radio('[data-cl-mode]', 'mode'); radio('[data-cl-dash]', 'dash');
+  inp.addEventListener('input', run);
+  ['[data-cl-quotes]', '[data-cl-refs]', '[data-cl-emoji]'].forEach((s) => q(s).addEventListener('change', run));
+  q('[data-cl-copy]').addEventListener('click', async () => {
+    if (!last.text) { AIK.flash(note, 'Előbb illessz be szöveget.'); return; }
+    const html = last.rich ? `<div style="font-family:Calibri,Arial,sans-serif">${last.html}</div>` : null;
+    const ok = await AIK.copy(last.text, html);
+    AIK.flash(note, ok ? (last.rich ? 'Kimásolva formázva. Illeszd be Wordbe vagy e-mailbe.' : 'Kimásolva.') : 'Nem sikerült másolni; jelöld ki és másold kézzel.');
+  });
+  q('[data-cl-clear]').addEventListener('click', () => { inp.value = ''; run(); inp.focus(); });
+})();
+
+// Suno style builder: pick genre, era, mood, tempo, instruments and voice; get an English style line.
+(() => {
+  const root = document.querySelector('[data-sutool]'); if (!root) return;
+  const q = (s) => root.querySelector(s);
+  const G = [
+    ['genre', 'Műfaj', [['Pop', 'pop'], ['Rock', 'rock'], ['Indie', 'indie'], ['Elektronikus', 'electronic'], ['Hip-hop', 'hip-hop'], ['R&B', 'r&b'], ['Jazz', 'jazz'], ['Folk', 'folk'], ['Country', 'country'], ['Metal', 'metal'], ['Lo-fi', 'lo-fi'], ['Szintipop', 'synth-pop'], ['Disco, funk', 'disco funk'], ['Reggae', 'reggae'], ['Filmzene', 'cinematic score'], ['Klasszikus', 'classical'], ['Magyar népzenei elemek', 'hungarian folk influences']], 2],
+    ['era', 'Korszak', [['Mai', 'modern'], ['2010-es évek', '2010s'], ['2000-es évek', '2000s'], ['90-es évek', '90s'], ['80-as évek', '80s'], ['70-es évek', '70s'], ['60-as évek', '60s']]],
+    ['mood', 'Hangulat', [['Vidám', 'uplifting'], ['Melankolikus', 'melancholic'], ['Energikus', 'energetic'], ['Nyugodt', 'calm'], ['Romantikus', 'romantic'], ['Sötét', 'dark'], ['Reményteli', 'hopeful'], ['Nosztalgikus', 'nostalgic'], ['Epikus', 'epic'], ['Játékos', 'playful'], ['Álmodozó', 'dreamy']], 2],
+    ['tempo', 'Tempó', [['Lassú', 'slow tempo, 70 BPM'], ['Közepes', 'mid-tempo, 95 BPM'], ['Pörgős', 'upbeat, 118 BPM'], ['Gyors', 'fast, 140 BPM'], ['Nagyon gyors', 'very fast, 170 BPM']]],
+    ['inst', 'Hangszerek', [['Akusztikus gitár', 'acoustic guitar'], ['Elektromos gitár', 'clean electric guitar'], ['Torzított gitár', 'distorted electric guitar'], ['Zongora', 'piano'], ['Szintetizátor', 'analog synths'], ['Vonósok', 'strings'], ['Rézfúvósok', 'brass section'], ['Basszusgitár', 'bass guitar'], ['Élő dob', 'live drums'], ['Elektronikus dob', 'electronic drums'], ['808 basszus', '808 bass'], ['Hegedű', 'violin'], ['Harmonika', 'accordion'], ['Cimbalom', 'cimbalom'], ['Szaxofon', 'saxophone']], 4],
+    ['voice', 'Ének', [['Női ének', 'female vocals'], ['Férfi ének', 'male vocals'], ['Duett', 'male and female duet'], ['Kórus', 'choir vocals'], ['Nincs ének', 'instrumental, no vocals']]],
+    ['vstyle', 'Énekstílus', [['Lágy', 'soft'], ['Erőteljes', 'powerful'], ['Rekedtes', 'raspy'], ['Suttogós', 'breathy'], ['Falzett', 'falsetto'], ['Rap', 'rap']]],
+    ['prod', 'Hangzás', [['Letisztult stúdió', 'polished studio production'], ['Lo-fi, meleg', 'warm lo-fi texture'], ['Élő, zenekari', 'live band feel'], ['Analóg szalag', 'vintage analog tape sound'], ['Nagy, filmes', 'big cinematic mix'], ['Minimalista', 'minimal arrangement']]],
+    ['avoid', 'Kerülendő', [['Torzított gitár', 'distorted guitar'], ['Autotune', 'autotune'], ['Elektronikus dob', 'electronic drums'], ['Hosszú intro', 'long intro'], ['Kiabálós ének', 'screaming vocals'], ['EDM drop', 'edm drop']], 3, 0],
+  ];
+  const DEF = { genre: [0], era: 0, mood: [0], tempo: 2, inst: [0, 7], voice: 0, vstyle: 0, prod: 0, avoid: [] };
+  const st = JSON.parse(JSON.stringify(DEF));
+  const pick = (id) => { const g = G.find((x) => x[0] === id), v = st[id]; return Array.isArray(v) ? v.map((i) => g[2][i]) : [g[2][v]]; };
+  const render = () => {
+    const genre = pick('genre'), mood = pick('mood'), inst = pick('inst'), voice = pick('voice')[0], instr = /instrumental/.test(voice[1]);
+    const parts = [
+      [pick('era')[0][1] === 'modern' ? '' : pick('era')[0][1], genre.map((x) => x[1]).join(' ')].filter(Boolean).join(' '),
+      mood.map((x) => x[1]).join(' and '),
+      pick('tempo')[0][1],
+      inst.map((x) => x[1]).join(', '),
+      instr ? voice[1] : `${pick('vstyle')[0][1]} ${voice[1]}`,
+      pick('prod')[0][1],
+    ].filter(Boolean);
+    const avoid = pick('avoid').filter((a) => !inst.some((i) => i[1].includes(a[1].split(' ')[0]) && a[1] !== 'long intro'));
+    let style = parts.join(', ');
+    if (avoid.length) style += ', no ' + avoid.map((a) => a[1]).join(', no ');
+    q('[data-su-out]').textContent = style;
+    const sum = `${genre.map((x) => x[0]).join(' és ')}, ${pick('era')[0][0].toLowerCase()} hangzással; ${mood.map((x) => x[0].toLowerCase()).join(', ')}, ${pick('tempo')[0][0].toLowerCase()} tempó. Hangszerek: ${inst.map((x) => x[0].toLowerCase()).join(', ')}. ${instr ? 'Ének nélkül.' : voice[0] + ', ' + pick('vstyle')[0][0].toLowerCase() + ' előadásban.'} Hangzás: ${pick('prod')[0][0].toLowerCase()}.${avoid.length ? ' Kerülendő: ' + avoid.map((a) => a[0].toLowerCase()).join(', ') + '.' : ''}`;
+    q('[data-su-sum]').textContent = sum;
+    q('[data-su-struct]').textContent = instr ? '[Intro]\n[Theme]\n[Build]\n[Main Theme]\n[Bridge]\n[Main Theme]\n[Outro]' : '[Intro]\n[Verse 1]\n(első versszak ide)\n[Pre-Chorus]\n[Chorus]\n(refrén ide)\n[Verse 2]\n[Chorus]\n[Bridge]\n[Chorus]\n[Outro]';
+  };
+  AIK.chips(q('[data-su-groups]'), G, st, render);
+  q('[data-su-random]').addEventListener('click', () => { AIK.random(G, st); st.avoid = []; AIK.paint(root, G, st); render(); });
+  q('[data-su-reset]').addEventListener('click', () => { Object.assign(st, JSON.parse(JSON.stringify(DEF))); AIK.paint(root, G, st); render(); });
+  q('[data-su-copy]').addEventListener('click', async () => AIK.flash(q('[data-su-note]'), (await AIK.copy(q('[data-su-out]').textContent)) ? 'Kimásolva. Illeszd be a Suno Style mezőjébe.' : 'Nem sikerült másolni.'));
+  q('[data-su-copy2]').addEventListener('click', async () => AIK.flash(q('[data-su-note]'), (await AIK.copy(q('[data-su-struct]').textContent)) ? 'Szerkezet kimásolva.' : 'Nem sikerült másolni.'));
+  render();
+})();
+
+// Logo prompt builder: click the brief together, get an image prompt for a simple, original logo.
+(() => {
+  const root = document.querySelector('[data-lgtool]'); if (!root) return;
+  const q = (s) => root.querySelector(s);
+  const G = [
+    ['ind', 'Iparág', [['Kávézó, étterem', 'café and restaurant', 'kávézó, étterem'], ['Szépség, kozmetika', 'beauty salon', 'szépségszalon'], ['Egészség', 'health clinic', 'egészségügyi szolgáltatás'], ['Építőipar, szerelő', 'construction and repair services', 'építőipari és szerelő szolgáltatás'], ['IT, szoftver', 'software company', 'szoftvercég'], ['Pénzügy, könyvelés', 'accounting firm', 'könyvelőiroda'], ['Oktatás', 'education and tutoring', 'oktatás'], ['Divat', 'fashion brand', 'divatmárka'], ['Sport, fitnesz', 'fitness studio', 'fitneszstúdió'], ['Autó', 'car service', 'autós szolgáltatás'], ['Kisállat', 'pet care', 'kisállatos szolgáltatás'], ['Kézműves, webshop', 'handmade goods shop', 'kézműves webshop'], ['Ingatlan', 'real estate agency', 'ingatlaniroda'], ['Utazás', 'travel agency', 'utazási iroda']]],
+    ['type', 'Logó típusa', [['Betűlogó (csak a név)', 'wordmark logo made only of the brand name in distinctive lettering', 'betűlogó, csak a név, jellegzetes betűkkel', true], ['Monogram', 'monogram logo built from the initials', 'monogram a kezdőbetűkből', true], ['Ikon és név', 'combination mark: a simple symbol with the brand name next to it', 'kombinált logó: egyszerű jel, mellette a név', true], ['Csak ikon', 'standalone symbol without any text', 'önálló jel, szöveg nélkül', false], ['Embléma, jelvény', 'emblem badge logo with the name inside the shape', 'embléma, a név a formán belül', true], ['Kabalafigura', 'friendly mascot logo character, simple', 'egyszerű, barátságos kabalafigura', false]]],
+    ['style', 'Stílus', [['Minimalista', 'minimalist', 'minimalista'], ['Geometrikus', 'geometric', 'geometrikus'], ['Kézzel rajzolt', 'hand-drawn', 'kézzel rajzolt hatású'], ['Retró', 'retro vintage', 'retró'], ['Elegáns, luxus', 'elegant luxury', 'elegáns, prémium'], ['Játékos', 'playful', 'játékos'], ['Modern technológiai', 'modern tech', 'modern, technológiai'], ['Organikus', 'organic natural', 'organikus, természetes']]],
+    ['shape', 'Forma', [['Szabad forma', 'free-form', 'szabad forma'], ['Kör', 'circular', 'kör alakú'], ['Négyzet', 'square', 'négyzetes'], ['Pajzs', 'shield-shaped', 'pajzs alakú'], ['Vízszintes elrendezés', 'horizontal layout', 'vízszintes elrendezésű']]],
+    ['col', 'Színek', [['Fekete-fehér', 'black and white only', 'csak fekete és fehér'], ['Narancs és fekete', 'orange and near-black', 'narancs és majdnem fekete'], ['Mélykék', 'deep blue and white', 'mélykék és fehér'], ['Zöld', 'forest green and cream', 'erdőzöld és krémszín'], ['Bordó és arany', 'burgundy and muted gold', 'bordó és tompa arany'], ['Pasztell', 'soft pastel tones', 'lágy pasztell'], ['Élénk', 'bold vibrant colours', 'élénk, merész színek'], ['Szürke árnyalatok', 'shades of grey', 'szürke árnyalatok']]],
+    ['mood', 'Hangulat', [['Megbízható', 'trustworthy', 'megbízható'], ['Barátságos', 'friendly', 'barátságos'], ['Prémium', 'premium', 'prémium'], ['Merész', 'bold', 'merész'], ['Nyugodt', 'calm', 'nyugodt'], ['Vidám', 'cheerful', 'vidám'], ['Hagyományos', 'traditional', 'hagyományos'], ['Innovatív', 'innovative', 'innovatív']], 2],
+    ['out', 'Mit kérsz?', [['Egy logót', 'a single logo', 'egyetlen logó'], ['Négy változatot', 'four different logo concepts on one sheet, numbered 1 to 4', 'négy különböző logóötlet egy lapon, 1-től 4-ig számozva']]],
+  ];
+  const st = { ind: 0, type: 2, style: 0, shape: 0, col: 1, mood: [0, 1], out: 1 }; let tab = 'en';
+  const o = (id) => { const g = G.find((x) => x[0] === id), v = st[id]; return Array.isArray(v) ? v.map((i) => g[2][i]) : g[2][v]; };
+  const render = () => {
+    const name = q('[data-lg-name]').value.trim().replace(/["“”„]/g, ''), type = o('type'), withText = type[3] && name, mood = o('mood');
+    const en = `Design ${o('out')[1]} for a ${o('ind')[1]}${name ? ` called "${name}"` : ''}. Logo type: ${type[1]}${withText ? `, the text reads exactly "${name}" in clean, correctly spelled lettering` : ''}. Style: ${o('style')[1]}, ${o('shape')[1]}. Colours: ${o('col')[1]}. The logo should feel ${mood.map((m) => m[1]).join(' and ')}. Flat vector style, simple bold shapes, strong silhouette, generous spacing; it must stay recognisable at small sizes and in a single colour. Plain white background, centred, no mockup, no 3D, no photorealism, no extra text or taglines. Original design only: it must not resemble any existing brand, logo or trademark.`;
+    const hu = `Tervezz ${o('out')[2]} egy ${o('ind')[2]} számára${name ? `, a neve „${name}”` : ''}. Logó típusa: ${type[2]}${withText ? `; a szöveg pontosan így szerepeljen, helyesen írva: „${name}”` : ''}. Stílus: ${o('style')[2]}, ${o('shape')[2]}. Színek: ${o('col')[2]}. A logó hasson ${mood.map((m) => m[2]).join(' és ')} benyomást keltőnek. Lapos, vektoros stílus, egyszerű, erős formák, jól felismerhető sziluett, levegős elrendezés; kicsiben és egyszínűen is felismerhető maradjon. Sima fehér háttér, középre igazítva, látványterv (mockup), 3D és fotórealisztikus hatás nélkül, további szöveg vagy szlogen nélkül. Csak eredeti terv készüljön, ne hasonlítson létező márkára, logóra vagy védjegyre.`;
+    q('[data-lg-out]').textContent = tab === 'en' ? en : hu;
+    root.querySelectorAll('[data-lg-tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.lgTab === tab));
+    const tips = [];
+    if (type[3] && !name) tips.push('Ehhez a logótípushoz név is kell: írd be fent, vagy válassz „Csak ikon” típust.');
+    if (withText) tips.push('A képgenerátorok gyakran elírják a feliratot. Ha hibás, kérd ugyanezt szöveg nélkül, és a nevet utólag írd mellé egy szerkesztőben.');
+    tips.push('A legjobb ötletet töltsd vissza a képgenerátorba, és kérj belőle fekete-fehér és nagyon kicsi változatot: így látod, kibírja-e a használatot.');
+    tips.push('Az angol prompt a legtöbb képgenerátorban pontosabb eredményt ad.');
+    q('[data-lg-tips]').innerHTML = tips.map((t) => `<li>${t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))}</li>`).join('');
+  };
+  AIK.chips(q('[data-lg-groups]'), G, st, render);
+  q('[data-lg-name]').addEventListener('input', render);
+  root.querySelectorAll('[data-lg-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.lgTab; render(); }));
+  q('[data-lg-random]').addEventListener('click', () => { AIK.random(G, st); AIK.paint(root, G, st); render(); });
+  q('[data-lg-copy]').addEventListener('click', async () => AIK.flash(q('[data-lg-note]'), (await AIK.copy(q('[data-lg-out]').textContent)) ? 'Kimásolva. Illeszd be a képgenerátorba.' : 'Nem sikerült másolni.'));
+  render();
+})();
+
+// Colour palette generator: five harmonious colours, lockable, with contrast hints and exports.
+(() => {
+  const root = document.querySelector('[data-pltool]'); if (!root) return;
+  const q = (s) => root.querySelector(s), note = q('[data-pl-note]');
+  const HARM = [['analog', 'Analóg'], ['comp', 'Komplementer'], ['triad', 'Triád'], ['split', 'Osztott komplementer'], ['mono', 'Monokróm'], ['rand', 'Véletlen']];
+  let harm = 'analog';
+  const cols = Array.from({ length: 5 }, () => ({ h: 0, s: 0, l: 0, lock: false }));
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), rnd = (a, b) => a + Math.random() * (b - a), wrap = (h) => ((h % 360) + 360) % 360;
+  const hsl2hex = (h, s, l) => { s /= 100; l /= 100; const k = (n) => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = (n) => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1))); return '#' + [f(0), f(8), f(4)].map((x) => Math.round(x * 255).toString(16).padStart(2, '0')).join('').toUpperCase(); };
+  const hex2hsl = (hex) => { let [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255); const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2; let h = 0, s = 0; if (mx !== mn) { const d = mx - mn; s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn); h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; h *= 60; } return { h, s: s * 100, l: l * 100 }; };
+  const lum = (hex) => { const c = [1, 3, 5].map((i) => { const v = parseInt(hex.slice(i, i + 2), 16) / 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+  const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  let base = hex2hsl(q('[data-pl-base]').value);
+  const gen = (fresh) => {
+    if (fresh) base = { h: rnd(0, 360), s: rnd(45, 85), l: rnd(42, 60) };
+    const b = base, S = clamp(b.s, 25, 95);
+    const plan = {
+      analog: [[-40, -12, -22], [-20, -4, -8], [0, 0, 0], [20, -6, 12], [40, -14, 26]],
+      comp: [[0, 0, -26], [0, 0, 0], [0, -30, 34], [180, -6, 0], [180, -10, -22]],
+      triad: [[0, 0, 0], [120, -8, 4], [240, -8, -4], [0, -40, 36], [0, -10, -30]],
+      split: [[0, 0, 0], [150, -6, 2], [210, -6, -2], [0, -35, 34], [0, -5, -28]],
+      mono: [[0, 0, -34], [0, 0, -16], [0, 0, 0], [0, -10, 18], [0, -25, 34]],
+    }[harm];
+    cols.forEach((c, i) => {
+      if (c.lock) return;
+      if (harm === 'rand') { c.h = rnd(0, 360); c.s = rnd(35, 85); c.l = rnd(20, 85); return; }
+      const [dh, ds, dl] = plan[i]; c.h = wrap(b.h + dh + rnd(-4, 4)); c.s = clamp(S + ds + rnd(-5, 5), 8, 96); c.l = clamp(b.l + dl + rnd(-3, 3), 8, 94);
+    });
+    paint();
+  };
+  const hexes = () => cols.map((c) => hsl2hex(c.h, c.s, c.l));
+  const paint = () => {
+    const box = q('[data-pl-sw]'); box.innerHTML = '';
+    hexes().forEach((hex, i) => {
+      const wr = ratio(hex, '#FFFFFF'), br = ratio(hex, '#000000'), ink = wr >= br ? '#FFFFFF' : '#000000', best = Math.max(wr, br);
+      const el = document.createElement('div'); el.className = 'pl-sw'; el.style.background = hex; el.style.color = ink;
+      el.innerHTML = `<button type="button" class="pl-lock" aria-pressed="${cols[i].lock}" aria-label="${cols[i].lock ? 'Feloldás' : 'Rögzítés'}" title="${cols[i].lock ? 'Rögzítve' : 'Rögzítés'}">${cols[i].lock ? '🔒' : '🔓'}</button><button type="button" class="pl-hex" title="Másolás">${hex}</button><span class="pl-rgb">${['R', 'G', 'B'].map((k, j) => k + ' ' + parseInt(hex.slice(1 + j * 2, 3 + j * 2), 16)).join(' · ')}</span><span class="pl-ct">${ink === '#FFFFFF' ? 'Fehér' : 'Fekete'} szöveg ${best.toFixed(1).replace('.', ',')}:1${best >= 4.5 ? ' ✓' : ''}</span>`;
+      el.querySelector('.pl-lock').addEventListener('click', () => { cols[i].lock = !cols[i].lock; paint(); });
+      el.querySelector('.pl-hex').addEventListener('click', async () => AIK.flash(note, (await AIK.copy(hex)) ? hex + ' kimásolva.' : 'Nem sikerült másolni.'));
+      box.append(el);
+    });
+    const sorted = [...hexes()].sort((a, b) => lum(a) - lum(b));
+    q('[data-pl-bg]').href = '/hatter-generator/?c=' + [sorted[0], sorted[2], sorted[3], sorted[4]].map((h) => h.slice(1)).join(',');
+  };
+  const hb = q('[data-pl-harm]');
+  HARM.forEach(([id, name]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = name; b.setAttribute('aria-pressed', id === harm); b.addEventListener('click', () => { harm = id; hb.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b)); gen(false); }); hb.append(b); });
+  q('[data-pl-base]').addEventListener('input', (e) => { base = hex2hsl(e.target.value); gen(false); });
+  q('[data-pl-new]').addEventListener('click', () => gen(true));
+  document.addEventListener('keydown', (e) => { if (e.code === 'Space' && !/INPUT|TEXTAREA|SELECT|BUTTON/.test(document.activeElement.tagName)) { e.preventDefault(); gen(true); } });
+  q('[data-pl-css]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy(':root {\n' + hexes().map((h, i) => `  --szin-${i + 1}: ${h};`).join('\n') + '\n}')) ? 'CSS-változók kimásolva.' : 'Nem sikerült másolni.'));
+  q('[data-pl-list]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy(hexes().join(', '))) ? 'Színkódok kimásolva.' : 'Nem sikerült másolni.'));
+  q('[data-pl-prompt]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy('Use only this colour palette: ' + hexes().join(', ') + '.')) ? 'Promptsor kimásolva, tedd a képprompt végére.' : 'Nem sikerült másolni.'));
+  gen(false);
+})();

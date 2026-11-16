@@ -73,3 +73,4 @@ tool_tips:
 follow_ups:
   - "Írd át a 2. nyitást úgy, hogy még személyesebb legyen, de ne hosszabb."
   - "Adj három átkötő mondatot, amellyel a nyitásból az első diára lépek."
+core_fields: ["ÜZENET", "KÖZÖNSÉG", "CÉL"]

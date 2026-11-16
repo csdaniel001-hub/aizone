@@ -57,3 +57,4 @@ pitfalls:
 follow_ups:
   - "Elolvastam a következő öt fejezetet. Kérdezz ki belőle úgy, hogy nem árulod el a folytatást."
   - "Magyarázd el röviden a mű történelmi hátterét: mi történt Magyarországon 1848-49-ben?"
+core_fields: ["MŰ", "HOL TARTOK"]

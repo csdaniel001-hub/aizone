@@ -58,3 +58,4 @@ pitfalls:
 follow_ups:
   - "Játsszuk el: te vagy a kolléga, védekezően reagálsz. Egyszerre egy megszólalás, a végén adj visszajelzést arról, hogyan vezettem a beszélgetést."
   - "Írj egy rövid, tényszerű összefoglaló e-mailt a megállapodásról, amit a beszélgetés után küldhetek."
+core_fields: ["MEGFIGYELT VISELKEDÉS", "HATÁS", "CÉL"]

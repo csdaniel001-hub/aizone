@@ -83,3 +83,4 @@ tool_tips:
 follow_ups:
   - "Írd meg ugyanebben a hangnemben a Rólam oldalt, 150 szóban."
   - "Írj öt gyakori kérdést és választ az oldal aljára."
+core_fields: ["VÁLLALKOZÁS", "ERŐSSÉGEK", "CÉL"]

@@ -89,6 +89,14 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     <span class="today-go">{{ ui.icon('play') }}Kitöltöm</span>
   </a>
 </section>
+<section class="section section--ruled kits-home">
+  <div class="section-head" data-label="Eszközök"><h2>Ingyenes eszközök, <span class="h-dim">regisztráció nélkül</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
+  <div class="kit-marquee" data-marquee>
+    <ul class="kit-track">
+      {% for pass in [0, 1] %}{% for k in kits %}<li{% if pass %} aria-hidden="true"{% endif %}><a class="kit-chip" href="{{ k.url }}"{% if pass %} tabindex="-1"{% endif %}><span class="kit-ico">{{ ui.icon(k.icon) }}</span><span class="kit-chip-t"><strong>{{ k.title }}{% if k.isNew %}<span class="kit-new">új</span>{% endif %}</strong><em>{{ k.line }}</em></span></a></li>{% endfor %}{% endfor %}
+    </ul>
+  </div>
+</section>
 <section class="section section--ruled">
   <div class="section-head" data-label="Válogatások"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
   <ul class="who-list">{% for c in library.collections %}<li><a href="{{ c.url }}">{{ c.short or c.title }}</a></li>{% endfor %}</ul>

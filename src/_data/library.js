@@ -29,7 +29,21 @@ export default function () {
         // The sample works from material that is not shown here (the user's mailbox, an attached file, pasted code),
         // so the details in it are invented stand-ins. The page says so under the sample.
         exampleStandIn: !!p.example_output && (p.slug.startsWith('copilot-') || (p.example_input || []).some((e) => /^\(|csatolva\)|lásd a (csatolt|beillesztett)/.test(String(e.value)))),
+        // Fields the visitor really has to fill in; the rest are shown as optional and may stay empty.
+        // Set core_fields in the prompt file to choose them by hand. Otherwise: the first field, any field that
+        // stands alone on its own line (pasted material), and fields whose name says they carry the material.
+        core: (() => {
+          const all = placeholders(p.prompt).map((f) => (typeof f === 'string' ? f : f.name || f.key || f.field));
+          if (Array.isArray(p.core_fields) && p.core_fields.length) return p.core_fields.filter((f) => all.includes(f));
+          if (all.length <= 3 || p.category === 'kepgeneralas') return all; // an image prompt needs every descriptor
+          const alone = new Set([...String(p.prompt).matchAll(/^\s*\[([^\[\]\n]+)\]\s*$/gm)].map((m) => m[1]));
+          const MATERIAL = /^(KÓD|LEVELEZÉS|LEVÉL|JEGYZET\S*|SZÖVEG\S*|ESSZÉ|VÉLEMÉNYEK|VÁLASZOK|KULCSSZAVAK|FELADAT|KÉRDÉS\S*|ANYAG|TÉNYEK|EREDMÉNYEK|HIBA|KÉPLET|AJÁNLATOK|DALSZÖVEG|ÁLLÍTÁSOK|TALÁLATOK|OLDALADATOK|TÁBLÁK|TÉTEL|ÜZENET|KÍVÁNSÁG\S*|MI ZAVAR|ELAKADÁS|PANASZ|TEENDŐK|TÖRTÉNETEK|EMLÉKEK|ESEMÉNYEK|HELYZET|KÉRÉS|ÖTLET\S*|CÉL|ÜGYFÉL ÜZENETE|ÉRTÉKELÉS SZÖVEGE|A KIFOGÁS SZÓ SZERINT|KIFOGÁSOK|DIÁK|ADATOK|CRM ADATOK)$/;
+          const picked = all.filter((f, i) => i === 0 || alone.has(f) || MATERIAL.test(f)).slice(0, 3);
+          if (picked.length < 2) picked.push(all[1]);
+          return all.filter((f) => picked.includes(f));
+        })(),
         examplePartial: (() => {
+
           const out = p.example_output || ''; if (!out) return false;
           if (/\(részlet\)/i.test(out)) return true;
           const asked = new Set([...String(p.prompt).matchAll(/^\s*(\d{1,2})\.\s/gm)].map((m) => +m[1]));

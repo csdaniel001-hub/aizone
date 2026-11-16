@@ -78,3 +78,4 @@ tool_tips:
 follow_ups:
   - "Írd meg a 2. és az 5. dia előadói jegyzetét, 40-40 másodpercre."
   - "Alakítsd át ötdiás, e-mailben küldhető rövid változattá."
+core_fields: ["VÁLLALKOZÁS", "KÖZÖNSÉG ÉS KÉRÉS", "EREDMÉNYEK"]

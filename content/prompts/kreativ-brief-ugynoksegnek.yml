@@ -84,3 +84,4 @@ pitfalls:
 follow_ups:
 - Írj értékelő szempontsort, amellyel a beérkező kreatív ötleteket a briefhez mérem.
 - Rövidítsd a briefet egy bekezdésre, amelyet szóban elmondok az indító megbeszélésen.
+core_fields: ["MÁRKA ÉS TERMÉK", "ÜZLETI HELYZET", "CÉL"]

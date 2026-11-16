@@ -58,3 +58,4 @@ pitfalls:
 follow_ups:
   - "Rövidítsd le egy percre, a macskás történet maradjon."
   - "Írj belőle visszafogottabb változatot, humor nélkül."
+core_fields: ["ALKALOM", "KAPCSOLAT", "TÖRTÉNETEK"]

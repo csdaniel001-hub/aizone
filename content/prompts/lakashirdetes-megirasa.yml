@@ -66,3 +66,4 @@ pitfalls:
 follow_ups:
   - "Írd meg rövidebben, 60 szóban, közösségi csoportba."
   - "Milyen kérdéseket tegyek fel a jelentkezőknek, mielőtt megmutatom a lakást?"
+core_fields: ["INGATLAN", "ADATOK", "FELTÉTELEK"]

@@ -60,3 +60,4 @@ pitfalls:
 follow_ups:
   - "Írj egy utánkövető e-mailt 5 nappal későbbre, legfeljebb 50 szóban, új információval, nem csak emlékeztetővel."
   - "Írd át LinkedIn-üzenetnek, legfeljebb 300 karakterben."
+core_fields: ["CÍMZETT", "AJÁNLAT", "KÉRÉS"]

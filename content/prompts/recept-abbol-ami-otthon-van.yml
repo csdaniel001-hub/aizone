@@ -53,3 +53,4 @@ pitfalls:
 follow_ups:
   - "Írd meg a második ötlet receptjét is."
   - "Hogyan lehet ebből holnapra ebédet vinni, és mivel frissítsem fel?"
+core_fields: ["ALAPANYAGOK", "KERETEK"]

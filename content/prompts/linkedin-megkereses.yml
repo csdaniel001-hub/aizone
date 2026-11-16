@@ -47,3 +47,4 @@ pitfalls:
 follow_ups:
   - "Írd meg magázódva, visszafogottabb hangon."
   - "Mit válaszoljak, ha azt írja: „Küldj egy ajánlatot”?"
+core_fields: ["CÍMZETT", "AMIT KÍNÁLOK"]

@@ -59,3 +59,4 @@ pitfalls:
 follow_ups:
   - "Érvelj a legerősebben az ajánlásod ellen, mintha te lennél a szkeptikus tulajdonos."
   - "Írd meg a memó 5 mondatos szóbeli változatát a megbeszélés elejére."
+core_fields: ["DÖNTÉS", "LEHETŐSÉGEK", "TÉNYEK"]

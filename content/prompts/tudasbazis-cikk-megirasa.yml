@@ -71,3 +71,4 @@ pitfalls:
 follow_ups:
   - "Írj a cikkből egy háromsoros változatot, amit az ügyintéző chatben elküldhet."
   - "Milyen képernyőképek kellenek a cikkhez, és mit jelöljek rajtuk?"
+core_fields: ["TERMÉK", "ÜGYFÉL CÉLJA", "BELSŐ JEGYZET"]

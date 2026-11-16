@@ -60,3 +60,4 @@ pitfalls:
 follow_ups:
   - "Készíts ebből egyszerű Excel-táblát képletekkel, amit havonta kitölthetek."
   - "Hogyan változik a kép, ha a lakbér jövő hónaptól 15 000 forinttal nő?"
+core_fields: ["BEVÉTEL", "FIX KIADÁSOK", "VÁLTOZÓ KIADÁSOK"]

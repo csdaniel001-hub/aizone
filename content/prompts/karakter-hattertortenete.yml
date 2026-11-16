@@ -70,3 +70,4 @@ tool_tips:
 follow_ups:
   - "Írj öt mondatot, amit a karakter jellemzően mondana, különböző helyzetekben."
   - "Hogyan változhat a karakter a kampány során? Adj két lehetséges ívet."
+core_fields: ["VILÁG", "KARAKTER"]

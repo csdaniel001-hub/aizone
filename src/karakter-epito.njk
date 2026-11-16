@@ -1,0 +1,43 @@
+---
+layout: base.njk
+permalink: /karakter-epito/
+pageType: page
+title: "Karakterépítő: AI-prompt és karakterlap kattintással"
+description: "Ingyenes karakterépítő magyarul: válaszd ki a világot, a fajt, a szerepet és a stílust, és kész képgeneráló promptot meg karakterlapot kapsz. Egy gombbal véletlen karakter is kérhető."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Karakterépítő', url: '/karakter-epito/' }], site.url) }}
+<h1>Karakterépítő</h1>
+<p class="lead">Rakd össze a karakteredet kattintással, gépelés nélkül. A végén kész képgeneráló promptot kapsz magyarul és angolul, mellé egy karakterlapot névvel, céllal és titokkal. Ha nincs ötleted, a kocka dob helyetted.</p>
+
+<div class="chtool" data-chtool>
+  <div class="chtool-side">
+    <div class="ch-top"><button type="button" class="btn btn--primary" data-ch-random>Véletlen karakter</button><button type="button" class="mod" data-ch-reroll>Csak a lapot dobd újra</button></div>
+    <div data-ch-groups></div>
+  </div>
+  <div class="chtool-main">
+    <div class="ch-card">
+      <p class="sec-no sec-no--row"><b>/ 01</b><span>Karakterlap</span><i></i></p>
+      <dl class="ch-sheet" data-ch-sheet></dl>
+    </div>
+    <div class="ch-card ch-card--dark">
+      <div class="ch-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-ch-tab="en">Képprompt angolul</button><button type="button" role="tab" aria-selected="false" data-ch-tab="hu">Képprompt magyarul</button><button type="button" role="tab" aria-selected="false" data-ch-tab="story">Háttértörténet-prompt</button></div>
+      <pre class="ch-out" data-ch-out></pre>
+      <div class="ch-actions"><button type="button" class="btn btn--primary" data-ch-copy>Prompt másolása</button><span class="ch-note" data-ch-note></span></div>
+    </div>
+    <p class="bg-hint">A képet nem ez az oldal rajzolja: a promptot másold be egy képgenerátorba (például a ChatGPT-be, a Geminibe vagy a Midjourney-be). A képgenerátorok az angol leírást általában pontosabban követik, ezért az angol változat az alapértelmezett.</p>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Mire jó?</h2>
+  <ul>
+    <li><strong>Asztali szerepjátékhoz:</strong> új játékos karakter vagy mesélői szereplő percek alatt, képpel.</li>
+    <li><strong>Íráshoz:</strong> mellékszereplő, akinek van célja, gyengesége és titka, nem csak külseje.</li>
+    <li><strong>Játékfejlesztéshez és illusztrációhoz:</strong> egységes leírás, amelyből több nézet is kérhető.</li>
+  </ul>
+  <h2>Hogyan lesz belőle következetes karakter?</h2>
+  <p>Válaszd a „Karakterlap több nézetből” képkivágást, és az első jó képet töltsd vissza a képgenerátorba referenciaként. Részletesen a <a href="/promptok/karakterlap-tobb-nezetbol/">Karakterlap több nézetből</a> és a <a href="/promptok/karakter-hattertortenete/">Karakter háttértörténete</a> prompt segít tovább.</p>
+  <h2>Mire figyelj?</h2>
+  <p>A prompt minden esetben kitalált, eredeti karaktert kér. Ne írj bele létező személyt vagy védett figurát: valós emberről csak az ő beleegyezésével készíts képet, ismert karaktert pedig a képgenerátorok többnyire el is utasítanak.</p>
+</section>

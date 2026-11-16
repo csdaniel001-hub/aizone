@@ -74,3 +74,4 @@ tool_tips:
 follow_ups:
   - "Két napja nem válaszolt. Írj egy rövid, nem tolakodó utánkövető üzenetet."
   - "Az autó közben elkelt. Írd meg a választ úgy, hogy felajánlok egy hasonlót."
+core_fields: ["ÜZENET", "AUTÓ", "ELÉRHETŐSÉG"]

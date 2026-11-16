@@ -65,3 +65,4 @@ pitfalls:
 follow_ups:
   - "Rövidítsd le három sorra, csevegőüzenetnek."
   - "Írd át úgy, hogy egy ügyfélszolgálatos is megértse."
+core_fields: ["TAPASZTALAT", "LÉPÉSEK"]

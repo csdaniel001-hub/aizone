@@ -65,3 +65,4 @@ pitfalls:
 follow_ups:
   - "Írj még egy versszakot a nyaralásokról."
   - "Tedd az egészet viccesebbé, de maradjon szeretetteljes."
+core_fields: ["DAL", "ALKALOM", "SZTORIK"]

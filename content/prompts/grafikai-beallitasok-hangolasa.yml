@@ -67,3 +67,4 @@ tool_tips:
 follow_ups:
   - "A mérés eredménye: [SZÁMOK]. Mi a következő lépés?"
   - "Laptopon játszom: mit állítsak be a melegedés és a zaj miatt?"
+core_fields: ["GÉP", "JELENLEGI ÁLLAPOT", "PROBLÉMA"]

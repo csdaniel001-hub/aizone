@@ -59,3 +59,4 @@ tool_tips:
 follow_ups:
   - "A kérdésekre a válaszom: 100 felett és negatív értéknél dobjon hibát. Írd meg a teszteket."
   - "Milyen esetet nem fed le ez a lista, ami éles használatban előfordulhat?"
+core_fields: ["ELVÁRT VISELKEDÉS", "KÓD"]

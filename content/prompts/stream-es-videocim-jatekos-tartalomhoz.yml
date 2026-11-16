@@ -78,3 +78,4 @@ tool_tips:
 follow_ups:
   - "Írd át a három legjobbat Twitch-streamcímmé, legfeljebb 140 karakterben."
   - "Írj a videóhoz öt fejezetcímet időbélyeg-helyekkel."
+core_fields: ["JÁTÉK", "TARTALOM"]
