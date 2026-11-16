@@ -77,7 +77,7 @@ A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyi
 
 **Látogatottságmérés.** Az oldal a **Google Analytics 4** szolgáltatást használja (szolgáltató: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország). A mérőkód **kizárólag a hozzájárulásod után** töltődik be; hozzájárulás nélkül az oldal semmilyen külső mérőkódot nem futtat.
 
-- **Mit mér:** mely oldalakat nyitották meg, honnan érkeztek a látogatók, milyen eszközt és böngészőt használnak, és nagyjából melyik országból vagy városból jönnek. Ehhez a szolgáltatás sütiket és egy véletlenszerű azonosítót használ. A Google közlése szerint a Google Analytics 4 az IP-címet nem tárolja.
+- **Mit mér:** mely oldalakat nyitották meg, mennyi ideig tartott a látogatás, honnan érkeztek a látogatók, milyen eszközt és böngészőt használnak, nagyjából melyik országból vagy városból jönnek, és milyen műveleteket végeznek az oldalon (például görgetés, kattintás). Ehhez a szolgáltatás sütiket és egy véletlenszerű azonosítót használ. A Google közlése szerint a Google Analytics 4 az IP-címet nem tárolja.
 - **Mit nem kap meg:** a promptok mezőibe beírt szövegedet, a mentett promptjaidat és a jegyzeteidet.
 - **Cél:** annak megértése, mely tartalmak hasznosak, hogy ezeket fejleszthessük.
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
