@@ -11,7 +11,7 @@ eleventyComputed:
   description: "{{ v.description }}"
 ---
 {% import "ui.njk" as ui %}
-{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }, { name: v.name, url: v.url }], site.url) }}
+{{ ui.crumbs([{ name: 'AI hírek', url: '/ai-ujdonsagok/' }, { name: v.name, url: v.url }], site.url) }}
 <h1>{{ v.title }}</h1>
 <div class="prose lead-prose">{{ v.introHtml | safe }}</div>
 <ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}"{% if x.slug == v.slug %} aria-current="page"{% endif %}>{{ x.name }}</a></li>{% endfor %}</ul>

@@ -2,15 +2,15 @@
 layout: base.njk
 permalink: /ai-ujdonsagok/
 pageType: page
-title: "AI újdonságok: új modellek és funkciók magyarul"
+title: "AI hírek magyarul: új modellek és funkciók"
 description: "A legújabb AI modellek és funkciók magyarul, röviden: mi változott a ChatGPT-ben, a Claude-ban, a Geminiben és a képgenerálókban, és mire jó ez neked."
 ---
 {% import "ui.njk" as ui %}
-{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }], site.url) }}
+{{ ui.crumbs([{ name: 'AI hírek', url: '/ai-ujdonsagok/' }], site.url) }}
 {% set first = library.updates[0] %}
 <header class="hub-hero">
   <p class="sec-no"><span>AI hírek</span><i></i><b>/ 01</b></p>
-  <h1>AI újdonságok <span class="h-dim">röviden, magyarul</span></h1>
+  <h1>AI hírek <span class="h-dim">röviden, magyarul</span></h1>
   <p class="lead">Mi jelent meg a ChatGPT-ben, a Claude-ban, a Geminiben és a többi AI-eszközben? Mit tud az újdonság, kinek érhető el, és mit érdemes vele kezdeni.</p>
   <ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/" aria-current="page">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}">{{ x.name }}</a></li>{% endfor %}</ul>
 </header>
@@ -38,4 +38,4 @@ description: "A legújabb AI modellek és funkciók magyarul, röviden: mi vált
   <p>A forrásokat minden cikk végén felsoroljuk. Három kérdésre mindig válaszolunk: mi az újdonság, kinek érhető el, és mit érdemes vele kezdeni. Sok funkció előbb az Egyesült Államokban indul, ezért kiírjuk, ha Magyarországról még nem próbálható ki. A szakszavakhoz az <a href="/ai-szotar/">AI-szótár</a>, a kipróbáláshoz a <a href="/promptok/">promptkönyvtár</a> ad segítséget. Az új bejegyzésekről <a href="/feed.xml">RSS-ben</a> is értesülhetsz.</p>
 </section>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI újdonságok","inLanguage":"hu","url":"{{ site.url }}/ai-ujdonsagok/","mainEntity":{"@type":"ItemList","itemListElement":[{% for u in library.updates %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ u.url }}","name":{{ u.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI hírek","inLanguage":"hu","url":"{{ site.url }}/ai-ujdonsagok/","mainEntity":{"@type":"ItemList","itemListElement":[{% for u in library.updates %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ u.url }}","name":{{ u.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

@@ -215,8 +215,8 @@ collections:
       - { name: body, label: Szöveg, widget: markdown }
 
   - name: updates
-    label: AI újdonságok
-    label_singular: AI újdonság
+    label: AI hírek
+    label_singular: AI hír
     folder: content/updates
     extension: md
     format: frontmatter

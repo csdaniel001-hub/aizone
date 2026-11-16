@@ -30,7 +30,7 @@ A részletes szempontokat a [Módszertan](/modszertan/) oldalon találod.
 ## Amit nem csinálunk
 
 - Nem ígérünk csodát: a prompt jobb kiindulópontot ad, de az eredményt neked kell ellenőrizned.
-- Nem írunk le olyan adatot, árat vagy rangsort, amelyről nem tudjuk, hogy ma is igaz. Az [AI újdonságok](/ai-ujdonsagok/) rovatban minden hír alatt ott a forrás.
+- Nem írunk le olyan adatot, árat vagy rangsort, amelyről nem tudjuk, hogy ma is igaz. Az [AI hírek](/ai-ujdonsagok/) rovatban minden hír alatt ott a forrás.
 - Nem adunk jogi, orvosi vagy pénzügyi tanácsot.
 
 ## Függetlenség és hirdetések

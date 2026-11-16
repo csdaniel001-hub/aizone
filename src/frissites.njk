@@ -9,7 +9,7 @@ pagination:
 permalink: "{{ u.url }}"
 ---
 {% import "ui.njk" as ui %}
-{{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }, { name: u.title, url: u.url }], site.url) }}
+{{ ui.crumbs([{ name: 'AI hírek', url: '/ai-ujdonsagok/' }, { name: u.title, url: u.url }], site.url) }}
 <article>
   <h1>{{ u.title }}</h1>
   <p class="lead">{{ u.summary }}</p>
@@ -34,7 +34,7 @@ permalink: "{{ u.url }}"
 {% endif %}
 {% if u.more.length %}
 <section class="section">
-  <div class="section-head"><h2>További AI újdonságok</h2><a href="/ai-ujdonsagok/">Összes</a></div>
+  <div class="section-head"><h2>További AI hírek</h2><a href="/ai-ujdonsagok/">Összes</a></div>
   <ul class="news-list">{% for m in u.more %}<li><a href="{{ m.url }}"><span class="news-meta">{{ m.vendor }}, <time datetime="{{ m.date }}">{{ m.date | huDate }}</time></span><strong>{{ m.title }}</strong><span>{{ m.summary }}</span></a></li>{% endfor %}</ul>
 </section>
 {% endif %}
