@@ -1,0 +1,86 @@
+title: Ki mondta? Játék a család szállóigéiből
+seo_title: Ki mondta? Családi játék készítése AI-val
+summary: 'A család vagy a baráti kör visszatérő mondataiból készült találós játék: megjelenik egy mondás, és ki kell találni, kinek a szájából hangzik el.'
+category: mindennapok
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- játék
+- család
+- idézet
+- buli
+- társasjáték
+published: '2026-11-17'
+published_at: '2026-11-17T00:22:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts „Ki mondta?” játékot a családunk vagy baráti körünk szokásos mondásaiból.
+
+  Kik a szereplők (keresztnév vagy becenév): [SZEREPLŐK]
+  A mondások, mindegyik mellett, hogy ki mondja:
+  """
+  [MONDÁSOK]
+  """
+  Milyen alkalomra készül: [ALKALOM]
+
+  Így működjön:
+  - Egyszerre egy mondás jelenjen meg nagy betűkkel, alatta a szereplők nevei gombként.
+  - Válasz után mutassa meg, ki mondja valójában.
+  - A mondások véletlen sorrendben jöjjenek, a végén találati arány és tréfás értékelés.
+  - A mondásokat szó szerint vedd át, ne javíts rajtuk, és ne írj hozzájuk újakat.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- SZEREPLŐK
+- MONDÁSOK
+example_input:
+- field: SZEREPLŐK
+  value: Apa, Anya, Nagyi, Bence
+- field: MONDÁSOK
+  value: 'Csak öt perc, és indulunk. (Anya)
+
+    Ki hagyta égve a villanyt? (Apa)
+
+    Egyél még, alig ettél valamit! (Nagyi)
+
+    Még egy pálya, és jövök. (Bence)'
+- field: ALKALOM
+  value: Karácsonyi ebéd utánra
+example_tool: Claude
+example_output: |-
+  Kész a „Ki mondta?” játék egyetlen HTML-fájlban.
+
+  - **4 mondás, 4 szereplő:** minden körben egy mondás látszik, alatta a négy név.
+  - **Véletlen sorrend**, így minden játéknál máshogy jön.
+  - **Értékelés a végén:** „Te aztán figyelsz a vacsoránál!”, „Van még mit hallgatni”, és „Kezdő családtag”.
+
+  A mondásokat betűre pontosan vettem át. Négy mondással egy kör fél perc: ha hosszabb játékot szeretnél, írj még nyolc-tízet a fájl elején lévő `MONDASOK` listába.
+
+  **Így használd:**
+  1. Mentsd el `ki-mondta.html` néven.
+  2. Nyisd meg és próbáld ki.
+  3. Ebéd után add körbe a telefont, vagy tedd ki a tévére, és az szavazzon utoljára, akitől a mondás származik.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/ki-mondta-csaladi-idezetjatek.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  Minden családnak megvannak a mondatai, amelyeket mindenki ismer. Ez a játék ezekből él, ezért a prompt szó szerinti átvételt kér: egy „kijavított” szállóige már nem ugyanaz.
+
+  Az új mondások tiltása azért kell, mert a modell szívesen kitalál jellegzeteset, amit a családban soha senki nem mondott.
+pitfalls:
+- Csak olyan mondást írj be, amin az illető is nevetni fog. A gúnyolódás elrontja a játékot.
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- Add hozzá, hogy két csapat játszhasson felváltva, külön pontszámmal.
+- Készíts munkahelyi változatot a csapatépítőre, a kollégák visszatérő mondataival.

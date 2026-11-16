@@ -1,0 +1,89 @@
+title: Osztálytermi csapatkvíz a saját tananyagodból
+seo_title: 'Osztálytermi kvíz készítése AI-val: csapatjáték'
+summary: 'Kivetíthető csapatkvíz a te kérdéseidből: kérdés, válasz felfedése, pont a csapatnak, a végén győztes. Regisztráció és internet nélkül fut az órán.'
+category: tanulas
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- tanár
+- kvíz
+- osztály
+- csapatjáték
+- ismétlés
+published: '2026-11-17'
+published_at: '2026-11-17T00:25:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts kivetíthető csapatkvízt az órámra.
+
+  Tantárgy, évfolyam, témakör: [TANTÁRGY ÉS TÉMAKÖR]
+  A kérdések és a helyes válaszok (soronként egy):
+  """
+  [KÉRDÉSEK ÉS VÁLASZOK]
+  """
+  A csapatok neve: [CSAPATOK]
+
+  Így működjön:
+  - Felül a csapatok neve és pontszáma, mindegyik alatt „+1” gomb.
+  - Középen egyszerre egy kérdés, nagy, a hátsó padból is olvasható betűkkel.
+  - „Válasz felfedése” gomb, utána „Következő kérdés”.
+  - A végén hirdessen győztest, döntetlen esetén mindkét csapatot nevezze meg.
+  - Csak az általam megadott kérdéseket és válaszokat használd. Ha valamelyik válaszban szakmai hibát látsz, ne javítsd ki magadtól, hanem a válaszod végén szólj.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- TANTÁRGY ÉS TÉMAKÖR
+- KÉRDÉSEK ÉS VÁLASZOK
+example_input:
+- field: TANTÁRGY ÉS TÉMAKÖR
+  value: Környezetismeret, 4. osztály, a Naprendszer
+- field: KÉRDÉSEK ÉS VÁLASZOK
+  value: 'Melyik bolygó van a legközelebb a Naphoz? A Merkúr
+
+    Melyik a legnagyobb bolygó? A Jupiter
+
+    Hány bolygó kering a Nap körül? Nyolc
+
+    Mi a Nap: bolygó, csillag vagy hold? Csillag'
+- field: CSAPATOK
+  value: Sasok, Rókák, Baglyok
+example_tool: Claude
+example_output: |-
+  Kész a csapatkvíz „A Naprendszer” címmel, egyetlen HTML-fájlban.
+
+  - **Három csapat** (Sasok, Rókák, Baglyok) pontszámmal és „+1” gombbal.
+  - **4 kérdés** a megadott sorrendben, nagy betűkkel.
+  - **Válasz felfedése**, majd **Következő kérdés** gomb.
+  - **A végén** győztest hirdet; döntetlennél így: „Döntetlen: Sasok és Rókák”.
+
+  **Szakmai megjegyzés:** a válaszaid rendben vannak, nem találtam bennük hibát.
+
+  **Így használd:**
+  1. Mentsd el `kviz.html` néven egy pendrive-ra vagy a tanári gépre.
+  2. Nyisd meg a böngészőben, és nyomd meg az F11-et a teljes képernyőhöz.
+  3. Olvasd fel a kérdést, a csapatok jelentkeznek, te adod a pontot. Internet nem kell hozzá.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/osztalytermi-csapatkviz-sajat-tananyagbol.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  Az online kvízoldalakhoz fiók, internet és sokszor a diákok telefonja is kell. Ez egyetlen fájl, amely a tanári gépről fut, és a pontozást te tartod kézben.
+
+  A kérdések a tieid, ezért a prompt megtiltja, hogy a modell átírja őket, de megkéri, hogy jelezze, ha hibát lát. Így kapsz egy második szemet anélkül, hogy a tananyag észrevétlenül megváltozna.
+pitfalls:
+- A diákok nevét, osztályzatait ne írd be a csevegőbe. A csapatnevek elegendők.
+- 'A szakmai ellenőrzés a te feladatod marad: a modell hibajelzése segítség, nem garancia.'
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- 'Adj hozzá visszaszámláló órát: 20 másodperc kérdésenként, hangjelzés nélkül.'
+- Készíts ugyanebből egyéni gyakorló változatot három válaszlehetőséggel, otthoni ismétléshez.

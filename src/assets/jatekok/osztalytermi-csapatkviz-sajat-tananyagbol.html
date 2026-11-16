@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="Kivetítőre. Olvasd fel a kérdést, fedd fel a választ, és add a pontot a csapatnak, amelyik tudta."><link rel="canonical" href="https://aizone.hu/promptok/osztalytermi-csapatkviz-sajat-tananyagbol/">
+<title>Csapatkvíz: a Naprendszer (minta) | AIZone</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f1ec;color:#1c1c1f;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px 14px 40px}
+h1{font-size:1.7rem;margin:.4rem 0 .2rem;text-align:center}p.sub{margin:0 0 1.2rem;color:#5d5d66;text-align:center;max-width:34rem}
+.card{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:34rem;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.1rem;cursor:pointer;background:#1c1c1f;color:#fff}
+button.alt{background:#fff;color:#1c1c1f;box-shadow:inset 0 0 0 2px #1c1c1f}button.go{background:#e4572e}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e4572e;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}.big{font-size:1.25rem;font-weight:700;line-height:1.35;margin:.2rem 0 1rem}.muted{color:#5d5d66;font-size:.92rem}
+input,textarea{font:inherit;width:100%;padding:.75rem;border:2px solid #cfcac1;border-radius:12px;background:#fff}
+.demo{margin-top:1.6rem;font-size:.85rem;color:#5d5d66;text-align:center;max-width:34rem}.demo a{color:#b43c16}
+</style></head><body>
+<h1>Csapatkvíz: a Naprendszer</h1><p class="sub">Kivetítőre. Olvasd fel a kérdést, fedd fel a választ, és add a pontot a csapatnak, amelyik tudta.</p>
+<div class="card"><div class="row" id="teams" style="justify-content:space-between"></div><hr style="border:0;border-top:2px solid #eee;margin:16px 0"><div id="c"></div></div>
+<p class="demo">Ez egy minta kitalált adatokkal. A sajátodat az <a href="/promptok/osztalytermi-csapatkviz-sajat-tananyagbol/">AIZone promptjával</a> készítheted el, a saját szövegeiddel.</p>
+<script>const T=["Sasok","Rókák","Baglyok"],Q=[["Melyik bolygó van a legközelebb a Naphoz?","A Merkúr"],["Melyik a Naprendszer legnagyobb bolygója?","A Jupiter"],["Hány bolygó kering a Nap körül?","Nyolc"],["Melyik bolygót hívják vörös bolygónak?","A Marsot"],["Mi a neve a Föld holdjának?","Hold"],["Melyik bolygónak vannak a leglátványosabb gyűrűi?","A Szaturnusznak"],["Mennyi idő alatt kerüli meg a Föld a Napot?","Egy év, nagyjából 365 nap alatt"],["Mi a Nap: bolygó, csillag vagy hold?","Csillag"]];
+let sc=T.map(()=>0),i=0,shown=false;const c=document.getElementById('c'),tm=document.getElementById('teams');
+function teams(){tm.innerHTML='';T.forEach((t,j)=>{const d=document.createElement('div');d.style.textAlign='center';d.innerHTML='<div class="muted">'+t+'</div><div class="big" style="margin:0">'+sc[j]+'</div>';const b=document.createElement('button');b.className='alt';b.textContent='+1';b.setAttribute('aria-label','Pont: '+t);b.onclick=()=>{sc[j]++;teams()};d.append(b);tm.append(d)})}
+function show(){teams();if(i>=Q.length){const m=Math.max(...sc),w=T.filter((_,j)=>sc[j]===m);c.innerHTML='<p class="muted">Vége a játéknak</p><p class="big">'+(w.length>1?'Döntetlen: '+w.join(' és '):'Nyertek: '+w[0])+' ('+m+' pont)</p><button onclick="sc=T.map(()=>0);i=0;shown=false;show()">Új játék</button>';return}
+c.innerHTML='<p class="muted">'+(i+1)+'. kérdés a(z) '+Q.length+'-ból</p><p class="big">'+Q[i][0]+'</p>'+(shown?'<p class="big" style="color:#b43c16">'+Q[i][1]+'</p><button onclick="i++;shown=false;show()">Következő kérdés</button>':'<button class="go" onclick="shown=true;show()">Válasz felfedése</button>')}
+show();</script></body></html>

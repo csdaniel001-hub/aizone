@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="Családi szállóigék. Találd ki, kinek a szájából hangzik el a legtöbbször."><link rel="canonical" href="https://aizone.hu/promptok/ki-mondta-csaladi-idezetjatek/">
+<title>Ki mondta? (minta) | AIZone</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f1ec;color:#1c1c1f;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px 14px 40px}
+h1{font-size:1.7rem;margin:.4rem 0 .2rem;text-align:center}p.sub{margin:0 0 1.2rem;color:#5d5d66;text-align:center;max-width:34rem}
+.card{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:34rem;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.1rem;cursor:pointer;background:#1c1c1f;color:#fff}
+button.alt{background:#fff;color:#1c1c1f;box-shadow:inset 0 0 0 2px #1c1c1f}button.go{background:#e4572e}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e4572e;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}.big{font-size:1.25rem;font-weight:700;line-height:1.35;margin:.2rem 0 1rem}.muted{color:#5d5d66;font-size:.92rem}
+input,textarea{font:inherit;width:100%;padding:.75rem;border:2px solid #cfcac1;border-radius:12px;background:#fff}
+.demo{margin-top:1.6rem;font-size:.85rem;color:#5d5d66;text-align:center;max-width:34rem}.demo a{color:#b43c16}
+</style></head><body>
+<h1>Ki mondta?</h1><p class="sub">Családi szállóigék. Találd ki, kinek a szájából hangzik el a legtöbbször.</p>
+<div class="card" id="c"></div>
+<p class="demo">Ez egy minta kitalált adatokkal. A sajátodat az <a href="/promptok/ki-mondta-csaladi-idezetjatek/">AIZone promptjával</a> készítheted el, a saját szövegeiddel.</p>
+<script>const P=["Apa","Anya","Nagyi","Bence"],Q=[["Csak öt perc, és indulunk.","Anya"],["Ki hagyta égve a villanyt?","Apa"],["Egyél még, alig ettél valamit!","Nagyi"],["Még egy pálya, és jövök.","Bence"],["Ez a zene régen sokkal jobb volt.","Apa"],["Hol a telefonom? Az előbb még itt volt.","Anya"],["Bezzeg az én időmben gyalog jártunk iskolába.","Nagyi"],["Nem én voltam, a macska volt.","Bence"]];
+let o=Q.map((_,i)=>i).sort(()=>Math.random()-.5),i=0,s=0;const c=document.getElementById('c');
+function show(){if(i>=o.length){c.innerHTML='<p class="muted">Vége</p><p class="big">'+s+' találat a(z) '+o.length+'-ból</p><p>'+(s>=7?'Te aztán figyelsz a vacsoránál!':s>=4?'Nem rossz, de van még mit hallgatni.':'Kezdő családtag. Gyere gyakrabban ebédre!')+'</p><button onclick="o.sort(()=>Math.random()-.5);i=0;s=0;show()">Újra</button>';return}
+const k=Q[o[i]];c.innerHTML='<p class="muted">'+(i+1)+' / '+o.length+' · '+s+' találat</p><p class="big">„'+k[0]+'”</p><div class="row" id="b"></div><p id="n" aria-live="polite"></p>';
+P.forEach(p=>{const b=document.createElement('button');b.className='alt';b.textContent=p;b.onclick=()=>{document.querySelectorAll('#b button').forEach(x=>{x.disabled=true;if(x.textContent===k[1])x.className='go'});if(p===k[1])s++;document.getElementById('n').innerHTML=(p===k[1]?'<b>Igen!</b>':'<b>Nem, ezt '+k[1]+' mondja.</b>')+'<br><br><button onclick="i++;show()">Következő</button>'};document.getElementById('b').append(b)})}
+show();</script></body></html>

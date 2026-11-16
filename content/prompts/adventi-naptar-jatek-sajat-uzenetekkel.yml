@@ -1,0 +1,89 @@
+title: Digitális adventi naptár saját üzenetekkel
+seo_title: 'Adventi naptár készítése AI-val: saját üzenetek'
+summary: Telefonon nyitható adventi naptár 24 ajtóval, mindegyik mögött a te üzeneted vagy közös programotok. Az ajtók csak a saját napjukon nyílnak.
+category: unnepek
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- advent
+- karácsony
+- játék
+- család
+- ajándék
+published: '2026-11-17'
+published_at: '2026-11-17T00:20:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts digitális adventi naptárat, amelyet telefonon lehet nyitogatni.
+
+  Kinek készül: [KINEK KÉSZÜL]
+  A 24 ajtó tartalma (soronként egy üzenet, program vagy apró feladat; ha kevesebbet adok meg, a többihez írj a stílusomhoz illő javaslatot, és jelöld meg, melyik a tiéd):
+  """
+  [A 24 AJTÓ TARTALMA]
+  """
+  Hangulat és színek: [HANGULAT]
+
+  Így működjön:
+  - 24 számozott ajtó, összekevert sorrendben, rácsban.
+  - Egy ajtó csak december megfelelő napján vagy utána nyíljon ki. Ha korábban kattintanak rá, írja ki, mikor nyílik.
+  - A kinyitott ajtók maradjanak nyitva akkor is, ha az oldalt újra megnyitják.
+  - Legyen egy elrejtett „kipróbálás” kapcsoló, amellyel én előre meg tudom nézni az összes ajtót.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- KINEK KÉSZÜL
+- A 24 AJTÓ TARTALMA
+example_input:
+- field: KINEK KÉSZÜL
+  value: A két gyerekemnek, 6 és 9 évesek
+- field: A 24 AJTÓ TARTALMA
+  value: 'Forró csoki és társasjáték
+
+    Mézeskalácsot sütünk
+
+    Séta a kivilágított főtéren
+
+    Karácsonyi film pizsamában
+
+    Feldíszítjük a fát'
+- field: HANGULAT
+  value: 'Klasszikus karácsonyi: zöld, piros, arany'
+example_tool: Claude
+example_output: |-
+  Elkészült az adventi naptár egyetlen HTML-fájlban. Röviden, mit tud:
+
+  - **24 ajtó** összekevert sorrendben, zöld, piros és arany színben.
+  - **Dátumzár:** minden ajtó december megfelelő napjától nyitható. Korábban ezt írja ki: „A 8. ajtó december 8-án nyílik.”
+  - **Megjegyzi**, mit nyitottatok ki, ugyanazon a telefonon.
+  - **Kipróbálás:** a lap alján, a „minta” szóra háromszor koppintva minden ajtó nyithatóvá válik.
+
+  **Amit még át kell írnod:** öt programot adtál meg, a másik tizenkilencet én javasoltam (a fájl elején `// JAVASLAT` megjegyzés jelöli őket). Nézd át, melyik illik hozzátok.
+
+  **Így használd:**
+  1. Mentsd el a kódot `advent.html` néven.
+  2. Nyisd meg dupla kattintással, és a kipróbálás kapcsolóval nézd végig az ajtókat.
+  3. Küldd el a fájlt magadnak e-mailben vagy üzenetben, és nyisd meg a gyerekek telefonján vagy tabletjén.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/adventi-naptar-jatek-sajat-uzenetekkel.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  A bolti adventi naptárban csoki van, ebben az, amit ti találtok ki: közös program, üzenet, apró feladat. A dátumzár adja a játék lényegét, ezért a prompt külön kéri, a kipróbáló kapcsoló pedig azért kell, hogy te előre ellenőrizhesd.
+
+  A „jelöld meg, melyik a tiéd” kérés miatt pontosan látod, mit írt a modell a te nevedben, és mit kell átnézned.
+pitfalls:
+- A dátumzár a telefon óráját figyeli, ezért egy ügyes gyerek az óra átállításával kijátszhatja. Ajándék helyett inkább közös programot rejts az ajtók mögé.
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- Add hozzá, hogy december 24-én hóesés-animáció induljon, ha kinyitják az utolsó ajtót.
+- 'Készíts belőle felnőtt változatot a páromnak: 24 kedves üzenet, visszafogott színekkel.'

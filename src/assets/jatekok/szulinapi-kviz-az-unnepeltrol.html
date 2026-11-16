@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="Szülinapi kvíz 6 kérdéssel. Aki a legtöbbet tudja, az vághatja fel a tortát."><link rel="canonical" href="https://aizone.hu/promptok/szulinapi-kviz-az-unnepeltrol/">
+<title>Mennyire ismered a Nagyit? (minta) | AIZone</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f1ec;color:#1c1c1f;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px 14px 40px}
+h1{font-size:1.7rem;margin:.4rem 0 .2rem;text-align:center}p.sub{margin:0 0 1.2rem;color:#5d5d66;text-align:center;max-width:34rem}
+.card{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:34rem;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.1rem;cursor:pointer;background:#1c1c1f;color:#fff}
+button.alt{background:#fff;color:#1c1c1f;box-shadow:inset 0 0 0 2px #1c1c1f}button.go{background:#e4572e}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e4572e;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}.big{font-size:1.25rem;font-weight:700;line-height:1.35;margin:.2rem 0 1rem}.muted{color:#5d5d66;font-size:.92rem}
+input,textarea{font:inherit;width:100%;padding:.75rem;border:2px solid #cfcac1;border-radius:12px;background:#fff}
+.demo{margin-top:1.6rem;font-size:.85rem;color:#5d5d66;text-align:center;max-width:34rem}.demo a{color:#b43c16}
+</style></head><body>
+<h1>Mennyire ismered a Nagyit?</h1><p class="sub">Szülinapi kvíz 6 kérdéssel. Aki a legtöbbet tudja, az vághatja fel a tortát.</p>
+<div class="card" id="c"></div>
+<p class="demo">Ez egy minta kitalált adatokkal. A sajátodat az <a href="/promptok/szulinapi-kviz-az-unnepeltrol/">AIZone promptjával</a> készítheted el, a saját szövegeiddel.</p>
+<script>const Q=[{q:"Mi a Nagyi kedvenc süteménye?",a:["Zserbó","Túrós batyu","Somlói galuska"],g:0,n:"Karácsonykor három tepsivel süt belőle."},{q:"Hová ment először nyaralni Papával?",a:["Balatonfüred","Velence","Tátra"],g:0,n:"Vonattal, két bőrönddel."},{q:"Mit mond mindig, ha indulunk tőle?",a:["Öltözz fel rendesen!","Vigyél még egy kis pogácsát!","Írjál, ha hazaértél!"],g:1,n:"És már csomagolja is."},{q:"Melyik tantárgyból volt a legjobb az iskolában?",a:["Ének","Számtan","Rajz"],g:1,n:"Ma is fejben adja össze a blokkot."},{q:"Mi volt az első munkahelye?",a:["Posta","Cukrászda","Könyvtár"],g:2,n:"Innen a sok könyv a polcon."},{q:"Melyik virág a kedvence?",a:["Muskátli","Rózsa","Tulipán"],g:0,n:"Minden ablakban van belőle."}];
+let i=0,s=0;const c=document.getElementById('c');
+function show(){if(i>=Q.length){const t=s===Q.length?"Hibátlan! Te vágod fel a tortát.":s>=4?"Szép munka, látszik, hogy sokat jársz hozzá.":"Ideje gyakrabban meglátogatni a Nagyit!";c.innerHTML='<p class="muted">Eredmény</p><p class="big">'+s+' / '+Q.length+' pont</p><p>'+t+'</p><button onclick="i=0;s=0;show()">Újra</button>';return}
+const k=Q[i];c.innerHTML='<p class="muted">'+(i+1)+'. kérdés a(z) '+Q.length+'-ból · '+s+' pont</p><p class="big">'+k.q+'</p><div class="row" id="o" style="flex-direction:column"></div><p id="n" aria-live="polite"></p>';
+k.a.forEach((t,j)=>{const b=document.createElement('button');b.className='alt';b.textContent=t;b.onclick=()=>{[...document.querySelectorAll('#o button')].forEach((x,y)=>{x.disabled=true;if(y===k.g)x.className='go'});if(j===k.g)s++;document.getElementById('n').innerHTML=(j===k.g?'<b>Talált!</b> ':'<b>Nem ez.</b> ')+k.n+'<br><br><button onclick="i++;show()">Tovább</button>'};document.getElementById('o').append(b)})}
+show();</script></body></html>

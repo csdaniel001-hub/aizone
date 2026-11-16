@@ -1,0 +1,100 @@
+title: Kincskereső játék a lakásban, telefonos kódokkal
+seo_title: Kincskereső játék készítése AI-val gyerekeknek
+summary: 'Otthoni kincskeresés állomásokkal: a telefon rejtvényt ad, a megfejtés helyén elrejtett cetlin kód van, a kód nyitja a következő feladványt. A végén a kincs.'
+category: mindennapok
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- kincskeresés
+- gyerekek
+- játék
+- születésnap
+- rejtvény
+published: '2026-11-17'
+published_at: '2026-11-17T00:24:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts otthoni kincskereső játékot, amelyet telefonon lehet végigjátszani.
+
+  Kik játszanak (életkor): [JÁTÉKOSOK]
+  Az állomások sorrendben: hol van elrejtve a cetli, és mi a rajta lévő kód (szó vagy szám):
+  """
+  [REJTEKHELYEK ÉS KÓDOK]
+  """
+  Hol van a kincs, és mi az: [A KINCS]
+
+  Így működjön:
+  - Minden állomáshoz írj az életkorhoz illő, verses vagy találós rejtvényt, amely a rejtekhelyre vezet, de nem nevezi meg.
+  - A játékos beírja a cetlin talált kódot. Ha jó, jön a következő rejtvény. A kis- és nagybetű, valamint a szóköz ne számítson.
+  - Egy rossz próbálkozás után jelenjen meg egy „Segítség” gomb, amely egyértelműbb utalást ad.
+  - Az utolsó kód után írja ki, hol a kincs.
+  - A végén adj nyomtatható listát a cetlikről: melyik kódot hová kell elrejtenem.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- JÁTÉKOSOK
+- REJTEKHELYEK ÉS KÓDOK
+- A KINCS
+example_input:
+- field: JÁTÉKOSOK
+  value: Három gyerek, 7-10 évesek, szülinapi zsúr
+- field: REJTEKHELYEK ÉS KÓDOK
+  value: 'Hűtő ajtajának belső oldala: HÓEMBER
+
+    Konyhaasztal alja: 7421
+
+    Fürdőszobatükör sarka: TÜKÖR
+
+    A legvastagabb könyv a polcon: 1986'
+- field: A KINCS
+  value: A szülők ágya alatt egy doboz, benne a zsúr ajándékcsomagjai
+example_tool: Claude
+example_output: |-
+  Kész a kincskereső egyetlen HTML-fájlban, négy állomással.
+
+  **Az első rejtvény, ízelítőnek:**
+  *„Hideg van bennem, mégsem fázom, a tej és a vaj nálam lakik. Az ajtóm belső oldalán keresd a kódot!”*
+  Segítség, ha elakadnak: „A konyhában áll, és zúg.”
+
+  - **Kódbeírás:** a `hóember`, a `HÓEMBER` és a ` Hóember ` egyaránt jó.
+  - **Segítség gomb** az első rossz próbálkozás után jelenik meg.
+  - **A végén:** „Megvan a kincs! Nézz be a szüleid ágya alá: ott a doboz.”
+
+  **Cetlik, amiket el kell rejtened:**
+
+  | # | Hová | Mit írj a cetlire |
+  |---|---|---|
+  | 1 | Hűtő ajtajának belső oldala | HÓEMBER |
+  | 2 | Konyhaasztal alja | 7421 |
+  | 3 | Fürdőszobatükör sarka | TÜKÖR |
+  | 4 | A legvastagabb könyv a polcon | 1986 |
+
+  **Így használd:**
+  1. Mentsd el `kincs.html` néven, és játszd végig egyedül.
+  2. Írd meg és rejtsd el a négy cetlit.
+  3. Add a telefont a gyerekek kezébe. Egy felnőtt maradjon a közelben a konyhánál és a fürdőnél.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/kincskereso-a-lakasban.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  A kincskeresés szervezésében a rejtvényírás a legnehezebb, a modellnek pedig ez megy a legjobban. A prompt ezért tőled csak a helyeket és a kódokat kéri, a verseket rábízza.
+
+  A cetlilista a válasz végén azért kell, mert a játék csak akkor működik, ha a kódok pontosan egyeznek azzal, amit elrejtesz.
+pitfalls:
+- 'A rejtekhelyek legyenek biztonságosak és könnyen elérhetők: ne kelljen székre állni, és ne legyen a közelben tűzhely, gyógyszer vagy tisztítószer.'
+- A rejtvényeket olvasd el a gyerekek szemével. Ha egy vers túl nehéz, kérj egyszerűbbet.
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- 'Írd át a rejtvényeket nagyobbaknak: 12-14 éveseknek, több csavarral.'
+- 'Készíts kerti változatot hat állomással: [helyszínek és kódok].'

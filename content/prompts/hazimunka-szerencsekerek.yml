@@ -1,0 +1,92 @@
+title: Szerencsekerék a házimunkához vagy bármilyen sorsoláshoz
+seo_title: 'Szerencsekerék készítése AI-val: sorsoló játék'
+summary: 'Pörgethető szerencsekerék a saját tételeitekkel: ki mosogat ma, mit együnk, melyik játékkal játsszunk. A lista a képernyőn átírható.'
+category: mindennapok
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- szerencsekerék
+- sorsolás
+- házimunka
+- család
+- játék
+published: '2026-11-17'
+published_at: '2026-11-17T00:23:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts pörgethető szerencsekereket, amellyel sorsolni tudunk.
+
+  Mit sorsolunk: [MIT SORSOLUNK]
+  A kerék tételei (soronként egy):
+  """
+  [TÉTELEK]
+  """
+  Kik használják és hol: [KIK HASZNÁLJÁK]
+
+  Így működjön:
+  - Színes, cikkekre osztott kerék, felül mutatóval. Egy nagy gombbal indul, néhány másodpercig pörög, majd lassulva megáll.
+  - A kisorsolt tételt írja ki nagy betűkkel.
+  - A tételek listája a kerék alatt szerkeszthető legyen, és a kerék azonnal kövesse.
+  - A sorsolás legyen valóban véletlen, minden tétel egyforma eséllyel.
+  - Ha valaki a mozgás csökkentését kérte a telefonján, pörgés nélkül mutassa az eredményt.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- MIT SORSOLUNK
+- TÉTELEK
+example_input:
+- field: MIT SORSOLUNK
+  value: Ki melyik házimunkát csinálja ma
+- field: TÉTELEK
+  value: 'Mosogatás
+
+    Szemét levitele
+
+    Porszívózás
+
+    Teregetés
+
+    Kutyasétáltatás
+
+    Terítés
+
+    Szabadnap!'
+- field: KIK HASZNÁLJÁK
+  value: A család, vacsora után a konyhában, telefonon
+example_tool: Claude
+example_output: |-
+  Kész a szerencsekerék „Ki mit csinál ma?” címmel, egyetlen HTML-fájlban.
+
+  - **7 színes cikk** a megadott feladatokkal, felül mutató.
+  - **Pörgetés gomb:** nagyjából három és fél másodpercig forog, lassulva áll meg, az eredmény nagy betűkkel jelenik meg a kerék alatt.
+  - **Szerkeszthető lista:** a kerék alatti mezőben átírhatod a tételeket, a kerék azonnal újrarajzolódik.
+  - **Egyenlő esély:** a megállás helye véletlen, a cikkek egyforma szélesek.
+
+  **Így használd:**
+  1. Mentsd el `kerek.html` néven.
+  2. Nyisd meg, és pörgesd meg néhányszor.
+  3. Küldd el a család csoportjába, vagy tedd ki a telefonod kezdőképernyőjére. Mindenki egyszer pörget, és amit kap, azt csinálja.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/hazimunka-szerencsekerek.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  A sorsolás azért működik házimunkánál, mert a vita tárgya a „miért pont én” kérdés, és erre a kerék ad választ. A szerkeszthető lista miatt ugyanaz a fájl jó vacsoraválasztáshoz, társasjátékhoz vagy osztálytermi feleltetéshez is.
+
+  Az egyenlő esély külön kérése nem fölösleges: a látványos animáció mögött a modell néha rosszul számolja ki, melyik cikk áll a mutató alatt.
+pitfalls:
+- 'Próbáld ki tízszer-hússzor: ha mindig ugyanaz a két tétel jön ki, kérd meg az AI-t, hogy ellenőrizze a megállási szög számítását.'
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- Add hozzá, hogy a kisorsolt tétel kikerüljön a kerékről, amíg el nem fogy mind.
+- 'Készíts belőle névsorsolót az osztályomnak: 28 keresztnév, és legyen „Újra” gomb.'

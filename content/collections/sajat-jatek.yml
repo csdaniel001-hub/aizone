@@ -1,0 +1,29 @@
+title: "Saját játék egy promptból: családi és osztálytermi játékok AI-val"
+h1: "Saját játék egy promptból"
+short: "Játék egy promptból"
+seo_title: "Játék készítése AI-val: családi játékok egy promptból"
+description: "Adventi naptár, szülinapi kvíz, Ki mondta?, szerencsekerék, kincskeresés, osztálytermi csapatkvíz: kitölthető promptok, amelyekből a ChatGPT, a Claude vagy a Gemini kész, telefonon játszható játékot épít a saját adataidból."
+order: 0.5
+updated: "2026-11-17"
+prompts: [adventi-naptar-jatek-sajat-uzenetekkel, szulinapi-kviz-az-unnepeltrol, ki-mondta-csaladi-idezetjatek, hazimunka-szerencsekerek, kincskereso-a-lakasban, osztalytermi-csapatkviz-sajat-tananyagbol]
+intro: |
+  Ezekhez a játékokhoz nem kell programozni tudni. Kitöltöd a promptot a saját adataitokkal (a család mondásai, a nagyi kedvenc süteménye, az óra kérdései), bemásolod egy csevegő AI-ba, és egy fájlt kapsz vissza, amely telefonon, tableten és kivetítőn is fut. Internet, regisztráció és alkalmazás nélkül.
+
+  A játék attól lesz a tiétek, hogy minden benne lévő szöveg tőletek származik. Egy bolti társasjátékban nem szerepel az, hogy apa mindig a villanyt kérdezi, ebben igen.
+
+  ## Hogyan lesz belőle játék?
+
+  1. **Töltsd ki a promptot,** és másold be a ChatGPT-be, a Claude-ba vagy a Geminibe.
+  2. **Az AI megírja a játékot.** A legtöbb csevegő azonnal meg is jeleníti, ott helyben kipróbálhatod.
+  3. **Mentsd el a fájlt,** és küldd el annak, akinek szánod, vagy nyisd meg a tévén, kivetítőn.
+
+  Minden promptnál találsz egy játszható mintát is, kitalált adatokkal, hogy lásd, mire számíthatsz.
+outro: |
+  ## Mire figyelj?
+
+  - **Játszd végig, mielőtt odaadod.** Az AI néha kifelejt egy gombot vagy elír egy feliratot. Ha hibát találsz, írd meg neki egy mondatban, és kijavítja.
+  - **Kevés személyes adat.** Keresztnév és becenév bőven elég, címet, telefonszámot, teljes nevet ne írj a játékba.
+  - **Fájl vagy link?** Ha a csevegő megosztási linkjét küldöd el, azt bárki megnyithatja, aki megkapja. Családi tartalomnál a fájl elküldése a biztosabb.
+  - **A játék a tiétek.** Szabadon átírhatod: a szövegek a fájl elején vannak, egy jól látható listában.
+
+  Ha kedvet kaptál a nagyobb építéshez, az [Ötletből tesztelhető webalkalmazás](/munkafolyamatok/) munkafolyamat végigvezet rajta.

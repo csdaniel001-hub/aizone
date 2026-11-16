@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="Oldd meg a rejtvényt, keresd meg a kódot a megadott helyen, és írd be. A végén vár a kincs."><link rel="canonical" href="https://aizone.hu/promptok/kincskereso-a-lakasban/">
+<title>Kincskeresés a lakásban (minta) | AIZone</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f1ec;color:#1c1c1f;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px 14px 40px}
+h1{font-size:1.7rem;margin:.4rem 0 .2rem;text-align:center}p.sub{margin:0 0 1.2rem;color:#5d5d66;text-align:center;max-width:34rem}
+.card{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:34rem;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.1rem;cursor:pointer;background:#1c1c1f;color:#fff}
+button.alt{background:#fff;color:#1c1c1f;box-shadow:inset 0 0 0 2px #1c1c1f}button.go{background:#e4572e}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e4572e;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}.big{font-size:1.25rem;font-weight:700;line-height:1.35;margin:.2rem 0 1rem}.muted{color:#5d5d66;font-size:.92rem}
+input,textarea{font:inherit;width:100%;padding:.75rem;border:2px solid #cfcac1;border-radius:12px;background:#fff}
+.demo{margin-top:1.6rem;font-size:.85rem;color:#5d5d66;text-align:center;max-width:34rem}.demo a{color:#b43c16}
+</style></head><body>
+<h1>Kincskeresés a lakásban</h1><p class="sub">Oldd meg a rejtvényt, keresd meg a kódot a megadott helyen, és írd be. A végén vár a kincs.</p>
+<div class="card" id="c"></div>
+<p class="demo">Ez egy minta kitalált adatokkal. A sajátodat az <a href="/promptok/kincskereso-a-lakasban/">AIZone promptjával</a> készítheted el, a saját szövegeiddel.</p>
+<script>const S=[{c:"Hideg van bennem, mégsem fázom, a tej és a vaj nálam lakik. Az ajtóm belső oldalán keresd a kódot!",k:"HÓEMBER",h:"A konyhában áll, és zúg."},{c:"Négy lábam van, mégsem járok, vacsoránál körbeültök. Nézz be alám!",k:"7421",h:"Ezen esztek minden este."},{c:"Minden reggel belém nézel, és visszanéz valaki, aki pont olyan, mint te. A sarkomban van a cetli.",k:"TÜKÖR",h:"A fürdőszobában keresd."},{c:"Sok lapom van, mégsem vagyok fa. A polcon a legvastagabb mesélőben lapul a kód.",k:"1986",h:"Könyvespolc, legvastagabb könyv."}],END="Megvan a kincs! Nézz be a szüleid ágya alá: ott a doboz.";
+let i=0,miss=0;const c=document.getElementById('c'),norm=s=>s.trim().toUpperCase().replace(/\s+/g,'');
+function show(){if(i>=S.length){c.innerHTML='<p class="muted">Gratulálok!</p><p class="big">'+END+'</p><button onclick="i=0;miss=0;show()">Elölről</button>';return}
+const s=S[i];c.innerHTML='<p class="muted">'+(i+1)+'. állomás a(z) '+S.length+'-ból</p><p class="big">'+s.c+'</p><label for="k" class="muted">A megtalált kód:</label><input id="k" autocomplete="off" autocapitalize="characters"><div class="row" style="margin-top:.8rem"><button class="go" id="ok">Ellenőrzés</button><button class="alt" id="hb" '+(miss?'':'hidden')+'>Segítség</button></div><p id="n" aria-live="polite"></p>';
+const n=document.getElementById('n'),go=()=>{if(norm(document.getElementById('k').value)===norm(s.k)){i++;miss=0;show()}else{miss++;n.textContent='Ez még nem jó. Nézd meg újra a cetlit!';document.getElementById('hb').hidden=false}};
+document.getElementById('ok').onclick=go;document.getElementById('k').onkeydown=e=>{if(e.key==='Enter')go()};document.getElementById('hb').onclick=()=>n.textContent='Segítség: '+s.h}
+show();</script></body></html>

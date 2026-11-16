@@ -1,0 +1,86 @@
+title: Szülinapi kvízjáték az ünnepeltről
+seo_title: Szülinapi kvíz készítése AI-val az ünnepeltről
+summary: '„Mennyire ismered?” kvíz a születésnaposról a saját kérdéseitekkel: pontozással, vicces magyarázatokkal és eredménnyel. Telefonon körbeadható, kivetíthető.'
+category: unnepek
+level: kezdo
+tools:
+- claude
+- chatgpt
+- gemini
+tags:
+- születésnap
+- kvíz
+- játék
+- buli
+- család
+published: '2026-11-17'
+published_at: '2026-11-17T00:21:00'
+updated: '2026-11-17'
+prompt: |-
+  Készíts „Mennyire ismered?” kvízjátékot egy születésnapra.
+
+  Az ünnepelt (keresztnév vagy becenév, hány éves lesz): [AZ ÜNNEPELT]
+  Kérdések és helyes válaszok (soronként egy; ha tudok, írok mellé egy vicces megjegyzést):
+  """
+  [KÉRDÉSEK ÉS VÁLASZOK]
+  """
+  Kik fognak játszani: [JÁTÉKOSOK]
+
+  Így működjön:
+  - Minden kérdéshez három válaszlehetőség. A két rossz választ te találd ki úgy, hogy hihető legyen, de ne legyen bántó.
+  - Válasz után mutassa meg a helyeset és a megjegyzést.
+  - A végén pontszám és egy tréfás értékelés három szinten.
+  - A kérdéseket ne egészítsd ki sajátokkal: csak abból dolgozz, amit megadtam.
+
+  Követelmények:
+  - Egyetlen HTML-fájl legyen, külső könyvtár, betűtípus és internetkapcsolat nélkül működjön.
+  - Telefonon és kivetítőn is jól használható, nagy gombokkal, magyar feliratokkal.
+  - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
+  - A játék ne küldjön adatot sehova.
+  - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
+
+  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+core_fields:
+- AZ ÜNNEPELT
+- KÉRDÉSEK ÉS VÁLASZOK
+example_input:
+- field: AZ ÜNNEPELT
+  value: Nagyi, 75 éves lesz
+- field: KÉRDÉSEK ÉS VÁLASZOK
+  value: 'Kedvenc süteménye? Zserbó (karácsonykor három tepsivel süt)
+
+    Hová ment először nyaralni Papával? Balatonfüred
+
+    Mit mond mindig, ha indulunk? Vigyél még egy kis pogácsát!
+
+    Mi volt az első munkahelye? Könyvtár'
+- field: JÁTÉKOSOK
+  value: Az unokák és a szülők, a szülinapi ebéd után
+example_tool: Claude
+example_output: |-
+  Kész a kvíz „Mennyire ismered a Nagyit?” címmel, egyetlen HTML-fájlban.
+
+  - **4 kérdés** a tieidből, mindegyikhez két hihető rossz választ írtam (például a zserbó mellé: túrós batyu, somlói galuska).
+  - **Válasz után** megjelenik a helyes megoldás és a megjegyzésed.
+  - **Értékelés:** hibátlan („Te vágod fel a tortát”), közepes, és kevés pont („Ideje gyakrabban meglátogatni a Nagyit!”).
+
+  **Nézd át:** a rossz válaszokat én találtam ki. Ha valamelyik véletlenül igaz a Nagyira, írd át a fájl elején a `KERDESEK` listában.
+
+  **Így használd:**
+  1. Mentsd el `szulinap.html` néven.
+  2. Nyisd meg, és játszd végig egyszer.
+  3. Add körbe a telefont az asztalnál, vagy nyisd meg a tévén: mindenki mondja be a tippjét, mielőtt rákoppintasz.
+
+  **[Próbáld ki: így néz ki egy ebből a promptból készült játék](/assets/jatekok/szulinapi-kviz-az-unnepeltrol.html)** (minta kitalált adatokkal, új lapon nyílik).
+why: |-
+  A játék attól személyes, hogy minden kérdés az ünnepeltről szól, ezért a prompt megtiltja, hogy a modell saját kérdéseket tegyen hozzá. A rossz válaszok kitalálását viszont rábízza, mert az a fáradságos része.
+
+  A „hihető, de ne legyen bántó” kikötés fontos: egy szülinapi játékban a rossz válasz se legyen kínos.
+pitfalls:
+- 'A rossz válaszokat a modell találja ki: olvasd át, nincs-e köztük olyan, ami igaz, vagy ami az ünnepeltnek rosszul esne.'
+- A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
+- 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
+- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+follow_ups:
+- Adj hozzá egy „ki tudta a legtöbbet” ranglistát, ahová a játékosok beírhatják a nevüket és a pontjukat.
+- Készíts belőle búcsúztató változatot egy kollégának, munkahelyi kérdésekkel.
