@@ -764,3 +764,28 @@ document.addEventListener('click', (e) => {
   try { sessionStorage.setItem('aik_fill', JSON.stringify(w)); } catch (err) { /* private mode */ }
   document.dispatchEvent(new CustomEvent('aik:fill', { detail: w }));
 });
+
+// Search field: the placeholder types out example searches, one after another, until the visitor starts typing.
+(() => {
+  const input = document.querySelector('.top-search input'); if (!input) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const WORDS = ['e-mail a főnöknek', 'karácsonyi menü', 'Excel-képlet', 'önéletrajz', 'születésnapi köszöntő', 'heti étrend', 'logó ötlet', 'vizsgafelkészülés', 'panaszlevél', 'profilkép'];
+  const PRE = 'Keresés: ';
+  let w = 0, n = 0, dir = 1, timer;
+  const busy = () => document.activeElement === input || input.value !== '' || document.hidden;
+  const tick = () => {
+    let wait = 70;
+    if (!busy()) {
+      const word = WORDS[w];
+      n += dir;
+      input.placeholder = PRE + word.slice(0, n) + (dir > 0 && n < word.length ? '▏' : '');
+      if (dir > 0 && n >= word.length) { dir = -1; wait = 1700; }
+      else if (dir < 0 && n <= 0) { dir = 1; w = (w + 1) % WORDS.length; wait = 350; }
+      else if (dir < 0) wait = 28;
+    } else wait = 400;
+    timer = setTimeout(tick, wait);
+  };
+  input.addEventListener('focus', () => { input.placeholder = PRE + 'írd be, mire kell prompt'; });
+  timer = setTimeout(tick, 1200);
+})();
+

@@ -1303,3 +1303,38 @@ details.ref-box.is-on{border-color:var(--accent);background:rgba(236,88,0,.08)}
   .topic-cards .tc-go{grid-column:3;grid-row:1/3;margin:0}
   .topics-top{margin-bottom:.6rem}
 }
+/* a három kiemelt témakártya fekete, fehér szöveggel; az ikon a kártya része, saját doboz nélkül */
+.topic-cards a,.topic-cards a:hover{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
+  radial-gradient(circle at 78% 78%,#222227 0,#0B0B0D 62%)}
+.topic-cards a::before{content:"";position:absolute;right:-3.2rem;bottom:-3.2rem;width:15rem;height:15rem;border-radius:50%;pointer-events:none;background:repeating-radial-gradient(circle,transparent 0 21%,rgba(255,255,255,.07) 21% 21.6%,transparent 21.6% 33%)}
+.topic-cards .tc-no{color:#8D8F9B}
+.topic-cards strong{color:#fff;position:relative}
+.topic-cards em,.topic-cards a:hover em{color:#B9BAC4;position:relative}
+.topic-cards .tc-go{border-color:rgba(255,255,255,.45);color:#fff}
+.topic-cards .tc-art,.topic-cards a:hover .tc-art{background:none;box-shadow:none;overflow:visible;right:1.3rem;bottom:1.3rem;width:5rem;height:5rem}
+.topic-cards .tc-art .ico{width:3.6rem;height:3.6rem}
+.topic-cards a:hover{box-shadow:inset 0 0 0 2px #EC5800}
+@media (max-width:700px){
+  .topic-cards a::before{right:auto;left:-2.6rem;bottom:auto;top:50%;margin-top:-5rem;width:10rem;height:10rem}
+  .topic-cards .tc-art,.topic-cards a:hover .tc-art{right:auto;bottom:auto;width:3.6rem;height:3.6rem}
+  .topic-cards .tc-art .ico{width:2rem;height:2rem}
+  .topic-cards a,.topic-cards a:hover{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),radial-gradient(circle at 12% 50%,#222227 0,#0B0B0D 55%)}
+}
+/* kiemelt témakártyák: körök helyett halványan "begépelődő" promptsorok, narancs kurzorral */
+.topic-cards a::before{right:1.2rem;left:1.2rem;top:auto;bottom:6.9rem;width:auto;height:2.9rem;margin:0;border-radius:0;
+  background:linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)) 0 0/72% 2px no-repeat,linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)) 0 14px/50% 2px no-repeat,linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)) 0 28px/84% 2px no-repeat,linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)) 0 42px/36% 2px no-repeat;
+  animation:tc-type 9s linear infinite}
+.topic-cards a::after{content:"";position:absolute;left:calc(1.2rem + (100% - 2.4rem)*.36 + 5px);bottom:calc(6.9rem + 2.9rem - 44px);width:8px;height:2px;background:#EC5800;animation:tc-caret 9s steps(1) infinite}
+.topic-cards li:nth-child(2) a::before,.topic-cards li:nth-child(2) a::after{animation-delay:-3s}
+.topic-cards li:nth-child(3) a::before,.topic-cards li:nth-child(3) a::after{animation-delay:-6s}
+@keyframes tc-type{
+  0%{background-size:0 2px,0 2px,0 2px,0 2px;opacity:1}
+  14%{background-size:72% 2px,0 2px,0 2px,0 2px}
+  26%{background-size:72% 2px,50% 2px,0 2px,0 2px}
+  42%{background-size:72% 2px,50% 2px,84% 2px,0 2px}
+  52%,88%{background-size:72% 2px,50% 2px,84% 2px,36% 2px;opacity:1}
+  96%,100%{background-size:72% 2px,50% 2px,84% 2px,36% 2px;opacity:0}}
+@keyframes tc-caret{0%,51%{opacity:0}52%,58%{opacity:1}59%,64%{opacity:0}65%,71%{opacity:1}72%,77%{opacity:0}78%,88%{opacity:1}89%,100%{opacity:0}}
+@media (max-width:700px){.topic-cards a::before,.topic-cards a::after{display:none}}
+@media (prefers-reduced-motion:reduce){.topic-cards a::before{animation:none}.topic-cards a::after{animation:none;opacity:1}}
