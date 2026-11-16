@@ -75,7 +75,14 @@ A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyi
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
 - **Visszavonás:** a döntésedet bármikor megváltoztathatod a menü alján található **Sütibeállítások** pontban. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
 
-Az oldal a mérő- és hirdetési kódok kezelésére a **Google Tag Manager** szolgáltatást használja (szolgáltató: Google Ireland Limited). A Tag Manager és az általa betöltött kódok, például a látogatottságmérés, **kizárólag a hozzájárulásod után** töltődnek be; hozzájárulás nélkül az oldal semmilyen külső mérőkódot nem futtat. A visszavonás ugyanúgy működik, mint a hirdetéseknél.
+**Látogatottságmérés.** Az oldal a **Google Analytics 4** szolgáltatást használja (szolgáltató: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország). A mérőkód **kizárólag a hozzájárulásod után** töltődik be; hozzájárulás nélkül az oldal semmilyen külső mérőkódot nem futtat.
+
+- **Mit mér:** mely oldalakat nyitották meg, honnan érkeztek a látogatók, milyen eszközt és böngészőt használnak, és nagyjából melyik országból vagy városból jönnek. Ehhez a szolgáltatás sütiket és egy véletlenszerű azonosítót használ. A Google közlése szerint a Google Analytics 4 az IP-címet nem tárolja.
+- **Mit nem kap meg:** a promptok mezőibe beírt szövegedet, a mentett promptjaidat és a jegyzeteidet.
+- **Cél:** annak megértése, mely tartalmak hasznosak, hogy ezeket fejleszthessük.
+- **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
+- **Megőrzés:** a látogatókhoz köthető adatokat a Google Analytics az általunk beállított ideig, legfeljebb 14 hónapig őrzi meg; az összesített, személyhez nem köthető statisztikák ennél tovább megmaradnak.
+- **Visszavonás:** ugyanúgy működik, mint a hirdetéseknél, a menü alján található **Sütibeállítások** pontban.
 
 ### 5. Megnyitás külső AI-eszközben
 
@@ -100,7 +107,7 @@ Fontos kivétel: ha a sütisávon hozzájárulsz, a külső hirdetési és mér�
 
 ## Adattovábbítás
 
-Az oldal tárhelye Magyarországon található. A Google (levelezés, Tag Manager, hirdetések) az Európai Unión kívül, elsősorban az Egyesült Államokban is kezelhet adatot. A Google közlése szerint ezt a továbbítást az Európai Bizottság megfelelőségi határozatára (EU–USA adatvédelmi keret), ahol pedig ez nem alkalmazható, az Európai Bizottság által elfogadott általános adatvédelmi kikötésekre alapozza. Az éppen alkalmazott garanciákról a Google [adattovábbítási keretekről szóló oldalán](https://policies.google.com/privacy/frameworks?hl=hu) olvashatsz.
+Az oldal tárhelye Magyarországon található. A Google (levelezés, látogatottságmérés, hirdetések) az Európai Unión kívül, elsősorban az Egyesült Államokban is kezelhet adatot. A Google közlése szerint ezt a továbbítást az Európai Bizottság megfelelőségi határozatára (EU–USA adatvédelmi keret), ahol pedig ez nem alkalmazható, az Európai Bizottság által elfogadott általános adatvédelmi kikötésekre alapozza. Az éppen alkalmazott garanciákról a Google [adattovábbítási keretekről szóló oldalán](https://policies.google.com/privacy/frameworks?hl=hu) olvashatsz.
 
 ## A jogaid
 

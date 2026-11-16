@@ -12,7 +12,8 @@ head_html: ""
 # Hozzájárulás UTÁN betöltődő kód: mérőkód (Analytics), hirdetési script. Csak akkor fut le, ha a látogató
 # elfogadta a sütiket; visszavonáskor az oldal újratölt, és a kód többé nem töltődik be.
 head_html_consent: |
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PDRG5VT5');</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VM0RPT535L"></script>
+  <script>gtag('js', new Date()); gtag('config', 'G-VM0RPT535L');</script>
 # Az ads.txt fájl tartalma (pl. google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0). Üresen nem készül ads.txt.
 ads_txt: ""
 
