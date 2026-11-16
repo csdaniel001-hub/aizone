@@ -25,7 +25,7 @@ Amikor megnyitsz egy oldalt, a tárhelyszolgáltató kiszolgálója technikai ok
 
 - **Cél:** az oldal működtetése, a hibák feltárása és a visszaélések kiszűrése.
 - **Jogalap:** az üzemeltető jogos érdeke (GDPR 6. cikk (1) bekezdés f) pont).
-- **Megőrzés:** a tárhelyszolgáltató saját szabályai szerint, jellemzően rövid ideig.
+- **Megőrzés:** a hozzáférési naplókat a rendszer naponta dolgozza fel és havi archívumba menti; az archívum a keletkezését követő hónap végén automatikusan törlődik. Egy naplóbejegyzés így legfeljebb nagyjából két hónapig marad meg, kivéve, ha biztonsági esemény kivizsgálása vagy jogi igény érvényesítése ennél hosszabb megőrzést tesz szükségessé. A tárhelyszolgáltató a saját rendszerszintű naplóit adatfeldolgozóként, a saját szabályai szerint kezeli.
 - **Adatfeldolgozó:** {{hosting_name}} ({{hosting_address}}).
 
 ### 2. Amit a böngésződ tárol (helyi tároló)
