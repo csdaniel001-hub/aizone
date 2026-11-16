@@ -92,8 +92,10 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 {{ content | safe }}
     </main>
     {{ ui.adslot('footer_above', library.ads, site.url, pageType, adCategory) }}
-    <footer class="wrap"><div class="site-footer">
-      <p><strong>{{ site.name }}</strong>. {{ site.tagline }}. Független gyűjtemény, nem áll kapcsolatban a felsorolt AI-szolgáltatókkal.</p>
+    <footer class="wrap site-foot"><div class="site-footer">
+      <p class="foot-tab"><b>/ AIZONE.HU</b><span>Lábléc</span></p>
+      <div class="foot-brand">{{ ui.logo() }}</div>
+      <p class="foot-lead"><strong>{{ site.name }}</strong>. {{ site.tagline }}. Független gyűjtemény, nem áll kapcsolatban a felsorolt AI-szolgáltatókkal.</p>
       <nav class="footer-cols" aria-label="Lábléc">
         <div class="footer-col footer-col--wide">
           <h2>Promptok témák szerint</h2>

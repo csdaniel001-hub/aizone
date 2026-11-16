@@ -1170,3 +1170,31 @@ h1,h2{overflow-wrap:anywhere;hyphens:auto}
 .feature h2 a,.feature h2 a:hover{text-decoration:none}
 .feature h2 a{transition:color .15s}
 .feature h2 a:hover{color:#EC5800}
+/* nagy témakártyák: teljes, nagy vonalas ikon a jobb alsó sarokban, szürke folt nélkül */
+.tc-art{right:1rem;bottom:1rem;width:5.6rem;height:5.6rem;border-radius:0;background:none;display:block}
+.tc-art .ico{width:100%;height:100%;stroke-width:.9;color:#121214;transform:none}
+.topic-cards a:hover .tc-art{background:none}
+.topic-cards a:hover .tc-art .ico{color:#EC5800}
+.topic-cards a{min-height:15.5rem}
+.topic-cards em{max-width:none}
+.tg-ico{background:none;box-shadow:inset 0 0 0 1px rgba(14,16,26,.16)}
+@media (max-width:700px){.tc-art{width:4.4rem;height:4.4rem}}
+/* kis témakártyák: ikon és szöveg egymás mellett, fölösleges hézag nélkül */
+[data-theme=light] .topic-grid a{display:flex;align-items:center;gap:.85rem;padding:.6rem 3.3rem .6rem .7rem}
+/* ===== lábléc: külön fekete sáv füllel, mint a kiemelt promptnál ===== */
+.site-foot{position:relative;margin-top:5.6rem;padding-block:2.2rem 1.6rem;background:#0E0E11;color:#A9ABB6;--strong:#fff;--soft:#C5C6CE;--muted:#8D8F9B;--line:rgba(255,255,255,.12);--line-2:rgba(255,255,255,.2)}
+.site-foot .site-footer{margin:0;padding:0;border:0;color:#A9ABB6}
+.foot-tab{position:absolute;left:0;top:-2.6rem;height:2.6rem;margin:0;display:flex;align-items:center;gap:1.1rem;padding:.2rem 2.4rem 0 clamp(1rem,2.4vw,2rem);background:#0E0E11;border-radius:0 18px 0 0;font:600 .72rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:#B9BAC4}
+.foot-tab b{color:#EC5800}
+.foot-tab::after{content:"";position:absolute;right:-18px;bottom:0;width:18px;height:18px;background:radial-gradient(circle at 100% 0,transparent 17.5px,#0E0E11 18px)}
+.foot-brand{margin:0 0 1rem;color:#fff}
+.foot-brand .logo-new{color:#fff}
+.site-foot .foot-lead{max-width:60ch;margin-bottom:1.6rem;color:#A9ABB6}
+.site-foot .footer-cols{margin:0 0 1.6rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.14)}
+.site-foot .footer-col h2{color:#fff;font-size:.68rem;letter-spacing:.14em;font-weight:600;margin-bottom:.8rem}
+.site-foot .footer-col a{color:#C5C6CE}
+.site-foot .footer-col a:hover{color:#EC5800;text-decoration:none}
+.site-foot .footer-legal{margin:0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem}
+.site-foot .footer-legal a{color:#C5C6CE}
+.closer{border-bottom:0}
+@media (max-width:700px){.site-foot{margin-top:4.6rem}}
