@@ -60,7 +60,7 @@ Ha e-mailt írsz nekünk, kezeljük a nevedet, az e-mail-címedet és az üzenet
 Az oldalon kétféle hirdetés jelenhet meg:
 
 - **Saját, statikus ajánlók és bannerek.** Ezek egyszerű képek és linkek, sütit nem használnak, és nem követnek.
-- **Külső hirdetési szolgáltató hirdetései (például Google AdSense).** Ezek kódja **kizárólag a hozzájárulásod után** töltődik be. A hozzájárulásig az oldal a Google hozzájárulási módjában minden hirdetési és mérési tárolást elutasítottra állít.
+- **Külső hirdetési szolgáltató hirdetései (például Google AdSense).** Jelenleg az oldalon nincs ilyen hirdetés, és a sütisáv elfogadása csak a látogatottságmérést engedélyezi. Ha a jövőben bevezetjük, a hirdetésekhez külön, célonként adható hozzájárulást kérünk, és a kódjuk **kizárólag a hozzájárulásod után** töltődik be. A hozzájárulásig az oldal a Google hozzájárulási módjában minden hirdetési és mérési tárolást elutasítottra állít.
 
 A hozzájárulásodat a menü alján található **Sütibeállítások** gombbal bármikor visszavonhatod. Ilyenkor az oldal újratölt, és a külső hirdetési vagy mérőkód többé nem töltődik be. A szolgáltató által korábban elhelyezett sütiket az oldal nem tudja törölni; ezeket a böngésződ beállításaiban távolíthatod el.
 

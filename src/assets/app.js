@@ -395,7 +395,7 @@ document.documentElement.setAttribute('data-theme', 'light');
     $$('[data-consent-set]').forEach((b) => b.addEventListener('click', () => {
       const before = consent();
       const v = b.dataset.consentSet; try { localStorage.setItem('aik_consent', v); } catch (e) { /* ignore */ }
-      if (window.gtag) window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+      if (window.gtag) window.gtag('consent', 'update', { analytics_storage: v });
       consentBox.hidden = true;
       // Withdrawal: scripts that already ran cannot be unloaded, so the page starts again without them.
       if (before === 'granted' && v !== 'granted') { location.reload(); return; }

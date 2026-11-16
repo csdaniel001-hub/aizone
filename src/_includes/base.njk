@@ -25,9 +25,10 @@
 <script>document.documentElement.setAttribute('data-theme','light')</script>
 <link rel="stylesheet" href="/assets/style.css?v={{ buildId }}">
 <script>
-// Google Consent Mode alapértelmezés: minden elutasítva, amíg a látogató nem dönt.
+// Google Consent Mode alapértelmezés: minden elutasítva, amíg a látogató nem dönt. Az elfogadás csak a
+// látogatottságmérést engedélyezi; a hirdetési tárolás tiltva marad, amíg az oldalon nincs külső hirdetés.
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-(function(){var g=false;try{g=localStorage.getItem('aik_consent')==='granted'}catch(e){}var v=g?'granted':'denied';gtag('consent','default',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v});})();
+(function(){var g=false;try{g=localStorage.getItem('aik_consent')==='granted'}catch(e){}var v=g?'granted':'denied';gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v});})();
 </script>
 {{ site.head_html | safe }}
 {% if site.head_html_consent %}<template id="consent-head">{{ site.head_html_consent | safe }}</template>{% endif %}
@@ -152,9 +153,9 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 <div class="scrim" data-menu-close hidden></div>
 <script type="application/json" id="prompt-index">{{ library.promptIndex | jsonScript | safe }}</script>
 {% if site.consent_banner %}
-<div class="consent" data-consent-box hidden role="dialog" aria-label="Sütik és hirdetések">
-  <p>Az oldal hirdetéseket jeleníthet meg. A személyre szabott hirdetésekhez és a méréshez a hozzájárulásodra van szükség; nélküle is minden funkció működik. A kedvenceidet és a jegyzeteidet csak a böngésződ tárolja. <a href="/adatvedelem/">Részletek</a></p>
-  <div><button type="button" class="btn btn--primary" data-consent-set="denied">Csak a szükségesek</button><button type="button" class="btn btn--primary" data-consent-set="granted">Elfogadom</button></div>
+<div class="consent" data-consent-box hidden role="dialog" aria-label="Sütik és látogatottságmérés">
+  <p>Szeretnénk mérni, mely oldalakat használják a látogatók (Google Analytics). Ehhez a hozzájárulásod kell; nélküle is minden funkció működik. Hirdetési sütit nem használunk. A kedvenceidet és a jegyzeteidet csak a böngésződ tárolja. <a href="/adatvedelem/">Részletek</a></p>
+  <div><button type="button" class="btn btn--primary" data-consent-set="denied">Csak a szükségesek</button><button type="button" class="btn btn--primary" data-consent-set="granted">Elfogadom a mérést</button></div>
 </div>
 {% endif %}
 <div class="toast" data-toast role="status" aria-live="polite"></div>
