@@ -1,3 +1,4 @@
+document.documentElement.setAttribute('data-theme', 'light');
 /* AIZone front end. No dependencies, no network requests. */
 (function () {
   'use strict';
@@ -727,7 +728,7 @@ document.addEventListener('click', (e) => {
   const d = new Date(), m = d.getMonth() + 1, day = d.getDate();
   if (!((m === 11 && day >= 15) || m === 12 || (m === 1 && day <= 6))) return;
   a.classList.add('is-xmas');
-  a.insertAdjacentHTML('beforeend', '<svg class="xmas-tree" viewBox="0 0 24 28" width="20" height="23" aria-hidden="true"><path d="M12 5 6.500 12h3L5 18h3.500L4 24h16l-4.500-6H19l-4.500-6h3z" fill="#2FA86A"/><rect x="10.500" y="24" width="3" height="3" fill="#8A5A3B"/><path class="xmas-star" d="M12 0l1.200 2.600 2.800.300-2.100 1.900.600 2.800L12 6.200 9.500 7.600l.600-2.800L8 2.900l2.800-.300z" fill="#FFD84D"/><circle class="xmas-light" cx="10" cy="11" r="1.200" fill="#FF6B6B"/><circle class="xmas-light" cx="14" cy="15.500" r="1.200" fill="#FFD84D"/><circle class="xmas-light" cx="9" cy="20.500" r="1.200" fill="#7FD4FF"/><circle class="xmas-light" cx="15" cy="21.500" r="1.200" fill="#FF6B6B"/></svg>');
+  a.insertAdjacentHTML('beforeend', '<svg class="xmas-tree" viewBox="0 0 24 28" width="20" height="23" aria-hidden="true"><path d="M12 5 6.500 12h3L5 18h3.500L4 24h16l-4.500-6H19l-4.500-6h3z" fill="#2FA86A"/><rect x="10.500" y="24" width="3" height="3" fill="#8A5A3B"/><path class="xmas-star" d="M12 0l1.200 2.600 2.800.300-2.100 1.900.600 2.800L12 6.200 9.500 7.600l.600-2.800L8 2.900l2.800-.300z" fill="#81C6FD"/><circle class="xmas-light" cx="10" cy="11" r="1.200" fill="#FF6B6B"/><circle class="xmas-light" cx="14" cy="15.500" r="1.200" fill="#81C6FD"/><circle class="xmas-light" cx="9" cy="20.500" r="1.200" fill="#7FD4FF"/><circle class="xmas-light" cx="15" cy="21.500" r="1.200" fill="#FF6B6B"/></svg>');
 })();
 
 // Phones: logo left, menu button right, search on its own row under the bar. The search form is moved out of the

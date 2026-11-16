@@ -8,8 +8,8 @@ export default function (config) {
   config.addPassthroughCopy({ 'src/admin': 'admin' });
   config.addGlobalData('buildId', Date.now().toString(36));
   config.addPassthroughCopy({ 'src/htaccess.txt': '.htaccess' });
-  for (const f of ['exo-2-latin-wght-normal.woff2', 'exo-2-latin-ext-wght-normal.woff2']) {
-    config.addPassthroughCopy({ [`node_modules/@fontsource-variable/exo-2/files/${f}`]: `assets/fonts/${f}` });
+  for (const f of ['inter-latin-wght-normal.woff2', 'inter-latin-ext-wght-normal.woff2']) {
+    config.addPassthroughCopy({ [`node_modules/@fontsource-variable/inter/files/${f}`]: `assets/fonts/${f}` });
   }
   config.addWatchTarget('./content/');
 

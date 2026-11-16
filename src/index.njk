@@ -10,16 +10,45 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 {% if not featuredList.length %}{% set featuredList = [library.prompts[0]] %}{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ site.name }}","url":"{{ site.url }}/","inLanguage":"hu","description":{{ site.description | jsonScript | safe }},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/logo.svg"},"potentialAction":{"@type":"SearchAction","target":"{{ site.url }}/promptok/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 
+<section class="pitch">
+  <div class="pitch-top">
+    <div class="pitch-text">
+      <p class="sec-no"><span>Kész AI promptok magyarul</span><i></i><b>/ 01</b></p>
+      <h1>Mit kérnél <span class="h-dim">az <span class="nw">AI-tól?</span></span></h1>
+      <p class="pitch-lead">Válassz egy feladatot, és megkapod hozzá a kész promptot magyarul. Kitöltöd a mezőket a saját szavaiddal, és másolod a kedvenc AI-eszközödbe.</p>
+      <p class="pitch-actions">
+        <a class="btn btn--primary" href="/promptok/">Mind a {{ library.prompts.length }} prompt</a>
+        <a class="btn btn--play" href="/utmutatok/ai-gyorstalpalo-kezdoknek/"><i aria-hidden="true"></i>Most ismerkedem az AI-jal</a>
+      </p>
+    </div>
+    <div class="pitch-right">
+      <p class="pitch-more"><span class="pitch-dots" data-ask-dots aria-hidden="true"><i class="is-on"></i><i></i><i></i></span><a href="/promptok/">és még {{ library.prompts.length - 10 }} másik feladat</a></p>
+      <div class="pitch-sets" data-ask-sets aria-label="Népszerű feladatok">
+      <ul class="pitch-asks">{% for ask in [['kenyes-email-megirasa','egy kényes e-mailt'],['karacsonyi-menu-utemtervvel','egy karácsonyi menüt'],['excel-keplet-magyar-excelre','egy Excel-képletet'],['oneletrajz-allashirdetesre-szabva','egy ütős önéletrajzot'],['karacsonyi-ajandeklista-keretbol','egy ajándéklistát'],['szemelyes-dal-ajandekba','egy dalt ajándékba'],['filmes-jelenet','egy filmes képet'],['elso-prompt-uj-alkalmazashoz','egy saját alkalmazást'],['regenyotlet-kibontasa','egy regényötletet'],['heti-menu-es-bevasarlolista','egy heti menüt']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+      <ul class="pitch-asks is-off" aria-hidden="true">{% for ask in [['adventi-naptar-24-otlettel','egy adventi naptárat'],['prezentacio-vazlata','egy prezentációt'],['motivacios-level','egy motivációs levelet'],['valaszlevel-a-gyerek-kivansaglistajara','egy levelet a Jézuskától'],['jatekajanlo-az-izlesed-alapjan','egy játékot estére'],['hasznaltauto-hirdetes-megirasa','egy autóhirdetést'],['instagram-poszt-szovege','egy Instagram-posztot'],['panaszlevel-szolgaltatonak','egy panaszlevelet'],['dontesi-memo','egy döntési memót'],['koszonto-es-poharkoszonto','egy pohárköszöntőt']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}" tabindex="-1">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+      <ul class="pitch-asks is-off" aria-hidden="true">{% for ask in [['karacsonyi-udvozlet-tobb-cimzettnek','egy karácsonyi üdvözletet'],['termekleiras-webshopba','egy termékleírást'],['allashirdetes-megirasa','egy álláshirdetést'],['ujevi-fogadalombol-megvalosithato-terv','egy újévi tervet'],['cselekmenyvazlat-fejezetekre','egy cselekményvázlatot'],['karacsonyi-kepeslap-sajat-stilusban','egy karácsonyi képeslapot'],['ajandekotletek-szemelyre-szabva','egy ajándékötletet'],['hirlevel-targysorok','egy hírlevél-tárgysort'],['belso-linkelesi-audit','egy linkauditot'],['hibakereses-modszeresen-feltevesekkel','egy hibakeresést']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}" tabindex="-1">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+      </div>
+    </div>
+    <p class="pitch-proof"><span>Ingyenes</span><span>Regisztráció nélkül</span><span>Magyarul</span><i aria-hidden="true"></i><b>Görgess a promptokért</b></p>
+  </div>
+</section>
+
 <section class="feature" data-feature aria-label="Kiemelt promptok">
+  <p class="feature-tabline"><b>/ 02</b><span>Kiemelt prompt</span></p>
+  <ul class="feature-stats" aria-label="Az oldal számokban">
+    <li><strong>{{ library.prompts.length }}</strong><span>kész prompt</span></li>
+    <li><strong>{{ library.categories.length }}</strong><span>téma</span></li>
+    <li><strong>{{ library.collections.length }}</strong><span>válogatás</span></li>
+    <li><strong>{{ library.gallery.length }}</strong><span>kép a galériában</span></li>
+  </ul>
   {% for p in featuredList %}
   <div class="feature-in" data-slide{% if not loop.first %} hidden{% endif %}>
     <div class="feature-bg" data-typer aria-hidden="true">{{ p.prompt | markPrompt | safe }}</div>
     <script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script>
-    <p class="feature-eyebrow"><span>Kiemelt prompt</span></p>
     <h2><a href="{{ p.url }}">{{ p.title }}</a></h2>
     <p class="feature-sum">{{ p.summary | clip(150) }}</p>
     <p class="feature-by"><span>{{ p.fields.length }} kitöltendő mező</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
-    <p class="feature-actions"><a class="btn btn--primary" href="{{ p.url }}">Megnézem</a></p>
+    <p class="feature-actions"><a class="feature-go" href="{{ p.url }}">Megnézem a promptot <i aria-hidden="true">→</i></a></p>
   </div>
   {% endfor %}
   <div class="feature-nav" data-feature-nav hidden>
@@ -29,6 +58,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
+<p class="sec-no sec-no--row"><b>/ 03</b><span>Így működik</span><i></i></p>
 <div class="how how--top" aria-label="Így működik">
   <ol class="how-steps">
     <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
@@ -50,26 +80,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   ]</script>
 </div>
 
-<section class="pitch">
-  <div class="pitch-top">
-    <div class="pitch-text">
-      <h1>Mit kérnél az <span class="nw">AI-tól?</span></h1>
-      <p class="pitch-lead">Válassz egy feladatot, és megkapod hozzá a kész promptot magyarul. Kitöltöd a mezőket a saját szavaiddal, és másolod a kedvenc AI-eszközödbe.</p>
-      <p class="pitch-actions">
-        <a class="btn btn--primary" href="/promptok/">Mind a {{ library.prompts.length }} prompt</a>
-        <a class="btn" href="/utmutatok/ai-gyorstalpalo-kezdoknek/">Most ismerkedem az AI-jal</a>
-      </p>
-    </div>
-    <div class="pitch-right">
-      <p class="pitch-more"><span class="pitch-dots" data-ask-dots aria-hidden="true"><i class="is-on"></i><i></i><i></i></span><a href="/promptok/">és még {{ library.prompts.length - 10 }} másik feladat</a></p>
-      <div class="pitch-sets" data-ask-sets aria-label="Népszerű feladatok">
-      <ul class="pitch-asks">{% for ask in [['kenyes-email-megirasa','egy kényes e-mailt'],['karacsonyi-menu-utemtervvel','egy karácsonyi menüt'],['excel-keplet-magyar-excelre','egy Excel-képletet'],['oneletrajz-allashirdetesre-szabva','egy ütős önéletrajzot'],['karacsonyi-ajandeklista-keretbol','egy ajándéklistát'],['szemelyes-dal-ajandekba','egy dalt ajándékba'],['filmes-jelenet','egy filmes képet'],['elso-prompt-uj-alkalmazashoz','egy saját alkalmazást'],['regenyotlet-kibontasa','egy regényötletet'],['heti-menu-es-bevasarlolista','egy heti menüt']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
-      <ul class="pitch-asks is-off" aria-hidden="true">{% for ask in [['adventi-naptar-24-otlettel','egy adventi naptárat'],['prezentacio-vazlata','egy prezentációt'],['motivacios-level','egy motivációs levelet'],['valaszlevel-a-gyerek-kivansaglistajara','egy levelet a Jézuskától'],['jatekajanlo-az-izlesed-alapjan','egy játékot estére'],['hasznaltauto-hirdetes-megirasa','egy autóhirdetést'],['instagram-poszt-szovege','egy Instagram-posztot'],['panaszlevel-szolgaltatonak','egy panaszlevelet'],['dontesi-memo','egy döntési memót'],['koszonto-es-poharkoszonto','egy pohárköszöntőt']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}" tabindex="-1">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
-      <ul class="pitch-asks is-off" aria-hidden="true">{% for ask in [['karacsonyi-udvozlet-tobb-cimzettnek','egy karácsonyi üdvözletet'],['termekleiras-webshopba','egy termékleírást'],['allashirdetes-megirasa','egy álláshirdetést'],['ujevi-fogadalombol-megvalosithato-terv','egy újévi tervet'],['cselekmenyvazlat-fejezetekre','egy cselekményvázlatot'],['karacsonyi-kepeslap-sajat-stilusban','egy karácsonyi képeslapot'],['ajandekotletek-szemelyre-szabva','egy ajándékötletet'],['hirlevel-targysorok','egy hírlevél-tárgysort'],['belso-linkelesi-audit','egy linkauditot'],['hibakereses-modszeresen-feltevesekkel','egy hibakeresést']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}" tabindex="-1">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="today" aria-label="A mai prompt">
   {% set tp = featuredList[0] %}
@@ -80,29 +90,40 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </a>
 </section>
 <section class="section section--ruled">
-  <div class="section-head"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
+  <div class="section-head" data-label="Válogatások"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
   <ul class="who-list">{% for c in library.collections %}<li><a href="{{ c.url }}">{{ c.short or c.title }}</a></li>{% endfor %}</ul>
 </section>
 
 
 
-<section class="section section--ruled">
-  <div class="section-head"><h2>Válassz témát</h2><a href="/promptok/">Mind a {{ library.prompts.length }} prompt</a></div>
+<section class="section section--ruled topics">
+  <div class="topics-top">
+    <div class="topics-intro">
+      <div class="section-head" data-label="Témák"><h2>Promptok <span class="h-dim">minden feladatra</span></h2></div>
+      <p>{{ library.categories.length }} téma a mindennapoktól a munkáig. Mindegyikben kitölthető, magyar promptok várnak, példával együtt.</p>
+      <a class="btn btn--line" href="/promptok/">Mind a {{ library.prompts.length }} prompt <i aria-hidden="true">↗</i></a>
+    </div>
+    <ul class="topic-cards">
+      {% for c in library.categories | limit(3) %}
+      <li><a href="{{ c.url }}"><span class="tc-no">0{{ loop.index }}</span><span class="tc-plus" aria-hidden="true">+</span><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em><span class="tc-go" aria-hidden="true">→</span><span class="tc-art" aria-hidden="true">{{ ui.icon(c.icon) }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
   <ul class="topic-grid">
-    {% for c in library.categories %}
-    <li><a href="{{ c.url }}">{% if c.image %}<img src="{{ c.image }}" alt="" width="200" height="200" loading="lazy">{% endif %}<span class="topic-grid-text"><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em></span></a></li>
-    {% endfor %}
+    {% for c in library.categories %}{% if loop.index > 3 %}
+    <li><a href="{{ c.url }}"><span class="tg-ico" aria-hidden="true">{{ ui.icon(c.icon) }}</span><span class="topic-grid-text"><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em></span></a></li>
+    {% endif %}{% endfor %}
   </ul>
 </section>
 
 <section class="section section--ruled">
-  <div class="section-head"><h2>Legújabb promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
+  <div class="section-head" data-label="Újdonságok"><h2>Legújabb promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
   <div class="cards">{% for p in library.prompts | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>
 </section>
 
 {% if library.updates.length %}
 <section class="section section--ruled">
-  <div class="section-head"><h2>Friss hírek az AI világából</h2><a href="/ai-ujdonsagok/">Összes újdonság</a></div>
+  <div class="section-head" data-label="AI hírek"><h2>Friss hírek az AI világából</h2><a href="/ai-ujdonsagok/">Összes újdonság</a></div>
   <ul class="news-list">
     {% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><span class="news-meta">{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><span>{{ u.summary }}</span></a></li>{% endfor %}
   </ul>
@@ -115,10 +136,20 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 
 {% if library.guides.length %}
 <section class="section section--ruled">
-  <div class="section-head"><h2>Útmutatók</h2><a href="/utmutatok/">Mind a {{ library.guides.length }} cikk</a></div>
+  <div class="section-head" data-label="Tudástár"><h2>Útmutatók</h2><a href="/utmutatok/">Mind a {{ library.guides.length }} cikk</a></div>
   <ul class="news-list">{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><span class="news-meta">{{ g.minutes }} perc olvasás</span><strong>{{ g.title }}</strong><span>{{ g.summary | clip(120) }}</span></a></li>{% endfor %}</ul>
 </section>
 {% endif %}
+<section class="closer">
+  <div class="closer-text">
+    <p class="sec-no sec-no--row"><b>/ 09</b><span>Saját prompt</span><i></i></p>
+    <h2>Nem találod, <span class="h-dim">amit keresel?</span></h2>
+    <p>A prompt építő néhány kérdéssel végigvezet, és a válaszaidból összerakja a saját promptodat.</p>
+    <a class="btn btn--line" href="/prompt-epito/">Prompt építő <i aria-hidden="true">↗</i></a>
+  </div>
+  <a class="closer-cta" href="/prompt-epito/"><span>Építsd meg<br>a saját<br>promptodat</span><i aria-hidden="true">→</i></a>
+</section>
+
 <section class="section prose">
   <h2>Hogyan működik?</h2>
   <p>Válassz egy promptot, írd be a saját adataidat a mezőkbe, a kész szöveget pedig másold vagy nyisd meg egy kattintással ChatGPT-ben, Claude-ban vagy Geminiben. Minden prompt mellett látsz egy kitöltött példát a kapott válasszal együtt.</p>
