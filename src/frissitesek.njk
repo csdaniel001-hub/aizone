@@ -7,12 +7,28 @@ description: "A legújabb AI modellek és funkciók magyarul, röviden: mi vált
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'AI újdonságok', url: '/ai-ujdonsagok/' }], site.url) }}
-<h1>AI újdonságok</h1>
-<p class="lead">Mi jelent meg a ChatGPT-ben, a Claude-ban, a Geminiben és a többi AI-eszközben? Röviden, magyarul: mit tud az újdonság, kinek érhető el, és mit érdemes vele kezdeni.</p>
-<ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/" aria-current="page">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}">{{ x.name }}</a></li>{% endfor %}</ul>
+{% set first = library.updates[0] %}
+<header class="hub-hero">
+  <p class="sec-no"><span>AI hírek</span><i></i><b>/ 01</b></p>
+  <h1>AI újdonságok <span class="h-dim">röviden, magyarul</span></h1>
+  <p class="lead">Mi jelent meg a ChatGPT-ben, a Claude-ban, a Geminiben és a többi AI-eszközben? Mit tud az újdonság, kinek érhető el, és mit érdemes vele kezdeni.</p>
+  <ul class="pill-list news-filter" aria-label="Szűrés fejlesztő szerint"><li><a href="/ai-ujdonsagok/" aria-current="page">Összes</a></li>{% for x in library.updateVendors %}<li><a href="{{ x.url }}">{{ x.name }}</a></li>{% endfor %}</ul>
+</header>
+<section class="band" aria-label="A legfrissebb hír">
+  <p class="band-tab"><b>/ 02</b><span>Legfrissebb</span></p>
+  <a class="band-in" href="{{ first.url }}">
+    <span class="band-meta">{{ first.vendor }}, <time datetime="{{ first.date }}">{{ first.date | huDate }}</time></span>
+    <strong class="band-title">{{ first.title }}</strong>
+    <span class="band-sum">{{ first.summary }}</span>
+    <span class="band-go">Elolvasom <i aria-hidden="true">→</i></span>
+    <span class="band-lines" aria-hidden="true"></span>
+  </a>
+  <ul class="band-stats"><li><strong>{{ library.updates.length }}</strong><span>hír</span></li><li><strong>{{ library.updateVendors.length }}</strong><span>fejlesztő</span></li><li><strong>100%</strong><span>forrásokkal</span></li></ul>
+</section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
-<ul class="news-list news-list--full">
-  {% for u in library.updates %}<li><a href="{{ u.url }}"><span class="news-meta">{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><span>{{ u.summary }}</span></a></li>{% endfor %}
+<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Korábbi hírek</span><i></i></p>
+<ul class="hub-grid hub-grid--news">
+  {% for u in library.updates %}{% if not loop.first %}<li><a href="{{ u.url }}"><span class="hub-no">{{ u.vendor }}</span><span class="hub-meta"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><em>{{ u.summary }}</em><span class="tc-go" aria-hidden="true">→</span></a></li>{% endif %}{% endfor %}
 </ul>
 <section class="section prose news-about">
   <h2>Hogyan készülnek ezek a cikkek?</h2>
