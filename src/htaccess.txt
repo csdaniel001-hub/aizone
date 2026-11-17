@@ -2,6 +2,8 @@
 ErrorDocument 404 /404.html
 # Végleg levett oldalak: 410, hogy a keresők gyorsan kivegyék őket
 Redirect gone /ai-ujdonsagok/gki-felmeres-magyar-cegek-ai-varakozasok/
+# Átnevezett oldalak: 301 az új címre
+RedirectMatch 301 ^/weblap/?$ /weblap-epites/
 Options -Indexes
 
 <IfModule mod_rewrite.c>

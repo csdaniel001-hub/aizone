@@ -23,7 +23,7 @@ export default [
     collections: ['diakoknak', 'tanaroknak'],
   },
   {
-    slug: 'weblap', title: 'Weblap építés', icon: 'globe', featured: true,
+    slug: 'weblap-epites', title: 'Weblap építés', icon: 'globe', featured: true,
     seoTitle: 'Weblap építés Claude-dal: útmutató, promptok, eszközök',
     h1: 'Weblap építés Claude-dal', h1dim: 'az ötlettől az élő oldalig',
     lead: 'Saját weboldal programozói tudás nélkül: tervezés, szöveg, az első változat, finomítás, feltöltés és saját domain. A kódot Claude írja, a döntéseket te hozod meg.',
