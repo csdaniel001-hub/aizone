@@ -22,7 +22,9 @@ Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, á
 ## Hírek (`content/updates/*.md`)
 
 - Friss hírnek csak a legfeljebb 1 napos esemény számít. A `date` az esemény napja.
-- Csak ellenőrzött forrásból: a megírás előtt a forrásoldalt le kell kérni és el kell olvasni. Legalább egy elsődleges forrás vagy elismert szaklap kell (a cég saját közleménye, TechCrunch, The Verge, Reuters, MacRumors, Ars Technica és hasonlók). Hírösszefoglaló oldal csak kiegészítő forrás lehet.
+- Hír csak az AI-fejlesztő cég saját, közvetlen bejelentéséből készülhet (hivatalos blog, newsroom, sajtóközlemény, kiadási jegyzet, súgóoldal). A megírás előtt ezt a forrásoldalt le kell kérni és el kell olvasni. Ha nincs ilyen elsődleges forrás, a hír nem kerül fel.
+- Szaklap (TechCrunch, The Verge, Reuters és hasonlók) és hírösszefoglaló oldal csak kiegészítő forrás lehet, önmagában nem elég.
+- Magyar AI- és tech-hírportálok, hírportálok cikkei (konkurens oldalak) se forrásként, se témaötletként nem használhatók.
 - A másodkézből származó vagy meg nem erősített állítást jelölni kell („a beszámolók szerint”, „a cég nem erősítette meg”).
 - A forrás címe csak akkor szerepelhet eredeti formában, ha biztosan ismert. Kitalált cím tilos.
 - Mindig legyen benne: mit jelent ez magyar felhasználónak, elérhető-e Magyarországon és magyarul (ha nem tudni, ezt kell leírni), és egy „Mire figyelj?” rész.
