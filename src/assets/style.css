@@ -1634,8 +1634,7 @@ textarea.qr-input{resize:vertical;min-height:5.5rem}
 .ptool-out>.lang-switch{order:0}
 .ptool-out>.ptool-actions{order:1;margin:0 0 1.1rem;align-items:center;gap:.7rem 1rem}
 .ptool-out>.sheet{order:2}
-.ptool-out>.sheet-more{order:3}
-.cta-copy,.cta-fill{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:3.1rem;font:700 .95rem/1 var(--display);padding:0 1.3rem;border:1.5px solid #121214;border-radius:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.ptool-out>.cta-copy,.cta-fill{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:3.1rem;font:700 .95rem/1 var(--display);padding:0 1.3rem;border:1.5px solid #121214;border-radius:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
 .cta-copy{background:#121214;border-color:#121214;color:#fff}
 .cta-copy i{width:1.2rem;height:1.2rem;background:#EC5800;transition:background .15s;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='11' height='11' rx='2'/%3E%3Cpath d='M5 15V6a2 2 0 0 1 2-2h9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='11' height='11' rx='2'/%3E%3Cpath d='M5 15V6a2 2 0 0 1 2-2h9'/%3E%3C/svg%3E") center/contain no-repeat}
 .cta-copy:hover,.cta-copy:focus-visible{background:#EC5800;border-color:#EC5800}
@@ -1655,14 +1654,10 @@ textarea.qr-input{resize:vertical;min-height:5.5rem}
 .copy-note[hidden]{display:none}
 .ptool .sheet{background:#fff;color:#1C1C20;border:0;padding:2.9rem 1.9rem 1.7rem;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,30px 100%,0 calc(100% - 30px))}
 .ptool .sheet::before{content:"[ Prompt ]";position:absolute;left:1.9rem;top:1.15rem;font:600 .7rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.ptool .sheet.is-short{max-height:18.5rem;overflow:hidden}
-.ptool .sheet.is-short::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6rem;background:linear-gradient(rgba(255,255,255,0),#fff 85%);pointer-events:none}
-.sheet-more{align-self:flex-start;margin:.7rem 0 0;font:600 .9rem var(--display);background:none;border:0;padding:.2rem 0;color:var(--text);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.sheet-more:hover,.sheet-more:focus-visible{color:#EC5800}
 .ptool-fields{background:#E2E2E6;border:0;padding:1.5rem 1.7rem 1.4rem;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%)}
 .ptool-fields [data-fields]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:0 1.3rem;align-items:start}
 .ptool-fields [data-fields]>.more-fields,.ptool-fields [data-fields]>p{grid-column:1/-1}
 .ptool-fieldactions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:0}
 @media (max-width:700px){.cta-copy,.cta-fill{flex:1 1 100%}.ptool .sheet{padding:2.7rem 1.2rem 1.4rem}.ptool .sheet::before{left:1.2rem}}
 .example-in,.example-out,.example-note{max-width:80ch}
-@media print{.ptool .sheet.is-short{max-height:none}.ptool .sheet.is-short::after,.sheet-more,.cta-copy,.cta-fill{display:none}}
+@media print{.cta-copy,.cta-fill{display:none}}

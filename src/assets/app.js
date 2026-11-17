@@ -363,13 +363,6 @@ document.documentElement.setAttribute('data-theme', 'light');
       const auto = () => { if (keys.some(has)) setOpen(true, false); };
       setTimeout(auto, 250); document.addEventListener('aik:fill', () => setTimeout(auto, 50));
     } else root.classList.add('is-custom');
-    // A long prompt is shown folded, so the buttons and the fields stay within reach.
-    if (preview.scrollHeight > 420) {
-      preview.classList.add('is-short');
-      const more = document.createElement('button'); more.type = 'button'; more.className = 'sheet-more'; more.textContent = 'Teljes prompt megjelenítése';
-      more.addEventListener('click', () => { const shut = preview.classList.toggle('is-short'); more.textContent = shut ? 'Teljes prompt megjelenítése' : 'Prompt összecsukása'; });
-      preview.after(more);
-    }
     $$('[data-open]', root).forEach((a) => openIn(a, filled));
     // Settings carried by a shared link: language, image settings, reference mode and quick modifiers.
     if (shared) {
