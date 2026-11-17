@@ -38,8 +38,7 @@ prompt: |-
   - A saját adataimat a fájl elején, egy jól látható, megjegyzéssel ellátott listában tárold, hogy később kézzel is át tudjam írni.
   - A játék ne küldjön adatot sehova.
   - A végén írd le három lépésben, hogyan mentem el a fájlt, hogyan nyitom meg, és hogyan küldöm el másnak.
-
-  Amit nem adtam meg, azt ne találd ki a nevemben: tegyél a helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
+  - Ha egy listában kevesebb adatot adtam meg, mint amennyi a játékhoz kell, tegyél a hiányzók helyére jól látható mintaszöveget, és sorold fel, mit kell még átírnom.
 core_fields:
 - SZEREPLŐK
 - MONDÁSOK

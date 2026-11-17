@@ -70,7 +70,7 @@
   <div class="tile-body">
     <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
     <p class="tile-sum">{{ p.summary }}</p>
-    <p class="tile-meta"><a href="{{ p.cat.url }}">{{ p.cat.title }}</a><button type="button" class="fav" data-fav="{{ p.slug }}" aria-pressed="false" aria-label="Mentés a kedvencek közé: {{ p.title }}">Mentés</button></p>
+    <p class="tile-meta"><a href="{{ p.cat.url }}">{{ p.cat.title }}</a><span class="tile-acts"><button type="button" class="fav fav--copy" data-instant="{{ p.url }}" aria-label="Azonnali másolás: {{ p.title }}">Másolás</button><button type="button" class="fav" data-fav="{{ p.slug }}" aria-pressed="false" aria-label="Mentés a kedvencek közé: {{ p.title }}">Mentés</button></span></p>
   </div>
 </article>
 {% endmacro %}
@@ -102,16 +102,19 @@
 <div class="ptool" data-prompt-tool>
   <script type="application/json">{{ { id: p.slug, text: p.prompt, en: p.prompt_en, example: p.example, exampleEn: p.exampleEn, labelsEn: p.labelsEn, mods: (p.category != 'kepgeneralas'), imgRef: (p.category == 'kepgeneralas'), ratio: p.ratio, core: p.core } | jsonScript | safe }}</script>
   <div class="ptool-fields">
-    <h2 data-fields-title>{{ heading or 'Töltsd ki a saját adataiddal' }}</h2>
+    <h2 data-fields-title>{{ heading or "Pontosítsd a saját adataiddal" }}</h2>
     <div data-fields><p class="muted">A sárgával jelölt részeket cseréld a saját adataidra.</p></div>
-    <p class="ptool-fieldactions"><button type="button" class="btn btn--quiet" data-example hidden>Példa betöltése</button><button type="button" class="btn btn--quiet" data-clear hidden>Mezők ürítése</button></p>
+    <p class="ptool-fieldactions"><button type="button" class="btn btn--primary" data-copy-filled>Másolás a kitöltéseimmel</button><button type="button" class="btn btn--quiet" data-example hidden>Példa betöltése</button><button type="button" class="btn btn--quiet" data-clear hidden>Mezők ürítése</button></p>
   </div>
   <div class="ptool-out">
     {% if p.prompt_en %}<div class="lang-switch" role="group" aria-label="A prompt nyelve"><button type="button" data-lang="hu" aria-pressed="true">Magyar</button><button type="button" data-lang="en" aria-pressed="false">English (Midjourney-hez)</button></div>{% endif %}
     <div class="sheet" data-preview>{{ p.prompt | markPrompt | safe }}</div>
     <div class="ptool-actions">
-      <button type="button" class="btn btn--primary" data-copy-prompt>Prompt másolása</button>
-      {% for t in p.toolList %}<a class="btn" href="{{ t.site }}" data-open="{{ t.open_url }}" target="_blank" rel="noopener">Megnyitás: {{ t.name }}</a>{% endfor %}
+      <button type="button" class="cta-copy" data-copy-prompt><i aria-hidden="true"></i><span>Prompt másolása</span></button>
+      <button type="button" class="cta-fill" data-toggle-fields aria-expanded="false" hidden>Kitöltés a saját adataiddal<i aria-hidden="true">→</i></button>
+      <span class="copy-note" data-copy-note hidden></span>
+      <span class="open-label">Megnyitás</span>
+      {% for t in p.toolList %}<a class="btn btn--open" href="{{ t.site }}" data-open="{{ t.open_url }}" target="_blank" rel="noopener" aria-label="Megnyitás: {{ t.name }}">{{ t.name }}</a>{% endfor %}
     </div>
     <div class="mods" data-mods hidden><span data-mods-label>Gyors kiegészítők:</span></div>
     <p class="muted ptool-hint" data-hint></p>

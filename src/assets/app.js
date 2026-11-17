@@ -153,6 +153,27 @@ document.documentElement.setAttribute('data-theme', 'light');
 
   /* ---------- fill-in prompt tool ---------- */
   const PH = /\[([A-ZÁÉÍÓÖŐÚÜŰ0-9][^\[\]\n]{1,60})\]/g;
+  // "Azonnali másolás": a prompt usable without filling anything in. Text prompts get a short preface asking the
+  // model to collect the bracketed details in the chat; image prompts (a generator cannot ask) are filled with the
+  // example values. Fields the visitor did fill are kept.
+  const ASK = 'Mielőtt nekilátsz: az alábbi kérésben a szögletes zárójeles, NAGYBETŰS részek hiányzó adatok. Kérdezd meg tőlem őket röviden, egyszerre legfeljebb hármat. Ha valamire azt felelem, hogy „nem tudom” vagy „mindegy”, dolgozz észszerű feltevéssel, és jelezd, mit feltételeztél. Csak a válaszaim után készítsd el, amit kérek.\n\n---\n\n';
+  const instantText = (d, vals) => {
+    const v = vals || {}, ex = d.example || {}, img = !!d.imgRef;
+    let left = 0;
+    const body = d.text.replace(/\s+$/, '').replace(PH, (m, k) => { if (v[k] && v[k].trim()) return v[k].trim(); if (img && ex[k]) return ex[k]; left++; return m; });
+    return (left && !img ? ASK : '') + body;
+  };
+  const track = (method) => { try { if (window.gtag) window.gtag('event', 'copy_prompt', { method }); } catch (e) { /* no analytics */ } };
+  // Copy straight from a prompt card: the prompt's data is read from its own page.
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-instant]'); if (!b) return;
+    const load = fetch(b.dataset.instant).then((r) => r.text()).then((html) => { const doc = new DOMParser().parseFromString(html, 'text/html'); return instantText(JSON.parse(doc.querySelector('[data-prompt-tool] script[type="application/json"]').textContent)); });
+    const done = () => { toast('Prompt másolva, illeszd be az AI-ba'); track('card'); }, fail = () => toast('Nem sikerült másolni, nyisd meg a promptot');
+    // Safari only allows a clipboard write that starts inside the click, so the text is handed over as a promise.
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      navigator.clipboard.write([new ClipboardItem({ 'text/plain': load.then((t) => new Blob([t], { type: 'text/plain' })) })]).then(done, () => load.then((t) => copy(t, 'Prompt másolva, illeszd be az AI-ba')).then(() => track('card'), fail));
+    } else load.then((t) => copy(t, 'Prompt másolva, illeszd be az AI-ba')).then(() => track('card'), fail);
+  });
   $$('[data-prompt-tool]').forEach((root) => {
     let data; try { data = JSON.parse($('script[type="application/json"]', root).textContent); } catch (e) { return; }
     const keys = []; for (const m of data.text.matchAll(PH)) if (!keys.includes(m[1])) keys.push(m[1]);
@@ -321,7 +342,34 @@ document.documentElement.setAttribute('data-theme', 'light');
     const checkLink = $('[data-check-prompt]', root);
     if (checkLink) checkLink.addEventListener('click', () => { try { sessionStorage.setItem('aik_check', filled()); } catch (e) { /* ignore */ } });
     const copyBtn = $('[data-copy-prompt]', root);
-    if (copyBtn) copyBtn.addEventListener('click', () => copy(filled(), 'Prompt másolva'));
+    // One copy button for both cases: with a core field still empty, a text prompt goes out with a preface asking
+    // the model to collect what is missing; an image prompt (a generator cannot ask) is completed from the example.
+    const sample = !!data.imgRef && data.example && Object.keys(data.example).length;
+    const smartCopy = () => {
+      const open = [...core].some((k) => !has(k));
+      if (!open || lang === 'en') { copy(filled(), 'Prompt másolva'); track('filled'); return; }
+      if (sample) copy(instantText(data, values) + techText(), 'Prompt másolva a mintaadatokkal'); else copy(ASK + filled(), 'Prompt másolva, az AI kérdezni fog');
+      track('instant');
+    };
+    if (copyBtn) copyBtn.addEventListener('click', smartCopy);
+    const copy2 = $('[data-copy-filled]', root); if (copy2) { copy2.addEventListener('click', smartCopy); if (!keys.length) copy2.hidden = true; }
+    const note = $('[data-copy-note]', root); if (note && keys.length) { note.hidden = false; note.textContent = sample ? 'Kitöltés nélkül is másolhatod: a mintaadatokkal azonnal generálható.' : 'Kitöltés nélkül is másolhatod: az AI megkérdezi tőled, ami hiányzik.'; }
+    // The fill-in panel (with the modifiers and share options) opens on request, or by itself when values are present.
+    const tog = $('[data-toggle-fields]', root), panel = $('.ptool-fields', root);
+    if (tog && panel && keys.length) {
+      tog.hidden = false;
+      const setOpen = (on, jump) => { root.classList.toggle('is-custom', on); tog.setAttribute('aria-expanded', on); if (on && jump) { panel.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' }); const f = $('textarea', fieldsEl); if (f) f.focus({ preventScroll: true }); } };
+      tog.addEventListener('click', () => setOpen(!root.classList.contains('is-custom'), true));
+      const auto = () => { if (keys.some(has)) setOpen(true, false); };
+      setTimeout(auto, 250); document.addEventListener('aik:fill', () => setTimeout(auto, 50));
+    } else root.classList.add('is-custom');
+    // A long prompt is shown folded, so the buttons and the fields stay within reach.
+    if (preview.scrollHeight > 420) {
+      preview.classList.add('is-short');
+      const more = document.createElement('button'); more.type = 'button'; more.className = 'sheet-more'; more.textContent = 'Teljes prompt megjelenítése';
+      more.addEventListener('click', () => { const shut = preview.classList.toggle('is-short'); more.textContent = shut ? 'Teljes prompt megjelenítése' : 'Prompt összecsukása'; });
+      preview.after(more);
+    }
     $$('[data-open]', root).forEach((a) => openIn(a, filled));
     // Settings carried by a shared link: language, image settings, reference mode and quick modifiers.
     if (shared) {
