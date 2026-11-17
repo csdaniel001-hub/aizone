@@ -91,14 +91,22 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 </section>
 
 
-<section class="section section--ruled hubs-home" aria-label="Munka és tanulás">
-  <div class="section-head" data-label="Munka és tanulás"><h2>Rövidebb munka, <span class="h-dim">gyorsabb tanulás</span></h2></div>
-  <div class="hub-tiles">
-    {% for h in hubs %}<article class="hub-tile">
-      <a class="hub-tile-main" href="/{{ h.slug }}/"><span class="hub-tile-ico" aria-hidden="true">{{ ui.icon(h.icon) }}</span><strong>{{ h.title }}</strong><em>{{ h.teaser }}</em></a>
-      <ul class="hub-tile-kits">{% for slug in h.kits | limit(3) %}{% for k in kits %}{% if k.slug == slug %}<li><a href="{{ k.url }}">{{ ui.icon(k.icon) }}<span><b>{{ k.title }}</b><i>{{ k.line }}</i></span></a></li>{% endif %}{% endfor %}{% endfor %}</ul>
-      <a class="k-btn nw-go hub-tile-go" href="/{{ h.slug }}/">{{ h.title }} rovat megnyitása</a>
-    </article>{% endfor %}
+<section class="section section--ruled hubs-home" aria-label="Rovatok">
+  <div class="hub-split">
+    <div class="hub-intro">
+      <div class="section-head" data-label="Rovatok"><h2>Kész megoldások <span class="h-dim">témánként</span></h2></div>
+      <p>Böngészős eszközök, amik maguk végzik el a munkát, mellettük kész promptok és lépésenkénti útmutatók. Válaszd ki, min dolgozol most.</p>
+      <a class="hub-all" href="/eszkoztar/">Összes eszköz {{ ui.icon('arrow-ne') }}</a>
+    </div>
+    <div class="hub-cards">
+      {% for h in hubs %}<a class="hub-card" href="/{{ h.slug }}/">
+        <span class="hub-card-no">{{ '0' ~ loop.index }}</span>
+        <strong>{{ h.title }}</strong>
+        <em>{{ h.short }}</em>
+        <span class="hub-card-go" aria-hidden="true">{{ ui.icon('arrow') }}</span>
+        <span class="hub-card-art"><img src="/assets/rovatok/{{ h.slug }}.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></span>
+      </a>{% endfor %}
+    </div>
   </div>
 </section>
 
