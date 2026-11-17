@@ -6,7 +6,7 @@
   "scripts": {
     "build": "eleventy",
     "dev": "eleventy --serve",
-    "check": "node lib/check.js"
+    "check": "node lib/check.js && node lib/dupcheck.js"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.0.0",

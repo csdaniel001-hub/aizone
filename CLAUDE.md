@@ -1,0 +1,63 @@
+# AIZone.hu szerkesztőségi szabályok
+
+Magyar nyelvű, statikus Eleventy-oldal AI-promptokkal, hírekkel, útmutatókkal és eszközökkel. Ez a fájl az ütemezett és a kézi tartalomfeltöltés közös szabálykönyve.
+
+## Mit szabad önállóan élesíteni
+
+- Új tartalom a `content/updates/`, `content/prompts/`, `content/guides/` mappába, és meglévő tartalom hibajavítása.
+- Dizájn, sablon, CSS, JS, menü, új oldaltípus vagy új funkció NEM mehet ki önállóan. Ezekhez a tulajdonos kifejezett jóváhagyása kell.
+
+## Minden élesítés előtt kötelező
+
+```
+rm -rf _site && npx eleventy --quiet && node lib/og.js && node lib/check.js && node lib/dupcheck.js
+```
+
+Csak akkor commit és push (`main` ág), ha a `check.js` 0 hibát, a `dupcheck.js` 0 hasonlósági hibát ad. Ha bármelyik hibát jelez és nem javítható biztosan, semmi nem megy ki.
+
+## Minőségi küszöb
+
+Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, átfogalmazott ismétlés és kulcsszó-variáció tilos.
+
+## Hírek (`content/updates/*.md`)
+
+- Friss hírnek csak a legfeljebb 1 napos esemény számít. A `date` az esemény napja.
+- Csak ellenőrzött forrásból: a megírás előtt a forrásoldalt le kell kérni és el kell olvasni. Legalább egy elsődleges forrás vagy elismert szaklap kell (a cég saját közleménye, TechCrunch, The Verge, Reuters, MacRumors, Ars Technica és hasonlók). Hírösszefoglaló oldal csak kiegészítő forrás lehet.
+- A másodkézből származó vagy meg nem erősített állítást jelölni kell („a beszámolók szerint”, „a cég nem erősítette meg”).
+- A forrás címe csak akkor szerepelhet eredeti formában, ha biztosan ismert. Kitalált cím tilos.
+- Mindig legyen benne: mit jelent ez magyar felhasználónak, elérhető-e Magyarországon és magyarul (ha nem tudni, ezt kell leírni), és egy „Mire figyelj?” rész.
+- Ne legyen ugyanarról az eseményről két hír. Előbb nézd át a meglévő fájlokat. Ha egy meglévő hírhez érdemi fejlemény jön, azt frissítsd (`updated`).
+- A szöveg saját megfogalmazás legyen saját szerkezettel. Forrásból mondatot átvenni vagy a cikk felépítését követni tilos.
+- Gyermekvédelmi, önsértéssel vagy erőszakkal kapcsolatos részleteket taglaló hír nem kerül fel.
+- Formátum: a mezők és a hangnem a meglévő hírekét kövesse (title, seo_title, date, vendor, tool ha van, summary, availability, related, updated, features, sources).
+
+## Promptok (`content/prompts/*.yml`)
+
+- Minden prompt önálló, valódi élethelyzetet oldjon meg. Előbb nézd át a meglévő listát: ha a téma vagy közeli rokona már megvan, ne írd meg újra. Címzett vagy alkalom szerinti változatok helyett egy prompt készüljön mezővel.
+- Az ötlet legyen saját. Más promptgyűjteményekből témát vagy szöveget átvenni tilos.
+- Minden prompt kapjon saját, kidolgozott példabemenetet és példakimenetet. A példakimenetnél az `example_tool` azt az eszközt nevezze meg, amellyel a példa ténylegesen készült.
+- A `related` és a gyűjtemények csak létező slugokra hivatkozhatnak.
+
+## Útmutatók és vélemény
+
+- Az útmutató gyakorlati legyen, lépésekkel és példával.
+- Véleménycikk csak „Vélemény” jelöléssel mehet ki, érvekkel és forrásokkal, heti legfeljebb kettő.
+- Modell- vagy eszközteszt csak akkor írható, ha a teszt ténylegesen lefutott. Kitalált teszteredmény tilos. Ha csak egy eszközön lehetett kipróbálni, ezt le kell írni.
+
+## Nyelv és stílus
+
+- Magyarul, tegezve, közérthetően. Gondolatjel (—) nem szerepelhet. Általános AI-fordulatok kerülendők.
+- `seo_title`: legfeljebb 55 karakter, a keresett kifejezéssel az elején. `summary`: 110 és 160 karakter között, teljes mondatokkal.
+- A „Magyarul, ingyen, regisztráció nélkül” szöveg sehol nem szerepelhet.
+- Jogi, pénzügyi és egészségügyi témánál jelezni kell, hogy a szöveg nem tanácsadás.
+
+## Tiltások
+
+- Valós, felismerhető személy képe és védett karakter nem szerepelhet.
+- Az oldalon nincs AI-chat, nincs szerveroldali adattárolás, nincs e-mail-gyűjtés, nincs fájlfeltöltős eszköz. Ilyet javasolni vagy építeni nem kell.
+- AI-modellek összehasonlító oldala nem készül.
+- Személyes adat, jelszó, hozzáférési adat nem kerülhet a repóba.
+
+## Commit
+
+Rövid magyar összefoglaló az első sorban, például: `AI hírek: két friss hír november 17-ről (…)`.
