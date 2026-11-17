@@ -31,8 +31,8 @@ description: "AI promptok és mini eszközök geekeknek: játékajánló, build,
 
 {% set anime = [] %}{% for g in library.gallery %}{% if g.gen and g.group %}{% set anime = (anime.push(g), anime) %}{% endif %}{% endfor %}
 {% if anime.length %}
-<section class="section gz-sec" id="gz-galeria">
-  <div class="gz-sec-head"><h2>Anime galéria</h2><p>{{ anime.length }} kép retró anime stílusban, mind kitalált szereplővel. A „Prompt” gomb angol Midjourney-promptot másol, amely hasonló képet ad.</p></div>
+<section class="section section--ruled gz-sec" id="gz-galeria">
+  <div class="section-head" data-label="Galéria"><h2>Anime galéria</h2></div><p class="gz-intro">{{ anime.length }} kép retró anime stílusban, mind kitalált szereplővel. A „Prompt” gomb angol Midjourney-promptot másol, amely hasonló képet ad.</p>
   <div class="gal-filter" data-gal-filter role="group" aria-label="Szűrés téma szerint">
     <button type="button" class="mod" aria-pressed="true" data-gal-tool="">Mind ({{ anime.length }})</button>
     {% for gr in library.galleryGroups %}<button type="button" class="mod" aria-pressed="false" data-gal-tool="{{ gr.id }}">{{ gr.name }}</button>{% endfor %}
@@ -45,8 +45,8 @@ description: "AI promptok és mini eszközök geekeknek: játékajánló, build,
 {% endif %}
 
 {% if library.sunoReady.length %}
-<section class="section gz-sec" id="gz-zene">
-  <div class="gz-sec-head"><h2>Kész Suno-promptok</h2><p>Anime zene kitöltés nélkül: másold a promptot a Suno Style mezőjébe, és indíthatod. A vokális daloknál a szöveget a Suno írja meg, vagy beírhatod a sajátodat.</p></div>
+<section class="section section--ruled gz-sec" id="gz-zene">
+  <div class="section-head" data-label="Zene"><h2>Kész Suno-promptok</h2></div><p class="gz-intro">Anime zene kitöltés nélkül: másold a promptot a Suno Style mezőjébe, és indíthatod. A vokális daloknál a szöveget a Suno írja meg, vagy beírhatod a sajátodat.</p>
   <div class="sn-grid" data-more-list="6">{% for t in library.sunoReady %}{% if t.group == 'anime' %}{{ ui.sunocard(t) }}{% endif %}{% endfor %}</div>
   <p class="gal-more-row" data-more-row hidden><button type="button" class="gz-btn" data-more-btn>Több prompt betöltése</button></p>
   <p class="gz-more">Más műfaj kell? A <a href="/suno-promptok/">Kész Suno-promptok</a> oldalon {{ library.sunoReady.length }} másolható stílus van köszöntőtől a háttérzenéig.</p>
@@ -54,14 +54,14 @@ description: "AI promptok és mini eszközök geekeknek: játékajánló, build,
 {% endif %}
 
 {% for g in geekzone %}
-<section class="section gz-sec" id="gz-{{ g.id }}">
-  <div class="gz-sec-head"><h2>{{ g.title }}</h2><p>{{ g.text }}</p></div>
+<section class="section section--ruled gz-sec" id="gz-{{ g.id }}">
+  <div class="section-head" data-label="Promptok"><h2>{{ g.title }}</h2></div><p class="gz-intro">{{ g.text }}</p>
   <div class="cards">{% for slug in g.prompts %}{% for p in library.prompts %}{% if p.slug == slug %}{{ ui.card(p) }}{% endif %}{% endfor %}{% endfor %}</div>
 </section>
 {% endfor %}
 
-<section class="section gz-sec" id="gz-eszkozok">
-  <div class="gz-sec-head"><h2>Mini eszközök</h2><p>A böngésződben futnak, nem küldenek és nem tárolnak adatot.</p></div>
+<section class="section section--ruled gz-sec" id="gz-eszkozok">
+  <div class="section-head" data-label="Eszközök"><h2>Mini eszközök</h2></div><p class="gz-intro">A böngésződben futnak, nem küldenek és nem tárolnak adatot.</p>
   <div class="gz-tools" data-gz>
     <div class="gz-tool" data-gz-dice>
       <h3>Kockadobó</h3>
@@ -93,7 +93,7 @@ description: "AI promptok és mini eszközök geekeknek: játékajánló, build,
   <p class="gz-more">Karaktert építenél kattintással? Ott a <a href="/karakter-epito/">Karakterépítő</a>, képprompttal és karakterlappal.</p>
 </section>
 
-<section class="section prose">
+<section class="section section--ruled prose">
   <h2>A Geekzone egy szabálya: saját karakter, saját világ</h2>
   <p>A képpromptok kitalált szereplőkre készültek, és ez szándékos. Ismert animék, játékok és filmek szereplői szerzői jogi védelem alatt állnak, a képgenerátorok többsége pedig vagy elutasítja az ilyen kérést, vagy gyenge utánzatot ad. Egy saját figura mindkét gondot megoldja, és ráadásul a tiéd.</p>
   <p>A játékokról és sorozatokról szóló promptoknál a tényeket te adod meg: a képességek leírását, a frissítési jegyzéket, a programot. Az AI tudása a friss megjelenésekről megbízhatatlan, a rendszerezésben viszont jó.</p>

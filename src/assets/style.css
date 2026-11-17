@@ -1890,3 +1890,23 @@ a.k-term:hover{background:#ECEDF1}
 .topics .topic-cards .tc-art .ico,.topics .topic-cards a:hover .tc-art .ico{color:#121214;stroke:#121214;fill:none;filter:none;animation:none;width:2.6rem;height:2.6rem;stroke-width:1.5}
 .topics .topic-cards a:hover .tc-art .ico{color:#EC5800;stroke:#EC5800}
 @media (prefers-reduced-motion:reduce){.pc,.sn-card,.topics .topic-cards a{transition:none}.pc:hover,.sn-card:hover,.topics .topic-cards a:hover{transform:none}}
+
+/* Geekzone szakaszok az oldal többi részéhez igazítva; galériakártyák bento stílusban */
+.gz-intro{margin:-.2rem 0 1.2rem;color:var(--soft);max-width:68ch}
+.gal-item{background:#fff;border:1px solid #DCDDE2;border-radius:16px;padding:8px;box-shadow:0 1px 0 #fff inset,0 14px 28px -20px rgba(18,18,20,.35);border-bottom-width:1px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.gal-item:hover{transform:translateY(-2px);border-color:#C4C5CC;border-bottom-color:#C4C5CC}
+.gal-img{border-radius:11px}
+.gal-tool{border-radius:6px;left:.5rem;top:.5rem}
+.gal-item figcaption{padding:.55rem .25rem .15rem .35rem}
+.gal-title{color:#121214}
+.gal-copy{border-radius:8px}
+#gz-galeria .gal-item{background:#141417;border-color:#2A2A31;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 18px 34px -22px rgba(0,0,0,.55)}
+#gz-galeria .gal-item:hover{border-color:#EC5800}
+#gz-galeria .gal-title{color:#fff}
+#gz-galeria .gal-acts a{color:#B9BAC4}
+#gz-galeria .gal-acts a:hover{color:#fff;background:#26262C}
+#gz-galeria .gal-copy{background:#EC5800;color:#fff}
+#gz-galeria .gal-copy:hover{background:#fff;color:#121214}
+@media (prefers-reduced-motion:reduce){.gal-item{transition:none}.gal-item:hover{transform:none}}
+main:has(.gz-hero){counter-reset:sec 0}
+.gal-rel{top:auto;bottom:.5rem;right:.5rem}
