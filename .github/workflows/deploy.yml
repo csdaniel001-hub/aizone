@@ -3,11 +3,18 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      urls:
+        description: 'IndexNow: kézzel beküldendő útvonalak szóközzel (pl. / /geekzone/)'
+        required: false
+        default: ''
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -24,3 +31,8 @@ jobs:
           protocol: ftps
           local-dir: ./_site/
           server-dir: ${{ secrets.FTP_DIR }}
+      - name: IndexNow (a változott oldalak jelzése a keresőknek)
+        continue-on-error: true
+        env:
+          INDEXNOW_URLS: ${{ github.event.inputs.urls }}
+        run: node lib/indexnow.js ${{ github.event.before }} ${{ github.sha }}

@@ -10,6 +10,7 @@ export default function (config) {
   config.addPassthroughCopy({ 'src/apple-touch-icon.png': 'apple-touch-icon.png', 'src/favicon.ico': 'favicon.ico' });
   config.addGlobalData('buildId', Date.now().toString(36));
   config.addPassthroughCopy({ 'src/htaccess.txt': '.htaccess' });
+  config.addPassthroughCopy({ 'src/53c37978aa233605188d17ec176c0842.txt': '53c37978aa233605188d17ec176c0842.txt' }); // IndexNow-kulcs, lásd lib/indexnow.js
   for (const f of ['inter-latin-wght-normal.woff2', 'inter-latin-ext-wght-normal.woff2']) {
     config.addPassthroughCopy({ [`node_modules/@fontsource-variable/inter/files/${f}`]: `assets/fonts/${f}` });
   }
