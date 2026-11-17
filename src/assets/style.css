@@ -2275,3 +2275,25 @@ main:has(.hub-hero){counter-reset:sec 1}
 .tbox-cta a,.tbox-cta a:hover{background:#EC5800}
 .tbox-cta strong,.tbox-cta .tbox-ico .ico,.tbox-cta .tbox-go{color:#121214}
 .tbox-cta .tbox-n,.tbox-cta em{color:#3A1600}
+/* Képes sáv a témák előtt: három galériakép ferde vágással, mellette felhívás */
+.img-band{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:1.6rem;align-items:center;margin-top:3rem;padding:1.5rem;background:#0E0E11;color:#fff;border-radius:18px;overflow:hidden}
+.img-band-text{display:flex;flex-direction:column;gap:.7rem}
+.img-band-label{margin:0;font:600 .72rem/1.2 var(--display);letter-spacing:.16em;text-transform:uppercase;color:#EC5800}
+.img-band h2{margin:0;font-size:clamp(1.5rem,2.3vw,2.1rem);line-height:1.04;color:#fff}
+.img-band h2 span{display:block;color:#8B8D97}
+.img-band-text p:not(.img-band-label){margin:0;color:#B4B5BE;font-size:.92rem;line-height:1.55}
+.img-band-go{display:inline-flex;align-items:center;gap:.5rem;align-self:flex-start;margin-top:.4rem;padding:.7rem 1.05rem;border-radius:10px;background:#EC5800;color:#fff;font-weight:700;font-size:.9rem;text-decoration:none}
+.img-band-go .ico{width:1rem;height:1rem}
+.img-band-go:hover,.img-band-go:focus-visible{background:#FF6A14;color:#fff}
+.img-band-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin-right:-.6rem}
+.img-band-pics a{position:relative;display:block;height:15rem;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%);margin:0 -4%;text-decoration:none}
+.img-band-pics img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.img-band-pics a:hover img{transform:scale(1.05)}
+.img-band-pics span{position:absolute;left:16%;right:16%;bottom:.7rem;font-size:.74rem;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+.img-band-pics a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,14,17,.75))}
+.img-band-pics span{z-index:1}
+@media (max-width:900px){.img-band{grid-template-columns:1fr;padding:1.2rem}.img-band-pics a{height:9.5rem}}
+@media (prefers-reduced-motion:reduce){.img-band-pics img{transition:none}}
+/* Kétsoros címek: a sortörés díszítés, így kimásoláskor szóköz marad a két rész között */
+.pitch h1 .h-dim,[data-theme=light] .pitch h1 .h-dim,.topics-intro h2 .h-dim,.closer h2 .h-dim,.hub-hero h1 .h-dim,.hub-intro .h-dim,.img-band h2 span{display:inline}
+.pitch h1 .h-dim::before,.topics-intro h2 .h-dim::before,.closer h2 .h-dim::before,.hub-hero h1 .h-dim::before,.hub-intro .h-dim::before,.img-band h2 span::before{content:"\A";white-space:pre}
