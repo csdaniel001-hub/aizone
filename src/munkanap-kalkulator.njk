@@ -1,0 +1,52 @@
+---
+layout: base.njk
+permalink: /munkanap-kalkulator/
+pageType: page
+title: "Munkanap-kalkulátor 2026: határidő munkanapokban"
+description: "Hány munkanap van két dátum között, és mikor jár le a 15 munkanapos határidő? Magyar ünnepekkel, áthelyezett munkanapokkal és a szenteste új szabályával számol."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munka', url: '/munka/' }, { name: 'Munkanap-kalkulátor', url: '/munkanap-kalkulator/' }], site.url) }}
+<h1>Munkanap-kalkulátor</h1>
+<p class="lead">Mikor jár le a 8 munkanapos határidő? Hány munkanap van a projekt végéig? A kalkulátor a magyar munkaszüneti napokkal, a ledolgozós szombatokkal és az áthelyezett pihenőnapokkal együtt számol, így nem kell a naptárban számolgatnod.</p>
+
+<div class="wdtool" data-wdtool>
+  <div class="cltool">
+    <div class="cl-col">
+      <h2 class="wd-h">Határidő kiszámítása</h2>
+      <div class="vp-row wd-row">
+        <label><span class="cl-label">Kezdőnap</span><input type="date" class="fc-input" data-wd-start></label>
+        <label><span class="cl-label">Napok</span><input type="number" min="0" max="3650" value="15" class="fc-input" data-wd-n></label>
+        <label><span class="cl-label">Egység</span><select class="fc-input" data-wd-unit><option value="work">munkanap</option><option value="cal">naptári nap</option></select></label>
+      </div>
+      <label class="wd-dir"><span class="cl-label">Irány</span><select class="fc-input" data-wd-dir><option value="fwd">előre (határidő)</option><option value="back">visszafelé (mikor kell elkezdeni)</option></select></label>
+      <div class="wd-out" data-wd-out1 aria-live="polite"></div>
+    </div>
+    <div class="cl-col">
+      <h2 class="wd-h">Munkanapok két dátum között</h2>
+      <div class="vp-row wd-row2">
+        <label><span class="cl-label">Ettől</span><input type="date" class="fc-input" data-wd-from></label>
+        <label><span class="cl-label">Eddig</span><input type="date" class="fc-input" data-wd-to></label>
+      </div>
+      <div class="wd-out" data-wd-out2 aria-live="polite"></div>
+    </div>
+  </div>
+  <section class="fc-step">
+    <h2 class="mg-h">Munkaszüneti napok <select class="fc-input wd-yearsel" data-wd-year aria-label="Év"><option value="2026" selected>2026</option><option value="2027">2027</option></select></h2>
+    <div data-wd-list></div>
+  </section>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan számol?</h2>
+  <ul>
+    <li><strong>Munkanapban:</strong> a kezdőnapot nem számolja, a következő munkanappal kezdi. A hétvégéket, a munkaszüneti napokat és az áthelyezett pihenőnapokat kihagyja, a ledolgozós szombatokat munkanapnak veszi.</li>
+    <li><strong>Naptári napban:</strong> minden napot számol, de ha az utolsó nap hétvégére vagy munkaszüneti napra esik, a következő munkanapot adja meg.</li>
+    <li><strong>Két dátum között</strong> mindkét végpontot beleszámolja.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p>A kalkulátor az általános, hétfőtől péntekig tartó munkarenddel számol. Ha a munkahelyeden más a beosztás, vagy egy jogszabály, szerződés, hatóság a határidőt másként számítja (például a kezdőnapot is beleszámítja, vagy a postára adás napját veszi figyelembe), az irányadó. Ez a kalkulátor segédeszköz, nem jogi tanács.</p>
+  <p>2026-tól december 24. is munkaszüneti nap. A 2026-os áthelyezéseket a 10/2025. (IV. 30.) NGM rendelet szerint vettük fel: január 10. és augusztus 8. szombati munkanap, január 2. és augusztus 21. pihenőnap. A december 12-i ledolgozós szombat a szenteste új szabálya miatt elmaradt. A 2027-es áthelyezéseket akkor építjük be, amikor a rendelet megjelenik.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/munkanap.js?v={{ site.buildDate | default('1') }}" defer></script>

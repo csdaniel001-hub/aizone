@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /korlevel/
+pageType: page
+title: "Körlevél-készítő: személyre szabott levelek Excelből"
+description: "Másold be a címlistát Excelből, írd meg a levelet {Név} típusú mezőkkel, és minden címzettnek kész, személyre szabott szöveget kapsz. Ingyenes, a böngészőben fut."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munka', url: '/munka/' }, { name: 'Körlevél-készítő', url: '/korlevel/' }], site.url) }}
+<h1>Körlevél-készítő</h1>
+<p class="lead">Ugyanazt a levelet kell elküldened húsz embernek, mindegyiknek a saját nevével, cégével, időpontjával? Másold be a listát Excelből vagy Google Táblázatokból, írd meg egyszer a szöveget mezőkkel, és minden címzettnek kész levelet kapsz. Az adatok a böngésződben maradnak.</p>
+
+<div class="mmtool" data-mmtool>
+  <div class="cltool">
+    <div class="cl-col">
+      <label class="cl-label" for="mm-data">1. A lista (az első sor az oszlopnevek)</label>
+      <textarea id="mm-data" class="cl-area mm-data" data-mm-data placeholder="Jelöld ki a táblázatban a sorokat a fejléccel együtt, másold, és illeszd be ide."></textarea>
+      <div class="ch-actions cl-actions"><button type="button" class="mod" data-mm-sample>Minta</button><button type="button" class="mod" data-mm-clear>Ürítés</button></div>
+    </div>
+    <div class="cl-col">
+      <label class="cl-label" for="mm-subject">2. A levél</label>
+      <input id="mm-subject" class="fc-input" data-mm-subject placeholder="Tárgy (nem kötelező), például: Ajánlat a {Cég} részére">
+      <textarea id="mm-body" class="cl-area mm-body" data-mm-body placeholder="Kedves {Név}!&#10;&#10;…"></textarea>
+      <p class="mm-hint-row"><span class="cl-label">Mezők, kattintással beszúrhatod:</span></p>
+      <div class="mm-fields" data-mm-fields></div>
+    </div>
+  </div>
+  <div class="mm-head"><h2 class="mg-h">3. A kész szövegek <span class="cl-stats" data-mm-info></span></h2><div class="ch-actions"><button type="button" class="btn btn--primary" data-mm-all>Összes másolása</button><span class="cl-note" data-mm-note></span></div></div>
+  <div class="mm-out" data-mm-out></div>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan használd?</h2>
+  <ol>
+    <li><strong>Másold be a listát.</strong> Az Excelben vagy a Google Táblázatokban jelöld ki a sorokat a fejléccel együtt, és illeszd be. Pontosvesszővel vagy vesszővel elválasztott (CSV) szöveg is jó.</li>
+    <li><strong>Írd meg a levelet egyszer.</strong> Ahová a címzett adata kerül, oda írd az oszlop nevét kapcsos zárójelben, például <code>{Név}</code> vagy <code>{Időpont}</code>. A mezőkre kattintva be is szúrhatod őket.</li>
+    <li><strong>Nézd át, és küldd.</strong> Ahol egy adat hiányzik, azt pirossal jelöljük. Ha van e-mail-oszlop, a „Megnyitás levélben” gomb a levelezőprogramodban nyitja meg a kész levelet.</li>
+  </ol>
+  <h2>Mire figyelj?</h2>
+  <ul>
+    <li><strong>A névelő és a toldalék nem igazodik magától.</strong> A „{Cég} részére” mindig jó, de az „a {Cég}” elé az „az” kellhet, ha a név magánhangzóval kezdődik. Úgy fogalmazz, hogy minden névvel működjön.</li>
+    <li><strong>Tömeges levelet ne küldj kéretlenül.</strong> Hírlevélhez és reklámhoz a címzett hozzájárulása kell. Ez az eszköz egyedi, személyes levelekhez való, nem spamhez.</li>
+    <li><strong>A levelezőprogram korlátai.</strong> Nagyon hosszú szövegnél a „Megnyitás levélben” gomb elvághatja a levelet. Ilyenkor használd a „Másolás” gombot.</li>
+  </ul>
+  <p>Ha a levél szövegén is gondolkodsz, a <a href="/promptok/kenyes-email-megirasa/">kényes e-mail</a> prompttal először megírathatod az AI-jal, aztán itt sokszorosíthatod.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/korlevel.js?v={{ site.buildDate | default('1') }}" defer></script>

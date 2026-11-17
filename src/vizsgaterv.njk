@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /vizsgaterv/
+pageType: page
+title: "Vizsgaterv: tanulási ütemterv a vizsga napjáig"
+description: "Add meg a vizsga dátumát és a témaköröket, és napokra bontott tanulási tervet kapsz ismétléssel és kipipálható feladatokkal. Ingyenes, a böngésződben marad."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Tanulás', url: '/tanulas/' }, { name: 'Vizsgaterv', url: '/vizsgaterv/' }], site.url) }}
+<h1>Vizsgaterv</h1>
+<p class="lead">Mennyi az anyag, és mennyi idő van rá? Add meg a vizsga napját és a témaköröket, és napokra bontott tervet kapsz: minden napra jut új anyag, rövid ismétlés a korábbiakból, a végére pedig átnézés. A napokat kipipálhatod, a terv a böngésződben marad.</p>
+
+<div class="vptool" data-vptool>
+  <div class="cltool">
+    <div class="cl-col">
+      <label class="cl-label" for="vp-name">A vizsga</label>
+      <input id="vp-name" class="fc-input" data-vp-name placeholder="Például: Történelem érettségi">
+      <div class="vp-row">
+        <label><span class="cl-label">Időpont</span><input type="date" class="fc-input" data-vp-date></label>
+        <label><span class="cl-label">Napi idő</span><select class="fc-input" data-vp-min><option value="30">30 perc</option><option value="45">45 perc</option><option value="60" selected>1 óra</option><option value="90">1,5 óra</option><option value="120">2 óra</option></select></label>
+        <label><span class="cl-label">Pihenőnap</span><select class="fc-input" data-vp-rest><option value="">nincs</option><option value="0" selected>vasárnap</option><option value="6">szombat</option></select></label>
+      </div>
+      <label class="cl-label" for="vp-topics">Témakörök, soronként egy</label>
+      <textarea id="vp-topics" class="cl-area fc-area" data-vp-topics placeholder="1. fejezet: …&#10;2. fejezet: …"></textarea>
+      <div class="ch-actions"><button type="button" class="btn btn--primary" data-vp-build>Terv készítése</button><button type="button" class="mod" data-vp-sample>Minta</button><span class="cl-note" data-vp-note></span></div>
+    </div>
+    <div class="cl-col">
+      <div class="cl-label">A terved</div>
+      <p class="vp-info" data-vp-info></p>
+      <ol class="vp-out" data-vp-out></ol>
+      <div class="ch-actions"><button type="button" class="mod" data-vp-copy>Másolás szövegként</button><button type="button" class="mod" data-vp-reset>Terv törlése</button></div>
+    </div>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan készül a terv?</h2>
+  <p>A témaköröket egyenletesen osztjuk el a vizsgáig hátralévő tanulónapokra. Ha több nap van, mint témakör, egy-egy témára több nap jut: az elsőn az új anyag, a következőn a gyakorlás. A harmadik naptól minden nap kapsz egy tízperces ismétlést abból, amit két nappal korábban tanultál, mert a felidézés így marad meg a legjobban. Az utolsó egy-három nap teljes ismétlésre megy, új anyag nélkül.</p>
+  <h2>Tippek</h2>
+  <ul>
+    <li><strong>Tanulókártyákkal ismételj.</strong> A <a href="/tanulokartyak/">tanulókártya-eszközzel</a> az egyes témákból kártyákat készíthetsz, és az ismétlős napokon azokat gyakorolhatod.</li>
+    <li><strong>Ha lemaradsz, készíts új tervet.</strong> Írd be a még hátralévő témaköröket, és a mai naptól újraosztjuk őket.</li>
+    <li><strong>A terv ezen az eszközön marad.</strong> Más gépen nem látod, de a „Másolás szövegként” gombbal elmentheted a jegyzeteid közé.</li>
+  </ul>
+  <p>Az egész felkészülést a <a href="/munkafolyamatok/vizsgafelkeszules/">vizsgafelkészülés munkafolyamat</a> vezeti végig, a nehéz részek megértéséhez pedig a <a href="/temak/tanulas/">tanulási promptok</a> adnak segítséget.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/vizsgaterv.js?v={{ site.buildDate | default('1') }}" defer></script>

@@ -183,6 +183,15 @@
   <a class="k-term nw-av" href="{{ g.url }}" tabindex="-1" aria-hidden="true"><span class="k-lbl">› {{ 'Kipróbálható promptok' if g.relatedPrompts.length else 'Miről szól' }}</span>{% if g.relatedPrompts.length %}<span class="k-code nw-txt gd-list">{% for r in g.relatedPrompts | limit(3) %}<span>{{ r.title }}</span>{% endfor %}</span>{% else %}<span class="k-code nw-txt">{{ g.summary | clip(170) }}</span>{% endif %}</a>
   <div class="k-acts"><a class="k-btn nw-go" href="{{ g.url }}">Elolvasom</a></div>
 </article>{% endmacro %}
+{% macro kitcard(k) %}<article class="pc nw-card kt-card">
+  <div class="k-head"><h3><a href="{{ k.url }}">{{ k.title }}</a></h3><p>{{ k.line }}</p></div>
+  <div class="k-tiles">
+    <div class="k-dark"><span class="kt-ico" aria-hidden="true">{{ icon(k.icon) }}</span><span class="k-lbl">Ingyenes eszköz</span></div>
+    <div class="k-light"><span class="k-tag{% if k.isNew %} k-tag--hot{% endif %}">{{ 'Új' if k.isNew else 'Eszköz' }}</span><span class="k-chips"><span>böngészőben fut</span><span>fiók nélkül</span></span></div>
+  </div>
+  <a class="k-term nw-av" href="{{ k.url }}" tabindex="-1" aria-hidden="true"><span class="k-lbl">› Mire jó</span><span class="k-code nw-txt">{{ k.text }}</span></a>
+  <div class="k-acts"><a class="k-btn nw-go" href="{{ k.url }}">Megnyitom</a></div>
+</article>{% endmacro %}
 {% macro sunocard(t) %}<article class="sn-card" data-group="{{ t.group }}">
   <div class="k-head"><h3>{{ t.title }}</h3><p>{{ t.about }}</p></div>
   <div class="k-tiles">

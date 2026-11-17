@@ -1,0 +1,54 @@
+---
+layout: base.njk
+permalink: /tablazat-tisztito/
+pageType: page
+title: "Táblázattisztító: ismétlődő sorok, nevek, telefonszámok"
+description: "Másold be a listát Excelből: törli az ismétlődő és üres sorokat, egységesíti a neveket, telefonszámokat, dátumokat, és jelzi a hibás e-mail-címeket. A böngésződben fut."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munka', url: '/munka/' }, { name: 'Táblázattisztító', url: '/tablazat-tisztito/' }], site.url) }}
+<h1>Táblázattisztító</h1>
+<p class="lead">Ügyféllista, jelentkezők, rendelések: a bemásolt táblázatban kétszer szerepel valaki, a nevek csupa kisbetűsek, a telefonszám hol 06-tal, hol +36-tal kezdődik. Másold be ide, és egy pillanat alatt rendet teszünk: megmutatjuk, mit javítottunk, és mit érdemes kézzel átnézni. Az adatok a böngésződben maradnak.</p>
+
+<div class="tbtool" data-tbtool>
+  <div class="cltool">
+    <div class="cl-col">
+      <label class="cl-label" for="tb-in">A táblázat</label>
+      <textarea id="tb-in" class="cl-area tb-in" data-tb-in placeholder="Jelöld ki a cellákat az Excelben vagy a Google Táblázatokban, másold, és illeszd be ide."></textarea>
+      <div class="ch-actions cl-actions"><button type="button" class="mod" data-tb-sample>Minta</button><button type="button" class="mod" data-tb-clear>Ürítés</button></div>
+    </div>
+    <div class="cl-col">
+      <div class="cl-label">Mit javítsunk?</div>
+      <div class="tb-opts">
+        <label class="bg-check"><input type="checkbox" data-tb-opt="head" checked> Az első sor fejléc</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="space" checked> Felesleges szóközök törlése</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="empty" checked> Üres sorok törlése</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="dup" checked> Ismétlődő sorok törlése</label>
+        <label class="tb-sel">Ismétlődőnek számít, ha <select class="fc-input" data-tb-dupkey><option value="">a teljes sor egyezik</option></select></label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="name" checked> Nevek nagy kezdőbetűvel</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="mail" checked> E-mail-címek kisbetűsítése, hibás címek jelölése</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="phone" checked> Telefonszámok egységesítése (+36 30 123 4567)</label>
+        <label class="bg-check"><input type="checkbox" data-tb-opt="date" checked> Dátumok egységesítése (2026.11.17.)</label>
+        <label class="tb-sel">Név bontása vezeték- és keresztnévre: <select class="fc-input" data-tb-split><option value="">nem kell</option></select></label>
+      </div>
+    </div>
+  </div>
+  <div class="mm-head"><h2 class="mg-h">Az eredmény</h2><div class="ch-actions"><button type="button" class="btn btn--primary" data-tb-copy>Másolás Excelbe</button><button type="button" class="mod" data-tb-dl>Letöltés (CSV)</button><span class="cl-note" data-tb-note></span></div></div>
+  <div class="tb-sum" data-tb-sum></div>
+  <div class="tb-out" data-tb-out></div>
+</div>
+
+<section class="section prose">
+  <h2>Mit csinál pontosan?</h2>
+  <ul>
+    <li><strong>Felismeri az oszlopokat</strong> a fejléc és a tartalom alapján: nevet, e-mail-címet, telefonszámot, dátumot. A többi oszlophoz csak a szóközök miatt nyúl.</li>
+    <li><strong>Telefonszám:</strong> a 06-os, 36-os és +36-os alakokból egységes, nemzetközi formát készít, mobil- és vezetékes számra is. Amit nem ismer fel, azt nem írja át, csak pirossal jelöli.</li>
+    <li><strong>Ismétlődés:</strong> a javítás után hasonlít, így a „kovács anna” és a „Kovács Anna” azonos sornak számít. Beállíthatod azt is, hogy csak egy oszlop, például az e-mail-cím egyezését vegye figyelembe.</li>
+    <li><strong>Dátum:</strong> az évszámmal kezdődő és a pontokkal tagolt nap.hónap.év alakot biztosan felismeri. A perjeles (12/03/1985) alakot amerikai sorrendnek veszi, ezt érdemes ellenőrizni.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p>Az eredeti értéket a módosított cellák fölé víve látod, a pirossal jelölt cellákat pedig nézd át kézzel. A nagy kezdőbetűs átírás a különleges neveket (például „de la” előtagokat) is nagybetűsíti, ezeket javítsd kézzel. Személyes adatokat tartalmazó listát csak olyan gépen kezelj, ahol ez megengedett: az eszköz semmit nem küld el, de a vágólapra és a letöltött fájlba kerülő adatokra te vigyázol.</p>
+  <p>Ha a megtisztított listából személyre szabott leveleket írnál, a <a href="/korlevel/">körlevél-készítő</a> egy lépésben elkészíti őket.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/tablazat.js?v={{ site.buildDate | default('1') }}" defer></script>

@@ -1,0 +1,57 @@
+---
+layout: base.njk
+permalink: /magyarosito/
+pageType: page
+title: "Magyarosító: gépies, fordításízű AI-szöveg javítása"
+description: "Illeszd be az AI-jal írt szöveget: megmutatjuk a gépies, fordításízű fordulatokat, és ami biztonságosan javítható, azt ki is javítjuk. A szöveg a böngésződben marad."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Magyarosító', url: '/magyarosito/' }], site.url) }}
+<h1>Magyarosító</h1>
+<p class="lead">Az AI magyarul is ír, de a szövegén gyakran érződik, hogy angolul gondolkodott. Illeszd be ide az e-mailt, a posztot vagy a beadandót: kiemeljük a gépies és fordításízű fordulatokat, mindegyikhez javaslatot adunk, és amit biztonságosan lehet, azt rögtön ki is javítjuk: kapsz egy javított változatot. A szöveg a böngésződben marad.</p>
+
+<div class="mgtool" data-mgtool>
+  <div class="cltool">
+    <div class="cl-col">
+      <label class="cl-label" for="mg-in">A szöveged</label>
+      <textarea id="mg-in" class="cl-area" data-mg-in placeholder="Illeszd be ide a szöveget…"></textarea>
+      <div class="ch-actions cl-actions"><button type="button" class="mod" data-mg-sample>Mintaszöveg</button><button type="button" class="mod" data-mg-clear>Ürítés</button></div>
+    </div>
+    <div class="cl-col">
+      <div class="cl-label">Kiemelések <span class="cl-stats" data-mg-stats></span></div>
+      <div class="mg-score" data-mg-score hidden></div>
+      <div class="cl-out mg-out" data-mg-out aria-live="polite"><p class="cl-empty">Itt jelennek meg a kiemelések.</p></div>
+      <p class="mg-legend"><span class="mg-toltelek">üres fordulat</span><span class="mg-forditas">fordításízű</span><span class="mg-irasjel">írásjel, formátum</span><span class="mg-mondat">mondatszerkezet</span><span class="mg-long-key">túl hosszú mondat</span></p>
+    </div>
+  </div>
+  <h2 class="mg-h">Mit találtunk?</h2>
+  <ul class="mg-list" data-mg-list></ul>
+  <div class="mg-promptbox" data-mg-promptbox hidden>
+    <h2 class="mg-h">Javított szöveg</h2>
+    <p class="mg-fixinfo" data-mg-fixinfo></p>
+    <pre class="mg-prompt mg-fixed" data-mg-prompt></pre>
+    <div class="ch-actions"><button type="button" class="btn btn--primary" data-mg-copy>Javított szöveg másolása</button><span class="cl-note" data-mg-note></span></div>
+  </div>
+  <template data-mg-sample-text>Fontos megjegyezni, hogy a mai rohanó világban a mesterséges intelligencia kulcsszerepet játszik a vállalkozások életében. Legyen szó akár marketingről, akár ügyfélszolgálatról, az AI lehetővé teszi, hogy a cégek zökkenőmentesen és hatékonyan működjenek. Ebben a cikkben megvizsgáljuk, hogyan emelheted a következő szintre a vállalkozásodat — lépésről lépésre!
+
+Nem csupán időt takaríthatsz meg, hanem a költségeidet is csökkentheted. Továbbá a csapatod által elvégzett munka minősége is javulhat, ezáltal az ügyfelek elégedettsége is nőhet. Ez egy egyedülálló lehetőség, amely új kapukat nyit egy olyan piacon, ahol egy jó döntés egy egész évet meghatároz. A rendszer bevezetésére 2026 januárjában kerül sor, abban az esetben, ha a tesztidőszak sikeres lesz.
+
+Összességében elmondható, hogy az AI egy izgalmas utazás kezdete. Remélem, ez segít! Ha további kérdésed van, fordulj hozzám bizalommal.</template>
+</div>
+
+<section class="section prose">
+  <h2>Mit keres az eszköz?</h2>
+  <ul>
+    <li><strong>Üres fordulatokat:</strong> „fontos megjegyezni, hogy”, „a mai rohanó világban”, „összességében elmondható”. Bejelentik, hogy jönni fog valami, ahelyett hogy mondanák.</li>
+    <li><strong>Fordításízű szerkezeteket:</strong> „szerepet játszik”, „lehetővé teszi, hogy”, „a következő szintre emel”, „által”. Helyesek lehetnek, de angol mintát követnek, és a magyar fül megérzi.</li>
+    <li><strong>Hivatali terpeszkedést:</strong> „kerül megrendezésre”, „abban az esetben, ha”, „annak érdekében, hogy”. Egy rövidebb szó szinte mindig jobb.</li>
+    <li><strong>Írásjelet és formátumot:</strong> angol gondolatjel (—), angol idézőjel, angol szám- és dátumformátum, minden szót nagybetűvel kezdő cím.</li>
+    <li><strong>Mondatszerkezetet:</strong> 30 szónál hosszabb mondatokat, sok „egy” névelőt, ugyanúgy kezdődő mondatokat.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p><strong>Ez nem AI-detektor.</strong> Nem állapítja meg, hogy egy szöveget AI írt-e, és erre nem is alkalmas: ember is ír „fontos megjegyezni” kezdetű mondatot, és jól utasított AI is ír természetes magyar szöveget. Hogy a detektorok miért megbízhatatlanok, arról az <a href="/utmutatok/ai-vizjel-es-ai-detektorok/">AI-vízjelről és -detektorokról szóló útmutató</a> szól. Az eszköz stílusjavaslatokat ad, a döntés a tiéd.</p>
+  <p>A mutató a talált fordulatokat a szöveg hosszához méri: 100 azt jelenti, hogy nem talált semmit. Egy-egy kiemelés nem hiba, csak jelzés. A „számos” vagy az „által” egy hosszú szövegben teljesen rendben van, ha nem halmozódik. A tartalmat, a tényeket és a helyesírást nem ellenőrzi.</p>
+  <p>Ha a szöveg csillagokkal és kettőskeresztekkel teli, előbb tedd rendbe az <a href="/szoveg-tisztito/">AI-szöveg tisztítóval</a>. Ha már az elején jobb szöveget szeretnél, a <a href="/utmutatok/jo-prompt-irasa/">jó prompt írásáról szóló útmutató</a> segít.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/magyarosito.js?v={{ site.buildDate | default('1') }}" defer></script>

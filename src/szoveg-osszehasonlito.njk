@@ -1,0 +1,39 @@
+---
+layout: base.njk
+permalink: /szoveg-osszehasonlito/
+pageType: page
+title: "Szöveg-összehasonlító: mi változott a két változatban?"
+description: "Szerződés, ajánlat, beadandó két változata: illeszd be mindkettőt, és szavanként kiemeljük, mi került bele, mi maradt ki. Ingyenes, a szöveg a böngésződben marad."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Munka', url: '/munka/' }, { name: 'Szöveg-összehasonlító', url: '/szoveg-osszehasonlito/' }], site.url) }}
+<h1>Szöveg-összehasonlító</h1>
+<p class="lead">Visszajött a szerződés „pár apró módosítással”? Átírta valaki az ajánlatot, és nem jelölte, mit? Illeszd be a régi és az új változatot, és szavanként megmutatjuk a különbséget: zölddel, ami új, pirossal, ami kimaradt. A szöveg a böngésződben marad.</p>
+
+<div class="dftool" data-dftool>
+  <div class="cltool">
+    <div class="cl-col"><label class="cl-label" for="df-a">Régi változat</label><textarea id="df-a" class="cl-area df-area" data-df-a placeholder="Illeszd be az eredeti szöveget…"></textarea></div>
+    <div class="cl-col"><label class="cl-label" for="df-b">Új változat</label><textarea id="df-b" class="cl-area df-area" data-df-b placeholder="Illeszd be a módosított szöveget…"></textarea></div>
+  </div>
+  <div class="df-opts ch-actions">
+    <label class="bg-check"><input type="checkbox" data-df-space checked> Szóközök és sortörések figyelmen kívül</label>
+    <label class="bg-check"><input type="checkbox" data-df-case> Kis- és nagybetű figyelmen kívül</label>
+    <label class="bg-check"><input type="checkbox" data-df-only> Csak a változott sorok</label>
+    <button type="button" class="mod" data-df-swap>Csere</button><button type="button" class="mod" data-df-sample>Minta</button><button type="button" class="mod" data-df-clear>Ürítés</button>
+  </div>
+  <div class="mm-head"><h2 class="mg-h">Különbségek</h2><p class="df-sum" data-df-sum></p></div>
+  <div class="df-out" data-df-out aria-live="polite"></div>
+</div>
+
+<section class="section prose">
+  <h2>Mire jó?</h2>
+  <ul>
+    <li><strong>Szerződés és ajánlat:</strong> a visszaküldött változatban azonnal látod az átírt összeget, határidőt vagy a beszúrt új pontot.</li>
+    <li><strong>Közös szövegek:</strong> ha többen dolgoztok egy anyagon, és nem volt bekapcsolva a változáskövetés.</li>
+    <li><strong>AI-jal átírt szöveg:</strong> megnézheted, pontosan mit változtatott az AI a szövegeden, és nem írt-e bele olyat, amit nem kértél.</li>
+  </ul>
+  <h2>Mire figyelj?</h2>
+  <p>Az összehasonlítás a szöveget nézi, a formázást (félkövér, betűméret, táblázat) nem. Wordből vagy PDF-ből másolva a sortörések eltérhetnek, ezért alapból figyelmen kívül hagyjuk őket. Jogi szempontból fontos dokumentumnál az összehasonlítás segít, de a végleges szöveget mindig olvasd végig.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/osszehasonlito.js?v={{ site.buildDate | default('1') }}" defer></script>

@@ -91,6 +91,17 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 </section>
 
 
+<section class="section section--ruled hubs-home" aria-label="Munka és tanulás">
+  <div class="section-head" data-label="Munka és tanulás"><h2>Rövidebb munka, <span class="h-dim">gyorsabb tanulás</span></h2></div>
+  <div class="hub-tiles">
+    {% for h in hubs %}<article class="hub-tile">
+      <a class="hub-tile-main" href="/{{ h.slug }}/"><span class="hub-tile-ico" aria-hidden="true">{{ ui.icon(h.icon) }}</span><strong>{{ h.title }}</strong><em>{{ h.teaser }}</em></a>
+      <ul class="hub-tile-kits">{% for slug in h.kits | limit(3) %}{% for k in kits %}{% if k.slug == slug %}<li><a href="{{ k.url }}">{{ ui.icon(k.icon) }}<span><b>{{ k.title }}</b><i>{{ k.line }}</i></span></a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+      <a class="k-btn nw-go hub-tile-go" href="/{{ h.slug }}/">{{ h.title }} rovat megnyitása</a>
+    </article>{% endfor %}
+  </div>
+</section>
+
 <section class="section section--ruled kits-home">
   <div class="section-head" data-label="Eszközök"><h2>Ingyenes eszközök, <span class="h-dim">regisztráció nélkül</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
   <div class="kit-marquee" data-marquee>

@@ -1,0 +1,39 @@
+---
+layout: base.njk
+permalink: /fokusz-idozito/
+pageType: page
+title: "Fókuszidőzítő: Pomodoro tanuláshoz és munkához"
+description: "25 perc munka, 5 perc szünet: ingyenes Pomodoro-időzítő hangjelzéssel, napi fókuszpercekkel és sorozatszámlálóval. Fiók nélkül, a böngésződben."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Tanulás', url: '/tanulas/' }, { name: 'Fókuszidőzítő', url: '/fokusz-idozito/' }], site.url) }}
+<h1>Fókuszidőzítő</h1>
+<p class="lead">Leülsz tanulni, és fél óra múlva azon kapod magad, hogy a telefont nézed? A Pomodoro-módszer rövid, időre szabott körökre bontja a munkát: 25 perc teljes figyelem, aztán 5 perc szünet. Az időzítő számolja a köreidet és a napi fókuszperceidet, így látod, hogyan haladsz.</p>
+
+<div class="fotool" data-fotool data-phase="focus">
+  <div class="fo-main">
+    <div class="fo-ring" data-fo-ring><div class="fo-face"><span class="fo-phase" data-fo-phase>Fókusz</span><span class="fo-clock" data-fo-clock>25:00</span><span class="fo-dots" data-fo-dots></span></div></div>
+    <div class="fo-ctrl"><button type="button" class="btn btn--primary fo-start" data-fo-start>Indítás</button><button type="button" class="mod" data-fo-reset>Újra</button><button type="button" class="mod" data-fo-skip>Kihagyás</button></div>
+    <p class="fo-msg" data-fo-msg aria-live="polite"></p>
+  </div>
+  <div class="cl-col fo-side">
+    <label class="cl-label" for="fo-task">Min dolgozol most?</label>
+    <input id="fo-task" class="fc-input" data-fo-task placeholder="Például: matek, 4. feladatsor">
+    <div class="ch-group"><h3>Kör hossza</h3><div class="ch-chips" data-fo-preset><button type="button" data-v="25">25 + 5 perc</button><button type="button" data-v="50">50 + 10 perc</button><button type="button" data-v="15">15 + 3 perc</button></div></div>
+    <label class="bg-check"><input type="checkbox" data-fo-auto> A következő kör magától induljon</label>
+    <div data-fo-stats></div>
+  </div>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan használd?</h2>
+  <ol>
+    <li><strong>Válassz egy feladatot,</strong> és írd be, min dolgozol. Egy körben csak ezzel foglalkozz.</li>
+    <li><strong>Indítsd el az időzítőt</strong> (vagy nyomd meg a szóközt). A kör végén hangjelzést hallasz, a böngészőfülön pedig közben is látod a hátralévő időt.</li>
+    <li><strong>Tarts szünetet,</strong> akkor is, ha épp belelendültél. Négy kör után hosszabb szünet jár.</li>
+  </ol>
+  <p>A 25 perces kör a legtöbbeknek jó kezdés. Ha könnyen belemerülsz, próbáld az 50 percet, ha nehezen kezdesz bele, a 15 percet. A statisztika ezen az eszközön, a böngésződben tárolódik. Ha a fülön a hang nem szól, nézd meg, nincs-e lenémítva a böngésző.</p>
+  <p>Mit csinálj a körökben? A <a href="/vizsgaterv/">vizsgaterv</a> megmondja, aznap mi következik, az ismétléshez pedig a <a href="/tanulokartyak/">tanulókártyák</a> valók.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/fokusz.js?v={{ site.buildDate | default('1') }}" defer></script>

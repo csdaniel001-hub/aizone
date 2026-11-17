@@ -1,0 +1,46 @@
+---
+layout: base.njk
+pagination:
+  data: hubs
+  size: 1
+  alias: hub
+permalink: "/{{ hub.slug }}/"
+pageType: page
+eleventyComputed:
+  title: "{{ hub.title }}: AI-eszközök és kész promptok {{ 'a munkához' if hub.slug == 'munka' else 'a tanuláshoz' }}"
+  description: "{{ hub.lead | truncate(158, true, '') }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: hub.title, url: '/' + hub.slug + '/' }], site.url) }}
+<header class="hub-hero">
+  <p class="sec-no"><span>{{ hub.title }}</span><i></i><b>/ 01</b></p>
+  <h1>{{ hub.h1 }} <span class="h-dim">{{ hub.h1dim }}</span></h1>
+  <p class="lead">{{ hub.lead }}</p>
+</header>
+
+<section class="section section--ruled">
+  <div class="section-head" data-label="Eszközök"><h2>Eszközök, <span class="h-dim">amikhez visszajársz</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
+  <div class="cards nw-cards">{% for slug in hub.kits %}{% for k in kits %}{% if k.slug == slug %}{{ ui.kitcard(k) }}{% endif %}{% endfor %}{% endfor %}</div>
+</section>
+
+{% set hp = [] %}{% for p in library.prompts %}{% if p.category in hub.cats %}{% set hp = (hp.push(p), hp) %}{% endif %}{% endfor %}
+<section class="section section--ruled">
+  <div class="section-head" data-label="Promptok"><h2>Kész promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
+  <div class="cards">{% for p in hp | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>
+  <ul class="pill-list hub-cats">{% for c in library.categories %}{% if c.slug in hub.cats %}<li><a href="{{ c.url }}">{{ c.title }} <span>({{ c.prompts.length }})</span></a></li>{% endif %}{% endfor %}</ul>
+</section>
+
+<section class="section section--ruled">
+  <div class="section-head" data-label="Lépésről lépésre"><h2>Munkafolyamatok</h2><a href="/munkafolyamatok/">Összes</a></div>
+  <ul class="news-list">{% for w in library.workflows %}{% if w.slug in hub.workflows %}<li><a href="{{ w.url }}"><span class="news-meta">{{ w.steps.length if w.steps else '' }}{{ ' lépés' if w.steps else 'Munkafolyamat' }}</span><strong>{{ w.title }}</strong><span>{{ w.summary | clip(130) }}</span></a></li>{% endif %}{% endfor %}</ul>
+</section>
+
+<section class="section section--ruled">
+  <div class="section-head" data-label="Tudástár"><h2>Útmutatók</h2><a href="/utmutatok/">Mind</a></div>
+  <div class="cards nw-cards">{% for g in library.guides %}{% if g.slug in hub.guides %}{{ ui.guidecard(g, false) }}{% endif %}{% endfor %}</div>
+</section>
+
+<section class="section">
+  <div class="section-head" data-label="Válogatások"><h2>Kinek mi való?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
+  <ul class="pill-list hub-cats">{% for c in library.collections %}{% if c.slug in hub.collections %}<li><a href="{{ c.url }}">{{ c.title }}</a></li>{% endif %}{% endfor %}</ul>
+</section>

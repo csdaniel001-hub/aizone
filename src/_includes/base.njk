@@ -49,6 +49,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     <nav aria-label="Fő navigáció">
       <ul class="side-nav">
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
+        {% for h in hubs %}<li><a class="side-hub" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
         <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge">{{ library.prompts.length }}</span></a></li>
         <li><a href="/kepgaleria/"{% if page.url == '/kepgaleria/' %} aria-current="page"{% endif %}>{{ ui.icon('image') }}Képgaléria</a></li>
         <li><a href="/munkafolyamatok/"{% if '/munkafolyamatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('flow') }}Munkafolyamatok</a></li>
@@ -60,11 +61,12 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <li><a class="side-sub" href="/geekzone/#gz-galeria">{{ ui.icon('image') }}Anime galéria</a></li>
       </ul>
       <ul class="side-nav"><li><a href="/promptok/" data-random>{{ ui.icon('dice') }}Random prompt</a></li></ul>
-      <h2 class="side-h-kit"><a href="/eszkoztar/">Eszközök</a>{% if kits | selectattr('isNew') | length %}<span class="badge badge--hot">új</span>{% endif %}</h2>
+      <h2 class="side-h-kit"><a href="/eszkoztar/">Eszközök</a></h2>
       <ul class="side-nav side-nav--kit">
-        {% for k in kits %}<li><a href="{{ k.url }}"{% if page.url == k.url %} aria-current="page"{% endif %}>{{ ui.icon(k.icon) }}{{ k.title }}{% if k.isNew %}<span class="kit-dot" title="Új"></span>{% endif %}</a></li>{% endfor %}
-        <li><a class="kit-all" href="/eszkoztar/"{% if page.url == '/eszkoztar/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Összes eszköz</a></li>
+        {% for k in kits %}{% if k.side or page.url == k.url %}<li><a href="{{ k.url }}"{% if page.url == k.url %} aria-current="page"{% endif %}>{{ ui.icon(k.icon) }}{{ k.title }}</a></li>{% endif %}{% endfor %}
+        <li><a class="kit-all" href="/eszkoztar/"{% if page.url == '/eszkoztar/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Összes eszköz<span class="badge">{{ kits.length }}</span></a></li>
       </ul>
+      <p class="side-sect">{{ ui.icon('grid') }}Promptok témák szerint</p>
       {% for g in [['alap','Mindennapok és tanulás'],['kreativ','Kreatív és játék'],['munka','Munka és üzlet'],['epites','Építés és fejlesztés']] %}
       <h2>{{ g[1] }}</h2>
       <ul class="side-nav">

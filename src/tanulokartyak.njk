@@ -1,0 +1,66 @@
+---
+layout: base.njk
+permalink: /tanulokartyak/
+pageType: page
+title: "Tanulókártya-készítő: jegyzetből kártya, okos ismétlés"
+description: "Illeszd be a jegyzetedet, és azonnal tanulókártyák lesznek belőle, fogalmakkal és kitöltős mondatokkal. Okos ismétlés, ingyen, a paklik a böngésződben maradnak."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Tanulás', url: '/tanulas/' }, { name: 'Tanulókártyák', url: '/tanulokartyak/' }], site.url) }}
+<h1>Tanulókártyák</h1>
+<p class="lead">Hosszú jegyzetből gyors ismétlés: illeszd be a tananyagot, és az eszköz azonnal kártyákra bontja, te pedig rögtön gyakorolhatsz. Amit nem tudsz, az gyakrabban jön elő, amit már tudsz, az ritkábban. A paklik a böngésződben maradnak, fiók nélkül.</p>
+
+<div class="fctool" data-fctool>
+  <section class="fc-step">
+    <h2><span class="fc-num">1</span>Illeszd be a tananyagot</h2>
+    <p>Jegyzet, tankönyvrészlet, vázlat. A „fogalom: meghatározás” sorokból kártya lesz, a mondatokból pedig kitöltős kártya, amelyen az évszám, a név vagy a kiemelt fogalom hiányzik. Azonnal látod, mi készült, és törölheted, ami nem kell.</p>
+    <div class="cltool">
+      <div class="cl-col">
+        <label class="cl-label" for="fc-name">A pakli neve</label>
+        <input id="fc-name" class="fc-input" data-fc-name placeholder="Például: Történelem, 3. fejezet">
+        <label class="cl-label" for="fc-src">Tananyag</label>
+        <textarea id="fc-src" class="cl-area fc-area fc-area--big" data-fc-src placeholder="Illeszd be ide a jegyzetedet…"></textarea>
+        <div class="ch-group"><h3>Milyen kártyák legyenek?</h3><div class="ch-chips" data-fc-mode><button type="button" data-v="mind" aria-pressed="true">Mindkettő</button><button type="button" data-v="fogalom" aria-pressed="false">Csak fogalom és meghatározás</button><button type="button" data-v="kitolto" aria-pressed="false">Csak kitöltős mondat</button></div></div>
+        <div class="ch-actions"><button type="button" class="mod" data-fc-sample>Minta</button></div>
+      </div>
+      <div class="cl-col">
+        <div class="cl-label">Az elkészült kártyák <span class="cl-stats" data-fc-parsenote></span></div>
+        <ol class="fc-preview" data-fc-preview></ol>
+        <div class="ch-actions"><button type="button" class="btn btn--primary" data-fc-savedeck>Mentés és gyakorlás</button></div>
+      </div>
+    </div>
+  </section>
+
+<section class="fc-study" data-fc-study hidden>
+    <div class="fc-study-h"><h2 data-fc-title></h2><label class="bg-check"><input type="checkbox" data-fc-rev> Fordított irány</label><button type="button" class="mod" data-fc-quit>Kilépés</button></div>
+    <div class="fc-prog" data-fc-prog></div>
+    <div class="fc-card" data-fc-card tabindex="0" role="button"><div class="fc-face fc-front"><span class="k-lbl">Kérdés</span><p data-fc-front></p><em>Kattints vagy nyomd meg a szóközt a megfordításhoz</em></div><div class="fc-face fc-back"><span class="k-lbl">Válasz</span><p data-fc-back></p></div></div>
+    <div class="fc-quiz" data-fc-quiz hidden><span class="k-lbl">Melyik a jó válasz?</span><p class="fc-q" data-fc-qtext></p><div class="fc-opts" data-fc-opts></div></div>
+    <div class="fc-grade" data-fc-grade><button type="button" class="fc-g fc-g--bad" data-fc-g="bad">Nem tudtam <kbd>1</kbd></button><button type="button" class="fc-g fc-g--mid" data-fc-g="mid">Majdnem <kbd>2</kbd></button><button type="button" class="fc-g fc-g--ok" data-fc-g="ok">Tudtam <kbd>3</kbd></button></div>
+    <div class="fc-end" data-fc-end hidden></div>
+  </section>
+
+  <section class="fc-step">
+    <h2><span class="fc-num">2</span>A paklijaid</h2>
+    <div class="fc-decks" data-fc-decks></div>
+  </section>
+  <template data-fc-sample-text>Forradalom: a fennálló hatalom és rend gyors, gyakran erőszakos megdöntése.
+Reformkor: az 1825 és 1848 közötti időszak, amikor a politikusok a polgári átalakulásért küzdöttek.
+Áprilisi törvények: az 1848 áprilisában elfogadott törvénycsomag, amely polgári alkotmányos monarchiává alakította az országot.
+
+A forradalom 1848. március 15-én tört ki Pesten. A márciusi ifjak élén Petőfi Sándor állt, aki a Nemzeti dalt is elszavalta. A tüntetők kinyomtatták a 12 pontot, és kiszabadították Táncsics Mihályt a börtönből. Az első felelős magyar kormány miniszterelnöke Batthyány Lajos lett. A szabadságharc 1849. augusztus 13-án ért véget a világosi fegyverletétellel. Az aradi vértanúkat 1849. október 6-án végezték ki.</template>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan működik az ismétlés?</h2>
+  <p>Minden kártya egy dobozba kerül 1-től 5-ig. Ha tudtad, egy dobozzal feljebb lép, ha nem, visszakerül az elsőbe. Egy körben először az alsó dobozok kártyái jönnek, így azt gyakorlod többet, ami még nem megy. Ezt a módszert Leitner-rendszernek hívják. Akkor működik a legjobban, ha naponta 10-15 percet gyakorolsz, és nem egyszerre egy órát a vizsga előtt.</p>
+  <h2>Mire figyelj?</h2>
+  <ul>
+    <li><strong>Nézd át a kártyákat, mielőtt tanulni kezdesz.</strong> Az eszköz szabályok alapján dolgozik, nem érti a szöveget: néha jelentéktelen szót rejt el. Az ilyen kártyát egy kattintással törölheted.</li><li><strong>Így írj jegyzetet, hogy jó kártyák legyenek:</strong> a fogalmakat „fogalom: meghatározás” formában, soronként, a többit egész mondatokban, évszámokkal és nevekkel.</li>
+    <li><strong>A paklik a böngésződben vannak.</strong> Ha törlöd a böngészési adatokat, vagy másik eszközt használsz, nem látod őket. A „Szövegként” gombbal kimásolhatod és máshol visszaillesztheted a paklit.</li>
+    <li><strong>Saját szavaiddal jobban megy.</strong> Ha egy válasz túl hosszú, írd át rövidebbre: a gyakorlásnál a rövid válasz marad meg.</li>
+  </ul>
+  <p>A felkészülés többi lépéséhez a <a href="/munkafolyamatok/vizsgafelkeszules/">vizsgafelkészülés munkafolyamat</a> és az <a href="/utmutatok/ai-a-tanulasban/">AI a tanulásban</a> útmutató ad segítséget.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/tanulokartyak.js?v={{ site.buildDate | default('1') }}" defer></script>
