@@ -111,7 +111,7 @@
     <div class="sheet" data-preview>{{ p.prompt | markPrompt | safe }}</div>
     <div class="ptool-actions">
       <button type="button" class="cta-copy" data-copy-prompt><i aria-hidden="true"></i><span>Prompt másolása</span></button>
-      <button type="button" class="cta-fill" data-toggle-fields aria-expanded="false" hidden>Kitöltés a saját adataiddal<i aria-hidden="true">→</i></button>
+      <button type="button" class="cta-fill" data-toggle-fields aria-expanded="false" hidden><i aria-hidden="true"></i><span>Kitöltés a saját adataiddal</span></button>
       <span class="copy-note" data-copy-note hidden></span>
       <span class="open-label">Megnyitás</span>
       {% for t in p.toolList %}<a class="btn btn--open" href="{{ t.site }}" data-open="{{ t.open_url }}" target="_blank" rel="noopener" aria-label="Megnyitás: {{ t.name }}">{{ t.name }}</a>{% endfor %}
