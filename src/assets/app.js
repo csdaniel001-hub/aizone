@@ -240,10 +240,12 @@ document.documentElement.setAttribute('data-theme', 'light');
     let imgRef = -1;
     const refText = () => (imgRef < 0 ? '' : IMGREF[imgRef][lang === 'en' ? 2 : 1] + '\n\n');
     const modsText = () => (mods.size ? '\n\nTovábbi kérések:\n' + [...mods].sort().map((i) => '- ' + MODS[i][1]).join('\n') : '');
-    const filled = () => (refText() + shape((k) => values[k].trim(), (k, m) => token(k, m))).replace(/\s+$/, '') + modsText() + techText();
+    // an image generator cannot ask back, so an image prompt's empty fields are completed from the example, in the chosen language
+    const gap = (k, m) => (data.imgRef && exFor()[k] ? exFor()[k] : token(k, m));
+    const filled = () => (refText() + shape((k) => values[k].trim(), (k, m) => gap(k, m))).replace(/\s+$/, '') + modsText() + techText();
     const remember = () => { if (data.id) store.set('aik_in_' + data.id, values); };
     const render = () => {
-      preview.innerHTML = (imgRef < 0 ? '' : `<span class="filled filled--ref">${esc(refText().trim())}</span>\n`) + shape((k) => '\u0001' + k + '\u0002', (k, m) => '\u0003' + k + '\u0004').split(/(\u0001[^\u0002]*\u0002|\u0003[^\u0004]*\u0004)/).map((part) => part.charCodeAt(0) === 1 ? `<span class="filled">${esc(values[part.slice(1, -1)].trim())}</span>` : part.charCodeAt(0) === 3 ? `<mark>${esc(token(part.slice(1, -1), '[' + part.slice(1, -1) + ']'))}</mark>` : esc(part)).join('') + esc(modsText()) + (techText() ? `\n\n<span class="filled filled--ref">${esc(techText().trim())}</span>` : '');
+      preview.innerHTML = (imgRef < 0 ? '' : `<span class="filled filled--ref">${esc(refText().trim())}</span>\n`) + shape((k) => '\u0001' + k + '\u0002', (k, m) => '\u0003' + k + '\u0004').split(/(\u0001[^\u0002]*\u0002|\u0003[^\u0004]*\u0004)/).map((part) => part.charCodeAt(0) === 1 ? `<span class="filled">${esc(values[part.slice(1, -1)].trim())}</span>` : part.charCodeAt(0) === 3 ? (data.imgRef && exFor()[part.slice(1, -1)] ? `<span class="filled filled--sample">${esc(exFor()[part.slice(1, -1)])}</span>` : `<mark>${esc(token(part.slice(1, -1), '[' + part.slice(1, -1) + ']'))}</mark>`) : esc(part)).join('') + esc(modsText()) + (techText() ? `\n\n<span class="filled filled--ref">${esc(techText().trim())}</span>` : '');
       const left = keys.filter((k) => core.has(k) && !has(k)).length; const anyFilled = keys.some(has);
       if (moreBox && optKeys.some(has)) moreBox.open = true;
       if (hint) hint.textContent = keys.length ? (left ? `${left} mező még üres. Így is másolhatod, és a csevegőben pótolhatod.` : (optKeys.length && !optKeys.every(has) ? 'Kész, másolhatod. A további mezők nem kötelezők.' : 'Minden mező kitöltve.')) + (lang === 'en' ? ' Az angol változathoz a mezőket is angolul töltsd ki.' : '') + (imgRef < 0 ? '' : ' Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.') : (imgRef < 0 ? '' : 'Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.');
@@ -353,7 +355,7 @@ document.documentElement.setAttribute('data-theme', 'light');
     };
     if (copyBtn) copyBtn.addEventListener('click', smartCopy);
     const copy2 = $('[data-copy-filled]', root); if (copy2) { copy2.addEventListener('click', smartCopy); if (!keys.length) copy2.hidden = true; }
-    const note = $('[data-copy-note]', root); if (note && keys.length) { note.hidden = false; note.textContent = sample ? 'Kitöltés nélkül is másolhatod: a mintaadatokkal azonnal generálható.' : 'Kitöltés nélkül is másolhatod: az AI megkérdezi tőled, ami hiányzik.'; }
+    const note = $('[data-copy-note]', root); if (note && keys.length) { note.hidden = false; note.textContent = sample ? 'Kész prompt: a szaggatottan aláhúzott részek mintaadatok, így azonnal generálható. Ha mást szeretnél, írd át őket.' : 'Kitöltés nélkül is másolhatod: az AI megkérdezi tőled, ami hiányzik.'; }
     // The fill-in panel (with the modifiers and share options) opens on request, or by itself when values are present.
     const tog = $('[data-toggle-fields]', root), panel = $('.ptool-fields', root);
     if (tog && panel && keys.length) {
@@ -786,6 +788,9 @@ document.addEventListener('click', (e) => {
     link.setAttribute('href', a.dataset.prompt);
     link.dataset.fill = a.dataset.fill || ''; link.dataset.fillNote = a.dataset.fillNote || '';
     const cta = box.querySelector('[data-lb-cta]'); if (cta) cta.textContent = a.dataset.cta || 'Kérem ezt a promptot';
+    const cp = box.querySelector('[data-lb-copy]'), gp = box.querySelector('[data-lb-gen]'), gen = a.dataset.gen || '';
+    if (cp) { cp.hidden = !gen; cp.dataset.copyGen = gen; cp.textContent = 'Prompt másolása'; link.hidden = !!gen; }
+    if (gp) { gp.hidden = !gen; gp.textContent = gen; }
   };
   gal.addEventListener('click', (e) => {
     let a = e.target.closest('[data-gal-open]');
@@ -1602,4 +1607,136 @@ AIK.flash = (el, msg) => { if (!el) return; el.textContent = msg; clearTimeout(e
   };
   if (window.qrcode) start();
   else { const s = document.createElement('script'); s.src = '/assets/qrcode.js'; s.onload = start; s.onerror = () => { warn.hidden = false; warn.textContent = 'A QR-kód készítő nem töltődött be. Frissítsd az oldalt.'; }; document.head.append(s); }
+})();
+
+/* Geekzone: húszoldalú kocka a nyitópanelen, kockadobó, névgenerátor, küldetésötlet. Minden a böngészőben fut. */
+(function () {
+  const rnd = (n) => { const a = new Uint32Array(1); (window.crypto || window.msCrypto).getRandomValues(a); return a[0] % n; };
+  const pick = (arr) => arr[rnd(arr.length)];
+  const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const put = async (text) => { try { await navigator.clipboard.writeText(text); return true; } catch (e) { const ta = document.createElement('textarea'); ta.value = text; document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) { ok = false; } ta.remove(); return ok; } };
+  const chips = (box, items, onPick) => {
+    items.forEach((it, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = it.label; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.addEventListener('click', () => { box.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); onPick(it); }); box.append(b); });
+  };
+
+  const hero = document.querySelector('[data-gz-d20]');
+  if (hero) {
+    const btn = hero.querySelector('[data-gz-d20-btn]'), num = hero.querySelector('[data-gz-d20-n]'), say = hero.querySelector('[data-gz-d20-say]');
+    const line = (n) => n === 20 ? 'Kritikus találat. Ma minden prompt sikerül.' : n === 1 ? 'Kritikus hiba. Dobj újra, senki nem látta.' : n >= 15 ? 'Szép dobás.' : n >= 8 ? 'Átlagos dobás, megteszi.' : 'Gyenge dobás. A kocka ma nem a barátod.';
+    btn.addEventListener('click', () => {
+      const n = rnd(20) + 1; btn.classList.remove('is-roll'); void btn.offsetWidth; btn.classList.add('is-roll');
+      if (still) { num.textContent = n; say.textContent = n + ': ' + line(n); return; }
+      let t = 0; const iv = setInterval(() => { num.textContent = rnd(20) + 1; if (++t > 7) { clearInterval(iv); num.textContent = n; say.textContent = n + ': ' + line(n); } }, 55);
+    });
+  }
+
+  const root = document.querySelector('[data-gz]');
+  if (!root) return;
+
+  // kockadobó
+  const dice = root.querySelector('[data-gz-dice]');
+  let sides = 20; const hist = [];
+  chips(dice.querySelector('[data-gz-sides]'), [20, 12, 10, 8, 6, 4, 100].map((s) => ({ label: 'd' + s, s })), (it) => { sides = it.s; });
+  const clamp = (el, lo, hi, def) => { let v = parseInt(el.value, 10); if (isNaN(v)) v = def; v = Math.max(lo, Math.min(hi, v)); el.value = v; return v; };
+  dice.querySelector('[data-gz-roll]').addEventListener('click', () => {
+    const count = clamp(dice.querySelector('[data-gz-count]'), 1, 12, 1), mod = clamp(dice.querySelector('[data-gz-mod]'), -20, 20, 0);
+    const rolls = Array.from({ length: count }, () => rnd(sides) + 1), sum = rolls.reduce((a, b) => a + b, 0) + mod;
+    const total = dice.querySelector('[data-gz-total]'), name = count + 'd' + sides + (mod ? (mod > 0 ? '+' + mod : String(mod)) : '');
+    total.textContent = sum; total.classList.toggle('is-crit', count === 1 && sides === 20 && (rolls[0] === 20 || rolls[0] === 1));
+    const parts = rolls.join(' + ') + (mod ? (mod > 0 ? ' + ' + mod : ' - ' + Math.abs(mod)) : '');
+    dice.querySelector('[data-gz-detail]').textContent = name + ': ' + parts + (count === 1 && sides === 20 && rolls[0] === 20 ? ' (kritikus találat)' : count === 1 && sides === 20 && rolls[0] === 1 ? ' (kritikus hiba)' : '');
+    hist.unshift(name + ' = ' + sum); hist.length = Math.min(hist.length, 5);
+    const ol = dice.querySelector('[data-gz-hist]'); ol.textContent = ''; hist.slice(1).forEach((h) => { const li = document.createElement('li'); li.textContent = h; ol.append(li); });
+  });
+
+  // névgenerátor: szótagokból rak össze neveket, kész névlista nincs benne
+  const NAMES = {
+    fantasy: { a: ['Ael', 'Bran', 'Cal', 'Dor', 'El', 'Fen', 'Gal', 'Hal', 'Ith', 'Lor', 'Mer', 'Nym', 'Or', 'Ser', 'Thal', 'Vael'], b: ['a', 'e', 'i', 'o', 'ia', 'ae', 'y'], c: ['dor', 'wen', 'ric', 'las', 'mir', 'neth', 'ron', 'thas', 'vyn', 'riel', 'gorn', 'lis'] },
+    torp: { a: ['Bal', 'Bor', 'Dur', 'Gim', 'Gor', 'Kaz', 'Mor', 'Nor', 'Thor', 'Thra', 'Ul', 'Var'], b: ['a', 'i', 'o', 'u'], c: ['din', 'grim', 'rak', 'nar', 'gar', 'bek', 'dur', 'li', 'mund', 'rik'] },
+    scifi: { a: ['Ax', 'Cy', 'Dex', 'Jax', 'Kai', 'Lyr', 'Nex', 'Ori', 'Quin', 'Rho', 'Syl', 'Tav', 'Vex', 'Zen'], b: ['a', 'o', 'i', 'e', ''], c: ['ra', 'ron', 'tis', 'vek', 'nix', 'dan', 'lux', 'ris', 'kor', 'mar'], num: true },
+    japan: { a: ['Aka', 'Haru', 'Hika', 'Kazu', 'Mido', 'Nao', 'Rei', 'Sora', 'Taka', 'Yuki', 'Ao', 'Ken', 'Mina', 'Shin'], b: [''], c: ['ri', 'to', 'ko', 'mi', 'na', 'ya', 'shi', 'ki', 'ru', 'ma', 'ne', 'ho'] },
+  };
+  const namesBox = root.querySelector('[data-gz-names]'), list = namesBox.querySelector('[data-gz-namelist]'), nnote = namesBox.querySelector('[data-gz-namenote]');
+  let kind = 'fantasy';
+  const makeName = () => { const s = NAMES[kind]; let n = pick(s.a) + pick(s.b) + pick(s.c); if (s.num && rnd(3) === 0) n += '-' + (rnd(89) + 10); return n; };
+  const fillNames = () => {
+    const seen = new Set(); list.textContent = '';
+    while (seen.size < 6) seen.add(makeName());
+    seen.forEach((n) => { const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = n;
+      b.addEventListener('click', async () => { const ok = await put(n); nnote.textContent = ok ? n + ' kimásolva.' : 'A másolás nem sikerült, jelöld ki kézzel.'; }); li.append(b); list.append(li); });
+  };
+  chips(namesBox.querySelector('[data-gz-kind]'), [{ label: 'Fantasy', k: 'fantasy' }, { label: 'Törp', k: 'torp' }, { label: 'Sci-fi', k: 'scifi' }, { label: 'Japános hangzású', k: 'japan' }], (it) => { kind = it.k; fillNames(); });
+  namesBox.querySelector('[data-gz-newnames]').addEventListener('click', fillNames); fillNames();
+
+  // küldetésötlet
+  const QUEST = {
+    fantasy: { who: ['Egy özvegy molnárné', 'A város kapzsi elöljárója', 'Egy sebesült futár', 'Egy vándor énekmondó', 'A helyi céh mestere', 'Egy riadt novícius'], what: ['visszaszerezni egy ellopott ereklyét', 'átkísérni valakit a hágón', 'kideríteni, miért apadt el a kút', 'megtalálni egy eltűnt gyereket', 'elvinni egy lepecsételt levelet', 'elűzni valamit, ami éjjelente a falakat kaparja'], where: ['egy elhagyott kolostorban', 'a mocsár szélén álló faluban', 'a vásár forgatagában', 'egy beomlott bányában', 'a határ menti őrtoronynál', 'egy befagyott tó szigetén'], twist: ['a megbízó nem mond igazat arról, kié a zsákmány', 'valaki más is ugyanezt keresi, és előnyben van', 'a „szörny" csak védi a sajátját', 'a jutalom el van átkozva', 'a csapat egyik ismerőse is érintett', 'az idő sürget: holnap hajnalig van idő'] },
+    scifi: { who: ['Egy állomás karbantartója', 'Egy csődbe ment hajóskapitány', 'A kolónia orvosa', 'Egy névtelen megbízó titkosított csatornán', 'Egy szökött kutató', 'A dokk szakszervezeti vezetője'], what: ['kihozni egy adathordozót', 'megjavítani a jeladót, mielőtt elnémul', 'megtalálni egy eltűnt mentőkabint', 'átcsempészni egy utast az ellenőrzésen', 'kideríteni, ki állítja le éjjel a szűrőket', 'visszaszerezni egy elkötött teherhajót'], where: ['egy sodródó roncson', 'a bányakolónia alsó szintjein', 'egy karanténba zárt dokkban', 'egy jégholdon', 'a peremvidéki piacállomáson', 'egy lekapcsolt kutatóbázison'], twist: ['a rakomány él', 'a megbízó a másik oldalnak is dolgozik', 'a rendszer szerint a csapat már járt itt', 'az oxigén hat órára elég', 'a „baleset" szándékos volt', 'a keresett személy nem akar hazamenni'] },
+    varos: { who: ['Egy éjszakás portás', 'Egy nyugdíjas nyomozó', 'A sarki antikvárius', 'Egy rémült egyetemista', 'Egy helyi lap újságírója', 'A bérház közös képviselője'], what: ['kideríteni, ki jár a lezárt padlásra', 'megtalálni egy eltűnt naplót', 'megfigyelni egy lakást három éjszakán át', 'visszavinni egy csomagot a feladónak', 'megtudni, miért áll meg minden óra éjfélkor', 'megkeresni valakit, aki nem akarja, hogy megtalálják'], where: ['egy bezárt moziban', 'a villamos-végállomásnál', 'egy bérház pincéjében', 'a régi fürdő épületében', 'egy éjjel-nappali mosodában', 'a rakpart alatti raktárakban'], twist: ['a megbízó maga a keresett személy', 'a szomszédok mind ugyanazt a történetet mondják, szóról szóra', 'valaki követi a csapatot', 'a nyom egy húsz éve lezárt ügyhöz vezet', 'a tárgy visszatér, bárhol hagyják', 'a megoldás ártana egy ártatlannak'] },
+  };
+  const qBox = root.querySelector('[data-gz-quest]'), qOut = qBox.querySelector('[data-gz-questout]'), qNote = qBox.querySelector('[data-gz-questnote]');
+  let world = 'fantasy', quest = '';
+  const worldName = { fantasy: 'fantasy', scifi: 'sci-fi', varos: 'mai, városi, rejtélyes' };
+  const newQuest = () => { const q = QUEST[world]; quest = pick(q.who) + ' arra kéri a csapatot, hogy segítsenek ' + pick(q.what) + ' ' + pick(q.where) + '. A csavar: ' + pick(q.twist) + '.'; qOut.textContent = quest; };
+  chips(qBox.querySelector('[data-gz-world]'), [{ label: 'Fantasy', k: 'fantasy' }, { label: 'Sci-fi', k: 'scifi' }, { label: 'Városi rejtély', k: 'varos' }], (it) => { world = it.k; newQuest(); });
+  qBox.querySelector('[data-gz-newquest]').addEventListener('click', newQuest);
+  qBox.querySelector('[data-gz-copyquest]').addEventListener('click', async () => {
+    const prompt = 'Mesélő vagyok, és egyestés kalandot szeretnék asztali szerepjátékhoz, ' + worldName[world] + ' világban.\n\nAz alapötlet:\n"""\n' + quest + '\n"""\n\nDolgozd ki 3 órás játékra:\n1. Nyitójelenet, amely azonnal bevonja a csapatot.\n2. Három helyszín vagy jelenet, mindegyikben egy döntéssel.\n3. Három mellékszereplő névvel, céllal és egy jellegzetes beszédmóddal.\n4. Hogyan derül ki a csavar, és mi történik, ha a csapat korán rájön.\n5. Két lehetséges befejezés.\n\nElőtte kérdezd meg, hány játékos lesz, milyen rendszerrel játszunk, és mennyire legyen sötét a hangulat.';
+    const ok = await put(prompt); qNote.textContent = ok ? 'Prompt kimásolva, illeszd be az AI-ba.' : 'A másolás nem sikerült.';
+  });
+  newQuest();
+})();
+
+/* Galériakép saját promptjának másolása (kártyán és a nagyított nézetben is). */
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-copy-gen]'); if (!b || !b.dataset.copyGen) return;
+  const text = b.dataset.copyGen, old = b.dataset.label || b.textContent; b.dataset.label = old;
+  let ok = true;
+  try { await navigator.clipboard.writeText(text); } catch (x) { const ta = document.createElement('textarea'); ta.value = text; (b.closest('dialog') || document.body).append(ta); ta.select(); try { ok = document.execCommand('copy'); } catch (y) { ok = false; } ta.remove(); }
+  b.textContent = ok ? 'Másolva' : 'Nem sikerült'; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = old; }, 1800);
+  if (ok && window.gtag) window.gtag('event', 'copy_prompt', { method: 'gallery' });
+});
+
+/* Galéria „több kép" gombbal: elsőre két sor látszik, a gomb újabb adagot tölt be. A szűrő váltása visszaáll az első adagra. */
+(() => {
+  const gal = document.querySelector('[data-gal-more]'); if (!gal) return;
+  const row = document.querySelector('[data-gal-more-row]'), btn = row && row.querySelector('[data-gal-more-btn]'), bar = document.querySelector('[data-gal-filter]');
+  if (!row || !btn) return;
+  // két teljes sor: az oszlopok számát a rácsból olvassuk ki, egyoszlopos nézetben három kép látszik
+  const first = () => { const cols = getComputedStyle(gal).gridTemplateColumns.split(' ').filter(Boolean).length || 1; return cols === 1 ? 3 : cols * 2; };
+  let limit = first(), base = limit;
+  const apply = () => {
+    const pressed = bar && bar.querySelector('[aria-pressed="true"]'), f = pressed ? pressed.dataset.galTool : '';
+    const match = [...gal.querySelectorAll('.gal-item')].filter((it) => !f || it.dataset.tool === f);
+    gal.querySelectorAll('.gal-item').forEach((it) => { it.hidden = true; });
+    match.slice(0, limit).forEach((it) => { it.hidden = false; });
+    const left = match.length - Math.min(limit, match.length);
+    row.hidden = left <= 0; btn.textContent = 'Még ' + left + ' kép betöltése';
+  };
+  btn.addEventListener('click', () => { limit += first() * 2; apply(); });
+  if (bar) bar.addEventListener('click', (e) => { if (e.target.closest('[data-gal-tool]')) { limit = base = first(); apply(); } });
+  // ha az ablak mérete változik, és még az első adag látszik, az igazodik az új oszlopszámhoz
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (limit === base) { limit = base = first(); apply(); } }, 150); });
+  apply();
+})();
+
+/* Lista „több" gombbal: a data-more-list értéke az elsőre látható elemek száma. */
+document.querySelectorAll('[data-more-list]').forEach((list) => {
+  const row = list.parentElement.querySelector('[data-more-row]'), btn = row && row.querySelector('[data-more-btn]'); if (!row || !btn) return;
+  const n = parseInt(list.dataset.moreList, 10) || 6, items = [...list.children];
+  if (items.length <= n) return;
+  items.slice(n).forEach((it) => { it.hidden = true; });
+  row.hidden = false; btn.textContent = 'Még ' + (items.length - n) + ' prompt betöltése';
+  btn.addEventListener('click', () => { items.forEach((it) => { it.hidden = false; }); row.hidden = true; });
+});
+
+/* Kész Suno-promptok szűrése műfaj szerint. */
+(() => {
+  const bar = document.querySelector('[data-sn-filter]'), list = document.querySelector('[data-sn-list]'); if (!bar || !list) return;
+  bar.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-sn-group]'); if (!b) return;
+    bar.querySelectorAll('[data-sn-group]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    list.querySelectorAll('.sn-card').forEach((c) => { c.hidden = !!b.dataset.snGroup && c.dataset.group !== b.dataset.snGroup; });
+  });
 })();

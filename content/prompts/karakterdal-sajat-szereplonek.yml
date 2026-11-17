@@ -1,0 +1,103 @@
+title: Karakterdal a saját szereplődnek
+seo_title: Karakterdal írása Sunóval saját szereplőnek
+summary: 'Megadod a szereplőd jellemét és azt, amit sosem mondana ki. A modell olyan dalt ír, amelyet ő maga énekelne: műfaj a személyiségéhez, szöveg az ő szavaival, Suno-stílusleírással.'
+category: zene
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- Suno
+- karakter
+- dalszöveg
+- szerepjáték
+- anime
+- zene
+published: '2026-11-17'
+published_at: '2026-11-17T10:45:00'
+updated: '2026-11-17'
+prompt: |
+  Az animés sorozatok szereplői gyakran kapnak saját dalt, amely az ő hangjukon szól. Ilyet szeretnék a saját, kitalált szereplőmnek.
+
+  A szereplő neve és szerepe a történetben: [SZEREPLŐ]
+  Három jellemző tulajdonsága: [JELLEM]
+  Hogyan beszél (szóhasználat, szokásos fordulatok): [BESZÉDMÓD]
+  Amit a legjobban akar: [VÁGY]
+  Amit soha nem mondana ki hangosan: [KIMONDATLAN]
+  A dal nyelve: [NYELV]
+
+  Ezt kérem:
+  1. Válassz műfajt és hangszerelést, amely a jelleméből következik, és indokold egy mondatban. Ne a történet világának zenéje legyen, hanem az övé.
+  2. Írj angol stílusleírást a Suno Style mezőjébe, legfeljebb 200 karakterben, az énekhang jellegével együtt. Előadót ne nevezz meg.
+  3. Írd meg a dalszöveget a Suno szerkezeti jelöléseivel: két versszak, refrén, híd. A szereplő a saját szavaival énekeljen, a megadott beszédmód szerint.
+  4. A kimondatlan dolog csak a hídban jelenjen meg, ott is körülírva. A refrén azt mutassa, amit a világnak mutat magából.
+  5. Adj a dalnak címet, amelyet ő maga adna.
+
+  Csak abból dolgozz, amit megadtam. Múltbeli eseményt, rokont, helyszínt ne találj ki a szereplőnek.
+core_fields:
+- SZEREPLŐ
+- JELLEM
+- KIMONDATLAN
+example_input:
+- field: SZEREPLŐ
+  value: Dorka, a csapat szerelője egy űrhajón
+- field: JELLEM
+  value: Szókimondó, türelmetlen, titokban gondoskodó
+- field: BESZÉDMÓD
+  value: Röviden beszél, sokat morog, mindent a gépekhez hasonlít
+- field: VÁGY
+  value: Hogy a hajó egyben maradjon, és mindenki hazaérjen
+- field: KIMONDATLAN
+  value: Fél, hogy egyszer nem tud megjavítani valamit, amikor az számít
+- field: NYELV
+  value: Magyar
+example_tool: Claude
+example_output: |
+  **Műfaj:** garázsrock, mert Dorka nem énekel szépen, hanem hangosan, és a keze mindig olajos.
+
+  **Suno Style**
+  gritty garage rock, crunchy rhythm guitar, punchy bass, tight live drums, wrench clank percussion, 142 BPM, raspy confident female vocal, sarcastic but warm
+
+  **Cím:** Tartja még
+
+  [Verse]
+  Megint zörög a hármas szelep,
+  megint én mászom be alá.
+  Ne kérdezd, mennyi idő kell,
+  ha kérdezed, tovább tart, na.
+
+  [Chorus]
+  Tartja még, tartja még,
+  amíg én fogom, nem esik szét!
+  Morgok, persze, ez a dolgom,
+  tartja még, tartja még.
+
+  [Verse]
+  A kapitány tervez, a pilóta álmodik,
+  én meg számolom a csavarokat.
+  Nektek csillag, nekem tömítés,
+  de valakinek ez is kell, nem igaz?
+
+  [Bridge]
+  Van egy hang, amit még nem hallottam,
+  és nem tudom, mihez nyúlnék akkor.
+  Addig is húzom, amit lehet,
+  és nem nézek fel.
+
+  [Chorus]
+  Tartja még, tartja még,
+  amíg én fogom, nem esik szét!
+  Morgok, persze, ez a dolgom,
+  tartja még, tartja még.
+why: |
+  Egy karaktert akkor ismersz igazán, ha tudod, hogyan szólna a saját dala. A prompt ezért a jellemből választ műfajt, és a szereplő saját szavaival dolgozik.
+
+  A kimondatlan dolog a hídba kerül, körülírva. Ettől lesz a dalnak mélysége: a refrén azt mutatja, amit a világ lát belőle, a híd azt, amit ő maga sem mond ki.
+pitfalls:
+- A Suno az énekhang jellegét nem mindig találja el elsőre. Generálj két-három változatot, mielőtt a stíluson módosítasz.
+- 'Létező sorozat vagy játék szereplőjéhez ne készíts így dalt nyilvános közzétételre: a karakter szerzői jogi védelem alatt áll.'
+- A magyar szöveg hangsúlyait a Suno néha rosszul énekli. Ha egy sor döccen, rövidítsd, vagy cseréld a szórendet.
+follow_ups:
+- Írj duettet Dorka és a kapitány között, ahol egymás szavába vágnak.
+- Készítsd el ugyanennek a dalnak a csendes, akusztikus változatát a történet szomorú pontjára.

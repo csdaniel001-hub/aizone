@@ -1,0 +1,88 @@
+title: 'Rendezvénynap megtervezése: program, költség, csomag'
+seo_title: 'Con-nap tervezése AI-val: program és pakolólista'
+summary: Bemásolod a rendezvény programját, megadod, mi érdekel és mennyit költenél. A modell órára bontott napot, találkozási pontokat, költési plafont és pakolólistát ad.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- rendezvény
+- con
+- program
+- pakolólista
+- anime
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Rajongói rendezvényre megyek, és nem szeretnék a nap végén rájönni, hogy lemaradtam arról, amiért jöttem.
+
+  A rendezvény és a napja: [RENDEZVÉNY]
+  A program, a rendezvény oldaláról bemásolva (időpont, helyszín, cím):
+  """
+  [PROGRAM]
+  """
+  Ami a legjobban érdekel, fontossági sorrendben: [AMI ÉRDEKEL]
+  Kivel megyek: [TÁRSASÁG]
+  Mennyit költenék a helyszínen legfeljebb: [KÖLTÉSI KERET]
+  Mikor érkezem, és mikor kell indulnom haza: [ÉRKEZÉS ÉS INDULÁS]
+
+  Készítsd el:
+  1. Az órára bontott napomat a bemásolt programból. Jelöld, mi a kihagyhatatlan, és mi az, ami belefér, ha marad idő.
+  2. Ahol két engem érdeklő program ütközik, mondd meg, melyiket választanád a sorrendem alapján, és mit veszítek vele.
+  3. Hagyj időt evésre, sorban állásra és a termek közti átjárásra. Ezeket ne felejtsd ki a tervből.
+  4. Javasolj két találkozási pontot és időpontot arra az esetre, ha elszakadunk egymástól.
+  5. Oszd fel a költési keretet (étel, vásár, tartalék), és adj egy szabályt, amivel a vásárban nem költöm el az egészet az első órában.
+  6. Írj pakolólistát a nap hosszához.
+
+  Csak a bemásolt programból dolgozz. Programot, előadót, időpontot ne találj ki.
+core_fields:
+- PROGRAM
+- AMI ÉRDEKEL
+example_input:
+- field: RENDEZVÉNY
+  value: Egy őszi animés és játékos rendezvény, szombat
+- field: PROGRAM
+  value: '10:00 kapunyitás. 11:00 Nagyszínpad: nyitóműsor. 12:00 B terem: rajzolós műhely kezdőknek. 13:00 Nagyszínpad: jelmezverseny, előválogató. 14:00 A terem: szinkronszínész-beszélgetés. 14:30 B terem: társasjáték-bajnokság. 16:00 Nagyszínpad: jelmezverseny, döntő. 18:00 zárás. A vásár egész nap nyitva.'
+- field: AMI ÉRDEKEL
+  value: 1. jelmezverseny döntő, 2. szinkronszínész-beszélgetés, 3. vásár, 4. rajzolós műhely
+- field: TÁRSASÁG
+  value: Két barátommal, egyikük csak a társasjáték miatt jön
+- field: KÖLTÉSI KERET
+  value: 15 000 forint
+- field: ÉRKEZÉS ÉS INDULÁS
+  value: 10:30-ra érünk oda, 18:00-kor indulunk
+example_tool: Claude
+example_output: |
+  **A napod**
+  | Idő | Mit | Megjegyzés |
+  |---|---|---|
+  | 10:30 | Érkezés, sorban állás | A nyitóműsor elejéről lecsúszhattok, ez belefér |
+  | 11:15 | Vásár, első kör | Csak nézelődés, vásárlás még nincs |
+  | 12:00 | Rajzolós műhely (B terem) | Belefér, ha marad idő |
+  | 13:00 | Ebéd | A jelmezverseny előválogatója alatt rövidebb a sor |
+  | 14:00 | Szinkronszínész-beszélgetés (A terem) | Kihagyhatatlan. Érkezz 13:45-re |
+  | 15:00 | Vásár, második kör | Most vásárolj |
+  | 15:40 | Helyfoglalás a nagyszínpadnál | |
+  | 16:00 | Jelmezverseny, döntő | Kihagyhatatlan |
+  | 17:30 | Utolsó kör, indulás | |
+
+  **Ütközés:** a társasjáték-bajnokság 14:30-kor kezdődik, a beszélgetés közben. A barátod oda megy, te a beszélgetésen maradsz, mert az a második a listádon. Nem veszítesz semmit, ami neked fontos lenne.
+
+  **Találkozási pontok:** 13:00-kor az ebédnél, 15:40-kor a nagyszínpad bal oldalánál. Ha valaki nincs ott, tíz percet vártok, aztán üzenet.
+
+  **Költés:** étel 4 000 Ft, vásár 9 000 Ft, tartalék 2 000 Ft. Szabály: az első körben csak felírod, mi tetszik és hol van. Amire a második körben is emlékszel, azt veszed meg.
+
+  **Pakolólista:** jegy, készpénz, feltöltött telefon és külső akkumulátor, víz, valami ennivaló, zsebkendő, vászontáska a vásárolt holmiknak, kényelmes cipő.
+why: |
+  Egy rendezvényen a programfüzet az összes lehetőséget mutatja, a napod viszont csak nyolc óra. A prompt a te sorrended alapján dönt az ütközésekről, és beteszi a tervbe azt, amit mindenki kifelejt: a sort, az evést és az átjárást.
+
+  A vásárlási szabály egyszerű, de működik: amit másodszorra is megvennél, azt nem fogod megbánni.
+pitfalls:
+- A program a helyszínen változhat. Reggel nézd meg a szervezők oldalát, és igazítsd a tervet.
+- A modell nem ismeri a helyszín alaprajzát. Az átjárási időt te tudod jobban megbecsülni.
+follow_ups:
+- Gyerekkel megyünk, aki négy óra után elfárad. Írd át a tervet rövidebb napra.
+- Készíts a programból egy rövid üzenetet a barátaimnak a találkozási pontokkal.

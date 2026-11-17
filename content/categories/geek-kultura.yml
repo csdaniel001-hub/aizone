@@ -1,0 +1,11 @@
+title: Anime és geek kultúra
+seo_title: AI promptok animéhez, cosplayhez, gyűjtéshez
+description: "AI promptok animerajongóknak és gyűjtőknek: animeajánló az ízlésed alapján, cosplay-terv keretből, rendezvénynap megtervezése, gyűjtemény nyilvántartása, japán tanulás anime mellett."
+teaser: "anime, cosplay, gyűjtés"
+icon: spark
+order: 0.75
+group: kreativ
+intro: |
+  Az AI nem látta a múlt heti részt, és a kedvenc sorozatodról is tévedhet. Arra viszont jó, hogy rendet tegyen abban, amit te tudsz: az ízlésedben, a költségkeretedben, a polcodon sorakozó kötetekben.
+
+  Ezek a promptok ezért tőled kérik el a tényeket (mit láttál, mennyi pénzed van, mi van meg a gyűjteményből), és a modellre a tervezést bízzák. Ahol a válasz a modell saját tudására épül, például egy ajánlásnál, ott a prompt ellenőrzésre is megkér, mert a címeket és az évadszámokat érdemes visszakeresni.

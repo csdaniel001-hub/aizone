@@ -1,0 +1,77 @@
+title: Klán- vagy guildtoborzó hirdetés, ami a megfelelő embereket hozza
+seo_title: Guild toborzó szöveg írása AI-val, magyarul
+summary: Megadod, milyen a csapatotok és kit kerestek. A modell rövid toborzószöveget ír Discordra és játékon belülre, elvárásokkal és azzal, kinek nem való a közösség.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- játék
+- klán
+- guild
+- toborzás
+- közösség
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Tagokat keresünk a játékos közösségünkbe. Olyan hirdetést szeretnék, amelyre azok jelentkeznek, akik tényleg illenek hozzánk.
+
+  Játék és a közösség neve: [JÁTÉK ÉS NÉV]
+  Mit csinálunk együtt, mikor és milyen gyakran: [MIT CSINÁLUNK]
+  Milyen a hangulat nálunk: [HANGULAT]
+  Kit keresünk (szerep, szint, tapasztalat): [KIT KERESÜNK]
+  Amit elvárunk a tagoktól: [ELVÁRÁSOK]
+  Hogyan lehet jelentkezni: [JELENTKEZÉS]
+
+  Készíts két változatot:
+  1. Hosszabb szöveg Discordra vagy fórumra, legfeljebb 120 szó. Legyen benne: kik vagyunk egy mondatban, mit kap az, aki csatlakozik, mit kérünk cserébe, és egy „Nem nálunk a helyed, ha..." sor.
+  2. Rövid szöveg a játékon belüli csevegőbe, legfeljebb 200 karakter.
+
+  A hangnem olyan legyen, amilyennek a hangulatot leírtam. Ne ígérj olyat, amit nem adtam meg (jutalmak, rang, garantált hely). Kerüld a nagybetűs kiabálást és a felkiáltójelek halmozását.
+core_fields:
+- JÁTÉK ÉS NÉV
+- KIT KERESÜNK
+example_input:
+- field: JÁTÉK ÉS NÉV
+  value: 'Online szerepjáték, a közösség neve: Hajnali Őrjárat'
+- field: MIT CSINÁLUNK
+  value: Heti két raid, szerdán és vasárnap 20 és 23 óra között
+- field: HANGULAT
+  value: Felnőtt, dolgozó emberek, sok viccelődés, de a raid alatt figyelünk
+- field: KIT KERESÜNK
+  value: Egy gyógyítót és két távolsági sebzőt, aki ismeri a jelenlegi raid első felét
+- field: ELVÁRÁSOK
+  value: Előre jelezd, ha nem jössz. Mikrofon kell. Üvöltözés nincs.
+- field: JELENTKEZÉS
+  value: Discordon, a jelentkezés csatornán, pár mondattal magadról
+example_tool: Claude
+example_output: |
+  **Discordra**
+
+  A Hajnali Őrjárat dolgozó felnőttek raidcsapata: szerdán és vasárnap 20 és 23 óra között megyünk, előtte és utána sokat röhögünk, közben figyelünk.
+
+  Egy gyógyítót és két távolsági sebzőt keresünk, aki a mostani raid első felét már ismeri.
+
+  Amit kapsz: fix időpontok, nyugodt hangnem, csapat, amelyik megvárja, amíg lefekteted a gyereket.
+  Amit kérünk: mikrofon, és szólj előre, ha nem tudsz jönni.
+
+  Nem nálunk a helyed, ha egy elrontott próbálkozás után kiabálni szoktál.
+
+  Jelentkezés: a jelentkezés csatornán, pár mondattal magadról.
+
+  **Játékon belülre**
+
+  Hajnali Őrjárat: felnőtt raidcsapat, sze és vas 20-23. Gyógyítót és 2 távolsági sebzőt keresünk. Nyugodt hangnem, mikrofon kell. Írj rám.
+why: |
+  A legtöbb toborzószöveg mindenkit hív, ezért olyanok is jönnek, akik két hét múlva távoznak. A „Nem nálunk a helyed, ha..." sor előre kiszűri őket, és közben megmutatja, milyen a közösség.
+
+  A két hosszúság azért kell, mert a játékon belüli csevegőben pár sor fér el, Discordon viszont el is olvassák a részleteket.
+pitfalls:
+- A játékon belüli csevegők karakterkorlátja játékonként más. Ha a rövid változat nem fér bele, kérd újra a pontos korláttal.
+- Személyes adatot, teljes nevet ne írj a hirdetésbe, elég a játékbeli név.
+follow_ups:
+- Írj három kérdést, amit a jelentkezőknek felteszünk, mielőtt behívjuk őket próbára.
+- Fogalmazz udvarias elutasító üzenetet annak, aki most nem illik a csapatba.

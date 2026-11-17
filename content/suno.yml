@@ -1,0 +1,415 @@
+# Kész Suno-promptok: a style a Suno Style mezőjébe másolható, kitöltés nélkül. Dalszöveg szándékosan nincs bennük.
+# vocal: true = vokális (a szöveget a Suno írja, vagy a felhasználó adja), false = instrumentális. A group a szűrő.
+groups:
+- id: anime
+  name: Anime
+- id: unnep
+  name: Köszöntők és ünnepek
+- id: gyerek
+  name: Gyerekdalok
+- id: munka
+  name: Reklám, videó, podcast
+- id: hangulat
+  name: Háttérzene
+- id: buli
+  name: Buli
+items:
+- title: Lendületes nyitódal
+  about: Gyors, gitáros nyitódal nagy, együtt énekelhető refrénnel. Kalandos történet elejére.
+  vocal: true
+  group: anime
+  group_name: Anime
+  style: energetic anime opening, driving pop rock, bright electric guitars, soaring strings, fast drums, 170 BPM, clear powerful female vocal, big singalong chorus, hopeful
+  chips:
+  - női vokál
+  - elektromos gitár
+  - vonósok
+  bpm: '170'
+- title: Csatazene
+  about: Gyors zenekari rock dobokkal és szólógitárral. Összecsapáshoz, főellenség elleni harchoz.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: epic anime battle theme, fast orchestral rock, shredding electric guitar, pounding taiko drums, staccato strings, heroic brass, choir stabs, 180 BPM, intense, instrumental
+  chips:
+  - kórus
+  - elektromos gitár
+  - vonósok
+  - rézfúvósok
+  bpm: '180'
+- title: Lo-fi tanuláshoz
+  about: Nyugodt háttérzene sercegő bakelithanggal és esőzajjal. Tanuláshoz, olvasáshoz, munkához.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: lo-fi hip hop study beat, dusty vinyl crackle, mellow electric piano chords, soft boom bap drums, warm bass, rain ambience, 75 BPM, calm, nostalgic, instrumental
+  chips:
+  - elektromos zongora
+  - basszus
+  - dob
+  - eső
+  bpm: '75'
+- title: Csendes záródal
+  about: Zongorás, akusztikus ballada a rész végére, amikor mindenki hazafelé tart.
+  vocal: true
+  group: anime
+  group_name: Anime
+  style: gentle anime ending ballad, soft piano, acoustic guitar, warm strings, light brushed drums, 78 BPM, tender female vocal, nostalgic, bittersweet
+  chips:
+  - női vokál
+  - akusztikus gitár
+  - zongora
+  bpm: '78'
+- title: Éjszakai autózás
+  about: Lüktető szintetizátoros zene a neonfényes városhoz. Illik az anime galéria synthwave képeihez.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: night drive synthwave, pulsing analog bass, shimmering arpeggios, gated snare, dreamy lead synth, 100 BPM, neon city at night, nostalgic, instrumental
+  chips:
+  - szintetizátor
+  - arpeggio
+  - basszus
+  bpm: '100'
+- title: A főellenség témája
+  about: Lassú, sötét zene orgonával és mély férfikarral. Amikor belép a terem ura.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: ominous villain theme, slow dark orchestral, pipe organ, low male choir, deep cellos, distant bells, heavy timpani, 66 BPM, menacing, instrumental
+  chips:
+  - kórus
+  - csellók
+  - orgona
+  - üstdob
+  bpm: '66'
+- title: Nyáresti városi pop
+  about: Funkys basszus, elektromos zongora, rézfúvósok. A nyolcvanas évek japán városi popjának hangulata.
+  vocal: true
+  group: anime
+  group_name: Anime
+  style: 1980s Japanese-style city pop, funky slap bass, shimmering electric piano, clean rhythm guitar, bright brass stabs, 112 BPM, smooth female vocal, summer night
+  chips:
+  - női vokál
+  - ritmusgitár
+  - elektromos zongora
+  bpm: '112'
+- title: Falusi reggel
+  about: Könnyed, játékos háttérzene gitárral és pengetett vonósokkal. Hétköznapi, vidám jelenetekhez.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: cozy slice of life anime background music, light acoustic guitar, pizzicato strings, soft glockenspiel, gentle clarinet melody, 96 BPM, warm, playful morning mood, instrumental
+  chips:
+  - akusztikus gitár
+  - pengetett vonósok
+  - klarinét
+  bpm: '96'
+- title: Búcsújelenet
+  about: Szóló zongora, lassan belépő vonósokkal. A történet legszomorúbb pillanatára.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: emotional farewell scene, solo piano melody, slow swelling strings, soft harp, 60 BPM, tender, tearful, cinematic anime soundtrack, instrumental
+  chips:
+  - zongora
+  - vonósok
+  - hárfa
+  bpm: '60'
+- title: Átváltozás
+  about: Csillogó, gyors szintipop erős zenekari akcentusokkal. Amikor a hős erőre kap.
+  vocal: true
+  group: anime
+  group_name: Anime
+  style: sparkly transformation theme, upbeat synth pop, glittering arpeggios, punchy four-on-the-floor drums, orchestral hits, 150 BPM, bright cheerful female vocal, heroic
+  chips:
+  - női vokál
+  - szintetizátor
+  - arpeggio
+  bpm: '150'
+- title: Edzésmontázs
+  about: Nyolcvanas évekbeli szintirock hősies gitárdallammal. Felkészüléshez, futáshoz, takarításhoz.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: training montage theme, 1980s synth rock, driving bass, gated reverb drums, heroic lead guitar melody, bright synth stabs, 132 BPM, determined, uplifting, instrumental
+  chips:
+  - gitár
+  - szintetizátor
+  - basszus
+  - dob
+  bpm: '132'
+- title: Rövid szignál
+  about: Pár másodperces, vidám fanfár két jelenet közé vagy egy videó elejére.
+  vocal: false
+  group: anime
+  group_name: Anime
+  style: short anime eyecatch jingle, bright synth brass fanfare, quick drum fill, cheerful, 140 BPM, ends on a bold final chord, instrumental
+  chips:
+  - rézfúvósok
+  - szintetizátor
+  bpm: '140'
+- title: Születésnapi pop
+  about: Vidám, tapsolós köszöntődal fúvósokkal. Tortához, videóüzenethez.
+  vocal: true
+  group: unnep
+  group_name: Köszöntők és ünnepek
+  style: upbeat birthday pop song, bright piano, handclaps, funky bass, cheerful brass, 120 BPM, joyful mixed group vocals, big happy chorus, sung in Hungarian
+  chips:
+  - csoportos ének
+  - zongora
+  - rézfúvósok
+  - taps
+  bpm: '120'
+- title: Esküvői első tánc
+  about: Lassú, meleg ballada gitárral és vonósokkal. Nyitótánchoz vagy az esküvői képekből vágott videó alá.
+  vocal: true
+  group: unnep
+  group_name: Köszöntők és ünnepek
+  style: romantic wedding first dance ballad, warm acoustic guitar, soft piano, lush strings, gentle drums, 68 BPM, tender male vocal, heartfelt, sung in Hungarian
+  chips:
+  - férfi vokál
+  - akusztikus gitár
+  - zongora
+  - vonósok
+  bpm: '68'
+- title: Karácsonyi dal
+  about: Csengős, zongorás ünnepi dal gyerekkórussal a refrénben.
+  vocal: true
+  group: unnep
+  group_name: Köszöntők és ünnepek
+  style: cozy Christmas song, sleigh bells, warm piano, upright bass, soft brushed drums, children's choir in the chorus, 96 BPM, warm female vocal, festive, sung in Hungarian
+  chips:
+  - női vokál
+  - gyerekkórus
+  bpm: '96'
+- title: Ballagási búcsúdal
+  about: Nosztalgikus dal, amely a végére egyre erősödik. Osztályvideóhoz, tablóbemutatóhoz.
+  vocal: true
+  group: unnep
+  group_name: Köszöntők és ünnepek
+  style: nostalgic graduation farewell song, acoustic guitar, piano, light strings, building drums, 84 BPM, young mixed vocals, bittersweet but hopeful, sung in Hungarian
+  chips:
+  - akusztikus gitár
+  - zongora
+  - vonósok
+  - dob
+  bpm: '84'
+- title: Köszöntő a nagyszülőknek
+  about: Csendes, népies hangulatú dal harmonikával és hegedűvel. Évfordulóra, névnapra.
+  vocal: true
+  group: unnep
+  group_name: Köszöntők és ünnepek
+  style: gentle folk-pop tribute song, fingerpicked acoustic guitar, accordion, soft violin, 90 BPM, warm sincere vocal, grateful, family celebration, sung in Hungarian
+  chips:
+  - akusztikus gitár
+  - hegedű
+  - harmonika
+  bpm: '90'
+- title: Vidám gyerekdal
+  about: Ukulelés, tapsolós dal egyszerű, könnyen megjegyezhető dallammal.
+  vocal: true
+  group: gyerek
+  group_name: Gyerekdalok
+  style: happy children's song, ukulele, glockenspiel, handclaps, simple bouncy bass, 116 BPM, friendly clear female vocal, easy singalong melody, sung in Hungarian
+  chips:
+  - női vokál
+  - ukulele
+  - csengőjáték
+  bpm: '116'
+- title: Altató
+  about: Zenedobozos, hárfás, nagyon lassú dal suttogó énekkel.
+  vocal: true
+  group: gyerek
+  group_name: Gyerekdalok
+  style: soft lullaby, music box melody, gentle harp, warm pad, very slow 60 BPM, whispery soothing female vocal, calm, sleepy, sung in Hungarian
+  chips:
+  - női vokál
+  - hárfa
+  - zenedoboz
+  bpm: '60'
+- title: Mozgásos dal
+  about: Menetelős, dobbantós dal, amelyben a gyerekek visszafelelnek. Tornához, reggeli ébresztőhöz.
+  vocal: true
+  group: gyerek
+  group_name: Gyerekdalok
+  style: energetic kids action song, marching snare, tuba bass, kazoo, claps and stomps, 124 BPM, playful call and response vocals, sung in Hungarian
+  chips:
+  - felelgetős
+  - tuba
+  - kazoo
+  - taps
+  bpm: '124'
+- title: Reklámdal
+  about: Rövid, fütyülős, fülbemászó dal egy vállalkozásnak.
+  vocal: true
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: catchy advertising jingle, bright acoustic pop, ukulele, claps, whistling hook, 118 BPM, friendly upbeat vocal, short memorable chorus, sung in Hungarian
+  chips:
+  - ukulele
+  - taps
+  - fütty
+  bpm: '118'
+- title: Podcast-szignál
+  about: Rövid, magabiztos nyitózene egy műsor elejére, tiszta lezárással.
+  vocal: false
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: podcast intro sting, modern lo-fi funk, punchy synth bass, clean electric piano, crisp drums, 104 BPM, confident, ends cleanly, instrumental
+  chips:
+  - elektromos zongora
+  - szintetizátor
+  - basszus
+  - dob
+  bpm: '104'
+- title: Vlog-háttérzene
+  about: Könnyű, napfényes háttérzene utazós vagy hétköznapi videóhoz. Nem nyomja el a beszédet.
+  vocal: false
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: light vlog background music, tropical house, plucky synth, soft kick, airy vocal chops, 105 BPM, sunny, carefree, instrumental
+  chips:
+  - vokálminták
+  - szintetizátor
+  bpm: '105'
+- title: Céges videó
+  about: Tiszta, optimista háttérzene bemutatkozó videóhoz vagy prezentációhoz.
+  vocal: false
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: uplifting corporate background, muted guitar pattern, warm piano, soft claps, steady four-on-the-floor kick, 110 BPM, optimistic, clean, instrumental
+  chips:
+  - gitár
+  - zongora
+  - taps
+  bpm: '110'
+- title: Termékbemutató
+  about: Letisztult, modern elektronikus zene mély basszussal. Új termék vagy alkalmazás videójához.
+  vocal: false
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: sleek tech product reveal, minimal electronic, deep sub bass, glassy synth plucks, tight percussion, risers, 100 BPM, modern, confident, instrumental
+  chips:
+  - szintetizátor
+  - basszus
+  bpm: '100'
+- title: Hírszignál
+  about: Rövid, komoly nyitózene vonósokkal és rézfúvósokkal, határozott lezárással.
+  vocal: false
+  group: munka
+  group_name: Reklám, videó, podcast
+  style: news broadcast opener, urgent orchestral hybrid, staccato strings, bold brass, ticking percussion, 126 BPM, serious, short, ends on a strong hit, instrumental
+  chips:
+  - vonósok
+  - rézfúvósok
+  bpm: '126'
+- title: Kávéházi jazz
+  about: Seprűvel játszott dob, nagybőgő, meleg gitárhang. Beszélgetés vagy munka mellé.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: cozy cafe jazz, brushed drums, upright bass, warm electric guitar, soft piano comping, 92 BPM, relaxed, intimate, instrumental
+  chips:
+  - elektromos gitár
+  - zongora
+  - basszus
+  - dob
+  bpm: '92'
+- title: Zene a figyelemhez
+  about: Lassan változó hangszőnyeg dob nélkül. Íráshoz, programozáshoz, olvasáshoz.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: deep focus ambient, slow evolving pads, soft piano notes, subtle pulses, no drums, 60 BPM, spacious, calm, instrumental
+  chips:
+  - zongora
+  bpm: '60'
+- title: Edzészene
+  about: Pörgős elektronikus tánczene fokozódó felvezetésekkel. Futáshoz, edzőterembe.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: high energy workout EDM, driving bassline, big festival synth lead, punchy kick, build-ups and drops, 128 BPM, motivating, instrumental
+  chips:
+  - szintetizátor
+  - basszus
+  bpm: '128'
+- title: Vacsorazene
+  about: Finom bossa nova nejlonhúros gitárral és fuvolával. Vendégséghez.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: smooth bossa nova dinner music, nylon guitar, soft shaker, upright bass, mellow flute, 86 BPM, elegant, warm, instrumental
+  chips:
+  - nejlonhúros gitár
+  - fuvola
+  - basszus
+  bpm: '86'
+- title: Esős este zongorával
+  about: Halk, tompa hangú szólózongora esővel a háttérben.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: rainy evening solo piano, soft felt piano, slow tempo 58 BPM, light rain ambience, melancholic but comforting, minimal, instrumental
+  chips:
+  - zongora
+  - eső
+  bpm: '58'
+- title: 8 bites játékzene
+  about: Gyors, körbejátszható dallam a régi játékkonzolok csipogó hangján. Játékhoz, vicces videóhoz.
+  vocal: false
+  group: hangulat
+  group_name: Háttérzene
+  style: retro 8-bit video game theme, chiptune square leads, fast arpeggios, punchy noise drums, 150 BPM, adventurous, loopable, instrumental
+  chips:
+  - arpeggio
+  - dob
+  - chiptune
+  bpm: '150'
+- title: Lakodalmas mulatós
+  about: Gyors, tapsolós dal szintetizátoros harmonikahanggal. Családi bulira, névnapra.
+  vocal: true
+  group: buli
+  group_name: Buli
+  style: Hungarian wedding party mulatós, fast synth accordion, bouncy bass, electronic drums, 140 BPM, cheerful male vocal, clap-along chorus, festive, sung in Hungarian
+  chips:
+  - férfi vokál
+  - harmonika
+  - szintetizátor
+  - dob
+  bpm: '140'
+- title: Retró diszkó
+  about: Hetvenes évekbeli tánczene vonósokkal és funkys gitárral.
+  vocal: true
+  group: buli
+  group_name: Buli
+  style: 1970s disco, four-on-the-floor drums, funky guitar chops, lush strings, octave bass, 120 BPM, glamorous female vocal, dancefloor, sung in Hungarian
+  chips:
+  - női vokál
+  - gitár
+  - vonósok
+  bpm: '120'
+- title: Nyári latin pop
+  about: Strandhangulatú, lüktető duett gitárral és rézfúvósokkal.
+  vocal: true
+  group: buli
+  group_name: Buli
+  style: summer latin pop, reggaeton beat, nylon guitar riff, bright brass, 98 BPM, warm male and female duet, beach party, sung in Hungarian
+  chips:
+  - duett
+  - nejlonhúros gitár
+  - rézfúvósok
+  bpm: '98'
+- title: Stadionrock
+  about: Torzított gitárok, dübörgő dob, együtt kiabálható refrén.
+  vocal: true
+  group: buli
+  group_name: Buli
+  style: stadium rock anthem, big distorted guitars, pounding drums, gang vocals, 126 BPM, powerful raspy male vocal, fists in the air chorus, sung in Hungarian
+  chips:
+  - férfi vokál
+  - közös ének
+  - torzított gitár
+  - dob
+  bpm: '126'

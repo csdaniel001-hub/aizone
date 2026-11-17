@@ -1,0 +1,81 @@
+title: 'Felhalmozott játékok: mivel játssz a következő hónapban'
+seo_title: 'Játék-backlog rendezése AI-val: mit játsszak?'
+summary: Megadod a megvett, de el nem kezdett játékaidat és azt, mennyi időd van. A modell sorrendet és reális havi tervet készít, és megmondja, mit engedj el nyugodt szívvel.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- játék
+- backlog
+- időbeosztás
+- gaming
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Túl sok játékom van, amit megvettem és nem kezdtem el, vagy félbehagytam. Segíts eldönteni, mivel foglalkozzak, és mit engedjek el.
+
+  A játékaim (cím, és ha tudom: műfaj, nagyjából hány óra, hol tartok benne):
+  """
+  [JÁTÉKLISTA]
+  """
+  Hetente ennyi időm jut játékra, és jellemzően mikor: [IDŐM]
+  Milyen hangulatú játékra vágyom mostanában: [HANGULAT]
+  Ami miatt eddig félbehagytam játékokat: [MIÉRT HAGYOM ABBA]
+
+  Így dolgozz:
+  1. Sorold három csoportba a listát: most kezdd el, később jó lesz, engedd el. Minden címhez egy mondat indoklás, az én válaszaimra hivatkozva.
+  2. A „most" csoportból állíts össze négyhetes tervet a megadott heti időmre. Egyszerre legfeljebb két játék fusson, egy hosszabb és egy rövid.
+  3. Minden játékhoz adj egy megállási pontot: mi az a pont, ahol jó érzéssel abbahagyhatom, ha nem köt le.
+  4. Az „engedd el" csoportnál írd meg, miért nem veszteség, ha sosem játszom velük.
+
+  A játékidőket abból vedd, amit megadtam. Ahol nem adtam meg, jelezd, hogy becsülsz, és kérd, hogy nézzek utána.
+core_fields:
+- JÁTÉKLISTA
+- IDŐM
+example_input:
+- field: JÁTÉKLISTA
+  value: Nyílt világú fantasy szerepjáték, kb. 80 óra, 10 óránál tartok. Rövid narratív kalandjáték, 6 óra, nem kezdtem el. Körökre osztott stratégia, végtelen, 2 órát játszottam. Nehéz akciójáték, 40 óra, az első főellenségnél abbahagytam. Kétfős kooperatív ügyességi, 12 óra.
+- field: IDŐM
+  value: Heti 5 óra, hétköznap este fél órák, szombaton egy hosszabb alkalom
+- field: HANGULAT
+  value: Valami, amit be is tudok fejezni
+- field: MIÉRT HAGYOM ABBA
+  value: Ha két hétig nem játszom, elfelejtem az irányítást és a történetet
+example_tool: Claude
+example_output: |
+  **Most kezdd el**
+  - **Rövid narratív kalandjáték (6 óra).** Azt írtad, olyat szeretnél, amit befejezel. Ez a heti idődből két hét alatt megvan.
+  - **Kétfős kooperatív ügyességi (12 óra).** A szombati hosszabb alkalomra való, és a társad tartja benned a lelket.
+
+  **Később jó lesz**
+  - **Nyílt világú szerepjáték (80 óra).** Heti 5 órával négy hónap. A fél órás esték kevesek hozzá, és pont az a típus, amit két hét szünet után nehéz folytatni.
+
+  **Engedd el**
+  - **Nehéz akciójáték.** A fél órás estéken egy főellenséget gyakorolni frusztráló, és a szünetek után újra kell tanulnod.
+  - **Körökre osztott stratégia.** Nincs vége, tehát a „befejezem" érzést sosem adja meg.
+
+  **Négyhetes terv**
+  | Hét | Hétköznap esték | Szombat |
+  |---|---|---|
+  | 1. | Kalandjáték, 1. és 2. fejezet | Kooperatív, első világ |
+  | 2. | Kalandjáték, befejezés | Kooperatív |
+  | 3. | Szünet vagy újrajátszás | Kooperatív |
+  | 4. | Döntés: belevágsz-e a szerepjátékba | Kooperatív, befejezés |
+
+  **Megállási pontok:** a kalandjátéknál az első fejezet vége, a kooperatívnál az első világ. Ha addig nem szórakoztat, tedd le.
+
+  A stratégiai játék óraszámát nem adtad meg, ott a „végtelen" alapján döntöttem.
+why: |
+  A felhalmozott játékok listája inkább nyomaszt, mint örömet ad. A prompt nem azt kérdezi, melyik a legjobb játék, hanem azt, melyik fér bele a te hetedbe, és melyiket hagytad volna abba úgyis.
+
+  Az „engedd el" csoport a lényeg: engedélyt kapsz arra, hogy ne játssz végig mindent, amit egyszer megvettél.
+pitfalls:
+- A modell a kevésbé ismert játékok hosszát rosszul tudhatja. A játékidőt te add meg, vagy ellenőrizd.
+- A terv javaslat. Ha a második héten máshoz van kedved, a sorrend szabadon cserélhető.
+follow_ups:
+- A kalandjátékot befejeztem. Frissítsd a tervet a következő négy hétre.
+- 'Ezek a játékok akciósak most: [LISTA]. Az eddigiek alapján melyiket ne vegyem meg?'

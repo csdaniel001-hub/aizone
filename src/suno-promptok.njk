@@ -1,0 +1,39 @@
+---
+layout: base.njk
+permalink: /suno-promptok/
+pageType: page
+title: "Kész Suno promptok magyarul: másolható zenei stílusok"
+description: "Kész Suno promptok kitöltés nélkül: köszöntő, gyerekdal, reklámdal, háttérzene, anime és bulizene. Másold a Style mezőbe, és már generálhatod is a dalt."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Kész Suno-promptok', url: '/suno-promptok/' }], site.url) }}
+<h1>Kész Suno-promptok</h1>
+<p class="lead">{{ library.sunoReady.length }} zenei stílus, amelyet csak be kell másolnod a Suno Style mezőjébe. Nincs mit kitölteni, és nem kell előtte másik AI-t megkérdezni.</p>
+
+<div class="gal-filter" data-sn-filter role="group" aria-label="Szűrés műfaj szerint">
+  <button type="button" class="mod" aria-pressed="true" data-sn-group="">Mind ({{ library.sunoReady.length }})</button>
+  {% for g in library.sunoGroups %}<button type="button" class="mod" aria-pressed="false" data-sn-group="{{ g.id }}">{{ g.name }}</button>{% endfor %}
+</div>
+<h2 class="sr-only">Promptok</h2>
+<div class="sn-grid" data-sn-list>{% for g in library.sunoGroups %}{% for t in library.sunoReady %}{% if t.group == g.id %}{{ ui.sunocard(t) }}{% endif %}{% endfor %}{% endfor %}</div>
+
+<section class="section prose">
+  <h2>Hogyan használd?</h2>
+  <ol>
+    <li>Nyisd meg a Sunót, és válaszd az egyéni (Custom) módot.</li>
+    <li>A „Prompt másolása” gombbal másold ki a stílust, és illeszd be a Style mezőbe.</li>
+    <li>Instrumentális stílusnál kapcsold be az Instrumental kapcsolót. Vokális stílusnál írd be a saját dalszövegedet, vagy bízd a Sunóra.</li>
+  </ol>
+  <p>A Suno felülete időnként változik. Ha a mezőket máshogy hívják, a stílusleírás akkor is abba a mezőbe való, ahová a zene műfaját és hangulatát kell megadni.</p>
+  <h2>Miért angolul vannak a promptok?</h2>
+  <p>A Suno a hangszereket, a műfajt és a tempót angolul érti a legpontosabban. A köszöntők, a gyerekdalok és a bulizene végén a „sung in Hungarian” azt kéri, hogy az ének magyarul szóljon. Az anime stílusokban nincs nyelvi megkötés, ott a dalszöveg nyelve dönt.</p>
+  <h2>Miért nincs bennük előadó neve?</h2>
+  <p>A Suno szabályai nem engedik, hogy létező előadó vagy zenekar nevére hivatkozz, és a hangzást a hangszerek meg a tempó amúgy is pontosabban írják le. Ezért minden prompt a műfajt, a hangszerelést, a tempót és a hangulatot adja meg.</p>
+  <h2>Felhasználhatom a kész zenét?</h2>
+  <p>Ez a Suno-előfizetésedtől függ, nem a prompttól. Mielőtt reklámban, videóban vagy rendezvényen használod, nézd meg a Suno aktuális felhasználási feltételeit. Ez a tájékoztatás nem jogi tanács.</p>
+  <h2>Saját stílust szeretnél?</h2>
+  <p>A <a href="/suno-stilus/">Suno stílusépítővel</a> kattintással rakhatsz össze sajátot. Ha a dalszöveghez kérnél segítséget, a <a href="/temak/zene/">Zene</a> téma promptjai ebben segítenek.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Kész Suno-promptok","description":{{ description | jsonScript | safe }},"url":"{{ site.url }}/suno-promptok/","inLanguage":"hu"}</script>

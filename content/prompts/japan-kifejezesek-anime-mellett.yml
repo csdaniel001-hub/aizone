@@ -1,0 +1,87 @@
+title: 'Japán tanulás anime mellett: heti terv a hallott kifejezésekből'
+seo_title: 'Japán tanulás animéből: heti tanulási terv AI-val'
+summary: Megadod, milyen szavakat és mondatokat kaptál el anime közben. A modell elmagyarázza őket, szól, melyik hangzana furcsán a való életben, és heti gyakorlótervet ad.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- japán
+- nyelvtanulás
+- anime
+- tanulási terv
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Animét nézek felirattal, és közben elkapok szavakat, kifejezéseket. Szeretnék ebből rendesen tanulni, nem csak idézgetni.
+
+  A szavak és mondatok, amiket hallottam (ahogy le tudom írni, és amit a felirat írt hozzá): [HALLOTT KIFEJEZÉSEK]
+  A japán tudásom most: [SZINTEM]
+  Ismerem-e az írásjeleket (hiragana, katakana): [ÍRÁS]
+  Hetente ennyi időm van tanulni: [IDŐM]
+  Mi a célom vele: [CÉL]
+
+  Így segíts:
+  1. Minden kifejezésnél add meg: helyes átírás, jelentés, és hogy milyen helyzetben mondja ilyet valaki.
+  2. Jelöld meg külön, amelyik a való életben durván, gyerekesen vagy színpadiasan hangzana, és adj helyette egy hétköznapi, udvarias változatot.
+  3. Válaszd ki az öt leghasznosabbat, és mindegyikhez írj két rövid példamondatot a szintemnek megfelelően.
+  4. Készíts heti tervet a megadott időmre: mit ismételjek, mikor, és hogyan kössem össze a következő résszel, amit megnézek.
+  5. Adj egy ötperces önellenőrző feladatot a hét végére.
+
+  Ha egy leírt szót nem ismersz fel biztosan, ne találgass: mondd meg, mire hasonlít, és kérdezz vissza. Japán írásjelet csak akkor használj, ha azt írtam, hogy ismerem őket; különben latin betűs átírást adj.
+core_fields:
+- HALLOTT KIFEJEZÉSEK
+- SZINTEM
+example_input:
+- field: HALLOTT KIFEJEZÉSEK
+  value: '„omae” (felirat: te), „itadakimasu” (jó étvágyat), „daijoubu” (jól vagyok / rendben), „yamero” (hagyd abba), „sugoi” (hűha)'
+- field: SZINTEM
+  value: Teljesen kezdő
+- field: ÍRÁS
+  value: Nem ismerem
+- field: IDŐM
+  value: Heti háromszor 15 perc
+- field: CÉL
+  value: Érteni többet felirat nélkül, és egyszer eljutni Japánba
+example_tool: Claude
+example_output: |
+  **A kifejezéseid**
+  | Kifejezés | Jelentés | Mikor mondják |
+  |---|---|---|
+  | itadakimasu | kb. „hálával fogadom" | Evés előtt, szinte mindig. Nyugodtan használd. |
+  | daijoubu | rendben van, jól vagyok | Kérdésként is: „Daijoubu?" (Jól vagy?) Hétköznapi. |
+  | sugoi | hűha, elképesztő | Barátok között természetes. |
+  | omae | te | **Figyelem:** durva vagy nagyon bizalmas. |
+  | yamero | hagyd abba | **Figyelem:** nyers parancs. |
+
+  **Amit a való életben másképp mondj**
+  - **omae** helyett: szólítsd az illetőt a nevén, utána „san". A japánban a „te" szót többnyire el is hagyják.
+  - **yamero** helyett: „yamete kudasai" (kérlek, hagyd abba).
+
+  **Az öt leghasznosabb, példákkal**
+  1. itadakimasu: evés előtt önmagában mondják.
+  2. daijoubu: „Daijoubu desu." (Rendben van.) „Daijoubu desu ka?" (Jól van?)
+  3. sugoi: „Sugoi desu ne." (Ez elképesztő, ugye?)
+  4. yamete kudasai: „Yamete kudasai." (Kérem, hagyja abba.)
+  5. név + san: „Tanaka-san, daijoubu desu ka?"
+
+  **Heti terv**
+  - 1. alkalom: az öt kifejezés hangos kimondása, mindegyik háromszor, a példamondatokkal.
+  - 2. alkalom: nézz meg egy részt, és húzz egy strigulát, valahányszor meghallod valamelyiket.
+  - 3. alkalom: takard le a jelentéseket, és mondd fel fejből. Írd fel a részből a három új szót, amit a jövő hétre hozol.
+
+  **Önellenőrzés:** hogyan kérdezed meg udvariasan egy ismeretlentől, hogy jól van-e? Melyik két szót nem használnád egy boltban, és miért?
+why: |
+  Az animéből tanult japán tele van olyan fordulatokkal, amelyeket a való életben senki nem mond egy idegennek. A prompt ezért minden kifejezésnél megkérdezi, ki és mikor mond ilyet, és udvarias változatot is kér.
+
+  A terv a következő részhez köti a tanulást, így a sorozat motivál, nem a tankönyv.
+pitfalls:
+- A hallás utáni leírás pontatlan lehet, és a modell rossz szóra tippelhet. Ha a jelentés nem illik a jelenethez, valószínűleg félreértés történt.
+- A modell a kiejtést nem tudja meghallgatni és kijavítani. Ehhez hanganyag vagy tanár kell.
+- Ez kiegészítés. Rendszeres nyelvtanulást tankönyv vagy tanfolyam nélkül nem pótol.
+follow_ups:
+- 'Ezeket hallottam a következő részben: [SZAVAK]. Add hozzá a tervhez.'
+- 'Kezdjünk bele a hiraganába: tanítsd meg az első öt jelet a már ismert szavaimon keresztül.'

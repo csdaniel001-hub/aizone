@@ -15,7 +15,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     <div class="pitch-text">
       <p class="sec-no"><span>Kész AI promptok magyarul</span><i></i><b>/ 01</b></p>
       <h1>Mit kérnél <span class="h-dim">az <span class="nw">AI-tól?</span></span></h1>
-      <p class="pitch-lead">Válassz egy feladatot, és megkapod hozzá a kész promptot magyarul. Kitöltöd a mezőket a saját szavaiddal, és másolod a kedvenc AI-eszközödbe.</p>
+      <p class="pitch-lead">Válassz egy feladatot, másold a kész promptot a kedvenc AI-eszközödbe, és az AI megkérdezi, amit tudnia kell. Ha pontosabb választ szeretnél, a saját adataidat is beírhatod.</p>
       <p class="pitch-actions">
         <a class="btn btn--primary" href="/promptok/">Mind a {{ library.prompts.length }} prompt</a>
         <a class="btn btn--play" href="/utmutatok/ai-gyorstalpalo-kezdoknek/"><i aria-hidden="true"></i>Most ismerkedem az AI-jal</a>
@@ -47,7 +47,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     <script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script>
     <h2><a href="{{ p.url }}">{{ p.title }}</a></h2>
     <p class="feature-sum">{{ p.summary | clip(150) }}</p>
-    <p class="feature-by"><span>{{ p.fields.length }} kitöltendő mező</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
+    <p class="feature-by"><span>Kitöltés nélkül is másolható</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
     <p class="feature-actions"><a class="feature-go" href="{{ p.url }}">Megnézem a promptot <i aria-hidden="true">→</i></a></p>
   </div>
   {% endfor %}
@@ -62,7 +62,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 <div class="how how--top" aria-label="Így működik">
   <ol class="how-steps">
     <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
-    <li data-how-step="1"><b>2</b><span><strong>Töltsd ki a mezőket</strong><em>a saját szavaiddal, magyarul</em></span></li>
+    <li data-how-step="1"><b>2</b><span><strong>Írd át, ha szeretnéd</strong><em>kitöltés nélkül is működik</em></span></li>
     <li data-how-step="2"><b>3</b><span><strong>Másold az AI-ba</strong><em>ChatGPT, Claude, Gemini, Copilot</em></span></li>
   </ol>
   <div class="how-demo" data-how aria-hidden="true">
@@ -97,6 +97,21 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     </ul>
   </div>
 </section>
+{% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.gallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
+{% if gzHome.length %}
+<section class="section gz-home" aria-label="Geekzone">
+  <div class="gz-home-in">
+    <div class="gz-home-txt">
+      <p class="gz-home-new">Új rovat</p>
+      <h2>Geekzone</h2>
+      <p>Anime galéria másolható promptokkal, kész Suno-promptok anime zenéhez, promptok játékhoz és szerepjátékhoz, kockadobó és névgenerátor.</p>
+      <p class="gz-home-acts"><a class="gz-home-go" href="/geekzone/#gz-galeria">Anime galéria</a><a class="gz-home-go gz-home-go--ghost" href="/geekzone/">Az egész rovat</a></p>
+    </div>
+    <ul class="gz-home-pics">{% for g in gzHome %}<li><a href="/geekzone/#gz-galeria" aria-label="Anime galéria: {{ g.title }}"><img src="{{ g.thumb }}" alt="{{ g.alt }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy"></a></li>{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
+
 <section class="section section--ruled">
   <div class="section-head" data-label="Válogatások"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
   <ul class="who-list">{% for c in library.collections %}<li><a href="{{ c.url }}">{{ c.short or c.title }}</a></li>{% endfor %}</ul>
@@ -160,6 +175,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 
 <section class="section prose">
   <h2>Hogyan működik?</h2>
-  <p>Válassz egy promptot, írd be a saját adataidat a mezőkbe, a kész szöveget pedig másold vagy nyisd meg egy kattintással ChatGPT-ben, Claude-ban vagy Geminiben. Minden prompt mellett látsz egy kitöltött példát a kapott válasszal együtt.</p>
+  <p>Válassz egy promptot, és másold vagy nyisd meg egy kattintással ChatGPT-ben, Claude-ban vagy Geminiben. Kitölteni nem kötelező: a szöveges promptoknál az AI megkérdezi, ami hiányzik, a képpromptok pedig mintaadatokkal azonnal generálhatók. Ha a saját adataidat is beírod, pontosabb választ kapsz. Minden prompt mellett látsz egy kitöltött példát a kapott válasszal együtt.</p>
   <p>A jó prompt négy dolgot mond meg a modellnek: <strong>mi a feladat</strong>, <strong>milyen háttérből</strong> dolgozzon, <strong>milyen formában</strong> kéred a választ, és <strong>mit ne csináljon</strong>. A modell hibázhat: számot, idézetet, jogi vagy pénzügyi állítást mindig ellenőrizz. {% for p in library.pages %}{% if p.slug == 'modszertan' %}Bővebben: <a href="{{ p.url }}">{{ p.title | lower }}</a>.{% endif %}{% endfor %}</p>
 </section>

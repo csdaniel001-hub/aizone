@@ -1,0 +1,85 @@
+title: 'Vezérmotívum három hangulatban: zene a saját világodhoz'
+seo_title: 'Jelenetzene Sunóval: egy téma három hangulatban'
+summary: 'Egy dallamötletből három összetartozó instrumentális darab készül a történetedhez vagy a szerepjátékos estéhez: nyugodt, feszült és diadalmas változat, közös hangszerrel és hangnemmel.'
+category: zene
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- Suno
+- instrumentális
+- jelenetzene
+- szerepjáték
+- anime
+- zene
+published: '2026-11-17'
+published_at: '2026-11-17T10:45:00'
+updated: '2026-11-17'
+prompt: |
+  Zenét szeretnék a saját világomhoz (történet, szerepjátékos kampány, videósorozat). Nem három független számot kérek, hanem egyetlen témát három hangulatban, hogy összetartozónak hangozzanak.
+
+  A világ és a hangulata: [VILÁG]
+  Kihez vagy mihez tartozik a téma (szereplő, hely, csapat): [KIÉ A TÉMA]
+  A három jelenet, ahol szólna: [HÁROM JELENET]
+  Hangszer, amelyet mindenképp hallani szeretnék: [FŐ HANGSZER]
+  Mire használom (háttér játék közben, videó alá, hallgatásra): [FELHASZNÁLÁS]
+
+  Így építsd fel:
+  1. Írd le szavakkal a közös magot: hangnem, a fő hangszer, és egy rövid dallamvonal jellege (például „négy hangból álló, felfelé lépő motívum"). Ez mindhárom leírásban szerepeljen szó szerint ugyanúgy.
+  2. Adj három angol Suno-stílusleírást, egyenként legfeljebb 200 karakterben. A közös mag maradjon, a tempó, a kíséret és a hangerő változzon. Mindegyik végén szerepeljen: instrumental.
+  3. Mindegyikhez adj szerkezetet a Suno szögletes zárójeles jelöléseivel. Háttérzenénél kerüld a hirtelen váltásokat.
+  4. Írd meg, melyik változatot generáljam először, és hogyan használjam kiindulásnak a másik kettőhöz.
+  5. Adj tanácsot az ismétléshez: hol vágjam, hogy észrevétlenül körbe lehessen játszani.
+
+  Előadót, filmet, játékot, sorozatot ne nevezz meg.
+core_fields:
+- KIÉ A TÉMA
+- HÁROM JELENET
+example_input:
+- field: VILÁG
+  value: Ködös hegyi királyság, kevés mágia, sok régi rom
+- field: KIÉ A TÉMA
+  value: A csapat menedéke, egy útszéli fogadó
+- field: HÁROM JELENET
+  value: Esti pihenő a tűznél; éjszakai rajtaütés a fogadón; a csapat hazatér a győzelem után
+- field: FŐ HANGSZER
+  value: Furulya
+- field: FELHASZNÁLÁS
+  value: Háttér asztali szerepjáték közben
+example_tool: Claude
+example_output: |
+  **A közös mag**
+  D-moll, fafurulya vezeti, „four-note rising motif on wooden flute". Ez a kifejezés mindhárom leírásban szerepel.
+
+  **1. Esti pihenő**
+  *Style:* calm medieval folk, four-note rising motif on wooden flute, soft lute arpeggios, low drone, distant fire crackle feel, D minor, 72 BPM, warm and safe, instrumental
+  *Szerkezet:* [Intro] [Theme] [Theme Variation] [Outro]
+
+  **2. Éjszakai rajtaütés**
+  *Style:* tense medieval action, four-note rising motif on wooden flute played urgently, pounding frame drums, fast low strings, D minor, 138 BPM, dark and breathless, instrumental
+  *Szerkezet:* [Intro] [Build] [Theme] [Build] [Theme]
+
+  **3. Hazatérés**
+  *Style:* triumphant folk march, four-note rising motif on wooden flute doubled by fiddle, strummed lute, hand drums, choir pad, D major, 104 BPM, proud and joyful, instrumental
+  *Szerkezet:* [Intro] [Theme] [Theme Variation] [Final Theme] [Outro]
+
+  **Melyikkel kezdd**
+  Az elsővel, mert a lassú változatban hallatszik legtisztábban a motívum. Ha tetszik a dallam, a másik kettőnél a Suno feldolgozás funkciójával ebből indulj ki, így nagyobb eséllyel marad meg ugyanaz a téma.
+
+  **Ismétlés**
+  A játék alá a [Theme] és a [Theme Variation] részt vágd ki, a bevezető és a lezárás nélkül. Ütem elején vágj, és tegyél a két végére rövid áttűnést.
+
+  A harmadik változat szándékosan dúrban szól: ugyanaz a motívum így megkönnyebbülésnek hat.
+why: |
+  Három külön generált szám három külön világnak hangzik. A filmzenék és a játékzenék azért maradnak meg, mert ugyanaz a téma tér vissza más ruhában. A prompt ezt a fogást veszi át: egy szó szerint ismételt mag, és körülötte változó tempó és kíséret.
+
+  A sorrend is számít. A lassú változatból derül ki, működik-e a dallam, és arra lehet építeni a többit.
+pitfalls:
+- A Suno nem garantálja, hogy a három darabban hangról hangra ugyanaz a dallam szól. A közös leírás a hangulatot és a hangszínt tartja egyben, a pontos motívumhoz a feldolgozás funkció segít.
+- A Suno funkciói és elnevezései változnak. Ha a leírt lehetőséget nem találod, nézd meg a Suno súgóját.
+- Nyilvános videóhoz vagy közvetítéshez ellenőrizd az előfizetésed felhasználási feltételeit.
+follow_ups:
+- Írj negyedik változatot gyászos hangulatban, ugyanerre a motívumra.
+- Adj ugyanilyen hármast a főellenség témájához, amely ellentéte a fogadóénak.

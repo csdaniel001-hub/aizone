@@ -60,18 +60,16 @@
 
 {# Prompt tile: the "thumbnail" is the prompt itself (or the sample image), with the title underneath. No boxed card. #}
 {% macro card(p) %}
-<article class="tile" data-card data-id="{{ p.slug }}" data-cat="{{ p.category }}" data-level="{{ p.level }}" data-tools="{{ p.tools | join(' ') }}" data-text="{{ (p.title + ' ' + p.summary + ' ' + p.cat.title + ' ' + (p.tags | join(' '))) | fold }}">
-  <a class="thumb{% if p.images and p.images.length %} thumb--img{% endif %}" href="{{ p.url }}" tabindex="-1" aria-hidden="true"{% if p.images and p.images.length %} style="--img:url({{ p.images[0].thumb or p.images[0].src }})"{% endif %}>
-    {% if p.images and p.images.length %}<img src="{{ p.images[0].thumb or p.images[0].src }}" alt="" width="{{ p.images[0].width or 200 }}" height="{{ p.images[0].height or 200 }}" loading="lazy">{% endif %}
-    {% if not (p.images and p.images.length) %}<span class="thumb-text">{{ p.prompt | clip(230) | markPrompt | safe }}</span>{% endif %}
-    <span class="tag tag--tl tag--{{ p.level }}">{{ p.levelName }}</span>
-    <span class="tag tag--tr">{{ p.fields.length }} mező</span>
-  </a>
-  <div class="tile-body">
-    <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
-    <p class="tile-sum">{{ p.summary }}</p>
-    <p class="tile-meta"><a href="{{ p.cat.url }}">{{ p.cat.title }}</a><span class="tile-acts"><button type="button" class="fav fav--copy" data-instant="{{ p.url }}" aria-label="Azonnali másolás: {{ p.title }}">Másolás</button><button type="button" class="fav" data-fav="{{ p.slug }}" aria-pressed="false" aria-label="Mentés a kedvencek közé: {{ p.title }}">Mentés</button></span></p>
+{% set hasImg = p.images and p.images.length %}{% set toolNames = {'chatgpt':'ChatGPT','claude':'Claude','gemini':'Gemini','copilot':'Copilot','midjourney':'Midjourney'} %}
+<article class="pc" data-card data-id="{{ p.slug }}" data-cat="{{ p.category }}" data-level="{{ p.level }}" data-tools="{{ p.tools | join(' ') }}" data-text="{{ (p.title + ' ' + p.summary + ' ' + p.cat.title + ' ' + (p.tags | join(' '))) | fold }}">
+  <div class="k-head"><h3><a href="{{ p.url }}">{{ p.title }}</a></h3><p>{{ p.summary | clip(110) }}</p></div>
+  <div class="k-tiles">
+    <a class="k-dark" href="{{ p.cat.url }}"><span class="k-lbl">Téma</span><span class="k-cat">{{ p.cat.title }}</span></a>
+    <div class="k-light"><span class="k-tag{% if p.level != 'kezdo' %} k-tag--hot{% endif %}">{{ p.levelName }}</span><span class="k-chips">{% for t in p.tools | limit(3) %}<span>{{ toolNames[t] or t }}</span>{% endfor %}</span></div>
   </div>
+  {% if hasImg %}<a class="k-img" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.images[0].thumb or p.images[0].src }}" alt="" width="{{ p.images[0].width or 200 }}" height="{{ p.images[0].height or 200 }}" loading="lazy"></a>
+  {% else %}<a class="k-term" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><span class="k-lbl">› Prompt</span><span class="k-code">{{ p.prompt | clip(240) | markPrompt | safe }}<i class="k-caret"></i></span></a>{% endif %}
+  <div class="k-acts"><button type="button" class="k-btn" data-instant="{{ p.url }}" aria-label="Azonnali másolás: {{ p.title }}">Prompt másolása</button><button type="button" class="k-btn k-btn--ghost" data-fav="{{ p.slug }}" aria-pressed="false" aria-label="Mentés a kedvencek közé: {{ p.title }}">Mentés</button></div>
 </article>
 {% endmacro %}
 
@@ -134,3 +132,45 @@
 {# Gyakori kérdések egy eszközoldal alján, FAQPage strukturált adattal. #}
 {% macro kitfaq(kits, url) %}{% for k in kits %}{% if k.url == url and k.faq.length %}<section class="section prose kit-faq"><h2>Gyakori kérdések</h2>{% for f in k.faq %}<h3>{{ f[0] }}</h3><p>{{ f[1] }}</p>{% endfor %}</section>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in k.faq %}{"@type":"Question","name":{{ f[0] | jsonScript | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1] | jsonScript | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}{% endfor %}{% endmacro %}
+
+{# Nagyított képnézet a galériákhoz. Ha a képhez saját prompt tartozik (data-gen), a gomb azt másolja ki. #}
+{% macro lightbox() %}<dialog class="lightbox" data-lightbox aria-label="Nagyított kép">
+  <button type="button" class="lightbox-x" data-lb-close aria-label="Bezárás">×</button>
+  <button type="button" class="lightbox-nav lightbox-prev" data-lb-prev aria-label="Előző kép">‹</button>
+  <figure>
+    <img data-lb-img src="" alt="">
+    <figcaption>
+      <span><strong data-lb-title></strong><em data-lb-meta></em></span>
+      <a class="btn btn--primary" href="/promptok/" data-lb-link>{{ icon('play') }}<span data-lb-cta>Kérem ezt a promptot</span></a>
+      <button type="button" class="btn btn--primary" data-lb-copy data-copy-gen="" hidden>Prompt másolása</button>
+    </figcaption>
+    <p class="lightbox-gen" data-lb-gen hidden></p>
+  </figure>
+  <button type="button" class="lightbox-nav lightbox-next" data-lb-next aria-label="Következő kép">›</button>
+</dialog>{% endmacro %}
+
+{# Egy galériakép saját, másolható prompttal (a content/gallery.yml elemei). A filter a szűrőgombok értéke. #}
+{% macro genitem(g, filter) %}<figure class="gal-item" data-tool="{{ filter }}">
+  <a class="gal-img" href="{{ g.src }}" data-gal-open data-title="{{ g.title }}" data-tool="{{ g.tool or 'AI képgenerátor' }}" data-prompt="/temak/kepgeneralas/" data-cat="{{ g.group_name or 'Szabad alkotás' }}" data-cta="Képgeneráló promptok" data-gen="{{ g.gen }}">
+    <img src="{{ g.thumb or g.src }}" alt="{{ g.alt }}" loading="lazy" width="{{ g.width or 768 }}" height="{{ g.height or 768 }}">
+    <span class="gal-tool">{{ g.tool or 'AI képgenerátor' }}</span>
+  </a>
+  <figcaption>
+    <span class="gal-title">{{ g.title }}</span>
+    <span class="gal-acts">
+      <a href="{{ g.src }}" data-gal-open-proxy aria-label="Nagyítás: {{ g.title }}" title="Nagyítás">{{ icon('expand') }}</a>
+      <button type="button" class="gal-copy" data-copy-gen="{{ g.gen }}" aria-label="Prompt másolása: {{ g.title }}">Prompt</button>
+    </span>
+  </figcaption>
+</figure>{% endmacro %}
+
+{# Kész Suno-prompt kártya: stílusleírás a Style mezőbe, egy másoló gombbal. #}
+{% macro sunocard(t) %}<article class="sn-card" data-group="{{ t.group }}">
+  <div class="k-head"><h3>{{ t.title }}</h3><p>{{ t.about }}</p></div>
+  <div class="k-tiles">
+    <div class="k-dark"><span class="k-num">{{ t.bpm }}</span><span class="k-lbl">BPM</span></div>
+    <div class="k-light"><span class="k-tag{% if t.vocal %} k-tag--hot{% endif %}">{{ 'Vokális' if t.vocal else 'Instrumentális' }}</span><span class="k-chips">{% for c in t.chips %}<span>{{ c }}</span>{% endfor %}</span></div>
+  </div>
+  <div class="k-term"><span class="k-lbl">› Style</span><span class="k-code" lang="en">{{ t.style }}<i class="k-caret"></i></span></div>
+  <div class="k-acts"><button type="button" class="k-btn" data-copy-gen="{{ t.style }}">Prompt másolása</button></div>
+</article>{% endmacro %}

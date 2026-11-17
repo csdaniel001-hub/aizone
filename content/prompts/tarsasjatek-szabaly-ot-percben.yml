@@ -1,0 +1,81 @@
+title: Társasjáték szabályának elmagyarázása öt percben
+seo_title: Társasjáték szabálymagyarázat AI-val, öt percben
+summary: 'Bemásolod a szabálykönyv szövegét, a modell pedig öt perces, élőszóban elmondható magyarázatot ír új játékosoknak: cél, egy kör menete, a leggyakoribb tévedések.'
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- társasjáték
+- szabály
+- magyarázat
+- játékest
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Ma este új társasjátékot mutatok a többieknek, és én magyarázom el a szabályt. Segíts, hogy öt perc alatt el tudjuk kezdeni.
+
+  A játék neve: [JÁTÉK]
+  Hányan leszünk, és mennyire rutinos társasjátékosok: [JÁTÉKOSOK]
+  A szabálykönyv szövege (vagy a fontos részei):
+  """
+  [SZABÁLYSZÖVEG]
+  """
+
+  Írj egy hangosan elmondható magyarázatot ebben a sorrendben:
+  1. Miről szól a játék, és hogyan lehet nyerni. Két mondat.
+  2. Mi van az asztalon, amihez nyúlni fogunk.
+  3. Egy kör lépésről lépésre, egy kitalált példakörrel.
+  4. A három szabály, amit az új játékosok a leggyakrabban elrontanak.
+  5. Amit ráérünk menet közben elmondani, tehát most kihagyok.
+
+  A végén adj egy legfeljebb hatsoros emlékeztetőt, amit kiteszek az asztalra.
+
+  Csak a bemásolt szabályszövegből dolgozz. Ha valami nem derül ki belőle, ne egészítsd ki a saját tudásodból, hanem írd meg, hogy ezt nézzem meg a szabálykönyvben.
+core_fields:
+- SZABÁLYSZÖVEG
+example_input:
+- field: JÁTÉK
+  value: 'Egy kitalált kártyagyűjtő játék: Piactér'
+- field: JÁTÉKOSOK
+  value: Négyen, ketten még sosem játszottak ilyet
+- field: SZABÁLYSZÖVEG
+  value: A játékosok kereskedők. Aki a játék végén a legtöbb aranyat gyűjti, nyer. Minden körben a soron lévő játékos húz két árulapot a pakliból, majd legfeljebb egy lapot kitehet a standjára. Ezután vásárolhat egyet egy másik játékos standjáról a lapon jelzett áron. A stand legfeljebb négy lapot bír el. Ha a pakli elfogy, a kör végén a játék véget ér. A kézben maradt lapok a végén nem érnek aranyat.
+example_tool: Claude
+example_output: |
+  **Így mondd el**
+
+  „Kereskedők vagyunk egy piacon. Az nyer, akinek a végén a legtöbb aranya van.
+
+  Az asztalon egy pakli árulap van, és mindenkinek van egy standja maga előtt, ahová négy lap fér.
+
+  Egy kör három lépés. Először húzol két lapot. Aztán egy lapot kitehetsz a standodra, ha akarsz. Végül vehetsz egy lapot valaki más standjáról, annyiért, amennyi rá van írva. Például: én húzok kettőt, kiteszek egy fűszert a standomra, aztán megveszem Zsófi szövetét három aranyért."
+
+  **Amit a legtöbben elrontanak**
+  1. Körönként csak egy lapot tehetsz ki, akkor is, ha kettőt húztál.
+  2. A stand négy lapnál megtelik.
+  3. A kezedben maradt lap a végén semmit nem ér, tehát ne tartogasd.
+
+  **Amit ráérsz később elmondani:** a játék akkor ér véget, amikor a pakli elfogy, annak a körnek a végén. Elég akkor szólni, amikor vékonyodik a pakli.
+
+  **Emlékeztető az asztalra**
+  - Húzz 2 lapot
+  - Kitehetsz 1-et a standra (legfeljebb 4 fér)
+  - Vehetsz 1-et mástól
+  - Kézben maradt lap = 0 arany
+  - Elfogy a pakli: a kör végén vége
+
+  **Amit nézz meg a szabálykönyvben:** a szövegből nem derül ki, mennyi arannyal indul egy játékos, és kihez kerül a vételár.
+why: |
+  A szabálykönyv arra való, hogy mindent tartalmazzon, a magyarázat pedig arra, hogy el lehessen kezdeni. A prompt ezért sorrendet ad: cél, eszközök, egy kör, tipikus hibák, és külön kimondja, mit hagyj ki elsőre.
+
+  A példakör a legfontosabb rész, mert az emberek abból értik meg a szabályt, hogy látják megtörténni.
+pitfalls:
+- A szabálykönyv szövege szerzői jogi védelem alatt áll. Saját használatra bemásolhatod a csevegőbe, de a kapott összefoglalót ne tedd közzé a kiadó engedélye nélkül.
+- Hosszú szabálykönyvnél a modell kihagyhat részleteket. Vitás helyzetben mindig a szabálykönyv dönt.
+follow_ups:
+- Készíts öt kérdéses gyors tesztet, amivel a magyarázat után ellenőrzöm, mindenki érti-e.
+- Írd át a magyarázatot nyolcéves gyereknek.

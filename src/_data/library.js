@@ -162,6 +162,16 @@ export default function () {
       fromPrompts.forEach((g, i) => { all.push(g); if (i % 3 === 2 && f < free.length) all.push(free[f++]); });
       return all.concat(free.slice(f));
     })(),
+    galleryGroups: (loadFile('gallery.yml') || {}).groups || [],
+    // ready-to-paste Suno prompts (content/suno.yml): a style description for the Style box, no lyrics
+    sunoReady: (loadFile('suno.yml') || {}).items || [],
+    sunoGroups: (loadFile('suno.yml') || {}).groups || [],
+    // the anime gallery in mixed order: one picture from each theme in turn, so the first rows show the whole range
+    animeGallery: (() => {
+      const g = loadFile('gallery.yml') || {}, by = (g.groups || []).map((gr) => (g.items || []).filter((it) => it.gen && it.group === gr.id)), out = [];
+      for (let i = 0; by.some((l) => i < l.length); i++) by.forEach((l) => { if (i < l.length) out.push(l[i]); });
+      return out;
+    })(),
     glossary,
     // Small lookup used by the "saved prompts" list in the right rail.
     promptIndex: prompts.map((p) => ({ s: p.slug, t: p.title, u: p.url, c: p.cat.title, x: fold(`${p.title} ${p.cat.title} ${(p.tags || []).join(' ')}`) })),

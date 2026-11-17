@@ -1,0 +1,101 @@
+title: Anime nyitódal a saját történetedhez a Sunóval
+seo_title: 'Anime opening készítése Sunóval: prompt magyarul'
+summary: 'Megadod a történeted lényegét és a hangulatot. A modell másfél perces, tévés méretű nyitó- vagy záródalt tervez: angol Suno-stílusleírás, szerkezet és dalszöveg a főhős szemszögéből.'
+category: zene
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- Suno
+- anime
+- nyitódal
+- opening
+- dalszöveg
+- zene
+published: '2026-11-17'
+published_at: '2026-11-17T10:45:00'
+updated: '2026-11-17'
+prompt: |
+  Saját történetemhez (regény, képregény, szerepjátékos kampány vagy videó) szeretnék animés nyitódalt készíteni a Sunóval.
+
+  A történet két mondatban: [TÖRTÉNET]
+  A főhős, és amit a legjobban akar: [FŐHŐS]
+  Nyitódal vagy záródal legyen: [NYITÓ VAGY ZÁRÓ]
+  Hangulat és tempó: [HANGULAT]
+  A dalszöveg nyelve: [NYELV]
+  Női vagy férfi ének, szóló vagy több hang: [ÉNEK]
+
+  Ezt kérem:
+  1. Angol stílusleírást a Suno Style mezőjébe, legfeljebb 200 karakterben: műfaj, hangszerek, tempó BPM-ben, az ének jellege, hangulat. Előadót, zenekart, sorozatot ne nevezz meg, a hangzást hangszerekkel és jelzőkkel írd le.
+  2. Tévés méretű szerkezetet, nagyjából 90 másodpercre, a Suno szögletes zárójeles jelöléseivel. Nyitódalnál a refrén a dal első harmadában szólaljon meg; záródalnál lassabb felvezetés is belefér.
+  3. Dalszöveget a megadott nyelven, a főhős szemszögéből. A történet fordulatait ne mesélje el, csak a vágyat és a tétet. A refrén legfeljebb négy sor legyen, és egy sora könnyen megjegyezhető.
+  4. Egy második stílusleírást merőben más hangszereléssel, ugyanarra a szövegre.
+  5. Egy mondatot arról, milyen képsor menne a refrén alá.
+
+  Ha a nyelv japán, írd oda, hogy a szöveget anyanyelvivel vagy megbízható fordítóval érdemes átnézetni, és add meg a magyar jelentését soronként.
+core_fields:
+- TÖRTÉNET
+- HANGULAT
+example_input:
+- field: TÖRTÉNET
+  value: Egy világítótorony-őr lánya rájön, hogy a tenger alatti város fényei üzenetet küldenek. Elindul megfejteni, miközben a part menti falu fél mindentől, ami a mélyből jön.
+- field: FŐHŐS
+  value: Lili, 19 éves, azt akarja tudni, ki válaszol a fényjeleire
+- field: NYITÓ VAGY ZÁRÓ
+  value: Nyitódal
+- field: HANGULAT
+  value: Lendületes, reményteli, egy csipet honvágy
+- field: NYELV
+  value: Magyar
+- field: ÉNEK
+  value: Női szóló, a refrénben kórussal
+example_tool: Claude
+example_output: |
+  **Suno Style**
+  energetic anime opening, driving pop rock, bright electric guitars, soaring strings, fast drums, 168 BPM, clear emotional female lead vocal, gang vocals in chorus, hopeful and bittersweet
+
+  **Szerkezet (kb. 90 mp)**
+  [Intro] (4 ütem, gitár és vonósok)
+  [Verse]
+  [Pre-Chorus]
+  [Chorus]
+  [Short Instrumental Break]
+  [Chorus]
+  [Outro] (hirtelen lezárás egy ütésre)
+
+  **Dalszöveg**
+
+  [Verse]
+  Minden este felmegyek, ahol a lámpa ég,
+  a víz alatt egy másik fény felel.
+  Azt mondják, ne nézz oda, a mély nem a miénk,
+  de én már számolom a jeleket.
+
+  [Pre-Chorus]
+  Hosszú, rövid, hosszú, újra szól,
+  valaki ott lenn a nevemen szólít.
+
+  [Chorus]
+  Válaszolj a fényre, én itt vagyok!
+  A sötét víz alól is látszanak a csillagok.
+  Ha félnek is a parton, én elindulok,
+  válaszolj a fényre, én itt vagyok!
+
+  **Második stílus, ugyanerre a szövegre**
+  dreamy synth pop anime opening, shimmering arpeggios, warm analog bass, tight electronic drums, 150 BPM, airy female vocal with layered harmonies, wistful and determined
+
+  **Képsor a refrén alá:** Lili fut felfelé a csigalépcsőn, a kamera kifordul az ablakon, és a víz alatt egyszerre gyúl ki a város összes fénye.
+why: |
+  Az animés nyitódal külön műfaj: másfél perc alatt kell elmondania, kiről szól a történet, és a refrénnek korán meg kell érkeznie. A prompt ezért kötött hosszt és szerkezetet kér, a szövegnél pedig megtiltja a cselekmény elmesélését.
+
+  A második stílusleírás azért hasznos, mert a Suno eredménye szövegből nehezen jósolható meg. Ugyanaz a dal két hangszerelésben gyorsan megmutatja, melyik irány él.
+pitfalls:
+- A Suno nem mindig tartja a kért hosszt. Ha hosszabb lett, vágd meg a második refrén után.
+- 'Előadó vagy sorozat nevét ne írd a stílusba: a Suno szabályai tiltják, és a hangzást a hangszerek leírása pontosabban adja meg.'
+- A japán nyelvű szövegben a modell hibázhat. Közzététel előtt nézesd át valakivel, aki tud japánul.
+- A kereskedelmi felhasználás a Suno-előfizetésedtől függ. Nézd meg az aktuális feltételeket.
+follow_ups:
+- 'Írd meg a záródalt ugyanehhez a történethez: lassabb, csendesebb, a nap végi hangulattal.'
+- Készíts teljes hosszúságú változatot második versszakkal és híddal.

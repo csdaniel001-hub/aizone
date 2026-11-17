@@ -1662,3 +1662,231 @@ textarea.qr-input{resize:vertical;min-height:5.5rem}
 @media (max-width:700px){.cta-copy,.cta-fill{flex:1 1 100%}.ptool .sheet{padding:2.7rem 1.2rem 1.4rem}.ptool .sheet::before{left:1.2rem}}
 .example-in,.example-out,.example-note{max-width:80ch}
 @media print{.cta-copy,.cta-fill{display:none}}
+
+/* Geekzone: a rovat saját, sötét nyitópanelje és a mini eszközök */
+.gz-hero{--cut:40px;background:#EC5800;padding:0 0 8px 8px;clip-path:var(--cut-shape);margin-bottom:2.2rem}
+.gz-hero-in{position:relative;background:#121214;color:#fff;clip-path:var(--cut-shape);padding:clamp(1.4rem,3.5vw,2.8rem);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem;align-items:center;overflow:hidden}
+.gz-hero-in::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 44px);-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000);mask-image:linear-gradient(100deg,transparent 30%,#000);pointer-events:none}
+.gz-hero-in>*{position:relative}
+.gz-title{white-space:nowrap;font-size:clamp(2.6rem,5.6vw,4.8rem);font-weight:800;line-height:.9;letter-spacing:-.035em;text-transform:uppercase;color:#fff;margin:0 0 1.1rem;max-width:none;text-shadow:.045em .045em 0 #EC5800}
+.gz-lead{font-size:1.08rem;line-height:1.55;color:#D6D7DE;max-width:46ch;margin:0 0 1.4rem}
+.gz-jump{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.gz-jump a{display:block;padding:.5rem .85rem;border:1.5px solid rgba(255,255,255,.34);color:#fff;text-decoration:none;font:600 .9rem var(--body)}
+.gz-jump a:hover{background:#EC5800;border-color:#EC5800}
+.gz-d20{display:grid;justify-items:center;gap:.7rem;width:clamp(9.5rem,17vw,13.5rem)}
+.gz-d20-btn{position:relative;width:100%;aspect-ratio:1;background:none;border:0;padding:0;cursor:pointer;color:#EC5800}
+.gz-d20-btn svg{width:100%;height:100%;display:block;fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
+.gz-d20-btn svg path:first-child{fill:#1C1C21}
+.gz-d20-n{position:absolute;left:0;right:0;top:27%;text-align:center;font:800 clamp(1.5rem,3.2vw,2.3rem)/1 var(--display);color:#fff;font-variant-numeric:tabular-nums}
+.gz-d20-btn:hover{color:#FF7A2E}
+.gz-d20-btn.is-roll svg{animation:gz-spin .5s cubic-bezier(.3,.7,.3,1)}
+@keyframes gz-spin{from{transform:rotate(-170deg) scale(.86)}to{transform:none}}
+.gz-d20-say{margin:0;font:600 .92rem/1.35 var(--body);color:#D6D7DE;text-align:center;min-height:2.5em}
+.gz-sec{scroll-margin-top:1.2rem}
+.gz-sec-head{display:grid;gap:.3rem;margin-bottom:1.2rem;padding-left:.9rem;border-left:4px solid #EC5800}
+.gz-sec-head h2{margin:0;font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.gz-sec-head p{margin:0;color:var(--soft);max-width:68ch}
+.gz-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(17.5rem,1fr));gap:1.1rem;align-items:start}
+.gz-tool{background:#fff;color:#121214;border:1.5px solid #121214;padding:1.15rem;display:grid;gap:.85rem;align-content:start;min-width:0}
+.gz-tool h3{margin:0;font-size:1.02rem;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.gz-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.gz-chips button{font:600 .86rem var(--body);padding:.38rem .62rem;background:#fff;color:#121214;border:1.5px solid #C9CAD1;cursor:pointer}
+.gz-chips button:hover{border-color:#121214}
+.gz-chips button[aria-pressed=true]{background:#121214;border-color:#121214;color:#fff}
+.gz-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}
+.gz-row label{display:grid;gap:.2rem;font:600 .78rem var(--body);color:#5B5D68}
+.gz-row input{width:4.6rem;font:600 1rem var(--body);padding:.5rem .55rem;border:1.5px solid #C9CAD1;background:#fff;color:#121214}
+.gz-btn{font:700 .92rem var(--body);min-height:2.65rem;padding:0 1.05rem;background:#121214;color:#fff;border:1.5px solid #121214;cursor:pointer}
+.gz-btn:hover{background:#EC5800;border-color:#EC5800}
+.gz-btn--ghost{background:#fff;color:#121214}
+.gz-btn--ghost:hover{background:#E2E2E6;border-color:#121214;color:#121214}
+.gz-out{margin:0;font:800 3.3rem/1 var(--display);font-variant-numeric:tabular-nums;color:#121214}
+.gz-out.is-crit{color:#EC5800}
+.gz-sub{margin:0;font-size:.88rem;color:#5B5D68;min-height:1.4em}
+.gz-hist{list-style:none;margin:0;padding:.6rem 0 0;border-top:1px solid #E2E2E6;display:grid;gap:.15rem;font-size:.84rem;color:#5B5D68;font-variant-numeric:tabular-nums}
+.gz-hist:empty{display:none}
+.gz-names{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.gz-names button{width:100%;text-align:left;font:600 .98rem var(--body);padding:.55rem .65rem;background:#F3F4F7;border:1.5px solid transparent;color:#121214;cursor:pointer;overflow-wrap:anywhere}
+.gz-names button:hover{border-color:#121214;background:#fff}
+.gz-quest{margin:0;font-size:1rem;line-height:1.55;padding:.85rem .95rem;background:#F3F4F7;border-left:4px solid #EC5800;min-height:7.2rem}
+.gz-more{margin:1.1rem 0 0;color:var(--soft)}
+@media (max-width:760px){
+  .gz-hero-in{grid-template-columns:1fr}
+  .gz-d20{width:8.5rem;grid-template-columns:auto 1fr;justify-items:start;align-items:center;width:100%}
+  .gz-d20-btn{width:6.5rem}
+  .gz-d20-say{text-align:left;min-height:0}
+  .gz-names{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.gz-d20-btn.is-roll svg{animation:none}}
+
+/* galériakép saját prompttal: másoló gomb a kártyán és a nagyított nézetben */
+.gal-copy{font:700 .72rem/1 var(--body);height:1.9rem;padding:0 .55rem;background:#121214;color:#fff;border:0;border-radius:3px;cursor:pointer}
+.gal-copy:hover{background:#EC5800}
+.lightbox-gen{margin:0;padding:0 1rem 1rem;font:400 .84rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--soft);max-width:min(96vw,1100px);overflow-wrap:anywhere}
+#gz-galeria .gal{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr));gap:.7rem}
+#gz-galeria .gal-item{margin:0}
+#gz-galeria .gal-img img{aspect-ratio:16/9;object-fit:cover}
+@media (max-width:760px){.gal-copy{height:2.4rem}}
+
+/* Geekzone kiemelése: főoldali blokk és almenüpont */
+.gz-home{--cut:34px;background:#EC5800;padding:0 0 7px 7px;clip-path:var(--cut-shape)}
+.gz-home-in{background:#121214;color:#fff;clip-path:var(--cut-shape);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(1.2rem,2.6vw,2rem);align-items:center;padding:clamp(1.3rem,3vw,2.2rem)}
+.gz-home-new{margin:0 0 .7rem;display:inline-block;font:700 .72rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:#EC5800;color:#fff;padding:.38rem .55rem}
+.gz-home h2{white-space:nowrap;margin:0 0 .8rem;font-size:clamp(2.1rem,3.5vw,3rem);font-weight:800;line-height:.95;letter-spacing:-.03em;text-transform:uppercase;color:#fff;text-shadow:.045em .045em 0 #EC5800}
+.gz-home-txt p{color:#D6D7DE;max-width:40ch}
+.gz-home-acts{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 0}
+.gz-home-go{display:inline-flex;align-items:center;min-height:2.8rem;padding:0 .95rem;white-space:nowrap;font:700 .92rem var(--body);text-decoration:none;background:#fff;color:#121214;border:1.5px solid #fff}
+.gz-home-go:hover{background:#EC5800;border-color:#EC5800;color:#fff}
+.gz-home-go--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.gz-home-pics{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.gz-home-pics a{display:block;overflow:hidden;aspect-ratio:16/9;background:#1C1C21}
+.gz-home-pics img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.gz-home-pics a:hover img{transform:scale(1.06)}
+.side-nav a.side-sub{padding-left:2.35rem;font-size:.9rem;color:var(--muted)}
+.side-nav a.side-sub .ico{width:16px;height:16px}
+@media (max-width:860px){.gz-home-in{grid-template-columns:1fr}.gz-home-pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.gz-home-pics img{transition:none}}
+
+.gal-more-row{margin:.9rem 0 0;display:flex;justify-content:center}
+.gal-more-row .gz-btn{min-width:14rem}
+
+/* kész Suno-promptok: kártya másolható stílussal és dalszöveggel */
+.sn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.9rem;align-items:start}
+.sn-card{background:#fff;color:#121214;border:1.5px solid #121214;padding:1.05rem;display:grid;gap:.7rem;min-width:0}
+.sn-card header{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
+.sn-card h3{margin:0;font-size:1.02rem;font-weight:800;line-height:1.2}
+.sn-tag{flex:none;font:700 .66rem/1 var(--body);letter-spacing:.05em;text-transform:uppercase;padding:.32rem .42rem;background:#E2E2E6;color:#121214}
+.sn-tag--v{background:#EC5800;color:#fff}
+.sn-about{margin:0;font-size:.92rem;line-height:1.45;color:#3A3B44}
+.sn-style{margin:0;padding:.7rem .75rem;background:#F3F4F7;border-left:4px solid #EC5800;font:400 .82rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.sn-acts{display:flex;flex-wrap:wrap;gap:.45rem}
+.sn-acts .gz-btn{min-height:2.5rem;padding:0 .8rem;font-size:.86rem;flex:1 1 auto}
+.sn-card[hidden]{display:none}
+
+/* képprompt mintaadata az előnézetben: kitöltöttnek látszik, de jelzi, hogy cserélhető */
+.filled--sample{text-decoration:underline dashed;text-decoration-thickness:1px;text-underline-offset:.22em}
+
+/* Egységes kártya: cím, rövid leírás, prompt dobozban, másolás. A sorok a rácshoz igazodnak, így a kártyák és a dobozok egy sorban egyforma magasak. */
+.cards,.sn-grid{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.9rem;align-items:stretch;grid-auto-flow:row}
+.pc,.sn-card{background:#fff;color:#121214;border:1.5px solid #121214;padding:1.05rem;display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:.7rem;min-width:0;align-content:start}
+.pc[hidden],.sn-card[hidden]{display:none}
+.pc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
+.pc-head h3{margin:0;font-size:1.02rem;font-weight:800;line-height:1.2;text-transform:none;letter-spacing:0}
+.pc-head h3 a{color:#121214;text-decoration:none}
+.pc-head h3 a:hover{text-decoration:underline;text-decoration-color:#EC5800;text-decoration-thickness:2px}
+.pc-sum{margin:0;font-size:.92rem;line-height:1.45;color:#3A3B44}
+.pc-box{display:block;padding:.7rem .75rem;background:#F3F4F7;border-left:4px solid #EC5800;color:#121214;text-decoration:none;font:400 .82rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.pc-box span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;line-clamp:6;overflow:hidden;white-space:pre-line}
+.pc-box mark{background:#FFD9C2;color:#121214;padding:0 .15em}
+.pc-box:hover{background:#ECEDF1}
+.pc-img{display:block;overflow:hidden;background:#F3F4F7;border-left:4px solid #EC5800}
+.pc-img img{display:block;width:100%;height:100%;min-height:8.5rem;max-height:11rem;object-fit:cover}
+.pc-foot{display:grid;gap:.55rem}
+.pc-acts{display:flex;gap:.45rem}
+.pc-acts .gz-btn{min-height:2.5rem;padding:0 .8rem;font-size:.86rem;flex:1 1 auto}
+.pc-acts .pc-save{flex:0 0 auto}
+.pc-save[aria-pressed=true]{background:#EC5800;border-color:#EC5800;color:#fff}
+.pc-cat{font-size:.8rem;color:#5B5D68;text-decoration:none}
+.pc-cat:hover{color:#121214;text-decoration:underline}
+.sn-style{margin:0}
+.cards>.ad-slot{grid-row:auto}
+@supports not (grid-template-rows:subgrid){.pc,.sn-card{display:flex;flex-direction:column}.pc-box,.pc-img,.sn-style{flex:1}}
+
+/* „Kevert" kártya: fehér kártya fekete kerettel és eltolt árnyékkal, sötét és világos csempe, sötét terminál a prompttal. Egy soron belül a részek egy vonalban vannak (subgrid). */
+.cards,.sn-grid{grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.4rem 1.2rem;padding:0 6px 6px 0}
+.pc,.sn-card{background:#fff;color:#121214;border:1.5px solid #121214;border-radius:20px;box-shadow:6px 6px 0 #121214;padding:14px;display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:10px;min-width:0;transition:transform .15s ease,box-shadow .15s ease}
+.pc:hover,.sn-card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #EC5800}
+.k-head{padding:4px 4px 0;display:flex;flex-direction:column;gap:5px}
+.k-head h3{margin:0;font-size:1.05rem;font-weight:800;line-height:1.2;letter-spacing:-.005em;text-transform:none;color:#121214}
+.k-head h3 a{color:inherit;text-decoration:none}
+.k-head h3 a:hover{text-decoration:underline;text-decoration-color:#EC5800;text-decoration-thickness:2px}
+.k-head p{margin:0;font-size:.86rem;line-height:1.45;color:#4A4B55}
+.k-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.k-dark{background:#121214;color:#fff;border-radius:14px;padding:11px 13px;display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:84px;text-decoration:none}
+a.k-dark:hover{background:#26262C}
+.k-lbl{font:700 .66rem/1 var(--body);letter-spacing:.13em;text-transform:uppercase;color:#EC5800}
+.k-num{font:800 2.7rem/.95 var(--display);letter-spacing:-.03em;color:#fff}
+.k-cat{font:800 1rem/1.15 var(--display);color:#fff;overflow-wrap:anywhere}
+.k-light{background:#F4F4F6;border:1px solid #E2E3E7;border-radius:14px;padding:11px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:84px}
+.k-tag{align-self:flex-start;font:700 .66rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:.36rem .5rem;border-radius:7px;background:#E4E5E9;color:#26272E}
+.k-tag--hot{background:#EC5800;color:#fff}
+.k-chips{display:flex;flex-wrap:wrap;gap:4px}
+.k-chips span{font-size:.72rem;line-height:1.2;padding:3px 7px;border-radius:7px;background:#fff;border:1px solid #D2D3D9;color:#26272E}
+.k-term{background:#121214;border-radius:12px;padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#ECECF1;min-width:0}
+a.k-term:hover{background:#1F1F25}
+.k-term .k-lbl{color:#9C9EAA}
+.k-code{font:400 .78rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#ECECF1;overflow-wrap:anywhere;white-space:pre-line;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;line-clamp:7;overflow:hidden}
+.k-code mark{background:#3A2414;color:#FFB27F;padding:0 .2em;border-radius:3px}
+.k-caret{display:inline-block;width:7px;height:.95em;background:#EC5800;vertical-align:-.12em;margin-left:3px}
+.k-img{display:block;border-radius:12px;overflow:hidden;background:#121214}
+.k-img img{display:block;width:100%;height:100%;min-height:8.5rem;max-height:11.5rem;object-fit:cover}
+.k-acts{display:flex;gap:8px}
+.k-btn{flex:1 1 auto;min-height:2.9rem;border:0;border-radius:12px;background:#EC5800;color:#fff;font:700 .9rem var(--body);cursor:pointer}
+.k-btn:hover{background:#121214}
+.k-btn--ghost{flex:0 0 auto;padding:0 1rem;background:#fff;color:#121214;border:1.5px solid #121214}
+.k-btn--ghost:hover{background:#121214;color:#fff}
+.k-btn--ghost[aria-pressed=true]{background:#121214;color:#fff}
+.pc[hidden],.sn-card[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.pc,.sn-card{transition:none}.pc:hover,.sn-card:hover{transform:none}}
+@supports not (grid-template-rows:subgrid){.pc,.sn-card{display:flex;flex-direction:column}.k-term,.k-img{flex:1}}
+.k-light{min-width:0;overflow:hidden}
+.k-tag{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;line-height:1.2;letter-spacing:.03em}
+.k-chips span{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+
+/* Világos bento: alap kártya az egész oldalon. Sötét bento: csak a Geekzone-ban (.gz-sec). */
+.pc,.sn-card{background:#fff;border:1px solid #DCDDE2;box-shadow:0 1px 0 #fff inset,0 18px 34px -22px rgba(18,18,20,.35);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.pc:hover,.sn-card:hover{transform:translateY(-2px);border-color:#C4C5CC;box-shadow:0 1px 0 #fff inset,0 26px 40px -22px rgba(18,18,20,.45)}
+.cards,.sn-grid{padding:0}
+.k-dark{background:#F4F4F6;border:1px solid #E5E6EA;color:#121214}
+a.k-dark:hover{background:#ECEDF1}
+.k-num,.k-cat{color:#121214}
+.k-light{background:#F4F4F6;border:1px solid #E5E6EA}
+.k-chips span{background:#fff;border-color:#DCDDE2;color:#26272E}
+.k-tag{background:#E4E5E9;color:#26272E}
+.k-tag--hot{background:#EC5800;color:#fff}
+.k-term{background:#F4F4F6;border:1px solid #E5E6EA;box-shadow:0 1px 4px rgba(18,18,20,.08) inset;color:#26272E}
+a.k-term:hover{background:#ECEDF1}
+.k-term .k-lbl{color:#6B6D78}
+.k-code{color:#26272E}
+.k-code mark{background:#FFE3D1;color:#8A3300}
+.k-img{background:#F4F4F6;border:1px solid #E5E6EA}
+.k-btn{background:#121214;color:#fff}
+.k-btn:hover{background:#EC5800}
+.k-btn--ghost{background:#fff;color:#121214;border:1px solid #CFD0D6}
+.k-btn--ghost:hover{background:#fff;color:#121214;border-color:#121214}
+.k-btn--ghost[aria-pressed=true]{background:#EC5800;border-color:#EC5800;color:#fff}
+
+.gz-sec .pc,.gz-sec .sn-card{background:#141417;border-color:#2A2A31;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 22px 40px -24px rgba(0,0,0,.55)}
+.gz-sec .pc:hover,.gz-sec .sn-card:hover{border-color:#EC5800;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 26px 44px -24px rgba(0,0,0,.65)}
+.gz-sec .k-head h3{color:#fff}
+.gz-sec .k-head p{color:#B9BAC4}
+.gz-sec .k-dark,.gz-sec .k-light{background:#1D1D22;border-color:#2E2E36;box-shadow:0 1px 0 rgba(255,255,255,.05) inset}
+.gz-sec a.k-dark:hover{background:#26262C}
+.gz-sec .k-num,.gz-sec .k-cat{color:#fff}
+.gz-sec .k-chips span{background:#26262D;border-color:#36363F;color:#E4E4EA}
+.gz-sec .k-tag{background:#2A2A31;color:#E4E4EA}
+.gz-sec .k-tag--hot{background:#EC5800;color:#fff}
+.gz-sec .k-term{background:#0B0B0D;border-color:#24242A;box-shadow:0 2px 8px rgba(0,0,0,.7) inset}
+.gz-sec a.k-term:hover{background:#111114}
+.gz-sec .k-term .k-lbl{color:#8D8F9B}
+.gz-sec .k-code{color:#D6D7DE}
+.gz-sec .k-code mark{background:#3A2414;color:#FFB27F}
+.gz-sec .k-img{background:#0B0B0D;border-color:#24242A}
+.gz-sec .k-btn{background:#EC5800;color:#fff}
+.gz-sec .k-btn:hover{background:#fff;color:#121214}
+.gz-sec .k-btn--ghost{background:transparent;color:#fff;border-color:#3A3A43}
+.gz-sec .k-btn--ghost:hover{border-color:#fff}
+
+/* főoldali témakártyák világos bento stílusban: a díszítő vonalak és fények nélkül */
+.topics .topic-cards a,.topics .topic-cards a:hover{background:#fff;background-image:none;color:#121214;border:1px solid #DCDDE2;border-radius:20px;box-shadow:0 1px 0 #fff inset,0 18px 34px -22px rgba(18,18,20,.35);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.topics .topic-cards a:hover{transform:translateY(-2px);border-color:#C4C5CC;box-shadow:0 1px 0 #fff inset,0 26px 40px -22px rgba(18,18,20,.45)}
+.topics .topic-cards a::before,.topics .topic-cards a::after{display:none}
+.topics .topic-cards .tc-no,.topics .topic-cards a:hover .tc-no{color:#6B6D78}
+.topics .topic-cards strong{color:#121214}
+.topics .topic-cards em,.topics .topic-cards a:hover em{color:#4A4B55}
+.topics .topic-cards .tc-go{background:#121214;border-color:#121214;color:#fff}
+.topics .topic-cards a:hover .tc-go{background:#EC5800;border-color:#EC5800}
+.topics .topic-cards .tc-art,.topics .topic-cards a:hover .tc-art{background:#F4F4F6;border:1px solid #E5E6EA;border-radius:16px;display:grid;place-items:center;box-shadow:none}
+.topics .topic-cards .tc-art .ico,.topics .topic-cards a:hover .tc-art .ico{color:#121214;stroke:#121214;fill:none;filter:none;animation:none;width:2.6rem;height:2.6rem;stroke-width:1.5}
+.topics .topic-cards a:hover .tc-art .ico{color:#EC5800;stroke:#EC5800}
+@media (prefers-reduced-motion:reduce){.pc,.sn-card,.topics .topic-cards a{transition:none}.pc:hover,.sn-card:hover,.topics .topic-cards a:hover{transform:none}}

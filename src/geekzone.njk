@@ -1,0 +1,102 @@
+---
+layout: base.njk
+permalink: /geekzone/
+pageType: page
+title: "Geekzone: AI promptok gamereknek és animerajongóknak"
+description: "AI promptok és mini eszközök geekeknek: játékajánló, build, szerepjáték-kaland, animeajánló, cosplay-terv, anime galéria, kész Suno-promptok, képstílusok, kockadobó, névgenerátor."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Geekzone', url: '/geekzone/' }], site.url) }}
+<header class="gz-hero">
+  <div class="gz-hero-in">
+    <div class="gz-hero-txt">
+      <h1 class="gz-title">Geekzone</h1>
+      <p class="gz-lead">Promptok és apró eszközök játékhoz, szerepjátékhoz, animéhez, zenéhez. Az AI itt nem helyetted játszik: a szervezést, a tervezést és az ötletelést veszi át.</p>
+      <ul class="gz-jump">
+        <li><a href="#gz-galeria">Anime galéria</a></li>
+        <li><a href="#gz-zene">Kész Suno-promptok</a></li>
+        {% for g in geekzone %}<li><a href="#gz-{{ g.id }}">{{ g.title }}</a></li>{% endfor %}
+        <li><a href="#gz-eszkozok">Mini eszközök</a></li>
+      </ul>
+    </div>
+    <div class="gz-d20" data-gz-d20>
+      <button type="button" class="gz-d20-btn" data-gz-d20-btn aria-label="Dobás húszoldalú kockával">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 8 180 54v92l-80 46-80-46V54z"/><path d="M100 8 148 92 52 92z"/><path d="M52 92 100 172 148 92"/><path d="M20 54 52 92 20 146M180 54 148 92 180 146M100 172v20"/></svg>
+        <span class="gz-d20-n" data-gz-d20-n>20</span>
+      </button>
+      <p class="gz-d20-say" data-gz-d20-say aria-live="polite">Koppints a kockára.</p>
+    </div>
+  </div>
+</header>
+
+{% set anime = [] %}{% for g in library.gallery %}{% if g.gen and g.group %}{% set anime = (anime.push(g), anime) %}{% endif %}{% endfor %}
+{% if anime.length %}
+<section class="section gz-sec" id="gz-galeria">
+  <div class="gz-sec-head"><h2>Anime galéria</h2><p>{{ anime.length }} kép retró anime stílusban, mind kitalált szereplővel. A „Prompt” gomb angol Midjourney-promptot másol, amely hasonló képet ad.</p></div>
+  <div class="gal-filter" data-gal-filter role="group" aria-label="Szűrés téma szerint">
+    <button type="button" class="mod" aria-pressed="true" data-gal-tool="">Mind ({{ anime.length }})</button>
+    {% for gr in library.galleryGroups %}<button type="button" class="mod" aria-pressed="false" data-gal-tool="{{ gr.id }}">{{ gr.name }}</button>{% endfor %}
+  </div>
+  <div class="gal" data-gal data-gal-more>{% for g in library.animeGallery %}{{ ui.genitem(g, g.group) }}{% endfor %}</div>
+  <p class="gal-more-row" data-gal-more-row hidden><button type="button" class="gz-btn" data-gal-more-btn>Több kép betöltése</button></p>
+  {{ ui.lightbox() }}
+  <p class="gz-more">Saját karakterrel próbálnád? A <a href="/promptok/retro-anime-jelenet/">Retró anime jelenet</a> prompt mezőkkel segít, a többi képet a <a href="/kepgaleria/">Képgalériában</a> találod.</p>
+</section>
+{% endif %}
+
+{% if library.sunoReady.length %}
+<section class="section gz-sec" id="gz-zene">
+  <div class="gz-sec-head"><h2>Kész Suno-promptok</h2><p>Anime zene kitöltés nélkül: másold a promptot a Suno Style mezőjébe, és indíthatod. A vokális daloknál a szöveget a Suno írja meg, vagy beírhatod a sajátodat.</p></div>
+  <div class="sn-grid" data-more-list="6">{% for t in library.sunoReady %}{% if t.group == 'anime' %}{{ ui.sunocard(t) }}{% endif %}{% endfor %}</div>
+  <p class="gal-more-row" data-more-row hidden><button type="button" class="gz-btn" data-more-btn>Több prompt betöltése</button></p>
+  <p class="gz-more">Más műfaj kell? A <a href="/suno-promptok/">Kész Suno-promptok</a> oldalon {{ library.sunoReady.length }} másolható stílus van köszöntőtől a háttérzenéig.</p>
+</section>
+{% endif %}
+
+{% for g in geekzone %}
+<section class="section gz-sec" id="gz-{{ g.id }}">
+  <div class="gz-sec-head"><h2>{{ g.title }}</h2><p>{{ g.text }}</p></div>
+  <div class="cards">{% for slug in g.prompts %}{% for p in library.prompts %}{% if p.slug == slug %}{{ ui.card(p) }}{% endif %}{% endfor %}{% endfor %}</div>
+</section>
+{% endfor %}
+
+<section class="section gz-sec" id="gz-eszkozok">
+  <div class="gz-sec-head"><h2>Mini eszközök</h2><p>A böngésződben futnak, nem küldenek és nem tárolnak adatot.</p></div>
+  <div class="gz-tools" data-gz>
+    <div class="gz-tool" data-gz-dice>
+      <h3>Kockadobó</h3>
+      <div class="gz-chips" data-gz-sides role="group" aria-label="Kocka típusa"></div>
+      <div class="gz-row">
+        <label>Darab <input type="number" min="1" max="12" value="1" data-gz-count inputmode="numeric"></label>
+        <label>Módosító <input type="number" min="-20" max="20" value="0" data-gz-mod inputmode="numeric"></label>
+        <button type="button" class="gz-btn" data-gz-roll>Dobás</button>
+      </div>
+      <p class="gz-out" data-gz-total aria-live="polite">–</p>
+      <p class="gz-sub" data-gz-detail>Válassz kockát, és dobj.</p>
+      <ol class="gz-hist" data-gz-hist aria-label="Korábbi dobások"></ol>
+    </div>
+    <div class="gz-tool" data-gz-names>
+      <h3>Névgenerátor</h3>
+      <div class="gz-chips" data-gz-kind role="group" aria-label="Név hangzása"></div>
+      <div class="gz-row"><button type="button" class="gz-btn" data-gz-newnames>Új nevek</button></div>
+      <ul class="gz-names" data-gz-namelist></ul>
+      <p class="gz-sub" data-gz-namenote aria-live="polite">Egy névre koppintva kimásolod.</p>
+    </div>
+    <div class="gz-tool" data-gz-quest>
+      <h3>Küldetésötlet</h3>
+      <div class="gz-chips" data-gz-world role="group" aria-label="Világ"></div>
+      <div class="gz-row"><button type="button" class="gz-btn" data-gz-newquest>Új ötlet</button><button type="button" class="gz-btn gz-btn--ghost" data-gz-copyquest>Másolás promptként</button></div>
+      <p class="gz-quest" data-gz-questout></p>
+      <p class="gz-sub" data-gz-questnote aria-live="polite">A prompt egyestés kalandot kér ebből az ötletből.</p>
+    </div>
+  </div>
+  <p class="gz-more">Karaktert építenél kattintással? Ott a <a href="/karakter-epito/">Karakterépítő</a>, képprompttal és karakterlappal.</p>
+</section>
+
+<section class="section prose">
+  <h2>A Geekzone egy szabálya: saját karakter, saját világ</h2>
+  <p>A képpromptok kitalált szereplőkre készültek, és ez szándékos. Ismert animék, játékok és filmek szereplői szerzői jogi védelem alatt állnak, a képgenerátorok többsége pedig vagy elutasítja az ilyen kérést, vagy gyenge utánzatot ad. Egy saját figura mindkét gondot megoldja, és ráadásul a tiéd.</p>
+  <p>A játékokról és sorozatokról szóló promptoknál a tényeket te adod meg: a képességek leírását, a frissítési jegyzéket, a programot. Az AI tudása a friss megjelenésekről megbízhatatlan, a rendszerezésben viszont jó.</p>
+</section>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Geekzone","description":{{ description | jsonScript | safe }},"url":"{{ site.url }}/geekzone/","inLanguage":"hu"}</script>

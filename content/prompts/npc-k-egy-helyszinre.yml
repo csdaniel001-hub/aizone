@@ -1,0 +1,94 @@
+title: Mellékszereplők egy helyszínre asztali szerepjátékhoz
+seo_title: 'NPC-generálás AI-val: szereplők a kalandodhoz'
+summary: Megadod a helyszínt és a csapatodat. A modell öt megkülönböztethető mellékszereplőt ad beszédmóddal, céllal, titokkal és azzal, mit tud a kalandról.
+category: gaming
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- szerepjáték
+- mesélő
+- NPC
+- kaland
+- asztali
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Mesélő vagyok, és a következő alkalomra egy helyszínt kell benépesítenem. Olyan mellékszereplők kellenek, akiket a játékosok egy mondat után megkülönböztetnek egymástól.
+
+  Rendszer és a világ hangulata: [RENDSZER ÉS VILÁG]
+  A helyszín: [HELYSZÍN]
+  Miért jön ide a csapat: [A CSAPAT CÉLJA]
+  A játékos karakterek röviden: [KARAKTEREK]
+  Amit a helyszínen meg lehet tudni a kalandról: [INFORMÁCIÓK]
+
+  Készíts öt mellékszereplőt. Mindegyikhez ezt add meg, röviden:
+  - Név és egy sor arról, mit lát rajta elsőre a csapat.
+  - Beszédmód: egy jellegzetes szokás vagy fordulat, amit az asztalnál el tudok játszani.
+  - Mit akar most, ebben a jelenetben.
+  - Egy titok, amely nem a fő cselekményhez tartozik.
+  - Mit tud a megadott információkból, és mi kell ahhoz, hogy elmondja.
+
+  Az információkat oszd szét úgy, hogy egyik szereplő se tudjon mindent, és legalább kettő egymásnak ellentmondót állítson. A végén írd meg egy mondatban, melyik szereplő illik leginkább melyik játékos karakterhez, és miért.
+
+  Új tényt a kalandról ne találj ki, csak a megadottakat használd.
+core_fields:
+- HELYSZÍN
+- INFORMÁCIÓK
+example_input:
+- field: RENDSZER ÉS VILÁG
+  value: Klasszikus fantasy, kicsit komor, kevés mágia
+- field: HELYSZÍN
+  value: Révkocsma egy ködös folyóátkelőnél
+- field: A CSAPAT CÉLJA
+  value: Egy eltűnt karaván nyomát keresik
+- field: KARAKTEREK
+  value: Morgós törpe harcos, kíváncsi félszerzet tolvaj, hallgatag pap
+- field: INFORMÁCIÓK
+  value: A karaván három napja kelt át. A révész többet kért a szokásosnál. Az egyik kocsis betegnek látszott. Éjjel fényeket láttak a túlparti romoknál.
+example_tool: Claude
+example_output: |
+  **1. Borka, a kocsmárosné.** Lisztes kötény, a pult mögül mindent lát.
+  - Beszédmód: minden mondatot kérdéssel fejez be. „Karaván, ugye?"
+  - Most azt akarja, hogy a csapat fizessen előre.
+  - Titka: vizezi a sört, és retteg, hogy kiderül.
+  - Tudja, hogy a karaván három napja kelt át. Elmondja, ha rendelnek.
+
+  **2. Vén Ottó, a révész.** Kötélégette tenyér, sosem néz a szemedbe.
+  - Beszédmód: számol. Mindenre egy ár a válasz.
+  - Most minél kevesebbet akar beszélni.
+  - Titka: adós a túlparti uzsorásnak.
+  - Tudja, hogy többet kért. Azt állítja, a magas víz miatt. Fenyegetésre vagy pénzre árulja el, hogy a karaván vezetője maga ajánlott többet a sietség miatt.
+
+  **3. Lili, a mosogatólány.** Tizenhat körüli, mindig kéznél van.
+  - Beszédmód: suttog, és folyton hátranéz.
+  - Most azt akarja, hogy valaki végre higgyen neki.
+  - Titka: éjszakánként kiszökik a partra.
+  - Látta a fényeket a romoknál. Kedvességre azonnal elmondja.
+
+  **4. Dénes, az átutazó kalmár.** Jó csizma, poros köpeny.
+  - Beszédmód: mindent a saját árujához hasonlít.
+  - Most útitársat keres az átkeléshez.
+  - Titka: a portékája fele hamis.
+  - Szerinte a kocsis nem beteg volt, hanem részeg. Ez ellentmond Borkának.
+
+  **5. Néma Gergő, a kocsmai öreg.** A sarokban ül, farag.
+  - Beszédmód: nem beszél, a faragványaival mutat.
+  - Most békét akar.
+  - Titka: valaha a romok őre volt.
+  - Tudja, mi van a romoknál, de csak annak mutatja meg, aki leül mellé és vár.
+
+  **Kihez illik:** a hallgatag paphoz Néma Gergő, mert a türelem a kulcs. A tolvajhoz Lili, a törpéhez a révész, akivel jót lehet alkudni.
+why: |
+  A rögtönzött mellékszereplők mind ugyanúgy beszélnek, és mind mindent elmondanak. A prompt ezért beszédmódot kér, amit el lehet játszani, és szétosztja az információt, így a csapatnak több emberrel kell beszélnie.
+
+  Az ellentmondó állítások adják a játékot: a csapatnak el kell döntenie, kinek hisz.
+pitfalls:
+- A modell hajlamos minden szereplőnek sötét titkot adni. Ha túl sok, kérd, hogy kettőé legyen hétköznapi.
+- Kiadott kalandmodulból csak a saját jegyzeteidet másold be, a könyv szövegét ne.
+follow_ups:
+- Írj Borkának három mondatot, amivel a csapatot fogadja.
+- Mi történik a kocsmában, ha a csapat egy órán át nem csinál semmit?

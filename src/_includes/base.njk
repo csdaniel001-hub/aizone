@@ -56,6 +56,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
         <li><a href="/ai-szotar/"{% if page.url == '/ai-szotar/' %} aria-current="page"{% endif %}>{{ ui.icon('tag') }}AI-szótár</a></li>
         <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI hírek</a></li>
+        <li><a href="/geekzone/"{% if page.url == '/geekzone/' %} aria-current="page"{% endif %}>{{ ui.icon('gamepad') }}Geekzone<span class="badge badge--hot">új</span></a></li>
+        <li><a class="side-sub" href="/geekzone/#gz-galeria">{{ ui.icon('image') }}Anime galéria</a></li>
       </ul>
       <ul class="side-nav"><li><a href="/promptok/" data-random>{{ ui.icon('dice') }}Random prompt</a></li></ul>
       <h2 class="side-h-kit"><a href="/eszkoztar/">Eszközök</a>{% if kits | selectattr('isNew') | length %}<span class="badge badge--hot">új</span>{% endif %}</h2>

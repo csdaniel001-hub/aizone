@@ -1,0 +1,71 @@
+title: Animeajánló három kedvencedből kiindulva
+seo_title: Milyen animét nézzek? Ajánló prompt az ízlésedre
+summary: Megadsz három sorozatot, amit szerettél, és egyet, amit nem. A modell megfogalmazza, mi a közös bennük, és öt címet ajánl indoklással, a hosszukkal és azzal, kinek nem való.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- anime
+- ajánló
+- sorozat
+- mit nézzek
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Animét keresek, és elegem van a toplistákból. A saját ízlésemből indulj ki.
+
+  Három sorozat vagy film, amit nagyon szerettem, és egy-egy szó arról, miért: [KEDVENCEK]
+  Egy, amit sokan szeretnek, de engem nem fogott meg, és miért: [AMI NEM JÖTT BE]
+  Mennyi időm van (rövid sorozat, hosszú, film): [IDŐ]
+  Amit most nem szeretnék látni: [KERÜLENDŐ]
+  Hol tudok nézni (szolgáltatók): [HOL NÉZEM]
+
+  Így válaszolj:
+  1. Előbb fogalmazd meg két mondatban, mi a közös a kedvenceimben, és mi zavart abban, ami nem jött be. Ha tévedsz, kijavítalak.
+  2. Ajánlj öt címet. Mindegyiknél: miért illik hozzám (a saját szavaimra hivatkozva), nagyjából hány rész, milyen a hangulata, és egy őszinte mondat arról, kinek nem való.
+  3. Legyen köztük egy merészebb tipp, amely eltér a megszokottól, és jelöld meg.
+  4. A történetből semmit ne árulj el az első részen túl.
+
+  Ha egy cím részszámában, évadában vagy elérhetőségében bizonytalan vagy, írd oda, hogy ellenőrizzem. Azt, hogy az adott szolgáltatónál most fent van-e, ne állítsd biztosan.
+core_fields:
+- KEDVENCEK
+example_input:
+- field: KEDVENCEK
+  value: Egy csendes, vidéki hétköznapokról szóló sorozat (megnyugtat), egy nyomozós thriller okos főhőssel (a csavarok miatt), egy sportanime (a csapat fejlődése miatt)
+- field: AMI NEM JÖTT BE
+  value: 'Egy nagyon hosszú harcos sorozat: untam, hogy egy csata tíz részig tart'
+- field: IDŐ
+  value: Legfeljebb 25 részes sorozat
+- field: KERÜLENDŐ
+  value: Horror és nagyon sötét témák
+- field: HOL NÉZEM
+  value: Netflix és Crunchyroll
+example_tool: Claude
+example_output: |
+  **Amit az ízlésedből látok**
+  Azt szereted, ha a szereplők változnak, és a történet nem húzza az időt. A hosszú harcos sorozatban a nyújtás zavart, nem maga a harc.
+
+  **Öt ajánlat** (a részszámokat ellenőrizd, mielőtt belekezdesz)
+
+  1. **Barakamon** (12 rész). Egy városi kalligráfus egy kis szigetre költözik. A „megnyugtat" szavadra válasz. Kinek nem való: aki cselekményt vár, annak lassú.
+  2. **Odd Taxi** (13 rész). Egy taxisofőr beszélgetéseiből áll össze egy bűnügy. A csavarok miatt ajánlom, és egy évadban lezárul. Kinek nem való: az első részek ráérősek, türelem kell hozzá.
+  3. **Run with the Wind** (23 rész). Egyetemisták, akik közül alig valaki futó, váltóversenyre készülnek. Ez a „csapat fejlődése", amit a sportanimében szerettél. Kinek nem való: aki látványos meccseket vár, mert itt az emberek a fontosak.
+  4. **Hyouka** (22 rész). Iskolai klub hétköznapi rejtélyeket fejt meg. Nyugodt és okos egyszerre. Kinek nem való: a tét kicsi, nincs benne bűnügy.
+  5. **Merészebb tipp: Ping Pong the Animation** (11 rész). A rajzstílusa elsőre furcsa, de a szereplők útja a legjobbak közé tartozik. Kinek nem való: akit a szokatlan látvány kizökkent.
+
+  Hogy ezek közül melyik van fent most a Netflixen vagy a Crunchyrollon, azt nem tudom biztosan, nézd meg a keresőjükben.
+why: |
+  A toplisták azt mondják meg, mit szeret a legtöbb ember. Ez a prompt előbb megfogalmazza, mi a közös abban, amit te szeretsz, és ezt vissza is mondja, hogy kijavíthasd. A rossz ajánlások többsége egy félreértett ízlésből indul.
+
+  Az „amit nem szerettem" mező legalább annyit ér, mint a három kedvenc, mert kizár egy egész irányt.
+pitfalls:
+- A modell tévedhet a részszámokban, és összekeverhet évadokat. A címet és a hosszt nézd meg egy adatbázisban, mielőtt belekezdesz.
+- A szolgáltatók kínálata országonként és hónapról hónapra változik. Az elérhetőséget a modell nem tudhatja biztosan.
+- Korhatárt a modell nem mindig jelez. Ha gyerekkel néznéd, ellenőrizd külön.
+follow_ups:
+- A másodikat megnéztem és tetszett, a negyedik nem. Ezek alapján adj három újat.
+- Ugyanezt kérem mangára, legfeljebb tízkötetes sorozatokkal.

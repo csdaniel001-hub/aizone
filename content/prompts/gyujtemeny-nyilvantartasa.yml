@@ -1,0 +1,90 @@
+title: 'Gyűjtemény nyilvántartása: mi van meg, mi hiányzik'
+seo_title: Gyűjtemény nyilvántartó táblázat AI-val (manga, figura)
+summary: Megadod, mit gyűjtesz és mit szeretnél látni róla. A modell megtervez egy táblázatot oszlopokkal, legördülő értékekkel, hiánylistával, és megmutatja, hogyan vidd fel a meglévő darabokat.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- gyűjtemény
+- manga
+- figura
+- kártya
+- táblázat
+- Excel
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Gyűjtök valamit, és már nem tudom fejből, mi van meg. Kétszer vettem meg ugyanazt. Tervezz nekem egy nyilvántartást, amit tényleg vezetni fogok.
+
+  Mit gyűjtök: [MIT GYŰJTÖK]
+  Nagyjából hány darab van, és hogyan nő: [MÉRET]
+  Mire szeretnék választ kapni belőle: [KÉRDÉSEIM]
+  Miben vezetném (Excel, Google Táblázatok, papír): [ESZKÖZ]
+  Mennyi időt szánnék egy új darab felvitelére: [RÁSZÁNT IDŐ]
+
+  Ezt kérem:
+  1. Az oszlopok listáját, mindegyiknél: mire való, milyen értéket írjak bele, és kötelező-e. Legfeljebb annyi oszlop legyen, amennyit a megadott idő alatt ki lehet tölteni.
+  2. Ahol érdemes, adj legördülő listát kész értékekkel (például állapot, hol tárolom).
+  3. Mutasd meg három kitalált mintasorral, hogyan néz ki kitöltve.
+  4. Írd le, hogyan kapok hiánylistát egy sorozatból, és hogyan szűröm ki a duplákat. A megadott eszközhöz adj pontos lépéseket vagy képletet.
+  5. Javasolj sorrendet a meglévő darabok felviteléhez, hogy ne kelljen egy hétvégét rászánnom.
+
+  Értéket és árat ne becsülj a darabokra, csak helyet hagyj nekik.
+core_fields:
+- MIT GYŰJTÖK
+- KÉRDÉSEIM
+example_input:
+- field: MIT GYŰJTÖK
+  value: Mangakötetek, több sorozatból
+- field: MÉRET
+  value: Kb. 140 kötet, havonta 3–4 új
+- field: KÉRDÉSEIM
+  value: Melyik kötet hiányzik egy sorozatból, mit adtam kölcsön és kinek, mennyit költöttem idén
+- field: ESZKÖZ
+  value: Google Táblázatok
+- field: RÁSZÁNT IDŐ
+  value: Fél perc kötetenként
+example_tool: Claude
+example_output: |
+  **Oszlopok**
+  | Oszlop | Mire való | Mit írj bele | Kötelező |
+  |---|---|---|---|
+  | Sorozat | Csoportosítás | A sorozat címe, mindig ugyanúgy írva | igen |
+  | Kötet | Hiánylista | Szám | igen |
+  | Állapot | Mit csinálj vele | Legördülő: megvan, kölcsönadva, rendelve, hiányzik | igen |
+  | Kinél van | Kölcsönadás | Név, csak ha kölcsönadva | nem |
+  | Vétel dátuma | Éves költés | Dátum | nem |
+  | Ár | Éves költés | Szám, forintban | nem |
+  | Megjegyzés | Bármi | Szabad szöveg | nem |
+
+  Hét oszlop, ebből három kötelező. Fél perc alatt kitölthető.
+
+  **Mintasorok**
+  | Sorozat | Kötet | Állapot | Kinél van | Vétel dátuma | Ár |
+  |---|---|---|---|---|---|
+  | Ködvadászok | 1 | megvan | | 2026.03.02. | 3 490 |
+  | Ködvadászok | 2 | kölcsönadva | Bence | 2026.03.02. | 3 490 |
+  | Ködvadászok | 4 | megvan | | 2026.05.11. | 3 690 |
+
+  **Hiánylista:** vegyél fel egy külön lapot, ahol sorozatonként megadod, hány kötetes. Mellé ez a képlet megszámolja, hány van meg: `=DARABHATÖBB(Lista!A:A; A2; Lista!C:C; "megvan")`. Ahol ez kisebb a kötetszámnál, ott hiány van. A fenti mintában a 3. kötet hiányzik.
+
+  **Duplák:** jelöld ki a Sorozat és a Kötet oszlopot, majd Adatok, Adattisztítás, Ismétlődések eltávolítása. Előtte készíts másolatot a lapról.
+
+  **Felvitel sorrendje:** először csak a Sorozat, a Kötet és az Állapot oszlopot töltsd ki, polconként haladva. Ez 140 kötetnél kb. egy óra. Az árakat és a dátumokat csak az új vásárlásoknál vezesd.
+
+  **Éves költés:** `=SZUMHATÖBB(Lista!F:F; Lista!E:E; ">=2026.01.01.")`
+why: |
+  A gyűjtemény-nyilvántartások azért halnak el, mert túl sok oszlopuk van. A prompt abból indul ki, mennyi időt szánsz egy darabra, és ehhez méretezi a táblázatot.
+
+  A kérdéseid határozzák meg az oszlopokat: ha nem érdekel a kötetek értéke, nem lesz érték oszlop sem.
+pitfalls:
+- A képletek neve és az elválasztójel a táblázatkezelő nyelvétől függ. Magyar beállításnál pontosvessző kell, angolnál vessző.
+- A sorozat címét mindig ugyanúgy írd. Egy elütés miatt a hiánylista két külön sorozatnak látja.
+follow_ups:
+- Bővítsd ki a táblázatot úgy, hogy a figuráimat is ugyanitt vezethessem.
+- Hogyan tudom a telefonomról a boltban gyorsan megnézni, megvan-e egy kötet?

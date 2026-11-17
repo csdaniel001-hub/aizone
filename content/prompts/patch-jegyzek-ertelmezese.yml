@@ -1,0 +1,77 @@
+title: Frissítési jegyzék értelmezése a saját karakteredre
+seo_title: 'Patch notes értelmezése AI-val: mi változik nálad?'
+summary: Bemásolod a játék frissítési jegyzékét és azt, mivel játszol. A modell kiszűri, mi érint téged, mi erősödött, mi gyengült, és mit érdemes átállítanod.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- játék
+- frissítés
+- patch
+- gaming
+- build
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Most jött ki egy frissítés a játékhoz, amivel játszom. A jegyzék hosszú, engem csak az érdekel belőle, ami rám vonatkozik.
+
+  Játék: [JÁTÉK]
+  Mivel játszom (karakter, kaszt, pakli, csapat vagy stratégia): [MIVEL JÁTSZOM]
+  Amit a legtöbbet használok (képességek, fegyverek, lapok, egységek): [AMIT HASZNÁLOK]
+  Játékmód, ami fontos nekem: [JÁTÉKMÓD]
+
+  A frissítési jegyzék teljes szövege:
+  """
+  [FRISSÍTÉSI JEGYZÉK]
+  """
+
+  Ezt kérem:
+  1. Három csoportban sorold fel, ami engem érint: erősödött, gyengült, másképp működik. Mindegyiknél idézd a jegyzék vonatkozó sorát.
+  2. Minden tételnél egy mondatban írd le, mit jelent ez játék közben.
+  3. Mondd meg, kell-e változtatnom valamin, és ha igen, mi a legkisebb módosítás, amivel kipróbálhatom.
+  4. Külön sorold fel azt a legfeljebb három általános változást, amely mindenkit érint, engem is.
+
+  Kizárólag a bemásolt jegyzékből dolgozz. Ha egy változás hatása a szövegből nem dönthető el, írd oda, hogy ezt ki kell próbálni, és ne találgass számokat.
+core_fields:
+- MIVEL JÁTSZOM
+- FRISSÍTÉSI JEGYZÉK
+example_input:
+- field: JÁTÉK
+  value: Csapatalapú hőslövölde
+- field: MIVEL JÁTSZOM
+  value: Támogató szerep, főleg a gyógyító hős
+- field: AMIT HASZNÁLOK
+  value: Gyógyító sugár, védőbuborék, a végső képesség
+- field: JÁTÉKMÓD
+  value: Rangsorolt meccsek
+- field: FRISSÍTÉSI JEGYZÉK
+  value: 'Gyógyító sugár: a gyógyítás másodpercenként 55-ről 50-re csökken. Védőbuborék: töltési idő 12 mp-ről 10 mp-re. Minden támogató: a passzív öngyógyítás 1,5 mp helyett 2 mp után indul. Tankok: páncél +50. Új pálya a rangsorolt módban.'
+example_tool: Claude
+example_output: |
+  **Gyengült**
+  - *„Gyógyító sugár: a gyógyítás másodpercenként 55-ről 50-re csökken."* Nagyjából tizedével lassabban töltöd vissza a társaidat. Egy fókuszba került tankot egyedül nehezebben tartasz életben.
+  - *„Minden támogató: a passzív öngyógyítás 1,5 mp helyett 2 mp után indul."* Ha megsebeznek, fél másodperccel tovább kell fedezékben maradnod.
+
+  **Erősödött**
+  - *„Védőbuborék: töltési idő 12 mp-ről 10 mp-re."* Egy hosszabb csatában eggyel többször tudod bedobni.
+
+  **Kell-e változtatnod?**
+  Igen, kicsit. A sugár gyengülését a buborék gyakoribb használata ellensúlyozza: próbáld ki, hogy a buborékot nem tartogatod vészhelyzetre, hanem amint feltöltött, rádobod a legtöbb sebzést kapó társra.
+
+  **Ami mindenkit érint**
+  - A tankok páncélja nőtt, tehát lassabban fogynak: a gyengébb sugár mellett is tovább bírják.
+  - Új pálya került a rangsorolt módba. Hogy a te hősödnek kedvez-e, az a jegyzékből nem derül ki, ezt ki kell próbálni.
+why: |
+  A frissítési jegyzékek a teljes játékról szólnak, te viszont egy karakterrel játszol. A prompt a szűrést bízza a modellre, és azt kéri, hogy minden állításnál idézze a jegyzék sorát, így azonnal látod, ha félreolvasott valamit.
+
+  A modell a saját tudásából nem tudhatja, mi változott tegnap. Ezért a jegyzéket te adod, ő csak rendez és magyaráz.
+pitfalls:
+- A számszerű változás hatását a modell csak becsülni tudja. Hogy egy 10 százalékos gyengítés a gyakorlatban mennyit számít, azt néhány meccs mutatja meg.
+- Ha a jegyzék rejtett változásokat nem tartalmaz, azokról a modell sem fog tudni.
+follow_ups:
+- Ezek alapján írj egy háromsoros emlékeztetőt, amit a meccs előtt elolvasok.
+- 'A csapattársam ezzel játszik: [KARAKTER]. Őt mi érinti ugyanebből a jegyzékből?'

@@ -1,0 +1,92 @@
+title: Cosplay-terv költségkeretből és határidőből
+seo_title: 'Cosplay tervezése AI-val: költség, anyagok, ütemterv'
+summary: Leírod a jelmezt, a keretedet és a határidőt. A modell részekre bontja, megmondja, mit érdemes venni, mit készíteni, és hetekre osztott ütemtervet ad tartalékkal.
+category: geek-kultura
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+tags:
+- cosplay
+- jelmez
+- költségvetés
+- ütemterv
+- rendezvény
+published: '2026-11-17'
+published_at: '2026-11-17T10:30:00'
+updated: '2026-11-17'
+prompt: |
+  Cosplayt készítek egy rendezvényre, és nem szeretnék az utolsó éjszakán ragasztani. Segíts megtervezni.
+
+  A jelmez leírása a saját szavaimmal (ruhadarabok, kellékek, haj, cipő, jellegzetes részletek): [A JELMEZ]
+  Mennyit tudok rá költeni összesen: [KERET]
+  Mikor kell kész lennie, és heti hány órám van rá: [HATÁRIDŐ ÉS IDŐ]
+  Amihez értek, és amim van (varrógép, festék, szerszámok): [TUDÁS ÉS ESZKÖZÖK]
+  Ami már megvan a jelmezből: [MEGLÉVŐ DARABOK]
+  Hogyan utazom a rendezvényre, és meddig lesz rajtam: [VISELÉS]
+
+  Ezt kérem:
+  1. Bontsd a jelmezt részekre, és mindegyiknél javasolj egyet: megveszem készen, átalakítok egy meglévő ruhát, vagy elkészítem. Indokold a tudásom és a keret alapján.
+  2. Adj költségbecslést részenként, és jelöld, hol becsülsz. A végösszeg ne lépje túl a keretet; ha nem fér bele, mondd meg, min spóroljak a legkisebb látható veszteséggel.
+  3. Készíts heti ütemtervet a határidőig, a végén egy hét tartalékkal és egy teljes felpróbálással.
+  4. Sorold fel, mi okozhat gondot viselés közben (meleg, mosdó, ülés, utazás), és mit vigyek a javításhoz.
+
+  Árakat ne állíts biztosan, csak nagyságrendet adj. Ha a rendezvényen kellékszabályok lehetnek, figyelmeztess, hogy nézzem meg a szervezők oldalán.
+core_fields:
+- A JELMEZ
+- KERET
+- HATÁRIDŐ ÉS IDŐ
+example_input:
+- field: A JELMEZ
+  value: 'Saját tervezésű űrpilóta: narancs kezeslábas, fekete mellvért habszivacsból, sisak áttetsző rostéllyal, kesztyű, bakancs, egy nagy kulcs alakú szerszám kelléknek'
+- field: KERET
+  value: 45 000 forint
+- field: HATÁRIDŐ ÉS IDŐ
+  value: Hat hét múlva, heti 6 óra
+- field: TUDÁS ÉS ESZKÖZÖK
+  value: Egyenes varratot tudok varrni, van ragasztópisztolyom és akrilfestékem
+- field: MEGLÉVŐ DARABOK
+  value: Fekete bakancs
+- field: VISELÉS
+  value: Vonattal megyek, kb. 8 órát lesz rajtam
+example_tool: Claude
+example_output: |
+  **Részek és javaslat**
+  | Rész | Javaslat | Miért | Becsült költség |
+  |---|---|---|---|
+  | Kezeslábas | Készen venni (munkaruha), majd díszíteni | A szabás a legnehezebb rész, az egyenes varrat a felvarrókhoz elég | 12 000–15 000 Ft |
+  | Mellvért | Elkészíteni habszivacsból | Ragasztópisztollyal megoldható, ez adja a látványt | 6 000–8 000 Ft |
+  | Sisak | Alapot venni, átalakítani | Nulláról hat hétbe nem fér bele | 9 000–12 000 Ft |
+  | Kesztyű | Készen venni | Olcsó, nem éri meg varrni | 2 000–3 000 Ft |
+  | Bakancs | Megvan | | 0 Ft |
+  | Kulcs kellék | Elkészíteni habszivacsból | Könnyű, vonaton is elfér | 3 000–4 000 Ft |
+
+  A becslés 32 000 és 42 000 forint közé esik, tehát belefér. Minden ár becslés, a boltban ellenőrizd.
+
+  **Ütemterv**
+  - 1. hét: bevásárlás, a mellvért szabásmintája papírból.
+  - 2. hét: mellvért kivágása, ragasztása.
+  - 3. hét: sisak átalakítása, kulcs kellék.
+  - 4. hét: alapozás és festés.
+  - 5. hét: felvarrók a kezeslábasra, pántok, teljes felpróbálás.
+  - 6. hét: tartalék és javítás.
+
+  **Viselés közben**
+  - A sisakban nyolc órát nem fogsz kibírni: legyen levehető, és legyen hová tenned.
+  - A kezeslábas a mosdóban nehézkes. Kétrészesnek látszó megoldást érdemes kipróbálni.
+  - A vonatra a mellvértet ne vedd fel, vidd nagy táskában.
+  - Javítókészlet: ragasztópisztoly helyett pillanatragasztó, biztosítótű, fekete szigetelőszalag.
+
+  A kulcs alakú kellék mérete miatt nézd meg a szervezők kellékszabályzatát.
+why: |
+  A cosplay ritkán a tudáson bukik el, sokkal inkább az időn és a pénzen. A prompt ezért előbb dönt arról, mit érdemes egyáltalán elkészíteni, és csak utána ütemez.
+
+  A viselésre vonatkozó rész az, amit az ember az első rendezvénye után tanul meg. Jobb előre tudni, hogy a sisakot le kell tudni venni.
+pitfalls:
+- Az árak becslések, és boltonként nagyon eltérnek. A keret tíz-húsz százalékát hagyd meg váratlan kiadásra.
+- A rendezvények kellékszabályai eltérnek (méret, anyag, fegyverutánzat). Mindig a szervezők oldala a mérvadó.
+- Ha létező karaktert jelenítesz meg, a leírást te add meg a saját szavaiddal. A modell a részleteket könnyen rosszul tudja.
+follow_ups:
+- Készíts lépésenkénti útmutatót a habszivacs mellvérthez, kezdőnek.
+- Három hetem maradt, és a sisak nincs kész. Mit hagyjak el, hogy így is összeálljon a jelmez?
