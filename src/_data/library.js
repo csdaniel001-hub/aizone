@@ -156,7 +156,8 @@ export default function () {
     // every sample image of every prompt, newest prompt first, for the gallery page
     gallery: (() => {
       const fromPrompts = prompts.flatMap((p) => (p.images || []).map((im) => ({ ...im, prompt: p })));
-      const free = ((loadFile('gallery.yml') || {}).items || []).map((im) => ({ ...im, prompt: null }));
+      // anime pieces (they have a group) live only in the Geekzone gallery
+      const free = ((loadFile('gallery.yml') || {}).items || []).filter((im) => !im.group).map((im) => ({ ...im, prompt: null }));
       // free pieces are spread among the prompt samples, one after every third picture
       const all = []; let f = 0;
       fromPrompts.forEach((g, i) => { all.push(g); if (i % 3 === 2 && f < free.length) all.push(free[f++]); });

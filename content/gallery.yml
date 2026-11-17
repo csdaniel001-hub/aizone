@@ -17,6 +17,10 @@ groups:
   name: Synthwave
 - id: varosok
   name: Városok
+- id: neon
+  name: Neonutcák
+- id: urallomasok
+  name: Űrállomások
 items:
 - title: Pihenő a csillagköd alatt
   src: /assets/samples/anime-piheno-a-csillagkod-alatt.webp
@@ -384,3 +388,203 @@ items:
   group: varosok
   group_name: Városok
   gen: 1990s anime sci-fi rooftop at twilight, adult figure in a long coat looking over a vast city, thin orbital ring arcing across the sunset sky, antennas and chain-link fence, warm orange horizon, detailed background painting --ar 16:9
+- title: Türkiz dzseki neonban
+  src: /assets/samples/anime-turkiz-dzseki-neonban.webp
+  thumb: /assets/samples/anime-turkiz-dzseki-neonban-s.webp
+  alt: Rövid hajú, világító szemű nő áll zsebre tett kézzel egy rózsaszín neonos utcán. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: neon
+  group_name: Neonutcák
+  gen: flat cyberpunk anime illustration, adult woman with a black bob and glowing pink eyes standing with hands in the pockets of an oversized teal bomber jacket, crowded street of pink and cyan neon billboards, silhouetted pedestrians, bold ink outlines --ar 16:9
+- title: Vörös sikátor
+  src: /assets/samples/anime-voros-sikator.webp
+  thumb: /assets/samples/anime-voros-sikator-s.webp
+  alt: Kapucnis nő sétál háttal egy sötét sikátorban, körülötte vörös cégtáblák. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: neon
+  group_name: Neonutcák
+  gen: cel-shaded anime cyberpunk alley at night, adult woman with a short black bob seen from behind in a black and red hooded jacket, glowing red signboards and shop fronts, tangled overhead wires, teal haze at the end of the street, high contrast black, red and teal --ar 16:9
+- title: Esős peron
+  src: /assets/samples/anime-esos-peron.webp
+  thumb: /assets/samples/anime-esos-peron-s.webp
+  alt: Hosszú kabátos nő vár egy esős, kék fényű magasvasúti peronon, a sínen közeledik a vonat. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: neon
+  group_name: Neonutcák
+  gen: cinematic anime scene, adult woman in a long grey coat waiting on a rainy elevated railway platform at night, glowing glass canopy, train headlights approaching on the tracks, megacity towers and billboards in the mist, cool blue palette, heavy rain streaks --ar 16:9
+- title: Képernyő a ködben
+  src: /assets/samples/anime-kepernyo-a-kodben.webp
+  thumb: /assets/samples/anime-kepernyo-a-kodben-s.webp
+  alt: Kabátos női sziluett áll egy hatalmas, vörösen izzó kijelző előtt a ködben. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: neon
+  group_name: Neonutcák
+  gen: moody anime cyberpunk scene, silhouette of an adult woman in a long dark coat standing in front of a giant glowing red screen, thick blue fog, scattered crates, minimal composition, red and slate blue palette --ar 16:9
+- title: Hangarkapu
+  src: /assets/samples/anime-hangarkapu.webp
+  thumb: /assets/samples/anime-hangarkapu-s.webp
+  alt: Piros dzsekis, fehér nadrágos nő áll háttal két óriási vörös gép között, előtte éjszakai város. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: varosok
+  group_name: Városok
+  gen: late-1980s anime OVA style, adult woman with short dark hair in a cropped red jacket and white trousers seen from behind, standing between two huge red industrial machines in an open hangar, futuristic night city with tall spires beyond, detailed mechanical linework --ar 16:9
+- title: Türkiz köd
+  src: /assets/samples/anime-turkiz-kod.webp
+  thumb: /assets/samples/anime-turkiz-kod-s.webp
+  alt: Rövid hajú alak áll egy domb peremén, előtte ködbe vesző ipari építmény piros fényekkel. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: varosok
+  group_name: Városok
+  gen: atmospheric anime illustration, adult figure with short hair and a long dark coat standing on a grassy concrete ledge, colossal industrial structure fading into thick teal fog, small red beacon lights, pylon on the left, muted teal palette --ar 16:9
+- title: Vörös hold
+  src: /assets/samples/anime-voros-hold.webp
+  thumb: /assets/samples/anime-voros-hold-s.webp
+  alt: Magányos alak áll egy dombon, mögötte hatalmas vörös hold kel fel a város felett. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: varosok
+  group_name: Városok
+  gen: cinematic anime landscape at dusk, small lone figure standing on a rocky hill, enormous red moon rising over a sprawling city skyline, glowing city lights below, dark red and purple palette, wide frame --ar 16:9
+- title: Lámpák a toronyházban
+  src: /assets/samples/anime-lampak-a-toronyhazban.webp
+  thumb: /assets/samples/anime-lampak-a-toronyhazban-s.webp
+  alt: Kapucnis nő néz egy korlát mellől egy lámpafényes, sűrűn beépített toronyház felé. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: varosok
+  group_name: Városok
+  gen: anime illustration, adult woman with a short bob in a teal hooded jacket seen from behind at a balcony railing, towering stacked apartment building with warm lit windows, misty evening city, soft orange and grey palette --ar 16:9
+- title: Nap a fémváz mögött
+  src: /assets/samples/anime-nap-a-femvaz-mogott.webp
+  thumb: /assets/samples/anime-nap-a-femvaz-mogott-s.webp
+  alt: Hosszú hajú nő áll egy rakpart korlátjánál, mögötte nagy, vörös nap és ipari fémváz. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: varosok
+  group_name: Városok
+  gen: synthwave-tinted anime silhouette scene, adult woman with long hair standing at a waterfront railing, giant pale red sun on the horizon, dark industrial tower with antennas and dishes, salmon pink sky, calm sea, birds in the distance --ar 16:9
+- title: Lila nebula
+  src: /assets/samples/anime-lila-nebula.webp
+  thumb: /assets/samples/anime-lila-nebula-s.webp
+  alt: Szkafanderes nő ül felhúzott térddel egy pilótaülésben, kint lila és türkiz csillagköd. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: pilotafulke
+  group_name: Pilótafülkék
+  gen: retro sci-fi anime illustration, adult woman with a black bob in a white spacesuit lounging in a cockpit seat with one knee up, hand behind her head, large windows with violet and teal nebula over a planet surface, magenta screens, clean ink lines --ar 16:9
+- title: Alvó űrhajós
+  src: /assets/samples/anime-alvo-urhajos.webp
+  thumb: /assets/samples/anime-alvo-urhajos-s.webp
+  alt: Szkafanderes alak alszik hátradőlve egy kábelekkel teli fülkében, lába a műszerfalon. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: pilotafulke
+  group_name: Pilótafülkék
+  gen: retro sci-fi anime illustration, adult astronaut with messy dark hair asleep in a reclined seat, boots resting on a console, cramped cabin full of cables and green CRT monitors, teal starfield window, warm beige suit, dense hand-drawn detail --ar 16:9
+- title: Éjszakai repülés
+  src: /assets/samples/anime-ejszakai-repules.webp
+  thumb: /assets/samples/anime-ejszakai-repules-s.webp
+  alt: Fejhallgatós pilóta ül profilból a fülkében, mellette a sisakja, kint a hold. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: pilotafulke
+  group_name: Pilótafülkék
+  gen: 1980s anime film still, adult pilot with short purple-black hair and headphones sitting in profile in a cream cockpit seat, flight helmet resting on the console, wide canopy with stars and a pale moon, green screens, cel shading, dark blue palette --ar 16:9
+- title: Fejhallgató és csillagpor
+  src: /assets/samples/anime-fejhallgato-es-csillagpor.webp
+  thumb: /assets/samples/anime-fejhallgato-es-csillagpor-s.webp
+  alt: Fejhallgatós űrhajós nő ül összehúzódva a fülkében, előtte türkiz csillagos ablak. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: fejhallgato
+  group_name: Fejhallgató
+  gen: retro sci-fi anime illustration, adult woman with messy black hair and big headphones curled up in a beige spacesuit inside a cockpit, knees drawn up, boots on the console, large window with a teal starfield, cyan and red screens, detailed ink linework --ar 16:9
+- title: Olvasás a kanapén
+  src: /assets/samples/anime-olvasas-a-kanapen.webp
+  thumb: /assets/samples/anime-olvasas-a-kanapen-s.webp
+  alt: Nő olvas egy kanapén lámpafénynél, mögötte panorámaablak a neonos városra. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: lofi
+  group_name: Lo-fi
+  gen: anime lo-fi interior at night, adult woman reading a book on a large cushioned sofa under a desk lamp, cluttered room with stacks of books and posters, huge window over a dense neon megacity, indigo and pink palette --ar 16:9
+- title: Hold az irányítóterem felett
+  src: /assets/samples/anime-hold-az-iranyitoterem-felett.webp
+  thumb: /assets/samples/anime-hold-az-iranyitoterem-felett-s.webp
+  alt: Alak ül egy széken egy nagy ablak előtt, kint hold, rózsaszín felhők és város. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: pillanatok
+  group_name: Csendes pillanatok
+  gen: retro anime scene, figure seen from behind sitting at a console in front of a huge window, large moon above pink glowing clouds, distant city on the horizon, red shrubs in the foreground, navy and pink palette --ar 16:9
+- title: Kerek ablak
+  src: /assets/samples/anime-kerek-ablak.webp
+  thumb: /assets/samples/anime-kerek-ablak-s.webp
+  alt: Hosszú hajú nő áll egy űrállomás kerek ablakánál, kint hatalmas bolygó és város fényei. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: pillanatok
+  group_name: Csendes pillanatok
+  gen: cinematic sci-fi anime illustration, adult woman with long dark hair in a sleek suit standing at a giant circular window of a space station, huge planet rising over a glowing city, pink horizon, purple and blue palette --ar 16:9
+- title: Kikötő a hold alatt
+  src: /assets/samples/anime-kikoto-a-hold-alatt.webp
+  thumb: /assets/samples/anime-kikoto-a-hold-alatt-s.webp
+  alt: Kerek, emeletes állomás és egy torony áll a felhők felett, az égen hold. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: urallomasok
+  group_name: Űrállomások
+  gen: retro anime sci-fi landscape, round multi-level station with antennas next to a tall tower, small saucer craft docked, crescent moon in a blue night sky, clouds below, tiny figures walking, flat periwinkle palette, 1980s background art --ar 16:9
+- title: Gyűrűs állomás
+  src: /assets/samples/anime-gyurus-allomas.webp
+  thumb: /assets/samples/anime-gyurus-allomas-s.webp
+  alt: Gyűrűs űrállomás lebeg a rózsaszín felhők felett, mögötte vörös bolygó. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: urallomasok
+  group_name: Űrállomások
+  gen: retro anime sci-fi illustration, large ring-shaped space station floating above pink and lavender clouds, cratered red planet behind it, small ships nearby, soft pastel sunset light, detailed hand-painted style --ar 16:9
+- title: Folyosó a fedélzeten
+  src: /assets/samples/anime-folyoso-a-fedelzeten.webp
+  thumb: /assets/samples/anime-folyoso-a-fedelzeten-s.webp
+  alt: Tágas űrállomás-folyosó kerek ablakokkal és pultokkal, egy alak ül az egyiknél. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 403
+  group: urallomasok
+  group_name: Űrállomások
+  gen: retro anime sci-fi interior, wide space station corridor with tiled floor, round pink-lit windows, consoles and canisters along the walls, ceiling light panels, one small figure sitting at a desk, lavender and grey palette --ar 16:9
+- title: Hajók a város felett
+  src: /assets/samples/anime-hajok-a-varos-felett.webp
+  thumb: /assets/samples/anime-hajok-a-varos-felett-s.webp
+  alt: Vörös páncélú űrhajók lebegnek egy éjszakai nagyváros felett. AI-val készült anime stílusú kép.
+  tool: Midjourney
+  width: 720
+  height: 404
+  group: urallomasok
+  group_name: Űrállomások
+  gen: late-1980s anime OVA style, heavy red armored spaceships hovering low over a dense night city, lit windows below, small red lights, bold ink outlines, red and deep blue palette, film grain --ar 16:9

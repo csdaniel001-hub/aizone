@@ -97,7 +97,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     </ul>
   </div>
 </section>
-{% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.gallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
+{% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.animeGallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
 {% if gzHome.length %}
 <section class="section gz-home" aria-label="Geekzone">
   <div class="gz-home-in">

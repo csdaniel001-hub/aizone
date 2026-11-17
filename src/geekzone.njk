@@ -29,7 +29,7 @@ description: "AI promptok és mini eszközök geekeknek: játékajánló, build,
   </div>
 </header>
 
-{% set anime = [] %}{% for g in library.gallery %}{% if g.gen and g.group %}{% set anime = (anime.push(g), anime) %}{% endif %}{% endfor %}
+{% set anime = library.animeGallery %}
 {% if anime.length %}
 <section class="section section--ruled gz-sec" id="gz-galeria">
   <div class="section-head" data-label="Galéria"><h2>Anime galéria</h2></div><p class="gz-intro">{{ anime.length }} kép retró anime stílusban, mind kitalált szereplővel. A „Prompt” gomb angol Midjourney-promptot másol, amely hasonló képet ad.</p>
