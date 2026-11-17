@@ -1,7 +1,7 @@
 // Kiemelt rovatok a bal sáv tetején és a főoldalon: a visszatérő feladatokhoz gyűjtik egy helyre az eszközöket és a tartalmat.
 export default [
   {
-    slug: 'munka', title: 'Munka', icon: 'briefcase',
+    slug: 'munka', title: 'Munka', icon: 'briefcase', seoTitle: 'Munka: AI-eszközök és kész promptok a munkához',
     h1: 'Munka', h1dim: 'kevesebb ismétlődő feladattal',
     lead: 'Eszközök és kész promptok a hétköznapi irodai munkához: levelek, táblázatok, összefoglalók, prezentációk. Ami eddig fél órát vett el, annak itt pár perc a vége.',
     teaser: 'Körlevél Excelből, rendbe tett táblázat, határidő munkanapokban, két változat összevetése.',
@@ -12,7 +12,7 @@ export default [
     collections: ['irodai-dolgozoknak', 'vezetoknek', 'vallalkozoknak'],
   },
   {
-    slug: 'tanulas', title: 'Tanulás', icon: 'cap',
+    slug: 'tanulas', title: 'Tanulás', icon: 'cap', seoTitle: 'Tanulás: AI-eszközök és kész promptok a tanuláshoz',
     h1: 'Tanulás', h1dim: 'okosabban, nem többet',
     lead: 'Eszközök és kész promptok diákoknak és felnőtt tanulóknak: jegyzetből tanulókártya, érthető magyarázat, vizsgafelkészülés lépésről lépésre. Az AI itt nem helyetted tanul, hanem gyorsabban eljuttat oda, hogy tudd.',
     teaser: 'Jegyzetből azonnal tanulókártya és kvíz, napokra bontott vizsgaterv, fókuszidőzítő.',
@@ -21,5 +21,18 @@ export default [
     workflows: ['vizsgafelkeszules'],
     guides: ['ai-a-tanulasban', 'hosszu-dokumentum-feldolgozasa', 'ai-valasz-ellenorzese'],
     collections: ['diakoknak', 'tanaroknak'],
+  },
+  {
+    slug: 'weblap', title: 'Weblap építés', icon: 'globe', featured: true,
+    seoTitle: 'Weblap építés Claude-dal: útmutató, promptok, eszközök',
+    h1: 'Weblap építés Claude-dal', h1dim: 'az ötlettől az élő oldalig',
+    lead: 'Saját weboldal programozói tudás nélkül: tervezés, szöveg, az első változat, finomítás, feltöltés és saját domain. A kódot Claude írja, a döntéseket te hozod meg.',
+    teaser: 'Lépésenkénti útmutató az élő oldalig, kész promptok minden szakaszhoz, haladóknak Claude Code.',
+    guide: 'weblap-epitese-claude-dal',
+    kits: ['szinpaletta', 'logo-prompt', 'magyarosito', 'qr-kod-generator'],
+    cats: ['honlapkeszites', 'vibe-coding'],
+    workflows: ['honlap-egy-hetvege-alatt', 'vibe-mvp', 'seo-tartalom'],
+    guides: ['geo-ai-indexeles-webfejlesztoknek', 'ha-az-elso-valasz-nem-jo', 'ai-kepek-a-marketingben-jogok-jeloles'],
+    collections: ['vallalkozoknak', 'alkalmazasepitoknek', 'webshop-tulajdonosoknak'],
   },
 ];

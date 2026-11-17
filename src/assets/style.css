@@ -2178,3 +2178,27 @@ main:has(.gz-hero){counter-reset:sec 0}
 .side-sect::before{content:"";position:absolute;left:-.1rem;right:-.1rem;top:-1.15rem;height:1px;background:var(--line-2)}
 .side-sect::before{right:1.1rem;background:var(--line)}
 .side-sect::after{content:"";position:absolute;right:-.1rem;top:calc(-1.15rem - 4.5px);width:23px;height:10px;background:var(--side) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1.500 1.500 5.500 5 1.500 8.500' fill='none' stroke='%236F727D' stroke-width='1.500'/%3E%3Cpath d='M8 8.250H14.500' stroke='%23EC5800' stroke-width='1.500'/%3E%3C/svg%3E") right center/16px 10px no-repeat}
+/* Weblap építés rovat: kiemelt menüpont, útmutató-kártya, tartalomjegyzék */
+.side-nav a.side-hub--feat{border:1px solid rgba(236,88,0,.5);background:rgba(236,88,0,.08);border-radius:10px}
+.side-nav a.side-hub--feat:not([aria-current]):hover{background:rgba(236,88,0,.16)}
+.gd-toc{margin:1.4rem 0 0;padding:1rem 1.25rem;background:var(--panel);border-left:3px solid var(--accent);border-radius:0 14px 14px 0}
+.gd-toc-title{margin:0 0 .5rem;font-weight:800;font-size:1rem}
+.gd-toc ul{list-style:none;margin:0;padding:0;columns:2 16rem;column-gap:2rem}
+.gd-toc li{break-inside:avoid;padding:.2rem 0}
+.gd-toc a{color:var(--text);text-decoration:none;font-size:.95rem}
+.gd-toc a:hover,.gd-toc a:focus-visible{color:var(--accent);text-decoration:underline}
+.guide h2[id]{scroll-margin-top:calc(var(--bar,5rem) + 1rem)}
+.hub-guide-card{display:flex;flex-direction:column;gap:.65rem;background:#121214;color:#fff;border-radius:20px;padding:1.5rem 1.6rem;text-decoration:none;box-shadow:0 22px 40px -26px rgba(18,18,20,.7)}
+.hub-guide-card strong{font-size:clamp(1.45rem,2.4vw,2.05rem);line-height:1.1;letter-spacing:-.02em;max-width:28ch}
+.hub-guide-card em{font-style:normal;color:#C5C6CE;max-width:62ch;line-height:1.5}
+.hub-guide-meta{display:flex;flex-wrap:wrap;gap:1.1rem;font-size:.86rem;font-weight:700;color:#FF8A3D}
+.hub-guide-card .k-btn{align-self:flex-start;margin-top:.35rem}
+.hub-guide-card:hover strong,.hub-guide-card:focus-visible strong{text-decoration:underline;text-decoration-color:#EC5800;text-underline-offset:.18em}
+.hub-guide-steps{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.55rem}
+.hub-guide-steps a{display:block;height:100%;box-sizing:border-box;padding:.65rem .85rem;border:1px solid var(--line-2);border-radius:12px;color:var(--text);text-decoration:none;font-weight:600;font-size:.93rem;line-height:1.35}
+.hub-guide-steps a:hover,.hub-guide-steps a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.hub-guide-card .k-btn{flex:0 0 auto;background:#EC5800;color:#fff;padding:0 1.3rem}
+.hub-guide-card:hover .k-btn{background:#FF6A14}
+main:has(.hub-hero){counter-reset:sec 1}
+@media (min-width:1100px){.hub-tiles .hub-tile:nth-child(odd):last-child{grid-column:1/-1}.hub-tiles .hub-tile:nth-child(odd):last-child .hub-tile-kits{grid-template-columns:repeat(3,1fr)}.hub-tiles .hub-tile:nth-child(odd):last-child .hub-tile-go{align-self:flex-start;padding:0 2rem}}
+.guide img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line-2);margin:1.2rem 0 .5rem}

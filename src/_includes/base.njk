@@ -49,7 +49,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     <nav aria-label="Fő navigáció">
       <ul class="side-nav">
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
-        {% for h in hubs %}<li><a class="side-hub" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
+        {% for h in hubs %}<li><a class="side-hub{% if h.featured %} side-hub--feat{% endif %}" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
         <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge">{{ library.prompts.length }}</span></a></li>
         <li><a href="/kepgaleria/"{% if page.url == '/kepgaleria/' %} aria-current="page"{% endif %}>{{ ui.icon('image') }}Képgaléria</a></li>
         <li><a href="/munkafolyamatok/"{% if '/munkafolyamatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('flow') }}Munkafolyamatok</a></li>

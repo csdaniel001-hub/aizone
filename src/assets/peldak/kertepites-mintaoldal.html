@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://aizone.hu/utmutatok/weblap-epitese-claude-dal/">
+<title>Bori Kertműhely: kertépítés és kertgondozás Gödöllőn (minta)</title>
+<meta name="description" content="Mintaoldal az AIZone.hu útmutatójához: egy kitalált gödöllői kertépítő bemutatkozó oldala, amelyet Claude egyetlen kérésből készített el.">
+<style>
+:root{--zold:#1F4D3A;--zold-2:#2E6B52;--feher:#F6F3EC;--kartya:#FFFFFF;--szoveg:#1D2420;--halk:#55605A;--meleg:#D9822B;--vonal:#DDD8CC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--feher);color:var(--szoveg);line-height:1.6;font-size:1.05rem}
+h1,h2,h3,.gomb,.menu a,.kicsi{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--zold-2)}
+.minta{background:#2B2B2B;color:#fff;font:600 .85rem/1.4 system-ui,sans-serif;text-align:center;padding:.55rem 1rem}
+.minta a{color:#FFC98F}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header{background:var(--feher);border-bottom:1px solid var(--vonal);position:sticky;top:0;z-index:5}
+.fejlec{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font:700 1.15rem system-ui,sans-serif;color:var(--zold);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--meleg)}
+.menu{display:none;gap:1.4rem}
+.menu a{color:var(--szoveg);text-decoration:none;font-size:.95rem}
+.menu a:hover{color:var(--zold-2)}
+.gomb{display:inline-block;background:var(--meleg);color:#1D1408;font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:999px;font-size:1rem;min-height:48px}
+.gomb:hover{background:#E8913A}
+.gomb--halk{background:transparent;color:var(--zold);border:2px solid var(--zold)}
+.fejlec .gomb{padding:.6rem 1rem;font-size:.92rem;min-height:44px}
+.hos{background:var(--zold);color:#F6F3EC;padding:3rem 0 3.2rem}
+.hos h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.08;margin:0 0 1rem;letter-spacing:-.02em;max-width:18ch}
+.hos p{max-width:38rem;margin:0 0 1.6rem;color:#DCE7E0;font-size:1.1rem}
+.hos .gombok{display:flex;flex-wrap:wrap;gap:.8rem}
+.hos .gomb--halk{color:#F6F3EC;border-color:#F6F3EC}
+.kep{background:repeating-linear-gradient(135deg,#D4D1C9 0 12px,#CBC7BE 12px 24px);color:#4A4A45;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;font:500 .9rem/1.4 system-ui,sans-serif;padding:1rem;min-height:12rem}
+.hos .kep{margin-top:2rem;min-height:14rem}
+section{padding:3rem 0}
+h2{font-size:clamp(1.55rem,4vw,2.2rem);line-height:1.15;margin:0 0 .6rem;color:var(--zold);letter-spacing:-.015em}
+.bevezeto{color:var(--halk);max-width:40rem;margin:0 0 2rem}
+.racs{display:grid;gap:1rem}
+.kartya{background:var(--kartya);border:1px solid var(--vonal);border-radius:16px;padding:1.3rem}
+.kartya h3{margin:0 0 .4rem;font-size:1.15rem;color:var(--szoveg)}
+.kartya p{margin:0;color:var(--halk)}
+.lepesek{counter-reset:l;list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.lepesek li{counter-increment:l;background:var(--kartya);border:1px solid var(--vonal);border-radius:16px;padding:1.3rem 1.3rem 1.3rem 4.2rem;position:relative}
+.lepesek li::before{content:counter(l);position:absolute;left:1.2rem;top:1.15rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--zold);color:#fff;font:700 1rem/2.2rem system-ui,sans-serif;text-align:center}
+.lepesek h3{margin:0 0 .3rem;font-size:1.1rem}
+.lepesek p{margin:0;color:var(--halk)}
+.velemeny{background:#EFEAE0}
+.helyorzo{border:2px dashed #B9B2A3;border-radius:16px;padding:1.3rem;color:var(--halk);font-style:italic;background:rgba(255,255,255,.5)}
+.zaro{background:var(--zold);color:#F6F3EC;text-align:left}
+.zaro h2{color:#F6F3EC}
+.zaro p{color:#DCE7E0;max-width:36rem}
+.elerhetoseg{display:grid;gap:.8rem;margin:1.6rem 0 0}
+.elerhetoseg a{display:flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem 1.1rem;color:#fff;text-decoration:none;font:600 1.05rem system-ui,sans-serif;min-height:48px}
+.elerhetoseg a:hover{background:rgba(255,255,255,.14)}
+.elerhetoseg svg{flex:none}
+footer{padding:1.6rem 0 2.2rem;color:var(--halk);font:400 .9rem/1.6 system-ui,sans-serif}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+:focus-visible{outline:3px solid var(--meleg);outline-offset:2px}
+@media (min-width:760px){
+  .menu{display:flex}
+  .hos{padding:4.5rem 0}
+  .hos .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+  .hos .kep{margin-top:0;min-height:20rem}
+  .racs--2{grid-template-columns:repeat(2,1fr)}
+  .lepesek{grid-template-columns:repeat(3,1fr)}
+  .lepesek li{padding:4.2rem 1.3rem 1.3rem}
+  .lepesek li::before{top:1.2rem}
+  .elerhetoseg{grid-template-columns:repeat(2,minmax(0,22rem))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="minta">Mintaoldal egy kitalált vállalkozásról, az <a href="https://aizone.hu/utmutatok/weblap-epitese-claude-dal/">AIZone.hu Claude-os weblapépítő útmutatójához</a>.</p>
+<header>
+  <div class="wrap fejlec">
+    <a class="logo" href="#">Bori <span>Kertműhely</span></a>
+    <nav class="menu" aria-label="Fő menü">
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#hogyan">Hogyan dolgozunk</a>
+      <a href="#kapcsolat">Kapcsolat</a>
+    </nav>
+    <a class="gomb" href="tel:[TELEFONSZÁM]">Hívj most</a>
+  </div>
+</header>
+<main>
+  <section class="hos">
+    <div class="wrap">
+      <div>
+        <h1>Rendezett, élhető kert Gödöllőn és környékén</h1>
+        <p>Megtervezzük, megépítjük és gondozzuk a kertedet, hogy ne munkát, hanem pihenést jelentsen. Gödöllőn és 20 kilométeres körzetében dolgozunk.</p>
+        <div class="gombok">
+          <a class="gomb" href="#kapcsolat">Kérek helyszíni felmérést</a>
+          <a class="gomb gomb--halk" href="#szolgaltatasok">Mit vállalunk?</a>
+        </div>
+      </div>
+      <div class="kep" role="img" aria-label="Helyőrző: fotó egy elkészült családi ház kertjéről">Fotó helye: egy elkészült családi ház kertje, gyep, ágyások, járólap</div>
+    </div>
+  </section>
+
+  <section id="szolgaltatasok">
+    <div class="wrap">
+      <h2>Szolgáltatások</h2>
+      <p class="bevezeto">Egy-egy feladatot is elvállalunk, de a legjobb eredmény akkor születik, ha a tervtől a gondozásig együtt dolgozunk.</p>
+      <div class="racs racs--2">
+        <article class="kartya"><h3>Kerttervezés</h3><p>Felmérjük a telket, a fényviszonyokat és az igényeidet, és olyan tervet készítünk, ami a te ritmusodhoz igazodik. Ár: [ÁR]</p></article>
+        <article class="kartya"><h3>Gyepesítés</h3><p>Gyepszőnyeggel azonnal zöld lesz a kert, vetéssel olcsóbban, de lassabban. A talaj előkészítését mindkét esetben elvégezzük. Ár: [ÁR]</p></article>
+        <article class="kartya"><h3>Öntözőrendszer</h3><p>Automata öntözést telepítünk, amely zónánként annyi vizet ad, amennyi kell, így nyáron sem kell locsolással töltened az estéidet. Ár: [ÁR]</p></article>
+        <article class="kartya"><h3>Kertgondozás</h3><p>Havi rendszerességgel nyírunk, metszünk, gyomlálunk és ellenőrizzük az öntözést, hogy a kert egész évben rendben legyen. Ár: [ÁR]</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="hogyan" style="padding-top:0">
+    <div class="wrap">
+      <h2>Hogyan dolgozunk</h2>
+      <p class="bevezeto">Három lépés, és mindegyik után te döntesz, hogyan tovább.</p>
+      <ol class="lepesek">
+        <li><h3>Helyszíni felmérés</h3><p>Kimegyünk, megnézzük a kertet, és meghallgatjuk, mit szeretnél.</p></li>
+        <li><h3>Terv és árajánlat</h3><p>Írásban megkapod a tervet és a részletes árajánlatot.</p></li>
+        <li><h3>Kivitelezés</h3><p>Az egyeztetett időpontban elkészítjük, és átadjuk a kertet.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="velemeny">
+    <div class="wrap">
+      <h2>Mit mondanak rólunk?</h2>
+      <div class="racs racs--2">
+        <div class="helyorzo">[VALÓS ÜGYFÉLVÉLEMÉNY HELYE, az ügyfél engedélyével]</div>
+        <div class="helyorzo">[VALÓS ÜGYFÉLVÉLEMÉNY HELYE, az ügyfél engedélyével]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zaro" id="kapcsolat">
+    <div class="wrap">
+      <h2>Beszéljünk a kertedről</h2>
+      <p>Hívj fel, vagy írj pár sort arról, mit szeretnél. Egyeztetünk egy időpontot a helyszíni felmérésre.</p>
+      <div class="elerhetoseg">
+        <a href="tel:[TELEFONSZÁM]"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>[TELEFONSZÁM]</a>
+        <a href="mailto:[E-MAIL]"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>[E-MAIL]</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Bori Kertműhely, Gödöllő</span>
+    <span><a href="#">Impresszum</a> · <a href="#">Adatkezelési tájékoztató</a></span>
+  </div>
+</footer>
+</body>
+</html>

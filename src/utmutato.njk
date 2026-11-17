@@ -14,6 +14,7 @@ permalink: "{{ g.url }}"
   <h1>{{ g.title }}</h1>
   <p class="lead">{{ g.summary }}</p>
   <p class="meta-row"><span>{{ g.minutes }} perc olvasás</span><span>Frissítve: <time datetime="{{ g.updated or g.date }}">{{ (g.updated or g.date) | huDate }}</time></span></p>
+  {% if g.toc.length %}<nav class="gd-toc" aria-label="Tartalom"><p class="gd-toc-title">Tartalom</p><ul>{% for t in g.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ul></nav>{% endif %}
   <section class="section prose guide">{{ g.html | safe }}</section>
 </article>
 {{ ui.adslot('prompt_after', library.ads, site.url, 'page', '') }}

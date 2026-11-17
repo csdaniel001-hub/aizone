@@ -7,7 +7,7 @@ pagination:
 permalink: "/{{ hub.slug }}/"
 pageType: page
 eleventyComputed:
-  title: "{{ hub.title }}: AI-eszközök és kész promptok {{ 'a munkához' if hub.slug == 'munka' else 'a tanuláshoz' }}"
+  title: "{{ hub.seoTitle }}"
   description: "{{ hub.lead | truncate(158, true, '') }}"
 ---
 {% import "ui.njk" as ui %}
@@ -17,6 +17,19 @@ eleventyComputed:
   <h1>{{ hub.h1 }} <span class="h-dim">{{ hub.h1dim }}</span></h1>
   <p class="lead">{{ hub.lead }}</p>
 </header>
+
+{% if hub.guide %}{% for g in library.guides %}{% if g.slug == hub.guide %}
+<section class="section section--ruled hub-guide">
+  <div class="section-head" data-label="Kezdd itt"><h2>A teljes útmutató, <span class="h-dim">lépésről lépésre</span></h2></div>
+  <a class="hub-guide-card" href="{{ g.url }}">
+    <span class="hub-guide-meta"><span>{{ g.minutes }} perc olvasás</span><span>Frissítve: {{ (g.updated or g.date) | huDate }}</span></span>
+    <strong>{{ g.title }}</strong>
+    <em>{{ g.summary }}</em>
+    <span class="k-btn nw-go">Útmutató megnyitása</span>
+  </a>
+  {% if g.toc.length %}<ul class="hub-guide-steps">{% for t in g.toc %}<li><a href="{{ g.url }}#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ul>{% endif %}
+</section>
+{% endif %}{% endfor %}{% endif %}
 
 <section class="section section--ruled">
   <div class="section-head" data-label="Eszközök"><h2>Eszközök, <span class="h-dim">amikhez visszajársz</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>

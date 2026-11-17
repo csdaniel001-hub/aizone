@@ -128,9 +128,18 @@ export default function () {
     u.more = [...same, ...rest].slice(0, 3);
   }
 
+  // Long guides (toc: true) get anchored h2 headings and a table of contents.
+  const anchor = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const guideHtml = (g) => {
+    let html = md.render(g.body || '');
+    if (!g.toc) return { html, toc: [] };
+    const toc = [];
+    html = html.replace(/<h2>(.*?)<\/h2>/g, (m, inner) => { const id = anchor(inner); toc.push({ id, text: inner.replace(/<[^>]+>/g, '') }); return `<h2 id="${id}">${inner}</h2>`; });
+    return { html, toc };
+  };
   // Evergreen guides: newest first; "related" lists prompt slugs shown under the article.
   const guides = loadDir('guides')
-    .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, html: md.render(g.body || ''), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
+    .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, ...guideHtml(g), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
     .sort((x, y) => String(y.date).localeCompare(String(x.date)) || (x.order || 99) - (y.order || 99));
 
   // Collections: hand-picked prompts for one audience (teachers, shop owners...). Unknown slugs are skipped.
