@@ -140,24 +140,18 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 
 
 
-<section class="section section--ruled topics">
-  <div class="topics-top">
-    <div class="topics-intro">
+<section class="section section--ruled topics tbox-sec">
+  <div class="tbox">
+    <div class="tbox-head">
       <div class="section-head" data-label="Témák"><h2>Promptok <span class="h-dim">minden feladatra</span></h2></div>
       <p>{{ library.categories.length }} téma a mindennapoktól a munkáig. Mindegyikben kitölthető, magyar promptok várnak, példával együtt.</p>
-      <a class="btn btn--line" href="/promptok/">Mind a {{ library.prompts.length }} prompt <i aria-hidden="true">↗</i></a>
     </div>
-    <ul class="topic-cards">
-      {% for c in library.categories | limit(3) %}
-      <li><a href="{{ c.url }}"><span class="tc-no">0{{ loop.index }}</span><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em><span class="tc-go" aria-hidden="true">→</span>{% if c.art %}<img class="tc-img" src="{{ c.art }}" alt="" width="420" height="420" loading="lazy">{% else %}<span class="tc-art" aria-hidden="true">{{ ui.icon(c.icon) }}</span>{% endif %}</a></li>
-      {% endfor %}
+    <ul class="tbox-grid">
+      {% for c in library.categories %}<li><a href="{{ c.url }}"><span class="tbox-top"><span class="tbox-ico" aria-hidden="true">{{ ui.icon(c.icon) }}</span><span class="tbox-n">{{ c.prompts.length }} prompt</span></span><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em><span class="tbox-go" aria-hidden="true">{{ ui.icon('arrow-ne') }}</span></a></li>
+      {% endfor %}<li><a href="/prompt-epito/"><span class="tbox-top"><span class="tbox-ico" aria-hidden="true">{{ ui.icon('wand') }}</span><span class="tbox-n">Eszköz</span></span><strong>Promptépítő</strong><em>Nem találod? Rakd össze a sajátodat pár kattintással.</em><span class="tbox-go" aria-hidden="true">{{ ui.icon('arrow-ne') }}</span></a></li>
+      <li class="tbox-cta"><a href="/promptok/"><span class="tbox-top"><span class="tbox-ico" aria-hidden="true">{{ ui.icon('grid') }}</span><span class="tbox-n">Promptkönyvtár</span></span><strong>Mind a {{ library.prompts.length }} prompt</strong><em>Keresés, szűrés téma és szint szerint.</em><span class="tbox-go" aria-hidden="true">{{ ui.icon('arrow-ne') }}</span></a></li>
     </ul>
   </div>
-  <ul class="topic-grid">
-    {% for c in library.categories %}{% if loop.index > 3 %}
-    <li><a href="{{ c.url }}">{% if c.art %}<img class="tg-img" src="{{ c.artSmall }}" alt="" width="140" height="140" loading="lazy">{% else %}<span class="tg-ico" aria-hidden="true">{{ ui.icon(c.icon) }}</span>{% endif %}<span class="topic-grid-text"><strong>{{ c.title }}</strong><em>{{ c.teaser or c.prompts[0].title }}</em></span></a></li>
-    {% endif %}{% endfor %}
-  </ul>
 </section>
 
 
