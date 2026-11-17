@@ -51,7 +51,7 @@ example_input:
 - field: KIMONDATLAN
   value: Fél, hogy egyszer nem tud megjavítani valamit, amikor az számít
 - field: NYELV
-  value: Magyar
+  value: Angol
 example_tool: Claude
 example_output: |
   **Műfaj:** garázsrock, mert Dorka nem énekel szépen, hanem hangosan, és a keze mindig olajos.
@@ -59,37 +59,39 @@ example_output: |
   **Suno Style**
   gritty garage rock, crunchy rhythm guitar, punchy bass, tight live drums, wrench clank percussion, 142 BPM, raspy confident female vocal, sarcastic but warm
 
-  **Cím:** Tartja még
+  **Cím:** Still Holding
 
   [Verse]
-  Megint zörög a hármas szelep,
-  megint én mászom be alá.
-  Ne kérdezd, mennyi idő kell,
-  ha kérdezed, tovább tart, na.
+  Valve number three is rattling again,
+  guess who's crawling under it tonight.
+  Don't ask me how long it's gonna take,
+  if you ask me, it'll take twice the time.
 
   [Chorus]
-  Tartja még, tartja még,
-  amíg én fogom, nem esik szét!
-  Morgok, persze, ez a dolgom,
-  tartja még, tartja még.
+  Still holding, still holding,
+  as long as I've got it, nothing's breaking down!
+  Yeah, I grumble, that's my job,
+  still holding, still holding.
 
   [Verse]
-  A kapitány tervez, a pilóta álmodik,
-  én meg számolom a csavarokat.
-  Nektek csillag, nekem tömítés,
-  de valakinek ez is kell, nem igaz?
+  The captain makes the plans, the pilot dreams,
+  I'm the one who counts the bolts and screws.
+  You get the stars, I get the seals,
+  but somebody has to, don't they, too?
 
   [Bridge]
-  Van egy hang, amit még nem hallottam,
-  és nem tudom, mihez nyúlnék akkor.
-  Addig is húzom, amit lehet,
-  és nem nézek fel.
+  There's a sound I haven't heard yet,
+  and I don't know what I'd reach for then.
+  So I tighten what I can,
+  and I don't look up again.
 
   [Chorus]
-  Tartja még, tartja még,
-  amíg én fogom, nem esik szét!
-  Morgok, persze, ez a dolgom,
-  tartja még, tartja még.
+  Still holding, still holding,
+  as long as I've got it, nothing's breaking down!
+  Yeah, I grumble, that's my job,
+  still holding, still holding.
+
+  **A híd magyar jelentése:** Van egy hang, amit még nem hallottam, és nem tudom, mihez nyúlnék akkor. Addig meghúzom, amit lehet, és nem nézek fel.
 why: |
   Egy karaktert akkor ismersz igazán, ha tudod, hogyan szólna a saját dala. A prompt ezért a jellemből választ műfajt, és a szereplő saját szavaival dolgozik.
 
@@ -97,7 +99,7 @@ why: |
 pitfalls:
 - A Suno az énekhang jellegét nem mindig találja el elsőre. Generálj két-három változatot, mielőtt a stíluson módosítasz.
 - 'Létező sorozat vagy játék szereplőjéhez ne készíts így dalt nyilvános közzétételre: a karakter szerzői jogi védelem alatt áll.'
-- A magyar szöveg hangsúlyait a Suno néha rosszul énekli. Ha egy sor döccen, rövidítsd, vagy cseréld a szórendet.
+- Ha egy sor döccen éneklés közben, rövidítsd, vagy cseréld a szórendet. Magyar szövegnél ez gyakoribb, mert a Suno a hangsúlyokat néha rosszul teszi.
 follow_ups:
 - Írj duettet Dorka és a kapitány között, ahol egymás szavába vágnak.
 - Készítsd el ugyanennek a dalnak a csendes, akusztikus változatát a történet szomorú pontjára.

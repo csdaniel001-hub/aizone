@@ -1678,7 +1678,7 @@ AIK.flash = (el, msg) => { if (!el) return; el.textContent = msg; clearTimeout(e
   const qBox = root.querySelector('[data-gz-quest]'), qOut = qBox.querySelector('[data-gz-questout]'), qNote = qBox.querySelector('[data-gz-questnote]');
   let world = 'fantasy', quest = '';
   const worldName = { fantasy: 'fantasy', scifi: 'sci-fi', varos: 'mai, városi, rejtélyes' };
-  const newQuest = () => { const q = QUEST[world]; quest = pick(q.who) + ' arra kéri a csapatot, hogy segítsenek ' + pick(q.what) + ' ' + pick(q.where) + '. A csavar: ' + pick(q.twist) + '.'; qOut.textContent = quest; };
+  const newQuest = () => { const q = QUEST[world]; quest = pick(q.who) + ' arra kéri a csapatot, hogy segítsen ' + pick(q.what) + ' ' + pick(q.where) + '. A csavar: ' + pick(q.twist) + '.'; qOut.textContent = quest; };
   chips(qBox.querySelector('[data-gz-world]'), [{ label: 'Fantasy', k: 'fantasy' }, { label: 'Sci-fi', k: 'scifi' }, { label: 'Városi rejtély', k: 'varos' }], (it) => { world = it.k; newQuest(); });
   qBox.querySelector('[data-gz-newquest]').addEventListener('click', newQuest);
   qBox.querySelector('[data-gz-copyquest]').addEventListener('click', async () => {

@@ -48,7 +48,7 @@ example_input:
 - field: HANGULAT
   value: Lendületes, reményteli, egy csipet honvágy
 - field: NYELV
-  value: Magyar
+  value: Angol
 - field: ÉNEK
   value: Női szóló, a refrénben kórussal
 example_tool: Claude
@@ -68,20 +68,22 @@ example_output: |
   **Dalszöveg**
 
   [Verse]
-  Minden este felmegyek, ahol a lámpa ég,
-  a víz alatt egy másik fény felel.
-  Azt mondják, ne nézz oda, a mély nem a miénk,
-  de én már számolom a jeleket.
+  Every night I climb up where the lantern burns,
+  something in the deep is flashing back.
+  They tell me not to look, the sea is not our own,
+  but I keep counting every signal in the black.
 
   [Pre-Chorus]
-  Hosszú, rövid, hosszú, újra szól,
-  valaki ott lenn a nevemen szólít.
+  Long, short, long, it calls again,
+  someone down below is saying my name.
 
   [Chorus]
-  Válaszolj a fényre, én itt vagyok!
-  A sötét víz alól is látszanak a csillagok.
-  Ha félnek is a parton, én elindulok,
-  válaszolj a fényre, én itt vagyok!
+  Answer the light, I'm here, I'm here!
+  Even under water I can see the stars appear.
+  If the whole shore is afraid, I'll go alone,
+  answer the light, I'm coming home!
+
+  **A refrén magyar jelentése:** Válaszolj a fényre, itt vagyok! Még a víz alatt is látom a csillagokat. Ha az egész part fél is, egyedül indulok, válaszolj a fényre, megyek haza!
 
   **Második stílus, ugyanerre a szövegre**
   dreamy synth pop anime opening, shimmering arpeggios, warm analog bass, tight electronic drums, 150 BPM, airy female vocal with layered harmonies, wistful and determined

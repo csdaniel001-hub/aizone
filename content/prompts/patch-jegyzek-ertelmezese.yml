@@ -71,7 +71,7 @@ why: |
   A modell a saját tudásából nem tudhatja, mi változott tegnap. Ezért a jegyzéket te adod, ő csak rendez és magyaráz.
 pitfalls:
 - A számszerű változás hatását a modell csak becsülni tudja. Hogy egy 10 százalékos gyengítés a gyakorlatban mennyit számít, azt néhány meccs mutatja meg.
-- Ha a jegyzék rejtett változásokat nem tartalmaz, azokról a modell sem fog tudni.
+- A jegyzékben nem szereplő, csendben bevezetett változásokról a modell sem tud.
 follow_ups:
 - Ezek alapján írj egy háromsoros emlékeztetőt, amit a meccs előtt elolvasok.
 - 'A csapattársam ezzel játszik: [KARAKTER]. Őt mi érinti ugyanebből a jegyzékből?'

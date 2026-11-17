@@ -39,7 +39,7 @@ core_fields:
 - HATÁRIDŐ ÉS IDŐ
 example_input:
 - field: A JELMEZ
-  value: 'Saját tervezésű űrpilóta: narancs kezeslábas, fekete mellvért habszivacsból, sisak áttetsző rostéllyal, kesztyű, bakancs, egy nagy kulcs alakú szerszám kelléknek'
+  value: 'Saját tervezésű űrpilóta: narancs kezeslábas, fekete mellvért habszivacsból, sisak átlátszó plexi arclemezzel, kesztyű, bakancs, egy nagy kulcs alakú szerszám kelléknek'
 - field: KERET
   value: 45 000 forint
 - field: HATÁRIDŐ ÉS IDŐ
@@ -74,7 +74,7 @@ example_output: |
 
   **Viselés közben**
   - A sisakban nyolc órát nem fogsz kibírni: legyen levehető, és legyen hová tenned.
-  - A kezeslábas a mosdóban nehézkes. Kétrészesnek látszó megoldást érdemes kipróbálni.
+  - A kezeslábas a mosdóban nehézkes. Érdemes olyan megoldást keresni, amely kétrészes, de egyben látszik.
   - A vonatra a mellvértet ne vedd fel, vidd nagy táskában.
   - Javítókészlet: ragasztópisztoly helyett pillanatragasztó, biztosítótű, fekete szigetelőszalag.
 
