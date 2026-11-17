@@ -89,6 +89,19 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     <span class="today-go">{{ ui.icon('play') }}Kitöltöm</span>
   </a>
 </section>
+{% if library.updates.length %}
+{% set vendorPages = [] %}{% for v in library.updateVendors %}{% set vendorPages = (vendorPages.push(v.slug), vendorPages) %}{% endfor %}
+<section class="section section--ruled">
+  <div class="section-head" data-label="AI hírek"><h2>Friss hírek az AI világából</h2><a href="/ai-ujdonsagok/">Összes AI hír</a></div>
+  <div class="cards nw-cards">{% for u in library.updates | limit(4) %}{{ ui.newscard(u, vendorPages, loop.first) }}{% endfor %}</div>
+</section>
+{% endif %}
+
+<section class="section section--ruled">
+  <div class="section-head" data-label="Újdonságok"><h2>Legújabb promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
+  <div class="cards">{% for p in library.prompts | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>
+</section>
+
 <section class="section section--ruled kits-home">
   <div class="section-head" data-label="Eszközök"><h2>Ingyenes eszközök, <span class="h-dim">regisztráció nélkül</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
   <div class="kit-marquee" data-marquee>
@@ -139,19 +152,9 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </ul>
 </section>
 
-<section class="section section--ruled">
-  <div class="section-head" data-label="Újdonságok"><h2>Legújabb promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
-  <div class="cards">{% for p in library.prompts | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>
-</section>
 
-{% if library.updates.length %}
-<section class="section section--ruled">
-  <div class="section-head" data-label="AI hírek"><h2>Friss hírek az AI világából</h2><a href="/ai-ujdonsagok/">Összes újdonság</a></div>
-  <ul class="news-list">
-    {% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><span class="news-meta">{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span><strong>{{ u.title }}</strong><span>{{ u.summary }}</span></a></li>{% endfor %}
-  </ul>
-</section>
-{% endif %}
+
+
 
 {{ ui.adslot('home_mid', library.ads, site.url, 'home', '') }}
 
@@ -160,7 +163,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 {% if library.guides.length %}
 <section class="section section--ruled">
   <div class="section-head" data-label="Tudástár"><h2>Útmutatók</h2><a href="/utmutatok/">Mind a {{ library.guides.length }} cikk</a></div>
-  <ul class="news-list">{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><span class="news-meta">{{ g.minutes }} perc olvasás</span><strong>{{ g.title }}</strong><span>{{ g.summary | clip(120) }}</span></a></li>{% endfor %}</ul>
+  <div class="cards nw-cards">{% for g in library.guides | limit(4) %}{{ ui.guidecard(g, loop.first) }}{% endfor %}</div>
 </section>
 {% endif %}
 <section class="closer">

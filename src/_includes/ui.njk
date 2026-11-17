@@ -165,6 +165,24 @@
 </figure>{% endmacro %}
 
 {# Kész Suno-prompt kártya: stílusleírás a Style mezőbe, egy másoló gombbal. #}
+{% macro newscard(u, vendorPages, first) %}<article class="pc nw-card">
+  <div class="k-head"><h3><a href="{{ u.url }}">{{ u.title }}</a></h3><p>{{ u.summary | clip(130) }}</p></div>
+  <div class="k-tiles">
+    {% if u.vendorSlug in vendorPages %}<a class="k-dark" href="/ai-ujdonsagok/{{ u.vendorSlug }}/"><span class="k-lbl">Fejlesztő</span><span class="k-cat">{{ u.vendor }}</span></a>{% else %}<div class="k-dark"><span class="k-lbl">Fejlesztő</span><span class="k-cat">{{ u.vendor }}</span></div>{% endif %}
+    <div class="k-light"><span class="k-tag{% if first %} k-tag--hot{% endif %}">{% if first %}Legújabb{% elif u.updated and u.updated != u.date %}Frissítve{% else %}AI hír{% endif %}</span><span class="k-chips"><span><time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span></span></div>
+  </div>
+  <a class="k-term nw-av" href="{{ u.url }}" tabindex="-1" aria-hidden="true"><span class="k-lbl">› Elérhetőség</span><span class="k-code nw-txt">{{ u.availability | clip(170) }}</span></a>
+  <div class="k-acts"><a class="k-btn nw-go" href="{{ u.url }}">Elolvasom</a></div>
+</article>{% endmacro %}
+{% macro guidecard(g, first) %}<article class="pc nw-card gd-card">
+  <div class="k-head"><h3><a href="{{ g.url }}">{{ g.title }}</a></h3><p>{{ g.summary | clip(130) }}</p></div>
+  <div class="k-tiles">
+    <div class="k-dark"><span class="k-num">{{ g.minutes }}</span><span class="k-lbl">perc olvasás</span></div>
+    <div class="k-light"><span class="k-tag{% if first %} k-tag--hot{% endif %}">{% if first %}Legújabb{% elif g.updated and g.updated != g.date %}Frissítve{% else %}Útmutató{% endif %}</span><span class="k-chips"><span><time datetime="{{ g.date }}">{{ g.date | huDate }}</time></span></span></div>
+  </div>
+  <a class="k-term nw-av" href="{{ g.url }}" tabindex="-1" aria-hidden="true"><span class="k-lbl">› {{ 'Kipróbálható promptok' if g.relatedPrompts.length else 'Miről szól' }}</span>{% if g.relatedPrompts.length %}<span class="k-code nw-txt gd-list">{% for r in g.relatedPrompts | limit(3) %}<span>{{ r.title }}</span>{% endfor %}</span>{% else %}<span class="k-code nw-txt">{{ g.summary | clip(170) }}</span>{% endif %}</a>
+  <div class="k-acts"><a class="k-btn nw-go" href="{{ g.url }}">Elolvasom</a></div>
+</article>{% endmacro %}
 {% macro sunocard(t) %}<article class="sn-card" data-group="{{ t.group }}">
   <div class="k-head"><h3>{{ t.title }}</h3><p>{{ t.about }}</p></div>
   <div class="k-tiles">

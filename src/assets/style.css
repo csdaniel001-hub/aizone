@@ -1910,3 +1910,11 @@ a.k-term:hover{background:#ECEDF1}
 @media (prefers-reduced-motion:reduce){.gal-item{transition:none}.gal-item:hover{transform:none}}
 main:has(.gz-hero){counter-reset:sec 0}
 .gal-rel{top:auto;bottom:.5rem;right:.5rem}
+
+/* AI-hír és útmutató kártya (világos bento, a promptkártya rácsán) */
+.nw-go{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.nw-go:hover{color:#fff}
+.nw-txt{font:400 .84rem/1.5 var(--body);white-space:normal;-webkit-line-clamp:5;line-clamp:5}
+.gd-list{display:flex;flex-direction:column;gap:.3rem}
+.gd-list span{padding-left:.9rem;position:relative}
+.gd-list span::before{content:"";position:absolute;left:0;top:.6em;width:.4rem;height:.4rem;border-radius:2px;background:#EC5800}

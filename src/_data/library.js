@@ -131,7 +131,7 @@ export default function () {
   // Evergreen guides: newest first; "related" lists prompt slugs shown under the article.
   const guides = loadDir('guides')
     .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, html: md.render(g.body || ''), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
-    .sort((x, y) => (x.order || 99) - (y.order || 99));
+    .sort((x, y) => String(y.date).localeCompare(String(x.date)) || (x.order || 99) - (y.order || 99));
 
   // Collections: hand-picked prompts for one audience (teachers, shop owners...). Unknown slugs are skipped.
   const collections = loadDir('collections').sort(byOrder)
@@ -148,6 +148,7 @@ export default function () {
     prompts,
     workflows,
     pages,
+    guideStart: guides.reduce((a, g) => ((g.order || 99) < (a.order || 99) ? g : a), guides[0]),
     ads,
     updates,
     updateVendors,
