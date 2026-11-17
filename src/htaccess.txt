@@ -1,5 +1,7 @@
 # AIZone.hu: Apache beállítások (a build .htaccess néven másolja ki)
 ErrorDocument 404 /404.html
+# Végleg levett oldalak: 410, hogy a keresők gyorsan kivegyék őket
+Redirect gone /ai-ujdonsagok/gki-felmeres-magyar-cegek-ai-varakozasok/
 Options -Indexes
 
 <IfModule mod_rewrite.c>
