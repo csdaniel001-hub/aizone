@@ -2493,3 +2493,7 @@ main:has(.hub-hero){counter-reset:sec 1}
 .band-tab,.feature-tabline,.foot-tab{box-shadow:0 2px 0 #0E0E11}
 .band-tab::after,.feature-tabline::after,.foot-tab::after{left:calc(100% - 1px);right:auto;top:0;bottom:auto;width:calc(2.6rem + 6rem);height:calc(100% + 2px);background:#0E0E11;clip-path:polygon(0 0,2.6rem calc(100% - 2px),100% calc(100% - 2px),100% 100%,0 100%);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent)}
 .bt-n,.ga-n,.gp-dots i{border-radius:0!important}
+
+.foot-social{margin:.2rem 0 1.4rem}
+.foot-social a{font-weight:700;color:var(--strong);text-underline-offset:.25em}
+.foot-social a span{color:var(--accent)}
