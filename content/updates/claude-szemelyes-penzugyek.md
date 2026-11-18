@@ -1,5 +1,5 @@
 ---
-title: "Személyes pénzügyek a Claude-ban: bankszámla bekötve, csak olvasásra"
+title: "Bankszámlát köthetnek a Claude-hoz az amerikai előfizetők"
 seo_title: "Claude Personal Finance: mit lát a bankszámládból?"
 date: "2026-11-05"
 vendor: Anthropic
@@ -22,7 +22,9 @@ sources:
   - title: "AI This Week: Smarter Models, Deeper Access, Higher Stakes (Trew Knowledge)"
     url: "https://trewknowledge.com/2026/11/13/ai-this-week-smarter-models-deeper-access-higher-stakes/"
 ---
-## Mit jelent ez a gyakorlatban?
+Összekötheti bank- és kártyaszámláját a Claude-dal mostantól az Anthropic amerikai fizetős előfizetője, és saját szavaival kérdezhet a költéseiről. A hozzáférés csak olvasásra szól, magyar bankszámlával a funkció nem használható.
+
+## Itthon nem használható
 
 Magyarországról most semmit nem tudsz bekapcsolni: a funkció amerikai, és amerikai bankokhoz kötődik. Arról, hogy Európába mikor jön, nem találtunk hivatalos közlést.
 

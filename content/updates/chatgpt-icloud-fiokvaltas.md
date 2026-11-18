@@ -1,5 +1,5 @@
 ---
-title: 'ChatGPT: iCloud-levelek és naptár a csevegésben, fiókváltás a telefonon'
+title: "Az iCloud-levelezést és a naptárt is eléri a ChatGPT, a telefonon fiókot is lehet váltani"
 seo_title: 'ChatGPT: iCloud Mail, naptár és fiókváltás'
 date: '2026-10-30'
 vendor: OpenAI
@@ -24,7 +24,9 @@ sources:
 - title: ChatGPT Updates & Release Notes (Releasebot)
   url: https://releasebot.io/updates/openai/chatgpt
 ---
-## Mit jelent ez a gyakorlatban?
+Több apró, de hasznos frissítést kapott október végén a ChatGPT. Bekapcsolható az iCloud-levelezés és a naptár, a mobilalkalmazásban pedig kijelentkezés nélkül lehet váltani két fiók között.
+
+## Mire jó a két újdonság?
 
 **Ha iPhone-od és iCloud-címed van**, a ChatGPT mostantól a saját leveleidből és naptáradból tud dolgozni: megkérdezheted, mi maradt megválaszolatlanul a héten, vagy hogy mikor érsz rá csütörtökön. Eddig ehhez be kellett másolni a szöveget.
 

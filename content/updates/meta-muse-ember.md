@@ -1,5 +1,5 @@
 ---
-title: "Meta Muse Ember: olcsó, kis modell az ismétlődő feladatokra"
+title: "Olcsó, kis modellt adott ki a Meta az ismétlődő feladatokra"
 seo_title: "Meta Muse Ember: mire való az új kis modell?"
 date: "2026-11-09"
 vendor: Meta
@@ -24,7 +24,9 @@ sources:
   - title: "Meta Releases Muse Ember (MarkTechPost)"
     url: "https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/"
 ---
-## Mit jelent ez a gyakorlatban?
+Kiadta legkisebb és legolcsóbb modelljét a Meta. A Muse Ember nem a legnehezebb feladatokra készült, hanem arra a sok apró lépésre, amelyet az AI-ügynökök egész nap ismételnek.
+
+## Kinek szól?
 
 Hétköznapi felhasználóként keveset: ez a modell elsősorban fejlesztőknek szól, akik saját automatizálást építenek, és ott számít az ár.
 

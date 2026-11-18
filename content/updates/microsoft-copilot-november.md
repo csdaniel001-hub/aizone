@@ -1,5 +1,5 @@
 ---
-title: "Microsoft Copilot novemberben: adattisztítás az Excelben, új kezdőképernyő"
+title: "Rendet tesz a táblázatokban és új kezdőképernyőt kap a Copilot"
 seo_title: "Microsoft Copilot újdonságok: 2026. november"
 date: "2026-11-04"
 vendor: Microsoft
@@ -27,7 +27,9 @@ sources:
   - title: "What's new in Copilot Cowork (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
 ---
-## Mit jelent ez a gyakorlatban?
+Rendbe teszi a rendetlen táblázatot az Excelben a Microsoft Copilot novemberi frissítése. A csevegés újrahasználható készségeket kap, a Teams pedig a leirat mentése nélkül is összefoglalja a megbeszélést.
+
+## Mi változik a munkában?
 
 Ha a munkahelyeden van Copilot-licenc, a legtöbb újdonság magától megjelenik, de nem egyszerre: a bevezetés cégenként, szakaszosan halad, ezért lehet, hogy a kollégádnál már ott van, nálad még nincs. Arról, hogy a magyar nyelvű felületen minden funkció azonnal működik-e, nem találtunk megerősítést.
 

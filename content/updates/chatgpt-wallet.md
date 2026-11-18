@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Wallet: az AI-ügynök már fizetni is tud helyetted"
+title: "Fizetni is tud mostantól a ChatGPT ügynöke"
 seo_title: "ChatGPT Wallet: mit tud, és kinek érhető el?"
 date: "2026-11-13"
 vendor: OpenAI
@@ -23,7 +23,9 @@ sources:
   - title: "ChatGPT frissítések, 2026. november (Releasebot)"
     url: "https://releasebot.io/updates/openai/chatgpt"
 ---
-## Mit jelent ez a gyakorlatban?
+Elindította a ChatGPT Walletet az OpenAI: az ügynök segít kiválasztani a terméket, és a felhasználó jóváhagyása után ki is fizeti. A szolgáltatás egyelőre szűk amerikai körben érhető el, Magyarországról nem.
+
+## Itthon egyelőre nem elérhető
 
 Magyarországról egyelőre nem tudod kipróbálni, vásárlóként tehát most nincs teendőd.
 

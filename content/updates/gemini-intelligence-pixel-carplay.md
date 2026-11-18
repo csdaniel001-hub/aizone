@@ -1,5 +1,5 @@
 ---
-title: "Gemini Intelligence: rendel, foglal és widgetet épít a telefonodon"
+title: "Rendel, foglal és widgetet épít a telefonon a Gemini Intelligence"
 seo_title: "Gemini Intelligence: új funkciók Pixelen és CarPlayen"
 date: "2026-11-10"
 vendor: Google
@@ -26,7 +26,9 @@ sources:
   - title: "Google Gemini can now ride along in your car (Yahoo Tech)"
     url: "https://tech.yahoo.com/ai/gemini/articles/google-gemini-now-ride-along-235131007.html"
 ---
-## Mit jelent ez a gyakorlatban?
+Több telefonra is eljuttatta a Google a Gemini Intelligence funkcióit. A Gemini más alkalmazásokban is elvégez feladatokat, diktálásból rendezett szöveget ír, és megjelent az Apple CarPlayen is.
+
+## Nyelvek és elérhetőség
 
 A Google közleménye nem sorolja fel a támogatott nyelveket, csak annyit ír, hogy a funkciók országonként és nyelvenként eltérnek. Magyar nyelvű működésről nem találtunk megerősítést, ezért ne erre alapozz telefonvásárlást. A feladatautomatizálás új országai között Magyarország nincs ott.
 

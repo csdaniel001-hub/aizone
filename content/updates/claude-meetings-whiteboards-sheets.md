@@ -1,5 +1,5 @@
 ---
-title: "Claude Meetings: a Claude beül a videóhívásba, és már közben dolgozik"
+title: "Beül a videóhívásba és már közben dolgozik a Claude"
 seo_title: "Claude Meetings, Whiteboards és Sheets: mit tudnak?"
 date: "2026-11-10"
 vendor: Anthropic
@@ -26,7 +26,9 @@ sources:
   - title: "Claude frissítések, 2026. november (Releasebot)"
     url: "https://releasebot.io/updates/anthropic/claude"
 ---
-## Mit jelent ez a gyakorlatban?
+Munkahelyi eszközökkel bővült a Claude: résztvevőként csatlakozik a Google Meet-hívásokhoz, közös táblát és táblázatot épít. Az Anthropic Meetings nevű funkciója egyelőre bétaváltozatban, a Team és az Enterprise csomag előfizetőinek érhető el.
+
+## Mire használható?
 
 Ha egyedül használod a Claude-ot, a Meetings most nem neked szól: csapatoknak készült, és a cég adminisztrátora dönti el, bekapcsolja-e. A tábla és a táblázat viszont a fizetős egyéni csomagokban is megjelenik, ezeket érdemes megnézni.
 

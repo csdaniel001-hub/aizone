@@ -1,5 +1,5 @@
 ---
-title: 'OpenAI: 200 ezer kutatónak ad ingyen ChatGPT-t, november 23-án nyílik az új jelentkezés'
+title: "Kétszázezer kutatónak ad ingyen ChatGPT-t az OpenAI"
 seo_title: 'Ingyen ChatGPT kutatóknak: 200 ezer hely, új jelentkezés'
 date: '2026-11-16'
 vendor: OpenAI
@@ -30,6 +30,8 @@ sources:
 - title: OpenAI Offers Free ChatGPT Access to 100,000 Academic Researchers (eWeek)
   url: https://www.eweek.com/news/openai-free-chatgpt-academic-researchers/
 ---
+Kétszázezer főre bővíti a kutatóknak szóló ingyenes ChatGPT-programját az OpenAI, jelentette be a cég november 16-án. A beszámolók szerint a következő jelentkezési kör november 23-án nyílik, 50 ezer hellyel.
+
 ## Kinek érdemes figyelnie?
 
 Egyetemi kutatóknak, doktoranduszoknak és kutatócsoport-vezetőknek a természettudományok, a matematika és a mérnöki tudományok területén. A program nem hallgatóknak és nem oktatási célra szól, hanem kutatómunkára: irodalomkutatásra, adatelemzésre, kódírásra, pályázatok előkészítésére.

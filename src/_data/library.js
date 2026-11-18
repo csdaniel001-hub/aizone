@@ -113,7 +113,7 @@ export default function () {
   const bySlug = Object.fromEntries(prompts.map((p) => [p.slug, p]));
   const vslug = (v) => fold(String(v || '')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const updates = loadDir('updates')
-    .map((u) => ({ ...u, url: `/ai-ujdonsagok/${u.slug}/`, html: md.render(u.body || ''), toolObj: toolBySlug[u.tool] || null, vendorSlug: vslug(u.vendor), relatedPrompts: (u.related || []).map((s) => bySlug[s]).filter(Boolean) }))
+    .map((u) => ({ ...u, url: `/ai-ujdonsagok/${u.slug}/`, html: md.render(u.body || ''), ...(() => { const h = md.render(u.body || ''); const m = h.match(/^\s*<p>[\s\S]*?<\/p>\n?/); return m ? { leadHtml: m[0], restHtml: h.slice(m[0].length) } : { leadHtml: '', restHtml: h }; })(), toolObj: toolBySlug[u.tool] || null, vendorSlug: vslug(u.vendor), relatedPrompts: (u.related || []).map((s) => bySlug[s]).filter(Boolean) }))
     .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.published_at || '').localeCompare(String(a.published_at || '')) || a.title.localeCompare(b.title, 'hu'));
   for (const t of tools) t.news = updates.filter((u) => u.tool === t.slug).slice(0, 3);
   // Per-developer news pages (only where there are at least two entries, so no thin pages).

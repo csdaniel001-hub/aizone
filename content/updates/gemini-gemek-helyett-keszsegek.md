@@ -1,5 +1,5 @@
 ---
-title: "Gemini: november 17-től a Gemekből készségek lesznek"
+title: "Készségekké alakulnak a Gemek a Geminiben"
 seo_title: "Gemini Gemek helyett készségek: mi változik?"
 date: "2026-11-15"
 vendor: Google
@@ -20,7 +20,9 @@ sources:
   - title: "Gemini app replacing Gems with skills in November (9to5Google)"
     url: "https://9to5google.com/2026/09/27/gemini-gems-skills/"
 ---
-## Mit jelent ez a gyakorlatban?
+November 17-én elkezdődik a Gemek átköltöztetése a Geminiben: a saját, egyedi utasításokkal beállított Gemini-változatokból készségek lesznek. Aki használt Gemet, annak érdemes előtte elmentenie az utasításait.
+
+## Kit érint a változás?
 
 Ha soha nem készítettél Gemet, semmit. Ha igen, a következő napokban a megszokott helyük megváltozik, és érdemes öt percet rászánni, mielőtt a költöztetés elér.
 
@@ -33,7 +35,7 @@ A hír forrása a 9to5Google szeptemberi beszámolója a Gemini felületén megj
 3. Ha másokkal megosztott Gemet használsz, szólj nekik, hogy a link viselkedése változhat.
 4. Az átalakítás után próbáld ki mindegyiket egy ismert feladaton, és vesd össze a régi eredménnyel.
 
-## Miért jó irány ez?
+## Miért jó irány?
 
 A Gem egy külön „szereplő” volt, amihez át kellett váltani. A készség inkább szerszám: az adott beszélgetésbe hívod be, akár többet egymás mellé. Ugyanebbe az irányba ment a Microsoft is, a [Copilot novemberi frissítése](/ai-ujdonsagok/microsoft-copilot-november/) szintén újrahasználható készségeket hozott a csevegésbe.
 

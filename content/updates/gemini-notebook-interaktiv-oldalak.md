@@ -1,5 +1,5 @@
 ---
-title: 'Gemini Notebook: a jegyzeteidből egy mondattal interaktív oldal készül'
+title: "Interaktív oldalt épít a jegyzeteidből a Gemini Notebook"
 seo_title: 'Gemini Notebook interaktív oldalak: mit tud, kinek jár?'
 date: '2026-11-16'
 vendor: Google
@@ -28,7 +28,9 @@ sources:
 - title: Future Tools hírösszefoglaló, 2026. november 16.
   url: https://futuretools.io/news
 ---
-## Miért érdekes?
+Megosztható, interaktív oldalt készít mostantól a feltöltött forrásokból a Gemini Notebook. A Google november 16-án indította a funkciót, amellyel egyetlen kéréssel lehet tanuláshoz idővonalat, munkához kimutatást vagy feladatkövetőt építeni.
+
+## Mi az újdonság?
 
 Eddig a Notebook összefoglalót, kérdéssort vagy hanganyagot készített a forrásaidból. Az új funkcióval olyasmit ad, amit meg lehet nyitni, kattintgatni lehet benne, és tovább lehet küldeni: egy tételsor helyett például egy idővonalat, amelyen végig lehet lépkedni.
 

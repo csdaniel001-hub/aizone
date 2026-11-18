@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Images 2.6: gyorsabb képgenerálás, következetesebb szerkesztés, GIF-ek"
+title: "Gyorsabb lett a ChatGPT képgenerálója, és már GIF-et is készít"
 seo_title: "ChatGPT Images 2.6: mi változott?"
 date: "2026-11-04"
 vendor: OpenAI
@@ -29,7 +29,9 @@ sources:
   - title: "ChatGPT szócikk, képgenerálás (Wikipedia)"
     url: "https://en.wikipedia.org/wiki/ChatGPT"
 ---
-## Mit jelent ez a gyakorlatban?
+Frissítette a ChatGPT képgenerálóját az OpenAI. Az Images 2.6 gyorsabban dolgozik, szerkesztéskor jobban megőrzi a kép részleteit, és animált GIF-et is tud készíteni. Az újdonság fokozatosan érkezik meg a felhasználókhoz.
+
+## Hogyan érdemes használni?
 
 A képgeneráló promptjaink változtatás nélkül használhatók. A jobb szerkesztés miatt viszont érdemes kis lépésekben dolgozni: előbb generálj egy alapképet, majd egyesével kérd a módosításokat („a háttér legyen világosabb”, „a termék maradjon ugyanaz”), ahelyett hogy minden változtatásnál újrakezdenéd.
 

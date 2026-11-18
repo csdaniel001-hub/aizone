@@ -1,5 +1,5 @@
 ---
-title: "Gemini 4 Hydrogen: gyorsabb alapmodell a Gemini appban és a keresőben"
+title: "Gyorsabb alapmodellt kapott a Gemini alkalmazás és a kereső"
 seo_title: "Gemini 4 Hydrogen: mit tud az új Google-modell?"
 date: "2026-11-12"
 vendor: Google
@@ -25,7 +25,9 @@ sources:
   - title: "AI modellek megjelenési idővonala (LLM Gateway)"
     url: "https://llmgateway.io/timeline"
 ---
-## Mit jelent ez a gyakorlatban?
+Új, sebességre hangolt modell váltja a Gemini 3.8 Flasht a Google szolgáltatásaiban. A Gemini 4 Hydrogen a cég szerint gyorsabban végzi el a feladatokat, és kevesebb téves állítást tesz a mindennapi használatban.
+
+## Mi változik a használatban?
 
 Ha a Geminit használod, valószínűleg nem kell semmit tenned: a mindennapi kérdéseidre idővel ez a modell válaszol. A promptjaid ugyanúgy működnek, mint eddig.
 

@@ -1,5 +1,5 @@
 ---
-title: 'Google Vids: havonta három ingyenes AI-videó bármely Google-fiókkal'
+title: "Havonta három ingyenes AI-videót készíthet bárki a Google Vidsszel"
 seo_title: 'Google Vids: ingyenes AI-videó, havi három klip'
 date: '2026-11-05'
 vendor: Google
@@ -26,7 +26,9 @@ sources:
 - title: AI News This Week, November 4 to 11, 2026 (IT Cares)
   url: https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html
 ---
-## Mit jelent ez a gyakorlatban?
+Havonta három, egyenként 15 másodperces AI-videót készíthet ingyen bármelyik Google-fiók tulajdonosa a Google Vidsben. A szerkesztő mostantól az Omni 1.2 Flash videómodellt használja.
+
+## Mire elég a három videó?
 
 Három darab 15 másodperces klip havonta kevés egy kampányhoz, de pont elég arra, hogy pénz nélkül kipróbáld, mire jó az AI-videó a saját vállalkozásodnak: egy új termék rövid bemutatójára, egy akció bejelentésére vagy egy közösségi posztra.
 

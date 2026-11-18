@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Business Hub: a cégek saját adatlapot kezelhetnek a ChatGPT-ben"
+title: "Saját adatlapot kezelhetnek a cégek a ChatGPT-ben"
 seo_title: "ChatGPT Business Hub: mit érdemes tudni róla?"
 date: "2026-11-10"
 vendor: OpenAI
@@ -25,7 +25,9 @@ sources:
   - title: "Four AI Updates Worth Your Coffee This Week (Caren Glasser)"
     url: "https://carenglasser.substack.com/p/four-ai-updates-worth-your-coffee"
 ---
-## Mit jelent ez a gyakorlatban?
+Bétában elindította a Business Hubot az OpenAI. A felületen a vállalkozások igazolhatják és szerkeszthetik a róluk szóló adatokat a ChatGPT-ben, és azt is láthatják, hányszor említi őket a mesterséges intelligencia.
+
+## Miért fontos a vállalkozásoknak?
 
 Ha vállalkozásod van, ez a hét legfontosabb híre. Eddig nem volt hivatalos módja annak, hogy befolyásold, mit mond rólad a ChatGPT; most megjelent hozzá egy felület, a ChatGPT webes változatának oldalsávjában. A funkció béta, ezért nézd meg, nálad elérhető-e már.
 

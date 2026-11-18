@@ -1,5 +1,5 @@
 ---
-title: 'Gemini: kézzel rajzolt vázlatból működő alkalmazás'
+title: "Kézzel rajzolt vázlatból készít működő alkalmazást a Gemini"
 seo_title: 'Gemini Canvas: rajzból alkalmazás, lépésről lépésre'
 date: '2026-11-05'
 vendor: Google
@@ -24,7 +24,9 @@ sources:
 - title: AI News This Week, November 4 to 11, 2026 (IT Cares)
   url: https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html
 ---
-## Mit jelent ez a gyakorlatban?
+Egy papírra rajzolt vázlat fotójából kipróbálható alkalmazást készít a Gemini Canvas eszköze. A Google bemutatója szerint programozni nem kell hozzá, a kész kódot azonban érdemes fenntartással kezelni.
+
+## Kinek hasznos?
 
 Egy ötlet kipróbálásához eddig vagy programozni kellett, vagy hosszan leírni, mit szeretnél. Most elég lerajzolni: hol a gomb, mi van a listában, mi történik kattintásra. Ez prototípusnak kiváló: megmutathatod a családnak, a kollégának vagy egy fejlesztőnek, hogy mire gondoltál.
 

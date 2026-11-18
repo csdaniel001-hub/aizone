@@ -1,5 +1,5 @@
 ---
-title: 'Gemini: 66 új regionális hang érkezett, magyar egyelőre nincs köztük'
+title: "Hatvanhat új regionális hangot kapott a Gemini, magyar nincs köztük"
 seo_title: 'Gemini regionális hangok: 66 új hang, magyar nélkül'
 date: '2026-11-16'
 vendor: Google
@@ -26,16 +26,18 @@ sources:
 - title: A Google bejelentése a regionális hangokról (blog.google)
   url: https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/
 ---
-## Kinek jó hír ez?
+Hatvanhat új, tájnyelvi és regionális hangot kezdett kiadni a Google a Gemini androidos és iPhone-os alkalmazásában november 16-án. Hét nyelvi csoport kapott ilyen hangokat, a magyar egyelőre nincs a listán.
+
+## Kinek hasznos?
 
 Elsősorban annak, aki angolul gyakorol a Geminivel. Aki brit kollégákkal dolgozik, vagy Skóciába készül, mostantól olyan kiejtéssel hallgathatja a válaszokat, amilyennel a valóságban találkozni fog. Nyelvtanuláshoz ez többet ér, mint a semleges „tankönyvi” angol.
 
-## Hogyan használd nyelvgyakorlásra?
+## Nyelvgyakorlásra is jó
 
 1. Állíts be egy brit vagy amerikai regionális hangot.
 2. Kérd meg a Geminit, hogy beszélgessen veled egy hétköznapi helyzetről (szállodai bejelentkezés, állásinterjú), és a végén sorolja fel, mit mondtál hibásan.
 3. Kérd, hogy lassabban beszéljen, ha nem érted: ezt bármikor megteheted.
 
-## És a magyar?
+## A magyar egyelőre kimaradt
 
 A Google nem közölt menetrendet további nyelvekre. A magyar felolvasás és a Gemini Live magyarul továbbra is működik, csak tájnyelvi változatok nélkül.

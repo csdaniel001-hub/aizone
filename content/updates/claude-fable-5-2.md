@@ -1,5 +1,5 @@
 ---
-title: "Claude Fable 5.2: gyorsabb csúcsmodell hosszú, összetett feladatokra"
+title: "Gyorsabb lett az Anthropic legerősebb általános modellje"
 seo_title: "Claude Fable 5.2: mit hoz az új modell?"
 date: "2026-11-09"
 vendor: Anthropic
@@ -25,7 +25,9 @@ sources:
   - title: "Claude AI 2026 útmutató (StartupHub.ai)"
     url: "https://www.startuphub.ai/ai-news/reviews/2026/claude-ai-complete-guide-2026"
 ---
-## Mit jelent ez a gyakorlatban?
+Frissítette legerősebb, általánosan elérhető modelljét az Anthropic. A Claude Fable 5.2 gyorsabban ír, és a cég szerint jobb a kódolásban, az érvelésben és a képek értelmezésében. A modell a Claude-ban és API-n is elérhető, a használata csomagtól függően korlátozott lehet.
+
+## Nem mindenhez kell
 
 A hétköznapi feladatokhoz (e-mail, összefoglaló, képlet) nem kell a legerősebb modell: ezekre a kisebb, gyorsabb változatok is bőven elegendők, és a promptjaink ugyanúgy működnek rajtuk.
 

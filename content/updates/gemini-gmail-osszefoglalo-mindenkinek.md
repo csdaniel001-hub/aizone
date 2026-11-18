@@ -1,5 +1,5 @@
 ---
-title: 'Gmail: minden felnőtt Workspace-felhasználó megkapja az AI-összefoglalót és a levélírót'
+title: "Minden felnőtt Workspace-felhasználó megkapja a Gmail AI-összefoglalóját és levélíróját"
 seo_title: 'Gemini a Gmailben: összefoglaló és levélíró mindenkinek'
 date: '2026-11-10'
 vendor: Google
@@ -24,7 +24,9 @@ sources:
 - title: Expanding Gemini in Gmail to more Google Workspace users (Google Workspace Updates)
   url: https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html
 ---
-## Mit jelent ez a mindennapokban?
+Minden 18 éven felüli Workspace-felhasználóra kiterjeszti a Google november 10-től a hosszú levélváltások AI-összefoglalóját és a „Segíts megírni” levélírót a Gmailben. A funkciók alapból be vannak kapcsolva, de kikapcsolhatók.
+
+## Mi változik a levelezésben?
 
 Ha céges Gmailt használsz, a következő napokban megjelenhet egy összefoglaló a hosszabb levélváltások fölött, és a levélíró ablakban egy gomb, amellyel vázlatot kérhetsz. Nem kell hozzá külön előfizetés vagy beállítás.
 

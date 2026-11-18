@@ -1,5 +1,5 @@
 ---
-title: "A Gemini belelát a Google Walletbe: költések és előfizetések a csevegésben"
+title: "Belelát a Google Walletbe a Gemini, a költésekről is lehet kérdezni"
 seo_title: "Gemini és Google Wallet: mit lát a költéseidből?"
 date: "2026-11-13"
 vendor: Google
@@ -26,7 +26,9 @@ sources:
   - title: "Gemini Personal Intelligence Coming to Google Wallet in the US (Jetstream)"
     url: "https://jetstream.blog/en/gemini-personal-intelligence-google-wallet-integration/"
 ---
-## Mit jelent ez a gyakorlatban?
+A Google Wallet adataiból is válaszol mostantól a Gemini az Egyesült Államokban: elmondja, mire ment el a pénz, milyen előfizetések futnak, és hogyan áll a havi keret. Az asszisztens csak olvasni tud, fizetni nem.
+
+## Itthon egyelőre nem elérhető
 
 Magyar felhasználóként a Wallet-kapcsolatot most nem éred el. Arról, hogy más országokba mikor érkezik, nem találtunk hivatalos közlést.
 

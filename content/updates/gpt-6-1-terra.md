@@ -1,5 +1,5 @@
 ---
-title: 'GPT-6.1 Terra: az OpenAI középső modellje féláron, képernyőkezelésre hangolva'
+title: "Féláron kínálja középső modelljét az OpenAI, a GPT-6.1 Terra a képernyőkezelésben erősebb"
 seo_title: 'GPT-6.1 Terra: mit tud, kinek érhető el?'
 date: '2026-10-26'
 vendor: OpenAI
@@ -28,7 +28,9 @@ sources:
 - title: ChatGPT Updates & Release Notes (Releasebot)
   url: https://releasebot.io/updates/openai/chatgpt
 ---
-## Mit jelent ez a gyakorlatban?
+Kiadta a GPT-6.1 Terrát október 26-án az OpenAI. A középkategóriás modell a cég szerint jobban értelmezi a képernyőn látottakat és ügyesebben kezeli az alkalmazásokat, a fejlesztőknek pedig fele annyiba kerül, mint az elődje.
+
+## Hová illik a Terra?
 
 Az OpenAI modelljei három méretben jönnek, a Terra a középső. A legtöbb hétköznapi és irodai feladatra ez a kategória való: elég okos, és közben gyors. Az újdonság lényege, hogy a modell jobban „lát”: képernyőképet, űrlapot, rajzot pontosabban értelmez, és ügynökként megbízhatóbban kattint végig egy folyamatot.
 

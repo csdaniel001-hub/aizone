@@ -1,5 +1,5 @@
 ---
-title: 'Google Térkép: az Ask Maps napokra bontott útitervet készít, és 30 európai országban indul'
+title: "Napokra bontott útitervet készít a Google Térkép, harminc új európai országban indul"
 seo_title: 'Ask Maps útitervek a Google Térképben: mit tud?'
 date: '2026-11-16'
 vendor: Google
@@ -31,11 +31,13 @@ sources:
 - title: Everything That Happened in AI Today, 2026. november 17. (The Neuron)
   url: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-17-2026/
 ---
-## Miért érdekes ez itthon?
+Napokra bontott, térképre tett útitervet állít össze mostantól egyetlen kérésből a Google Térkép beszélgetős keresője, az Ask Maps. A Google november 16-án azt is bejelentette, hogy a funkció 30 további európai országban válik elérhetővé.
+
+## Itthon is érdemes figyelni rá
 
 Az Ask Maps a Google Térképbe épített, Gemini-alapú kérdezős kereső. Eddig Európa nagy részén nem volt elérhető, most viszont a Google 30 európai országra terjeszti ki, amivel a beszámolók szerint több mint 200 országban és területen működik. Hogy Magyarország benne van-e a körben, azt a cikkek nem írják le. A legegyszerűbb ellenőrzés: frissítsd a Google Térkép alkalmazást, és nézd meg, megjelent-e a keresőmező mellett az Ask Maps gomb.
 
-## Mit tud az új útitervező?
+## Mire képes az útitervező?
 
 Egy mondatnyi kérésből teljes programot rak össze: melyik nap hová menj, milyen sorrendben, és mire figyelj az egyes megállóknál. A terv a csevegési előzményekben megmarad, később újra megnyitható, és indulás után is átírható. Ez a karácsonyi vásárlós napoktól a többnapos autós kirándulásokig sok mindenre jó lehet.
 

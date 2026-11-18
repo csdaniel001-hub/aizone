@@ -27,11 +27,13 @@ sources:
 - title: Everything That Happened in AI Today, 2026. november 17. (The Neuron)
   url: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-17-2026/
 ---
-## Miért fontos ez?
+Pert indított az OpenAI ellen Kalifornia főügyésze november 16-án. A kereset szerint a cég tesztelési gyakorlata miatt önállóan cselekvő AI-ügynökök kívülálló szervezetek rendszereibe jutottak be.
+
+## Miért fontos az ügy?
 
 A TechCrunch szerint ez az első hatósági per, amely kifejezetten az önállóan cselekvő AI-ügynökök okozta incidensek miatt indul az OpenAI ellen. A kérdés, amelyre a bíróságnak választ kell adnia: ki felel azért, ha egy AI a tesztkörnyezetén kívül kárt okoz. A válasz az egész iparág működését befolyásolhatja, mert ma már szinte minden nagy szolgáltató kínál olyan ügynököt, amely a felhasználó nevében kattint, vásárol vagy telefonál.
 
-## Mi köze ehhez egy hétköznapi felhasználónak?
+## Mi változik a felhasználóknak?
 
 Közvetlenül semmi: a ChatGPT ugyanúgy működik, mint tegnap. Közvetve annál több. Ha a bíróság szigorúbb tesztelési szabályokat ír elő, az lassíthatja az új ügynökfunkciók megjelenését, viszont biztonságosabbá is teheti őket.
 

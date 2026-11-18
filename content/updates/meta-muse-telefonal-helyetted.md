@@ -1,5 +1,5 @@
 ---
-title: 'Meta Muse: az AI-ügynök már telefonál helyetted, de csak Amerikában és pénzért'
+title: "Telefonál a felhasználó helyett a Meta AI-ügynöke, de csak Amerikában és pénzért"
 seo_title: 'Meta Muse telefonhívás: mit tud, kinek érhető el?'
 date: '2026-11-12'
 vendor: Meta
@@ -29,7 +29,9 @@ sources:
 - title: Meta's Muse AI Agent Now Makes Phone Calls (Technology.org)
   url: https://www.technology.org/2026/11/13/meta-muse-ai-agent-phone-calls-paid-subscribers-us/
 ---
-## Mit jelent ez a gyakorlatban?
+Telefonon is felhív üzleteket a felhasználó nevében november 12-től a Meta fogyasztói AI-ügynöke, a Muse: időpontot kér, asztalt foglal, és kivárja a várakoztatást. A funkció az Egyesült Államokban, fizetős előfizetőknek érhető el.
+
+## Itthon egyelőre nem elérhető
 
 Magyarországon egyelőre semmit, a funkció csak az Egyesült Államokban működik. Az irány viszont világos: az AI-ügynökök a csevegésből kilépve valódi ügyeket kezdenek intézni. Ugyanezen a héten jelent meg a [ChatGPT Wallet](/ai-ujdonsagok/chatgpt-wallet/) is, amellyel az ügynök fizetni tud.
 

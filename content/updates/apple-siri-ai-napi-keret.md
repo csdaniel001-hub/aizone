@@ -1,5 +1,5 @@
 ---
-title: 'Apple: napi keretet kapnak a felhős Siri- és AI-funkciók, a többlet az iCloud+ csomaghoz kötődik'
+title: "Napi keretet tesztel az Apple a felhős Siri- és AI-funkciókra"
 seo_title: 'Siri AI napi limit: mit tesztel az Apple iOS 27.3-ban?'
 date: '2026-11-16'
 vendor: Apple
@@ -29,7 +29,9 @@ sources:
 - title: 'Apple Siri AI daily usage limits in the iOS 27.3 beta (explainx.ai összefoglaló)'
   url: https://explainx.ai/blog/apple-siri-ai-daily-usage-limits-ios-27-3-beta-icloud-plus-2026
 ---
-## Mit jelent ez a gyakorlatban?
+Napi használati keretet tesztel az Apple a felhőben futó Siri- és Apple Intelligence-funkciókra. A MacRumors november 16-i beszámolója szerint a korlát az iOS 27.3 bétájában jelent meg, a nagyobb keret pedig a meglévő iCloud+ csomagokhoz kötődik. Az Apple a változást hivatalosan nem jelentette be.
+
+## Mire vonatkozik a keret?
 
 Az ébresztő, az időzítő vagy egy üzenet elküldése továbbra sem fogyaszt semmit. A keret azokra a kérésekre vonatkozik, amelyeket az Apple szerverei számolnak ki: az összetettebb, több lépésből álló feladatokra és a képes funkciókra. A beszámoló szerint a rendszer előre figyelmeztet, amikor közeledsz a határhoz, és külön jelzi, amikor elérted.
 

@@ -1,5 +1,5 @@
 ---
-title: "Gemini 4 Carbon: a Google legerősebb modellje az Ultra előfizetőknél"
+title: "Szélesebb körben is elérhető a Google legerősebb modellje, a Gemini 4 Carbon"
 seo_title: "Gemini 4 Carbon: kinek érhető el, mire jó?"
 date: "2026-11-10"
 vendor: Google
@@ -23,7 +23,9 @@ sources:
   - title: "AI News This Week for Small Business, 15 November 2026 (Lilach Bullock)"
     url: "https://www.lilachbullock.com/ai-news-this-week-for-small-business-15-november-2026/"
 ---
-## Mit jelent ez a gyakorlatban?
+Szélesebb körben is elérhetővé tette november 10-én a Gemini 4 Carbont a Google. A nehéz, többlépéses feladatokra szánt modellt egyelőre a Google AI Ultra előfizetői és a fizetős API-t használó fejlesztők kapják meg.
+
+## Kinek szól?
 
 A legtöbb felhasználónak semmit nem kell tennie. A Carbon a Google legdrágább előfizetéséhez tartozik, és olyan feladatokra készült, amelyekkel a hétköznapi használat során ritkán találkozol: nagy dokumentumkészletek összevetése, többlépéses hibakeresés, hosszan futó kutatás. E-mailhez, recepthez vagy egy Excel-képlethez az ingyenes és az alap előfizetéses modellek bőven elegendők.
 

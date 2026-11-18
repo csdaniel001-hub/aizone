@@ -1,5 +1,5 @@
 ---
-title: 'ChatGPT: december 11-én megszűnik a régi hangmód, marad a GPT-Live'
+title: "December 11-én megszűnik a ChatGPT régi hangmódja"
 seo_title: 'ChatGPT hangmód: mi változik december 11-én?'
 date: '2026-11-10'
 vendor: OpenAI
@@ -28,7 +28,9 @@ sources:
 - title: AI News This Week for Small Business, 15 November 2026 (Lilach Bullock)
   url: https://www.lilachbullock.com/ai-news-this-week-for-small-business-15-november-2026/
 ---
-## Mit jelent ez a gyakorlatban?
+December 11-én kivezeti a ChatGPT két régebbi hangmódját az OpenAI. A hangos beszélgetés a júliusban bemutatott GPT-Live modellre költözik, az élő videó és a képernyőmegosztás egyelőre a régi módban marad.
+
+## Mi változik a felhasználóknak?
 
 Ha a ChatGPT-vel beszélgetni szoktál, a legtöbb esetben már most is a GPT-Live válaszol, vagyis a váltást valószínűleg észre sem veszed. A változás azoknak számít, akik kifejezetten a régi hangokat vagy a régi mód viselkedését szerették: december 11. után ezek nem választhatók.
 

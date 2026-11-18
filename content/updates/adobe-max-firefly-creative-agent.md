@@ -1,5 +1,5 @@
 ---
-title: 'Adobe MAX: AI-ügynök a Photoshopban és a Premiere-ben, kész munkafolyamatok a Fireflyban'
+title: "AI-asszisztens kerül a Photoshopba és a Premiere-be, kész munkafolyamatokat kap a Firefly"
 seo_title: 'Adobe MAX 2026: Firefly Quick Actions és Creative Agent'
 date: '2026-11-10'
 vendor: Adobe
@@ -27,7 +27,9 @@ sources:
 - title: AI News This Week for Small Business, 15 November 2026 (Lilach Bullock)
   url: https://www.lilachbullock.com/ai-news-this-week-for-small-business-15-november-2026/
 ---
-## Mit jelent ez a gyakorlatban?
+AI-asszisztenst épít a Creative Cloud asztali programjaiba az Adobe, a Fireflyba pedig előre összerakott munkafolyamatokat, köztük egy termékhirdetés-készítőt. A cég a MAX konferencián mutatta be az újdonságokat, amelyek nagy része béta vagy előzetes változat. Árakat és országokat a közlemény nem tartalmaz.
+
+## Mi változik a munkában?
 
 Kisvállalkozóként a Quick Actions a legérdekesebb: egyetlen termékfotóból hirdetésvázlatot ígér, tervezői tudás nélkül. Ez vázlat, nem kész kampány, de gyorsan megmutatja, merre érdemes elindulni.
 

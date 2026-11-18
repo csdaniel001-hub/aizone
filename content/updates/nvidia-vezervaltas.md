@@ -1,5 +1,5 @@
 ---
-title: 'Vezérváltás az Nvidiánál: lemondott Jensen Huang, ideiglenes vezető áll a cég élén'
+title: "Lemondott Jensen Huang, ideiglenes vezető áll az Nvidia élén"
 seo_title: 'Nvidia vezérváltás: mit jelent az AI-piacnak?'
 date: '2026-11-12'
 vendor: Piac
@@ -27,7 +27,9 @@ sources:
 - title: Nvidia investigates whether CEO Jensen Huang was targeted (AP, KPTV)
   url: https://www.kptv.com/2026/11/09/nvidia-investigates-whether-ceo-jensen-huang-was-targeted-by-chinese-spy-with-whom-he-had-an-affair/
 ---
-## Miért fontos ez?
+Azonnali hatállyal lemondott az Nvidia elnök-vezérigazgatói posztjáról Jensen Huang, jelentette be a cég igazgatótanácsa november 12-én. A vállalatot ideiglenesen Colette Kress pénzügyi igazgató vezeti.
+
+## Miért fontos?
 
 Az Nvidia gyártja azoknak a chipeknek a nagy részét, amelyeken a ChatGPT, a Gemini, a Claude és a legtöbb képgenerátor fut. Jensen Huang 1993-ban társalapítóként indította a céget, és azóta megszakítás nélkül vezette, ezért a távozása az egész AI-iparág számára jelentős esemény.
 

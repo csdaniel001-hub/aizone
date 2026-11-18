@@ -1,5 +1,5 @@
 ---
-title: 'Google Classroom: a tanár már feladathoz rendelheti a Gemini vezetett tanulását'
+title: "Feladathoz rendelheti a tanár a Gemini vezetett tanulását a Classroomban"
 seo_title: 'Google Classroom Guided Learning: mit tud a tanár?'
 date: '2026-11-04'
 vendor: Google
@@ -26,7 +26,9 @@ sources:
 - title: 'Google Workspace Updates: heti összefoglaló, 2026. november 6.'
   url: https://workspaceupdates.googleblog.com/2026/
 ---
-## Miért fontos ez?
+Bármelyik feladathoz hozzáadhatják mostantól a tanárok a Gemini vezetett tanulás módját a Google Classroomban. A mód nem adja meg a megoldást, hanem lépésenként rávezeti a diákot, a tanár pedig látja a beszélgetések összefoglalóját.
+
+## Miért fontos?
 
 A legtöbb tanár félelme az, hogy a diák az AI-val megíratja a házit. Ez a funkció a másik irányból közelít: olyan AI-t ad a diák kezébe, amely szándékosan nem árulja el a megoldást, a tanár pedig látja, hol akadt el a gyerek.
 

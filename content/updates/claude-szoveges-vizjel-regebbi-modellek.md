@@ -1,5 +1,5 @@
 ---
-title: 'Claude: láthatatlan vízjel kerül a régebbi modellek szövegébe is'
+title: "Láthatatlan vízjel kerül a régebbi Claude-modellek szövegébe is"
 seo_title: 'Claude szöveges vízjel: mit jelent, kit érint?'
 date: '2026-11-03'
 vendor: Anthropic
@@ -30,7 +30,9 @@ sources:
 - title: Anthropic will watermark four more Claude models starting November 3 (TutKit)
   url: https://www.tutkit.com/en/news/938-claude-watermark-older-models
 ---
-## Mit jelent ez a gyakorlatban?
+Három korábbi Claude-modell szövegére is kiterjesztette a láthatatlan vízjelet november 3-tól az Anthropic. A jelölés az uniós AI-rendelet miatt készül, és a cég közlése szerint nem köthető személyhez. Kikapcsolni nem lehet.
+
+## Mi változik a szövegben?
 
 Ha a Claude-dal írsz, a szöveg ugyanúgy néz ki, mint eddig. Az Anthropic azt állítja, hogy a belső tesztjeiben a vízjel nem változtatott a szöveg tartalmán, kreativitásán vagy olvashatóságán. A különbség annyi, hogy egy megfelelő kulccsal rendelkező ellenőrző eszköz nagy valószínűséggel meg tudja állapítani, hogy a szöveget Claude írta.
 

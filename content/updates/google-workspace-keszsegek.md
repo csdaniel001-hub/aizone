@@ -1,5 +1,5 @@
 ---
-title: 'Készségek a Google Workspace-ben: a Gemini megjegyzi, hogyan dolgozik a csapat'
+title: "Megjegyzi a Gemini, hogyan dolgozik a csapat: készségek érkeztek a Google Workspace-be"
 seo_title: 'Google Workspace készségek: mi ez, kinek érhető el?'
 date: '2026-11-09'
 vendor: Google
@@ -30,7 +30,9 @@ sources:
 - title: Google Workspace Skills Bring Reusable Gemini Instructions to Apps (Technobezz)
   url: https://www.technobezz.com/news/google-workspace-skills-reusable-gemini-instructions
 ---
-## Mit jelent ez a gyakorlatban?
+November 9-én elindult a készségek bevezetése a Gmailben, a Dokumentumokban, a Diákban, a Drive-ban és a Chatben. A funkció egyelőre csak angolul működik, és a Gemini alkalmazásban készített készségek ide nem szinkronizálódnak.
+
+## Mire jók a készségek?
 
 Ha a csapatod Google Workspace-t használ, a készségekkel egyszer kell leírni, milyen hangnemben válaszoltok az ügyfeleknek, hogyan épül fel egy ajánlat vagy mit tartalmaz a heti jelentés. Utána a Gemini a Gmailben, a Dokumentumokban és a Diákban ugyanazt a mintát követi.
 

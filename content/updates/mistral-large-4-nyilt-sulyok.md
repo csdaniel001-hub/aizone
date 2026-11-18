@@ -1,5 +1,5 @@
 ---
-title: 'Mistral Large 4: letölthető az európai óriásmodell'
+title: "Letölthetővé tette legnagyobb modelljét a Mistral"
 seo_title: 'Mistral Large 4: nyílt súlyú európai AI-modell'
 date: '2026-10-29'
 vendor: Mistral
@@ -31,7 +31,9 @@ sources:
 - title: 'Mistral Large 4 (Le Chonk): Specs, Price, Benchmarks (CellCog)'
   url: https://cellcog.ai/blog/mistral-large-4/
 ---
-## Mit jelent ez a gyakorlatban?
+Letölthetővé tette eddigi legnagyobb modelljét október 29-én a francia Mistral. A Large 4 saját gépeken is futtatható, ami azoknak a szervezeteknek fontos, amelyek nem akarják külső szolgáltatóra bízni az adataikat.
+
+## Kinek fontos?
 
 Hétköznapi felhasználóként közvetlenül semmit: egy ekkora modellt nem lehet laptopon futtatni. A hír azoknak szól, akiknek az adat helye számít. Egy kórház, egy bank, egy hivatal vagy egy ügyvédi iroda sokszor azért nem használ AI-t, mert a dokumentumai nem hagyhatják el a saját rendszerét. Egy letölthető modell ezt a korlátot oldja fel.
 

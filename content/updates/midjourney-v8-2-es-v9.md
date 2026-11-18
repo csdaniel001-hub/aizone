@@ -1,5 +1,5 @@
 ---
-title: "Midjourney: a V8.2 az alapértelmezett, a V9 heteken belül érkezhet"
+title: "A V8.2 lett az alapértelmezett a Midjourney-ben, a V9 heteken belül érkezhet"
 seo_title: "Midjourney V8.2 és V9: hol tartunk most?"
 date: "2026-11-11"
 vendor: Midjourney
@@ -23,7 +23,9 @@ sources:
   - title: "Midjourney V9: megjelenés, Thinking mód és költség (Maverick Frame)"
     url: "https://maverickframe.com/blog/midjourney-latest-version/"
 ---
-## Mit jelent ez a gyakorlatban?
+A V8.2 lett az alapértelmezett modell a Midjourney-ben, új szerkesztőmodellel. A csapat szerint a következő nagy verzió, a V9 harminc napon belül megjelenhet, új alapmodellel.
+
+## Mi változik most?
 
 Ha most kezdesz a Midjourney-vel, nincs teendőd: az alapértelmezett V8.2-t kapod. A korábbi útmutatók egy része elavult, mert a karakter- és stílusreferenciák kezelése megváltozott; ha egy régi parancs nem működik, a hivatalos dokumentációban nézd meg a mostani megfelelőjét.
 
