@@ -32,12 +32,26 @@ eleventyComputed:
 </section>
 {% endif %}{% endfor %}{% endif %}
 
+{% if hub.phases %}
+<section class="section section--ruled hub-phases" aria-label="Egy projekt menete">
+  <div class="section-head" data-label="Projekt menete"><h2>Egy projekt, <span class="h-dim">az első hívástól az ajánlatig</span></h2><a href="/gyujtemenyek/ugynoksegeknek/">Teljes válogatás</a></div>
+  <ol class="hp-steps">
+    {% for ph in hub.phases %}<li class="hp-step">
+      <p class="hp-n" aria-hidden="true">{{ '0' ~ loop.index }}</p>
+      <h3>{{ ph.title }}</h3>
+      <p class="hp-t">{{ ph.text }}</p>
+      <ul>{% for sl in ph.prompts %}{% for p in library.prompts %}{% if p.slug == sl %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+    </li>{% endfor %}
+  </ol>
+</section>
+{% endif %}
+
 <section class="section section--ruled">
   <div class="section-head" data-label="Eszközök"><h2>Eszközök, <span class="h-dim">amikhez visszajársz</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
   <div class="cards nw-cards">{% for slug in hub.kits %}{% for k in kits %}{% if k.slug == slug %}{{ ui.kitcard(k) }}{% endif %}{% endfor %}{% endfor %}</div>
 </section>
 
-{% set hp = [] %}{% for p in library.prompts %}{% if p.category in hub.cats %}{% set hp = (hp.push(p), hp) %}{% endif %}{% endfor %}
+{% set hp = [] %}{% if hub.prompts %}{% for sl in hub.prompts %}{% for p in library.prompts %}{% if p.slug == sl %}{% set hp = (hp.push(p), hp) %}{% endif %}{% endfor %}{% endfor %}{% else %}{% set hp = [] %}{% for p in library.prompts %}{% if p.category in hub.cats %}{% set hp = (hp.push(p), hp) %}{% endif %}{% endfor %}{% endif %}
 <section class="section section--ruled">
   <div class="section-head" data-label="Promptok"><h2>Kész promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
   <div class="cards">{% for p in hp | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>

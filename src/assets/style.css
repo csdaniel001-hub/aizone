@@ -2533,3 +2533,25 @@ main:has(.hub-hero){counter-reset:sec 1}
 .brand:hover .lg-chev,.top-brand:hover .lg-chev,.brand:focus-visible .lg-chev,.top-brand:focus-visible .lg-chev{transform:translateX(45px)}
 .brand:hover .lg-caret,.top-brand:hover .lg-caret{animation-duration:.5s}
 @media (prefers-reduced-motion:reduce){.lg-chev{transition:none}}
+
+/* Rovat: egy projekt menete szakaszonként (Ügynökségeknek) */
+.hp-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.hp-step{display:grid;grid-template-columns:3rem 13rem 1fr;gap:.4rem 1.2rem;align-items:start;padding:1.15rem 1.3rem;background:#16161B;color:#C5C6CE;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+.hp-step:nth-child(even){background:#fff;color:#41444F}
+.hp-n{margin:.15rem 0 0;font:800 .9rem/1 var(--display);letter-spacing:.12em;color:#EC5800}
+.hp-step h3{margin:0 0 .3rem;font:800 1.15rem/1.15 var(--display);color:#fff;text-transform:none}
+.hp-step:nth-child(even) h3{color:#0E0F14}
+.hp-t{grid-column:2;margin:0;font-size:.84rem;line-height:1.45;color:#8D8F9B}
+.hp-step h3{grid-column:2;grid-row:1}
+.hp-step ul{grid-column:3;grid-row:1/span 2;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.hp-step li a{display:inline-block;padding:.45rem .7rem;font:600 .82rem/1.25 var(--display);color:#E6E7EC;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.hp-step:nth-child(even) li a{color:#1B1C22;background:#F3F4F7;border-color:rgba(14,16,26,.08)}
+.hp-step li a:hover{border-color:#EC5800;color:#EC5800}
+@media (max-width:900px){.hp-step{grid-template-columns:2.4rem 1fr}.hp-step ul{grid-column:1/-1;grid-row:auto;margin-top:.7rem}.hp-n{grid-row:1}}
+.hp-step{grid-template-rows:auto 1fr}.hp-t{align-self:start}
+/* Négy rovat: bevezető felül, alatta a négy kártya egy sorban (keskenyebb sávban kettesével) */
+.hub-split{grid-template-columns:1fr}
+.hub-intro p{max-width:60ch}
+.hub-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px) and (min-width:701px){.hub-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hub-card strong{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
