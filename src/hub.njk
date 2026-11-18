@@ -13,7 +13,6 @@ eleventyComputed:
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: hub.title, url: '/' + hub.slug + '/' }], site.url) }}
 <header class="hub-hero">
-  {{ ui.hud() }}
   <p class="sec-no"><span>{{ hub.title }}</span><i></i><b>/ 01</b></p>
   <h1>{{ hub.h1 }} <span class="h-dim">{{ hub.h1dim }}</span></h1>
   <p class="lead">{{ hub.lead }}</p>

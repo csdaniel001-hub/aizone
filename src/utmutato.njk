@@ -12,7 +12,6 @@ permalink: "{{ g.url }}"
 {{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }, { name: g.area.title, url: g.area.url }, { name: g.title, url: g.url }], site.url) }}
 <article>
   <header class="art-head">
-  {{ ui.hud() }}
   <h1>{{ g.title }}</h1>
   <p class="lead">{{ g.summary }}</p>
   <p class="gp-where"><a href="{{ g.area.url }}">{{ g.area.title }}</a><span>{{ g.pos }}. lépés a {{ g.total }}-ból</span><span class="gp-dots" aria-hidden="true">{% for x in g.area.items %}<i{% if loop.index == g.pos %} class="on"{% elif loop.index < g.pos %} class="done"{% endif %}></i>{% endfor %}</span></p>

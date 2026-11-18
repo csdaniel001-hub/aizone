@@ -13,7 +13,6 @@ eleventyComputed:
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }, { name: a.title, url: a.url }], site.url) }}
 <header class="hub-hero">
-  {{ ui.hud() }}
   <p class="sec-no"><span>Olvasási útvonal</span><i></i><b>{{ a.items.length }} útmutató</b></p>
   <h1>{{ a.title }}</h1>
   <p class="lead">{{ a.short }}</p>
