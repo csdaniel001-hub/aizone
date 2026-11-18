@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { md, PLACEHOLDER } from './lib/content.js';
 
 const fold = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -8,7 +10,8 @@ export default function (config) {
   config.addPassthroughCopy({ 'src/admin': 'admin' });
   config.addPassthroughCopy({ 'node_modules/qrcode-generator/dist/qrcode.js': 'assets/qrcode.js' });
   config.addPassthroughCopy({ 'src/apple-touch-icon.png': 'apple-touch-icon.png', 'src/favicon.ico': 'favicon.ico' });
-  config.addGlobalData('buildId', Date.now().toString(36));
+  // the version tag only changes when style.css or app.js changes, so an unrelated edit does not re-upload every page
+  config.addGlobalData('buildId', createHash('sha1').update(readFileSync('src/assets/style.css')).update(readFileSync('src/assets/app.js')).digest('hex').slice(0, 8));
   config.addPassthroughCopy({ 'src/htaccess.txt': '.htaccess' });
   config.addPassthroughCopy({ 'src/53c37978aa233605188d17ec176c0842.txt': '53c37978aa233605188d17ec176c0842.txt' }); // IndexNow-kulcs, lásd lib/indexnow.js
   for (const f of ['inter-latin-wght-normal.woff2', 'inter-latin-ext-wght-normal.woff2']) {

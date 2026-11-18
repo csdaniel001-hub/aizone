@@ -49,7 +49,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 </defs></svg>
 <div class="app">
   <aside class="sidebar" id="menu" aria-label="Oldalmenü">
-    <a class="brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo() }}</a>
+    <a class="brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo("brand") }}</a>
     <nav aria-label="Fő navigáció">
       <ul class="side-nav">
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
@@ -92,7 +92,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   <div class="main-col">
     <header class="topbar">
       <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Menü: témák és eszközök">{{ ui.icon('menu') }}<span class="menu-btn-label">Menü</span></button>
-      <a class="top-brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo() }}</a>
+      <a class="top-brand" href="/" aria-label="{{ site.name }} főoldal">{{ ui.logo("top") }}</a>
       <form class="top-search" action="/promptok/" method="get" role="search" data-side-search>
         <label><span class="sr">Keresés a promptok között</span><input type="search" name="q" placeholder="Keresés: e-mail, képlet, vizsga…   ( / )" autocomplete="off"></label>{{ ui.icon('search') }}
         <div class="search-drop" data-search-drop hidden></div>
@@ -114,7 +114,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     {{ ui.adslot('footer_above', library.ads, site.url, pageType, adCategory) }}
     <footer class="wrap site-foot"><div class="site-footer">
       <p class="foot-tab"><b>/ AIZONE.HU</b></p>
-      <div class="foot-brand">{{ ui.logo() }}</div>
+      <div class="foot-brand">{{ ui.logo("foot") }}</div>
       <p class="foot-lead"><strong>{{ site.name }}</strong>. {{ site.tagline }}. Független gyűjtemény, nem áll kapcsolatban a felsorolt AI-szolgáltatókkal.</p>
       {% if site.facebook %}<p class="foot-social"><a href="{{ site.facebook }}" rel="noopener me" target="_blank">Kövess minket a Facebookon <span aria-hidden="true">↗</span></a></p>{% endif %}
       <nav class="footer-cols" aria-label="Lábléc">
