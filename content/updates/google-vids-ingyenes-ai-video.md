@@ -44,4 +44,4 @@ Mivel a keret szűk, ne a generálásnál kísérletezz, hanem előtte:
 2. **Készíts jó kiindulóképet.** A referenciaképből készült videó minősége a képen múlik; a [termékfotó webshopba](/promptok/termekfoto-webshopba/) prompt ehhez ad alapot.
 3. **Egy klip, egy üzenet.** Tizenöt másodpercbe egyetlen gondolat fér bele.
 
-Valódi, felismerhető emberről csak az ő beleegyezésével készíts videót, és jelöld, ha a tartalom AI-val készült.
+Valódi, felismerhető emberről csak az ő beleegyezésével készíts videót, és jelöld, ha a tartalom AI-jal készült.

@@ -30,7 +30,7 @@ Bármelyik feladathoz hozzáadhatják mostantól a tanárok a Gemini vezetett ta
 
 ## Miért fontos?
 
-A legtöbb tanár félelme az, hogy a diák az AI-val megíratja a házit. Ez a funkció a másik irányból közelít: olyan AI-t ad a diák kezébe, amely szándékosan nem árulja el a megoldást, a tanár pedig látja, hol akadt el a gyerek.
+A legtöbb tanár félelme az, hogy a diák az AI-jal megíratja a házit. Ez a funkció a másik irányból közelít: olyan AI-t ad a diák kezébe, amely szándékosan nem árulja el a megoldást, a tanár pedig látja, hol akadt el a gyerek.
 
 ## Mire használható?
 
@@ -42,4 +42,4 @@ A Google szerint elakadásnál matematikai és természettudományos feladatokba
 - **Rendszergazdai beállítás kell hozzá.** Ha az iskolában nincs bekapcsolva a Gemini a tanároknak és a diákoknak, a funkció nem jelenik meg.
 - **Az összefoglaló nem osztályzat.** Az AI által írt áttekintés jó kiindulópont, de a diák tudását te ítéled meg.
 
-Ha az iskolátok nem használ Classroomot, hasonló rávezető beszélgetést bármelyik csevegő AI-val el lehet érni: a [házi feladat megértése](/promptok/hazi-feladat-megertese/) prompt kifejezetten azt kéri, hogy az AI ne oldja meg a feladatot a diák helyett.
+Ha az iskolátok nem használ Classroomot, hasonló rávezető beszélgetést bármelyik csevegő AI-jal el lehet érni: a [házi feladat megértése](/promptok/hazi-feladat-megertese/) prompt kifejezetten azt kéri, hogy az AI ne oldja meg a feladatot a diák helyett.

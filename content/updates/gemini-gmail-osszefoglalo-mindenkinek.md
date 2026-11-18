@@ -39,4 +39,4 @@ Ha céges Gmailt használsz, a következő napokban megjelenhet egy összefoglal
 
 ## Ha nem Gmailt használsz
 
-Ugyanezt bármelyik csevegő AI-val megcsinálhatod, ha bemásolod a levélváltást: az [e-mail-lánc összefoglalása](/promptok/email-lanc-osszefoglalasa/) prompt külön kéri a határidőket és a nyitott kérdéseket, a [kényes e-mail megírása](/promptok/kenyes-email-megirasa/) pedig a nehezebb válaszoknál segít. Bemásolás előtt töröld a levelekből a személyes adatokat.
+Ugyanezt bármelyik csevegő AI-jal megcsinálhatod, ha bemásolod a levélváltást: az [e-mail-lánc összefoglalása](/promptok/email-lanc-osszefoglalasa/) prompt külön kéri a határidőket és a nyitott kérdéseket, a [kényes e-mail megírása](/promptok/kenyes-email-megirasa/) pedig a nehezebb válaszoknál segít. Bemásolás előtt töröld a levelekből a személyes adatokat.

@@ -39,7 +39,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     faq: [
       { q: 'Magyarul vagy angolul írjam a képpromptot?', a: 'A legtöbb képgenerátor angolul pontosabb, főleg a stílus, a fény és a kamera leírásánál. A magyar is működik, de összetett kérésnél érdemes angolra fordítani. A Magyarul vagy angolul promptolj? útmutató részletesen összeveti a kettőt.' },
       { q: 'Hogyan lesz ugyanaz a szereplő minden képen?', a: 'Előbb egy karakterlapot kell készíteni a szereplőről több nézetből, és azt referenciaként használni minden további képhez, szóról szóra azonos leírással. Az egységes képsorozat útmutató lépésenként mutatja be.' },
-      { q: 'Felhasználhatom üzleti célra az AI-val készült képet?', a: 'Ez a képgenerátor felhasználási feltételein és a felhasználás módján múlik, és egyes platformok jelölést is előírnak. Az AI-képek a marketingben útmutató összefoglalja a szabályokat. Ez nem jogi tanácsadás.' },
+      { q: 'Felhasználhatom üzleti célra az AI-jal készült képet?', a: 'Ez a képgenerátor felhasználási feltételein és a felhasználás módján múlik, és egyes platformok jelölést is előírnak. Az AI-képek a marketingben útmutató összefoglalja a szabályokat. Ez nem jogi tanácsadás.' },
     ],
     guides: ['kepgeneralo-prompt-felepitese', 'profi-kepgeneralas-munkafolyamat', 'fotorealisztikus-marketingkepek-ai-val', 'egyseges-kepsorozat-ai-val', 'sajat-foto-atalakitasa-ai-val', 'fotok-feljavitasa-ai-jal', 'ai-kepek-a-marketingben-jogok-jeloles'],
   },

@@ -180,7 +180,7 @@ Ez a rész nem jogi tanácsadás, eladás előtt kérdezz szakértőt.
 - **Túl sok szöveg egy oldalon.** Ha egy 3 éves fészkelődik, mielőtt lapozhatnál, rövidíts.
 - **Nincs felolvasási próba.** A szemmel olvasott szöveg mást mutat, mint a felolvasott.
 - **Mindenki más az illusztrációkon.** Karakterlap és referencia nélkül a képgenerátor minden oldalon új medvét rajzol.
-- **Elfogadod az első változatot.** Az első szöveg kiindulópont. A jó könyvek szerkesztéssel lesznek jók, ez AI-val sincs másképp.
+- **Elfogadod az első változatot.** Az első szöveg kiindulópont. A jó könyvek szerkesztéssel lesznek jók, ez AI-jal sincs másképp.
 
 ## Gyorslista
 

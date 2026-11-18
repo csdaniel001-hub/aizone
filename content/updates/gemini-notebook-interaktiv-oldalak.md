@@ -46,4 +46,4 @@ Eddig a Notebook összefoglalót, kérdéssort vagy hanganyagot készített a fo
 - **Személyes és üzleti adat:** mielőtt megosztasz egy kimutatást, gondold végig, ki láthatja a linket.
 - **Magyar nyelv:** a bejelentés nem sorolja fel a támogatott nyelveket. Ha kipróbálod, magyar forrásokkal és magyar kéréssel érdemes tesztelni.
 
-Ha saját kezűleg építenél hasonlót más AI-val, a [Saját játék egy promptból](/gyujtemenyek/sajat-jatek/) válogatás promptjai ugyanerre az elvre épülnek: a te adataidból egyetlen megnyitható fájl készül.
+Ha saját kezűleg építenél hasonlót más AI-jal, a [Saját játék egy promptból](/gyujtemenyek/sajat-jatek/) válogatás promptjai ugyanerre az elvre épülnek: a te adataidból egyetlen megnyitható fájl készül.

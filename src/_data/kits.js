@@ -150,7 +150,7 @@ export default [
     text: 'Műfaj, korszak, hangulat, tempó, hangszerek és ének kattintással, kész angol stílusleírás a Suno Style mezőjébe.',
     hint: 'A stílusleírást kattintással is összerakhatod, angolul, ahogy a Suno érti.',
     prompts: [], cats: ['zene'] },
-  { slug: 'logo-prompt', line: 'Logóötlet AI-val', short: 'Logóprompt', title: 'Logóprompt', icon: 'spark', isNew: true,
+  { slug: 'logo-prompt', line: 'Logóötlet AI-jal', short: 'Logóprompt', title: 'Logóprompt', icon: 'spark', isNew: true,
     text: 'Iparág, logótípus, stílus, színek és hangulat kattintással, kész prompt egy eredeti, kicsiben is működő logóhoz.',
     hint: 'A logó leírását kattintással is összerakhatod, kész képgeneráló prompttal.',
     prompts: ['logootletek-vazlat'] },
