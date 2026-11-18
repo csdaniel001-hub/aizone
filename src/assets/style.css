@@ -2555,3 +2555,8 @@ main:has(.hub-hero){counter-reset:sec 1}
 .hub-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px) and (min-width:701px){.hub-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hub-card strong{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+
+/* keskenyebb oldal: a tartalom ne fusson szét széles kijelzőn */
+.app{max-width:1440px}
+@media (min-width:1700px){.app{max-width:1560px;grid-template-columns:256px minmax(0,1fr) 310px}}
+[data-theme=light] .pitch h1{font-size:clamp(2.2rem,3.7vw,3.1rem)}
