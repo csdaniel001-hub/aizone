@@ -12,7 +12,7 @@ permalink: "{{ p.url }}"
 {{ ui.crumbs([{ name: 'Promptkönyvtár', url: '/promptok/' }, { name: p.cat.title, url: p.cat.url }, { name: p.title, url: p.url }], site.url) }}
 <article class="prompt-page">
   <header>
-    <h1>{{ p.title }}</h1>
+    <h1>{{ p.title | nobreak | safe }}</h1>
     <p class="lead">{{ p.summary }}</p>
     <p class="meta-row"><a href="{{ p.cat.url }}">{{ p.cat.title }}</a><span class="level level--{{ p.level }}">{{ p.levelName }}</span><span>Ajánlott eszközök: {% for t in p.toolList %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% if p.tested and p.tested.length %}<span class="tested">Kipróbálva: {{ p.tested | join(", ") }}</span>{% endif %}<span>Frissítve: <time datetime="{{ p.updated }}">{{ p.updated | huDate }}</time></span><button type="button" class="fav" data-fav="{{ p.slug }}" aria-pressed="false">Mentés</button></p>
   </header>

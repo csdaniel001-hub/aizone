@@ -45,7 +45,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   <div class="feature-in" data-slide{% if not loop.first %} hidden{% endif %}>
     <div class="feature-bg" data-typer aria-hidden="true">{{ p.prompt | markPrompt | safe }}</div>
     <script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script>
-    <h2><a href="{{ p.url }}">{{ p.title }}</a></h2>
+    <h2><a href="{{ p.url }}">{{ p.title | nobreak | safe }}</a></h2>
     <p class="feature-sum">{{ p.summary | clip(150) }}</p>
     <p class="feature-by"><span>Kitöltés nélkül is másolható</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
     <p class="feature-actions"><a class="feature-go" href="{{ p.url }}">Megnézem a promptot <i aria-hidden="true">→</i></a></p>

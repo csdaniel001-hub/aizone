@@ -11,7 +11,7 @@ permalink: "{{ u.url }}"
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'AI hírek', url: '/ai-ujdonsagok/' }, { name: u.title, url: u.url }], site.url) }}
 <article>
-  <h1>{{ u.title }}</h1>
+  <h1>{{ u.title | nobreak | safe }}</h1>
   <p class="meta-row">{% if u.vendorPage %}<a href="{{ u.vendorPage.url }}">{{ u.vendor }} hírek</a>{% else %}<span>{{ u.vendor }}</span>{% endif %}<span>Megjelent: <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></span>{% if u.toolObj %}<a href="{{ u.toolObj.url }}">{{ u.toolObj.name }} promptok</a>{% endif %}{% if u.updated and u.updated != u.date %}<span>Frissítve: <time datetime="{{ u.updated }}">{{ u.updated | huDate }}</time></span>{% endif %}</p>
   {% if u.leadHtml %}<div class="lead news-lead">{{ u.leadHtml | safe }}</div>{% else %}<p class="lead">{{ u.summary }}</p>{% endif %}
   {% if u.availability %}<p class="avail"><strong>Kinek érhető el?</strong> {{ u.availability }}</p>{% endif %}

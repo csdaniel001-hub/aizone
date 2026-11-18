@@ -25,6 +25,8 @@ export default function (config) {
   config.addFilter('fold', fold);
   // 2026-11-12 -> 2026. november 12.
   const MONTHS = ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];
+  // keep hyphenated words (e-mail, AI-jal) on one line in big headings, so "E-" never ends a line
+  config.addFilter('nobreak', (s) => esc(s).replace(/[^\s]*\S-\S[^\s]*/g, (w) => `<span class="nw">${w}</span>`));
   config.addFilter('huDate', (s) => { const m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[1]}. ${MONTHS[+m[2] - 1]} ${+m[3]}.` : s; });
   // Meta descriptions: cut at a sentence or word boundary so search results never truncate mid-word.
   config.addFilter('metaDesc', (s) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= 155) return s; const cut = s.slice(0, 155); const dot = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf(': ')); return dot > 90 ? cut.slice(0, dot + 1).replace(/:$/, '.') : cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'; });
