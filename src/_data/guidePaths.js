@@ -32,16 +32,16 @@ Ez az útvonal hat útmutatóból áll, és érdemes sorrendben végigmenni rajt
     short: 'A jó képprompttól az egységes sorozaton át a felhasználási jogokig.',
     page: true,
     seoTitle: 'AI képgenerálás: útmutatók lépésről lépésre',
-    description: 'AI képgenerálás magyarul, sorrendben: képprompt felépítése, profi munkafolyamat, fotorealisztikus képek, egységes sorozat, saját fotó átalakítása, jogok és jelölés.',
+    description: 'AI képgenerálás magyarul, sorrendben: képprompt, profi munkafolyamat, fotorealisztikus képek, egységes sorozat, saját fotó átalakítása és javítása, jogok.',
     intro: `Egy szép AI-képet ma bárki tud készíteni. Olyat, amilyet előre elképzeltél, és amely egy sorozatban, egy hirdetésben vagy egy könyvben is megállja a helyét, már kevesebben. A különbség nem a képgenerátoron múlik, hanem azon, hogyan írod le a képet, és milyen sorrendben dolgozol.
 
-Ez az útvonal hat útmutatóból áll. Az első a képprompt felépítését mutatja meg: téma, kamera, fény, stílus. A következők a teljes munkafolyamatot, a fotószerű marketingképeket, a következetes képsorozatot és a saját fotó átalakítását veszik sorra. Az utolsó arról szól, mire használhatod a kész képet, és mikor kell jelölnöd, hogy AI készítette.`,
+Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését mutatja meg: téma, kamera, fény, stílus. A következők a teljes munkafolyamatot, a fotószerű marketingképeket, a következetes képsorozatot, a saját fotó átalakítását és a régi vagy gyenge fotók feljavítását veszik sorra. Az utolsó arról szól, mire használhatod a kész képet, és mikor kell jelölnöd, hogy AI készítette.`,
     faq: [
       { q: 'Magyarul vagy angolul írjam a képpromptot?', a: 'A legtöbb képgenerátor angolul pontosabb, főleg a stílus, a fény és a kamera leírásánál. A magyar is működik, de összetett kérésnél érdemes angolra fordítani. A Magyarul vagy angolul promptolj? útmutató részletesen összeveti a kettőt.' },
       { q: 'Hogyan lesz ugyanaz a szereplő minden képen?', a: 'Előbb egy karakterlapot kell készíteni a szereplőről több nézetből, és azt referenciaként használni minden további képhez, szóról szóra azonos leírással. Az egységes képsorozat útmutató lépésenként mutatja be.' },
       { q: 'Felhasználhatom üzleti célra az AI-val készült képet?', a: 'Ez a képgenerátor felhasználási feltételein és a felhasználás módján múlik, és egyes platformok jelölést is előírnak. Az AI-képek a marketingben útmutató összefoglalja a szabályokat. Ez nem jogi tanácsadás.' },
     ],
-    guides: ['kepgeneralo-prompt-felepitese', 'profi-kepgeneralas-munkafolyamat', 'fotorealisztikus-marketingkepek-ai-val', 'egyseges-kepsorozat-ai-val', 'sajat-foto-atalakitasa-ai-val', 'ai-kepek-a-marketingben-jogok-jeloles'],
+    guides: ['kepgeneralo-prompt-felepitese', 'profi-kepgeneralas-munkafolyamat', 'fotorealisztikus-marketingkepek-ai-val', 'egyseges-kepsorozat-ai-val', 'sajat-foto-atalakitasa-ai-val', 'fotok-feljavitasa-ai-jal', 'ai-kepek-a-marketingben-jogok-jeloles'],
   },
   {
     slug: 'munka-es-tanulas',
