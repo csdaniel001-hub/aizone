@@ -7,42 +7,52 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }], site.url) }}
-{% set first = library.guideStart %}
 <header class="hub-hero">
+  {{ ui.hud() }}
   <p class="sec-no"><span>Tudástár</span><i></i><b>/ 01</b></p>
   <h1>AI útmutatók <span class="h-dim">lépésről lépésre</span></h1>
   <p class="lead">Rövid, gyakorlati cikkek arról, hogyan kapsz jobb választ az AI-tól: promptírás, képgenerálás, ellenőrzés és adatvédelem. Mindegyik végén kipróbálható promptokat találsz.</p>
 </header>
-<section class="band" aria-label="Ezzel érdemes kezdeni">
-  <p class="band-tab"><b>/ 02</b><span>Kezdd itt</span></p>
-  <a class="band-in" href="{{ first.url }}">
-    <span class="band-meta">{{ first.minutes }} perc olvasás</span>
-    <strong class="band-title">{{ first.title }}</strong>
-    <span class="band-sum">{{ first.summary }}</span>
-    <span class="band-go">Elolvasom <i aria-hidden="true">→</i></span>
-    <span class="band-lines" aria-hidden="true"></span>
-  </a>
+{% set vis = {
+  'promptiras-alapok': 'bt--hero',
+  'kepgeneralas': 'bt--tall bt--light',
+  'megbizhatosag': 'bt--std bt--light',
+  'munka-es-tanulas': 'bt--std',
+  'epits-ai-jal': 'bt--std',
+  'csalad-es-mindennapok': 'bt--std bt--light'
+} %}
+{% set imgs = {
+  'promptiras-alapok': { src: '/assets/figurak/utmutato-alapok', w: 420, h: 1262, sm: 260, fit: 'fig' },
+  'kepgeneralas': { src: '/assets/utmutatok/tema-kepgeneralas', w: 800, h: 600, sm: 420, fit: 'photo' }
+} %}
+<p class="sec-no sec-no--row hub-label"><b>/ 02</b><span>Témák és olvasási útvonalak</span><i></i></p>
+<section class="bt-wrap" aria-label="Témák és olvasási útvonalak">
+  <div class="bt">
+  {% for a in library.guideAreas %}
+    {% set mins = 0 %}{% for g in a.items %}{% set mins = mins + g.minutes %}{% endfor %}
+    {% set v = vis[a.slug] or 'bt--std' %}
+    <section class="bt-card {{ v }}" id="{{ a.slug }}" aria-labelledby="bt-{{ a.slug }}">
+      {% set img = imgs[a.slug] %}
+      <div class="bt-art{% if img %} has-img{% endif %}" aria-hidden="true">{% if img %}<img class="is-{{ img.fit }}" src="{{ img.src }}-k.webp" srcset="{{ img.src }}-k.webp {{ img.sm }}w, {{ img.src }}.webp {{ img.w }}w" sizes="(max-width: 640px) 90vw, 260px" alt="" width="{{ img.w }}" height="{{ img.h }}" loading="lazy" decoding="async">{% else %}<span>Kép helye</span>{% endif %}</div>
+      <div class="bt-body">
+        <p class="bt-code"><span>Modul {{ '0' ~ loop.index }}</span>{% if 'bt--hero' in v %}<b>Kezdd itt</b>{% endif %}</p>
+        <h2 id="bt-{{ a.slug }}">{{ a.title }}</h2>
+        <p class="bt-short">{{ a.short }}</p>
+        <div class="bt-meter" aria-hidden="true"><span class="bt-seg">{% for g in a.items %}<i></i>{% endfor %}</span><span class="bt-num"><b>{{ a.items.length }}</b> útmutató</span><span class="bt-num"><b>{{ mins }}</b> perc</span></div>
+        <ol class="bt-list">
+          {% for g in a.items %}<li><a href="{{ g.url }}"><span class="bt-n" aria-hidden="true">{{ '0' ~ loop.index }}</span><span class="bt-t">{{ g.title.split(':')[0] }}</span><span class="bt-arr" aria-hidden="true">›</span></a></li>{% endfor %}
+        </ol>
+        {% if a.alsoItems.length %}<p class="bt-also">Ide is tartozik: {% for g in a.alsoItems %}<a href="{{ g.url }}">{{ g.title.split(':')[0] }}</a>{% endfor %}</p>{% endif %}
+        <p class="bt-foot"><a class="bt-go" href="{{ a.items[0].url }}">{{ 'Kezdd az 1. lépéssel' if 'bt--hero' in v else 'Indítás' }}</a>{% if a.page %}<a class="bt-page" href="{{ a.url }}">Témaoldal</a>{% endif %}</p>
+      </div>
+    </section>
+  {% endfor %}
+  </div>
 </section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
 <p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Legfrissebb</span><i></i></p>
 <div class="cards nw-cards">
   {% for g in library.guides | limit(3) %}{{ ui.guidecard(g, loop.first) }}{% endfor %}
-</div>
-<p class="sec-no sec-no--row hub-label ga-label"><b>/ 04</b><span>Témák és olvasási útvonalak</span><i></i></p>
-<div class="ga-grid">
-{% for a in library.guideAreas %}
-  <section class="ga" id="{{ a.slug }}" aria-labelledby="ga-{{ a.slug }}">
-    <header class="ga-head">
-      <h2 id="ga-{{ a.slug }}">{% if a.page %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</h2>
-      <p>{{ a.short }}</p>
-    </header>
-    <ol class="ga-path">
-      {% for g in a.items %}<li><a href="{{ g.url }}"><span class="ga-n" aria-hidden="true">{{ loop.index }}</span><span class="ga-t"><strong>{{ g.title }}</strong>{% if loop.first %}<em>Ezzel kezdd, {{ g.minutes }} perc</em>{% else %}<em>{{ g.minutes }} perc</em>{% endif %}</span></a></li>{% endfor %}
-    </ol>
-    {% if a.alsoItems.length %}<p class="ga-also">Ide is tartozik: {% for g in a.alsoItems %}<a href="{{ g.url }}">{{ g.title }}</a>{% endfor %}</p>{% endif %}
-    {% if a.page %}<a class="ga-more" href="{{ a.url }}">Az útvonal saját oldala</a>{% endif %}
-  </section>
-{% endfor %}
 </div>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI útmutatók","url":"{{ site.url }}/utmutatok/","inLanguage":"hu"}</script>

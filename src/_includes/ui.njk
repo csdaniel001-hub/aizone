@@ -203,3 +203,11 @@
   <div class="k-term"><span class="k-lbl">› Style</span><span class="k-code" lang="en">{{ t.style }}<i class="k-caret"></i></span></div>
   <div class="k-acts"><button type="button" class="k-btn" data-copy-gen="{{ t.style }}">Prompt másolása</button></div>
 </article>{% endmacro %}
+
+{# Halvány áramköri vonalak a címek mögött jobbra (díszítés). Két vonalon néha narancs impulzus fut végig. #}
+{% macro hud() %}<span class="hud" aria-hidden="true"><svg viewBox="0 0 420 240" width="420" height="240" preserveAspectRatio="xMaxYMin meet" focusable="false">
+<g fill="none" stroke="rgba(14,16,26,.09)" stroke-width="1"><path d="M420 30H350L330 50H300"/><path d="M420 140H390L370 160H340"/><path d="M420 182H380L364 198"/><path d="M420 90H366L356 100"/></g>
+<g fill="none" stroke="rgba(14,16,26,.26)" stroke-width="1.3" stroke-linejoin="miter"><path d="M420 16H304L284 36H186"/><path d="M420 42H334L304 72H236"/><path d="M420 74L394 100H334L322 112"/><path d="M420 124H374L342 156H258"/><path d="M420 154L402 172V212L390 224"/><path d="M420 196H360L336 220H282"/><path d="M420 104H404L392 116"/><path d="M356 0V8L338 26H300"/></g>
+<circle cx="186" cy="36" r="3.2" fill="none" stroke="rgba(14,16,26,.38)" stroke-width="1.3"/><circle cx="236" cy="72" r="2.8" fill="rgba(14,16,26,.42)"/><circle cx="322" cy="112" r="3.2" fill="none" stroke="rgba(14,16,26,.38)" stroke-width="1.3"/><circle cx="258" cy="156" r="2.8" fill="rgba(14,16,26,.42)"/><circle cx="390" cy="224" r="3.2" fill="none" stroke="rgba(14,16,26,.38)" stroke-width="1.3"/><circle cx="282" cy="220" r="2.8" fill="rgba(14,16,26,.42)"/><circle cx="392" cy="116" r="2.8" fill="rgba(14,16,26,.42)"/><circle cx="300" cy="26" r="2.8" fill="rgba(14,16,26,.42)"/>
+<g fill="none" stroke="#EC5800" stroke-width="1.8" stroke-linecap="round"><path class="hud-p1" pathLength="100" d="M420 42H334L304 72H236"/><path class="hud-p2" pathLength="100" d="M420 124H374L342 156H258"/></g>
+</svg></span>{% endmacro %}
