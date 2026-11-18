@@ -3,7 +3,7 @@ title: "Weblap építése Claude-dal: az ötlettől az élő oldalig"
 seo_title: "Weblap készítése Claude-dal: teljes útmutató"
 summary: "Tervezés, első változat, feltöltés, saját .hu domain, és egy oldal, amit később Claude frissít helyetted. Lépésenként, példapromptokkal és valódi mintaoldallal."
 date: "2026-11-17"
-updated: "2026-11-17"
+updated: "2026-11-18"
 minutes: 15
 order: 16
 toc: true
@@ -11,7 +11,7 @@ related: [honlap-felepitese-es-menuje, kezdolap-szovege-vallalkozasnak, kapcsola
 ---
 Ez az útmutató végigvisz a teljes úton: az ötlettől addig, hogy az oldalad a saját címeden bárkinek megnyílik, és ha szeretnéd, addig is, hogy utána egy mondattal frissíttesd Claude-dal. Programozni nem kell hozzá. A kódot Claude írja, neked a döntéseket kell meghoznod, és tudnod kell, mit kérj. A leírás a 2026. novemberi állapotot követi.
 
-A példában egy kitalált vállalkozás, a gödöllői Bori Kertműhely kap bemutatkozó oldalt. A kész mintaoldalt [élőben is megnézheted](/assets/peldak/kertepites-mintaoldal.html).
+A példában egy kitalált vállalkozás, a gödöllői Bori Kertműhely kap bemutatkozó oldalt. A kész mintaoldalt [élőben is megnézheted](/assets/peldak/kertepites-mintaoldal.html), az [első, egyszerűbb változatával](/assets/peldak/kertepites-mintaoldal-elso.html) együtt.
 
 ## Melyik utat válaszd?
 
@@ -54,7 +54,7 @@ Két helyen dolgozhatsz, mindkettő működik az ingyenes csomagban is:
 - **Chatben.** Kéred, és Claude a beszélgetés mellett megmutatja a kész oldalt. Ha ez nem jelenik meg, nézd meg a Beállítások > Képességek alatt, hogy be van-e kapcsolva a fájlok készítése és szerkesztése: az Anthropic súgója szerint enélkül nem készülnek artifactok.
 - **A Design sablonnal.** Az Artifacts fülön a Design sablon vizuális vásznat ad, ahol az elemeket kézzel is igazíthatod. Ez akkor jó, ha a látványon sokat csiszolnál.
 
-A Bori Kertműhely oldala ezzel a kéréssel készült. Írd át a részleteket a sajátodra:
+A Bori Kertműhely oldalának első változata ezzel a kéréssel készült. Írd át a részleteket a sajátodra:
 
 > Készíts egyoldalas bemutatkozó weboldalt az alábbi szöveggel egy gödöllői kertépítő vállalkozásnak. Követelmények:
 > - egyetlen index.html fájl, a CSS is benne legyen, külső keretrendszer nélkül
@@ -71,9 +71,9 @@ Színekhez a [Színpaletta](/szinpaletta/), logóötlethez a [Logó-prompt](/log
 
 ## 4. Nézd meg az eredményt, és finomítsd
 
-[![A Bori Kertműhely mintaoldala asztali gépen és telefonon: zöld fejléc nagy címsorral, narancs gombokkal és szürke fotóhelyőrzővel](/assets/utmutatok/weblap-mintaoldal.webp)](/assets/peldak/kertepites-mintaoldal.html)
+[![A Bori Kertműhely mintaoldala asztali gépen és telefonon: zöld fejléc nagy címsorral, narancs gombokkal és szürke fotóhelyőrzővel](/assets/utmutatok/weblap-mintaoldal.webp)](/assets/peldak/kertepites-mintaoldal-elso.html)
 
-*A fenti kérésre Claude (Opus 5.5) egy menetben készítette el az oldalt, a szöveget is kitalált adatokból. Más modellel vagy más napon más lesz az eredmény, mert minden válasz egyedi. Kattints a képre az élő mintaoldalért.*
+*A fenti kérésre Claude (Opus 5.5) egy menetben készítette el az oldalt, a szöveget is kitalált adatokból. Más modellel vagy más napon más lesz az eredmény, mert minden válasz egyedi. Kattints a képre az első változatért.*
 
 Ami jól sikerült: a kért színek és hangulat, a kattintható elérhetőségek, a helyőrzők az árak, a fotók és a vélemények helyén. Kitalált véleményt nem írt bele, ahogy kértük. Egy hibát viszont találtunk: telefonon a fejléc a képernyő széléhez tapadt. Asztali gépen ez nem látszott, ezért kell minden oldalt mobilon is megnézni. A javításhoz egyetlen mondat elég volt:
 
@@ -86,6 +86,23 @@ Ebben a mondatban benne van a finomítás három szabálya:
 - **Mondd ki, mi maradjon.** A „mást ne változtass” fordulat meglepően sokat segít.
 
 Ha zsákutcába kerülsz, és Claude körbe-körbe javít, kérd meg, hogy foglalja össze az oldal mostani állapotát egy bekezdésben, és azzal nyiss új beszélgetést. Erről bővebben a [Ha az első válasz nem jó](/utmutatok/ha-az-elso-valasz-nem-jo/) útmutató szól.
+
+### Második kör: az egyszerűből látványos
+
+Az első változat rendben van, de sablonos: ilyen oldalból ezer van. A különbséget nem több dísz adja, hanem egy-két elem, amely csak ehhez a vállalkozáshoz illik. Egy kertépítőnél ez az átalakulás, ezért a második kérés erre épült:
+
+> Tedd látványosabbá az oldalt. A meglévő szövegen és a helyőrzőkön ne változtass.
+> - A nyitó részbe rajzolj saját SVG-illusztrációt ugyanarról a kertről kétszer: elhanyagoltan és elkészülve. A kettő között legyen húzható elválasztó, amely billentyűzettel is működik.
+> - Készíts „Mikor mit érdemes?” évszaknaptárt: a hónapokra kattintva jelenjen meg a teendő, és mindig az aktuális hónap legyen nyitva. A teendőket általános kertészeti tudásból írd, a cégről ne állíts semmi újat.
+> - A szolgáltatások kapjanak saját rajzolt ikont, a három lépést kösse össze egy vonal.
+> - Maradjon egyetlen fájl, külső betűtípus, kép és könyvtár nélkül. Tartsd tiszteletben a csökkentett mozgás beállítást.
+> - Jelezd az illusztráció alatt, hogy rajz, nem valódi kert fotója.
+
+[![A Bori Kertműhely mintaoldalának második változata asztali gépen és telefonon: sötétzöld nyitó rész, benne húzható előtte-utána kertrajz](/assets/utmutatok/weblap-mintaoldal-2.webp)](/assets/peldak/kertepites-mintaoldal.html)
+
+*A második változatot Claude (Fable 5.2) készítette ebből a kérésből. A kertet nem fotó mutatja, hanem kódból rajzolt illusztráció, ezért az oldal továbbra is egyetlen fájl. Kattints a képre, és húzd el az elválasztót.*
+
+Itt is akadt hiba: az illusztráció alatti magyarázó sor rácsúszott a következő szakaszra, és világos háttéren olvashatatlan lett. Megint egy konkrét mondat javította. Figyeld meg azt is, mi nem változott: az árak, az elérhetőségek és a vélemények helyén ugyanúgy helyőrző áll. A látvány nem ok arra, hogy kitalált adat kerüljön az oldalra, és egy valódi cégnél a rajz helyére a saját munkáidról készült előtte-utána fotók valók.
 
 A képekhez: valós munkáidról legjobbak a saját fotók. Ha AI-képet használnál, előbb olvasd el, [mire figyelj a jogoknál és a jelölésnél](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/). A nagy fotókat tömörítsd, mert a lassú oldalt sokan bezárják, mielőtt betöltene.
 
