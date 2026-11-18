@@ -114,7 +114,7 @@ export default function () {
   const vslug = (v) => fold(String(v || '')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const updates = loadDir('updates')
     .map((u) => ({ ...u, url: `/ai-ujdonsagok/${u.slug}/`, html: md.render(u.body || ''), toolObj: toolBySlug[u.tool] || null, vendorSlug: vslug(u.vendor), relatedPrompts: (u.related || []).map((s) => bySlug[s]).filter(Boolean) }))
-    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.title.localeCompare(b.title, 'hu'));
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.published_at || '').localeCompare(String(a.published_at || '')) || a.title.localeCompare(b.title, 'hu'));
   for (const t of tools) t.news = updates.filter((u) => u.tool === t.slug).slice(0, 3);
   // Per-developer news pages (only where there are at least two entries, so no thin pages).
   const vendorInfo = loadFile('update-vendors.yml').vendors || [];

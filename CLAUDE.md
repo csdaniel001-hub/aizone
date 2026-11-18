@@ -21,7 +21,7 @@ Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, á
 
 ## Hírek (`content/updates/*.md`)
 
-- Friss hírnek csak a legfeljebb 1 napos esemény számít. A `date` az esemény napja.
+- Friss hírnek csak a legfeljebb 1 napos esemény számít. A `date` a megjelenés (élesítés) napja, nem az eseményé. Mellé kerüljön `published_at` a kirakás idejével (például `"2026-11-18T19:50:00"`), így az azonos napi hírek közül a legfrissebb áll elöl.
 - Hír csak az AI-fejlesztő cég saját, közvetlen bejelentéséből készülhet (hivatalos blog, newsroom, sajtóközlemény, kiadási jegyzet, súgóoldal). A megírás előtt ezt a forrásoldalt le kell kérni és el kell olvasni. Ha nincs ilyen elsődleges forrás, a hír nem kerül fel.
 - Szaklap (TechCrunch, The Verge, Reuters és hasonlók) és hírösszefoglaló oldal csak kiegészítő forrás lehet, önmagában nem elég.
 - Magyar AI- és tech-hírportálok, hírportálok cikkei (konkurens oldalak) se forrásként, se témaötletként nem használhatók.
