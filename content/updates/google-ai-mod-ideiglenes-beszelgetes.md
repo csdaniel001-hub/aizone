@@ -1,0 +1,38 @@
+---
+title: "Google AI mód: jönnek az ideiglenes beszélgetések, amelyek nem kerülnek az előzményekbe"
+seo_title: "AI mód ideiglenes beszélgetés: nyomtalan keresés"
+date: "2026-11-17"
+vendor: Google
+summary: "A Google keresőjének AI módjában ideiglenes beszélgetést indíthatsz, amely nem kerül az előzményekbe, és nem befolyásolja, mit ajánl később a Google."
+availability: "A Google szerint világszerte vezeti be asztali és mobilos böngészőben, minden olyan nyelven, amelyen az AI mód működik. Országokat és nyelveket a bejelentés nem sorol fel; ha a magyar Google-keresőben látod az AI mód fület, ott fog megjelenni."
+related: [ajandekotletek-szemelyre-szabva, keresesi-szandek-elemzese-talalati-listabol, karacsonyi-ajandeklista-keretbol]
+features:
+  - name: Mire jó?
+    text: "Olyan kérdésekre, amelyeket nem akarsz később viszontlátni. A Google saját példája az ajándékötlet keresése: ha a családdal közös gépet használsz, a meglepetés nem bukik le az előzményekből vagy az ajánlásokból."
+  - name: Mi nem marad meg?
+    text: "Az ideiglenes beszélgetés nem kerül a keresési előzményekbe, a válaszokat nem igazítja a korábbi szokásaidhoz, és nem hat arra, mit mutat neked a Google a jövőben. Ha bezárod, eltűnik."
+  - name: Hogyan indítod?
+    text: "Az AI mód jobb felső sarkában lévő ideiglenes beszélgetés ikonra kattintasz, és már kérdezhetsz is. Beállítást nem kell módosítanod, a végén visszaválthatsz a normál módra."
+sources:
+  - title: "Temporary threads are now available in AI Mode in Search (Google)"
+    url: "https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/"
+---
+## Mit jelent ez neked?
+
+Az AI módban folytatott beszélgetések eddig a fiókodhoz kötődtek: bekerültek az előzményekbe, és a Google ezekből is tanulta, mi érdekel. Az ideiglenes beszélgetés olyan, mint a böngésző inkognitó ablaka, csak az AI módon belül. Akkor hasznos, ha egy kérdés csak egyszer érdekel, és nem szeretnéd, hogy hetekig ehhez igazodjanak a találataid.
+
+Hasonló funkció már a nagy csevegőkben is van, például a ChatGPT ideiglenes csevegése, a keresőbe most került be.
+
+## Elérhető Magyarországon és magyarul?
+
+A Google globális bevezetést ígér minden olyan nyelven, amelyen az AI mód elérhető, de konkrét listát nem közölt. A bevezetés fokozatos, ezért ha még nem látod az ikont, néhány nap múlva nézd meg újra.
+
+## Mire figyelj?
+
+- **Az ideiglenes nem azt jelenti, hogy titkos.** A Google bejelentése csak azt ígéri, hogy a beszélgetés nem kerül az előzményeidbe, és nem hat a személyre szabásra. Azt nem részletezi, mennyi ideig és milyen célra tárolhatja a szerver a kérdést. A munkahelyi géped és a hálózat üzemeltetője ettől még láthatja a forgalmat.
+- **Egészségügyi, jogi vagy pénzügyi kérdésnél is csak egy kiindulópont.** Az ideiglenes mód kényelmes az érzékeny témákhoz, de a válasz nem orvosi, jogi vagy pénzügyi tanács, és ugyanúgy tévedhet, mint a normál módban.
+- **Ami bezáráskor eltűnik, az neked is eltűnik.** Ha hasznos választ kaptál, másold ki, mielőtt bezárod.
+
+## Ajándékötlethez
+
+Ha épp a Google saját példáját csinálnád, az [ajándékötletek személyre szabva](/promptok/ajandekotletek-szemelyre-szabva/) és a [karácsonyi ajándéklista keretből](/promptok/karacsonyi-ajandeklista-keretbol/) prompt bármelyik csevegőben jó listát ad, és az ideiglenes csevegés ott is működik.
