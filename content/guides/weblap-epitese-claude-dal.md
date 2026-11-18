@@ -114,7 +114,7 @@ Mielőtt bárki meglátná, menj végig ezen a listán. Claude-ot is megkérhete
 - Minden szám, ár és név valós, és te adtad meg.
 - A telefonszám és az e-mail-cím kattintásra a megfelelő alkalmazást nyitja meg.
 - Minden képnek van szöveges leírása (alt).
-- Az oldalcím legfeljebb 60, a leírás legfeljebb 155 karakter.
+- Az oldalcím és a leírás tömör, és pontosan azt ígéri, ami az oldalon van. Jó irányszám nagyjából 50–60 karakter a címre és 150–160 a leírásra, mert a találati listában a hosszabb szöveg levágódhat. Kötelező karakterkorlát viszont egyikre sincs: a Google a képernyőszélesség szerint vág, és a leírás helyett néha az oldal egy másik részletét mutatja.
 - Telefonon semmi nem lóg ki oldalra, és minden gomb elég nagy az ujjnak.
 
 Részletes, csoportosított változatért használd a [honlap átnézése indulás előtt](/promptok/honlap-atnezese-indulas-elott/) promptot.
@@ -248,7 +248,7 @@ Az első változatot a [szabályfájl a kódoló AI-nak](/promptok/szabalyfajl-a
 
 ### 3. Építs be ellenőrzést
 
-Kérj egy kis ellenőrző szkriptet, amely élesítés előtt végignézi a törött linkeket, a hiányzó oldalcímeket és leírásokat, a helyőrzőket és a túl hosszú meta-szövegeket. Ha hibát talál, semmi nem megy ki. Ez a biztosíték arra, hogy egy félresikerült frissítés ne kerüljön a látogatók elé.
+Kérj egy kis ellenőrző szkriptet, amely élesítés előtt végignézi a törött linkeket, a hiányzó oldalcímeket és leírásokat, a helyőrzőket és az irányszámnál jóval hosszabb meta-szövegeket. Ha hibát talál, semmi nem megy ki. Ez a biztosíték arra, hogy egy félresikerült frissítés ne kerüljön a látogatók elé.
 
 ### 4. Automatizáld az élesítést
 

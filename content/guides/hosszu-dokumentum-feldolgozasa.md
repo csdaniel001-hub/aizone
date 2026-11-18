@@ -1,9 +1,9 @@
 ---
-title: "Hosszú dokumentum feldolgozása AI-jal: összefoglalás hibák nélkül"
+title: "Hosszú dokumentum összefoglalása AI-jal: 5 lépés a hibák csökkentésére"
 seo_title: "Hosszú dokumentum összefoglalása AI-jal"
 summary: "Ötvenoldalas PDF, szerződés vagy jegyzőkönyv? Öt lépés, amellyel megbízható összefoglalót kapsz, és tudod, hol kell visszanézned az eredetit."
 date: "2026-11-16"
-updated: "2026-11-16"
+updated: "2026-11-18"
 minutes: 4
 order: 13
 related: [hosszu-dokumentum-osszefoglalasa, szerzodes-ertelmezese-kozerthetoen, email-lanc-osszefoglalasa]

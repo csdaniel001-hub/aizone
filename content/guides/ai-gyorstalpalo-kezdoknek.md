@@ -3,7 +3,7 @@ title: "AI gyorstalpaló kezdőknek és időseknek: az első beszélgetéstől a
 seo_title: "AI gyorstalpaló kezdőknek és időseknek"
 summary: "Soha nem használtál még ChatGPT-t vagy más AI-csevegőt? Lépésről lépésre megmutatjuk, mi ez, hogyan kezdd el, mit kérdezz tőle, és mire vigyázz. Előismeret nem kell."
 date: "2026-11-15"
-updated: "2026-11-15"
+updated: "2026-11-18"
 minutes: 6
 order: 1
 related: [telefon-vagy-program-hasznalata-lepesenkent, gyanus-uzenet-ellenorzese, hivatalos-level-kozertheten, recept-abbol-ami-otthon-van, koszonto-es-poharkoszonto]
@@ -20,7 +20,7 @@ Három dolgot érdemes megjegyezni róla az elején:
 
 - **Nem ember.** Nem sértődik meg, nem fárad el, és nem baj, ha tízszer megkérdezed ugyanazt.
 - **Nem tévedhetetlen.** Néha magabiztosan mond olyat, ami nem igaz. Erről lejjebb külön szó lesz.
-- **Nem lehet elrontani.** Bármit beírhatsz, nem történik baj. Ha nem tetszik a válasz, kérdezz újra másképp.
+- **Egy ügyetlen kérdéssel nem rontasz el semmit.** Ha nem tetszik a válasz, kérdezz újra másképp, az AI nem sértődik meg, és a géped sem romlik el. Egy dologra viszont már most figyelj: jelszót, bankkártyaszámot, személyi igazolvány számát és mások személyes adatait ne írd be. Erről lejjebb bővebben is olvashatsz.
 
 ## Hogyan kezdjem el?
 
