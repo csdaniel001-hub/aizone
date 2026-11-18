@@ -80,31 +80,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-urhajo-fedelzeten.webp
-  thumb: /assets/samples/g-urhajo-fedelzeten-s.webp
-  alt: Fejhallgatós, sötét hajú nő dől hátra egy űrhajó zsúfolt pilótafülkéjében, retró anime stílusban, az ablakon át egy bolygó látszik
+- src: /assets/samples/retro-anime-jelenet-mj.webp
+  thumb: /assets/samples/retro-anime-jelenet-mj-s.webp
+  alt: "Kilencvenes évekbeli anime stílusú kép: fejhallgatós nő hátradőlve pihen egy zsúfolt űrhajó-pilótafülkében, a kerek ablakon át bolygó látszik"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  note: "a prompt példakitöltésével készült"
   width: 1280
   height: 717
-- src: /assets/samples/g-retro-anime-pilota.webp
-  thumb: /assets/samples/g-retro-anime-pilota-s.webp
-  alt: Vörös hajú pilóta közelije kopott, kék-narancs sisakban, kilencvenes évekbeli anime stílusban
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+- src: /assets/samples/retro-anime-jelenet-chatgpt.webp
+  thumb: /assets/samples/retro-anime-jelenet-chatgpt-s.webp
+  alt: "Retró anime képkocka: fejhallgatós nő fehér trikóban hátradőlve pihen egy űrhajóban, mellette kerek ablak, mögötte monitorok"
+  tool: ChatGPT
+  note: "a prompt példakitöltésével készült"
   width: 1280
-  height: 717
-- src: /assets/samples/g-synthwave-studio.webp
-  thumb: /assets/samples/g-synthwave-studio-s.webp
-  alt: Fejhallgatós nő ül a padlón hangfalak, keverőpult és szintetizátor között, rózsaszín neonfényben
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
-  width: 1280
-  height: 717
-- src: /assets/samples/g-ejszakai-tanulas.webp
-  thumb: /assets/samples/g-ejszakai-tanulas-s.webp
-  alt: Fejhallgatós, szemüveges, kék-rózsaszín hajú nő jegyzetel asztali lámpa fényénél
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
-  width: 1280
-  height: 717
+  height: 720

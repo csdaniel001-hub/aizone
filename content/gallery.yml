@@ -588,3 +588,87 @@ items:
   group: urallomasok
   group_name: Űrállomások
   gen: late-1980s anime OVA style, heavy red armored spaceships hovering low over a dense night city, lit windows below, small red lights, bold ink outlines, red and deep blue palette, film grain --ar 16:9
+- title: "Esőben a neonok alatt"
+  src: /assets/samples/g-cyberpunk-alak-esoben.webp
+  thumb: /assets/samples/g-cyberpunk-alak-esoben-s.webp
+  alt: "Csuklyás, gázmaszkos alak piros és türkiz neonfényben egy esős nagyvárosi utcán"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Neonváros a tetőről"
+  src: /assets/samples/g-neonvaros-a-tetorol.webp
+  thumb: /assets/samples/g-neonvaros-a-tetorol-s.webp
+  alt: "Hosszú kabátos alak háttal áll egy tetőn, előtte rózsaszín és kék neonfényben úszó felhőkarcolók"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Város alkonyatkor"
+  src: /assets/samples/g-varos-alkonyatkor.webp
+  thumb: /assets/samples/g-varos-alkonyatkor-s.webp
+  alt: "Rövid hajú alak háttal néz egy hatalmas, kivilágított nagyvárost naplementekor, anime stílusban"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Jövőváros a tetőről"
+  src: /assets/samples/g-jovovaros-a-tetorol.webp
+  thumb: /assets/samples/g-jovovaros-a-tetorol-s.webp
+  alt: "Kabátos alak áll egy tetőn antennák között, előtte távoli város és fénygyűrű az alkonyi égen"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Nevetés fekete-fehérben"
+  src: /assets/samples/g-fekete-feher-portre.webp
+  thumb: /assets/samples/g-fekete-feher-portre-s.webp
+  alt: "Fekete-fehér műtermi portré egy kitalált, nevető fiatal nőről szélfútta hajjal"
+  tool: Midjourney
+  width: 928
+  height: 1232
+- title: "Pihenő a pilótafülkében"
+  src: /assets/samples/g-urhajo-fedelzeten.webp
+  thumb: /assets/samples/g-urhajo-fedelzeten-s.webp
+  alt: "Fejhallgatós, sötét hajú nő dől hátra egy űrhajó zsúfolt pilótafülkéjében, retró anime stílusban, az ablakon át egy bolygó látszik"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Retró anime pilóta"
+  src: /assets/samples/g-retro-anime-pilota.webp
+  thumb: /assets/samples/g-retro-anime-pilota-s.webp
+  alt: "Vörös hajú pilóta közelije kopott, kék-narancs sisakban, kilencvenes évekbeli anime stílusban"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Szintistúdió neonfényben"
+  src: /assets/samples/g-synthwave-studio.webp
+  thumb: /assets/samples/g-synthwave-studio-s.webp
+  alt: "Fejhallgatós nő ül a padlón hangfalak, keverőpult és szintetizátor között, rózsaszín neonfényben"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Éjszakai tanulás"
+  src: /assets/samples/g-ejszakai-tanulas.webp
+  thumb: /assets/samples/g-ejszakai-tanulas-s.webp
+  alt: "Fejhallgatós, szemüveges, kék-rózsaszín hajú nő jegyzetel asztali lámpa fényénél"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Fegyverforgató a szellem előtt"
+  src: /assets/samples/g-sotet-fantasy-fegyverforgato.webp
+  thumb: /assets/samples/g-sotet-fantasy-fegyverforgato-s.webp
+  alt: "Széles karimájú kalapot és szakadt hosszú kabátot viselő alak díszes revolverrel, mögötte türkiz fényű szellemalak, alatta gótikus város"
+  tool: Midjourney
+  width: 1123
+  height: 1500
+- title: "Vaporwave naplemente"
+  src: /assets/samples/g-vaporwave-naplemente.webp
+  thumb: /assets/samples/g-vaporwave-naplemente-s.webp
+  alt: "Pálmafák, medence és csíkos lenyugvó nap rózsaszín-lila égbolt előtt, a távolban felhőkarcolók"
+  tool: Midjourney
+  width: 1280
+  height: 717
+- title: "Retró sci-fi vezérlőterem"
+  src: /assets/samples/g-retro-scifi-vezerloterem.webp
+  thumb: /assets/samples/g-retro-scifi-vezerloterem-s.webp
+  alt: "Üres vezérlőterem konzolokkal és hangfalakkal, a panorámaablakon át nagy bolygó és futurisztikus város látszik"
+  tool: Midjourney
+  width: 1280
+  height: 717

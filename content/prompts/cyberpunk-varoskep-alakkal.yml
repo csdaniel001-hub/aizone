@@ -86,24 +86,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-neonvaros-a-tetorol.webp
-  thumb: /assets/samples/g-neonvaros-a-tetorol-s.webp
-  alt: Hosszú kabátos alak háttal áll egy tetőn, előtte rózsaszín és kék neonfényben úszó felhőkarcolók
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+- src: /assets/samples/cyberpunk-varoskep-gemini.webp
+  thumb: /assets/samples/cyberpunk-varoskep-gemini-s.webp
+  alt: "Hosszú kabátos alak háttal egy tetőn, előtte rózsaszín és kék neonfényes felhőkarcolók párában"
+  tool: Gemini
+  note: "a prompt példakitöltésével készült"
   width: 1280
-  height: 717
-- src: /assets/samples/g-varos-alkonyatkor.webp
-  thumb: /assets/samples/g-varos-alkonyatkor-s.webp
-  alt: Rövid hajú alak háttal néz egy hatalmas, kivilágított nagyvárost naplementekor, anime stílusban
+  height: 715
+- src: /assets/samples/cyberpunk-varoskep-mj.webp
+  thumb: /assets/samples/cyberpunk-varoskep-mj-s.webp
+  alt: "Kabátos alak háttal áll egy háztetőn, alatta zsúfolt, világító város, a távolban felhőkarcolók ködben"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
-  width: 1280
-  height: 717
-- src: /assets/samples/g-jovovaros-a-tetorol.webp
-  thumb: /assets/samples/g-jovovaros-a-tetorol-s.webp
-  alt: Kabátos alak áll egy tetőn antennák között, előtte távoli város és fénygyűrű az alkonyi égen
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  note: "a prompt példakitöltésével készült"
   width: 1280
   height: 717

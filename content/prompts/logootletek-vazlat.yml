@@ -81,3 +81,11 @@ tool_tips:
 follow_ups:
 - A 2. ötletből mutass hat finomított változatot ugyanebben a stílusban és színben.
 - "A kiválasztott jel egyedül, nagy méretben, középen, feketében fehér alapon."
+images:
+- src: /assets/samples/logootletek-vazlat-gemini.webp
+  thumb: /assets/samples/logootletek-vazlat-gemini-s.webp
+  alt: "Hat sötét petrolkék logóvázlat kerékpárszervizhez: küllős kerék kulccsal, fogaskerék kulccsal, vonalas és körbe zárt változatok"
+  tool: Gemini
+  note: "a prompt példakitöltésével készült; a második és a hatodik jel hasonlít egymásra, ilyenkor kérj új irányt"
+  width: 1280
+  height: 859

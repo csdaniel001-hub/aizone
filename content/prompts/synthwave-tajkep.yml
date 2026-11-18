@@ -77,17 +77,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-vaporwave-naplemente.webp
-  thumb: /assets/samples/g-vaporwave-naplemente-s.webp
-  alt: Pálmafák, medence és csíkos lenyugvó nap rózsaszín-lila égbolt előtt, a távolban felhőkarcolók
+- src: /assets/samples/synthwave-tajkep-mj.webp
+  thumb: /assets/samples/synthwave-tajkep-mj-s.webp
+  alt: "Synthwave tájkép: medence pálmafákkal, csíkozott lenyugvó nap a tenger felett, a távolban felhőkarcolók"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  note: "a prompt példakitöltésével készült"
   width: 1280
   height: 717
-- src: /assets/samples/g-retro-scifi-vezerloterem.webp
-  thumb: /assets/samples/g-retro-scifi-vezerloterem-s.webp
-  alt: Üres vezérlőterem konzolokkal és hangfalakkal, a panorámaablakon át nagy bolygó és futurisztikus város látszik
-  tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+- src: /assets/samples/synthwave-tajkep-gemini.webp
+  thumb: /assets/samples/synthwave-tajkep-gemini-s.webp
+  alt: "Lila és rózsaszín synthwave illusztráció: medence nyugágyakkal és pálmákkal, mögötte csíkos nap és városkép"
+  tool: Gemini
+  note: "a prompt példakitöltésével készült"
   width: 1280
-  height: 717
+  height: 715

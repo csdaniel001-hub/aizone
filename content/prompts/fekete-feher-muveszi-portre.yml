@@ -77,10 +77,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-fekete-feher-portre.webp
-  thumb: /assets/samples/g-fekete-feher-portre-s.webp
-  alt: Fekete-fehér műtermi portré egy kitalált, nevető fiatal nőről szélfútta hajjal
+- src: /assets/samples/fekete-feher-portre-mj.webp
+  thumb: /assets/samples/fekete-feher-portre-mj-s.webp
+  alt: "Fekete-fehér portré egy kitalált, nevető nőről kócos hajjal és sötét pulóverben, szürke háttér előtt"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
-  width: 928
-  height: 1232
+  note: "a prompt példakitöltésével készült"
+  width: 958
+  height: 1280
+- src: /assets/samples/fekete-feher-portre-chatgpt.webp
+  thumb: /assets/samples/fekete-feher-portre-chatgpt-s.webp
+  alt: "Szemcsés fekete-fehér portré egy kitalált, nevető, szeplős nőről félig feltűzött hajjal, sötét pulóverben"
+  tool: ChatGPT
+  note: "a prompt példakitöltésével készült"
+  width: 960
+  height: 1280

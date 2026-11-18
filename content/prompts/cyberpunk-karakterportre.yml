@@ -79,10 +79,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-cyberpunk-alak-esoben.webp
-  thumb: /assets/samples/g-cyberpunk-alak-esoben-s.webp
-  alt: Csuklyás, gázmaszkos alak piros és türkiz neonfényben egy esős nagyvárosi utcán
+- src: /assets/samples/cyberpunk-karakterportre-gemini.webp
+  thumb: /assets/samples/cyberpunk-karakterportre-gemini-s.webp
+  alt: "Csuklyás alak fekete légzőmaszkban és sisakban esős éjszakai utcán, jobbról piros, balról türkiz neonfény"
+  tool: Gemini
+  note: "a prompt példakitöltésével készült"
+  width: 1280
+  height: 715
+- src: /assets/samples/cyberpunk-karakterportre-mj.webp
+  thumb: /assets/samples/cyberpunk-karakterportre-mj-s.webp
+  alt: "Csuklyás nő légzőmaszkban, nedves bőrkabátban, mögötte életlen piros és türkiz neonfények"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
+  note: "a prompt példakitöltésével készült"
   width: 1280
   height: 717

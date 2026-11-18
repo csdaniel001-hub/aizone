@@ -82,3 +82,18 @@ pitfalls:
 follow_ups:
 - 'Készítsd el ugyanezt a jelenetet három másik stílusban: papírkivágás, retró képeslap, minimalista vonalrajz.'
 - Készíts hozzá illő borítékmatricát ugyanazzal a színvilággal, négyzetes arányban.
+images:
+- src: /assets/samples/karacsonyi-kepeslap-gemini.webp
+  thumb: /assets/samples/karacsonyi-kepeslap-gemini-s.webp
+  alt: "Akvarell karácsonyi lap: behavazott faház világító ablakokkal fenyők között, felette üres, csillagos mélykék ég"
+  tool: Gemini
+  note: "a prompt példakitöltésével készült"
+  width: 1031
+  height: 1280
+- src: /assets/samples/karacsonyi-kepeslap-mj.webp
+  thumb: /assets/samples/karacsonyi-kepeslap-mj-s.webp
+  alt: "Festett hatású téli éjszaka: kis kék ház meleg fényű ablakokkal magas, havas fenyők között, hóesésben"
+  tool: Midjourney
+  note: "a prompt példakitöltésével készült, a magyar változattal"
+  width: 958
+  height: 1280

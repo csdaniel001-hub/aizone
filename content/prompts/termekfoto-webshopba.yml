@@ -77,3 +77,18 @@ tool_tips:
 follow_ups:
 - "Ugyanez a termék és fény, de életképként: a bögre egy reggelizőasztalon, elmosódott konyhai háttérrel."
 - "Készíts három változatot más háttérszínnel: zsályazöld, homok, antracit."
+images:
+- src: /assets/samples/termekfoto-webshopba-mj.webp
+  thumb: /assets/samples/termekfoto-webshopba-mj-s.webp
+  alt: "Matt fehér kerámiabögre világos tölgyfa asztalon, egyszínű meleg szürke háttér előtt, felirat és logó nélkül"
+  tool: Midjourney
+  note: "a prompt példakitöltésével készült"
+  width: 1024
+  height: 1024
+- src: /assets/samples/termekfoto-webshopba-chatgpt.webp
+  thumb: /assets/samples/termekfoto-webshopba-chatgpt-s.webp
+  alt: "Matt fehér kerámiabögre lekerekített füllel világos fa asztalon, meleg szürke háttér előtt"
+  tool: ChatGPT
+  note: "a prompt példakitöltésével készült"
+  width: 1254
+  height: 1254

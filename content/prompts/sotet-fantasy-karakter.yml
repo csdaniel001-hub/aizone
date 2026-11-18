@@ -85,10 +85,17 @@ follow_ups:
 - Készítsd el ugyanezt három másik színvilággal.
 - Tartsd meg a stílust, de cseréld le a helyszínt.
 images:
-- src: /assets/samples/g-sotet-fantasy-fegyverforgato.webp
-  thumb: /assets/samples/g-sotet-fantasy-fegyverforgato-s.webp
-  alt: Széles karimájú kalapot és szakadt hosszú kabátot viselő alak díszes revolverrel, mögötte türkiz fényű szellemalak, alatta gótikus város
+- src: /assets/samples/sotet-fantasy-karakter-mj.webp
+  thumb: /assets/samples/sotet-fantasy-karakter-mj-s.webp
+  alt: "Festői sötét fantasy kép: kalapos, hosszú kabátos fegyverforgató ugrás közben lő, mögötte türkizen izzó szellemalak és gótikus tornyok"
   tool: Midjourney
-  note: hasonló stílusú kép, nem ezzel a prompttal készült
-  width: 1123
-  height: 1500
+  note: "a prompt példakitöltésével készült"
+  width: 958
+  height: 1280
+- src: /assets/samples/sotet-fantasy-karakter-chatgpt.webp
+  thumb: /assets/samples/sotet-fantasy-karakter-chatgpt-s.webp
+  alt: "Sötét fantasy illusztráció: kalapos nő szakadt fekete-vörös kabátban ugrás közben lő, mögötte türkiz szellemkéz és gótikus város"
+  tool: ChatGPT
+  note: "a prompt példakitöltésével készült"
+  width: 960
+  height: 1280
