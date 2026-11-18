@@ -2565,5 +2565,4 @@ main:has(.hub-hero){counter-reset:sec 1}
 .sec-no>span{min-width:0;white-space:normal}
 .gz-hero-in{grid-template-columns:minmax(min-content,1fr) auto}
 @media (max-width:900px){.gz-hero-in{grid-template-columns:1fr}}
-.pitch-asks{max-width:100%}
 .main-col{overflow-x:clip}
