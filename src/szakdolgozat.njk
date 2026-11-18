@@ -1,0 +1,172 @@
+---
+layout: base.njk
+permalink: /szakdolgozat/
+pageType: page
+title: "Szakdolgozat-segítő: témától a leadásig, egy helyen"
+description: "Témaszűkítő, ütemterv a leadásig, fejezetenkénti terjedelem, hivatkozás-generátor APA, Harvard és MSZ ISO 690 szerint, formai ellenőrző. A böngésződben fut."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Tanulás', url: '/tanulas/' }, { name: 'Szakdolgozat-segítő', url: '/szakdolgozat/' }], site.url) }}
+<h1>Szakdolgozat-segítő</h1>
+<p class="lead">A dolgozatot neked kell megírnod, de a körülötte lévő macerát nem kell kézzel csinálnod. Itt leszűkítheted a témát, visszafelé megtervezheted a leadásig hátralévő időt, kiszámolhatod, melyik fejezet mennyi lehet, formázott hivatkozásokat készíthetsz, és átnézheted a szöveg formai hibáit. Minden a böngésződben fut, semmi nem megy fel sehova.</p>
+
+<div class="sd" data-sd>
+  <div class="sd-tabs" role="tablist" aria-label="A szakdolgozat-segítő részei">
+    <button type="button" role="tab" id="sd-t-tema" aria-controls="sd-tema" aria-selected="true" data-sd-tab="tema"><b>1</b>Témaszűkítő</button>
+    <button type="button" role="tab" id="sd-t-terv" aria-controls="sd-terv" aria-selected="false" tabindex="-1" data-sd-tab="terv"><b>2</b>Ütemterv</button>
+    <button type="button" role="tab" id="sd-t-terj" aria-controls="sd-terj" aria-selected="false" tabindex="-1" data-sd-tab="terj"><b>3</b>Terjedelem</button>
+    <button type="button" role="tab" id="sd-t-hiv" aria-controls="sd-hiv" aria-selected="false" tabindex="-1" data-sd-tab="hiv"><b>4</b>Hivatkozás</button>
+    <button type="button" role="tab" id="sd-t-form" aria-controls="sd-form" aria-selected="false" tabindex="-1" data-sd-tab="form"><b>5</b>Formai ellenőrző</button>
+  </div>
+
+  {# 1. Témaszűkítő #}
+  <section class="sd-panel" id="sd-tema" role="tabpanel" aria-labelledby="sd-t-tema" data-sd-panel="tema">
+    <div class="cltool">
+      <div class="cl-col">
+        <p class="sd-intro">A túl tág téma a leggyakoribb oka annak, hogy a dolgozat elakad. Írd be, mi érdekel, és tegyél mellé legalább két szűkítést.</p>
+        <label class="cl-label" for="sd-topic">A téma, ami érdekel</label>
+        <input id="sd-topic" class="fc-input" data-st-topic placeholder="Például: a távmunka hatása a munkahelyi elégedettségre">
+        <div class="sd-grid2">
+          <label><span class="cl-label">Hol?</span><input class="fc-input" data-st-where placeholder="pl. hazai kkv-knál"></label>
+          <label><span class="cl-label">Kik körében?</span><input class="fc-input" data-st-who placeholder="pl. a 25–35 éves irodai dolgozók"></label>
+          <label><span class="cl-label">Mikor?</span><input class="fc-input" data-st-when placeholder="pl. 2020 és 2025 között"></label>
+          <label><span class="cl-label">Módszer</span><select class="fc-input" data-st-method>
+            <option value="kerdoiv">Kérdőív</option>
+            <option value="interju">Interjú</option>
+            <option value="eset">Esettanulmány egy szervezetről</option>
+            <option value="dok">Dokumentum- vagy tartalomelemzés</option>
+            <option value="osszehas">Összehasonlítás (országok, cégek, időszakok)</option>
+            <option value="fejl">Fejlesztés vagy kísérlet</option>
+            <option value="irod">Csak szakirodalmi feldolgozás</option>
+          </select></label>
+        </div>
+        <div class="ch-actions"><button type="button" class="btn btn--primary" data-st-build>Szűkítés</button><button type="button" class="mod" data-st-sample>Minta</button><span class="cl-note" data-st-note></span></div>
+      </div>
+      <div class="cl-col sd-out" data-st-out><p class="cl-empty">Itt jelennek meg a szűkített címjavaslatok, a kutatási kérdések és az ellenőrzőlista.</p></div>
+    </div>
+  </section>
+
+  {# 2. Ütemterv #}
+  <section class="sd-panel" id="sd-terv" role="tabpanel" aria-labelledby="sd-t-terv" data-sd-panel="terv" hidden>
+    <div class="cltool">
+      <div class="cl-col">
+        <p class="sd-intro">A leadás napjától visszafelé számolva kapsz mérföldköveket. A konzultációkat egyenletesen elosztja, a végére pedig tartalékot hagy a javításra és a nyomtatásra.</p>
+        <div class="sd-grid2">
+          <label><span class="cl-label">Kezdés</span><input type="date" class="fc-input" data-pl-start></label>
+          <label><span class="cl-label">Leadási határidő</span><input type="date" class="fc-input" data-pl-end></label>
+          <label><span class="cl-label">Konzultációk száma</span><select class="fc-input" data-pl-cons><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <label><span class="cl-label">Típus</span><select class="fc-input" data-pl-type><option value="emp">Saját kutatással (kérdőív, interjú)</option><option value="irod">Szakirodalmi</option><option value="fejl">Gyakorlati vagy fejlesztési</option></select></label>
+        </div>
+        <label class="sd-check"><input type="checkbox" data-pl-print checked> Nyomtatott, kötött példányt is le kell adni</label>
+        <label class="sd-check"><input type="checkbox" data-pl-topic> A témám és a konzulensem már megvan</label>
+        <div class="ch-actions"><button type="button" class="btn btn--primary" data-pl-build>Ütemterv készítése</button><span class="cl-note" data-pl-note></span></div>
+      </div>
+      <div class="cl-col">
+        <div class="cl-label">Az ütemterved</div>
+        <p class="vp-info" data-pl-info></p>
+        <ol class="vp-out" data-pl-out></ol>
+        <div class="ch-actions sd-wrap"><button type="button" class="mod" data-pl-ics>Mentés naptárba (.ics)</button><button type="button" class="mod" data-pl-copy>Másolás szövegként</button><button type="button" class="mod" data-pl-reset>Terv törlése</button></div>
+      </div>
+    </div>
+  </section>
+
+  {# 3. Terjedelem #}
+  <section class="sd-panel" id="sd-terj" role="tabpanel" aria-labelledby="sd-t-terj" data-sd-panel="terj" hidden>
+    <div class="cltool">
+      <div class="cl-col">
+        <p class="sd-intro">Add meg az előírt terjedelmet úgy, ahogy a tanszéki útmutatóban szerepel. Fejezetenkénti keretet kapsz, és beírhatod, melyikkel hol tartasz.</p>
+        <div class="sd-grid2">
+          <label><span class="cl-label">Előírt terjedelem</span><input type="number" min="1" class="fc-input" data-tj-val value="90000"></label>
+          <label><span class="cl-label">Mértékegység</span><select class="fc-input" data-tj-unit><option value="char" selected>karakter szóközökkel</option><option value="word">szó</option><option value="page">oldal</option></select></label>
+        </div>
+        <label><span class="cl-label">A dolgozat szerkezete</span><select class="fc-input" data-tj-type><option value="emp">Saját kutatással (kérdőív, interjú)</option><option value="irod">Szakirodalmi</option><option value="fejl">Gyakorlati vagy fejlesztési</option></select></label>
+        <p class="sd-small">Átváltás: egy oldal nagyjából 1800 karakter szóközökkel (12-es betű, 1,5-es sorköz), egy magyar szó átlagosan 7 karakter a szóközzel együtt. Ha a tanszék mást ír elő, az az irányadó.</p>
+      </div>
+      <div class="cl-col">
+        <div class="cl-label">Fejezetenkénti keret</div>
+        <p class="vp-info" data-tj-info></p>
+        <div class="sd-table" data-tj-out></div>
+      </div>
+    </div>
+  </section>
+
+  {# 4. Hivatkozás #}
+  <section class="sd-panel" id="sd-hiv" role="tabpanel" aria-labelledby="sd-t-hiv" data-sd-panel="hiv" hidden>
+    <div class="cltool">
+      <div class="cl-col">
+        <div class="sd-grid3">
+          <label><span class="cl-label">Típus</span><select class="fc-input" data-cz-type><option value="book">Könyv</option><option value="chapter">Fejezet kötetben</option><option value="article">Folyóiratcikk</option><option value="web">Weboldal</option></select></label>
+          <label><span class="cl-label">Stílus</span><select class="fc-input" data-cz-style><option value="apa">APA 7</option><option value="harvard">Harvard</option><option value="iso">MSZ ISO 690</option></select></label>
+          <label data-cz-langwrap><span class="cl-label">Nyelv</span><select class="fc-input" data-cz-lang><option value="hu">magyar</option><option value="en">angol</option></select></label>
+        </div>
+        <label class="cl-label" for="sd-cz-authors">Szerzők, soronként egy: Vezetéknév, Keresztnév (szervezetnél vessző nélkül)</label>
+        <textarea id="sd-cz-authors" class="cl-area sd-area-s" data-cz-f="authors" placeholder="Kovács, János&#10;Nagy, Éva"></textarea>
+        <div class="sd-grid2">
+          <label data-cz-show="book chapter article web"><span class="cl-label">Év</span><input class="fc-input" data-cz-f="year" placeholder="2023"></label>
+          <label data-cz-show="book chapter"><span class="cl-label">Kiadás (ha nem az első)</span><input class="fc-input" data-cz-f="edition" placeholder="3"></label>
+          <label data-cz-show="web"><span class="cl-label">Hónap, nap (ha van)</span><input class="fc-input" data-cz-f="md" placeholder="05-14"></label>
+        </div>
+        <label data-cz-show="book chapter article web"><span class="cl-label" data-cz-titlelabel>Cím</span><input class="fc-input" data-cz-f="title" placeholder="A mű címe, alcímmel együtt"></label>
+        <div data-cz-show="chapter">
+          <label><span class="cl-label">Szerkesztők, soronként egy</span><textarea class="cl-area sd-area-s" data-cz-f="editors" placeholder="Szabó, Péter"></textarea></label>
+          <label><span class="cl-label">A kötet címe</span><input class="fc-input" data-cz-f="booktitle"></label>
+        </div>
+        <div data-cz-show="article">
+          <label><span class="cl-label">Folyóirat neve</span><input class="fc-input" data-cz-f="journal" placeholder="Vezetéstudomány"></label>
+          <div class="sd-grid3">
+            <label><span class="cl-label">Évfolyam</span><input class="fc-input" data-cz-f="vol" placeholder="54"></label>
+            <label><span class="cl-label">Szám</span><input class="fc-input" data-cz-f="issue" placeholder="3"></label>
+            <label><span class="cl-label">Oldalak</span><input class="fc-input" data-cz-f="pages" placeholder="2–15"></label>
+          </div>
+        </div>
+        <div class="sd-grid2" data-cz-show="book chapter">
+          <label><span class="cl-label">Kiadó</span><input class="fc-input" data-cz-f="publisher" placeholder="Akadémiai Kiadó"></label>
+          <label><span class="cl-label">Kiadás helye</span><input class="fc-input" data-cz-f="place" placeholder="Budapest"></label>
+        </div>
+        <label data-cz-show="chapter"><span class="cl-label">Oldalak a kötetben</span><input class="fc-input" data-cz-f="cpages" placeholder="45–67"></label>
+        <label data-cz-show="web"><span class="cl-label">Weboldal neve</span><input class="fc-input" data-cz-f="site" placeholder="Központi Statisztikai Hivatal"></label>
+        <div class="sd-grid2" data-cz-show="book chapter article web">
+          <label><span class="cl-label">DOI vagy URL</span><input class="fc-input" data-cz-f="link" placeholder="https://doi.org/…"></label>
+          <label data-cz-show="web"><span class="cl-label">Megtekintés napja</span><input type="date" class="fc-input" data-cz-f="seen"></label>
+        </div>
+      </div>
+      <div class="cl-col">
+        <div class="cl-label">Hivatkozás</div>
+        <div class="sd-ref" data-cz-out><p class="cl-empty">Töltsd ki a mezőket, és itt rögtön megjelenik a formázott hivatkozás.</p></div>
+        <div class="cl-label">Szövegközi hivatkozás</div>
+        <div class="sd-ref sd-ref--in" data-cz-in></div>
+        <div class="ch-actions sd-wrap"><button type="button" class="btn btn--primary" data-cz-add>Irodalomjegyzékbe</button><button type="button" class="mod" data-cz-copy>Másolás</button><button type="button" class="mod" data-cz-clear>Mezők ürítése</button><span class="cl-note" data-cz-note></span></div>
+        <div class="cl-label sd-mt">Irodalomjegyzék <span data-cz-count></span></div>
+        <ol class="sd-bib" data-cz-bib></ol>
+        <div class="ch-actions sd-wrap"><button type="button" class="mod" data-cz-bibcopy>Másolás Wordbe, formázással</button><button type="button" class="mod" data-cz-bibreset>Lista törlése</button></div>
+      </div>
+    </div>
+  </section>
+
+  {# 5. Formai ellenőrző #}
+  <section class="sd-panel" id="sd-form" role="tabpanel" aria-labelledby="sd-t-form" data-sd-panel="form" hidden>
+    <div class="cltool">
+      <div class="cl-col">
+        <label class="cl-label" for="sd-fx-text">Másold be a szöveget: egy fejezetet vagy az egészet</label>
+        <textarea id="sd-fx-text" class="cl-area fc-area--big" data-fx-text placeholder="Ide jön a dolgozat szövege…"></textarea>
+        <div class="ch-actions sd-wrap"><button type="button" class="btn btn--primary" data-fx-run>Ellenőrzés</button><button type="button" class="mod" data-fx-fix>Írásjelek javítása</button><button type="button" class="mod" data-fx-sample>Minta</button><span class="cl-note" data-fx-note></span></div>
+      </div>
+      <div class="cl-col sd-out" data-fx-out><p class="cl-empty">Itt jelenik meg a karakterszám, a becsült oldalszám és a formai észrevételek listája.</p></div>
+    </div>
+  </section>
+</div>
+
+<section class="section prose">
+  <h2>Mire jó az öt rész?</h2>
+  <p><strong>A témaszűkítő</strong> a tág ötletből több konkrét, megírható címet és kutatási kérdést rak össze, és jelzi, ha a téma még mindig túl tág. <strong>Az ütemterv</strong> a leadási határidőtől visszafelé osztja be az időt, és naptárfájlba is mentheted. <strong>A terjedelem-kalkulátor</strong> megmutatja, nagyjából mennyi jut a bevezetésre, a szakirodalomra vagy az eredményekre. <strong>A hivatkozás-generátor</strong> a forrás adataiból formázott hivatkozást és ábécérendes irodalomjegyzéket készít. <strong>A formai ellenőrző</strong> megszámolja a karaktereket, és megkeresi a túl hosszú mondatokat, a forrás nélküli állításokat, a rossz kötőjeleket és az angol idézőjeleket.</p>
+  <h2>Amit érdemes tudni</h2>
+  <ul>
+    <li><strong>A tanszéki útmutató mindig felülírja ezt az oldalt.</strong> A hivatkozási stílus, a terjedelem számítása és a formai előírások intézményenként eltérnek. Ha valamiben bizonytalan vagy, a konzulensed dönt.</li>
+    <li><strong>Plágiumot ez az oldal nem ellenőriz.</strong> Ahhoz a dolgozatot össze kellene vetni nagy szövegadatbázisokkal, ezt az egyetemi rendszerek végzik.</li>
+    <li><strong>Az AI használatának szabályait nézd meg előre.</strong> Sok egyetem már írásban szabályozza, mire használhatod, és hogyan kell jelölnöd. A tervezéshez a <a href="/promptok/szakdolgozat-vazlat/">szakdolgozat-vázlat prompt</a> úgy segít, hogy a dolgozatot nem írja meg helyetted.</li>
+    <li><strong>Az ütemterv és az irodalomjegyzék ezen az eszközön marad.</strong> A böngésződ tárolja, más gépen nem látod, ezért időnként másold ki.</li>
+  </ul>
+  <p>Ha a források olvasása a nehéz, a <a href="/tanulokartyak/">tanulókártyák</a> és a <a href="/fokusz-idozito/">fókuszidőzítő</a> is jól jön.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/szakdolgozat.js?v={{ site.buildDate | default('1') }}" defer></script>
