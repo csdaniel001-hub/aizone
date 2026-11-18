@@ -1,0 +1,91 @@
+title: Illusztrált mesekönyv, végig ugyanazzal a szereplővel
+seo_title: 'Mesekönyv illusztráció AI-jal, egységes szereplővel'
+summary: "Saját mesekönyv oldalai, amelyeken a főszereplő minden képen ugyanaz: rögzített leírás, egységes rajzstílus és üres sáv a mese szövegének."
+category: kepgeneralas
+ratio: "4:3"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [mesekönyv, gyerekek, illusztráció, karakter, ajándék]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  Mesekönyv-illusztráció, egy sorozat egyik oldala. A főszereplő minden oldalon pontosan ugyanígy néz ki.
+
+  A FŐSZEREPLŐ (ezt a leírást minden oldalnál szó szerint ugyanígy add meg): [FŐSZEREPLŐ]
+  A RAJZSTÍLUS (ez is minden oldalon ugyanaz): [RAJZSTÍLUS]
+  EZEN AZ OLDALON: [JELENET]
+  A SZÖVEG HELYE: [SZÖVEGHELY]
+
+  SZABÁLYOK
+  - A főszereplő színei, ruhája, arányai és jellegzetes tárgya oldalról oldalra változatlan.
+  - Egy oldalon egy pillanat látszik, egy fő cselekvéssel; a főszereplő jól kivehető, nem apró a képen.
+  - A szöveg helyén nyugodt, egyszínű vagy alig mintás felület van, ott nincs fontos részlet.
+  - A kép barátságos és meleg, ijesztő elem nélkül.
+  - Ez egyetlen illusztráció, nem kinyitott könyv: nincs középvonal, és nincs két oldal egymás mellett.
+
+  NE LEGYEN A KÉPEN: felirat, betű, oldalszám, ismert mesefigura.
+prompt_en: |
+  Children's picture book illustration, one page of a series. The main character looks exactly the same on every page.
+
+  MAIN CHARACTER (use this exact description on every page): [FŐSZEREPLŐ]
+  ART STYLE (the same on every page): [RAJZSTÍLUS]
+  ON THIS PAGE: [JELENET]
+  SPACE FOR TEXT: [SZÖVEGHELY]
+
+  RULES
+  - The character's colors, clothes, proportions and signature object stay identical from page to page.
+  - One moment and one main action per page; the character is clearly visible and large in the frame.
+  - The text area is a calm, plain or barely patterned surface with no important details.
+  - Warm and friendly, gentle mood.
+  - A single illustration filling the frame, not an open book spread.
+
+  Original characters only.
+
+  --no text, letters, page numbers, book spread, center fold
+fields_en:
+  - field: "FŐSZEREPLŐ"
+    label: "Main character"
+    value: "a small round hedgehog named Tüske, light brown spines, a cream belly, a mustard-yellow knitted scarf, a tiny red backpack, big dark eyes"
+  - field: "RAJZSTÍLUS"
+    label: "Art style"
+    value: "soft watercolor with colored pencil outlines, muted autumn colors, visible paper texture"
+  - field: "JELENET"
+    label: "Scene"
+    value: "Tüske stands at the edge of a forest path and looks up in surprise at a big orange leaf falling toward him"
+  - field: "SZÖVEGHELY"
+    label: "Text area"
+    value: "the top third of the image is a pale, empty autumn sky"
+example_input:
+  - field: FŐSZEREPLŐ
+    value: "Egy kicsi, gömbölyű sün, Tüske: világosbarna tüskék, krémszínű pocak, mustársárga kötött sál, apró piros hátizsák, nagy, sötét szemek."
+  - field: RAJZSTÍLUS
+    value: "Lágy akvarell színes ceruzás körvonallal, tompa őszi színek, látszik a papír szemcséje."
+  - field: JELENET
+    value: "Tüske egy erdei ösvény szélén áll, és meglepetten néz fel egy nagy, narancssárga falevélre, ami felé hullik."
+  - field: SZÖVEGHELY
+    value: "A kép felső harmada halvány, üres őszi égbolt."
+why: |
+  A saját mesekönyvnél a legnagyobb gond, hogy a főszereplő oldalanként más: egyszer kerekebb, egyszer más a sálja. A prompt ezért a szereplő és a stílus leírását rögzített blokknak kezeli, amit minden oldalon szó szerint ugyanígy kell megadni, és csak a jelenet változik.
+
+  Az üres szövegsáv azért kell, mert a generátorok a magyar ékezetes szöveget gyakran elrontják. A mese szövegét utólag, Canvában vagy Wordben írd rá.
+pitfalls:
+  - "Ne a gyereked fényképéből készíts szereplőt. Egy kitalált figura, amelyről a gyerek ráismer magára (a kedvenc színe, a kedvenc tárgya), biztonságosabb és jobban is működik."
+  - "Teljes egyezést egyik eszköz sem garantál. Számolj azzal, hogy egy-egy oldalt többször kell újrakérni."
+  - "Ha a kész könyvet el is szeretnéd adni, előbb olvasd el az adott eszköz felhasználási feltételeit."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Maradj ugyanabban a beszélgetésben, és az első jól sikerült oldalt töltsd vissza mintaként: „ugyanez a szereplő, ugyanebben a stílusban, új jelenet: …”."
+  - tool: Midjourney
+    tip: "Az első jó képet töltsd fel referenciaképként (a 7-es verzióban Omni Reference), így a szereplő jobban megmarad. Az angol változatot használd."
+follow_ups:
+  - "Írj a mesekönyvhöz nyolc oldalnyi jelenetleírást, oldalanként egy mondat szöveggel, ehhez a szereplőhöz."
+  - "Készíts Tüskéről egy karakterlapot elölről, oldalról és hátulról, hogy a további oldalakhoz mintám legyen."
+images:
+  - src: /assets/samples/mesekonyv-tuske-gemini.webp
+    thumb: /assets/samples/mesekonyv-tuske-gemini-s.webp
+    alt: "Akvarelles mesekönyvoldal: kis sün sárga sálban és piros hátizsákkal egy őszi erdei ösvényen felnéz egy hulló juharlevélre, felül üres sáv a szövegnek"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1200
+    height: 896

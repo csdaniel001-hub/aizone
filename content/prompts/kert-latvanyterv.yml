@@ -1,0 +1,91 @@
+title: Kert vagy terasz látványterve
+seo_title: 'Kerttervezés AI-jal: látványterv a saját kertedről'
+summary: "Valósághű látványkép a kertedről vagy teraszodról felújítás előtt: a mostani adottságokból, a hazai éghajlatot bíró növényekkel, szemmagasságból nézve."
+category: kepgeneralas
+ratio: "3:2"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [kert, terasz, kerttervezés, látványterv, felújítás]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  Valósághű fotó egy kertről, mintha a felújítás után készült volna, szemmagasságból.
+
+  A KERT MOST (méret, alak, ami marad, fekvés): [KERT MOST]
+  A STÍLUS: [STÍLUS]
+  AMI MINDENKÉPP KELL BELE: [ELEMEK]
+  ÉVSZAK ÉS NAPSZAK: [ÉVSZAK]
+
+  SZABÁLYOK
+  - A megmaradó elemek (fák, épület, kerítés) a leírt helyen és méretben maradnak.
+  - Csak olyan növények legyenek a képen, amelyek mérsékelt, kontinentális éghajlaton (hideg tél, forró nyár) kint is áttelelnek.
+  - A növények mérete a valóságnak megfelelő, frissen ültetett kertnél kisebbek, nem óriásiak.
+  - Reális anyagok és arányok: a burkolat, a bútorok és az ágyások mérete illik a kert méretéhez.
+  - Természetes fény, hétköznapi, lakott hangulat; nem magazinfotó-tökéletesség.
+
+  NE LEGYEN A KÉPEN: ember, felirat, trópusi növény, lehetetlen szerkezet (lebegő lépcső, fal nélküli tető).
+prompt_en: |
+  Realistic photo of a garden as if taken after the renovation, from eye level.
+
+  THE GARDEN NOW (size, shape, what stays, orientation): [KERT MOST]
+  STYLE: [STÍLUS]
+  MUST INCLUDE: [ELEMEK]
+  SEASON AND TIME OF DAY: [ÉVSZAK]
+
+  RULES
+  - Existing elements (trees, building, fence) stay in the described place and size.
+  - Only plants that survive outdoors in a temperate continental climate with cold winters and hot summers.
+  - Realistic plant sizes; in a freshly planted garden they are smaller, not oversized.
+  - Realistic materials and proportions: paving, furniture and beds match the size of the garden.
+  - Natural light, everyday lived-in mood rather than glossy magazine perfection.
+
+  Every structure is physically plausible and supported.
+
+  --no people, text, palm trees, tropical plants
+fields_en:
+  - field: "KERT MOST"
+    label: "The garden now"
+    value: "a 10 by 15 meter backyard of a detached house, the house terrace door at the front, an old walnut tree in the back right corner that stays, a wire fence all around, facing south"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "natural, low-maintenance, cottage-like"
+  - field: "ELEMEK"
+    label: "Must include"
+    value: "a small wooden terrace by the house with a table for four, a gravel path to the walnut tree, a raised vegetable bed, lawn for the kids, a hedge along the fence"
+  - field: "ÉVSZAK"
+    label: "Season and time"
+    value: "early June, late afternoon"
+example_input:
+  - field: KERT MOST
+    value: "10 × 15 méteres hátsókert egy családi ház mögött, elöl a ház teraszajtaja, hátul a jobb sarokban egy öreg diófa, ami marad, körben drótkerítés, déli fekvés"
+  - field: STÍLUS
+    value: "természetes, kevés gondozást igénylő, kicsit falusias"
+  - field: ELEMEK
+    value: "kis fa terasz a háznál négyszemélyes asztallal, kavicsos ösvény a diófáig, egy magaságyás zöldségnek, gyep a gyerekeknek, sövény a kerítés mentén"
+  - field: ÉVSZAK
+    value: "június eleje, késő délután"
+why: |
+  A kertes látványképek legtöbbször azért csalókák, mert a generátor trópusi növényeket, óriási fákat és magazinba illő tökéletességet rajzol. A prompt ezért a hazai éghajlatot és a valós növényméretet szabályként adja meg, és a megmaradó elemek helyét is rögzíti.
+
+  A kép így arra jó, amire kell: hogy lásd, elfér-e a terasz, az ösvény és a magaságyás, és tetszik-e az összhatás, mielőtt pénzt költesz.
+pitfalls:
+  - "A kép hangulatterv, nem kertterv. A növények a képen gyakran nem azonosíthatók pontosan; a fajtákat kertésszel vagy kertészetben válaszd ki a talajhoz és a fényviszonyokhoz."
+  - "A méretek a képen becsültek. Mielőtt burkolatot vagy faanyagot rendelsz, mérd ki a helyszínen."
+  - "Ha a saját kertedről készült fotót töltesz fel, ügyelj rá, hogy ne látsszon rajta a házszám, a szomszéd vagy más felismerhető ember."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Tölts fel egy fotót a mostani kertről, és írd elé: „Ennek a kertnek a felújított változata, ugyanebből a nézőpontból.” Így a megmaradó elemek helye pontosabb lesz."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 3:2. Ha túl buja a kert, írd hozzá: „newly planted, young plants, first summer”."
+follow_ups:
+  - "Ugyanez a kert októberben, őszi színekkel."
+  - "Sorold fel, milyen évelőket és cserjéket ültessek a sövénybe és az ösvény mellé, ha a talaj agyagos és a terület félárnyékos."
+images:
+  - src: /assets/samples/kert-latvanyterv-chatgpt.webp
+    thumb: /assets/samples/kert-latvanyterv-chatgpt-s.webp
+    alt: "Felújított hátsókert látványképe: fa terasz négyszemélyes asztallal, gyep, magaságyás, kavicsos ösvény egy öreg diófához, sövény a kerítés mentén"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1280
+    height: 853

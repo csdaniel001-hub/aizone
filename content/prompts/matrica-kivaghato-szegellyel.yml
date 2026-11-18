@@ -1,0 +1,86 @@
+title: Kivágható matrica fehér szegéllyel
+seo_title: 'Matrica tervezése AI-jal: kivágható, fehér szegéllyel'
+summary: "Saját matricaterv egyetlen figurával és vastag fehér szegéllyel, ami a kivágás vonala lesz: laptopra, kulacsra, webshopba vagy matricaívre."
+category: kepgeneralas
+ratio: "1:1"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [matrica, sticker, nyomtatható, webshop, illusztráció]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  Kivágható matrica terve, nyomtatáshoz.
+
+  A MATRICA TÉMÁJA: [TÉMA]
+  A STÍLUS: [STÍLUS]
+  A HANGULAT: [HANGULAT]
+
+  SZABÁLYOK
+  - Egyetlen, jól körülhatárolt figura vagy tárgy, tömör, zárt sziluettel.
+  - Körülötte egyenletes, vastag fehér szegély fut, ez lesz a kivágás vonala.
+  - A háttér sima, egyszínű világosszürke, hogy a fehér szegély jól látsszon.
+  - Nincs vetett árnyék a háttéren, és nincs vékony, kiálló részlet, ami kivágáskor letörne.
+  - A figura a kép közepén van, körben bőven marad hely.
+  - Kis méretben is felismerhető: kevés, nagy forma, erős kontraszt.
+
+  NE LEGYEN A KÉPEN: felirat, betű, ismert mesefigura, márkajel.
+prompt_en: |
+  Die-cut sticker design, ready for printing.
+
+  STICKER SUBJECT: [TÉMA]
+  STYLE: [STÍLUS]
+  MOOD: [HANGULAT]
+
+  RULES
+  - A single, clearly defined character or object with a solid, closed silhouette.
+  - An even, thick white border around it, which will be the cut line.
+  - Plain solid light grey background so the white border stands out.
+  - Flat background, compact shape with no thin protruding parts.
+  - Centered with plenty of empty space around it.
+  - Readable at small size: few large shapes, strong contrast.
+
+  Original character only.
+
+  --no text, letters, logo, drop shadow, background scenery
+fields_en:
+  - field: "TÉMA"
+    label: "Subject"
+    value: "a sleepy little fox hugging a steaming mug of tea"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "soft rounded vector illustration, thick dark outline, warm orange and cream colors"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "sweet, calm, winter morning"
+example_input:
+  - field: TÉMA
+    value: "egy álmos kis róka, aki egy gőzölgő bögre teát ölel"
+  - field: STÍLUS
+    value: "puha, lekerekített vektorillusztráció, vastag sötét körvonal, meleg narancs és krémszínek"
+  - field: HANGULAT
+    value: "kedves, nyugodt, téli reggel"
+why: |
+  A matrica akkor jó, ha kinyomtatva és kivágva is működik. A szabályok ezért a gyártásról szólnak: zárt sziluett, vastag fehér szegély, kiálló vékony részek nélkül, mert azok kivágáskor letörnek vagy felpöndörödnek.
+
+  A világosszürke háttér trükk: fehér háttéren a fehér szegély nem látszana, és a kivágási vonalat sem lehetne kijelölni.
+pitfalls:
+  - "Nyomtatáshoz a hátteret el kell távolítani (például Canvában a háttéreltávolítóval), és átlátszó hátterű PNG-ként menteni."
+  - "Ha matricát árulni szeretnél, csak saját figurát használj, és nézd meg az eszköz felhasználási feltételeit."
+  - "A generált kép felbontása kicsi lehet nagyobb matricához. 7-8 centiméter fölött nagyítsd fel (upscale) nyomtatás előtt."
+tool_tips:
+  - tool: ChatGPT
+    tip: "Kérheted rögtön átlátszó háttérrel is: „átlátszó háttér, csak a figura és a fehér szegély”."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 1:1. A „die-cut sticker” kifejezés sokat segít, ezt ne hagyd ki."
+follow_ups:
+  - "Készíts ugyanebben a stílusban még öt matricát téli témában, hogy egy ív legyen belőle."
+  - "Ugyanez a róka, de nyári változatban, napszemüveggel és jégkrémmel."
+images:
+  - src: /assets/samples/matrica-roka-chatgpt.webp
+    thumb: /assets/samples/matrica-roka-chatgpt-s.webp
+    alt: "Kivágható matrica fehér szegéllyel szürke háttéren: álmos kis róka sálban, gőzölgő teásbögrét ölel"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1254
+    height: 1254

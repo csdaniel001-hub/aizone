@@ -1,0 +1,91 @@
+title: Nyomtatható karácsonyi ajándékkísérők egy lapon
+seo_title: 'Karácsonyi ajándékkísérő nyomtatható, AI-jal'
+summary: "Egy teljes lapnyi karácsonyi ajándékkísérő kártya saját motívumokkal és színekkel: üres írófelület, kivágási vonal, egyszerű otthoni nyomtatásra."
+category: kepgeneralas
+ratio: "2:3"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [karácsony, nyomtatható, ajándék, címke, kézműves]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  Nyomtatható lap karácsonyi ajándékkísérő kártyákkal, felülnézetből, mintha egy A4-es lapot fotóznánk egyenesen felülről.
+
+  MOTÍVUMOK: [MOTÍVUMOK]
+  STÍLUS: [STÍLUS]
+  SZÍNEK: [SZÍNEK]
+  ELRENDEZÉS: [ELRENDEZÉS]
+
+  SZABÁLYOK
+  - Egyforma méretű kártyák szabályos rácsban, köztük egyenletes hely.
+  - Minden kártya közepén üres, világos írófelület van a névnek.
+  - Minden kártya körül vékony, szaggatott kivágási vonal fut.
+  - A kártyák felső részén kis lyuk jelzése a szalagnak.
+  - A lap háttere tiszta fehér; nincs árnyék, nincs perspektíva, nincs asztal vagy kéz a képen.
+
+  NE LEGYEN A KÉPEN: felirat, betű, név, márkajel, ismert mesefigura.
+prompt_en: |
+  Printable sheet of Christmas gift tags, flat top-down view, as if an A4 page was photographed straight from above.
+
+  MOTIFS: [MOTÍVUMOK]
+  STYLE: [STÍLUS]
+  COLORS: [SZÍNEK]
+  LAYOUT: [ELRENDEZÉS]
+
+  RULES
+  - Gift tags of identical size in a regular grid, evenly spaced.
+  - Each tag has a blank, light writing area in the center.
+  - A thin dashed cutting line around each tag.
+  - A small punch-hole mark at the top of each tag for a ribbon.
+  - Clean pure white page, flat graphic, perfectly straight top-down view.
+
+  Original motifs only.
+
+  --no text, letters, names, logo, shadow, hands, table, perspective
+fields_en:
+  - field: "MOTÍVUMOK"
+    label: "Motifs"
+    value: "gingerbread cookies, pine branches, red berries, small stars, a mug of hot cocoa"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "hand-drawn, cozy folk-art illustration, slightly irregular lines"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "deep red, forest green, warm gingerbread brown and cream"
+  - field: "ELRENDEZÉS"
+    label: "Layout"
+    value: "9 rectangular tags with rounded corners, 3 by 3"
+example_input:
+  - field: MOTÍVUMOK
+    value: "mézeskalácsok, fenyőágak, piros bogyók, kis csillagok, egy bögre forró kakaó"
+  - field: STÍLUS
+    value: "kézzel rajzolt, meghitt népművészeti hatású illusztráció, kicsit szabálytalan vonalakkal"
+  - field: SZÍNEK
+    value: "mélyvörös, fenyőzöld, meleg mézeskalácsbarna és krém"
+  - field: ELRENDEZÉS
+    value: "9 téglalap alakú kártya lekerekített sarokkal, 3 × 3-as rácsban"
+why: |
+  A karácsonyi kísérőkártyáknál a nyomtathatóság a lényeg: egyenes felülnézet, fehér háttér, kivágási vonal. A legtöbb generátor magától inkább hangulatos „fotót” készít asztallal és árnyékkal, amit nem lehet kinyomtatni. A szabályok ezt zárják ki.
+
+  A nevet és a jókívánságot kézzel vagy utólag, Canvában írd rá. A generátorok a magyar ékezetes betűket gyakran elrontják.
+pitfalls:
+  - "A rács ritkán tökéletesen egyenletes. Ha a kártyák mérete eltér, nyomtatás előtt egy képszerkesztőben igazítsd, vagy vágd ki egyenként."
+  - "A képernyőn élénk vörös nyomtatva sötétebb lesz. Egy próbanyomat sima papíron spórol a jobb papírral."
+  - "A legjobb, ha 200-250 g/m² körüli kartonra nyomtatsz; a sima papír könnyen meggyűrődik a szalagon."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha a kártyák túl sűrűn vannak, kérd így: „6 kártya legyen, 2 × 3-as rácsban, nagyobb hellyel köztük”."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 2:3. A rácsot ritkán tartja tökéletesen, ezért a négy változat közül válaszd a legszabályosabbat."
+follow_ups:
+  - "Készíts ugyanebben a stílusban hozzáillő csomagolópapír-mintát, amely ismétlődik."
+  - "Csináld meg ugyanezt a lapot téli, de nem karácsonyi motívumokkal, születésnapi ajándékokhoz."
+images:
+  - src: /assets/samples/karacsonyi-ajandekkiserok-chatgpt.webp
+    thumb: /assets/samples/karacsonyi-ajandekkiserok-chatgpt-s.webp
+    alt: "Kilenc kivágható karácsonyi ajándékkísérő kártya egy lapon: mézeskalácsok, fenyőágak, piros bögre, üres írófelület, szaggatott kivágási vonal"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 853
+    height: 1280

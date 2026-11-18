@@ -1,0 +1,89 @@
+title: Tetoválásterv vázlatként, három változatban
+seo_title: 'Tetoválásterv AI-jal: vázlat három változatban'
+summary: "Tetoválásötlet három változatban egy lapon, fekete tintával, a testrészhez és a mérethez igazítva, hogy legyen mit megmutatnod a tetoválóművésznek."
+category: kepgeneralas
+ratio: "1:1"
+level: halado
+tools: [chatgpt, gemini, midjourney]
+tags: [tetoválás, tattoo, vázlat, flash, minta]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  Tetoválásterv vázlatlap: ugyanannak az ötletnek három változata egymás mellett, fehér papíron.
+
+  A MOTÍVUM: [MOTÍVUM]
+  A STÍLUS: [STÍLUS]
+  TESTRÉSZ ÉS MÉRET: [TESTRÉSZ ÉS MÉRET]
+  AMIT KIFEJEZZEN: [JELENTÉS]
+
+  SZABÁLYOK
+  - Három különálló terv, egymástól jól elválasztva: egy egyszerűbb, egy közepes és egy részletesebb változat.
+  - Fekete tinta fehér háttéren; tiszta, magabiztos vonalak, árnyékolás csak pontozással vagy sűrű vonalakkal.
+  - A forma illeszkedjen a megadott testrészhez (hosszúkás az alkarra, kerek a vállra), és a megadott méretben is olvasható legyen.
+  - Kis méretnél ne legyenek túl közeli, vékony vonalak, mert a bőrben idővel összefolynak.
+  - Maga a rajzlap tölti ki a képet, síkban, felülről: nem fotó egy füzetről, asztalról vagy bőrről.
+
+  NE LEGYEN A KÉPEN: felirat, címke, betű, szám, kéz, test, bőr, asztal, ceruza, ismert jelkép vagy logó.
+prompt_en: |
+  Tattoo flash sheet: three variations of the same idea side by side on white paper.
+
+  MOTIF: [MOTÍVUM]
+  STYLE: [STÍLUS]
+  BODY PLACEMENT AND SIZE: [TESTRÉSZ ÉS MÉRET]
+  MEANING: [JELENTÉS]
+
+  RULES
+  - Three separate designs, clearly spaced: a simple, a medium and a more detailed version.
+  - Black ink on white; clean, confident linework, shading only with dotwork or dense hatching.
+  - The shape suits the given body placement and stays readable at the given size.
+  - For small sizes, lines are spaced far enough apart to age well in skin.
+  - The drawing sheet itself fills the frame, flat and top-down, not a photo of a sketchbook or a table.
+
+  --no text, letters, numbers, labels, hands, body, skin, logo, table, sketchbook, pencil
+fields_en:
+  - field: "MOTÍVUM"
+    label: "Motif"
+    value: "a swallow flying over a small mountain range"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "fine-line with light dotwork shading"
+  - field: "TESTRÉSZ ÉS MÉRET"
+    label: "Placement and size"
+    value: "inner forearm, about 8 by 4 centimeters, vertical"
+  - field: "JELENTÉS"
+    label: "Meaning"
+    value: "freedom and coming home, I moved back to my hometown after many years"
+example_input:
+  - field: MOTÍVUM
+    value: "egy fecske, amely egy kis hegyvonulat fölött repül"
+  - field: STÍLUS
+    value: "vékony vonalas (fine-line), enyhe pontozott árnyékolással"
+  - field: TESTRÉSZ ÉS MÉRET
+    value: "alkar belső oldala, kb. 8 × 4 centiméter, álló"
+  - field: JELENTÉS
+    value: "szabadság és hazatérés, sok év után visszaköltöztem a szülővárosomba"
+why: |
+  A tetoválást tervező kész mintát ritkán varr fel; amit hozol, az a beszélgetés kiindulópontja. Ezért a prompt nem egy „tökéletes” képet kér, hanem három változatot, így megmutathatod, melyik irány tetszik.
+
+  A testrész és a méret megadása a legfontosabb szakmai szempont: ugyanaz a rajz alkaron hosszúkás, vállon kerek formát kíván, és kis méretben a túl sűrű vonalak idővel összefolynak.
+pitfalls:
+  - "Ez ötletvázlat, nem kész tetoválóminta. A végleges tervet mindig a tetoválóművésszel készítsd el, ő tudja, mi működik a bőrödön."
+  - "A generátorok szívesen tesznek a képre betűket vagy feliratot. Ha szöveget szeretnél a tetoválásba, azt a művész rajzolja meg, ne a generált kép betűit használd."
+  - "Más tetoválóművész ismert, saját mintáját ne kérd másolatként."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha tetszik az egyik változat, kérd külön, nagyobban: „csak a középső terv, egyedül, nagy méretben, tiszta vonalakkal”."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 1:1. A „tattoo flash sheet” kifejezés tartja egyben a három tervet."
+follow_ups:
+  - "Ugyanez a motívum vállra, kerek kompozícióban, kb. 10 cm átmérővel."
+  - "Készíts egy változatot, amelyben a hegyek helyett a szülővárosom templomtornya látszik, leegyszerűsítve."
+images:
+  - src: /assets/samples/tetovalasterv-chatgpt.webp
+    thumb: /assets/samples/tetovalasterv-chatgpt-s.webp
+    alt: "Három fekete vonalas tetoválásterv egymás mellett: fecske hegyek fölött, egyre több részlettel, pontozott árnyékolással"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1254
+    height: 1254

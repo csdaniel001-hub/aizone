@@ -1,0 +1,63 @@
+title: Gyerekrajzból mesefigura, a rajz minden furcsaságával
+seo_title: 'Gyerekrajzból kép AI-jal: 3D mesefigura a rajzból'
+summary: "A gyerek rajzát feltöltve kész, háromdimenziós vagy festett mesefigura lesz belőle úgy, hogy a három szem, a ferde láb és a lila farok is megmarad."
+category: kepgeneralas
+ratio: "1:1"
+level: kezdo
+tools: [chatgpt, gemini]
+tags: [gyerekrajz, gyerekek, 3d, mesefigura, családi]
+published: "2026-11-19"
+published_at: "2026-11-19T00:40:00"
+updated: "2026-11-19"
+prompt: |
+  A feltöltött kép egy gyerek rajza. Készíts belőle kész, igényesen kidolgozott mesefigurát úgy, hogy a gyerek ráismerjen a saját rajzára.
+
+  MI VAN A RAJZON (a gyerek szerint): [RAJZ LEÍRÁSA]
+  A KÉSZ KÉP STÍLUSA: [STÍLUS]
+  HÁTTÉR ÉS HELYZET: [HÁTTÉR]
+
+  A LEGFONTOSABB SZABÁLY: a rajz furcsaságai a lényeg, ezeket ne javítsd ki.
+  - A testrészek száma pontosan ugyanannyi, mint a rajzon (szemek, lábak, karok, fülek).
+  - Az arányok a rajzéi maradnak: ha a fej nagyobb a testnél, vagy az egyik láb rövidebb, a kész figurán is így legyen.
+  - A színek a rajz színei, akkor is, ha valószerűtlenek.
+  - A minták (pöttyök, csíkok) ugyanott vannak, mint a rajzon.
+  - Az arckifejezés a rajzét követi.
+
+  A figura barátságos és kedves, egyedül áll a képen, teljes alakban, a kép közepén. Ne legyen rajta felirat, és ne hasonlítson ismert mesefigurára.
+example_input:
+  - field: RAJZ LEÍRÁSA
+    value: "Zöld szörny négy lábbal és három szemmel, rózsaszín pöttyökkel a hátán, nagyon hosszú, lila farokkal és két kis szarvval. Mosolyog, látszik két foga."
+  - field: STÍLUS
+    value: "Puha, háromdimenziós animációs film, a szörny bundája plüssszerű."
+  - field: HÁTTÉR
+    value: "Világos gyerekszoba szőnyegén áll, lágy délutáni fényben."
+why: |
+  Ha csak annyit kérsz, hogy „készíts a rajzból 3D figurát”, a modell kijavítja: két szem lesz, szimmetrikus test, és a gyerek nem ismer rá. Ez a prompt fordítva gondolkodik: a rajz furcsaságait szabályként rögzíti.
+
+  A gyerek szavaival leírt rajz azért fontos, mert ő tudja, mi a farok és mi a láb. A modell egy kusza vonalat könnyen félreért.
+pitfalls:
+  - "A modell néha mégis „szépít”. Számold meg a szemeket és a lábakat, és ha eltér, írd: „pontosan három szem és négy láb legyen, mint a rajzon”."
+  - "Ha a rajzon a gyerek neve vagy arca is szerepel, azt vágd le feltöltés előtt."
+tool_tips:
+  - tool: ChatGPT
+    tip: "Fotózd le a rajzot egyenesen, jó fényben, árnyék nélkül, és ezt töltsd fel. A ferde, árnyékos fotóból pontatlanabb figura lesz."
+  - tool: Gemini
+    tip: "Ha tetszik a figura, kérj vele második képet is ugyanabban a stílusban („ugyanez a szörny a parkban hintázik”), így mesekönyv is lehet belőle."
+follow_ups:
+  - "Készíts ugyanebből a figurából színezőlapot fekete körvonallal."
+  - "Rajzold meg a figurát festett, akvarelles mesekönyvstílusban is."
+images:
+  - src: /assets/samples/gyerekrajz-bemenet.webp
+    thumb: /assets/samples/gyerekrajz-bemenet-s.webp
+    alt: "Gyerekes zsírkrétarajz: zöld szörny három szemmel, négy lábbal, rózsaszín pöttyökkel, sárga szarvakkal és lila farokkal"
+    tool: Bemenet
+    note: "a bemutatóhoz rajzolt minta, ezt töltöttük fel"
+    width: 1200
+    height: 900
+  - src: /assets/samples/gyerekrajz-mesefigura-chatgpt.webp
+    thumb: /assets/samples/gyerekrajz-mesefigura-chatgpt-s.webp
+    alt: "A rajzból készült plüssszerű 3D szörny gyerekszobában: zöld csíkos test, három szem, négy láb, rózsaszín pöttyök, sárga szarvak, lila farok"
+    tool: ChatGPT
+    note: "a prompt példakitöltésével készült"
+    width: 1254
+    height: 1254
