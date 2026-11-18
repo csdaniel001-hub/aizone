@@ -2527,3 +2527,9 @@ main:has(.hub-hero){counter-reset:sec 1}
 .ga-more-btn:hover{background:#EC5800}.ga-more-btn:hover span{color:#fff}
 .ga-more-btn:focus-visible{outline:2px solid #EC5800;outline-offset:3px}
 @media (max-width:760px){.ga-all-list a{grid-template-columns:1fr}.ga-all-m{white-space:normal}}
+
+/* Logójel: villogó kurzor (a meglévő lg-caret animáció), rámutatásra a > jel előrébb lép */
+.lg-chev{transition:transform .25s ease}
+.brand:hover .lg-chev,.top-brand:hover .lg-chev,.brand:focus-visible .lg-chev,.top-brand:focus-visible .lg-chev{transform:translateX(45px)}
+.brand:hover .lg-caret,.top-brand:hover .lg-caret{animation-duration:.5s}
+@media (prefers-reduced-motion:reduce){.lg-chev{transition:none}}
