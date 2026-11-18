@@ -1,0 +1,60 @@
+title: Szöveges értékelés és jellemzés tanároknak
+seo_title: 'Szöveges értékelés AI-jal: jellemzés tanároknak'
+summary: "Félévi vagy év végi szöveges értékelés a saját megfigyeléseidből: konkrét, a szülő számára érthető, és nem húsz ugyanolyan bekezdés az osztályban."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [tanár, szöveges értékelés, alsó tagozat, bizonyítvány, osztályfőnök]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Tanító vagyok, szöveges értékelést írok egy tanulóról. Segíts a saját megfigyeléseimből szöveget formálni.
+
+  Évfolyam, időszak (félév vagy év vége) és tantárgy vagy terület: [KERET]
+  A tanuló monogramja (nevet nem adok meg): [MONOGRAM]
+  Amiben jól halad, konkrét példával: [ERŐSSÉGEK]
+  Amiben még fejlődnie kell, konkrét példával: [FEJLESZTENDŐ]
+  Magatartás, munkához való viszony, társas helyzetek: [MAGATARTÁS]
+  Az iskola elvárt formája vagy terjedelme, ha van: [FORMA]
+
+  Szabályok:
+  1. Csak abból dolgozz, amit megadtam. Ne találj ki képességet, eredményt vagy jellemvonást.
+  2. Az erősségekkel kezdj, a fejlesztendő területet fejlődési lehetőségként fogalmazd meg, és írj mellé egy konkrét, otthon is gyakorolható javaslatot.
+  3. A szöveg a szülőnek is érthető legyen: kerüld a szakzsargont és a címkéket („lusta”, „problémás”, „tehetségtelen”).
+  4. Ne hasonlítsd a gyereket az osztálytársaihoz.
+  5. Két változatot kérek: egy hivatalos, bizonyítványba illőt, és egy melegebb hangú, szülőnek szóló rövid üzenetet.
+  6. A végén jelezd, ha a megfigyeléseim között ellentmondást vagy hiányt látsz, amit érdemes pótolnom.
+example_input:
+  - field: KERET
+    value: "2. évfolyam, félév, magyar nyelv és irodalom."
+  - field: MONOGRAM
+    value: "K. B."
+  - field: ERŐSSÉGEK
+    value: "Szívesen olvas fel, a mesék tartalmát jól visszamondja, a múlt héten magától hozott be egy könyvet, amit otthon olvasott."
+  - field: FEJLESZTENDŐ
+    value: "Írásban kapkod, a betűk kihagyása gyakori (pl. „kutya” helyett „kuya”), a tollbamondást gyakran nem fejezi be."
+  - field: MAGATARTÁS
+    value: "Segítőkész, a csoportmunkában szívesen vezet, de nehezen várja ki a sorát."
+  - field: FORMA
+    value: "Legfeljebb 5-6 mondat, hivatalos hangnem."
+example_tool: Claude
+example_output: |
+  **Hivatalos változat**
+  K. B. szívesen és érthetően olvas fel, a hallott és olvasott mesék tartalmát pontosan, a fontos részleteket is megőrizve mondja vissza. Örömmel olvas iskolán kívül is, ezt saját maga által választott könyvvel is megmutatta. Írásbeli munkáiban a gyors tempó miatt gyakran kimarad egy-egy betű, ezért a tollbamondást nem mindig fejezi be. Ha lassabban ír, és leírás után szóról szóra visszaolvassa a munkáját, a pontossága gyorsan javulhat. A csoportmunkában segítőkész, szívesen irányítja a közös feladatot; a következő félévben a saját sorának kivárását érdemes gyakorolnia.
+
+  **Rövid üzenet a szülőnek**
+  Kedves Szülők! B. nagyon szeret olvasni, és ez órán is látszik: a meséket öröm hallgatni tőle. Írásban még siet, ezért kimaradnak betűk. Otthon sokat segít, ha napi öt percben lediktáltok neki 4-5 szót, és megkéritek, hogy leírás után ujjal követve olvassa vissza őket.
+
+  **Amit érdemes pótolni:** a magatartásról csak egy erősséget és egy fejlesztendő pontot írtál. Ha van rá példád, hogy a kivárás már valamikor sikerült neki, azt is érdemes beleírni, mert a fejlődést mutatja.
+why: |
+  Egy osztálynyi szöveges értékelésnél a legnagyobb veszély, hogy húsz bekezdés ugyanazokból a fordulatokból áll. A prompt ezért konkrét példát kér minden mezőben: a konkrétumból lesz egyedi szöveg, nem a modell fantáziájából.
+
+  A második, szülőnek szóló változat és az otthoni gyakorlójavaslat miatt az értékelés nemcsak papír marad, hanem a szülő tudja, mit tehet.
+pitfalls:
+  - "Ne add meg a gyerek teljes nevét, születési dátumát, egészségügyi vagy családi adatait. A monogram és a megfigyelés elég, a nevet te írod be a végén."
+  - "A kész szöveget mindig olvasd át: az értékelést te írod alá, és csak olyan állítás maradhat benne, amit te is láttál."
+  - "Ha az iskolának kötelező sablonja vagy minősítési skálája van, másold be a FORMA mezőbe, különben a modell a sajátját találja ki."
+follow_ups:
+  - "Írd át úgy, hogy az év végi értékelésben a félévihez képest a fejlődés is látsszon: [A FÉLÉVI SZÖVEG]."
+  - "Ugyanezekből a megfigyelésekből készíts három mondatot a fogadóórára."
+core_fields: ["KERET", "ERŐSSÉGEK", "FEJLESZTENDŐ"]

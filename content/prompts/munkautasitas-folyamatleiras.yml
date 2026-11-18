@@ -1,0 +1,81 @@
+title: Munkautasítás és folyamatleírás, amit tényleg követnek
+seo_title: 'Munkautasítás AI-jal: folyamatleírás (SOP) lépésekkel'
+summary: "Lépésenkénti munkautasítás egy ismétlődő feladatra a saját szavaidból: felelős, eszközök, ellenőrzőpontok és teendő, ha valami nem a terv szerint megy."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [folyamat, sop, munkautasítás, betanítás, kisvállalkozás]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Írj munkautasítást egy feladatra, amit most csak én tudok rendesen megcsinálni. Úgy, hogy egy új kolléga első alkalommal is végig tudja vinni.
+
+  A feladat neve, és milyen gyakran kell elvégezni: [FELADAT]
+  Ki fogja csinálni (új kolléga, diák, helyettes) és mit tud már: [KI]
+  Így csinálom most, ahogy eszembe jut, sorrend nélkül is jó: [MOSTANI MENET]
+  Eszközök, programok, hozzáférések, amik kellenek: [ESZKÖZÖK]
+  Mi szokott elromlani, mire kell figyelni: [BUKTATÓK]
+  Mikor kész a feladat, mi a jó eredmény: [KÉSZ]
+
+  Ezt kérem:
+  1. Egy mondatban a célt, és hogy mikor kell elvégezni.
+  2. „Mielőtt elkezded” listát: mi legyen kéznél, mihez kell hozzáférés.
+  3. Számozott lépéseket, egy lépés egy cselekvés, igével kezdve. Ahol döntés van, ott „Ha…, akkor…” formában.
+  4. Jelöld ⚠️ jellel azokat a lépéseket, ahol a hiba pénzbe, adatba vagy ügyfélbe kerül.
+  5. Egy „Ha valami nem stimmel” részt: a három leggyakoribb hiba, és kit kell hívni.
+  6. Ellenőrzőlistát a végére, amivel a kolléga maga ellenőrzi, hogy kész.
+
+  A lépések sorrendjét te rakd rendbe, de ne adj hozzá olyan lépést, ami nem következik abból, amit leírtam. Ahol hiányt látsz, kérdezz rá a végén.
+example_input:
+  - field: FELADAT
+    value: "Napi zárás a kávézóban, minden este."
+  - field: KI
+    value: "Új pultos diák, a kasszát már ismeri, zárt még nem."
+  - field: MOSTANI MENET
+    value: "Kassza napi zárás gomb, kinyomtatom a blokkot, megszámolom a pénzt, 30 ezer váltópénz marad a kasszában, a többi borítékba, ráírom a dátumot és az összeget, széfbe. Kávégép tisztító program, tejhabosító szétszedve áztatni. Hűtő hőfok felírni a füzetbe. Lámpák, riasztó, ajtó."
+  - field: ESZKÖZÖK
+    value: "Kassza, széfkulcs (a pult alatti fiókban), tisztítótabletta, hőfoknapló füzet, riasztókód."
+  - field: BUKTATÓK
+    value: "Ha nem egyezik a pénz a blokkal, ne töltse ki szépre. A tejhabosítót sokan elfelejtik. A riasztót 30 másodpercen belül be kell élesíteni."
+  - field: KÉSZ
+    value: "A pénz a széfben, a gépek tiszták, a napló kitöltve, az ajtó zárva, a riasztó élesítve."
+example_tool: Claude
+example_output: |
+  **Cél:** a napi bevétel biztonságba helyezése és a pult előkészítése a következő napra. Minden este, az utolsó vendég után.
+
+  **Mielőtt elkezded**
+  - Legyen nálad a széfkulcs (pult alatti fiók), egy boríték, toll.
+  - Készítsd elő a kávégép tisztítótablettáját és a hőfoknaplót.
+  - Tudd fejből a riasztókódot, vagy kérd el a műszakvezetőtől.
+
+  **Lépések**
+  1. Nyomd meg a kasszán a „Napi zárás” gombot, és nyomtasd ki a blokkot.
+  2. ⚠️ Számold meg a kasszában lévő pénzt, és vesd össze a blokkon szereplő készpénzösszeggel.
+  3. Ha egyezik, tegyél félre 30 000 Ft váltópénzt a kasszába. Ha nem egyezik, írd fel az eltérés összegét a blokkra, és ne pótold, ne vegyél ki belőle.
+  4. Tedd a többi pénzt a borítékba, és írd rá a dátumot, az összeget és a nevedet.
+  5. ⚠️ Zárd a borítékot a széfbe, és tedd vissza a kulcsot a fiókba.
+  6. Indítsd el a kávégép tisztítóprogramját a tablettával.
+  7. Szedd szét a tejhabosítót, és tedd áztatni.
+  8. Olvasd le a hűtő hőfokát, és írd be a naplóba dátummal.
+  9. Kapcsold le a lámpákat.
+  10. ⚠️ Élesítsd a riasztót, és 30 másodpercen belül zárd be az ajtót.
+
+  **Ha valami nem stimmel**
+  - Nem egyezik a pénz: írd fel az eltérést, és még aznap este írj a műszakvezetőnek.
+  - A tisztítóprogram hibát jelez: kapcsold ki a gépet, és hagyj üzenetet a reggeli műszaknak.
+  - A riasztó nem élesedik: ne hagyd nyitva az ajtót, hívd a műszakvezetőt.
+
+  **Kész, ha:** a boríték a széfben, a blokk mellette, a kávégép és a tejhabosító tiszta, a napló kitöltve, a riasztó élesítve, az ajtó zárva.
+
+  **Kérdések hozzád:** kinek kell szólni, ha nem egyezik a pénz, és mi a telefonszám? Mi a teendő, ha a hűtő hőfoka magasabb a megengedettnél?
+why: |
+  A legtöbb munkautasítás azért nem működik, mert az írja, aki már nem látja a lépéseket: kimaradnak a magától értetődő részek. A prompt ezért a kusza, fejből leírt menetet kéri, és a modell feladata, hogy lépésekre bontsa, a hiányokra pedig rákérdezzen.
+
+  A ⚠️ jelölés azonnal megmutatja az új kollégának, hol nem szabad kapkodni.
+pitfalls:
+  - "Riasztókódot, jelszót, széfkódot soha ne írj a promptba és a kinyomtatott utasításba sem. Írd így: „a kódot a műszakvezetőtől kapod”."
+  - "Az első változatot próbáltasd ki az új kollégával, és ahol elakadt, ott javíts. Ez többet ér bármilyen szép megfogalmazásnál."
+follow_ups:
+  - "Készíts ebből egy laminálható, egyoldalas ellenőrzőlistát a pult mellé."
+  - "Írj három kvízkérdést, amivel a betanítás végén ellenőrzöm, hogy érti-e."
+core_fields: ["FELADAT", "MOSTANI MENET"]

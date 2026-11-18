@@ -1,0 +1,66 @@
+title: Állóképből rövid videó, mozgásleírás videógenerátorhoz
+seo_title: 'Képből videó AI-jal: mozgásleírás image-to-video'
+summary: "Mozgásleírás egy meglévő képhez, amelyet videógenerátorba töltesz: mi mozduljon, mi maradjon mozdulatlan, milyen a kamera, és mire figyelj a torzulásoknál."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini]
+tags: [videó, ai videó, képből videó, animáció, reels]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Van egy állóképem, amit egy videógenerátorral szeretnék megmozdítani (kép feltöltése, majd szöveges leírás). Írd meg hozzá a mozgásleírást.
+
+  Mi látható a képen (helyszín, főszereplő, előtér, háttér, fények): [KÉP]
+  Mire kell a videó, és hol jelenik meg: [CÉL]
+  Milyen mozgást szeretnék (finom, élénk, egy konkrét mozdulat): [MOZGÁS]
+  Hossz és képarány: [HOSSZ]
+  Amit a kép nem változtathat meg (arc, logó, felirat, termék formája): [MARADJON]
+
+  Ezt kérem:
+  1. Egy rövid, egybefüggő mozgásleírást magyarul és angolul. Csak a mozgást írd le, a kép tartalmát nem kell újra elmesélni, mert a generátor látja.
+  2. Legfeljebb két mozgó elem és egy kameramozgás. Írd le a mozgás irányát és tempóját.
+  3. Mondd ki, mi maradjon mozdulatlan.
+  4. Egy tiltólistát a generátornak (angolul), a megadott „maradjon” elemek alapján.
+  5. Két alternatívát: egy nyugodtabbat és egy élénkebbet, egy-egy mondatban.
+  6. Három tipikus hibát, amire a kész videón figyeljek, és mit írjak a következő próbálkozásba.
+example_input:
+  - field: KÉP
+    value: "Termékfotó: fehér kerámiabögre gőzölgő kávéval egy fa asztalon, ablak mellett, reggeli fény balról, a háttérben elmosódott növény."
+  - field: CÉL
+    value: "Kávézó Instagram-sztorija, a reggeli nyitás hirdetése."
+  - field: MOZGÁS
+    value: "Finom, nyugodt, reggeli hangulat."
+  - field: HOSSZ
+    value: "5 másodperc, 9:16."
+  - field: MARADJON
+    value: "A bögre formája és a rajta lévő logó."
+example_tool: Claude
+example_output: |
+  **Mozgásleírás**
+  Magyar: A bögréből lassan, vékony csíkban száll fel a gőz, és balra sodródik. Az ablakon át beeső napfény alig érezhetően erősödik. A kamera nagyon lassan közelít a bögre felé. A bögre, a logó és az asztal mozdulatlan.
+
+  English: Thin wisps of steam rise slowly from the mug and drift gently to the left. The morning sunlight from the window brightens very slightly. Slow, steady push-in toward the mug. The mug, its logo and the table stay completely still.
+
+  **Tiltólista**
+  morphing mug, changing logo, distorted text, extra objects, liquid spilling, flickering light, fast camera movement
+
+  **Alternatívák**
+  - Nyugodtabb: csak a gőz mozog, a kamera áll.
+  - Élénkebb: a háttérben a növény levelei enyhén mozognak, mintha nyitva lenne az ablak, a kamera lassan balról jobbra úszik.
+
+  **Mire figyelj**
+  1. A logó elmosódik vagy átíródik: a következő próbálkozásba írd be: „the logo stays sharp and unchanged”, és rövidítsd a kameramozgást.
+  2. A gőz túl sűrű, füstnek látszik: kérj „very thin, almost transparent steam”-et.
+  3. A bögre füle vagy pereme torzul a közelítéskor: hagyd el a közelítést, és maradjon álló kamera.
+why: |
+  A képből videót készítő eszközök a feltöltött képet már látják, ezért a leggyakoribb hiba, hogy a felhasználó újra leírja a képet, a mozgást pedig csak egy szóval. A prompt fordítva dolgozik: kizárólag a mozgást és a mozdulatlan elemeket írja le.
+
+  A legfeljebb két mozgó elem szabálya csökkenti a torzulást, ami a rövid AI-videók legnagyobb gondja.
+pitfalls:
+  - "Más ember fényképét ne töltsd fel és ne mozgasd meg az engedélye nélkül. Felismerhető személyről készült, megmozdított kép könnyen félrevezető lehet."
+  - "A videógenerátorok eltérően kezelik a hosszt és a képarányt. Ha a megadott érték nem választható, a legközelebbit állítsd be."
+  - "A logós vagy szöveges termékeknél az első próbálkozás ritkán tökéletes. Számolj két-három generálással."
+follow_ups:
+  - "Írj ugyanehhez a képhez három különböző, 5 másodperces mozgásleírást, hogy kiválaszthassam a legjobbat."
+  - "Írj a videóhoz egy rövid sztoriszöveget és egy felirathelyet a kép alsó harmadára."
+core_fields: ["KÉP", "MOZGÁS"]

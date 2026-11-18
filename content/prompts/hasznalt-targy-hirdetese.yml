@@ -1,0 +1,79 @@
+title: Használt holmi eladása Marketplace-en, Vaterán vagy Jófogáson
+seo_title: 'Használt holmi hirdetése: szöveg és ár AI-jal'
+summary: "Hirdetés használt tárgyra, ami az első kérdésekre előre felel, és egy reális árjavaslat a hibák és az újkori ár alapján, alkudozási tartalékkal."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [eladás, hirdetés, marketplace, vatera, jófogás, használt]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Használt tárgyat szeretnék eladni. Írj hozzá hirdetést, és segíts kitalálni az árat.
+
+  Mit adok el (márka, típus, méret, szín): [TÁRGY]
+  Mikor és mennyiért vettem, ha tudom: [VÉTEL]
+  Az állapota, minden hibával együtt: [ÁLLAPOT]
+  Mi jár hozzá (doboz, töltő, számla, garancia): [TARTOZÉKOK]
+  Hol adom el, és hogyan adom át (személyesen, posta, csomagautomata): [HELY ÉS ÁTADÁS]
+  Mennyit szeretnék kapni érte, és mi a legkevesebb, amennyiért odaadom: [ÁRELKÉPZELÉS]
+
+  Ezt kérem:
+  1. Egy címet legfeljebb 60 karakterben: márka, típus, a legfontosabb adat, állapot.
+  2. A hirdetés szövegét 60-100 szóban, rövid bekezdésekben. A hibát ne rejtsd el, de ne is az legyen az első mondat.
+  3. Árjavaslatot három számmal: kikiáltási ár, a várható eladási ár és az alsó határ. Írd le röviden, mivel indokolod, és jelezd, hogy a pontos piaci árat nézzem meg a hasonló hirdetésekben, mert te nem látod őket.
+  4. Három kész válaszüzenetet: „Megvan még?”, „Mennyi a végső ár?” és egy udvarias elutasítást a túl alacsony ajánlatra.
+  5. Fotólistát: mit fotózzak, milyen sorrendben, és melyik képen látsszon a hiba.
+
+  Ne írj olyat, hogy „hibátlan”, ha megadtam hibát, és ne ígérj garanciát, ha nem írtam.
+example_input:
+  - field: TÁRGY
+    value: "Babakocsi, kétfunkciós (mózeskosár és sport rész), szürke, összecsukható."
+  - field: VÉTEL
+    value: "2024 tavaszán vettük újonnan, kb. 180 ezer forintért."
+  - field: ÁLLAPOT
+    value: "Működik, a fékek jók. A sport rész huzatán egy kis kopás van a kartámasznál, a kosár alja enyhén karcos."
+  - field: TARTOZÉKOK
+    value: "Esővédő, pohártartó, a mózeskosár matraca. Doboz nincs."
+  - field: HELY ÉS ÁTADÁS
+    value: "Facebook Marketplace, személyes átvétel Debrecenben."
+  - field: ÁRELKÉPZELÉS
+    value: "Jó lenne 90 ezer, 70 ezer alatt nem adom."
+example_tool: Claude
+example_output: |
+  **Cím**
+  Kétfunkciós babakocsi mózeskosárral, szürke, jó állapotban
+
+  **Hirdetés**
+  Eladó egy 2024 tavaszán újonnan vásárolt, kétfunkciós babakocsi: mózeskosár és sport rész, szürke színben. Könnyen összecsukható, a fékek és a kerekek hibátlanul működnek.
+
+  Jár hozzá esővédő, pohártartó és a mózeskosár matraca.
+
+  Őszintén: a sport rész kartámaszán kis kopás látszik, a kosár alja enyhén karcos. Mindkettőről van fotó.
+
+  Átvétel személyesen Debrecenben, kipróbálhatod helyben.
+
+  **Árjavaslat**
+  - Kikiáltási ár: 95 000 Ft
+  - Várható eladási ár: 80-85 000 Ft
+  - Alsó határ: 70 000 Ft
+
+  Indoklás: másfél éves, működő, márkás babakocsinál az újkori ár fele körül szokott mozogni az eladási ár, a látható kopás miatt inkább ez alatt. A kikiáltási ár alkudozási tartalékot hagy. A hasonló hirdetéseket nézd meg, mert a környékbeli kínálat erősen befolyásolja.
+
+  **Válaszok**
+  - „Megvan még?” → Igen, még megvan. Mikor tudnád megnézni? Hétköznap 17 óra után és hétvégén is jó.
+  - „Mennyi a végső ár?” → Személyes átvételnél 85 000 Ft-ért odaadom, ha a héten elviszed.
+  - Túl alacsony ajánlat → Köszönöm az ajánlatot, de ennyiért nem tudom odaadni. 80 000 Ft alá nem megyek.
+
+  **Fotók sorrendben:** teljes kocsi oldalról, mózeskosár, sport rész, összecsukva, tartozékok, a kartámasz kopása közelről, a kosár alja.
+why: |
+  A használt holminál két dolog viszi el az időt: a „megvan még?” típusú üzenetek, és az alkudozás, amikor nincs fejben alsó határ. A prompt mindkettőre előre felkészít: kész válaszokat ad, és három árat, nem egyet.
+
+  A hibák őszinte, de nem első helyen álló leírása kiszűri azokat, akik a helyszínen visszalépnének.
+pitfalls:
+  - "A modell nem látja az aktuális hirdetéseket. Az árjavaslat csak kiindulópont: keress rá ugyanerre a típusra a hirdetési oldalon, és ahhoz igazítsd."
+  - "Előre utalást ne fogadj el ismeretlentől, és ne kattints a vevő által küldött „szállítási” vagy „fizetési” linkre. A gyanús üzenet ellenőrzésére külön promptunk is van."
+  - "Lakcímet a hirdetésbe ne írj, a pontos helyet csak egyeztetés után add meg."
+follow_ups:
+  - "Írd át rövidebbre egy Facebook-csoportba, ahol csak 3-4 sor fér el."
+  - "Ugyanezt a szöveget igazítsd át postai feladásra, csomagautomatás átvétellel."
+core_fields: ["TÁRGY", "ÁLLAPOT", "ÁRELKÉPZELÉS"]

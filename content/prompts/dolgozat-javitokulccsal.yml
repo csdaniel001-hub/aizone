@@ -1,0 +1,80 @@
+title: Dolgozat vagy felmérő javítókulccsal
+seo_title: 'Dolgozat összeállítása AI-jal, javítókulccsal'
+summary: "Témazáró, röpdolgozat vagy felmérő a saját tananyagodból: nehézségi szintekre bontott feladatok, pontozás, javítókulcs és ponthatárok egyben."
+category: tanulas
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [tanár, dolgozat, témazáró, javítókulcs, felmérő]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Tanár vagyok. Állíts össze egy dolgozatot a megadott tananyagból.
+
+  Tantárgy, évfolyam, a dolgozat típusa és időtartama: [KERET]
+  A tananyag (bemásolt jegyzet, a lecke vázlata vagy a fogalmak listája): [TANANYAG]
+  Mit mérjen elsősorban (fogalmak, alkalmazás, szövegértés, számolás): [MÉRÉSI CÉL]
+  Feladattípusok, amiket szeretnék vagy kerülnék: [FELADATTÍPUSOK]
+  Ponthatárok, ha van iskolai szabály: [PONTHATÁROK]
+
+  Szabályok:
+  1. Csak a megadott tananyagból kérdezz. Ha valamit a tananyag nem tartalmaz, ne kérdezd.
+  2. A feladatok fele könnyű, harmada közepes, a többi nehezebb legyen; jelöld mindegyiknél a szintet.
+  3. Minden feladat mellett szerepeljen a pontszám, és az összpontszám jöjjön ki kerek számra.
+  4. A feleletválasztós kérdéseknél a rossz válaszok is hihetőek legyenek, de egyértelműen rosszak.
+  5. Készíts két csoportot (A és B), azonos nehézséggel, de eltérő kérdésekkel vagy számokkal.
+  6. Külön részben add meg a javítókulcsot: a helyes választ, és a kifejtős kérdéseknél azt is, mire jár részpont.
+  7. Ha nincs megadott ponthatár, javasolj egyet, és jelöld, hogy javaslat.
+example_input:
+  - field: KERET
+    value: "Biológia, 8. osztály, röpdolgozat, 15 perc."
+  - field: TANANYAG
+    value: "A vér alkotórészei: vérplazma, vörösvérsejt (hemoglobin, oxigénszállítás, nincs sejtmagja), fehérvérsejt (védekezés, kórokozók bekebelezése, ellenanyag), vérlemezke (véralvadás). A vérplazma 90%-a víz, tápanyagokat, hormonokat, szén-dioxidot szállít."
+  - field: MÉRÉSI CÉL
+    value: "Fogalmak és a funkciók összekapcsolása."
+  - field: FELADATTÍPUSOK
+    value: "Párosítás és rövid válasz jó, hosszú esszé nem kell."
+  - field: PONTHATÁROK
+    value: "Nincs megadva."
+example_tool: Claude
+example_output: |
+  **A csoport (összesen 15 pont)**
+
+  1. Párosítsd az alkotórészt a feladatával! (4 pont, könnyű)
+  a) vörösvérsejt  b) fehérvérsejt  c) vérlemezke  d) vérplazma
+  1. véralvadás  2. oxigénszállítás  3. tápanyagok és hormonok szállítása  4. védekezés a kórokozók ellen
+
+  2. Melyik állítás igaz? Karikázd be a betűjelét! (2 pont, könnyű)
+  a) A vörösvérsejtnek nincs sejtmagja.  b) A vérplazma fele víz.  c) A vérlemezke ellenanyagot termel.
+
+  3. Melyik anyag köti meg az oxigént a vörösvérsejtben? (1 pont, könnyű)
+
+  4. Sorolj fel két anyagot, amit a vérplazma szállít! (2 pont, közepes)
+
+  5. Kétféleképpen védekeznek a fehérvérsejtek. Írd le mindkettőt egy-egy mondatban! (3 pont, közepes)
+
+  6. Egy sérülésnél a vér nem alvad meg rendesen. Melyik alkotórész hiányára gondolsz, és miért? (3 pont, nehezebb)
+
+  **B csoport** (ugyanazok a szintek, eltérő kérdések)
+  1. Párosítás más sorrendben. 2. Igaz állítás: „A vérplazma 90%-a víz.” mellett két hamis. 3. Melyik vérsejtnek nincs sejtmagja? 4. Mit szállít a vérplazma a sejtektől el? 5. Mi a hemoglobin szerepe? 6. Egy fertőzés után megemelkedik a fehérvérsejtek száma. Mi lehet az oka?
+
+  **Javítókulcs (A csoport)**
+  1. a-2, b-4, c-1, d-3 (helyes páronként 1 pont)
+  2. a) (2 pont)
+  3. hemoglobin (1 pont)
+  4. bármely kettő: tápanyagok, hormonok, szén-dioxid (1-1 pont)
+  5. bekebelezik a kórokozót (1,5 pont), ellenanyagot termelnek (1,5 pont)
+  6. vérlemezke (1 pont); ezek indítják el a véralvadást, ezért nélkülük a seb tovább vérzik (2 pont, részpont jár, ha csak a véralvadást említi)
+
+  **Javasolt ponthatárok (javaslat):** 0-5 elégtelen, 6-8 elégséges, 9-11 közepes, 12-13 jó, 14-15 jeles.
+why: |
+  A dolgozatírás legtöbb ideje nem a kérdésekre megy el, hanem a pontozásra, a két csoport kiegyensúlyozására és a javítókulcsra. A prompt ezeket egyszerre kéri, ezért a kész anyag rögtön nyomtatható és javítható.
+
+  A „csak a megadott tananyagból” szabály a legfontosabb: így nem kerül a dolgozatba olyan, amit órán nem vettetek.
+pitfalls:
+  - "A modell néha hibás választ ad a javítókulcsban, vagy két jó választ hagy egy feleletválasztós kérdésben. Nyomtatás előtt oldd meg magad a dolgozatot."
+  - "A két csoport nehézsége a modell szerint azonos, de érdemes egymás mellé tenni őket és átnézni, nem könnyebb-e az egyik."
+  - "A tankönyv szövegét csak saját jegyzetként, kivonatosan másold be; teljes fejezeteket ne tölts fel."
+follow_ups:
+  - "Készíts a dolgozathoz egy rövid gyakorlólapot, amit a dolgozat előtti órán kiosztok."
+  - "Írd át a dolgozatot SNI-s tanulónak: kevesebb szöveg, nagyobb betű, több választási lehetőség."
+core_fields: ["KERET", "TANANYAG"]

@@ -1,0 +1,115 @@
+title: Megbízási szerződés vázlata szabadúszó munkához
+seo_title: 'Megbízási szerződés vázlata AI-jal szabadúszóknak'
+summary: "Szerződésvázlat szabadúszó megbízáshoz a saját feltételeidből: feladat, határidő, díj, módosítási körök, jogok, és mit nézess át szakemberrel."
+category: irodai-munka
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szerződés, szabadúszó, megbízás, freelancer, vállalkozás]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Szabadúszó vagyok, és szeretnék egy szerződésvázlatot egy megbízáshoz. Tudom, hogy ez nem helyettesíti a jogászt; egy jó kiindulópontot kérek, amit átnézethetek.
+
+  Ki vagyok (egyéni vállalkozó, cég stb.) és mit csinálok: [MEGBÍZOTT]
+  Ki a megbízó (cég vagy magánszemély, milyen tevékenység): [MEGBÍZÓ]
+  Pontosan mi a munka, és mi nem része: [FELADAT]
+  Határidők és mérföldkövek: [HATÁRIDŐK]
+  Díj, előleg, fizetési határidő: [DÍJ]
+  Hány módosítási kör jár, és mennyibe kerül a többi: [MÓDOSÍTÁS]
+  Ki mit használhat a kész munkából, és mikortól: [JOGOK]
+  Ami korábban már bajt okozott ilyen munkáknál: [ROSSZ TAPASZTALAT]
+
+  Ezt kérem:
+  1. A szerződés vázlatát számozott pontokban, közérthető magyar nyelven: felek, tárgy, a munka tartalma és ami nem része, határidők, díj és fizetés, módosítások, átadás és elfogadás, felhasználási jogok, titoktartás, felmondás, egyéb.
+  2. Az elfogadásnál legyen határidő: ha a megbízó adott napon belül nem jelez hibát, a munka elfogadottnak számít.
+  3. A felhasználási jog a teljes díj kifizetésével szálljon át, ha nem írtam mást.
+  4. Ahol adatot kell beírni, jelöld így: (BEÍRANDÓ: mi).
+  5. A végén egy listát: mely pontokat érdemes mindenképp szakemberrel átnézetni, és miért.
+
+  Ne hivatkozz konkrét paragrafusra vagy törvényhelyre, ha nem vagy benne biztos. Ne írj bele olyan feltételt, amit nem adtam meg, csak javasold külön.
+example_input:
+  - field: MEGBÍZOTT
+    value: "Egyéni vállalkozó grafikus, logót és arculatot tervezek."
+  - field: MEGBÍZÓ
+    value: "Kft., kávézólánc, három üzlet."
+  - field: FELADAT
+    value: "Logó tervezése 3 irányban, a választott irány kidolgozása, színpaletta és betűtípus megadása. Nem része: szórólap, weboldal, nyomdai előkészítés, fotózás."
+  - field: HATÁRIDŐK
+    value: "Első irányok 10 munkanappal az előleg után, végleges fájlok a visszajelzés után 7 munkanappal."
+  - field: DÍJ
+    value: "Nettó 450 000 Ft, 50% előleg, a többi az átadáskor, 8 napos fizetési határidő."
+  - field: MÓDOSÍTÁS
+    value: "2 kör jár, utána körönként nettó 25 000 Ft."
+  - field: JOGOK
+    value: "A végleges logót korlátlanul használhatják a kifizetés után. A ki nem választott irányok az enyémek maradnak, a portfóliómban megmutathatom a munkát."
+  - field: ROSSZ TAPASZTALAT
+    value: "A megbízó hónapokig nem válaszolt, aztán azonnal kérte a módosítást."
+example_tool: Claude
+example_output: |
+  **Megbízási szerződés (vázlat)**
+
+  **1. Felek**
+  Megbízó: (BEÍRANDÓ: cégnév, székhely, cégjegyzékszám, adószám, képviselő)
+  Megbízott: (BEÍRANDÓ: név, székhely, nyilvántartási szám, adószám)
+
+  **2. A szerződés tárgya**
+  A Megbízott logót és alapvető arculati elemeket tervez a Megbízó kávézói számára.
+
+  **3. A munka tartalma**
+  3.1. Három eltérő logóirány bemutatása.
+  3.2. A Megbízó által választott irány kidolgozása végleges logóvá.
+  3.3. Színpaletta és betűtípus meghatározása.
+  3.4. Nem része a megbízásnak: szórólap, weboldal, nyomdai előkészítés, fotózás. Ezekről külön megállapodás köthető.
+
+  **4. Határidők**
+  4.1. Az első irányokat a Megbízott az előleg beérkezésétől számított 10 munkanapon belül küldi meg.
+  4.2. A végleges fájlokat a Megbízó visszajelzésétől számított 7 munkanapon belül adja át.
+  4.3. A Megbízott határidői annyi nappal meghosszabbodnak, ahány nappal a Megbízó visszajelzése késik.
+
+  **5. Díj és fizetés**
+  5.1. A megbízási díj nettó 450 000 Ft + (BEÍRANDÓ: ÁFA, ha van).
+  5.2. 50% előleg a szerződés aláírása után, a fennmaradó 50% a végleges fájlok átadásakor esedékes.
+  5.3. Fizetési határidő: a számla kiállításától számított 8 nap.
+
+  **6. Módosítások**
+  6.1. A díj két módosítási kört tartalmaz. Egy kör a Megbízó egyszerre, írásban megküldött észrevételeit jelenti.
+  6.2. További módosítási körönként nettó 25 000 Ft fizetendő.
+
+  **7. Átadás és elfogadás**
+  7.1. A Megbízott a végleges fájlokat (BEÍRANDÓ: formátumok) formátumban, e-mailben adja át.
+  7.2. Ha a Megbízó az átadástól számított (BEÍRANDÓ: pl. 5) munkanapon belül nem jelez írásban hibát, a munka elfogadottnak számít.
+
+  **8. Felhasználási jogok**
+  8.1. A végleges logó korlátlan felhasználási joga a teljes díj kifizetésével száll át a Megbízóra.
+  8.2. A ki nem választott irányok a Megbízott tulajdonában maradnak.
+  8.3. A Megbízott a kész munkát saját portfóliójában bemutathatja.
+
+  **9. Titoktartás**
+  A felek a megbízás során megismert üzleti információkat bizalmasan kezelik.
+
+  **10. Felmondás**
+  10.1. Bármelyik fél írásban felmondhatja a szerződést.
+  10.2. Felmondás esetén az addig elvégzett munka elszámolása: (BEÍRANDÓ: mi történik az előleggel és a már elkészült munkával).
+
+  **11. Egyéb**
+  A szerződés módosítása csak írásban érvényes. A felek a vitás kérdéseket elsősorban egyeztetéssel rendezik.
+
+  **Szakemberrel átnézetni**
+  - A 8. pont (felhasználási jogok): a szerzői jogi megfogalmazás pontossága itt a legfontosabb.
+  - A 7.2. pont: a hallgatólagos elfogadás megfogalmazása.
+  - A 10. pont: az előleg és a félkész munka elszámolása felmondáskor, mert ezt most nyitva hagytuk.
+  - Az ÁFA és a számlázás a te adózási formádhoz igazítva.
+
+  **Javaslat a rossz tapasztalatodra (nem került bele, mert nem adtad meg feltételként):** ha a Megbízó 30 napig nem ad visszajelzést, a Megbízott átadja a munka addigi állapotát, és kiszámlázza a fennmaradó díjat; a folytatásra új ütemezést egyeztetnek. A 4.3. pont már most is kitolja a határidődet, ha a megbízó késik, de a pénzedet ez a javasolt pont védené.
+why: |
+  A szabadúszó munkák vitái ritkán a díjon kezdődnek, sokkal inkább a határon: mi tartozik a munkához, hány módosítás jár, és mi történik, ha a megbízó eltűnik. A prompt ezeket külön mezőben kéri be, és a rossz tapasztalatból konkrét szerződési pontot csinál.
+
+  A szakemberrel átnézendő pontok listája azt mutatja meg, hol érdemes a jogász idejét és a pénzedet elkölteni.
+pitfalls:
+  - "Ez a vázlat nem jogi tanácsadás. Aláírás előtt nézesse át jogász vagy könyvelő, különösen a felhasználási jogokat és a felmondást."
+  - "A modell néha magabiztosan hivatkozik törvényhelyre. Ha ilyet látsz, ellenőrizd, vagy töröld."
+  - "A felek valódi adatait (adószám, cégjegyzékszám) nem kell a modellnek megadni; a (BEÍRANDÓ) helyekre te írod be őket."
+follow_ups:
+  - "Írj egy rövid, barátságos e-mailt a megbízónak, amivel elküldöm a szerződést, és kiemelem a módosítási köröket."
+  - "Készíts ebből egy egyoldalas árajánlat-mellékletet ugyanezekkel a feltételekkel."
+core_fields: ["MEGBÍZOTT", "FELADAT", "DÍJ"]

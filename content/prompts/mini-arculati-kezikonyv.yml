@@ -1,0 +1,82 @@
+title: Mini arculati kézikönyv kisvállalkozásnak
+seo_title: 'Arculati kézikönyv AI-jal: színek, betűk, hangnem'
+summary: "Egyoldalas arculati útmutató a meglévő logódból és a vállalkozásod jellegéből: színkódok, betűtípusok, logóhasználat, hangnem és a tiltott megoldások."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [arculat, brand, logó, színek, kisvállalkozás]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Kisvállalkozásom van, és szeretnék egy rövid arculati kézikönyvet, hogy a posztjaim, a szórólapjaim és a honlapom egységesen nézzenek ki.
+
+  A vállalkozás, a szolgáltatás és a vevők: [VÁLLALKOZÁS]
+  A logó leírása és a színei (ha tudod, színkóddal): [LOGÓ]
+  Amilyennek látni szeretném a márkát (három jelző): [HANGULAT]
+  Hol jelenik meg leginkább (Instagram, Facebook, szórólap, honlap, autó, munkaruha): [FELÜLETEK]
+  Amit most rosszul csinálunk, vagy ami zavar: [GONDOK]
+  Milyen programmal dolgozunk (Canva, Word, honlapszerkesztő): [ESZKÖZ]
+
+  Ezt kérem, egyoldalas útmutatóként:
+  1. Színpaletta: egy fő szín, egy kiegészítő, egy kiemelő és két semleges, HEX kóddal. A logó színeiből indulj ki. Írd mellé, melyiket mire használjuk, és arányokat (például 60-30-10).
+  2. Ellenőrizd a szöveg és háttér párosításokat olvashatóság szempontjából, és jelöld, melyik párosítás tilos.
+  3. Két betűtípust (címhez és szöveghez), ingyenesen elérhetőt, ékezetes magyar betűkkel, az általam használt programban is elérhetőt.
+  4. Logóhasználat: minimális méret, szabad terület körülötte, milyen háttéren melyik változat, és öt tiltott megoldás.
+  5. Hangnem: három szabály példamondattal, plusz öt szó vagy kifejezés, amit nem használunk.
+  6. Egy gyors ellenőrzőlistát, amit minden poszt előtt átnézhetek.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kerékpárszerviz Győrben, két szerelő, javítás és használt kerékpárok eladása, főleg ingázóknak és diákoknak."
+  - field: LOGÓ
+    value: "Fogaskerék és kerékpárlánc egy kört formál, benne a név. Sötét petróleumkék (#1F4E5F) és narancs (#F28C28)."
+  - field: HANGULAT
+    value: "megbízható, közvetlen, gyors"
+  - field: FELÜLETEK
+    value: "Facebook, Instagram, egy A5-ös szórólap, a műhely ajtaja."
+  - field: GONDOK
+    value: "Minden poszt más színű és más betűs, néha a narancs szöveg olvashatatlan fehér háttéren."
+  - field: ESZKÖZ
+    value: "Canva."
+example_tool: Claude
+example_output: |
+  **1. Színek**
+  - Fő szín: petróleumkék #1F4E5F (háttér, fejléc, nagy felületek) 60%
+  - Semleges világos: törtfehér #F7F5F0 (posztok háttere, szöveg sötét alapon) 30%
+  - Kiemelő: narancs #F28C28 (gomb, ár, egyetlen kiemelt szó) 10%
+  - Kiegészítő: világos petrol #6E9AA6 (ikonok, keretek)
+  - Semleges sötét: grafit #2B2B2B (hosszabb szöveg világos alapon)
+
+  **2. Olvashatóság**
+  - Jó: törtfehér szöveg petrolon, grafit szöveg törtfehéren, petrol szöveg törtfehéren.
+  - Narancs csak nagy, vastag betűvel, petrol alapon működik.
+  - Tilos: narancs szöveg fehér vagy törtfehér háttéren (ez okozta az olvashatatlan posztokat), narancs a világos petrolon.
+
+  **3. Betűk**
+  - Cím: Montserrat, félkövér. Szöveg: Source Sans 3, normál. Mindkettő ingyenes, ékezetes, és megtalálod a Canvában.
+
+  **4. Logó**
+  - Legkisebb méret: 2,5 cm nyomtatásban, 120 px képernyőn.
+  - Körülötte legalább a fogaskerék egy fogának szélessége maradjon üresen.
+  - Petrol háttéren a fehér változat, világos háttéren a színes.
+  - Tilos: torzítani, elforgatni, árnyékot tenni rá, fotóra tenni keret nélkül, más színűre festeni.
+
+  **5. Hangnem**
+  - Tegezünk, röviden: „Hozd be reggel, délután már tekerhetsz.”
+  - Konkrétan mondjuk az árat és az időt: „Defektjavítás 2500 Ft, 20 perc.”
+  - Szakszót csak magyarázattal: „Centrírozás, vagyis a kerék kiegyenesítése.”
+  - Nem használjuk: „prémium minőség”, „egyedi megoldások”, „a vevő az első”, „ne hagyd ki”, több felkiáltójel.
+
+  **6. Poszt előtti ellenőrzés**
+  Petrol vagy törtfehér a háttér? Legfeljebb egy narancs elem van? Montserrat és Source Sans van rajta? Olvasható telefonon karnyújtásnyiról? Szerepel ár vagy idő? A logó a sarokban, nem a kép közepén?
+why: |
+  A kisvállalkozások arculata ritkán a logónál csúszik el, hanem a mindennapi posztoknál: minden alkalommal más szín, más betű. A prompt ezért nem márkastratégiát kér, hanem szabályokat, amelyeket Canvában poszt közben be lehet tartani.
+
+  Az olvashatósági ellenőrzés és a tiltott párosítások listája a leggyakoribb hibát fogja meg: a jól mutató, de olvashatatlan színkombinációt.
+pitfalls:
+  - "A modell nem látja a logódat, csak a leírásodat. A színkódokat a logófájlból vedd (Canvában a színpipettával), ne a modell becsléséből."
+  - "A betűtípusok elérhetőségét ellenőrizd a saját programodban, mert a kínálat változhat."
+  - "Ha a logót tervező készítette, kérdezd meg tőle, van-e már arculati leírás; azt ne írd felül."
+follow_ups:
+  - "Írd le, hogyan állítsam be ezt Canvában márkakészletként."
+  - "Készíts ezekkel a szabályokkal három posztsablon-leírást: akció, új érkezés, nyitvatartás-változás."
+core_fields: ["VÁLLALKOZÁS", "LOGÓ", "HANGULAT"]

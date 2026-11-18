@@ -1,0 +1,83 @@
+title: Pályázati projektösszefoglaló kisvállalkozásnak vagy egyesületnek
+seo_title: 'Pályázatírás AI-jal: projektösszefoglaló vázlata'
+summary: "A pályázat szöveges részének vázlata a saját adataidból: probléma, cél, tevékenységek, mérhető eredmények és költségindoklás, a kiírás szempontjaihoz igazítva."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [pályázat, támogatás, projekt, egyesület, kkv]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Pályázatot adok be. Segíts megírni a projekt szöveges összefoglalóját.
+
+  Ki pályázik (szervezet, tevékenység, méret, hol működik): [PÁLYÁZÓ]
+  A pályázati kiírás célja és értékelési szempontjai (másold be a kiírásból): [KIÍRÁS]
+  Milyen problémát old meg a projekt, és honnan tudod, hogy ez probléma: [PROBLÉMA]
+  Mit fogtok csinálni, nagyjából mikor: [TEVÉKENYSÉGEK]
+  Mire költenétek a pénzt, nagyjából mennyit: [KÖLTSÉGEK]
+  Mi lesz a projekt után másképp, számokkal, ha lehet: [EREDMÉNYEK]
+  Terjedelmi korlát (karakter vagy szó): [TERJEDELEM]
+
+  Ezt kérem:
+  1. A projektösszefoglalót a terjedelmi korláton belül, ebben a sorrendben: probléma, cél, célcsoport, tevékenységek, várható eredmények, fenntarthatóság.
+  2. Minden bekezdésnél jelöld zárójelben, melyik értékelési szemponthoz kapcsolódik.
+  3. Egy táblázatot a vállalt eredményekről: mutató, kiinduló érték, célérték, mivel igazoljuk.
+  4. Rövid költségindoklást: minden tételnél egy mondat arról, miért kell a projekthez.
+  5. Egy listát arról, mi hiányzik még, vagy mi gyenge a pályázatból az értékelési szempontok szerint.
+
+  Ne találj ki számot, statisztikát, partnert vagy korábbi eredményt. Ahol adat kellene, de nem adtam meg, írd be így: (ADAT SZÜKSÉGES: mi).
+example_input:
+  - field: PÁLYÁZÓ
+    value: "Sportegyesület Kecskeméten, 120 tag, főleg gyerek kosárlabda, 3 edző, önkéntesek."
+  - field: KIÍRÁS
+    value: "Helyi közösségi programok támogatása. Szempontok: a közösségi hatás (30 pont), a megvalósíthatóság (25), a fenntarthatóság (20), a költségvetés arányossága (25)."
+  - field: PROBLÉMA
+    value: "A városrészben nincs ingyenes nyári sportprogram, a szülők közül sokan dolgoznak nyáron. Tavaly 40 gyerek jelentkezett volna a fizetős táborunkba, de 15 nem tudta kifizetni."
+  - field: TEVÉKENYSÉGEK
+    value: "Két hét ingyenes nyári kosártábor júliusban, 30 gyereknek, napi 4 óra edzés plusz ebéd, a végén családi nap."
+  - field: KÖLTSÉGEK
+    value: "Edzői díjak 600 ezer, ebéd 450 ezer, labdák és mezek 250 ezer, terembérlet 300 ezer."
+  - field: EREDMÉNYEK
+    value: "30 gyerek két hétig sportol ingyen, legalább 10-en beiratkoznak az egyesületbe ősszel."
+  - field: TERJEDELEM
+    value: "Legfeljebb 2000 karakter az összefoglaló."
+example_tool: Claude
+example_output: |
+  **Projektösszefoglaló**
+  A kecskeméti (ADAT SZÜKSÉGES: városrész neve) városrészben nyáron nincs ingyenes, szervezett sportprogram gyerekeknek, miközben sok szülő a nyári szünetben is dolgozik. Egyesületünk fizetős nyári táborába tavaly 40 gyerek jelentkezett, közülük 15-en a részvételi díj miatt maradtak ki. (közösségi hatás)
+
+  A projekt célja, hogy két héten át 30 gyerek ingyen, szakképzett edzők irányításával sportolhasson, és a nyári szünetben is legyen biztonságos, közösségi programja. (közösségi hatás)
+
+  Júliusban két hétig, hétköznaponként napi négy órás kosárlabdaedzést és meleg ebédet biztosítunk. A tábort három edzőnk vezeti önkéntes segítőkkel, a záró családi napon a szülők is részt vesznek. Az egyesület 120 taggal és meglévő edzői csapattal működik, a tábor szervezésében (ADAT SZÜKSÉGES: hány éves tapasztalat) tapasztalatunk van. (megvalósíthatóság)
+
+  A tábor után a gyerekek ősszel kedvezményesen csatlakozhatnak az egyesülethez; célunk, hogy legalább tízen rendszeresen sportoljanak tovább. A megvásárolt labdákat és mezeket a későbbi edzéseken is használjuk. (fenntarthatóság)
+
+  **Vállalt eredmények**
+  | Mutató | Kiinduló érték | Célérték | Igazolás |
+  |---|---|---|---|
+  | Ingyenes táborban részt vevő gyerekek | 0 | 30 fő | jelenléti ív |
+  | Táborból ősszel beiratkozók | 0 | legalább 10 fő | tagnyilvántartás |
+  | Családi napon részt vevők | 0 | (ADAT SZÜKSÉGES: becsült létszám) | fotók, jelenléti ív |
+
+  **Költségindoklás (összesen 1 600 000 Ft)**
+  - Edzői díjak, 600 000 Ft: a napi négy óra szakmai foglalkozás csak képzett edzőkkel biztonságos.
+  - Ebéd, 450 000 Ft: a dolgozó szülők gyerekei egész délelőtt nálunk vannak, meleg étkezés nélkül ez nem megoldható.
+  - Labdák és mezek, 250 000 Ft: a résztvevők jelentős része nem rendelkezik saját felszereléssel, és ezek a tábor után is az egyesületnél maradnak.
+  - Terembérlet, 300 000 Ft: rossz idő esetén is biztosítja, hogy a program elmaradás nélkül lezajlik.
+
+  **Ami hiányzik vagy gyenge**
+  - A fenntarthatóság (20 pont) most vékony: írd le, hogyan finanszírozzátok a tábort a következő nyáron.
+  - Az ebéd költsége (napi 1500 Ft fejenként) alátámasztható, de érdemes árajánlatot csatolni.
+  - Nincs említve együttműködő partner (iskola, önkormányzat). Ha van, az a közösségi hatásnál pontot ér.
+why: |
+  A pályázati szöveg az értékelők pontozótáblájához készül, nem az olvasó élvezetéhez. A prompt ezért minden bekezdést egy értékelési szemponthoz köt, így látszik, hol erős és hol üres a pályázat.
+
+  Az (ADAT SZÜKSÉGES) jelölés megakadályozza, hogy a modell hihetően hangzó, de kitalált számokat írjon a beadandó szövegbe.
+pitfalls:
+  - "Ez a szöveg vázlat, nem jogi vagy pályázati tanácsadás. A formai feltételeket, a kötelező mellékleteket és a határidőket mindig a hivatalos kiírásból ellenőrizd."
+  - "A modell nem ismeri az aktuális kiírásokat. Az értékelési szempontokat szó szerint másold be, különben általános szöveget kapsz."
+  - "Minden szám és vállalás a tiéd: amit beírsz, azt a projekt végén igazolni kell."
+follow_ups:
+  - "Rövidítsd az összefoglalót 1000 karakterre úgy, hogy egyik értékelési szempont se maradjon ki."
+  - "Írj kockázatelemzést a projekthez: három kockázat, a valószínűsége és amit teszünk ellene."
+core_fields: ["PÁLYÁZÓ", "KIÍRÁS", "PROBLÉMA", "TEVÉKENYSÉGEK"]

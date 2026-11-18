@@ -1,0 +1,99 @@
+title: Podcastepizód vázlata vendéggel
+seo_title: 'Podcast forgatókönyv AI-jal: epizódvázlat vendéggel'
+summary: "Egy beszélgetős podcastepizód teljes vázlata: nyitás, blokkok időkerettel, kérdések vendégre szabva, tartalék kérdések és a kivágható rövid részek jelölése."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [podcast, interjú, beszélgetés, forgatókönyv, youtube]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Podcastot készítek, és vendéget hívtam. Írj vázlatot az epizódhoz.
+
+  A podcast témája, hangneme és hallgatói: [PODCAST]
+  A vendég, és amiért érdekes (amit tudok róla): [VENDÉG]
+  Az epizód témája, és mit vigyen haza belőle a hallgató: [EPIZÓD]
+  Tervezett hossz: [HOSSZ]
+  Amiről a vendég nem szeretne beszélni, vagy amit kerülnék: [TABU]
+
+  Ezt kérem:
+  1. Három címjavaslatot, legfeljebb 60 karakterben, kattintásvadászat nélkül.
+  2. Egy 30-40 másodperces nyitószöveget, amit elmondok: ki a vendég, miért érdemes végighallgatni.
+  3. Az epizódot 4-5 blokkra bontva, időkerettel. Blokkonként: a blokk célja, 3-4 nyitott kérdés, és egy „ha elakad” tartalék kérdés.
+  4. Egy kérdést, ami a vendéget is meglepi, de nem kínos.
+  5. Jelöld ✂️ jellel azokat a kérdéseket, amelyekből jó eséllyel rövid, kivágható rész lesz Reelsre vagy Shortsra.
+  6. Zárás: az utolsó kérdés, és egy mondat arról, hol érhető el a vendég.
+  7. Egy 2-3 mondatos epizódleírást a podcastplatformra.
+
+  A vendégről csak azt használd, amit megadtam. Ne írj neki tulajdonított idézetet, és ne találj ki életrajzi adatot.
+example_input:
+  - field: PODCAST
+    value: "Magyar podcast kisvállalkozóknak, közvetlen hangnem, 30-45 éves hallgatók, akik most indítanak vállalkozást."
+  - field: VENDÉG
+    value: "Egy pécsi kézműves pékség tulajdonosa. Hét éve nyitott, előtte könyvelő volt. Covid alatt a kiszállításra állt át, most két üzlete van."
+  - field: EPIZÓD
+    value: "Hogyan lesz egy hobbiból vállalkozás, és mikor érdemes a biztos állást otthagyni."
+  - field: HOSSZ
+    value: "45 perc."
+  - field: TABU
+    value: "A konkrét bevételekről nem beszél, a válásáról sem."
+example_tool: Claude
+example_output: |
+  **Címek**
+  1. Könyvelőből pék: mikor hagyd ott a biztos állást?
+  2. Hobbiból két üzlet hét év alatt
+  3. Kovász, kockázat, kiszállítás: egy pécsi pékség útja
+
+  **Nyitás (kb. 35 mp)**
+  Mai vendégem hét évvel ezelőtt még mások számláit könyvelte, ma két pékségben süti Pécs egyik legkeresettebb kenyerét. Arról beszélgetünk, honnan tudta, hogy itt az ideje felmondani, mi ment rosszul az első évben, és hogyan élte túl a járványt úgy, hogy közben nőtt. Ha te is a saját ötleteden gondolkodsz munka mellett, ez az epizód neked szól.
+
+  **1. blokk: A kezdet (8 perc)**
+  Cél: a hallgató lássa, hogy hobbiként indult.
+  - Mikor sütöttél először kenyeret, és mikor lett ebből több, mint hétvégi program?
+  - Mit szólt a környezeted, amikor könyvelőként a pékségről kezdtél beszélni?
+  - ✂️ Mi volt az a pillanat, amikor tudtad, hogy fel fogsz mondani?
+  - Ha elakad: Mi volt az első dolog, amit eladtál, és kinek?
+
+  **2. blokk: Az ugrás (10 perc)**
+  Cél: a döntés gyakorlati oldala.
+  - Mennyi időt adtál magadnak, mielőtt felmondtál? Volt terved arra, ha nem jön be?
+  - Mit hoztál magaddal a könyvelésből, ami pékként is hasznos?
+  - ✂️ Mit csinálnál másképp, ha ma kezdenéd?
+  - Ha elakad: Melyik volt a legnehezebb hónap az első évben?
+
+  **3. blokk: Járvány és átállás (10 perc)**
+  Cél: alkalmazkodás válsághelyzetben.
+  - Hogyan döntöttél a kiszállításról, és mennyi idő alatt álltál át?
+  - Mi működött jobban, mint vártad, és mi rosszabbul?
+  - ✂️ Mit tanultál abból az időszakból a vevőidről?
+  - Ha elakad: Maradt meg valami abból az időszakból máig?
+
+  **4. blokk: Növekedés (9 perc)**
+  Cél: mikor jön a második üzlet.
+  - Honnan tudtad, hogy kell egy második üzlet?
+  - Hogyan találtál embereket, akikre rábízod a kovászt?
+  - Mi az, amit nem adsz ki a kezedből?
+  - Ha elakad: Milyen egy átlagos napod most, és milyen volt hét éve?
+
+  **Meglepő kérdés:** Melyik kenyeredet nem szereted, de a vevők imádják?
+
+  **5. blokk: Tanácsok (6 perc)**
+  - ✂️ Mit mondanál annak, aki most ül egy irodában, és este a saját ötletén dolgozik?
+  - Melyik az a jel, ami szerint még ne mondjon fel?
+  - Utolsó kérdés: Ha egy mondatot írhatnál a pékséged falára, mi lenne az?
+
+  **Zárás:** A pékség Pécsen két helyen és Instagramon is elérhető, a linkeket a leírásban találod.
+
+  **Epizódleírás**
+  Könyvelőként kezdett kenyeret sütni hétvégente, ma két pékséget visz Pécsen. Arról beszélgettünk, mikor érdemes otthagyni a biztos állást, mi ment félre az első évben, és hogyan alakította át a járvány a vállalkozását.
+why: |
+  Egy beszélgetős epizód ritkán a kérdéseken bukik el, inkább a holtpontokon: a vendég röviden válaszol, és nincs folytatás. A blokkonkénti tartalék kérdés és az időkeret ezt kezeli.
+
+  A ✂️ jelölés azért van benne, mert ma egy epizód forgalmának jelentős része a rövid kivágásokból jön, és jobb előre tudni, melyik kérdésnél kell figyelni a kamerára.
+pitfalls:
+  - "Az epizódleírást és a nyitószöveget a felvétel előtt mutasd meg a vendégnek, hogy minden adat stimmeljen."
+  - "A tabutémákat ne csak a promptba írd, hanem beszéld meg a vendéggel is, és felvétel közben tartsd be."
+follow_ups:
+  - "A felvétel átirata alapján írd meg a fejezetjelölőket időbélyeggel a YouTube-leíráshoz: [ÁTIRAT]."
+  - "Írj három rövid posztszöveget a ✂️ jelölt részekhez Instagramra."
+core_fields: ["PODCAST", "VENDÉG", "EPIZÓD"]

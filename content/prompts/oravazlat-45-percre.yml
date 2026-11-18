@@ -1,0 +1,71 @@
+title: Óravázlat 45 percre, differenciálással
+seo_title: 'Óravázlat AI-jal: 45 perces óra differenciálással'
+summary: "Percre beosztott óravázlat a tananyagodból: ráhangolás, feldolgozás, gyakorlás és lezárás, külön feladattal a gyorsabbaknak és a segítséget igénylőknek."
+category: tanulas
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [tanár, óravázlat, óratervezés, differenciálás, iskola]
+published: "2026-11-19"
+updated: "2026-11-19"
+prompt: |
+  Tanár vagyok. Készíts óravázlatot egy 45 perces órára.
+
+  Tantárgy, évfolyam, az osztály létszáma és jellemzői: [OSZTÁLY]
+  Az óra témája és a tankönyvi lecke, ha van: [TÉMA]
+  Mit tudjanak a diákok az óra végén (egy-két mondatban): [CÉL]
+  Mit tanultak már előtte, amire építhetek: [ELŐZMÉNY]
+  Eszközök, amik rendelkezésre állnak (tábla, projektor, tablet, nyomtatás): [ESZKÖZÖK]
+  Amit mindenképp szeretnék, vagy amit kerülnék: [KÉRÉSEK]
+
+  A vázlat felépítése:
+  1. Egy táblázat percre lebontva: szakasz, időtartam, tanári tevékenység, tanulói tevékenység, munkaforma, eszköz. Az összeg pontosan 45 perc legyen.
+  2. A ráhangolás legfeljebb 5 perc, és kapcsolódjon a diákok hétköznapjaihoz.
+  3. Legyen benne legalább egy pár- vagy csoportmunka.
+  4. Differenciálás: egy plusz feladat a gyorsabban haladóknak és egy segítő lépés (példa, kezdőmondat, szókártya) a lassabban haladóknak.
+  5. A lezárás ellenőrizze, hogy a cél teljesült-e (kilépőkártya, három gyors kérdés vagy hasonló).
+  6. A végén: házi feladat javaslat 10-15 percnyi munkára, és egy „ha kifutok az időből, ezt hagyom el” megjegyzés.
+
+  Ne találj ki tankönyvi oldalszámot vagy feladatsorszámot. Ahol konkrét feladat kell, írd meg magát a feladatot.
+example_input:
+  - field: OSZTÁLY
+    value: "Földrajz, 7. osztály, 26 fő, élénk csoport, kettő-három diák lassabban olvas."
+  - field: TÉMA
+    value: "Az éghajlati övezetek: a trópusi övezet."
+  - field: CÉL
+    value: "Tudják megmagyarázni, miért meleg és csapadékos az egyenlítő környéke, és ismerjék fel a trópusi esőerdő jellemzőit egy képen."
+  - field: ELŐZMÉNY
+    value: "A Föld gömbalakja és a napsugarak hajlásszöge, a szélességi körök."
+  - field: ESZKÖZÖK
+    value: "Projektor, tábla, nyomtatni tudok."
+  - field: KÉRÉSEK
+    value: "Ne legyen benne videó, és kevés frontális magyarázat."
+example_tool: Claude
+example_output: |
+  | Szakasz | Idő | Tanár | Diákok | Munkaforma | Eszköz |
+  |---|---|---|---|---|---|
+  | Ráhangolás | 4 perc | Kivetít két képet: egy párás, zöld esőerdőt és egy havas tájat. Kérdés: „Melyiket választanátok iskolai kirándulásra júliusban, és miért?” | Röviden indokolnak, a táblára kerül néhány szó (meleg, nedves, sok növény). | Frontális | Projektor |
+  | Ismétlés | 5 perc | A telefonja zseblámpájával ferdén, majd merőlegesen világít egy papírlapra a projektor alatt. „Hol erősebb a fény?” | Megfigyelik, hogy a merőleges fény kisebb, fényesebb foltot ad, ezért ott melegít jobban. Összekötik az egyenlítővel. | Frontális | Telefon, papír |
+  | Feldolgozás | 14 perc | Kiosztja a feladatlapot: rövid szöveg a trópusi övezetről, alatta négy kérdés. Körbejár, segít. | Párban olvassák a szöveget, és megválaszolják: Miért meleg? Miért esik sokat? Milyen a növényzet? Hol van ilyen a térképen? | Pármunka | Feladatlap, atlasz |
+  | Közös megbeszélés | 7 perc | A párok válaszaiból a táblán ok-okozati láncot épít: merőleges napsugár → erős felmelegedés → felszálló, párás levegő → délutáni zápor. | Kiegészítik a láncot, felírják a füzetbe. | Frontális, közös | Tábla |
+  | Gyakorlás | 10 perc | Kivetít három tájképet. | Csoportban eldöntik, melyik a trópusi esőerdő, és két jellemzővel indokolnak. | Csoportmunka (4 fő) | Projektor |
+  | Lezárás | 5 perc | Kiosztja a kilépőkártyát. | Egy mondatban leírják, miért esik naponta az egyenlítő környékén, és felsorolnak két esőerdei jellemzőt. | Önálló | Kártya |
+
+  **Differenciálás**
+  - Gyorsabbaknak: „Miért nincs az esőerdőben évszakváltás, mint nálunk? Írj két mondatot!”
+  - Lassabban olvasóknak: a feladatlap szövegében a kulcsszavak ki vannak emelve, és a kérdések mellett kezdőmondat áll („Azért meleg, mert a napsugarak…”).
+
+  **Házi feladat (10-15 perc):** keress otthon egy terméket, ami trópusi övezetből származik (kávé, banán, kakaó), és írd le, melyik országból jött, és mi kell a termesztéséhez.
+
+  **Ha kifutok az időből:** a gyakorlásnál a három kép helyett egy marad, és a kilépőkártya kérdése szóban hangzik el.
+why: |
+  A kész óravázlatokból hiányzik a saját osztály: a létszám, a tempó, az, hogy ki olvas lassabban. A prompt ezt az elején bekéri, és a differenciálást kötelező elemként kezeli, nem utólagos ötletként.
+
+  A „ha kifutok az időből” rész a valódi óra része: a negyvenöt perc ritkán úgy telik, ahogy a papíron.
+pitfalls:
+  - "A modell szívesen ír pontosnak tűnő, de hibás szakmai állítást. A tananyag tartalmát mindig ellenőrizd a tankönyvvel."
+  - "A feladatlap szövegét a modell írja, ezért nyomtatás előtt olvasd át, és igazítsd az osztályod szintjéhez."
+  - "Diákok nevét ne add meg; a „lassabban olvas” jellegű leírás elég a differenciáláshoz."
+follow_ups:
+  - "Írd meg a feladatlapot is: a rövid szöveget és a négy kérdést, egy A4-es oldalra."
+  - "Készíts ebből egy helyettesítő tanárnak szóló, egyszerűsített változatot, amit eszközök nélkül is meg tud tartani."
+core_fields: ["OSZTÁLY", "TÉMA", "CÉL"]
