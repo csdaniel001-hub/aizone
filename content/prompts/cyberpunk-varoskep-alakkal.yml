@@ -16,7 +16,7 @@ tags:
 - háttérkép
 published: '2026-11-15'
 published_at: '2026-11-15T20:52:01'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Szélesvásznú cyberpunk városkép. Az előtérben egyetlen alak áll háttal a nézőnek, és a várost nézi; az arca nem látszik.
 
@@ -31,7 +31,7 @@ prompt: |
 
   NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
 prompt_en: |
-  Widescreen cyberpunk cityscape. A single figure stands in the foreground with their back to the viewer, looking at the city; the face is not visible.
+  Widescreen cyberpunk cityscape. A single figure stands in the foreground with their back to the viewer, looking at the city, seen from behind.
 
   THE FIGURE: [ALAK]
   VANTAGE POINT: [NÉZŐPONT]
@@ -42,7 +42,9 @@ prompt_en: |
 
   The figure is small compared to the city and stands on a rule-of-thirds line. Depth comes from layers fading into haze.
 
-  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+  The figure is an original invention.
+
+  --no text, letters, watermark, logo
 fields_en:
 - field: ALAK
   label: Figure

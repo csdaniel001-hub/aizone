@@ -14,7 +14,7 @@ tags:
 - illusztráció
 - oktatás
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Eredeti karakterterv: [KARAKTER]. Kitalált kabalafigura ehhez: [MIRE KELL].
 
@@ -30,9 +30,11 @@ prompt_en: |
   Appearance: [KÜLSŐ JEGYEK]. Simple, memorable silhouette built from a few basic shapes.
   Pose and expression: [PÓZ ÉS ARCKIFEJEZÉS], full body visible, facing three-quarters toward the viewer.
   Style: [STÍLUS], clean outlines, flat colors with minimal shading, palette of [SZÍNEK].
-  Background: plain white, no scenery, soft shadow under the feet.
+  Background: plain white, soft shadow under the feet.
 
-  The character must be an original invention. Do not base it on any existing cartoon, film, game or brand character, and do not include text, logos or speech bubbles.
+  The character is an original invention.
+
+  --no text, logo, speech bubble
 fields_en:
   - field: "KARAKTER"
     label: "Character"

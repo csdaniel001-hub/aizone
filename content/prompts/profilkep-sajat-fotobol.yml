@@ -6,7 +6,7 @@ level: kezdo
 tools: [chatgpt, gemini]
 tags: [profilkép, linkedin, portré, fotószerkesztés]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   A feltöltött fotóm alapján készíts professzionális profilképet.
 
@@ -36,7 +36,9 @@ prompt_en: |
   FRAMING: head and shoulders, eyes in the upper third, little space above the head.
   STYLE: realistic photo with an 85mm portrait lens look, natural skin texture, sharp eyes, softly blurred background.
 
-  DO NOT INCLUDE: text, logos, jewelry or glasses that are not in the original, over-retouched or plastic-looking skin.
+  Only the jewelry and glasses visible in the original photo; natural, lightly retouched skin.
+
+  --no text, logo
 fields_en:
   - field: "ÖLTÖZET"
     label: "Clothing"

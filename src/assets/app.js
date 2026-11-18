@@ -235,20 +235,28 @@ document.documentElement.setAttribute('data-theme', 'light');
       const s = RES.find((x) => x[0] === img.res); if (s && s[0]) rows.push((en ? '- Resolution: ' : '- Felbontás: ') + (en ? s[3] : s[2]) + '.');
       const f = FMT.find((x) => x[0] === img.fmt); if (f && f[0]) rows.push((en ? '- File format: ' : '- Fájlformátum: ') + (en ? f[3] : f[2]) + '.');
       if (!rows.length) return '';
-      return '\n\n' + (en ? 'TECHNICAL SETTINGS' : 'TECHNIKAI BEÁLLÍTÁSOK') + '\n' + rows.join('\n') + (en && r ? '\n\n--ar ' + r[0] : '');
+      // the English version is for Midjourney, which reads parameters only at the very end and ignores prose settings
+      if (en) return r ? '\n--ar ' + r[0] : '';
+      return '\n\n' + 'TECHNIKAI BEÁLLÍTÁSOK' + '\n' + rows.join('\n');
+    };
+    // Midjourney: one line, the --no list and --ar kept together at the end
+    const mjLine = (t) => {
+      const params = [], body = [];
+      t.split('\n').forEach((l) => { const x = l.trim().replace(/^- /, ''); if (!x) return; (/^--(no|ar) /.test(x) ? params : body).push(x); });
+      return body.map((x) => (/[.!?:;,]$/.test(x) ? x : x + '.')).join(' ') + (params.length ? ' ' + params.join(' ') : '');
     };
     let imgRef = -1;
     const refText = () => (imgRef < 0 ? '' : IMGREF[imgRef][lang === 'en' ? 2 : 1] + '\n\n');
     const modsText = () => (mods.size ? '\n\nTovábbi kérések:\n' + [...mods].sort().map((i) => '- ' + MODS[i][1]).join('\n') : '');
     // an image generator cannot ask back, so an image prompt's empty fields are completed from the example, in the chosen language
     const gap = (k, m) => (data.imgRef && exFor()[k] ? exFor()[k] : token(k, m));
-    const filled = () => (refText() + shape((k) => values[k].trim(), (k, m) => gap(k, m))).replace(/\s+$/, '') + modsText() + techText();
+    const filled = () => { const t = (refText() + shape((k) => values[k].trim(), (k, m) => gap(k, m))).replace(/\s+$/, '') + modsText() + techText(); return data.imgRef && lang === 'en' ? mjLine(t) : t; };
     const remember = () => { if (data.id) store.set('aik_in_' + data.id, values); };
     const render = () => {
       preview.innerHTML = (imgRef < 0 ? '' : `<span class="filled filled--ref">${esc(refText().trim())}</span>\n`) + shape((k) => '\u0001' + k + '\u0002', (k, m) => '\u0003' + k + '\u0004').split(/(\u0001[^\u0002]*\u0002|\u0003[^\u0004]*\u0004)/).map((part) => part.charCodeAt(0) === 1 ? `<span class="filled">${esc(values[part.slice(1, -1)].trim())}</span>` : part.charCodeAt(0) === 3 ? (data.imgRef && exFor()[part.slice(1, -1)] ? `<span class="filled filled--sample">${esc(exFor()[part.slice(1, -1)])}</span>` : `<mark>${esc(token(part.slice(1, -1), '[' + part.slice(1, -1) + ']'))}</mark>`) : esc(part)).join('') + esc(modsText()) + (techText() ? `\n\n<span class="filled filled--ref">${esc(techText().trim())}</span>` : '');
       const left = keys.filter((k) => core.has(k) && !has(k)).length; const anyFilled = keys.some(has);
       if (moreBox && optKeys.some(has)) moreBox.open = true;
-      if (hint) hint.textContent = keys.length ? (left ? `${left} mező még üres. Így is másolhatod, és a csevegőben pótolhatod.` : (optKeys.length && !optKeys.every(has) ? 'Kész, másolhatod. A további mezők nem kötelezők.' : 'Minden mező kitöltve.')) + (lang === 'en' ? ' Az angol változathoz a mezőket is angolul töltsd ki.' : '') + (imgRef < 0 ? '' : ' Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.') : (imgRef < 0 ? '' : 'Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.');
+      if (hint) hint.textContent = keys.length ? (left ? `${left} mező még üres. Így is másolhatod, és a csevegőben pótolhatod.` : (optKeys.length && !optKeys.every(has) ? 'Kész, másolhatod. A további mezők nem kötelezők.' : 'Minden mező kitöltve.')) + (lang === 'en' ? ' Az angol változathoz a mezőket is angolul töltsd ki.' + (data.imgRef ? ' Másoláskor egy sorba fűzzük, a --no és --ar kapcsolókkal a végén, ahogy a Midjourney kéri.' : '') : '') + (imgRef < 0 ? '' : ' Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.') : (imgRef < 0 ? '' : 'Ne felejtsd el csatolni a képet a csevegőben, mielőtt elküldöd.');
       const clear = $('[data-clear]', root); if (clear) clear.hidden = !anyFilled;
     };
     inputs.forEach((ta) => ta.addEventListener('input', () => { values[keys[+ta.dataset.key]] = ta.value; grow(ta); render(); remember(); }));

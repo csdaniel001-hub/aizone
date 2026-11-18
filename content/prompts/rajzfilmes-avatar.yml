@@ -6,7 +6,7 @@ level: kezdo
 tools: [chatgpt, gemini, midjourney]
 tags: [avatar, 3D, rajzfilm, profilkép]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Készíts 3D animációs film stílusú avatart [KIINDULÁS].
 
@@ -27,12 +27,14 @@ prompt_en: |
   CLOTHING: [ÖLTÖZET]
   EXPRESSION AND POSE: [ARCKIFEJEZÉS]
 
-  STYLE: the look of contemporary 3D animated films, soft rounded shapes, large expressive eyes, gently stylized proportions, soft-looking skin and hair. Not a distorted caricature, and not photorealistic.
+  STYLE: the look of contemporary 3D animated films, soft rounded shapes, large expressive eyes, gently stylized proportions, soft-looking skin and hair. Friendly and stylized, clearly animated.
   LIGHTING: soft studio light from the front, subtle rim light on the edge of the hair.
   BACKGROUND: [HÁTTÉR]
   FRAMING: bust portrait, character centered, also works when cropped to a circle.
 
-  DO NOT INCLUDE: text, logos, watermark, any known cartoon character or its signature traits, a second character.
+  The character is an original invention and appears alone.
+
+  --no text, logo, watermark
 fields_en:
   - field: "KIINDULÁS"
     label: "Based on"

@@ -6,7 +6,7 @@ level: profi
 tools: [chatgpt, gemini, midjourney]
 tags: [filmes kép, világítás, objektív, kompozíció]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Mozifilmből kimerevített képkocka, valósághű, filmes megjelenéssel.
 
@@ -50,7 +50,9 @@ prompt_en: |
   - Mood: [HANGULAT]
   - Fine film grain, slight lens distortion at the edges.
 
-  DO NOT INCLUDE: text, watermark, logo, additional people, distorted hands, over-sharpened or plastic-looking skin.
+  Only the people described appear; hands are anatomically correct; skin looks natural.
+
+  --no text, watermark, logo
 fields_en:
   - field: "SZEREPLŐ"
     label: "Subject"

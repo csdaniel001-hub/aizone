@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [youtube, indexkép, thumbnail, videó]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   YouTube-indexkép háttere. A feliratot utólag teszem rá, a képen ne legyen betű.
 
@@ -25,7 +25,7 @@ prompt: |
 
   NE LEGYEN A KÉPEN: felirat, betű, szám, logó, nyíl, keret, a YouTube arculati elemei.
 prompt_en: |
-  Background for a YouTube thumbnail. I will add the title later; no lettering in the image.
+  Background for a YouTube thumbnail. The title is added later, so the image is purely visual.
 
   VIDEO TOPIC: [TÉMA]
   SUBJECT: [SZEREPLŐ]
@@ -40,7 +40,7 @@ prompt_en: |
 
   The image must read instantly at small size on a phone: one face, one object, high contrast.
 
-  DO NOT INCLUDE: text, letters, numbers, logos, arrows, frames, YouTube brand elements.
+  --no text, letters, numbers, logo, arrows, frame
 fields_en:
   - field: "TÉMA"
     label: "Video topic"

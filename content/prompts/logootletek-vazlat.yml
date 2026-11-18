@@ -13,13 +13,20 @@ tags:
 - márka
 - vázlat
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Egy lapon hat különböző logójel-ötlet ehhez a vállalkozáshoz: [VÁLLALKOZÁS]. Az ötletek 3×2-es rácsban, egyenlő térközzel helyezkednek el.
 
   Mindegyik csak egy egyszerű jel, erre az alapötletre építve: [ALAPÖTLET].
   Stílus: [STÍLUS], egyetlen szín ([SZÍN]) sima fehér háttéren, határozott, egyszerű geometria, nagyon kis méretben is felismerhető.
-  A hat ötlet egymástól jól megkülönböztethető formát mutasson, ne egyetlen forma apró változatait.
+  A hat ötlet hat különböző tervezési megközelítés legyen, ebben a sorrendben:
+  1. egyszerű piktogram, amely egy tárgyat mutat;
+  2. negatív tér: a második forma az elsőből kivágott üres részben jelenik meg;
+  3. absztrakt, geometrikus jel, amely csak utal az alapötletre;
+  4. kör vagy pajzs alakú embléma;
+  5. egyetlen folytonos vonallal rajzolt jel;
+  6. az alapötlet egy közeli, kivágott részlete, felnagyítva.
+  Ha két ötlet egymás változatának látszik, az egyiket cseréld le egy merészebb irányra.
   A jelek ezt a jelleget fejezzék ki: [JELLEG].
 
   Ne legyen a képen: szöveg, betű, cégnév, szlogen, színátmenet, árnyék, 3D hatás, makett vagy fényképszerű elem.
@@ -28,10 +35,12 @@ prompt_en: |
 
   Each mark is a simple symbol only, based on this idea: [ALAPÖTLET].
   Style: [STÍLUS], flat single color [SZÍN] on a plain white background, bold simple geometry, works at very small size.
-  Each of the six concepts should explore a clearly different shape, not small variations of one.
+  Six different design approaches, in this order: 1. a simple pictogram of one object; 2. negative space, the second shape appears cut out of the first; 3. an abstract geometric mark that only hints at the idea; 4. a circular or shield emblem; 5. a mark drawn with one continuous line; 6. a close, cropped, enlarged detail of the idea.
   Character the marks should express: [JELLEG].
 
-  Do not include: any text, letters, company names, taglines, gradients, shadows, 3D effects, mockups, or photographic elements.
+  Flat, single-color marks.
+
+  --no text, letters, gradient, shadow, mockup, photo
 fields_en:
   - field: "VÁLLALKOZÁS"
     label: "Business"
@@ -72,11 +81,3 @@ tool_tips:
 follow_ups:
 - A 2. ötletből mutass hat finomított változatot ugyanebben a stílusban és színben.
 - "A kiválasztott jel egyedül, nagy méretben, középen, feketében fehér alapon."
-images:
-  - src: /assets/samples/logootletek-vazlat.webp
-    thumb: /assets/samples/logootletek-vazlat-s.webp
-    alt: "Hat egyszínű logóvázlat kerékpárszervizhez: kerék, fogaskerék és villáskulcs különböző elrendezésben, sötét petrolkék vonalakkal"
-    tool: Gemini
-    note: "a prompt példakitöltésével készült"
-    width: 1280
-    height: 859

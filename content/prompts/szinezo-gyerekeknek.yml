@@ -6,7 +6,7 @@ level: kezdo
 tools: [chatgpt, gemini, midjourney]
 tags: [színező, gyerekek, nyomtatható, óvoda]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Kinyomtatható színezőlap gyerekeknek, fekete-fehérben.
 
@@ -33,12 +33,14 @@ prompt_en: |
 
   DRAWING RULES
   - Only clean black outlines on a white background; lines are evenly thick.
-  - No shading, grey tones, hatching or areas filled with black.
+  - Pure black outlines only, every area left white.
   - Every shape is closed so it can be colored in; the areas to color are large enough for the age.
-  - Characters are friendly, with round shapes, not scary.
+  - Characters are friendly, with round shapes, gentle and cute.
   - The drawing fills the page with a finger-width margin all around.
 
-  DO NOT INCLUDE: text, numbers, colored parts, any known cartoon character, tiny dense patterns.
+  Original characters only; large shapes instead of tiny, dense patterns.
+
+  --no text, numbers, color, shading, gray
 fields_en:
   - field: "ÉLETKOR"
     label: "Age"

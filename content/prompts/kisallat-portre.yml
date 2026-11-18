@@ -6,7 +6,7 @@ level: kezdo
 tools: [chatgpt, gemini, midjourney]
 tags: [kisállat, portré, festmény, ajándék]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Klasszikus olajfestmény-portré egy háziállatról.
 
@@ -36,9 +36,11 @@ prompt_en: |
   BACKGROUND: [HÁTTÉR]
   COMPOSITION: bust portrait, the animal's head in the upper third.
 
-  The animal's face stays a real animal face without human features. The costume fits its body, paws remain animal paws.
+  The animal's face stays a real, natural animal face. The costume fits its body, paws remain animal paws.
 
-  DO NOT INCLUDE: text, signature, picture frame, people, a second animal.
+  The animal is alone in the frame.
+
+  --no text, signature, frame, people
 fields_en:
   - field: "ÁLLAT"
     label: "Animal"

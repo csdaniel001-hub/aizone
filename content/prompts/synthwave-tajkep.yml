@@ -16,7 +16,7 @@ tags:
 - neon
 published: '2026-11-15'
 published_at: '2026-11-15T20:52:00'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Synthwave stílusú, nyolcvanas évekbeli retrofuturista tájkép, emberek nélkül.
 
@@ -30,7 +30,7 @@ prompt: |
 
   NE LEGYEN A KÉPEN: felirat, betű, vízjel, logó, ismert vagy védett karakter, valós személy.
 prompt_en: |
-  Synthwave-style, 1980s retrofuturistic landscape with no people.
+  Synthwave-style, 1980s retrofuturistic landscape, empty and quiet.
 
   SETTING: [HELYSZÍN]
   SKY AND MAIN MOTIF: [ÉGBOLT]
@@ -40,7 +40,7 @@ prompt_en: |
 
   Calm composition leaning toward symmetry, clean shapes and strong color contrast. Surfaces are slightly reflective.
 
-  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+  --no text, letters, watermark, logo, people
 fields_en:
 - field: HELYSZÍN
   label: Setting

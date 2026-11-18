@@ -16,7 +16,7 @@ tags:
 - sci-fi
 published: '2026-11-15'
 published_at: '2026-11-15T20:52:03'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Filmes hatású, közeli portré egy cyberpunk világ szereplőjéről. Az arcot maszk vagy sisak takarja.
 
@@ -40,7 +40,9 @@ prompt_en: |
 
   The background is out of focus, neon lights blur into soft shapes. Scratches and raindrops are visible on the surfaces. Photorealistic look, shallow depth of field.
 
-  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+  The character is an original invention.
+
+  --no text, letters, watermark, logo
 fields_en:
 - field: VISELET
   label: Outfit

@@ -16,7 +16,7 @@ tags:
 - gótikus
 published: '2026-11-15'
 published_at: '2026-11-15T20:52:05'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Részletgazdag, festői hatású sötét fantasy karakterillusztráció egy saját, kitalált hősről, egész alakos, dinamikus pózban.
 
@@ -42,7 +42,7 @@ prompt_en: |
 
   Clothing and coat trail in the direction of the movement. Strong silhouette, background fading into mist. Visible brushwork, game splash art quality.
 
-  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+  --no text, letters, watermark, logo
 fields_en:
 - field: KARAKTER
   label: Character

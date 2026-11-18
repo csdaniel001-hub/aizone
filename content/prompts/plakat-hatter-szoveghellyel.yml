@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [plakát, hirdetés, kompozíció, rendezvény]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Háttérkép plakáthoz, amelyre utólag kerül szöveg. A kép maga nem tartalmaz betűt.
 
@@ -23,7 +23,7 @@ prompt: |
 
   NE LEGYEN A KÉPEN: semmilyen betű, szám, felirat, logó, vízjel, keret, QR-kód, vagy bármi, ami szövegnek látszik.
 prompt_en: |
-  Background image for a poster; text will be added later. The image itself contains no lettering.
+  Background image for a poster; text will be added later. The image itself is purely visual.
 
   THE EVENT OR OFFER: [TÉMA]
   MAIN MOTIF: [FŐMOTÍVUM]
@@ -36,7 +36,7 @@ prompt_en: |
   COLOR PALETTE: [SZÍNVILÁG]
   PLACEMENT: important elements stay at least a tenth of the image away from the edges.
 
-  DO NOT INCLUDE: any letters, numbers, captions, logos, watermark, frame, QR code, or anything that looks like text.
+  --no letters, numbers, text, logo, watermark, frame, QR code
 fields_en:
   - field: "TÉMA"
     label: "Event"

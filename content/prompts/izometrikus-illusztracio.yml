@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [izometrikus, illusztráció, infografika, weboldal]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Izometrikus illusztráció, amely egy folyamatot egyetlen összefüggő jelenetként mutat be.
 
@@ -35,12 +35,14 @@ prompt_en: |
   PALETTE (four colors at most, plus the background color): [PALETTA]
 
   RULES
-  - Every element sits at the same 30-degree isometric angle, with no perspective distortion.
+  - Every element sits at the same 30-degree isometric angle, in strict isometric projection.
   - Stations are roughly the same size with even spacing, and the order reads left to right or top to bottom.
   - Soft shadows from a single direction; plain, empty background.
   - Leave free space around the scene so the image can be cropped.
 
-  DO NOT INCLUDE: text, numbers, labels, logos, close-up faces, unrelated decorative objects.
+  Figures are small and seen from a distance; only the elements described appear.
+
+  --no text, numbers, labels, logo
 fields_en:
   - field: "TÉMA"
     label: "Topic"

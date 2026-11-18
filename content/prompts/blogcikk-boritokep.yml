@@ -13,7 +13,7 @@ tags:
 - illusztráció
 - hírlevél
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Szerkesztőségi stílusú borítóillusztráció egy cikkhez, amelynek témája: [CIKK TÉMÁJA].
 
@@ -31,7 +31,9 @@ prompt_en: |
   Composition: the main subject sits on the right third, calm empty area on the left for a headline to be added later.
   Mood: [HANGULAT].
 
-  Do not include: any text, letters, numbers, logos, UI screenshots, robots, glowing brains, or stock-photo handshakes.
+  The image is purely visual and wordless.
+
+  --no text, letters, numbers, logo, robot, brain, handshake
 fields_en:
   - field: "CIKK TÉMÁJA"
     label: "Article topic"

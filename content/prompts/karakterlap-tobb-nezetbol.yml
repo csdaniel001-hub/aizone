@@ -6,7 +6,7 @@ level: profi
 tools: [chatgpt, gemini, midjourney]
 tags: [karakter, kabala, konzisztencia, illusztráció]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Karakterlap (character sheet) egyetlen, saját tervezésű szereplőről.
 
@@ -24,6 +24,8 @@ prompt: |
   PALETTA (pontosan ezek a színek, minden nézetben): [PALETTA]
 
   SZABÁLYOK: a testarányok, a színek, a ruha és a kiegészítők minden nézetben pontosan egyeznek; a talpak egy vonalban állnak; a háttér egyszínű fehér, árnyék csak a szereplő alatt.
+  OLDALAK: minden kiegészítő a szereplő ugyanazon oldalán van minden nézetben (ami a bal vállán van, az hátulról nézve a kép bal oldalára kerül).
+  ARÁNYOK BETŰ SZERINT: a megadott arányt pontosan tartsd, például három fejnyi magasságnál a fej a teljes magasság harmada.
 
   NE LEGYEN A KÉPEN: felirat, nyíl, méretvonal, második szereplő, háttérelem, az egyes nézeteknél eltérő ruha vagy szín.
 prompt_en: |
@@ -43,8 +45,12 @@ prompt_en: |
   PALETTE (exactly these colors, in every view): [PALETTA]
 
   RULES: body proportions, colors, clothing and accessories match exactly in every view; feet stand on the same baseline; plain white background, shadow only under the character.
+  SIDES: every accessory stays on the same side of the character in every view (what is on the left shoulder appears on the left side of the image in the back view).
+  PROPORTIONS, LITERALLY: keep the given proportions exactly, for example at three heads tall the head is one third of the total height.
 
-  DO NOT INCLUDE: text, arrows, measurement lines, a second character, background elements, clothing or colors that differ between views.
+  Only this one character appears; clothing and colors are identical in every view.
+
+  --no text, arrows, measurements, scenery
 fields_en:
   - field: "SZEREPLŐ"
     label: "Character"
@@ -97,6 +103,6 @@ images:
     thumb: /assets/samples/karakterlap-tobb-nezetbol-s.webp
     alt: "Rókakarakter türkiz sállal és válltáskával négy nézetben: elölről, oldalról, hátulról és integetve"
     tool: Gemini
-    note: "a prompt példakitöltésével készült"
+    note: "a prompt korábbi változatával készült: az arányok és a táska oldala nem egyezik pontosan, ezért szigorítottunk a prompton"
     width: 1280
     height: 715

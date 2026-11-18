@@ -6,7 +6,7 @@ level: profi
 tools: [chatgpt, gemini, midjourney]
 tags: [portré, fotó, világítás, illusztráció]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Stúdióban készült portréfotó egy kitalált, nem létező személyről.
 
@@ -24,7 +24,7 @@ prompt: |
   NE LEGYEN A KÉPEN: felirat, logó, vízjel, ékszer vagy kiegészítő, amit nem írtam le, torz fül vagy fog, aszimmetrikus szempár, további ember.
   A személy ne hasonlítson egyetlen ismert emberre sem.
 prompt_en: |
-  Studio portrait photograph of a fictional person who does not exist.
+  Studio portrait photograph of an invented, fictional person.
 
   THE PERSON (age, hair, clothing): [SZEMÉLY]
   EXPRESSION AND GAZE: [ARCKIFEJEZÉS]
@@ -35,10 +35,13 @@ prompt_en: |
   BACKGROUND: [HÁTTÉR]
 
   STYLE: [STÍLUS]
-  SKIN AND DETAIL: natural skin texture with pores and small imperfections; individual hair strands visible; no heavy retouching, no plastic look.
+  SKIN AND DETAIL: natural skin texture with pores and small imperfections; individual hair strands visible; natural, lightly retouched look.
 
-  DO NOT INCLUDE: text, logos, watermark, jewelry or accessories not described, distorted ears or teeth, mismatched eyes, additional people.
-  The person must not resemble any known individual.
+  Only this one person in the frame; ears, teeth and eyes are natural and symmetrical; only the accessories described.
+
+  The person is an original, invented face.
+
+  --no text, logo, watermark
 fields_en:
   - field: "SZEMÉLY"
     label: "Person"

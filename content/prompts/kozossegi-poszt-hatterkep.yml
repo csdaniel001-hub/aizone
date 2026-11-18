@@ -13,7 +13,7 @@ tags:
 - instagram
 - poszt
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Háttérkép közösségimédia-poszthoz.
 
@@ -31,7 +31,9 @@ prompt_en: |
   Style: [STÍLUS]. Soft, even lighting, low contrast in the empty area.
   Colors: [MÁRKASZÍNEK] only.
 
-  Do not include: text, letters, logos, frames, borders, people's faces, or busy patterns behind the empty area.
+  The empty area stays calm and plain.
+
+  --no text, letters, logo, frame, border, faces
 fields_en:
   - field: "MOTÍVUM"
     label: "Motif"

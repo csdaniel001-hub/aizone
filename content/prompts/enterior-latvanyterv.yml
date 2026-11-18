@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [enteriőr, lakberendezés, látványterv]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Valósághű enteriőr látványterv, építészeti fotó minőségben.
 
@@ -36,11 +36,13 @@ prompt_en: |
   COLORS (base, secondary, accent): [SZÍNEK]
 
   LIGHTING: [FÉNY]
-  CAMERA: wide angle (about 24mm), eye level, vertical lines parallel and not tilted; two walls and the floor are visible.
+  CAMERA: wide angle (about 24mm), eye level, vertical lines perfectly parallel; two walls and the floor are visible.
 
   DETAILS: furniture proportions are realistic for the room size, a moderate number of objects, the space looks lived-in but tidy.
 
-  DO NOT INCLUDE: people, pets, text, logos, content on screens, impossible structures (floating furniture, a room without a door).
+  Screens are dark; every piece of furniture stands on the floor and the room has a door.
+
+  --no people, pets, text, logo
 fields_en:
   - field: "HELYISÉG"
     label: "Room"

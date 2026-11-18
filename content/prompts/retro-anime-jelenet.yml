@@ -16,7 +16,7 @@ tags:
 - karakter
 published: '2026-11-15'
 published_at: '2026-11-15T20:52:02'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Képkocka egy kilencvenes évekbeli, kézzel rajzolt sci-fi animéből.
 
@@ -40,7 +40,9 @@ prompt_en: |
 
   DRAWING STYLE: clean, confident outlines, flat color areas with few shading levels, cel-painted look, meticulously detailed machinery and backgrounds, slight film grain.
 
-  DO NOT INCLUDE: text, letters, watermark, logo, any known or copyrighted character, any real person.
+  All characters are original inventions.
+
+  --no text, letters, watermark, logo
 fields_en:
 - field: SZEREPLŐ
   label: Character

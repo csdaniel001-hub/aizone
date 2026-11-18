@@ -6,7 +6,7 @@ level: kezdo
 tools: [chatgpt, gemini, midjourney]
 tags: [háttérkép, telefon, wallpaper]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Háttérkép telefonra.
 
@@ -33,10 +33,12 @@ prompt_en: |
   LAYOUT
   - The upper third is simple and calm so the clock and date stay readable on it.
   - The main visual element sits in the lower and middle thirds: [FŐ ELEM]
-  - Few details, large smooth areas, soft gradients; not distracting behind the home screen icons.
-  - No important element at the edges, because the phone may crop them.
+  - Few details, large smooth areas, soft gradients; calm behind the home screen icons.
+  - Important elements stay near the center, because the phone may crop the edges.
 
-  DO NOT INCLUDE: text, logos, watermark, drawn clock or icons, strong small-scale patterns.
+  Large, calm shapes instead of fine patterns.
+
+  --no text, logo, watermark, clock, icons
 fields_en:
   - field: "TÉMA"
     label: "Theme"

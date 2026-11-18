@@ -13,7 +13,7 @@ tags:
 - kép
 - stúdió
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   Stúdióban készült termékfotó erről: [TERMÉK].
   Nézőpont: [NÉZŐPONT].
@@ -32,7 +32,9 @@ prompt_en: |
   Composition: the product is centered and fills about 60% of the frame, entire product visible, generous empty space around it.
   Style: realistic commercial e-commerce photography, sharp focus on the product, accurate materials and true-to-life colors.
 
-  Do not include: text, logos, watermarks, hands, people, extra props, or any object that was not described.
+  Only the product described, on the surface described.
+
+  --no text, logo, watermark, hands, people, props
 fields_en:
   - field: "TERMÉK"
     label: "Product"
@@ -75,11 +77,3 @@ tool_tips:
 follow_ups:
 - "Ugyanez a termék és fény, de életképként: a bögre egy reggelizőasztalon, elmosódott konyhai háttérrel."
 - "Készíts három változatot más háttérszínnel: zsályazöld, homok, antracit."
-images:
-  - src: /assets/samples/termekfoto-webshopba.webp
-    thumb: /assets/samples/termekfoto-webshopba-s.webp
-    alt: "Fehér kerámiabögre „Te logód” felirattal világos fa asztallapon, semleges szürke háttér előtt"
-    tool: Gemini
-    note: "a prompt példakitöltésével készült"
-    width: 1280
-    height: 1280

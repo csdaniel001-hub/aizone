@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [minta, csomagolás, textil, háttér]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Ismétlődő, végtelenített minta (seamless pattern).
 
@@ -36,11 +36,13 @@ prompt_en: |
 
   TILING RULES
   - The pattern is a square tile that continues on all four sides without gaps or breaks.
-  - Motifs are evenly distributed, with no central focal motif, no border and no gradient in the background.
-  - Motifs repeat in two or three sizes and several rotations, without overlapping.
+  - Motifs are evenly distributed, with an even overall rhythm and a flat, plain background.
+  - Motifs repeat in two or three sizes and several rotations, each with a little space around it.
   - Motifs that fall on an edge are cut so that they continue on the opposite side.
 
-  DO NOT INCLUDE: text, logos, shadows on the background, perspective, photographic objects.
+  Flat, illustrated motifs on a plain background.
+
+  --no text, logo, shadow, perspective
 fields_en:
   - field: "FELHASZNÁLÁS"
     label: "Use"

@@ -15,7 +15,7 @@ tags:
 - illusztráció
 published: '2026-11-15'
 published_at: "2026-11-15T19:37:05"
-updated: '2026-11-15'
+updated: '2026-11-18'
 ratio: '4:5'
 prompt: |
   Készíts karácsonyi képeslap-illusztrációt.
@@ -32,6 +32,34 @@ prompt: |
   - A képen ne legyen semmilyen felirat, betű, szám, logó vagy vízjel.
   - Ne szerepeljen rajta valós, felismerhető személy és védett figura.
   - A részletek a lap közepe felé sűrűsödjenek, a szélek maradjanak szellősek a vágás miatt.
+prompt_en: |
+  Christmas greeting card illustration.
+
+  SCENE: [JELENET]
+  STYLE: [STÍLUS]
+  COLOR PALETTE: [SZÍNVILÁG]
+  MOOD: [HANGULAT]
+  SPACE FOR THE GREETING: [SZÖVEG HELYE], kept calm, plain or softly blurred.
+
+  Simple composition with one main motif. Details gather toward the center, the edges stay airy so the card can be trimmed. All figures are original inventions.
+
+  --no text, letters, numbers, logo, watermark
+fields_en:
+  - field: "JELENET"
+    label: "Scene"
+    value: "a small snow-covered cottage with glowing windows at the edge of a pine forest, smoke rising from the chimney"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "watercolor illustration, soft brushstrokes, hand-painted look"
+  - field: "SZÍNVILÁG"
+    label: "Color palette"
+    value: "deep blue night, warm yellow lights, white snow"
+  - field: "HANGULAT"
+    label: "Mood"
+    value: "quiet, peaceful, cozy"
+  - field: "SZÖVEG HELYE"
+    label: "Space for the greeting"
+    value: "the top third of the image, the sky"
 example_input:
 - field: JELENET
   value: Behavazott kis ház világító ablakokkal egy fenyőerdő szélén, a kéményből füst száll

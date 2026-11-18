@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [retró, analóg, filmes fotó, közösségi média]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Spontán pillanatkép, mintha a kilencvenes években készült volna egy kompakt filmes fényképezőgéppel.
 
@@ -40,7 +40,9 @@ prompt_en: |
 
   MOOD: [HANGULAT]
 
-  DO NOT INCLUDE: date stamp, text, logos, smartphones or other objects that do not fit the era, perfectly smooth skin, studio lighting.
+  Every object fits the era; skin looks natural; light comes from the scene itself.
+
+  --no date stamp, text, logo, smartphone, studio lighting
 fields_en:
   - field: "SZEREPLŐK"
     label: "Who is in it"

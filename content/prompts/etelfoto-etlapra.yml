@@ -6,7 +6,7 @@ level: halado
 tools: [chatgpt, gemini, midjourney]
 tags: [ételfotó, étterem, közösségi média]
 published: "2026-11-15"
-updated: "2026-11-15"
+updated: '2026-11-18'
 prompt: |
   Szerkesztőségi minőségű ételfotó, valósághű, étlapra szánt stílusban.
 
@@ -37,10 +37,12 @@ prompt_en: |
   LIGHTING: [FÉNY]; soft shadows, gentle visible steam for hot dishes.
   COLOR PALETTE: [SZÍNVILÁG]
 
-  FOCUS: the most appetizing part of the dish is sharp, background and props slightly out of focus. The dish fills about half of the frame, the rim of the plate is not cropped.
-  TEXTURE: fresh, juicy, natural; not plastic-looking, not overly glossy, not perfectly symmetrical.
+  FOCUS: the most appetizing part of the dish is sharp, background and props slightly out of focus. The dish fills about half of the frame, the whole rim of the plate is inside the frame.
+  TEXTURE: fresh, juicy, natural; organic, with a natural soft sheen and slight irregularities.
 
-  DO NOT INCLUDE: hands, people, text, logos, menu lettering, unrelated ingredients.
+  Only the ingredients of the dish are visible.
+
+  --no hands, people, text, logo, menu
 fields_en:
   - field: "FOGÁS"
     label: "Dish"

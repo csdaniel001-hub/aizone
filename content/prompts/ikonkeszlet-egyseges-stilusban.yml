@@ -13,7 +13,7 @@ tags:
 - prezentáció
 - arculat
 published: '2026-11-15'
-updated: '2026-11-15'
+updated: '2026-11-18'
 prompt: |
   [DARABSZÁM] összetartozó ikon egy lapon, egyenletes rácsban, bő térközzel, sima [HÁTTÉRSZÍN] háttéren.
 
@@ -31,7 +31,9 @@ prompt_en: |
   Colors: [SZÍNEK] only, used the same way on every icon.
   Each icon is a single simple object, centered in its own invisible square, instantly recognizable at small size.
 
-  Do not include: text, labels, numbers, captions, shadows, backgrounds behind individual icons, or decorative elements between the icons.
+  Each icon sits directly on the shared plain background, with empty space between them.
+
+  --no text, labels, numbers, captions, shadows
 fields_en:
   - field: "DARABSZÁM"
     label: "Number of icons"
