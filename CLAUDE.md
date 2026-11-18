@@ -32,6 +32,11 @@ Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, á
 - A szöveg saját megfogalmazás legyen saját szerkezettel. Forrásból mondatot átvenni vagy a cikk felépítését követni tilos.
 - Gyermekvédelmi, önsértéssel vagy erőszakkal kapcsolatos részleteket taglaló hír nem kerül fel.
 - Formátum: a mezők és a hangnem a meglévő hírekét kövesse (title, seo_title, date, vendor, tool ha van, summary, availability, related, updated, features, sources).
+- Stílus: professzionális, magyaros újságírói nyelv. A cím hírszerű kijelentés („Videókat is készít mostantól a Suno”), nem tükörfordítás és nem „Termék: …” sablon.
+- Felépítés: az első bekezdés (lead) egy-két mondatban megmondja, ki, mit, mikor jelentett be, és miért fontos. A részletek ezután jönnek, a legfontosabbtól a kevésbé fontos felé.
+- A forrást egyszer, az elején nevezd meg (például „a cég keddi bejelentése szerint”), ne ismételd minden mondatban, hogy „X szerint”. Ahol a cég saját állítását (mérés, teljesítmény, ár) közlöd, ott jelezd, hogy ez a cég közlése.
+- Alcímek: rövid, természetes magyar alcímek („Mire használható?”, „Magyarországon is elérhető”), ne angol mintájú kérdések. A „Mire figyelj?” rész neve marad.
+- Magyaros mondatszerkezet: igei szerkezetek a főnévi halmozás helyett, aktív szerkezet, kerüld az angolos fordulatokat („bekerült a …-ba”, „elérhetővé vált”, „ez azt jelenti, hogy”). Tegezni lehet.
 
 ## Promptok (`content/prompts/*.yml`)
 
