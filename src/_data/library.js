@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import guidePaths from './guidePaths.js';
 // One data file for everything that cross-references: categories, tools, prompts, workflows, pages, ads.
 import { loadDir, loadFile, byOrder, md, placeholders, LEVELS } from '../../lib/content.js';
 
@@ -142,6 +143,30 @@ export default function () {
     .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, ...guideHtml(g), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
     .sort((x, y) => String(y.date).localeCompare(String(x.date)) || (x.order || 99) - (y.order || 99));
 
+  // Reading paths: every guide belongs to exactly one area (src/_data/guidePaths.js); the build fails otherwise.
+  const guideBySlug = Object.fromEntries(guides.map((g) => [g.slug, g]));
+  const seen = {};
+  const guideAreas = guidePaths.map((a) => {
+    for (const s of [...a.guides, ...(a.also || [])]) if (!guideBySlug[s]) throw new Error(`guidePaths: ismeretlen útmutató: ${s} (${a.slug})`);
+    for (const s of a.guides) { if (seen[s]) throw new Error(`guidePaths: ${s} két területen is elsődleges`); seen[s] = a.slug; }
+    const url = a.page ? `/utmutatok/${a.slug}/` : `/utmutatok/#${a.slug}`;
+    return { ...a, url, introHtml: md.render(a.intro || ''), items: a.guides.map((s) => guideBySlug[s]), alsoItems: (a.also || []).map((s) => guideBySlug[s]) };
+  });
+  const orphans = guides.filter((g) => !seen[g.slug]).map((g) => g.slug);
+  if (orphans.length) throw new Error(`guidePaths: egyik területbe sincs besorolva: ${orphans.join(', ')}`);
+  for (const a of guideAreas) {
+    a.items.forEach((g, i) => {
+      g.area = a; g.pos = i + 1; g.total = a.items.length;
+      g.next = a.items[i + 1] || null;
+      // the rest of the same path (not the next one), then cross-listed guides, at most three
+      const others = [...a.items.slice(i + 2), ...a.items.slice(0, i)];
+      const cross = guideAreas.filter((b) => b !== a && b.also && b.also.includes(g.slug)).flatMap((b) => b.items);
+      g.relatedGuides = [...others, ...a.alsoItems, ...cross].filter((x) => x !== g && x !== g.next).filter((x, j, arr) => arr.indexOf(x) === j).slice(0, 3);
+    });
+  }
+  // after the last step of a path, point to the first guide of the next area
+  guideAreas.forEach((a, i) => { const last = a.items[a.items.length - 1]; if (!last.next) last.nextArea = guideAreas[(i + 1) % guideAreas.length]; });
+
   // Collections: hand-picked prompts for one audience (teachers, shop owners...). Unknown slugs are skipped.
   const collections = loadDir('collections').sort(byOrder)
     .map((c) => ({ ...c, url: `/gyujtemenyek/${c.slug}/`, introHtml: md.render(c.intro || ''), outroHtml: md.render(c.outro || ''), items: (c.prompts || []).map((s) => bySlug[s]).filter(Boolean) }))
@@ -162,6 +187,8 @@ export default function () {
     updates,
     updateVendors,
     guides,
+    guideAreas,
+    guideAreaPages: guideAreas.filter((a) => a.page),
     collections,
     // every sample image of every prompt, newest prompt first, for the gallery page
     gallery: (() => {

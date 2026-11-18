@@ -9,10 +9,11 @@ pagination:
 permalink: "{{ g.url }}"
 ---
 {% import "ui.njk" as ui %}
-{{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }, { name: g.title, url: g.url }], site.url) }}
+{{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }, { name: g.area.title, url: g.area.url }, { name: g.title, url: g.url }], site.url) }}
 <article>
   <h1>{{ g.title }}</h1>
   <p class="lead">{{ g.summary }}</p>
+  <p class="gp-where"><a href="{{ g.area.url }}">{{ g.area.title }}</a><span>{{ g.pos }}. lépés a {{ g.total }}-ból</span><span class="gp-dots" aria-hidden="true">{% for x in g.area.items %}<i{% if loop.index == g.pos %} class="on"{% elif loop.index < g.pos %} class="done"{% endif %}></i>{% endfor %}</span></p>
   <p class="meta-row"><span>{{ g.minutes }} perc olvasás</span><span>Frissítve: <time datetime="{{ g.updated or g.date }}">{{ (g.updated or g.date) | huDate }}</time></span></p>
   {% if g.toc.length %}<nav class="gd-toc" aria-label="Tartalom"><p class="gd-toc-title">Tartalom</p><ul>{% for t in g.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ul></nav>{% endif %}
   <section class="section prose guide">{{ g.html | safe }}</section>
@@ -24,9 +25,16 @@ permalink: "{{ g.url }}"
   <div class="cards">{% for p in g.relatedPrompts %}{{ ui.card(p) }}{% endfor %}</div>
 </section>
 {% endif %}
-<section class="section">
-  <div class="section-head"><h2>További útmutatók</h2><a href="/utmutatok/">Mind</a></div>
-  <ul class="news-list">{% for o in library.guides %}{% if o.slug != g.slug %}<li><a href="{{ o.url }}"><strong>{{ o.title }}</strong><span>{{ o.summary | clip(110) }}</span></a></li>{% endif %}{% endfor %}</ul>
+{% set nx = g.next or g.nextArea.items[0] %}
+<section class="section gp-next" aria-labelledby="gp-next-h">
+  <p class="gp-next-k" id="gp-next-h">{% if g.next %}Következő lépés: {{ g.area.title }}, {{ g.pos + 1 }}/{{ g.total }}{% else %}Végére értél ennek az útvonalnak. Következő téma: {{ g.nextArea.title }}{% endif %}</p>
+  <a class="gp-next-card" href="{{ nx.url }}"><strong>{{ nx.title }}</strong><span>{{ nx.summary | clip(160) }}</span><em>{{ nx.minutes }} perc olvasás</em></a>
 </section>
+{% if g.relatedGuides.length %}
+<section class="section">
+  <div class="section-head"><h2>Ugyanebben a témában</h2><a href="{{ g.area.url }}">{{ g.area.title }}</a></div>
+  <ul class="news-list">{% for o in g.relatedGuides %}<li><a href="{{ o.url }}"><strong>{{ o.title }}</strong><span>{{ o.summary | clip(110) }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ g.title | jsonScript | safe }},"description":{{ g.summary | jsonScript | safe }},"inLanguage":"hu","datePublished":"{{ g.date }}","dateModified":"{{ g.updated or g.date }}","image":"{{ site.url }}{{ page.url | ogImage }}","mainEntityOfPage":"{{ site.url }}{{ g.url }}","author":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/"}}</script>

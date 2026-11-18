@@ -1,0 +1,39 @@
+---
+layout: base.njk
+pageType: page
+pagination:
+  data: library.guideAreaPages
+  size: 1
+  alias: a
+permalink: "{{ a.url }}"
+eleventyComputed:
+  title: "{{ a.seoTitle }}"
+  description: "{{ a.description }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Útmutatók', url: '/utmutatok/' }, { name: a.title, url: a.url }], site.url) }}
+<header class="hub-hero">
+  <p class="sec-no"><span>Olvasási útvonal</span><i></i><b>{{ a.items.length }} útmutató</b></p>
+  <h1>{{ a.title }}</h1>
+  <p class="lead">{{ a.short }}</p>
+</header>
+<div class="prose ga-intro">{{ a.introHtml | safe }}</div>
+<ol class="ga-steps">
+  {% for g in a.items %}<li>
+    <span class="ga-n" aria-hidden="true">{{ loop.index }}</span>
+    <div><h2><a href="{{ g.url }}">{{ g.title }}</a></h2><p>{{ g.summary }}</p><p class="ga-meta">{{ g.minutes }} perc olvasás{% if g.relatedPrompts.length %}, {{ g.relatedPrompts.length }} kipróbálható prompt{% endif %}</p></div>
+  </li>{% endfor %}
+</ol>
+{{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
+{% if a.faq %}
+<section class="section">
+  <div class="section-head"><h2>Gyakori kérdések</h2></div>
+  <div class="ga-faq">{% for f in a.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+</section>
+{% endif %}
+<section class="section">
+  <div class="section-head"><h2>További témák</h2><a href="/utmutatok/">Minden útmutató</a></div>
+  <ul class="news-list">{% for b in library.guideAreas %}{% if b.slug != a.slug %}<li><a href="{{ b.url }}"><strong>{{ b.title }}</strong><span>{{ b.short }}</span></a></li>{% endif %}{% endfor %}</ul>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ a.title | jsonScript | safe }},"description":{{ a.description | jsonScript | safe }},"url":"{{ site.url }}{{ a.url }}","inLanguage":"hu","mainEntity":{"@type":"ItemList","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":{{ a.items.length }},"itemListElement":[{% for g in a.items %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ g.url }}","name":{{ g.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>
+{% if a.faq %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in a.faq %}{"@type":"Question","name":{{ f.q | jsonScript | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonScript | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}

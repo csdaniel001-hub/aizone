@@ -1,0 +1,65 @@
+// Tudásterületek és olvasási útvonalak az útmutatókhoz.
+// Minden útmutató pontosan egy terület "guides" listájában szerepel (ez az elsődleges helye, a sorrend az útvonal).
+// Az "also" listában más területről átvett, rokon cikkek állnak: a blokkban megjelennek, de az útvonalba nem számítanak bele.
+// page: true esetén a terület saját aloldalt kap: /utmutatok/<slug>/ (csak 5+ cikkes, keresett témánál érdemes).
+export default [
+  {
+    slug: 'promptiras-alapok',
+    title: 'Promptírás és AI-alapok',
+    short: 'Az első beszélgetéstől a jó promptig: ezzel kezdd, ha most ismerkedsz az AI-jal.',
+    page: true,
+    seoTitle: 'Promptírás és AI-alapok: útmutatók kezdőknek',
+    description: 'Hogyan kérdezz jól egy AI-t? Hat magyar útmutató sorrendben: az első beszélgetéstől a jó prompton és a gyakori hibákon át a megfelelő AI kiválasztásáig.',
+    intro: `A legtöbb csalódás az AI-jal nem a gépen múlik, hanem a kérdésen. Ugyanaz a csevegő egy homályos kérésre általános, semmitmondó választ ad, egy jól megírt promptra viszont használható, a te helyzetedre szabott eredményt.
+
+Ez az útvonal hat útmutatóból áll, és érdemes sorrendben végigmenni rajta. Az első a teljesen kezdőknek szól, a többi lépésenként építi fel, hogyan írj jó promptot, mit tegyél, ha az első válasz nem jó, és hogyan válaszd ki a feladatodhoz illő AI-t. Mindegyik végén kipróbálható promptokat találsz.`,
+    faq: [
+      { q: 'Mi az a prompt?', a: 'A prompt az a szöveg, amit az AI-nak írsz: a kérdés vagy a feladat leírása. Minél pontosabban írod le, mit szeretnél, kinek szól és milyen formában kéred, annál jobb választ kapsz.' },
+      { q: 'Kell programozni tudni a promptíráshoz?', a: 'Nem. A promptot hétköznapi magyar mondatokkal írod. A jó prompt nem technikai tudáson múlik, hanem azon, hogy mennyire pontosan írod le a helyzetedet és a célodat.' },
+      { q: 'Melyik útmutatóval kezdjem?', a: 'Ha még sosem használtál AI-csevegőt, a gyorstalpalóval. Ha már próbáltad, de nem voltál elégedett az eredménnyel, a jó prompt hat eleméről szóló útmutatóval.' },
+    ],
+    guides: ['ai-gyorstalpalo-kezdoknek', 'jo-prompt-irasa', 'gyakori-prompthibak', 'ha-az-elso-valasz-nem-jo', 'magyarul-vagy-angolul', 'melyik-ai-t-valasszam'],
+  },
+  {
+    slug: 'megbizhatosag',
+    title: 'Megbízhatóság és adatvédelem',
+    short: 'Mikor tévedhet az AI, mit ne írj be neki, és hogyan lehet felismerni a gépi szöveget.',
+    guides: ['ai-valasz-ellenorzese', 'mit-ne-irj-be-az-ai-ba', 'ai-vizjel-es-ai-detektorok'],
+  },
+  {
+    slug: 'kepgeneralas',
+    title: 'Képgenerálás',
+    short: 'A jó képprompttól az egységes sorozaton át a felhasználási jogokig.',
+    page: true,
+    seoTitle: 'AI képgenerálás: útmutatók lépésről lépésre',
+    description: 'AI képgenerálás magyarul, sorrendben: képprompt felépítése, profi munkafolyamat, fotorealisztikus képek, egységes sorozat, saját fotó átalakítása, jogok és jelölés.',
+    intro: `Egy szép AI-képet ma bárki tud készíteni. Olyat, amilyet előre elképzeltél, és amely egy sorozatban, egy hirdetésben vagy egy könyvben is megállja a helyét, már kevesebben. A különbség nem a képgenerátoron múlik, hanem azon, hogyan írod le a képet, és milyen sorrendben dolgozol.
+
+Ez az útvonal hat útmutatóból áll. Az első a képprompt felépítését mutatja meg: téma, kamera, fény, stílus. A következők a teljes munkafolyamatot, a fotószerű marketingképeket, a következetes képsorozatot és a saját fotó átalakítását veszik sorra. Az utolsó arról szól, mire használhatod a kész képet, és mikor kell jelölnöd, hogy AI készítette.`,
+    faq: [
+      { q: 'Magyarul vagy angolul írjam a képpromptot?', a: 'A legtöbb képgenerátor angolul pontosabb, főleg a stílus, a fény és a kamera leírásánál. A magyar is működik, de összetett kérésnél érdemes angolra fordítani. A Magyarul vagy angolul promptolj? útmutató részletesen összeveti a kettőt.' },
+      { q: 'Hogyan lesz ugyanaz a szereplő minden képen?', a: 'Előbb egy karakterlapot kell készíteni a szereplőről több nézetből, és azt referenciaként használni minden további képhez, szóról szóra azonos leírással. Az egységes képsorozat útmutató lépésenként mutatja be.' },
+      { q: 'Felhasználhatom üzleti célra az AI-val készült képet?', a: 'Ez a képgenerátor felhasználási feltételein és a felhasználás módján múlik, és egyes platformok jelölést is előírnak. Az AI-képek a marketingben útmutató összefoglalja a szabályokat. Ez nem jogi tanácsadás.' },
+    ],
+    guides: ['kepgeneralo-prompt-felepitese', 'profi-kepgeneralas-munkafolyamat', 'fotorealisztikus-marketingkepek-ai-val', 'egyseges-kepsorozat-ai-val', 'sajat-foto-atalakitasa-ai-val', 'ai-kepek-a-marketingben-jogok-jeloles'],
+  },
+  {
+    slug: 'munka-es-tanulas',
+    title: 'Munka és tanulás',
+    short: 'Dokumentumok, táblázatok, önéletrajz és tanulás: az AI a mindennapi munkában.',
+    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'oneletrajz-irasa-ai-val'],
+  },
+  {
+    slug: 'epits-ai-jal',
+    title: 'Építs AI-jal',
+    short: 'Nagyobb projektek Claude-dal: weboldal, keresőbarát felépítés, saját mesekönyv.',
+    guides: ['weblap-epitese-claude-dal', 'geo-ai-indexeles-webfejlesztoknek', 'mesekonyv-irasa-claude-dal'],
+  },
+  {
+    slug: 'csalad-es-mindennapok',
+    title: 'Család és mindennapok',
+    short: 'Az AI otthon: gyerekekkel, vásárláskor és a közös alkotásban.',
+    guides: ['ai-a-csaladban-gyerekekkel', 'unnepi-vasarlas-ai-val'],
+    also: ['mesekonyv-irasa-claude-dal'],
+  },
+];

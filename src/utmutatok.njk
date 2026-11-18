@@ -24,9 +24,25 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
   </a>
 </section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
-<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Minden útmutató, a legújabbal kezdve</span><i></i></p>
+<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Legfrissebb</span><i></i></p>
 <div class="cards nw-cards">
-  {% for g in library.guides %}{% if g.slug != first.slug %}{{ ui.guidecard(g, loop.first) }}{% endif %}{% endfor %}
+  {% for g in library.guides | limit(3) %}{{ ui.guidecard(g, loop.first) }}{% endfor %}
+</div>
+<p class="sec-no sec-no--row hub-label ga-label"><b>/ 04</b><span>Témák és olvasási útvonalak</span><i></i></p>
+<div class="ga-grid">
+{% for a in library.guideAreas %}
+  <section class="ga" id="{{ a.slug }}" aria-labelledby="ga-{{ a.slug }}">
+    <header class="ga-head">
+      <h2 id="ga-{{ a.slug }}">{% if a.page %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</h2>
+      <p>{{ a.short }}</p>
+    </header>
+    <ol class="ga-path">
+      {% for g in a.items %}<li><a href="{{ g.url }}"><span class="ga-n" aria-hidden="true">{{ loop.index }}</span><span class="ga-t"><strong>{{ g.title }}</strong>{% if loop.first %}<em>Ezzel kezdd, {{ g.minutes }} perc</em>{% else %}<em>{{ g.minutes }} perc</em>{% endif %}</span></a></li>{% endfor %}
+    </ol>
+    {% if a.alsoItems.length %}<p class="ga-also">Ide is tartozik: {% for g in a.alsoItems %}<a href="{{ g.url }}">{{ g.title }}</a>{% endfor %}</p>{% endif %}
+    {% if a.page %}<a class="ga-more" href="{{ a.url }}">Az útvonal saját oldala</a>{% endif %}
+  </section>
+{% endfor %}
 </div>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI útmutatók","url":"{{ site.url }}/utmutatok/","inLanguage":"hu"}</script>
