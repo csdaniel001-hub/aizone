@@ -89,3 +89,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1200
     height: 896
+  - src: /assets/samples/mesekonyv-tuske-2-gemini.webp
+    thumb: /assets/samples/mesekonyv-tuske-2-gemini-s.webp
+    alt: "Ugyanaz a sün a következő oldalon: az esőben esernyőként tartja a feje fölé a nagy narancssárga juharlevelet"
+    tool: Gemini
+    note: "a következő oldal ugyanabban a beszélgetésben, csak a jelenet változott"
+    width: 1200
+    height: 896

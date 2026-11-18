@@ -1,0 +1,89 @@
+title: Falikép nyomtatásra, a szobád színeihez
+seo_title: 'Falikép AI-jal: poszter nyomtatásra a szobádhoz'
+summary: "Saját falikép vagy poszter, amely a szoba színeihez és stílusához illik, nyomtatható arányban, egyenes, keret nélküli képként, hogy jól mutasson a falon."
+category: kepgeneralas
+ratio: "2:3"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [falikép, poszter, lakberendezés, nyomtatható, wall art]
+published: "2026-11-19"
+published_at: "2026-11-19T00:55:00"
+updated: "2026-11-19"
+prompt: |
+  Falikép nyomtatásra: maga a kép, egyenesen, keret, fal és szoba nélkül.
+
+  A KÉP TÉMÁJA: [TÉMA]
+  A STÍLUS: [STÍLUS]
+  A SZOBA, AHOVA KERÜL (színek, anyagok, hangulat): [SZOBA]
+  A FŐ SZÍNEK: [SZÍNEK]
+
+  SZABÁLYOK
+  - A kép kitölti a teljes felületet, a széleken nincs keret, passzpartu vagy fehér sáv.
+  - Egy erős fő motívum, sok levegővel körülötte; messziről is olvasható, közelről is van mit nézni.
+  - A színek a megadott palettából jönnek, legfeljebb négy fő színnel.
+  - A fontos részletek ne kerüljenek a szélek közelébe, mert keretezéskor és vágáskor elvesznek.
+  - Egyenes, szemből nézett kép, nem fotó egy falon lógó képről.
+
+  NE LEGYEN A KÉPEN: felirat, aláírás, vízjel, keret, szoba, ember.
+prompt_en: |
+  Wall art for printing: the artwork itself, straight on, with no frame, wall or room.
+
+  SUBJECT: [TÉMA]
+  STYLE: [STÍLUS]
+  THE ROOM IT GOES IN (colors, materials, mood): [SZOBA]
+  MAIN COLORS: [SZÍNEK]
+
+  RULES
+  - The artwork fills the entire canvas edge to edge.
+  - One strong focal motif with plenty of breathing room; readable from afar, rewarding up close.
+  - Colors come from the given palette, at most four main colors.
+  - Important details stay away from the edges, so nothing is lost when framing or trimming.
+  - Flat, straight-on artwork, not a photo of a framed picture on a wall.
+
+  --no text, signature, watermark, frame, mat, border, room, wall, people
+fields_en:
+  - field: "TÉMA"
+    label: "Subject"
+    value: "rolling hills of a vineyard at dusk, with a single walnut tree on the top of a hill"
+  - field: "STÍLUS"
+    label: "Style"
+    value: "minimalist risograph print look, flat color layers, fine grain texture"
+  - field: "SZOBA"
+    label: "Room"
+    value: "a calm living room with oak furniture, a sage green sofa and white walls"
+  - field: "SZÍNEK"
+    label: "Main colors"
+    value: "sage green, muted terracotta orange, warm sand and dark olive"
+example_input:
+  - field: TÉMA
+    value: "dombos szőlőhegy alkonyatkor, egy domb tetején egyetlen diófa"
+  - field: STÍLUS
+    value: "minimalista, riso-nyomat hatású, sík színrétegek, finom szemcsés textúra"
+  - field: SZOBA
+    value: "nyugodt nappali tölgyfa bútorokkal, zsályazöld kanapéval, fehér falakkal"
+  - field: SZÍNEK
+    value: "zsályazöld, tompa téglanarancs, meleg homokszín és sötét olíva"
+why: |
+  A falikép a szobához készül, nem önmagában: ezért a prompt bekéri a bútorok és a falak színét, és legfeljebb négy fő színt enged. Így a kép a szoba része lesz, nem egy idegen színfolt.
+
+  A „ne legyen keret és szoba” szabály azért kell, mert a generátorok szívesen készítenek „bemutatófotót” egy falon lógó képről, amit nem lehet kinyomtatni.
+pitfalls:
+  - "A generált kép felbontása nagy méretű nyomtatáshoz kevés. Egy A4-es, éles nyomathoz nagyjából 2500 × 3500 pixel kell, ezért nyomtatás előtt nagyítsd fel (upscale)."
+  - "Az arány döntse el a keretet: a 2:3-as kép jó a 20 × 30-as vagy 40 × 60-as kerethez. A4-es vagy A3-as kerethez kicsit le kell vágni a széléből."
+  - "Ha el szeretnéd adni a képet, nézd meg az eszköz felhasználási feltételeit, és ne másold egy élő művész felismerhető stílusát."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Készíts egy párt is: „ugyanebben a stílusban és színekkel egy második kép, amely mellé kerül: …”. Két-három összeillő kép a falon jobban mutat, mint egy."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 2:3. A négy változat közül válaszd azt, amelyiknél a fő motívum nem ér a széléhez."
+follow_ups:
+  - "Készíts mellé két hozzáillő képet ugyanebben a stílusban: egy szőlőfürtöt közelről és egy esti pincesort."
+  - "Ugyanez a kép, de fekvő, 3:2 arányban, a kanapé fölé."
+images:
+  - src: /assets/samples/falikep-szoloheg-gemini.webp
+    thumb: /assets/samples/falikep-szoloheg-gemini-s.webp
+    alt: "Riso-nyomat hatású falikép: zsályazöld szőlősorok dombokon alkonyatkor, a domb tetején egyetlen sötét olívazöld diófa, téglanarancs ég"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 848
+    height: 1264

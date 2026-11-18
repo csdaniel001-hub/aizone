@@ -1,0 +1,89 @@
+title: Esküvői meghívó és menükártya díszítése
+seo_title: 'Esküvői meghívó AI-jal: díszítés üres szöveghellyel'
+summary: "Esküvői meghívó vagy menükártya díszkerete a saját színeitekkel és virágaitokkal, üres közepével, amelybe utólag Canvában vagy Wordben írjátok a szöveget."
+category: kepgeneralas
+ratio: "5:7"
+level: kezdo
+tools: [chatgpt, gemini, midjourney]
+tags: [esküvő, meghívó, menükártya, nyomtatható, akvarell]
+published: "2026-11-19"
+published_at: "2026-11-19T00:50:00"
+updated: "2026-11-19"
+prompt: |
+  Esküvői papíráru díszítése: egy álló lap, felülnézetből, középen üres hellyel a szövegnek.
+
+  A STÍLUS: [STÍLUS]
+  VIRÁGOK ÉS MOTÍVUMOK: [MOTÍVUMOK]
+  SZÍNEK: [SZÍNEK]
+  A SZÖVEGHELY: [SZÖVEGHELY]
+
+  SZABÁLYOK
+  - A díszítés csak a lap széleit és sarkait foglalja el; a szöveghely egyszínű, nyugodt, mintázat nélkül.
+  - A szöveghely elég nagy, hogy elférjen benne öt-hat sor szöveg jól olvasható méretben.
+  - Elegáns, levegős kompozíció, nem zsúfolt.
+  - Egyenes felülnézet, árnyék, asztal és perspektíva nélkül, hogy nyomtatható legyen.
+  - A lap háttere törtfehér vagy halvány krém, mint egy jó minőségű papír.
+
+  NE LEGYEN A KÉPEN: felirat, betű, név, dátum, monogram, keret körüli asztal vagy tárgy.
+prompt_en: |
+  Wedding stationery decoration: a portrait page, flat top-down view, with an empty area in the middle for text.
+
+  STYLE: [STÍLUS]
+  FLOWERS AND MOTIFS: [MOTÍVUMOK]
+  COLORS: [SZÍNEK]
+  TEXT AREA: [SZÖVEGHELY]
+
+  RULES
+  - Decoration only along the edges and corners; the text area is plain, calm and free of pattern.
+  - The text area is large enough for five or six lines of readable text.
+  - Elegant, airy composition, not crowded.
+  - Perfectly straight top-down view, flat graphic, ready to print.
+  - Off-white or very pale cream page, like high-quality paper.
+
+  --no text, letters, names, dates, monogram, table, shadow, perspective
+fields_en:
+  - field: "STÍLUS"
+    label: "Style"
+    value: "delicate watercolor, loose brushstrokes, a few thin gold lines"
+  - field: "MOTÍVUMOK"
+    label: "Flowers and motifs"
+    value: "eucalyptus branches, white anemones, small olive branches"
+  - field: "SZÍNEK"
+    label: "Colors"
+    value: "sage green, white, soft grey and a touch of gold"
+  - field: "SZÖVEGHELY"
+    label: "Text area"
+    value: "a large empty oval in the center, framed by branches at the top and the bottom"
+example_input:
+  - field: STÍLUS
+    value: "finom akvarell, laza ecsetvonások, néhány vékony arany vonal"
+  - field: MOTÍVUMOK
+    value: "eukaliptuszágak, fehér szellőrózsák, kis olajágak"
+  - field: SZÍNEK
+    value: "zsályazöld, fehér, lágy szürke és egy kevés arany"
+  - field: SZÖVEGHELY
+    value: "középen nagy, üres ovális terület, fent és lent ágakkal keretezve"
+why: |
+  Az AI-generátorok a magyar ékezetes betűket gyakran elrontják, ezért a meghívó szövegét nem érdemes a képre íratni. Ez a prompt csak a díszítést készíti el, a szöveghelyet szándékosan üresen hagyja; a neveket, a dátumot és a helyszínt utólag írjátok bele, saját betűtípussal.
+
+  A díszítés így többször is felhasználható: ugyanabból a képből lesz meghívó, menükártya, ültetőkártya és köszönőkártya.
+pitfalls:
+  - "Nyomtatás előtt nagyítsd fel a képet (upscale), mert a generált felbontás egy A5-ös meghívóhoz általában kevés."
+  - "A képernyőn látott színek nyomtatva eltérhetnek, különösen az arany. Rendelés előtt kérj próbanyomatot a nyomdától."
+  - "Egy szép, olvasható betűtípus legalább annyit számít, mint a díszítés. A szövegnél maradj egy-két betűtípusnál."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Ha tetszik a díszítés, kérj belőle fekvő változatot is ugyanabban a stílusban: „ugyanez, fekvő menükártyára, a szöveghely a jobb kétharmadon”."
+  - tool: Midjourney
+    tip: "Angol változat, --ar 5:7. Ha a közép nem marad üres, írd a végére: „large empty negative space in the center”."
+follow_ups:
+  - "Ugyanebben a stílusban készíts egy kicsi, fekvő ültetőkártyát, egy ággal a bal felső sarokban."
+  - "Írd meg nekem a meghívó szövegét is: [NEVEK, DÁTUM, HELYSZÍN, RSVP]."
+images:
+  - src: /assets/samples/eskuvoi-meghivo-gemini.webp
+    thumb: /assets/samples/eskuvoi-meghivo-gemini-s.webp
+    alt: "Akvarelles esküvői meghívó díszítése: eukaliptuszágak, fehér szellőrózsák és vékony arany vonalak fent és lent, középen üres ovális hely a szövegnek"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 864
+    height: 1216

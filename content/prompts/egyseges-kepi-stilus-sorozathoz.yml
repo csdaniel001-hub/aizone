@@ -1,0 +1,97 @@
+title: Egységes képi stílus egy egész képsorozathoz
+seo_title: 'Egységes képstílus AI-jal: illusztrációsorozat'
+summary: "Rögzített stílusblokk színkódokkal, technikával, fénnyel és nézőponttal, amivel blogod, posztjaid vagy webshopod minden képe ugyanabból a világból jön."
+category: kepgeneralas
+ratio: "4:3"
+level: profi
+tools: [chatgpt, gemini, midjourney]
+tags: [stílus, arculat, illusztráció, sorozat, blog]
+published: "2026-11-19"
+published_at: "2026-11-19T00:50:00"
+updated: "2026-11-19"
+prompt: |
+  Illusztráció egy képsorozatból. A STÍLUS blokk minden képnél szó szerint ugyanaz, csak a TÉMA változik.
+
+  STÍLUS
+  - A sorozat célja és felülete: [SOROZAT]
+  - Színpaletta (csak ezek a színek): [SZÍNPALETTA]
+  - Anyag és technika: [TECHNIKA]
+  - Fény és nézőpont: [FÉNY ÉS NÉZŐPONT]
+  - Állandó szabályok: egyetlen fő tárgy a kép közepén, egyszerű, egyszínű háttér a palettából, egyforma méretarány a sorozat minden képén, sok üres hely.
+
+  TÉMA EZEN A KÉPEN: [TÉMA]
+
+  NE LEGYEN A KÉPEN: felirat, betű, logó, ember arca, a palettán kívüli élénk szín.
+prompt_en: |
+  Illustration from an image series. The STYLE block is identical for every image; only the SUBJECT changes.
+
+  STYLE
+  - Purpose and placement of the series: [SOROZAT]
+  - Color palette (only these colors): [SZÍNPALETTA]
+  - Material and technique: [TECHNIKA]
+  - Light and viewpoint: [FÉNY ÉS NÉZŐPONT]
+  - Fixed rules: a single main object centered, a simple solid background taken from the palette, the same scale across the whole series, generous empty space.
+
+  SUBJECT IN THIS IMAGE: [TÉMA]
+
+  Colors strictly limited to the palette.
+
+  --no text, letters, logo, faces
+fields_en:
+  - field: "SOROZAT"
+    label: "Series"
+    value: "header illustrations for a bakery's blog and Instagram posts"
+  - field: "SZÍNPALETTA"
+    label: "Color palette"
+    value: "mustard yellow #E1A33B, deep green #2F5D50, off-white #F2EDE4, charcoal #333333"
+  - field: "TECHNIKA"
+    label: "Technique"
+    value: "layered paper cut-out look, slightly uneven hand-cut edges, subtle paper texture, soft shadows between the layers"
+  - field: "FÉNY ÉS NÉZŐPONT"
+    label: "Light and viewpoint"
+    value: "soft light from the top left, straight side view at table height"
+  - field: "TÉMA"
+    label: "Subject"
+    value: "a round loaf of sourdough bread in a woven basket"
+example_input:
+  - field: SOROZAT
+    value: "egy pékség blogjának és Instagram-posztjainak fejlécképei"
+  - field: SZÍNPALETTA
+    value: "mustársárga #E1A33B, mély zöld #2F5D50, törtfehér #F2EDE4, szénszürke #333333"
+  - field: TECHNIKA
+    value: "rétegzett papírkivágás hatás, kissé egyenetlen, kézzel vágott szélek, finom papírtextúra, lágy árnyék a rétegek között"
+  - field: FÉNY ÉS NÉZŐPONT
+    value: "lágy fény balról felülről, egyenes oldalnézet asztalmagasságból"
+  - field: TÉMA
+    value: "egy kerek kovászos kenyér fonott kosárban"
+why: |
+  Egy-egy szép AI-kép könnyen sikerül, az igazi munka az, hogy a tizedik kép is a sorozat része legyen. A prompt ezért kettéválik: a stílusblokk rögzített, csak a téma változik. A színkódok és az állandó szabályok (egy tárgy, egyszínű háttér, ugyanaz a méretarány) tartják egyben a sorozatot.
+
+  Ez a prompt egy saját képi arculat alapja: ha egyszer jól beállítottad, a következő képeknél már csak a TÉMA mezőt írod át.
+pitfalls:
+  - "A generátorok nem tartják pontosan a színkódokat, inkább a színek hangulatát. Ha egységes szín kell, utólag egy képszerkesztőben igazítsd a hátteret a pontos kódra."
+  - "Ne másold egy élő illusztrátor felismerhető stílusát, és a nevét se írd a promptba. Írd le inkább a technikát és az anyagot."
+  - "Az első három kép után nézd meg őket egymás mellett. Ha valamelyik kilóg, a stílusblokkot pontosítsd, ne a témát."
+tool_tips:
+  - tool: ChatGPT és Gemini
+    tip: "Maradj ugyanabban a beszélgetésben, és az első jó képet töltsd vissza mintaként a következőkhöz."
+  - tool: Midjourney
+    tip: "Az első jó kép linkjét add meg stílusreferenciaként (--sref), és a stílusblokkot ugyanúgy hagyd benne."
+follow_ups:
+  - "Ugyanebben a stílusban: egy gőzölgő csésze kávé, egy szelet kakaós csiga, egy sodrófa és liszt."
+  - "Írj nekem egy táblázatot a sorozat következő tíz képének témájával, a blog cikkeihez igazítva: [CIKKCÍMEK]."
+images:
+  - src: /assets/samples/stilus-kenyer-gemini.webp
+    thumb: /assets/samples/stilus-kenyer-gemini-s.webp
+    alt: "Papírkivágás hatású illusztráció mély zöld háttéren: kerek kovászos kenyér fonott kosárban, mustársárga és törtfehér rétegekkel"
+    tool: Gemini
+    note: "a prompt példakitöltésével készült"
+    width: 1200
+    height: 896
+  - src: /assets/samples/stilus-kave-gemini.webp
+    thumb: /assets/samples/stilus-kave-gemini-s.webp
+    alt: "Ugyanabban a papírkivágás stílusban: gőzölgő mustársárga kávéscsésze csészealjon, mély zöld háttéren"
+    tool: Gemini
+    note: "ugyanaz a stílusblokk, csak a téma változott"
+    width: 1200
+    height: 896
