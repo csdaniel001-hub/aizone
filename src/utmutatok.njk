@@ -25,7 +25,11 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
   'promptiras-alapok': { src: '/assets/figurak/utmutato-alapok', w: 420, h: 1262, sm: 260, fit: 'fig' },
   'kepgeneralas': { src: '/assets/utmutatok/tema-kepgeneralas', w: 800, h: 600, sm: 420, fit: 'photo' }
 } %}
-<p class="sec-no sec-no--row hub-label"><b>/ 02</b><span>Témák és olvasási útvonalak</span><i></i></p>
+<section class="gl-new" aria-label="Legfrissebb útmutatók">
+  <p class="sec-no sec-no--row hub-label"><b>/ 02</b><span>Legfrissebb</span><i></i></p>
+  <ul class="gl-row">{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><span class="gl-tag">{{ 'Legújabb' if loop.first else (g.date | huDate) }}</span><strong>{{ g.title.split(':')[0] }}</strong><em>{{ g.area.title }}, {{ g.minutes }} perc</em></a></li>{% endfor %}</ul>
+</section>
+<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Témák és olvasási útvonalak</span><i></i></p>
 <section class="bt-wrap" aria-label="Témák és olvasási útvonalak">
   <div class="bt">
   {% for a in library.guideAreas %}
@@ -35,7 +39,7 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
       {% set img = imgs[a.slug] %}
       <div class="bt-art{% if img %} has-img{% endif %}" aria-hidden="true">{% if img %}<img class="is-{{ img.fit }}" src="{{ img.src }}-k.webp" srcset="{{ img.src }}-k.webp {{ img.sm }}w, {{ img.src }}.webp {{ img.w }}w" sizes="(max-width: 640px) 90vw, 260px" alt="" width="{{ img.w }}" height="{{ img.h }}" loading="lazy" decoding="async">{% else %}<span>Kép helye</span>{% endif %}</div>
       <div class="bt-body">
-        <p class="bt-code"><span>Modul {{ '0' ~ loop.index }}</span>{% if 'bt--hero' in v %}<b>Kezdd itt</b>{% endif %}</p>
+        {% if 'bt--hero' in v %}<p class="bt-code"><b>Kezdd itt</b></p>{% endif %}
         <h2 id="bt-{{ a.slug }}">{{ a.title }}</h2>
         <p class="bt-short">{{ a.short }}</p>
         <div class="bt-meter" aria-hidden="true"><span class="bt-seg">{% for g in a.items %}<i></i>{% endfor %}</span><span class="bt-num"><b>{{ a.items.length }}</b> útmutató</span><span class="bt-num"><b>{{ mins }}</b> perc</span></div>
@@ -50,9 +54,13 @@ description: "Közérthető magyar útmutatók az AI használatához: hogyan ír
   </div>
 </section>
 {{ ui.adslot('list_top', library.ads, site.url, 'page', '') }}
-<p class="sec-no sec-no--row hub-label"><b>/ 03</b><span>Legfrissebb</span><i></i></p>
-<div class="cards nw-cards">
-  {% for g in library.guides | limit(3) %}{{ ui.guidecard(g, loop.first) }}{% endfor %}
-</div>
+<section class="ga-all" id="minden-utmutato" aria-labelledby="ga-all-h">
+  <p class="sec-no sec-no--row hub-label"><b>/ 04</b><span id="ga-all-h">Minden útmutató, a legújabbal kezdve</span><i></i></p>
+  <ol class="ga-all-list" data-more-list>
+    {% for g in library.guides %}<li{% if loop.index > 9 %} data-more-item{% endif %}><a href="{{ g.url }}"><span class="ga-all-d"><time datetime="{{ g.date }}">{{ g.date | huDate }}</time></span><strong>{{ g.title }}</strong><span class="ga-all-m">{{ g.area.title }}, {{ g.minutes }} perc</span></a></li>{% endfor %}
+  </ol>
+  {% if library.guides.length > 9 %}<p class="ga-all-more"><button type="button" class="ga-more-btn" data-more-btn hidden>Továbbiak betöltése <span>({{ library.guides.length - 9 }})</span></button></p>
+  <script>(function(){var b=document.querySelector('[data-more-btn]'),it=[].slice.call(document.querySelectorAll('[data-more-item]'));if(!b||!it.length)return;var step=9;it.forEach(function(e){e.hidden=true});b.hidden=false;function upd(){var left=it.filter(function(e){return e.hidden}).length;if(!left){b.parentNode.removeChild(b);return}b.querySelector('span').textContent='('+left+')'}b.addEventListener('click',function(){var shown=0,first=null;it.forEach(function(e){if(e.hidden&&shown<step){e.hidden=false;shown++;if(!first)first=e}});upd();if(first){var a=first.querySelector('a');if(a)a.focus({preventScroll:true})}});upd()})()</script>{% endif %}
+</section>
 {{ ui.adslot('content_bottom', library.ads, site.url, 'page', '') }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI útmutatók","url":"{{ site.url }}/utmutatok/","inLanguage":"hu"}</script>
