@@ -95,9 +95,9 @@
   var panel = el('section', 'zoni-panel');
   panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Zoni, a promptkereső segéd'); panel.hidden = true;
   panel.innerHTML =
-    '<div class="zoni-avatar" aria-hidden="true"></div><header class="zoni-head"><div><strong>Zoni</strong><span>Promptkereső segéd</span></div><button type="button" class="zoni-x" aria-label="Bezárás">×</button></header>' +
+    '<div class="zoni-avatar" aria-hidden="true"></div><header class="zoni-head"><span class="zoni-mini zoni-mini--head" aria-hidden="true" style="background-image:url(&quot;' + IMG('zoni-fej.webp') + '&quot;)"></span><div><strong>Zoni</strong><span>Promptkereső segéd</span></div><button type="button" class="zoni-x" aria-label="Bezárás"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>' +
     '<div class="zoni-log" aria-live="polite"></div>' +
-    '<form class="zoni-form"><label class="sr-only" for="zoni-q">Miben segíthetek?</label><input id="zoni-q" type="text" autocomplete="off" maxlength="120" placeholder="Például: születésnapi köszöntő anyának"><button type="submit" aria-label="Küldés">➤</button></form>' +
+    '<form class="zoni-form"><label class="sr-only" for="zoni-q">Miben segíthetek?</label><input id="zoni-q" type="text" autocomplete="off" maxlength="120" placeholder="Például: születésnapi köszöntő anyának"><button type="submit" aria-label="Küldés"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3.4 20.4 21 12 3.4 3.6l.1 6.5L15 12l-11.5 1.9z" fill="currentColor"/></svg></button></form>' +
     '<a class="zoni-big" href="/kerdezd-zonit/">Nagyobb ablakban</a><p class="zoni-note">Zoni nem mesterséges intelligencia: az oldal promptjai és útmutatói között keres, és amit beírsz, az nem megy el sehova.</p>';
 
 
@@ -118,11 +118,15 @@
     if (!a[2] && a[1]) animTimer = setTimeout(function () { play('rest'); }, reduce ? 1600 : a[1] + 150);
   }
   var log = panel.querySelector('.zoni-log');
-  var say = function (html, who) { var b = el('div', 'zoni-msg zoni-msg--' + (who || 'bot'), html); log.appendChild(b); log.scrollTop = log.scrollHeight; return b; };
+  var say = function (html, who) {
+    var b = el('div', 'zoni-msg zoni-msg--' + (who || 'bot'), html), row = b;
+    if (!who) { row = el('div', 'zoni-row'); var m = el('span', 'zoni-mini'); m.setAttribute('aria-hidden', 'true'); m.style.backgroundImage = 'url("' + IMG('zoni-fej.webp') + '")'; row.appendChild(m); row.appendChild(b); }
+    log.appendChild(row); log.scrollTop = log.scrollHeight; return row;
+  };
   var linkHtml = function (l) { return '<a class="zoni-link" href="' + l[0] + '">' + esc(l[1]) + '</a>'; };
   var resultsHtml = function (rs) {
     return '<ul class="zoni-res">' + rs.map(function (r) {
-      return '<li><a href="' + r.o.u + '"><span class="zoni-kind">' + (r.g ? 'Útmutató' : esc(r.o.c) + (r.o.i ? ' · mintaképpel' : '')) + '</span><b>' + esc(r.o.t) + '</b></a></li>';
+      return '<li><a href="' + r.o.u + '"><span class="zoni-res-t"><span class="zoni-kind">' + (r.g ? 'Útmutató' : esc(r.o.c) + (r.o.i ? ' · mintaképpel' : '')) + '</span><b>' + esc(r.o.t) + '</b></span><span class="zoni-go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>';
     }).join('') + '</ul>';
   };
   function chips() {
