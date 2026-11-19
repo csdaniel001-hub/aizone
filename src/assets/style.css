@@ -935,7 +935,7 @@ h1{letter-spacing:-.025em}
 .pitch h1{font-size:clamp(2.1rem,3.5vw,3.3rem);line-height:1}
 @media (max-width:700px){[data-theme=light] .pitch-actions .btn:not(.btn--primary){box-shadow:none;background:none}.pitch h1{font-size:2.3rem}}
 /* ===== a minta szerkezete: hajszálvonalak, számozott szakaszok, fekete sáv füllel és számokkal, kártyák, narancs zárás ===== */
-main{counter-reset:sec 3}
+main{counter-reset:sec 4}
 .section--ruled{counter-increment:sec;margin-top:3.2rem;padding-top:1.4rem}
 .section--ruled::before{display:none}
 .section-head{align-items:flex-end}
@@ -2735,3 +2735,36 @@ main:has(.hub-hero){counter-reset:sec 1}
 /* Mobilon nyitott ablaknál a kerek gomb eltűnik (az ablakon van bezárás), az ablak lejjebb kerül, hogy Zoni ne lógjon a fejlécbe */
 @media (max-width:600px){.zoni-btn.is-open{display:none}.zoni-panel:not(.zoni-panel--page){bottom:.8rem;max-height:calc(100dvh - 11rem)}}
 .zoni-panel:not(.zoni-panel--page)>.zoni-avatar{top:-62px;z-index:2}
+
+/* Főoldal: lapozható útmutatólista */
+.gp{margin-top:2.6rem}
+.gp-title{margin:0 0 .9rem;font:800 .78rem/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:#8D8F9B}
+.gp-list li[hidden]{display:none}
+.gp-nav{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;margin-top:1.4rem}
+.gp-b{min-width:2.6rem;height:2.6rem;padding:0 .7rem;border:1px solid rgba(14,16,26,.18);background:#fff;color:var(--strong);font:700 .95rem/1 var(--display);cursor:pointer}
+.gp-b:hover{border-color:#EC5800;color:#EC5800}
+.gp-b.is-on{background:#16171D;border-color:#16171D;color:#fff}
+.gp-b.is-off{opacity:.35;cursor:default}
+.gp-b:focus-visible{outline:2px solid #EC5800;outline-offset:2px}
+@media (max-width:480px){.gp-nav{gap:.25rem}.gp-b{min-width:2.25rem;height:2.4rem;padding:0 .4rem;font-size:.88rem}}
+
+/* Főoldal: Most az AIZone-on */
+.now{margin:2.8rem 0 0}
+.now-title{margin:0 0 1.1rem}
+.now-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+.now-col{border-top:3px solid #16171D;padding-top:.8rem}
+.now-col--news{border-top-color:#EC5800}
+.now-head{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;margin-bottom:.3rem}
+.now-head h3{margin:0;font:800 1.05rem/1.2 var(--display);color:var(--strong);text-transform:uppercase;letter-spacing:.02em}
+.now-head a{font-size:.8rem;font-weight:700;color:#EC5800;white-space:nowrap;text-decoration:none}
+.now-head a:hover{text-decoration:underline}
+.now-col ul{list-style:none;margin:0;padding:0}
+.now-col li a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(14,16,26,.1);text-decoration:none;color:var(--text)}
+.now-col li:last-child a{border-bottom:0}
+.now-col time{display:block;font:700 .66rem/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;color:#8D8F9B;margin-bottom:.3rem}
+.now-col strong{display:block;font:700 .98rem/1.3 var(--display);color:var(--strong)}
+.now-col li a:hover strong{color:#EC5800}
+.now-col li a:focus-visible{outline:2px solid #EC5800;outline-offset:2px}
+@media (max-width:900px){.now-cols{grid-template-columns:1fr;gap:1.8rem}}
+
+.closer{counter-increment:sec}.sec-ctr::before{content:"/ " counter(sec,decimal-leading-zero)}

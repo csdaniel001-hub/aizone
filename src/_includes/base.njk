@@ -55,13 +55,13 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
         {% for h in hubs %}<li><a class="side-hub{% if h.featured %} side-hub--feat{% endif %}" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
         <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge">{{ library.prompts.length }}</span></a></li>
+        <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
+        <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI hírek</a></li>
         <li><a href="/kepgaleria/"{% if page.url == '/kepgaleria/' %} aria-current="page"{% endif %}>{{ ui.icon('image') }}Képgaléria</a></li>
         <li><a href="/munkafolyamatok/"{% if '/munkafolyamatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('flow') }}Munkafolyamatok</a></li>
         <li><a href="/gyujtemenyek/"{% if '/gyujtemenyek/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('users') }}Kinek mi való?</a></li>
         <li class="side-zoni"><a class="side-zoni-link" href="/kerdezd-zonit/"{% if page.url == '/kerdezd-zonit/' %} aria-current="page"{% endif %}><span class="side-zoni-face" aria-hidden="true"></span><span class="side-zoni-txt"><b>Kérdezd Zonit</b><small>Megkeresi a promptot</small></span></a></li>
-        <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
         <li><a href="/ai-szotar/"{% if page.url == '/ai-szotar/' %} aria-current="page"{% endif %}>{{ ui.icon('tag') }}AI-szótár</a></li>
-        <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI hírek</a></li>
         <li><a href="/geekzone/"{% if page.url == '/geekzone/' %} aria-current="page"{% endif %}>{{ ui.icon('gamepad') }}Geekzone<span class="badge badge--hot">új</span></a></li>
         <li><a class="side-sub" href="/geekzone/#gz-galeria">{{ ui.icon('image') }}Anime galéria</a></li>
       </ul>
