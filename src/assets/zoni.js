@@ -184,6 +184,16 @@
   window.zoniAsk = function (q) { if (!pageMode) open(true); ask(q); };
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-zoni-q]'); if (b) { e.preventDefault(); window.zoniAsk(b.getAttribute('data-zoni-q')); } });
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-zoni-focus]'); if (b) { e.preventDefault(); var i = panel.querySelector('input'); i.focus(); panel.scrollIntoView({ behavior: 'smooth', block: 'center' }); play('wave'); } });
+  // „Mutasd, mit tud”: egy véletlen példakérdést tesz fel, ami látható választ ad
+  var lastDemo = -1;
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-zoni-demo]'); if (!b) return;
+    e.preventDefault();
+    var qs = [].slice.call(document.querySelectorAll('.zoni-asks [data-zoni-q]')).map(function (x) { return x.getAttribute('data-zoni-q'); });
+    if (!qs.length) return;
+    var i; do { i = Math.floor(Math.random() * qs.length); } while (qs.length > 1 && i === lastDemo); lastDemo = i;
+    panel.scrollIntoView({ behavior: 'smooth', block: 'center' }); window.zoniAsk(qs[i]);
+  });
   var mount = function () {
     document.body.appendChild(panel); document.body.appendChild(btn);
     sync(); window.addEventListener('hashchange', function () { setTimeout(sync, 30); });
