@@ -32,7 +32,7 @@ operator_reg: ""
 # Adószám (cég vagy egyéni vállalkozó). Az adóazonosító jelet NE írd ide: az személyes azonosító.
 operator_tax: ""
 # A (kukac) írásmód a címgyűjtő robotok ellen véd; ha kattintható címet szeretnél, írd @ jellel.
-contact_email: "daniel.cs(kukac)aizone.hu"
+contact_email: "daniel.cs@aizone.hu"
 hosting_name: "Rackhost Zrt."
 hosting_address: "6722 Szeged, Tisza Lajos körút 41."
 hosting_email: "info@rackhost.hu"
