@@ -23,39 +23,65 @@
   var STOP = ' hogy egy az a es meg kell kellene akarok szeretnek szeretnem valami valamit amit ami nekem neki tudsz tudnal segits segiteni hogyan mit irj irni keszits keszitsd csinalj csinalni legyen lenne kerlek pls van nincs vagy de is mar most ehhez ahhoz hoz rol ban ben nak nek val vel prompt promptot ';
   var tokens = function (q) { return norm(q).split(' ').filter(function (w) { return w.length > 2 && STOP.indexOf(' ' + w + ' ') < 0; }); };
   // magyar ragok miatt szótő helyett szóeleji egyezés: "matricat" -> "matri"
-  var stem = function (w) { return w.length > 6 ? w.slice(0, w.length - 2) : w.length > 4 ? w.slice(0, 5) : w; };
+  // magyar toldalékok levágása (ékezet nélkül), hogy "logot", "meset", "kutyamrol" is találjon
+  var SUF = ['jaimat','aimat','eimet','ainak','einek','okat','eket','akat','unkat','unknak','nak','nek','bol','rol','tol','hoz','hez','ert','val','vel','ban','ben','nal','nel','ig','ba','be','ra','re','on','en','ot','at','et','ok','ek','ak','om','am','em','unk','ink','ja','je','os','as','es','t','m'];
+  var SYN = { kutya: 'kisallat', kutyam: 'kisallat', kutyus: 'kisallat', kutyusom: 'kisallat', macskam: 'kisallat', cicam: 'kisallat', macska: 'kisallat', cica: 'kisallat', haziallat: 'kisallat', allat: 'kisallat', dal: 'dal', zene: 'dal', song: 'dal', logo: 'logo', cv: 'oneletrajz', resume: 'oneletrajz', fb: 'facebook', insta: 'instagram', ig: 'instagram', email: 'level', mail: 'level', recept: 'recept', mese: 'mese', esti: 'mese', kep: 'kepgeneral', kepe: 'kepgeneral', kepet: 'kepgeneral', kepek: 'kepgeneral', foto: 'foto', ppt: 'prezentaci', powerpoint: 'prezentaci', diasor: 'prezentaci', slide: 'prezentaci' };
+  var stem = function (w) {
+    var changed = true;
+    while (changed && w.length > 3) {
+      if (SYN[w]) return SYN[w];
+      changed = false; for (var i = 0; i < SUF.length; i++) { var x = SUF[i]; if (w.length - x.length >= (x.length === 1 ? 3 : 4) && w.slice(-x.length) === x) { w = w.slice(0, -x.length); changed = true; break; } }
+    }
+    return SYN[w] || w;
+  };
+  // szóeleji egyezés, vagy hosszú közös eleje (összetett szavak: "felmondolevel" ~ "felmondas")
+  var match = function (word, t) {
+    if (word.indexOf(t) === 0) return 1;
+    if (t.length >= 5 && word.length >= 5) { var k = 0; while (k < t.length && k < word.length && t[k] === word[k]) k++; if (k >= 6 || (k >= 5 && k >= 0.75 * Math.min(t.length, word.length))) return 0.8; }
+    return 0;
+  };
 
+  var sw = function (txt) { var a = norm(txt).split(' ').filter(Boolean); return a.concat(a.map(stem)); };
   function search(q) {
-    var ts = tokens(q).map(stem); if (!ts.length) return [];
-    var score = function (o, fields) {
-      var sc = 0, hit = 0;
+    var ts = tokens(q).map(stem).filter(function (t, i, a) { return a.indexOf(t) === i; }); if (!ts.length) return [];
+    data.p.forEach(function (p) { if (!p._w) p._w = [[sw(p.t), 4], [sw(p.k), 3], [sw(p.c), 2], [sw(p.s), 1]]; });
+    data.g.forEach(function (g) { if (!g._w) g._w = [[sw(g.t), 3], [sw(g.s), 1]]; });
+    var all = data.p.concat(data.g), N = all.length;
+    // ritkasági súly: ami kevés promptban fordul elő, az jellemzőbb
+    var idf = {};
+    ts.forEach(function (t) {
+      var df = 0;
+      all.forEach(function (o) { if (o._w.some(function (f) { return f[0].some(function (w) { return match(w, t); }); })) df++; });
+      idf[t] = df ? Math.log(1 + N / df) : 0;
+    });
+    var top = ts.reduce(function (a, t) { return idf[t] > (idf[a] || 0) ? t : a; }, ts[0]);
+    var score = function (o) {
+      var sc = 0, hit = 0, tot = 0;
       ts.forEach(function (t) {
-        var got = 0;
-        fields.forEach(function (f) { var words = f[0]; for (var i = 0; i < words.length; i++) if (words[i].indexOf(t) === 0) { got = Math.max(got, f[1]); break; } });
-        if (got) { sc += got; hit++; }
+        var got = 0; tot += idf[t];
+        o._w.forEach(function (f) { var words = f[0]; for (var i = 0; i < words.length; i++) { var m = match(words[i], t); if (m) { got = Math.max(got, f[1] * m); break; } } });
+        if (got) { sc += got * idf[t]; hit += idf[t]; }
       });
-      return hit ? sc * hit / ts.length : 0;
+      var best = top && o._w[0][0].some ? o._w[0][0].some(function (w) { return match(w, top); }) : false;
+      return tot ? sc * (hit / tot) * (best ? 1.25 : 1) : 0;
     };
     var out = [];
-    data.p.forEach(function (p) {
-      if (!p._w) p._w = [[norm(p.t).split(' '), 4], [norm(p.k).split(' '), 3], [norm(p.c).split(' '), 2], [norm(p.s).split(' '), 1]];
-      var s = score(p, p._w); if (s > 1) out.push({ o: p, s: s, g: 0 });
-    });
-    data.g.forEach(function (g) {
-      if (!g._w) g._w = [[norm(g.t).split(' '), 3], [norm(g.s).split(' '), 1]];
-      var s = score(g, g._w) * 0.8; if (s > 1.5) out.push({ o: g, s: s, g: 1 });
-    });
-    return out.sort(function (a, b) { return b.s - a.s; }).slice(0, 4);
+    data.p.forEach(function (p) { var s = score(p); if (s > 3) out.push({ o: p, s: s, g: 0 }); });
+    data.g.forEach(function (g) { var s = score(g) * 0.8; if (s > 4) out.push({ o: g, s: s, g: 1 }); });
+    out.sort(function (a, b) { return b.s - a.s; });
+    // csak az élmezőny: ami a legjobbnak a felét sem éri el, az zaj
+    return out.filter(function (r) { return r.s >= out[0].s * 0.5; }).slice(0, 4);
   }
 
   // gyakori kérdések: előre megírt rövid válasz és egy hasznos link
   var FAQ = [
+    { k: /(mi az a prompt|mi a prompt|mit jelent a prompt|(jo|hatekony) prompt|promptot ir|irjak promptot|hogyan kezdjem|kezdo vagyok|most ismerkedem)/, a: 'A prompt az az utasítás, amit az AI-nak írsz. Minél pontosabban leírod, kinek, mit és milyen formában szeretnél, annál jobb választ kapsz. Nálunk kész, kitölthető promptok vannak, de a saját írásához is van útmutató.', l: ['/utmutatok/jo-prompt-irasa/', 'Hogyan írj jó promptot?'] },
     { k: /(melyik|legjobb|valasszak|valasszam).*(ai|chatgpt|gemini|claude|copilot)|(chatgpt|gemini|claude).*(vagy|vs|jobb)/, a: 'Hétköznapi feladatokra bármelyik jó, ami kéznél van: ChatGPT, Gemini, Claude vagy Copilot. Hosszabb szövegnél és elemzésnél érdemes kettőt is kipróbálni ugyanazzal a prompttal. Az útmutatónk segít dönteni.', l: ['/utmutatok/melyik-ai-t-valasszam/', 'Melyik AI-t válasszam?'] },
-    { k: /(ingyen|fizet|penz|ara |arak|kerul|elofizet)/, a: 'Az AIZone promptjai ingyenesek, regisztrálni sem kell. Másold ki, töltsd ki, és illeszd be abba az AI-ba, amit használsz. A legtöbb AI-eszköznek van ingyenes változata, a promptjaink azzal is működnek.', l: ['/promptok/', 'Böngészd a promptokat'] },
-    { k: /(kitolt|mezo|szogletes|zarojel|hogyan hasznal|hogy mukodik|mit csinaljak)/, a: 'A promptban a szögletes zárójeles részeket, például [TÉMA], cseréld ki a saját adataidra. A prompt oldalán ezt mezőkben is megteheted, a „Másolás” gomb már a kitöltött szöveget adja. Utána illeszd be a kedvenc AI-odba.', l: ['/utmutatok/jo-prompt-irasa/', 'Hogyan írj jó promptot?'] },
+    { k: /\b(ingyen\w*|fizetos|dijmentes|mennyibe kerul\w*|penzbe kerul\w*|elofizet\w*)\b/, a: 'Az AIZone promptjai ingyenesek, regisztrálni sem kell. Másold ki, töltsd ki, és illeszd be abba az AI-ba, amit használsz. A legtöbb AI-eszköznek van ingyenes változata, a promptjaink azzal is működnek.', l: ['/promptok/', 'Böngészd a promptokat'] },
+    { k: /(kitolt|mezo|szogletes|zarojel|hogyan hasznal|hogy mukodik|mit csinaljak|hogyan masol)/, a: 'A promptban a szögletes zárójeles részeket, például [TÉMA], cseréld ki a saját adataidra. A prompt oldalán ezt mezőkben is megteheted, a „Másolás” gomb már a kitöltött szöveget adja. Utána illeszd be a kedvenc AI-odba.', l: ['/utmutatok/jo-prompt-irasa/', 'Hogyan írj jó promptot?'] },
     { k: /(midjourney|angol)/, a: 'A képes promptoknál a prompt fölötti kapcsolóval angolra válthatsz. A Midjourney-hez ez kell: az angol változat egy sorba fűzi a szöveget, és a végére teszi a --no és --ar paramétereket.', l: ['/utmutatok/magyarul-vagy-angolul/', 'Magyarul vagy angolul?'] },
     { k: /(nem jo|rossz valasz|hulyeseg|teved|hibas)/, a: 'Ez gyakori. Kérj javítást konkrétan (mi rossz, mi legyen helyette), vagy kezdj új beszélgetést pontosabb adatokkal. A tényeket mindig ellenőrizd.', l: ['/utmutatok/ha-az-elso-valasz-nem-jo/', 'Ha az első válasz nem jó'] },
-    { k: /(adat|jelszo|szemelyes|biztonsag|titok)/, a: 'Jelszót, bankkártyaszámot, személyi számot és más érzékeny adatot ne írj be egyik AI-ba sem. A promptjaink úgy készültek, hogy név helyett monogram vagy leírás is elég legyen.', l: ['/utmutatok/mit-ne-irj-be-az-ai-ba/', 'Mit ne írj be az AI-ba?'] }
+    { k: /(szemelyes adat|jelszo|adatvedelem|mit ne irj|milyen adatot|biztonsagos|bizalmas)/, a: 'Jelszót, bankkártyaszámot, személyi számot és más érzékeny adatot ne írj be egyik AI-ba sem. A promptjaink úgy készültek, hogy név helyett monogram vagy leírás is elég legyen.', l: ['/utmutatok/mit-ne-irj-be-az-ai-ba/', 'Mit ne írj be az AI-ba?'] }
   ];
 
   var CHIPS = [
@@ -122,7 +148,7 @@
         var rs = search(q);
         if (f) { say(esc(f.a) + '<br>' + linkHtml(f.l)); play('happy'); return; }
         if (rs.length) { say('Ezeket találtam neked:' + resultsHtml(rs)); play('happy'); }
-        else { play('shrug'); say('Erre most nem találtam pontos promptot. Írd le másképp, egy-két kulcsszóval (például „hirdetés”, „matrica”, „óravázlat”), vagy nézz körül itt:<br>' + linkHtml(['/promptok/', 'Promptkönyvtár'])); }
+        else { play('shrug'); say('Erre most nem találtam promptot. Írd le másképp, egy-két kulcsszóval (például „hirdetés”, „matrica”, „óravázlat”).<p class="zoni-sub">Általános kérdésekre (tények, számolás, tanács) nem tudok válaszolni, mert nem vagyok AI: csak az oldal promptjai és útmutatói között keresek. Ilyet kérdezz közvetlenül a ChatGPT-től vagy a Geminitől.</p>' + linkHtml(['/promptok/', 'Promptkönyvtár'])); }
       }, 900);
     }).catch(function () { typing.remove(); say('Most nem sikerült betölteni a keresőt. Próbáld újra egy kicsit később.'); });
   }
