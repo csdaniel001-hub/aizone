@@ -142,7 +142,8 @@ export default function () {
   // Evergreen guides: newest first; "related" lists prompt slugs shown under the article.
   const guides = loadDir('guides')
     .map((g) => ({ ...g, url: `/utmutatok/${g.slug}/`, ...guideHtml(g), relatedPrompts: (g.related || []).map((s) => bySlug[s]).filter(Boolean) }))
-    .sort((x, y) => String(y.date).localeCompare(String(x.date)) || (x.order || 99) - (y.order || 99));
+    // azonos napon a később írt (nagyobb order) áll elöl
+    .sort((x, y) => String(y.date).localeCompare(String(x.date)) || (y.order || 0) - (x.order || 0));
 
   // Reading paths: every guide belongs to exactly one area (src/_data/guidePaths.js); the build fails otherwise.
   const guideBySlug = Object.fromEntries(guides.map((g) => [g.slug, g]));
