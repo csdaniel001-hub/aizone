@@ -100,7 +100,8 @@ export default function () {
   // so Markdown never turns part of a value (e.g. "gmail.com" in an obfuscated address) into a link.
   const dropEmpty = (s) => String(s || '').split('\n').filter((line) => ![...line.matchAll(/\{\{\s*(\w+)\?\s*\}\}/g)].some((m) => !settings[m[1]])).join('\n');
   const mark = (s) => s.replace(/\{\{\s*(\w+)\??\s*\}\}/g, (_, k) => `\u0001${k}\u0001`);
-  const fillHtml = (h) => h.replace(/\u0001(\w+)\u0001/g, (_, k) => (settings[k] ? esc(settings[k]) : 'KITÖLTENDŐ'));
+  // az e-mail-cím kattintható legyen
+  const fillHtml = (h) => h.replace(/\u0001(\w+)\u0001/g, (_, k) => (!settings[k] ? 'KITÖLTENDŐ' : /email$/.test(k) && /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(settings[k]) ? `<a href="mailto:${esc(settings[k])}">${esc(settings[k])}</a>` : esc(settings[k])));
   // Headings on text pages get an id (e.g. #szerzoi-jog) so other pages can link to a section.
   const headingIds = (h) => h.replace(/<h2>([^<]+)<\/h2>/g, (_, t) => `<h2 id="${fold(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${t}</h2>`);
   const renderPage = (body) => headingIds(fillHtml(md.render(mark(dropEmpty(body)))));
