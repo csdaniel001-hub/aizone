@@ -26,20 +26,35 @@ description: "Írd le, mire használnád az AI-t, és Zoni megkeresi a hozzá il
   <div id="zoni-oldal-chat" class="zh-chat"><noscript><p>Zoni működéséhez JavaScript kell. A promptokat a <a href="/promptok/">Promptkönyvtárban</a> is böngészheted.</p></noscript></div>
 </section>
 
-<section class="section">
-  <div class="section-head" data-label="Mire jó?"><h2>Egy segéd, <span class="h-dim">aki ismeri az összes promptunkat</span></h2></div>
-  <div class="zh-cards">
-    <article class="zh-card"><span class="zh-num">01</span><h3>Megtalálja a promptot</h3><p>Írd le a feladatot hétköznapi szavakkal. Zoni érti a toldalékokat és a szinonimákat, és a legjobb 3-4 találatot hozza.</p></article>
-    <article class="zh-card zh-card--feat"><span class="zh-num">02</span><h3>Rögtön válaszol</h3><p>A leggyakoribb kérdésekre kész választ ad: melyik AI-t válaszd, hogyan töltsd ki a promptot, mit ne írj be.</p></article>
-    <article class="zh-card"><span class="zh-num">03</span><h3>Semmit nem küld el</h3><p>Zoni a böngésződben keres, nem AI és nem szerver. Amit beírsz, az nálad marad.</p></article>
+<section class="zh-strip" aria-labelledby="zh-strip-cim">
+  <h2 id="zh-strip-cim" class="zh-strip-cim">Így dolgozik Zoni</h2>
+  <div class="zh-scenes">
+    <figure class="zh-scene">
+      <button type="button" class="zh-ask" data-zoni-q="Logót szeretnék a cégemnek">Logót szeretnék a cégemnek</button>
+      <img src="/assets/zoni/zoni-poz-happy.webp" alt="Zoni örömében felemeli mindkét kezét" width="151" height="220" loading="lazy">
+      <div class="zh-say"><span class="zh-say-kind">Talált egy promptot</span><b>Logóötletek vázlatszinten</b></div>
+      <figcaption><b>Megtalálja</b> a feladathoz illő promptot, akkor is, ha nem tudod a nevét.</figcaption>
+    </figure>
+    <figure class="zh-scene">
+      <button type="button" class="zh-ask" data-zoni-q="Melyik AI-t használjam?">Melyik AI-t használjam?</button>
+      <img src="/assets/zoni/zoni-poz-wave.webp" alt="Zoni barátságosan integet" width="151" height="220" loading="lazy">
+      <div class="zh-say">Hétköznapi feladatra bármelyik jó, ami kéznél van. Érdemes kettőt is kipróbálni.</div>
+      <figcaption><b>Rögtön válaszol</b> a leggyakoribb kérdésekre, és odaadja a hozzá illő útmutatót.</figcaption>
+    </figure>
+    <figure class="zh-scene">
+      <button type="button" class="zh-ask" data-zoni-q="Mi Franciaország fővárosa?">Mi Franciaország fővárosa?</button>
+      <img src="/assets/zoni/zoni-poz-shrug.webp" alt="Zoni széttárt karral vállat von" width="151" height="220" loading="lazy">
+      <div class="zh-say">Erre nem tudok felelni, mert nem vagyok AI. Kérdezd a ChatGPT-t vagy a Geminit!</div>
+      <figcaption><b>Őszinte,</b> ha valamire nem tud válaszolni. Amit beírsz, nem küldi el sehova.</figcaption>
+    </figure>
   </div>
 </section>
 
 <section class="section">
   <div class="section-head" data-label="Ötletek"><h2>Ezt kérdezik <span class="h-dim">a legtöbben</span></h2></div>
-  <div class="zoni-pelda">
+  <div class="zoni-asks">
     {% for q in ['Születésnapi köszöntőt írnék anyának', 'Önéletrajzot kell írnom', 'Matricát terveznék a webshopomba', 'Heti menüt kérnék a családnak', 'Óravázlatot készítenék', 'Használt holmit adnék el', 'Excel-képletet keresek', 'Esti mesét írnék a gyerekemnek', 'Logót szeretnék a cégemnek', 'Régi fotót javítanék fel'] %}
-    <button type="button" class="zoni-chip" data-zoni-q="{{ q }}">{{ q }}</button>
+    <button type="button" data-zoni-q="{{ q }}">{{ q }}</button>
     {% endfor %}
   </div>
 </section>
