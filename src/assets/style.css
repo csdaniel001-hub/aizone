@@ -2631,3 +2631,6 @@ main:has(.hub-hero){counter-reset:sec 1}
 .zoni-gyik h3{margin:1.4rem 0 .35rem;font-size:1.08rem}
 .zoni-gyik h3:first-child{margin-top:0}
 @media (max-width:760px){.zoni-oldal{grid-template-columns:1fr;gap:.5rem}.zoni-oldal-figura{position:static;padding-top:0}.zoni-avatar--big{width:110px;height:159px}.zoni-panel--page .zoni-msg{max-width:90%}}
+.zoni-big{display:block;padding:.45rem .9rem 0;font-size:.8rem;font-weight:600;color:var(--mark-text)}
+.zoni-panel--page .zoni-big{display:none}
+.zoni-btn[hidden]{display:none}

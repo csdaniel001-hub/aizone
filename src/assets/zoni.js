@@ -98,7 +98,7 @@
     '<div class="zoni-avatar" aria-hidden="true"></div><header class="zoni-head"><div><strong>Zoni</strong><span>Promptkereső segéd</span></div><button type="button" class="zoni-x" aria-label="Bezárás">×</button></header>' +
     '<div class="zoni-log" aria-live="polite"></div>' +
     '<form class="zoni-form"><label class="sr-only" for="zoni-q">Miben segíthetek?</label><input id="zoni-q" type="text" autocomplete="off" maxlength="120" placeholder="Például: születésnapi köszöntő anyának"><button type="submit" aria-label="Küldés">➤</button></form>' +
-    '<p class="zoni-note">Zoni nem mesterséges intelligencia: az oldal promptjai és útmutatói között keres, és amit beírsz, az nem megy el sehova.</p>';
+    '<a class="zoni-big" href="/kerdezd-zonit/">Nagyobb ablakban</a><p class="zoni-note">Zoni nem mesterséges intelligencia: az oldal promptjai és útmutatói között keres, és amit beírsz, az nem megy el sehova.</p>';
 
 
   // képkocka-szalagok: n kocka, ms hossz, loop, és mozgáscsökkentésnél a megmutatott álló kocka
@@ -158,17 +158,23 @@
   panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') { open(false); btn.focus(); } });
   panel.querySelector('form').onsubmit = function (e) { e.preventDefault(); var i = panel.querySelector('input'); var q = i.value.trim(); if (q) { i.value = ''; ask(q); } };
 
-  var mount = function () {
-    // Kérdezd Zonit oldal: a beszélgetés az oldalba ágyazva jelenik meg, sarokgomb nélkül
+  // Kérdezd Zonit oldal: ott a beszélgetés az oldalba ágyazva jelenik meg, sarokgomb nélkül.
+  // Az előnézeti csomagban minden oldal egy dokumentumban van, ezért útvonalváltáskor is igazodik.
+  function sync() {
     var host = document.getElementById('zoni-oldal-chat');
-    if (host) {
-      pageMode = true; panel.classList.add('zoni-panel--page'); panel.removeAttribute('role'); host.appendChild(panel);
-      window.zoniAsk = function (q) { ask(q); panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
-      document.addEventListener('click', function (e) { var b = e.target.closest('[data-zoni-q]'); if (b) { e.preventDefault(); window.zoniAsk(b.getAttribute('data-zoni-q')); } });
-      open(true); return;
+    var onPage = !!(host && host.offsetParent !== null);
+    if (onPage && !pageMode) {
+      pageMode = true; panel.classList.add('zoni-panel--page'); panel.removeAttribute('role'); host.appendChild(panel); btn.hidden = true; open(true);
+    } else if (!onPage && pageMode) {
+      pageMode = false; panel.classList.remove('zoni-panel--page'); panel.setAttribute('role', 'dialog'); document.body.appendChild(panel); btn.hidden = false; open(false);
     }
+  }
+  window.zoniAsk = function (q) { if (!pageMode) open(true); ask(q); };
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-zoni-q]'); if (b) { e.preventDefault(); window.zoniAsk(b.getAttribute('data-zoni-q')); } });
+  var mount = function () {
     document.body.appendChild(panel); document.body.appendChild(btn);
-    setTimeout(function () { if (!opened) { btn.classList.add('zoni-hello'); setTimeout(function () { btn.classList.remove('zoni-hello'); }, 1200); } }, 20000);
+    sync(); window.addEventListener('hashchange', function () { setTimeout(sync, 30); });
+    setTimeout(function () { if (!opened && !pageMode) { btn.classList.add('zoni-hello'); setTimeout(function () { btn.classList.remove('zoni-hello'); }, 1200); } }, 20000);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
 })();
