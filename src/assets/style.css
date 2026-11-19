@@ -2618,19 +2618,33 @@ main:has(.hub-hero){counter-reset:sec 1}
 @keyframes zoni-hello{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg)}45%{transform:rotate(10deg)}70%{transform:rotate(-6deg)}}
 @media (prefers-reduced-motion:reduce){.zoni-btn img{animation:none!important}}
 /* Kérdezd Zonit oldal */
-.zoni-oldal{display:grid;grid-template-columns:200px minmax(0,1fr);gap:2rem;align-items:start;margin-top:1rem}
-.zoni-oldal-figura{display:flex;justify-content:center;padding-top:1.5rem}
-.zoni-avatar--big{position:static;width:152px;height:220px;background-repeat:no-repeat;background-position:0 0;background-size:100% 100%;filter:drop-shadow(0 14px 18px rgba(20,24,40,.18))}
-.zoni-oldal-fo h1{margin-top:0}
-.zoni-panel--page{position:static;width:auto;max-height:none;margin-top:1.25rem;box-shadow:none;z-index:auto}
+.zh-hero{position:relative;height:340px;margin-top:1rem;overflow:hidden;background:radial-gradient(120% 90% at 22% 100%,#FFFFFF 0%,#EEEFF3 45%,#D9DCE3 100%)}
+.zh-word{position:absolute;right:3%;bottom:-.14em;font:900 clamp(6rem,15vw,14.5rem)/1 var(--display);letter-spacing:-.05em;color:#fff;text-shadow:0 18px 40px rgba(20,24,40,.12);user-select:none}
+.zh-word::after{content:"";display:inline-block;width:.09em;height:.09em;margin-left:.04em;background:var(--accent);vertical-align:.62em}
+.zh-tag{position:absolute;top:1.1rem;right:1.2rem;margin:0;padding:.38rem .8rem;background:#141417;color:#fff;font:600 .82rem var(--body)}
+.zh-hero .zoni-avatar--big{position:absolute;top:auto;left:7%;bottom:-4px;z-index:1;width:200px;height:290px;filter:drop-shadow(0 22px 22px rgba(20,24,40,.25))}
+.zoni-avatar--big{background-repeat:no-repeat;background-position:0 0;background-size:100% 100%}
+.zh-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.5rem;align-items:center;margin:2.5rem 0 1rem}
+.zh-intro h1{margin:0 0 .6rem;font-size:clamp(2.2rem,3.6vw,3rem);line-height:1.05}
+.zh-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.zh-chat .zoni-panel--page{margin:0;box-shadow:0 30px 60px -30px rgba(20,24,40,.35)}
+.zoni-panel--page{position:static;width:auto;max-height:none;box-shadow:none;z-index:auto}
 .zoni-panel--page .zoni-head,.zoni-panel--page>.zoni-avatar{display:none}
-.zoni-panel--page .zoni-log{max-height:480px;min-height:280px}
-.zoni-panel--page .zoni-msg{font-size:.98rem;max-width:80%}
+.zoni-panel--page .zoni-log{max-height:420px;min-height:300px}
+.zoni-panel--page .zoni-msg{font-size:.96rem;max-width:84%}
+.zh-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:center}
+.zh-card{padding:1.5rem 1.4rem 1.7rem;background:var(--panel);border:1px solid var(--line)}
+.zh-card h3{margin:.6rem 0 .5rem;font-size:1.25rem;line-height:1.2}
+.zh-card p{margin:0;color:var(--muted);line-height:1.55}
+.zh-num{font:700 .85rem var(--body);color:var(--mark-text)}
+.zh-card--feat{background:#141417;border-color:#141417;padding:2.1rem 1.6rem 2.4rem;box-shadow:0 30px 50px -28px rgba(20,24,40,.55)}
+.zh-card--feat h3{color:#fff}.zh-card--feat p{color:#C9CBD3}.zh-card--feat .zh-num{color:var(--accent)}
 .zoni-pelda{display:flex;flex-wrap:wrap;gap:.5rem}
 .zoni-pelda .zoni-chip{font-size:.92rem;padding:.5rem .85rem}
 .zoni-gyik h3{margin:1.4rem 0 .35rem;font-size:1.08rem}
 .zoni-gyik h3:first-child{margin-top:0}
-@media (max-width:760px){.zoni-oldal{grid-template-columns:1fr;gap:.5rem}.zoni-oldal-figura{position:static;padding-top:0}.zoni-avatar--big{width:104px;height:151px}.zoni-panel--page .zoni-msg{max-width:90%}}
+@media (max-width:900px){.zh-main{grid-template-columns:1fr;gap:1.5rem;margin-top:1.8rem}.zh-cards{grid-template-columns:1fr}.zh-card--feat{padding:1.5rem 1.4rem 1.7rem}}
+@media (max-width:600px){.zh-hero{height:230px}.zh-hero .zoni-avatar--big{width:124px;height:180px;left:5%}.zh-word{font-size:clamp(4.6rem,24vw,7rem)}.zh-tag{font-size:.74rem;top:.7rem;right:.7rem}.zoni-panel--page .zoni-msg{max-width:92%}}
 .zoni-big{display:block;padding:.45rem .9rem 0;font-size:.8rem;font-weight:600;color:var(--mark-text)}
 .zoni-panel--page .zoni-big{display:none}
 .zoni-btn[hidden]{display:none}

@@ -172,6 +172,7 @@
   }
   window.zoniAsk = function (q) { if (!pageMode) open(true); ask(q); };
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-zoni-q]'); if (b) { e.preventDefault(); window.zoniAsk(b.getAttribute('data-zoni-q')); } });
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-zoni-focus]'); if (b) { e.preventDefault(); var i = panel.querySelector('input'); i.focus(); panel.scrollIntoView({ behavior: 'smooth', block: 'center' }); play('wave'); } });
   var mount = function () {
     document.body.appendChild(panel); document.body.appendChild(btn);
     sync(); window.addEventListener('hashchange', function () { setTimeout(sync, 30); });
