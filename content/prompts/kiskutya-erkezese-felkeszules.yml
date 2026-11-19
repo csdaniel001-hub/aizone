@@ -1,0 +1,94 @@
+title: "Kiskutya érkezése: felkészülési lista és az első hetek"
+seo_title: 'Kiskutya érkezése: felkészülés és első hetek AI-jal'
+summary: "Beszerzési lista, a lakás előkészítése, az első nap és az első két hét napirendje a saját helyzetedhez, plusz kérdések az első állatorvosi látogatásra."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kiskutya, kutya, kölyökkutya, háziállat, szobatisztaság]
+published: "2026-11-19"
+published_at: "2026-11-19T18:10:00"
+updated: "2026-11-19"
+prompt: |
+  Kiskutya érkezik hozzánk, és szeretnék felkészülni. Tapasztalt, gyakorlatias kutyatartóként segíts, aki tudja, hol van az állatorvos és a kutyaiskola helye.
+
+  A kutya (fajta vagy keverék, kor, várható méret): [KUTYA]
+  Hol fog élni (lakás, kertes ház, emelet, lépcső): [OTTHON]
+  Kik élnek a háztartásban (gyerek, más állat, ki mennyit van otthon): [CSALÁD]
+  Mennyi időnk van rá naponta, és ki marad vele napközben: [IDŐ]
+  Amitől tartunk (szobatisztaság, rágás, egyedül maradás, ugatás): [AGGODALOM]
+
+  Ezt kérem:
+  1. Beszerzési lista: ami az első napra kell, és ami ráér később.
+  2. A lakás előkészítése: mit tegyünk el vagy zárjunk el (kábelek, növények, cipők, vegyszerek).
+  3. Az első nap menete érkezéstől estig.
+  4. Az első két hét napirendje (etetés, séta, alvás, játék, egyedül hagyás gyakorlása), a megadott időnkhöz igazítva.
+  5. A család szabályai, amiben mindenki egyetért (például kanapé, etetés asztalnál).
+  6. Kérdések az első állatorvosi látogatásra.
+
+  Etetési mennyiséget, oltási rendet és egészségügyi tanácsot ne adj meg konkrétan: ezeknél írd oda, hogy az állatorvossal kell egyeztetni. Rövid, kipipálható pontokat írj.
+example_input:
+  - field: KUTYA
+    value: "Tíz hetes keverék kan kölyök, felnőtten közepes méretű lesz (kb. 15-20 kg)."
+  - field: OTTHON
+    value: "Második emeleti lakás lift nélkül, közel egy park."
+  - field: CSALÁD
+    value: "Két felnőtt és egy nyolcéves gyerek, más állat nincs."
+  - field: IDŐ
+    value: "Az első két hétben az egyikünk otthonról dolgozik, utána napi 6 órát lenne egyedül."
+  - field: AGGODALOM
+    value: "A szobatisztaság és az, hogy hogyan bírja majd az egyedüllétet."
+example_tool: Claude
+example_output: |
+  **Beszerzési lista**
+  Az első napra:
+  - [ ] Fekhely egy csendes sarokba, és egy szállítóbox vagy kutyakennel
+  - [ ] Etető- és itatótál
+  - [ ] Ugyanaz a táp, amit eddig kapott (rákérdezni az eddigi gazdánál)
+  - [ ] Nyakörv vagy hám, póráz, névtábla telefonszámmal
+  - [ ] Ürülékgyűjtő zacskó, enzimes tisztítószer a balesetekhez
+  - [ ] 3-4 játék: rágójáték, labda, egy puha plüss
+  Ráér később: kefe, karomvágó, kutyaiskola, utazóbox.
+
+  **A lakás előkészítése**
+  - [ ] Kábelek felemelése vagy takarása
+  - [ ] Szobanövények magasra (egyesek mérgezők lehetnek, ezt érdemes ellenőrizni)
+  - [ ] Cipők, gyerekjátékok, apró tárgyak el a padlóról
+  - [ ] Tisztítószerek és gyógyszerek zárt szekrénybe
+  - [ ] A lépcső: a kölyköt eleinte inkább vigyétek ölben, ezt beszéljétek meg az állatorvossal
+
+  **Az első nap**
+  - Érkezéskor rögtön egy pisilőhely a park szélén, aztán haza
+  - Hagyjátok körbeszaglászni, ne hívjatok vendéget
+  - Rövid játék, utána pihenés a fekhelyen
+  - Este: utolsó kivitel lefekvés előtt, a fekhely legyen közel hozzátok
+
+  **Az első két hét napirendje**
+  - Ébredés után azonnal ki, minden evés, alvás és játék után ki
+  - Rövid séták a parkban, sok szaglászással
+  - Naponta többször 5-10 perc egyedül hagyás, előbb a másik szobában, aztán a lakásból kilépve, fokozatosan növelve
+  - Rágójáték mindig kéznél: ha a bútort rágja, cserélje rá
+  - A 6 órás egyedüllét túl hosszú lehet egy fiatal kölyöknek. Érdemes megoldást keresni (kutyasétáltató, szomszéd, ebédidős hazaugrás), és az állatorvossal vagy egy trénerrel megbeszélni
+
+  **Családi szabályok**
+  - Szabad-e a kanapéra? Most döntsétek el, később nehéz változtatni
+  - Asztalról senki nem etet
+  - A nyolcéves gyerek felnőtt jelenlétében játszik vele, és tudja, hogy alvó kutyát nem zavarunk
+
+  **Kérdések az állatorvosnak**
+  - Milyen oltások és féreghajtás következik, mikor?
+  - Mennyit és milyen gyakran etessük?
+  - Mikor mehet ki más kutyák közé?
+  - Szükséges-e chip és regisztráció, és mi a teendő vele?
+  - Mire figyeljünk a lépcsőn, a kölyök ízületei miatt?
+why: |
+  Egy kiskutya érkezése izgalmas, de a legtöbb gond az első hetekben dől el: szobatisztaság, rágás, egyedüllét. Ez a prompt a saját helyzetedhez igazítja a napirendet, és előre jelzi, ha valami (például a hosszú egyedüllét) nehéz lesz.
+
+  Az egészségügyi kérdéseket szándékosan az állatorvoshoz irányítja, így a lista gyakorlati segítség marad, nem orvosi tanács.
+pitfalls:
+  - "Etetésről, oltásokról és egészségügyi kérdésekről mindig az állatorvos döntsön, ne az AI."
+  - "Ha viselkedési gond jelentkezik (erős félelem, harapás), egy képzett kutyatréner többet segít, mint egy általános lista."
+  - "A napirendet az első hét után igazítsd ahhoz, amit a kutyán látsz."
+follow_ups:
+  - "Készíts ebből egy hűtőre tehető, egyoldalas napirendet."
+  - "Hogyan magyarázzam el a nyolcévesnek, hogyan bánjon a kiskutyával?"
+core_fields: ["KUTYA", "OTTHON", "IDŐ"]

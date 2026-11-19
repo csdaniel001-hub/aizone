@@ -1,0 +1,97 @@
+title: "Használt autó megtekintése vevőként: kérdések és ellenőrzőlista"
+seo_title: 'Használt autó vásárlás: ellenőrzőlista AI-jal'
+summary: "Mielőtt elmész megnézni egy használt autót: kérdések telefonra, ellenőrzőlista a helyszínre, mire figyelj próbaúton, és mikor állj fel az asztaltól."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [használt autó, autóvásárlás, ellenőrzőlista, próbaút, autó vásárlás]
+published: "2026-11-19"
+published_at: "2026-11-19T18:15:00"
+updated: "2026-11-19"
+prompt: |
+  Használt autót szeretnék venni, és fel akarok készülni a megtekintésre. Gyakorlott, óvatos autóvásárlóként segíts, aki tudja, hogy a szakértő átvizsgálást semmi nem pótolja.
+
+  A kiszemelt autó (márka, típus, évjárat, km, motor, ár): [AUTÓ]
+  Kitől veszem (magánszemély, kereskedés), és mit tudok róla: [ELADÓ]
+  Mire kell az autó (napi ingázás, család, hosszú utak): [HASZNÁLAT]
+  Mennyire értek az autókhoz: [TUDÁS]
+  Ami gyanús vagy kérdéses a hirdetésben: [GYANÚS]
+
+  Ezt kérem:
+  1. 8-10 kérdés, amit telefonon tegyek fel, mielőtt elutazom megnézni.
+  2. Ellenőrzőlista a helyszínre: papírok, külső, belső, motortér, gumik, amit laikusként is meg tudok nézni.
+  3. Mire figyeljek a próbaúton.
+  4. Az adott típusra jellemző tudnivalók: ha nem vagy biztos benne, ne találj ki konkrét hibát, inkább írd, hogy típusfórumon vagy szakembernél érdemes rákérdezni.
+  5. Figyelmeztető jelek, amelyeknél inkább ne vegyem meg.
+  6. Javaslat, hogyan kérjek független átvizsgálást, és hogyan hozzam szóba az árat a talált hibák alapján.
+
+  Ne adj meg konkrét javítási árat, és ne állítsd, hogy egy autó biztosan jó vagy rossz.
+example_input:
+  - field: AUTÓ
+    value: "2017-es Skoda Octavia kombi, 1.6 dízel, 168 000 km, 4,2 millió Ft."
+  - field: ELADÓ
+    value: "Magánszemély, első tulajdonos, azt írja, a szervizkönyv megvan."
+  - field: HASZNÁLAT
+    value: "Családi autó, napi 40 km ingázás, nyáron hosszabb utak."
+  - field: TUDÁS
+    value: "Alig értek hozzá, de egy ismerősöm szerelő."
+  - field: GYANÚS
+    value: "A fotókon nedves az autó, és nincs kép a motortérről."
+example_tool: Claude
+example_output: |
+  **Kérdések telefonra**
+  1. Ön az első tulajdonos, és a forgalmi az Ön nevén van?
+  2. Megvan a szervizkönyv, és vannak számlák a szervizekről?
+  3. Mikor volt az utolsó nagyszerviz, és mit cseréltek?
+  4. Volt-e balesete, fényezett-e bármelyik elem?
+  5. Miért adja el?
+  6. Ég-e bármilyen hibajelző lámpa a műszerfalon?
+  7. Hidegen indítva meg lehet nézni? (Kérje, hogy ne melegítsék be előtte.)
+  8. Elvihetem független átvizsgálásra a saját költségemen?
+  9. Mikor jár le a műszaki vizsga?
+  10. A téli és nyári gumi is megvan?
+
+  **Ellenőrzőlista a helyszínen**
+  Papírok:
+  - [ ] Forgalmi, törzskönyv: a név és az alvázszám egyezik az autón lévővel
+  - [ ] Szervizkönyv bejegyzései és a km-állás logikusan nő
+  Kívül:
+  - [ ] Száraz autón nézd meg: színeltérés, egyenetlen illesztések, rozsda a küszöbön és a kerékjáratban
+  - [ ] Gumik: egyenletes kopás (az egyenetlen futóműhibára utalhat)
+  Belül:
+  - [ ] A kormány, a pedálok és az ülés kopása illik-e a km-hez
+  - [ ] Minden elektromos funkció működik (ablakok, klíma, fűtés, világítás)
+  Motortér:
+  - [ ] Olajfolyás, nedves foltok, szivárgás nyomai
+  - [ ] Hidegindításnál füst, rendellenes zaj
+
+  **Próbaúton**
+  - Egyenesben ne húzzon oldalra, fékezéskor se
+  - Váltás közben ne legyen rángatás vagy furcsa zaj
+  - Gyorsításkor ne legyen kimaradás, figyelmeztető lámpa
+  - Bukkanókon ne kopogjon a futómű
+
+  **Típusra jellemző tudnivalók**
+  Erről a motorról és évjáratról nem szeretnék konkrét hibát állítani. Érdemes egy típusfórumon vagy a szerelő ismerősödnél rákérdezni, mire kell figyelni ennél a dízelnél ennyi km-rel, főleg a részecskeszűrő és a vezérlés kapcsán.
+
+  **Figyelmeztető jelek**
+  - Nem engedi átvizsgálni
+  - Az autó be van melegítve, mire odaérsz
+  - Hiányos papírok, vagy más a név a forgalmiban
+  - Sürget: „ma még van rá másik vevő”
+  - Az előleget látatlanban kéri
+
+  **Átvizsgálás és ár**
+  Vidd el a szerelő ismerősödhöz vagy egy márkafüggetlen átvizsgáló helyre, és kérj írásos listát. Az árat a lista alapján hozd szóba, nyugodtan: „Ezeket találták, ezért ennyit tudok adni.”
+why: |
+  A használt autónál a legdrágább hiba az, amit a megtekintéskor nem kérdeztél meg. Ez a prompt előre megírja a telefonos kérdéseket, és laikusnak is használható ellenőrzőlistát ad, a figyelmeztető jelekkel együtt.
+
+  Szándékosan nem állít konkrét típushibát vagy javítási árat, mert ezekben a modell könnyen téved; ehelyett megmondja, kitől kérdezd meg.
+pitfalls:
+  - "Ez nem szakértői vélemény. Vásárlás előtt mindig vidd el az autót független átvizsgálásra."
+  - "A pénzt csak a papírok ellenőrzése után add át, és ne utalj előleget olyan autóra, amit nem láttál."
+  - "Az előéletet hivatalos járműtörténeti lekérdezéssel is érdemes ellenőrizni."
+follow_ups:
+  - "Írj rövid, udvarias üzenetet az eladónak, amelyben időpontot kérek és rákérdezek az átvizsgálásra."
+  - "Hasonlítsd össze ezt az autót egy másik kiszemelttel ugyanezek alapján."
+core_fields: ["AUTÓ", "ELADÓ"]

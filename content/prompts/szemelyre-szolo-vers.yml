@@ -1,0 +1,86 @@
+title: Személyre szóló vers alkalomra
+seo_title: 'Vers írása AI-jal: személyes vers alkalomra'
+summary: "Rövid, személyes vers születésnapra, esküvőre, ballagásra vagy búcsúra, a saját emlékeidből, a kért formában: rímesen vagy szabadversben, két változatban."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vers, versírás, alkalmi vers, köszöntő vers, rím]
+published: "2026-11-19"
+published_at: "2026-11-19T18:20:00"
+updated: "2026-11-19"
+prompt: |
+  Személyre szóló, rövid verset szeretnék valakinek. Ne legyen benne üres, bárkire ráhúzható sor, a saját emlékeinkből építkezzen.
+
+  Az alkalom: [ALKALOM]
+  Kinek szól, és ki vagyok neki: [CÍMZETT]
+  Két-három konkrét emlék, kép vagy jellemző dolog: [EMLÉKEK]
+  Forma (rímes, szabadvers, mindegy) és hossz (hány versszak): [FORMA]
+  Hangulat (meghatott, vidám, megnyugtató): [HANGULAT]
+
+  Ezt kérem:
+  1. Két változat: egy a kért formában, és egy másik, ha a forma „mindegy”, akkor egy rímes és egy szabadvers.
+  2. Minden versszakban legyen legalább egy konkrét kép az emlékeim közül.
+  3. A rímek legyenek természetesek: inkább ne rímeljen egy sor, mint hogy erőltetett szórendet kapjon.
+  4. A végén jelöld, melyik sort érdemes fejből tudni, ha fel is olvasom.
+
+  Ne használj ismert költők sorait, és ne utánozd egy konkrét költő stílusát. Ne találj ki emléket.
+example_input:
+  - field: ALKALOM
+    value: "A legjobb barátnőm 40. születésnapja."
+  - field: CÍMZETT
+    value: "A legjobb barátnőm, gimnázium óta ismerjük egymást."
+  - field: EMLÉKEK
+    value: "Érettségi után egy rozoga Trabanttal mentünk a Balatonra, és lerobbantunk Siófok előtt. Mindig ő hozza a pogácsát a közös kirándulásokra. Évente egyszer még mindig elmegyünk együtt táncolni."
+  - field: FORMA
+    value: "Rímes, három rövid versszak."
+  - field: HANGULAT
+    value: "Vidám, de a végén egy kicsit meghatott."
+example_tool: Claude
+example_output: |
+  **Rímes változat**
+
+  Emlékszel? Egy Trabant köhögött,
+  Siófok előtt adta fel,
+  mi ültünk az árok fölött,
+  és nevettünk, mint aki nem siet el.
+
+  Azóta minden útra jössz,
+  a táskádban pogácsa vár,
+  s ha évente egyszer zene szól,
+  még mindig mi táncolunk tovább.
+
+  Negyven év, és húsz belőle
+  a mienk: út, kacaj, nyár.
+  Boldog születésnapot neked,
+  maradj mellettem, ahogy eddig már.
+
+  **Szabadvers változat**
+
+  Negyven év.
+  Ebből húsz az enyém is egy kicsit:
+  egy Trabant füstje Siófok előtt,
+  egy árokpart, ahol először értettem meg,
+  hogy veled a lerobbanás is kaland.
+
+  Te vagy az, aki pogácsát hoz,
+  mielőtt bárki megéhezne.
+  Te vagy az, akivel évente egyszer
+  még mindig hajnalig táncolok.
+
+  Boldog születésnapot.
+  A következő húsz évre is
+  foglalom melletted a helyet.
+
+  **Ezt a sort érdemes fejből tudni:** „veled a lerobbanás is kaland”. Ha felolvasod, ennél nézz fel a lapról.
+why: |
+  Az alkalmi versek többsége azért erőltetett, mert a rím fontosabb lesz, mint a tartalom. Ez a prompt kifejezetten kéri, hogy a rím ne torzítsa a mondatot, és minden versszakba konkrét emléket tegyen.
+
+  A két változat (rímes és szabadvers) segít eldönteni, melyik illik jobban hozzád és az alkalomhoz.
+pitfalls:
+  - "Olvasd fel hangosan: ahol megbotlik a nyelved, ott a vers is döccen. Kérj javítást arra a sorra."
+  - "A rímes vers sosem lesz tökéletes egy körből. Egy-két sort nyugodtan írj át magad."
+  - "Ha a modell kitalál egy emléket, töröld, mert a címzett azonnal észreveszi."
+follow_ups:
+  - "A második versszak rímei erőltetettek, írd át természetesebben."
+  - "Rövidítsd egy versszakra, hogy képeslapra is ráférjen."
+core_fields: ["ALKALOM", "EMLÉKEK"]

@@ -1,0 +1,79 @@
+title: Szórólap szövege, amit el is olvasnak
+seo_title: 'Szórólap szövege AI-jal: rendezvényre, üzletre'
+summary: "Rövid, jól tagolt szórólapszöveg rendezvényhez, nyitáshoz vagy akcióhoz: figyelemfelkeltő cím, három lényeges pont, egyértelmű felhívás, két hosszban."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szórólap, flyer, rendezvény, akció, plakát szöveg, nyitás]
+published: "2026-11-19"
+published_at: "2026-11-19T18:00:00"
+updated: "2026-11-19"
+prompt: |
+  Szórólapot készítek, és kérem a szövegét. Tapasztalt szövegíróként dolgozz: a szórólapot két másodperc alatt döntik el, hogy elolvassák-e.
+
+  Mit hirdetek (rendezvény, nyitás, akció, szolgáltatás): [MIT]
+  Kinek szól, és hol fogják kézbe venni: [KINEK]
+  A legfontosabb tények (dátum, helyszín, ár, határidő): [TÉNYEK]
+  Mi a legnagyobb vonzerő, amiért érdemes eljönni vagy vásárolni: [VONZERŐ]
+  Mit tegyen, aki elolvasta (hívjon, jöjjön el, foglaljon, olvassa be a QR-kódot): [TEENDŐ]
+
+  Ezt kérem:
+  1. Három címjavaslat, legfeljebb hat szóval.
+  2. Egy rövid változat (A6-os lapra): cím, egy mondat, legfeljebb három pont, felhívás.
+  3. Egy hosszabb változat (A5-ös lapra), ugyanebben a szerkezetben, egy kis bekezdéssel bővítve.
+  4. Javaslat, mi kerüljön a lapon a legnagyobb, a közepes és a legkisebb betűvel.
+
+  Csak a megadott tényeket használd. Ahol hiányzik egy fontos adat (például a cím vagy az időpont), jelöld így: (HIÁNYZIK: mi). Kerüld a felkiáltójel-halmozást és a „ne hagyd ki!” típusú üres fordulatokat.
+example_input:
+  - field: MIT
+    value: "Nyílt nap egy új, kis létszámú zeneiskolában."
+  - field: KINEK
+    value: "Szülőknek 6-14 éves gyerekkel; a környékbeli iskolák és a játszótér mellett osztjuk."
+  - field: TÉNYEK
+    value: "December 6., szombat 10-14 óra, Szeged, Kossuth u. 12. Ingyenes. Zongora, gitár, ukulele."
+  - field: VONZERŐ
+    value: "Minden gyerek kipróbálhatja a hangszereket, és egy rövid, 15 perces próbaórát is kap."
+  - field: TEENDŐ
+    value: "Jöjjenek el, a próbaórára előre lehet jelentkezni telefonon vagy QR-kóddal."
+example_tool: Claude
+example_output: |
+  **Címjavaslatok**
+  1. Melyik hangszer szól neki?
+  2. Próbálja ki, mielőtt eldönti
+  3. Nyílt nap az új zeneiskolában
+
+  **Rövid változat (A6)**
+  **Melyik hangszer szól neki?**
+  Ingyenes nyílt nap az új szegedi zeneiskolában.
+  - December 6., szombat, 10-14 óra
+  - Zongora, gitár, ukulele: minden gyerek kipróbálhatja
+  - 15 perces próbaóra ajándékba
+  **Jelentkezz a próbaórára:** (HIÁNYZIK: telefonszám) vagy olvasd be a QR-kódot.
+  Szeged, Kossuth u. 12.
+
+  **Hosszabb változat (A5)**
+  **Melyik hangszer szól neki?**
+  Ingyenes nyílt nap az új szegedi zeneiskolában, 6-14 éves gyerekeknek.
+  Nálunk kis csoportokban tanítunk, így minden gyerekre jut idő. A nyílt napon kötöttségek nélkül körülnézhettek, és a gyerek maga döntheti el, melyik hangszert szeretné.
+  - December 6., szombat, 10-14 óra
+  - Zongora, gitár és ukulele: minden hangszert ki lehet próbálni
+  - Minden gyereknek egy 15 perces próbaóra ajándékba
+  **Foglalj próbaórát előre:** (HIÁNYZIK: telefonszám) vagy olvasd be a QR-kódot.
+  Szeged, Kossuth u. 12. A részvétel ingyenes.
+
+  **Betűméret-javaslat**
+  - Legnagyobb: a cím („Melyik hangszer szól neki?”).
+  - Közepes: a dátum és az „ingyenes”.
+  - Legkisebb: a cím, a telefonszám és a QR-kód melletti szöveg, de ez is legyen jól olvasható.
+why: |
+  A szórólapok többsége túl sokat akar elmondani, ezért senki nem olvassa el. Ez a prompt egy kérdésre épülő címet, legfeljebb három pontot és egy egyértelmű teendőt kér, két lapmérethez.
+
+  A hiányzó adatokat jelöli ahelyett, hogy kitalálná őket, így nem nyomtatsz rossz telefonszámot vagy dátumot.
+pitfalls:
+  - "Nyomtatás előtt ellenőrizd még egyszer a dátumot, a címet és a telefonszámot. Ezeket a modell nem tudja helyetted ellenőrizni."
+  - "A QR-kódot próbáld ki két különböző telefonnal is, mielőtt kinyomtatod."
+  - "Ha háttérképet is AI-jal készítesz, a Plakátháttér kijelölt szöveghellyel prompt hagy szabad helyet a szövegnek."
+follow_ups:
+  - "Írj ugyanebből egy rövid Facebook-eseményleírást."
+  - "Készíts három változatot a címre, ha nagyszülőknek is szólna."
+core_fields: ["MIT", "TÉNYEK", "TEENDŐ"]

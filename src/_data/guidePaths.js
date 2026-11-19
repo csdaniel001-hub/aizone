@@ -59,7 +59,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'csalad-es-mindennapok',
     title: 'Család és mindennapok',
     short: 'Az AI otthon: gyerekekkel, vásárláskor és a közös alkotásban.',
-    guides: ['ai-a-csaladban-gyerekekkel', 'unnepi-vasarlas-ai-val'],
+    guides: ['ai-a-csaladban-gyerekekkel', 'ai-a-haztartasban', 'utazas-tervezese-ai-val', 'unnepi-vasarlas-ai-val'],
     also: ['mesekonyv-irasa-claude-dal'],
   },
 ];

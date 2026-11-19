@@ -1,0 +1,100 @@
+title: Költözési terv hetekre bontva
+seo_title: 'Költözés megtervezése AI-jal: teendőlista hetekre'
+summary: "A költözés napjától visszafelé ütemezett teendőlista: lemondások, átjelentések, csomagolás szobánként, a nagy nap menete és az első hét az új helyen."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [költözés, teendőlista, lakás, csomagolás, ütemterv]
+published: "2026-11-19"
+published_at: "2026-11-19T18:05:00"
+updated: "2026-11-19"
+prompt: |
+  Költözöm, és szeretnék egy átlátható tervet, hogy semmi ne maradjon ki. Gyakorlott szervezőként dolgozz.
+
+  Honnan hová és mikor költözöm: [KÖLTÖZÉS]
+  Kik költöznek (hány fő, gyerek, háziállat): [KIK]
+  Mekkora a lakás, és mi a legnagyobb, legnehezebb holmi: [HOLMI]
+  Ki segít, vagy költöztető céget fogadok: [SEGÍTSÉG]
+  Amire külön figyelni kell (munka mellett, kevés idő, bérlet vége, felújítás): [KÜLÖNLEGES]
+
+  Ezt kérem:
+  1. Teendőlista a költözés napjától visszafelé, hetekre bontva, minden héten legfeljebb 5-6 feladattal.
+  2. Egy külön lista azokról a dolgokról, amelyeket le kell mondani, át kell jelenteni vagy cím változását jelezni (közművek, internet, posta, munkahely, iskola, bank és hasonlók). Ne írj konkrét határidőt vagy hivatali eljárást, ha nem vagy benne biztos, inkább jelezd, hogy utána kell nézni.
+  3. Csomagolási sorrend szobánként: mit lehet már hetekkel előbb, és mi marad az utolsó napra.
+  4. Egy „első éjszaka doboz” tartalma.
+  5. A költözés napjának menete órára bontva, és az első hét teendői az új helyen.
+
+  Rövid, kipipálható pontokat írj.
+example_input:
+  - field: KÖLTÖZÉS
+    value: "Budapestről Gödöllőre, december 20-án, szombaton."
+  - field: KIK
+    value: "Ketten és egy macska."
+  - field: HOLMI
+    value: "Kétszobás lakás, a legnagyobb holmi egy kanapé, egy franciaágy és egy nehéz könyvespolc sok könyvvel."
+  - field: SEGÍTSÉG
+    value: "Költöztető céget fogadunk a nagy bútorokra, a dobozokat mi visszük."
+  - field: KÜLÖNLEGES
+    value: "Mindketten dolgozunk, és a régi albérlet december 31-én jár le."
+example_tool: Claude
+example_output: |
+  **4 héttel előtte (november 22. körül)**
+  - [ ] Költöztető cég: legalább két ajánlat, a december 20-i időpont lefoglalása
+  - [ ] Dobozok, ragasztószalag, filctoll beszerzése
+  - [ ] Ami nem jön: eladás, elajándékozás, lomtalanítás
+  - [ ] Szabadság kérése december 19-re és 22-re
+
+  **3 héttel előtte**
+  - [ ] Az átjelentési lista (lent) végigvétele, időpontok beírása a naptárba
+  - [ ] Könyvek, szezonon kívüli ruhák, díszek becsomagolása
+  - [ ] Macska: szállítóbox, és megkérdezni az állatorvost, hogyan lehet a legkevesebb stresszel átvinni
+
+  **2 héttel előtte**
+  - [ ] Az új lakás felmérése: hová kerül a kanapé, az ágy, a könyvespolc
+  - [ ] Ritkán használt konyhai eszközök, dekoráció csomagolása
+  - [ ] Internet bekötésének megrendelése az új címre
+
+  **Az utolsó héten**
+  - [ ] Minden doboz felirata: melyik szobába és mi van benne
+  - [ ] A hűtő kiürítése, maradékok elfogyasztása
+  - [ ] Az első éjszaka doboz összepakolása
+  - [ ] Mérőóra-állások lefényképezése mindkét lakásban a költözés napján
+
+  **Lemondani, átjelenteni, címváltozást jelezni**
+  - Áram, gáz, víz: a régi helyen lezárás, az újon átírás (az eljárásnak utána kell nézni)
+  - Internet, tévé, mobil számlázási cím
+  - Posta: utánküldés lehetősége
+  - Munkahely, bank, biztosítók, orvos, állatorvos
+  - Lakcímváltozás bejelentése: a pontos teendőket és határidőt érdemes a hivatalos ügyintézési oldalon ellenőrizni
+
+  **Csomagolási sorrend**
+  - Hetekkel előbb: könyvek, dekoráció, ritkán használt ruhák
+  - Az utolsó héten: konyha nagy része, fürdőszobai tartalék
+  - Az utolsó napon: ágynemű, napi ruhák, kávéfőző
+
+  **Első éjszaka doboz**
+  Ágynemű, törölköző, pizsama, tisztálkodószerek, gyógyszerek, telefontöltő, egy váltás ruha, macskaalom és -eledel, kávé és két bögre, alapszerszámok (csavarhúzó, kés), wc-papír.
+
+  **A költözés napja**
+  - 8:00 Utolsó dobozok lezárása, a macska bezárása egy üres szobába
+  - 9:00 Költöztetők érkezése: nagy bútorok, majd dobozok
+  - 12:00 Indulás Gödöllőre, a macska utolsóként jön, az első éjszaka dobozzal együtt
+  - 14:00 Bútorok elhelyezése a felmért helyükre
+  - Este: az ágy összerakása legyen az első
+
+  **Az első hét**
+  - [ ] Internet ellenőrzése, mérőórák rögzítése
+  - [ ] A konyha és a fürdő kipakolása előbb, a többi ráér
+  - [ ] A régi albérlet kitakarítása és átadása december 31. előtt
+why: |
+  A költözésnél ritkán a cipelés a legnehezebb, sokkal inkább az, hogy kimarad egy lemondás vagy egy átjelentés, és hónapokig fizetsz a régi helyen. Ez a prompt a dátumtól visszafelé ütemez, hetente kevés feladattal, hogy munka mellett is elvégezhető legyen.
+
+  A hivatalos teendőknél kifejezetten kéri, hogy a modell ne találjon ki határidőt, csak jelezze, minek kell utánanézni.
+pitfalls:
+  - "A hivatalos teendőket (lakcímbejelentés, közművek átírása) mindig a szolgáltató vagy a hivatal saját oldalán ellenőrizd, az eljárás változhat."
+  - "Háziállatnál a szállításról és a stresszcsökkentésről az állatorvos ad megbízható tanácsot."
+  - "A listát érdemes egy közös jegyzetbe másolni, hogy mindketten lássátok, mi van már kipipálva."
+follow_ups:
+  - "Készíts ebből egy rövid listát arról, mit kérdezzek a költöztető cégtől az ajánlatkéréskor."
+  - "Írj egy rövid, barátságos üzenetet a szomszédoknak a költözés napjáról."
+core_fields: ["KÖLTÖZÉS", "KIK", "HOLMI"]

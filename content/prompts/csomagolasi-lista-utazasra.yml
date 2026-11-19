@@ -1,0 +1,95 @@
+title: Csomagolási lista utazásra, a saját utadhoz
+seo_title: 'Csomagolási lista AI-jal: semmi ne maradjon otthon'
+summary: "Csomagolási lista az úti célhoz, az évszakhoz és a programokhoz igazítva: kézipoggyász és bőrönd külön, indulás előtti teendőkkel és a gyakori felejtésekkel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [csomagolás, pakolás, utazás, nyaralás, bőrönd, kézipoggyász, lista]
+published: "2026-11-19"
+published_at: "2026-11-19T18:25:00"
+updated: "2026-11-19"
+prompt: |
+  Utazni megyek, és kérek egy csomagolási listát, amely tényleg a saját utamhoz szól, nem egy általános lista.
+
+  Hová, mikor és hány napra: [ÚT]
+  Kik utaznak (gyerek, idős, háziállat): [KIK]
+  Hogyan utazunk, és mekkora csomagot vihetünk (repülő kézipoggyásszal, autó, vonat): [KÖZLEKEDÉS]
+  Mit fogunk csinálni (városnézés, túra, strand, üzleti út, esküvő): [PROGRAM]
+  Amit mindig elfelejtek, vagy amire külön figyelni kell: [FIGYELEM]
+
+  Ezt kérem:
+  1. A lista kategóriánként: iratok és pénz, ruha, tisztálkodás, gyógyszer és elsősegély, elektronika, a programokhoz kellő dolgok, gyerekeknek (ha van).
+  2. Jelöld, mi menjen a kézipoggyászba, és mi mehet a feladott vagy nagy csomagba.
+  3. Ruháknál mennyiség is legyen, a napok számához igazítva, mosás nélkül vagy egy mosással számolva.
+  4. Utazás előtti teendők (például online utasfelvétel, időjárás megnézése, otthon áram és víz, háziállat ellátása).
+  5. A végén az 5 leggyakrabban otthon felejtett dolog.
+
+  Úti okmányokról, beutazási szabályokról és a repülőtéri előírásokról (folyadék, akkumulátor) ne írj konkrét szabályt, csak jelezd, hogy a légitársaság vagy a hivatalos oldal szerint ellenőrizni kell.
+example_input:
+  - field: ÚT
+    value: "Lisszabon, március közepén, 5 nap."
+  - field: KIK
+    value: "Ketten, felnőttek."
+  - field: KÖZLEKEDÉS
+    value: "Fapados repülő, csak kézipoggyász, fejenként egy kisebb bőrönd és egy hátizsák."
+  - field: PROGRAM
+    value: "Sok gyaloglás a városban, egy napos kirándulás Sintrába, esténként étterem."
+  - field: FIGYELEM
+    value: "Mindig otthon felejtem a töltőt és a napszemüveget."
+example_tool: Claude
+example_output: |
+  **Iratok és pénz (hátizsákba)**
+  - [ ] Személyi igazolvány vagy útlevél (az elfogadott iratot a légitársaság és a hivatalos utazási oldal alapján ellenőrizd)
+  - [ ] Beszállókártya a telefonon és kinyomtatva
+  - [ ] Bankkártya, egy kevés készpénz euróban
+  - [ ] Európai egészségbiztosítási kártya, utasbiztosítás adatai
+
+  **Ruha (kézipoggyászba, 5 napra, mosás nélkül)**
+  - [ ] 2 kényelmes, bejáratott cipő (ez a legfontosabb: sok a dombos, macskaköves utca)
+  - [ ] 3 nadrág vagy szoknya, 5 póló vagy felső
+  - [ ] 1 pulóver és egy könnyű, vízálló dzseki (márciusban szeles és változékony lehet, nézd meg az előrejelzést)
+  - [ ] 1 csinosabb öltözet az esti éttermekhez
+  - [ ] Fehérnemű és zokni 5+1 napra, pizsama
+
+  **Tisztálkodás**
+  - [ ] Kisméretű kiszerelések (a folyadékszabályt a légitársaságnál ellenőrizd)
+  - [ ] Naptej (márciusban is erős lehet a nap), ajakbalzsam
+
+  **Gyógyszer és elsősegély**
+  - [ ] Rendszeresen szedett gyógyszerek, eredeti dobozban
+  - [ ] Fájdalomcsillapító, sebtapasz, vízhólyag-tapasz a sok gyalogláshoz
+
+  **Elektronika (hátizsákba)**
+  - [ ] Telefon és **töltő** ← tedd most a hátizsákba!
+  - [ ] Külső akkumulátor (a vihetőség szabályait a légitársaságnál nézd meg)
+  - [ ] Fülhallgató
+
+  **A programokhoz**
+  - [ ] Kis hátizsák a sintrai naphoz, kulacs
+  - [ ] **Napszemüveg** ← ez is mehet már most a táskába
+  - [ ] Esernyő vagy esőkabát
+
+  **Utazás előtti teendők**
+  - [ ] Online utasfelvétel, beszállókártyák letöltése
+  - [ ] Időjárás-előrejelzés megnézése 2-3 nappal indulás előtt
+  - [ ] A sintrai belépők és a vonat időpontjainak megnézése
+  - [ ] Otthon: ablakok, víz, a hűtő romlandó tartalma
+
+  **Az 5 leggyakrabban otthon felejtett dolog**
+  1. Telefontöltő
+  2. Napszemüveg
+  3. Gyógyszer
+  4. Fülhallgató
+  5. Az utasbiztosítás adatai
+why: |
+  Az általános csomagolási listák fele felesleges, a másik feléből pont az hiányzik, ami a te utadhoz kell. Ez a prompt az úti célhoz, az évszakhoz, a programokhoz és a csomagkorláthoz igazítja a listát, és külön jelöli, mi menjen a kézipoggyászba.
+
+  A hivatalos szabályokat (iratok, folyadék, akkumulátor) szándékosan nem találja ki, hanem megmondja, hol ellenőrizd.
+pitfalls:
+  - "A beutazási szabályokat, az elfogadott iratokat és a légitársaság csomagszabályait mindig a hivatalos oldalon ellenőrizd, mert változhatnak."
+  - "Az időjárást közvetlenül indulás előtt nézd meg, a lista ruhamennyiségét ahhoz igazítsd."
+  - "Másold a listát a telefonod jegyzetei közé, és pipáld ki csomagolás közben."
+follow_ups:
+  - "Készíts ugyanebből egy listát gyerekkel utazókra."
+  - "Rövidítsd le úgy, hogy egy hátizsákba férjen 3 napra."
+core_fields: ["ÚT", "KÖZLEKEDÉS", "PROGRAM"]
