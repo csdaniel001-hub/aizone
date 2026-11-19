@@ -935,7 +935,7 @@ h1{letter-spacing:-.025em}
 .pitch h1{font-size:clamp(2.1rem,3.5vw,3.3rem);line-height:1}
 @media (max-width:700px){[data-theme=light] .pitch-actions .btn:not(.btn--primary){box-shadow:none;background:none}.pitch h1{font-size:2.3rem}}
 /* ===== a minta szerkezete: hajszálvonalak, számozott szakaszok, fekete sáv füllel és számokkal, kártyák, narancs zárás ===== */
-main{counter-reset:sec 3}
+main{counter-reset:sec 4}
 .section--ruled{counter-increment:sec;margin-top:3.2rem;padding-top:1.4rem}
 .section--ruled::before{display:none}
 .section-head{align-items:flex-end}
@@ -2750,7 +2750,7 @@ main:has(.hub-hero){counter-reset:sec 1}
 
 /* Főoldal: Most az AIZone-on */
 .now{margin:2.8rem 0 0}
-.now-title{margin:0 0 1.1rem;font:800 .78rem/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:#8D8F9B}
+.now-title{margin:0 0 1.1rem}
 .now-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
 .now-col{border-top:3px solid #16171D;padding-top:.8rem}
 .now-col--news{border-top-color:#EC5800}
@@ -2766,3 +2766,5 @@ main:has(.hub-hero){counter-reset:sec 1}
 .now-col li a:hover strong{color:#EC5800}
 .now-col li a:focus-visible{outline:2px solid #EC5800;outline-offset:2px}
 @media (max-width:900px){.now-cols{grid-template-columns:1fr;gap:1.8rem}}
+
+.closer{counter-increment:sec}.sec-ctr::before{content:"/ " counter(sec,decimal-leading-zero)}

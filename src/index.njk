@@ -13,7 +13,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 <section class="pitch">
   <div class="pitch-top">
     <div class="pitch-text">
-      <p class="sec-no"><span>Kész AI promptok magyarul</span><i></i><b>/ 01</b></p>
+      <p class="sec-no sec-no--row"><b>/ 01</b><span>Kész AI promptok magyarul</span><i></i></p>
       <h1>Mit kérnél <span class="h-dim">az <span class="nw">AI-tól?</span></span></h1>
       <p class="pitch-lead">Válassz egy feladatot, másold a kész promptot a kedvenc AI-eszközödbe, és az AI megkérdezi, amit tudnia kell. Ha pontosabb választ szeretnél, a saját adataidat is beírhatod.</p>
       <p class="pitch-actions">
@@ -29,7 +29,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
       <ul class="pitch-asks is-off" aria-hidden="true">{% for ask in [['karacsonyi-udvozlet-tobb-cimzettnek','egy karácsonyi üdvözletet'],['termekleiras-webshopba','egy termékleírást'],['allashirdetes-megirasa','egy álláshirdetést'],['ujevi-fogadalombol-megvalosithato-terv','egy újévi tervet'],['cselekmenyvazlat-fejezetekre','egy cselekményvázlatot'],['karacsonyi-kepeslap-sajat-stilusban','egy karácsonyi képeslapot'],['ajandekotletek-szemelyre-szabva','egy ajándékötletet'],['hirlevel-targysorok','egy hírlevél-tárgysort'],['belso-linkelesi-audit','egy linkauditot'],['hibakereses-modszeresen-feltevesekkel','egy hibakeresést']] %}{% for p in library.prompts %}{% if p.slug == ask[0] %}<li><a href="{{ p.url }}" tabindex="-1">{{ ask[1] }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
       </div>
     </div>
-    <p class="pitch-proof"><span>Ingyenes</span><span>Regisztráció nélkül</span><span>Magyarul</span><i aria-hidden="true"></i><b>Görgess a promptokért</b></p>
   </div>
 </section>
 
@@ -81,7 +80,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 </section>
 
 <section class="now" aria-labelledby="now-cim">
-  <h2 class="now-title" id="now-cim">Most az AIZone-on</h2>
+  <h2 class="now-title sec-no sec-no--row" id="now-cim"><b>/ 04</b><span>Most az AIZone-on</span><i></i></h2>
   <div class="now-cols">
     <div class="now-col now-col--news">
       <div class="now-head"><h3>Friss AI hírek</h3><a href="/ai-ujdonsagok/">Összes hír</a></div>
@@ -132,47 +131,6 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
-<section class="section section--ruled kits-home">
-  <div class="section-head" data-label="Eszközök"><h2>Ingyenes eszközök, <span class="h-dim">regisztráció nélkül</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
-  <div class="kit-marquee" data-marquee>
-    <ul class="kit-track">
-      {% for pass in [0, 1] %}{% for k in kits %}<li{% if pass %} aria-hidden="true"{% endif %}><a class="kit-chip" href="{{ k.url }}"{% if pass %} tabindex="-1"{% endif %}><span class="kit-ico">{{ ui.icon(k.icon) }}</span><span class="kit-chip-t"><strong>{{ k.title }}{% if k.isNew %}<span class="kit-new">új</span>{% endif %}</strong><em>{{ k.line }}</em></span></a></li>{% endfor %}{% endfor %}
-    </ul>
-  </div>
-</section>
-{% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.animeGallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
-{% if gzHome.length %}
-<section class="section gz-home" aria-label="Geekzone">
-  <div class="gz-home-in">
-    <div class="gz-home-txt">
-      <p class="gz-home-new">Új rovat</p>
-      <h2>Geekzone</h2>
-      <p>Anime galéria másolható promptokkal, kész Suno-promptok anime zenéhez, promptok játékhoz és szerepjátékhoz, kockadobó és névgenerátor.</p>
-      <p class="gz-home-acts"><a class="gz-home-go" href="/geekzone/#gz-galeria">Anime galéria</a><a class="gz-home-go gz-home-go--ghost" href="/geekzone/">Az egész rovat</a></p>
-    </div>
-    <ul class="gz-home-pics">{% for g in gzHome %}<li><a href="/geekzone/#gz-galeria" aria-label="Anime galéria: {{ g.title }}"><img src="{{ g.thumb }}" alt="{{ g.alt }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy"></a></li>{% endfor %}</ul>
-  </div>
-</section>
-{% endif %}
-
-<section class="section section--ruled">
-  <div class="section-head" data-label="Válogatások"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
-  <ul class="who-list">{% for c in library.collections %}<li><a href="{{ c.url }}">{{ c.short or c.title }}</a></li>{% endfor %}</ul>
-</section>
-
-
-
-<section class="section img-band" aria-label="Képgenerálás AI-jal">
-  <div class="img-band-text">
-    <p class="img-band-label">Képgenerálás</p>
-    <h2>Ilyen képet <span class="h-dim">te is készíthetsz</span></h2>
-    <p>Ez a karakter AI-jal készült, egyetlen promptból. Nézd meg a képgeneráló promptokat, és próbáld ki a saját ötleteddel.</p>
-    <ul class="img-band-list">{% set n = 0 %}{% for pr in library.prompts %}{% if pr.category == 'kepgeneralas' and n < 3 %}{% set n = n + 1 %}<li><a href="{{ pr.url }}">{{ pr.title }} {{ ui.icon('arrow-ne') }}</a></li>{% endif %}{% endfor %}</ul>
-    <div class="img-band-actions"><a class="img-band-go" href="/temak/kepgeneralas/">Képgeneráló promptok {{ ui.icon('arrow') }}</a><a class="img-band-alt" href="/geekzone/#gz-galeria">Anime galéria</a></div>
-  </div>
-  <div class="img-band-fig" aria-hidden="true"><img src="/assets/figurak/anime.webp" alt="" width="878" height="1300" loading="lazy" decoding="async"></div>
-</section>
-
 <section class="section section--ruled topics tbox-sec">
   <div class="tbox">
     <div class="tbox-head">
@@ -187,26 +145,47 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
-
-
-
-
 <section class="section section--ruled">
-  <div class="section-head" data-label="Újdonságok"><h2>Legújabb promptok</h2><a href="/promptok/">Promptkönyvtár</a></div>
-  <div class="cards">{% for p in library.prompts | limit(6) %}{{ ui.card(p) }}{% endfor %}</div>
+  <div class="section-head" data-label="Válogatások"><h2>Kinek keresel?</h2><a href="/gyujtemenyek/">Összes válogatás</a></div>
+  <ul class="who-list">{% for c in library.collections %}<li><a href="{{ c.url }}">{{ c.short or c.title }}</a></li>{% endfor %}</ul>
 </section>
-
-{% if library.updates.length %}
-{% set vendorPages = [] %}{% for v in library.updateVendors %}{% set vendorPages = (vendorPages.push(v.slug), vendorPages) %}{% endfor %}
-<section class="section section--ruled">
-  <div class="section-head" data-label="AI hírek"><h2>Friss hírek az AI világából</h2><a href="/ai-ujdonsagok/">Összes AI hír</a></div>
-  <div class="cards nw-cards">{% for u in library.updates | limit(4) %}{{ ui.newscard(u, vendorPages, loop.first) }}{% endfor %}</div>
-</section>
-{% endif %}
 
 {{ ui.adslot('home_mid', library.ads, site.url, 'home', '') }}
 
+<section class="section section--ruled kits-home">
+  <div class="section-head" data-label="Eszközök"><h2>Ingyenes eszközök, <span class="h-dim">regisztráció nélkül</span></h2><a href="/eszkoztar/">Összes eszköz</a></div>
+  <div class="kit-marquee" data-marquee>
+    <ul class="kit-track">
+      {% for pass in [0, 1] %}{% for k in kits %}<li{% if pass %} aria-hidden="true"{% endif %}><a class="kit-chip" href="{{ k.url }}"{% if pass %} tabindex="-1"{% endif %}><span class="kit-ico">{{ ui.icon(k.icon) }}</span><span class="kit-chip-t"><strong>{{ k.title }}{% if k.isNew %}<span class="kit-new">új</span>{% endif %}</strong><em>{{ k.line }}</em></span></a></li>{% endfor %}{% endfor %}
+    </ul>
+  </div>
+</section>
 
+<section class="section img-band" aria-label="Képgenerálás AI-jal">
+  <div class="img-band-text">
+    <p class="img-band-label">Képgenerálás</p>
+    <h2>Ilyen képet <span class="h-dim">te is készíthetsz</span></h2>
+    <p>Ez a karakter AI-jal készült, egyetlen promptból. Nézd meg a képgeneráló promptokat, és próbáld ki a saját ötleteddel.</p>
+    <ul class="img-band-list">{% set n = 0 %}{% for pr in library.prompts %}{% if pr.category == 'kepgeneralas' and n < 3 %}{% set n = n + 1 %}<li><a href="{{ pr.url }}">{{ pr.title }} {{ ui.icon('arrow-ne') }}</a></li>{% endif %}{% endfor %}</ul>
+    <div class="img-band-actions"><a class="img-band-go" href="/temak/kepgeneralas/">Képgeneráló promptok {{ ui.icon('arrow') }}</a><a class="img-band-alt" href="/geekzone/#gz-galeria">Anime galéria</a></div>
+  </div>
+  <div class="img-band-fig" aria-hidden="true"><img src="/assets/figurak/anime.webp" alt="" width="878" height="1300" loading="lazy" decoding="async"></div>
+</section>
+
+{% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.animeGallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
+{% if gzHome.length %}
+<section class="section gz-home" aria-label="Geekzone">
+  <div class="gz-home-in">
+    <div class="gz-home-txt">
+      <p class="gz-home-new">Új rovat</p>
+      <h2>Geekzone</h2>
+      <p>Anime galéria másolható promptokkal, kész Suno-promptok anime zenéhez, promptok játékhoz és szerepjátékhoz, kockadobó és névgenerátor.</p>
+      <p class="gz-home-acts"><a class="gz-home-go" href="/geekzone/#gz-galeria">Anime galéria</a><a class="gz-home-go gz-home-go--ghost" href="/geekzone/">Az egész rovat</a></p>
+    </div>
+    <ul class="gz-home-pics">{% for g in gzHome %}<li><a href="/geekzone/#gz-galeria" aria-label="Anime galéria: {{ g.title }}"><img src="{{ g.thumb }}" alt="{{ g.alt }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy"></a></li>{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
 
 {% if library.guides.length %}
 <section class="section section--ruled">
@@ -242,9 +221,10 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   {% endif %}
 </section>
 {% endif %}
+
 <section class="closer">
   <div class="closer-text">
-    <p class="sec-no sec-no--row"><b>/ 09</b><span>Saját prompt</span><i></i></p>
+    <p class="sec-no sec-no--row"><b class="sec-ctr"></b><span>Saját prompt</span><i></i></p>
     <h2>Nem találod, <span class="h-dim">amit keresel?</span></h2>
     <p>A prompt építő néhány kérdéssel végigvezet, és a válaszaidból összerakja a saját promptodat.</p>
     <a class="btn btn--line" href="/prompt-epito/">Prompt építő <i aria-hidden="true">↗</i></a>
