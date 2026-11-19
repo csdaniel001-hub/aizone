@@ -96,3 +96,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1031
     height: 1280
+  - src: /assets/samples/kisallat-portre-macska-chatgpt.webp
+    thumb: /assets/samples/kisallat-portre-macska-chatgpt-s.webp
+    alt: "Régi olajfestmény stílusú portré: vörös cirmos macska barna pilótasapkában, repülőszemüveggel és fehér selyemsállal, felhős ég előtt"
+    tool: ChatGPT
+    note: "saját kitöltéssel: cirmos macska 1920-as évekbeli pilótaként"
+    width: 1024
+    height: 1280

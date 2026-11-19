@@ -82,3 +82,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1024
     height: 1280
+  - src: /assets/samples/poszthatter-kave-chatgpt.webp
+    thumb: /assets/samples/poszthatter-kave-chatgpt-s.webp
+    alt: "Felülnézeti fotó: cappuccino csészealjon és szétszórt kávébabok a bal felső sarokban, a kép többi része üres világos bézs felület"
+    tool: ChatGPT
+    note: "saját kitöltéssel: cappuccino és kávébabok, bézs háttér"
+    width: 1024
+    height: 1280

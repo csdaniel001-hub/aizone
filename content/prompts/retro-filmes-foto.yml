@@ -98,3 +98,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1280
     height: 960
+  - src: /assets/samples/retro-filmes-stég-mj.webp
+    thumb: /assets/samples/retro-filmes-stég-mj-s.webp
+    alt: "Kilencvenes évekbeli filmfotó hatású kép: három kitalált fiatal ül nevetve egy fa stégen naplementekor, nádas és dombok, fénybeszűrődés a jobb szélen"
+    tool: Midjourney
+    note: "saját kitöltéssel: három barát a stégen naplementekor, angol változat"
+    width: 1280
+    height: 853

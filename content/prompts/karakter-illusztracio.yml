@@ -90,3 +90,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1280
     height: 1280
+  - src: /assets/samples/karakter-kaktusz-chatgpt.webp
+    thumb: /assets/samples/karakter-kaktusz-chatgpt-s.webp
+    alt: "Kacsintó, hüvelykujjat mutató kis kaktusz kabalafigura rózsaszín virággal a fején, téglavörös cserépben, fehér háttéren"
+    tool: ChatGPT
+    note: "saját kitöltéssel: kaktusz egy növényes webshopnak"
+    width: 1254
+    height: 1254

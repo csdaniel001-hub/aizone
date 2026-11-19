@@ -87,3 +87,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 864
     height: 1216
+  - src: /assets/samples/eskuvoi-meghivo-mezei-mj.webp
+    thumb: /assets/samples/eskuvoi-meghivo-mezei-mj-s.webp
+    alt: "Akvarelles esküvői meghívó díszítése mezei virágokkal: pipacs, búzavirág, kamilla és búzakalász a lap szélein, középen üres, vékony arany kerettel jelölt szöveghely"
+    tool: Midjourney
+    note: "saját kitöltéssel: mezei virágok, angol változat"
+    width: 917
+    height: 1280

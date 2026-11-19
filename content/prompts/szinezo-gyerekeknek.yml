@@ -86,3 +86,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 956
     height: 1280
+  - src: /assets/samples/szinezo-vonat-chatgpt.webp
+    thumb: /assets/samples/szinezo-vonat-chatgpt-s.webp
+    alt: "Fekete-fehér színezőlap kicsiknek: mosolygós gőzmozdony három kocsival, bennük nyuszi, maci és kacsa, felhők és nap"
+    tool: ChatGPT
+    note: "saját kitöltéssel: vonat állatokkal, 3-5 éveseknek"
+    width: 960
+    height: 1280

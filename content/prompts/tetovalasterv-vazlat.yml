@@ -87,3 +87,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 1254
     height: 1254
+  - src: /assets/samples/tetovalasterv-macska-chatgpt.webp
+    thumb: /assets/samples/tetovalasterv-macska-chatgpt-s.webp
+    alt: "Három minimalista vonalas tetoválásterv: holdsarlón ülő macska sziluettje csillagokkal, egyre több pontozással és részlettel"
+    tool: ChatGPT
+    note: "saját kitöltéssel: macska a holdsarlóban, bokára"
+    width: 1254
+    height: 1254

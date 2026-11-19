@@ -87,3 +87,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 848
     height: 1264
+  - src: /assets/samples/falikep-vitorlas-mj.webp
+    thumb: /assets/samples/falikep-vitorlas-mj-s.webp
+    alt: "Szemcsés, riso-nyomat hatású falikép: egyetlen vitorlás hajnalban a ködös tavon, barackszínű tükröződés, sötétkék víz és dombok"
+    tool: Midjourney
+    note: "saját kitöltéssel: vitorlás a ködös tavon, angol változat"
+    width: 853
+    height: 1280

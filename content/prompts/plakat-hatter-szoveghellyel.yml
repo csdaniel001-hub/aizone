@@ -92,3 +92,10 @@ images:
     note: "a prompt példakitöltésével készült"
     width: 960
     height: 1280
+  - src: /assets/samples/plakat-hatter-piac-chatgpt.webp
+    thumb: /assets/samples/plakat-hatter-piac-chatgpt-s.webp
+    alt: "Őszi piaci plakáthátér: fonott kosár piros almákkal és tökökkel egy faládán, a kép felső része homályos, világos őszi lomb a cím helyének"
+    tool: ChatGPT
+    note: "saját kitöltéssel: őszi termelői piac a főtéren"
+    width: 960
+    height: 1280

@@ -89,3 +89,10 @@ images:
   note: "a prompt példakitöltésével készült; a második és a hatodik jel hasonlít egymásra, ilyenkor kérj új irányt"
   width: 1280
   height: 859
+- src: /assets/samples/logootletek-meheszet-chatgpt.webp
+  thumb: /assets/samples/logootletek-meheszet-chatgpt-s.webp
+  alt: "Hat egyszínű, barna logójel-ötlet egy családi méhészetnek: mézesüveg, hatszögbe zárt méh, méhsejtek, kör alakú embléma, folytonos vonalas méh és egy felnagyított részlet"
+  tool: ChatGPT
+  note: "saját kitöltéssel: családi méhészet, méhsejt és méh"
+  width: 1280
+  height: 853

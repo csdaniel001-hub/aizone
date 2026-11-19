@@ -106,3 +106,10 @@ images:
     note: "a prompt korábbi változatával készült: az arányok és a táska oldala nem egyezik pontosan, ezért szigorítottunk a prompton"
     width: 1280
     height: 715
+  - src: /assets/samples/karakterlap-robot-chatgpt.webp
+    thumb: /assets/samples/karakterlap-robot-chatgpt-s.webp
+    alt: "Karakterlap négy nézetből: kis robot kék kertészkötényben, zöld locsolókannával, szemből, oldalról, hátulról és a kannát megemelve"
+    tool: ChatGPT
+    note: "saját kitöltéssel: robotkertész, szürke, sárga és kék"
+    width: 1280
+    height: 720
