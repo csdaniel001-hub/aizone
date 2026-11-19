@@ -1,0 +1,9 @@
+---
+permalink: /assets/zoni-adat.js
+eleventyExcludeFromCollections: true
+---
+{%- set items = [] -%}
+{%- for p in library.prompts -%}{%- set items = (items.push({t: p.title, u: p.url, s: p.summary, k: (p.tags or []) | join(' '), c: p.cat.title, i: (p.images and p.images.length > 0)}), items) -%}{%- endfor -%}
+{%- set gs = [] -%}
+{%- for g in library.guides -%}{%- set gs = (gs.push({t: g.title, u: g.url, s: g.summary or g.description or ''}), gs) -%}{%- endfor -%}
+window.ZONI_ADAT={p:{{ items | dump | safe }},g:{{ gs | dump | safe }}};
