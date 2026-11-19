@@ -102,12 +102,19 @@
 
 
   // képkocka-szalagok: n kocka, ms hossz, loop, és mozgáscsökkentésnél a megmutatott álló kocka
-  var ANIM = { rest: [1, 0, 0, 0], wave: [20, 1200, 0, 4], think: [14, 840, 1, 0], happy: [14, 840, 0, 4], shrug: [12, 720, 0, 6] }, animTimer = null;
+  var ANIM = { rest: [1, 0, 0, 0], idle: [24, 3840, 1, 0], wave: [20, 1200, 0, 4], think: [14, 840, 1, 0], happy: [14, 840, 0, 4], shrug: [12, 720, 0, 6] }, animTimer = null, cur = '', idleOk = {};
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function play(n) {
-    var av = document.querySelector('.zoni-oldal .zoni-avatar') || panel.querySelector('.zoni-avatar'), a = ANIM[n]; if (!av) return;
-    clearTimeout(animTimer);
+    var av = document.querySelector('.zoni-oldal .zoni-avatar') || panel.querySelector('.zoni-avatar'); if (!av) return;
+    clearTimeout(animTimer); cur = n;
     var hd = av.classList.contains('zoni-avatar--big') ? '-hd' : '';
+    // nyugalmi helyzetben lassú „lélegző” hurok; amíg a szalag nem töltődött be, az álló kocka látszik
+    if (n === 'rest' && !reduce) {
+      var u = IMG('zoni-idle' + hd + '.webp');
+      if (idleOk[u] === 1) n = 'idle';
+      else if (!idleOk[u]) { idleOk[u] = 2; var im = new Image(); im.onload = function () { idleOk[u] = 1; if (cur === 'rest') play('rest'); }; im.src = u; }
+    }
+    var a = ANIM[n];
     av.style.backgroundImage = 'url("' + IMG('zoni-' + n + hd + '.webp') + '")';
     av.style.backgroundSize = (a[0] * 100) + '% 100%';
     av.style.animation = 'none'; void av.offsetWidth;
