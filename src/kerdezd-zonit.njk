@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /kerdezd-zonit/
+pageType: page
+title: "Kérdezd Zonit: promptkereső segéd magyarul"
+description: "Írd le, mire használnád az AI-t, és Zoni megkeresi a hozzá illő kész promptot vagy útmutatót. Gyors, magyar nyelvű, és semmit nem küld el."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Kérdezd Zonit', url: '/kerdezd-zonit/' }], site.url) }}
+<section class="zoni-oldal">
+  <div class="zoni-oldal-figura"><div class="zoni-avatar zoni-avatar--big" aria-hidden="true" style="background-image:url('/assets/zoni/zoni-rest.webp')"></div></div>
+  <div class="zoni-oldal-fo">
+    <h1>Kérdezd Zonit</h1>
+    <p class="lead">Mondd el egy mondatban, mire használnád az AI-t, és Zoni megkeresi a hozzá illő kész promptot a {{ library.prompts.length }} közül. Nem kell tudnod, hogyan hívják a feladatot: elég, ha leírod a saját szavaiddal.</p>
+    <div id="zoni-oldal-chat"><noscript><p>Zoni működéséhez JavaScript kell. A promptokat a <a href="/promptok/">Promptkönyvtárban</a> is böngészheted.</p></noscript></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head" data-label="Ötletek"><h2>Ezt kérdezik a legtöbben</h2></div>
+  <div class="zoni-pelda">
+    {% for q in ['Születésnapi köszöntőt írnék anyának', 'Önéletrajzot kell írnom', 'Matricát terveznék a webshopomba', 'Heti menüt kérnék a családnak', 'Óravázlatot készítenék', 'Használt holmit adnék el', 'Excel-képletet keresek', 'Esti mesét írnék a gyerekemnek', 'Logót szeretnék a cégemnek', 'Régi fotót javítanék fel'] %}
+    <button type="button" class="zoni-chip" data-zoni-q="{{ q }}">{{ q }}</button>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head" data-label="Gyakori kérdések"><h2>Amire Zoni rögtön válaszol</h2></div>
+  <div class="zoni-gyik prose">
+    {% for f in zoniFaq %}
+    <h3>{{ f.q }}</h3>
+    <p>{{ f.a }} <a href="{{ f.l[0] }}">{{ f.l[1] }}</a></p>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head" data-label="Őszintén"><h2>Mit tud Zoni, és mit nem?</h2></div>
+  <div class="prose">
+    <p>Zoni nem mesterséges intelligencia, hanem egy kereső, ami a böngésződben fut. Amit beírsz, az nem megy el sehova, és nem is tárolunk belőle semmit. Az oldal promptjai és útmutatói között keres: érti a magyar toldalékokat, ismer néhány szinonimát, és a gyakori kérdésekre kész választ ad.</p>
+    <p>Általános kérdésekre (tények, számolás, egyéni tanács) nem tud felelni. Ilyenkor kérdezd közvetlenül a ChatGPT-t, a Geminit vagy a Claude-ot, akár egy promptunkkal. Zoni annál többet tud, minél több prompt van az oldalon, ezért hétről hétre okosabb lesz.</p>
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in zoniFaq %}{"@type":"Question","name":{{ f.q | jsonScript | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonScript | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>

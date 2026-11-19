@@ -74,15 +74,8 @@
   }
 
   // gyakori kérdések: előre megírt rövid válasz és egy hasznos link
-  var FAQ = [
-    { k: /(mi az a prompt|mi a prompt|mit jelent a prompt|(jo|hatekony) prompt|promptot ir|irjak promptot|hogyan kezdjem|kezdo vagyok|most ismerkedem)/, a: 'A prompt az az utasítás, amit az AI-nak írsz. Minél pontosabban leírod, kinek, mit és milyen formában szeretnél, annál jobb választ kapsz. Nálunk kész, kitölthető promptok vannak, de a saját írásához is van útmutató.', l: ['/utmutatok/jo-prompt-irasa/', 'Hogyan írj jó promptot?'] },
-    { k: /(melyik|legjobb|valasszak|valasszam).*(ai|chatgpt|gemini|claude|copilot)|(chatgpt|gemini|claude).*(vagy|vs|jobb)/, a: 'Hétköznapi feladatokra bármelyik jó, ami kéznél van: ChatGPT, Gemini, Claude vagy Copilot. Hosszabb szövegnél és elemzésnél érdemes kettőt is kipróbálni ugyanazzal a prompttal. Az útmutatónk segít dönteni.', l: ['/utmutatok/melyik-ai-t-valasszam/', 'Melyik AI-t válasszam?'] },
-    { k: /\b(ingyen\w*|fizetos|dijmentes|mennyibe kerul\w*|penzbe kerul\w*|elofizet\w*)\b/, a: 'Az AIZone promptjai ingyenesek, regisztrálni sem kell. Másold ki, töltsd ki, és illeszd be abba az AI-ba, amit használsz. A legtöbb AI-eszköznek van ingyenes változata, a promptjaink azzal is működnek.', l: ['/promptok/', 'Böngészd a promptokat'] },
-    { k: /(kitolt|mezo|szogletes|zarojel|hogyan hasznal|hogy mukodik|mit csinaljak|hogyan masol)/, a: 'A promptban a szögletes zárójeles részeket, például [TÉMA], cseréld ki a saját adataidra. A prompt oldalán ezt mezőkben is megteheted, a „Másolás” gomb már a kitöltött szöveget adja. Utána illeszd be a kedvenc AI-odba.', l: ['/utmutatok/jo-prompt-irasa/', 'Hogyan írj jó promptot?'] },
-    { k: /(midjourney|angol)/, a: 'A képes promptoknál a prompt fölötti kapcsolóval angolra válthatsz. A Midjourney-hez ez kell: az angol változat egy sorba fűzi a szöveget, és a végére teszi a --no és --ar paramétereket.', l: ['/utmutatok/magyarul-vagy-angolul/', 'Magyarul vagy angolul?'] },
-    { k: /(nem jo|rossz valasz|hulyeseg|teved|hibas)/, a: 'Ez gyakori. Kérj javítást konkrétan (mi rossz, mi legyen helyette), vagy kezdj új beszélgetést pontosabb adatokkal. A tényeket mindig ellenőrizd.', l: ['/utmutatok/ha-az-elso-valasz-nem-jo/', 'Ha az első válasz nem jó'] },
-    { k: /(szemelyes adat|jelszo|adatvedelem|mit ne irj|milyen adatot|biztonsagos|bizalmas)/, a: 'Jelszót, bankkártyaszámot, személyi számot és más érzékeny adatot ne írj be egyik AI-ba sem. A promptjaink úgy készültek, hogy név helyett monogram vagy leírás is elég legyen.', l: ['/utmutatok/mit-ne-irj-be-az-ai-ba/', 'Mit ne írj be az AI-ba?'] }
-  ];
+  var FAQ = null;
+  var faqs = function () { if (!FAQ) FAQ = (data.f || []).map(function (x) { return { k: new RegExp(x.k), a: x.a, l: x.l }; }); return FAQ; };
 
   var CHIPS = [
     { t: 'Képet szeretnék', a: 'Képgeneráláshoz itt vannak a kipróbált promptjaink, mindegyik mellett mintakép. Írd be, mit szeretnél (például matrica, falikép, logó), és megkeresem.', q: 'kep', link: ['/temak/kepgeneralas/', 'Összes képes prompt'] },
@@ -112,7 +105,7 @@
   var ANIM = { rest: [1, 0, 0, 0], wave: [20, 1200, 0, 4], think: [14, 840, 1, 0], happy: [14, 840, 0, 4], shrug: [12, 720, 0, 6] }, animTimer = null;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function play(n) {
-    var av = panel.querySelector('.zoni-avatar'), a = ANIM[n]; if (!av) return;
+    var av = document.querySelector('.zoni-oldal .zoni-avatar') || panel.querySelector('.zoni-avatar'), a = ANIM[n]; if (!av) return;
     clearTimeout(animTimer);
     av.style.backgroundImage = 'url("' + IMG('zoni-' + n + '.webp') + '")';
     av.style.backgroundSize = (a[0] * 100) + '% 100%';
@@ -144,7 +137,7 @@
       setTimeout(function () {
         typing.remove();
         if (chip) { say(esc(chip.a) + '<br>' + linkHtml(chip.link)); play('happy'); return; }
-        var n = norm(q), f = FAQ.find(function (x) { return x.k.test(n); });
+        var n = norm(q), f = faqs().find(function (x) { return x.k.test(n); });
         var rs = search(q);
         if (f) { say(esc(f.a) + '<br>' + linkHtml(f.l)); play('happy'); return; }
         if (rs.length) { say('Ezeket találtam neked:' + resultsHtml(rs)); play('happy'); }
@@ -153,12 +146,12 @@
     }).catch(function () { typing.remove(); say('Most nem sikerült betölteni a keresőt. Próbáld újra egy kicsit később.'); });
   }
 
-  var opened = false;
+  var opened = false, pageMode = false;
   function open(o) {
     panel.hidden = !o; btn.setAttribute('aria-expanded', String(o)); btn.classList.toggle('is-open', o);
     if (o) play('wave');
     if (o && !opened) { opened = true; say('Szia! Zoni vagyok. Mondd el, mire használnád az AI-t, és megkeresem hozzá a legjobb promptot.'); chips(); loadData(); }
-    if (o) setTimeout(function () { panel.querySelector('input').focus(); }, 50);
+    if (o && !pageMode) setTimeout(function () { panel.querySelector('input').focus(); }, 50);
   }
   btn.onclick = function () { open(panel.hidden); };
   panel.querySelector('.zoni-x').onclick = function () { open(false); btn.focus(); };
@@ -166,6 +159,14 @@
   panel.querySelector('form').onsubmit = function (e) { e.preventDefault(); var i = panel.querySelector('input'); var q = i.value.trim(); if (q) { i.value = ''; ask(q); } };
 
   var mount = function () {
+    // Kérdezd Zonit oldal: a beszélgetés az oldalba ágyazva jelenik meg, sarokgomb nélkül
+    var host = document.getElementById('zoni-oldal-chat');
+    if (host) {
+      pageMode = true; panel.classList.add('zoni-panel--page'); panel.removeAttribute('role'); host.appendChild(panel);
+      window.zoniAsk = function (q) { ask(q); panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
+      document.addEventListener('click', function (e) { var b = e.target.closest('[data-zoni-q]'); if (b) { e.preventDefault(); window.zoniAsk(b.getAttribute('data-zoni-q')); } });
+      open(true); return;
+    }
     document.body.appendChild(panel); document.body.appendChild(btn);
     setTimeout(function () { if (!opened) { btn.classList.add('zoni-hello'); setTimeout(function () { btn.classList.remove('zoni-hello'); }, 1200); } }, 20000);
   };
