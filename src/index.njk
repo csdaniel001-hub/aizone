@@ -196,6 +196,34 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 <section class="section section--ruled">
   <div class="section-head" data-label="Tudástár"><h2>Útmutatók</h2><a href="/utmutatok/">Mind a {{ library.guides.length }} cikk</a></div>
   <div class="cards nw-cards">{% for g in library.guides | limit(4) %}{{ ui.guidecard(g, loop.first) }}{% endfor %}</div>
+  {% if library.guides.length > 4 %}
+  <div class="gp" data-gpager data-per="6">
+    <h3 class="gp-title">Korábbi útmutatók</h3>
+    <ol class="ga-all-list gp-list" aria-live="polite">{% for g in library.guides %}{% if loop.index > 4 %}<li><a href="{{ g.url }}"><span class="ga-all-d"><time datetime="{{ g.date }}">{{ g.date | huDate }}</time></span><strong>{{ g.title }}</strong><span class="ga-all-m">{{ g.area.title }}, {{ g.minutes }} perc</span></a></li>{% endif %}{% endfor %}</ol>
+    <nav class="gp-nav" aria-label="Útmutatók lapozása" hidden></nav>
+  </div>
+  <script>
+  (function () {
+    var box = document.querySelector('[data-gpager]'); if (!box) return;
+    var items = [].slice.call(box.querySelectorAll('.gp-list > li')), per = +box.getAttribute('data-per') || 6, pages = Math.ceil(items.length / per), nav = box.querySelector('.gp-nav'), cur = 0;
+    if (pages < 2) return;
+    function btn(label, page, extra, aria) { return '<button type="button" class="gp-b' + (extra || '') + '" data-p="' + page + '"' + (aria ? ' aria-label="' + aria + '"' : '') + '>' + label + '</button>'; }
+    function go(p, focus) {
+      cur = Math.max(0, Math.min(pages - 1, p));
+      items.forEach(function (li, i) { li.hidden = i < cur * per || i >= (cur + 1) * per; });
+      var h = btn('‹', cur - 1, cur === 0 ? ' is-off' : '', 'Előző oldal');
+      for (var i = 0; i < pages; i++) h += btn(i + 1, i, i === cur ? ' is-on' : '', (i + 1) + '. oldal');
+      h += btn('›', cur + 1, cur === pages - 1 ? ' is-off' : '', 'Következő oldal');
+      nav.innerHTML = h; nav.hidden = false;
+      var on = nav.querySelector('.is-on'); if (on) on.setAttribute('aria-current', 'page');
+      nav.querySelectorAll('.is-off').forEach(function (b) { b.disabled = true; });
+      if (focus) { var f = items[cur * per].querySelector('a'); if (f) f.focus({ preventScroll: true }); }
+    }
+    nav.addEventListener('click', function (e) { var b = e.target.closest('[data-p]'); if (b && !b.disabled) go(+b.getAttribute('data-p'), true); });
+    go(0);
+  })();
+  </script>
+  {% endif %}
 </section>
 {% endif %}
 <section class="closer">

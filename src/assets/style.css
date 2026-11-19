@@ -2735,3 +2735,15 @@ main:has(.hub-hero){counter-reset:sec 1}
 /* Mobilon nyitott ablaknál a kerek gomb eltűnik (az ablakon van bezárás), az ablak lejjebb kerül, hogy Zoni ne lógjon a fejlécbe */
 @media (max-width:600px){.zoni-btn.is-open{display:none}.zoni-panel:not(.zoni-panel--page){bottom:.8rem;max-height:calc(100dvh - 11rem)}}
 .zoni-panel:not(.zoni-panel--page)>.zoni-avatar{top:-62px;z-index:2}
+
+/* Főoldal: lapozható útmutatólista */
+.gp{margin-top:2.6rem}
+.gp-title{margin:0 0 .9rem;font:800 .78rem/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:#8D8F9B}
+.gp-list li[hidden]{display:none}
+.gp-nav{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;margin-top:1.4rem}
+.gp-b{min-width:2.6rem;height:2.6rem;padding:0 .7rem;border:1px solid rgba(14,16,26,.18);background:#fff;color:var(--strong);font:700 .95rem/1 var(--display);cursor:pointer}
+.gp-b:hover{border-color:#EC5800;color:#EC5800}
+.gp-b.is-on{background:#16171D;border-color:#16171D;color:#fff}
+.gp-b.is-off{opacity:.35;cursor:default}
+.gp-b:focus-visible{outline:2px solid #EC5800;outline-offset:2px}
+@media (max-width:480px){.gp-nav{gap:.25rem}.gp-b{min-width:2.25rem;height:2.4rem;padding:0 .4rem;font-size:.88rem}}
