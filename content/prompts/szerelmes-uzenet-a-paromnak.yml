@@ -1,0 +1,62 @@
+title: Szerelmes vagy évfordulós üzenet a párodnak
+seo_title: 'Szerelmes üzenet AI-jal: a saját szavaiddal'
+summary: "Valentin-napra, évfordulóra vagy csak úgy: rövid, őszinte üzenet a párodnak a közös pillanataitokból, giccs nélkül, a ti nyelveteken."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szerelmes levél, valentin-nap, évforduló, párkapcsolat, üzenet]
+published: "2026-11-19"
+published_at: "2026-11-19T17:45:00"
+updated: "2026-11-19"
+prompt: |
+  Szeretnék a páromnak egy személyes, szerelmes üzenetet írni. Segíts megfogalmazni, de úgy szóljon, ahogy én beszélek, ne egy filmből vett mondatokkal.
+
+  Az alkalom (Valentin-nap, évforduló, csak úgy, egy nehéz időszak után): [ALKALOM]
+  Mióta vagytok együtt, és milyen a kapcsolatotok: [KAPCSOLAT]
+  Két-három konkrét pillanat, szokás vagy apróság, amit szeretsz benne vagy kettőtökben: [PILLANATOK]
+  Hol kapja meg (üzenet, kézzel írt levél, kártya virág mellé): [HOL]
+  Mennyire legyen romantikus vagy játékos: [HANGNEM]
+
+  Ezt kérem:
+  1. Két változat: egy rövid (üzenetbe vagy kártyára) és egy hosszabb (kézzel írt levélhez).
+  2. Mindegyik a megadott pillanatokból építkezzen, legalább egyet konkrétan felidézve.
+  3. A hosszabbikban legyen benne, mit jelent nekem most, és valami, amit együtt szeretnék a jövőben.
+  4. Jelöld, melyik mondatot érdemes biztosan a saját kezemmel, a saját szavaimmal átírni.
+
+  Kerüld a giccses fordulatokat („te vagy a mindenem”, „lelki társ”) és a közhelyes idézeteket. Ne találj ki közös emléket, és ne írj olyat, ami a kapcsolatunkról többet állít, mint amit elmondtam.
+example_input:
+  - field: ALKALOM
+    value: "Ötéves évforduló."
+  - field: KAPCSOLAT
+    value: "Öt éve vagyunk együtt, két éve élünk közös lakásban egy kutyával."
+  - field: PILLANATOK
+    value: "Az első randin elázottunk, és egy buszmegállóban vártuk ki az esőt. Minden reggel ő főzi a kávét, és mindig rajzol a tejhabba valamit, általában rosszul. Amikor beteg voltam, egész hétvégén felolvasott nekem."
+  - field: HOL
+    value: "Kártya a virág mellé, és este egy hosszabb, kézzel írt levél."
+  - field: HANGNEM
+    value: "Romantikus, de egy kicsit játékos is."
+example_tool: Claude
+example_output: |
+  **Rövid (kártyára a virág mellé)**
+  Öt év, egy buszmegállóban kezdődött, és azóta minden reggel kapok egy kávét egy kicsit ferde szívvel. Ennél jobb üzletet sosem kötöttem. Boldog évfordulót! ❤️
+
+  **Hosszabb (kézzel írt levélhez)**
+  Szerelmem!
+  Öt évvel ezelőtt bőrig áztunk, és egy buszmegállóban vártuk, hogy elálljon az eső. Akkor még nem tudtam, hogy ez lesz életem legjobban elköltött félórája.
+  Azóta minden reggel te főzöd a kávét, és mindig rajzolsz valamit a tejhabba. Szívnek szánod, néha inkább krumpli lesz belőle, de én minden reggel ezt várom a legjobban. Amikor beteg voltam, egész hétvégén felolvastál nekem, és akkor értettem meg igazán, hogy veled akkor is jó, amikor semmi sem jó.
+  Szeretem a közös otthonunkat, a kutyánkat, a hétköznapjainkat. A következő öt évben szeretnék veled még sok esőt kivárni, csak legközelebb vigyünk esernyőt.
+  Boldog évfordulót, szeretlek!
+
+  **Ezt írd át a saját szavaiddal:** a „veled akkor is jó, amikor semmi sem jó” mondatot. Ez a levél szíve, akkor üt igazán, ha a te megfogalmazásod.
+why: |
+  A szerelmes üzenet ott szokott elcsúszni, hogy vagy túl általános, vagy túl giccses. Ez a prompt a ti saját pillanataitokból dolgozik, és kifejezetten tiltja a közhelyes fordulatokat, így olyan szöveg születik, amit csak ti értetek igazán.
+
+  Azt is megjelöli, melyik mondatot írd át a saját kezeddel, hogy a végeredmény tényleg a tiéd legyen.
+pitfalls:
+  - "Ne küldd el változtatás nélkül. A párod ismeri a hangodat; ami túl sima, az idegennek hat."
+  - "Ha a modell kitalál egy közös emléket, töröld. Egy hamis részlet többet ront, mint amennyit a szép mondat javít."
+  - "Nehéz időszak után kevesebb néha több: egy rövid, őszinte üzenet jobb, mint egy hosszú, tökéletesre csiszolt levél."
+follow_ups:
+  - "Írj belőle egy rövidebb, kétmondatos változatot reggeli üzenetnek."
+  - "Ugyanezekből a pillanatokból írj egy rövid verset, rím nélkül."
+core_fields: ["ALKALOM", "PILLANATOK"]

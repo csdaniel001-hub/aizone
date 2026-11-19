@@ -1,0 +1,68 @@
+title: Búcsúbeszéd temetésre
+seo_title: 'Búcsúbeszéd temetésre: segítség a megírásához'
+summary: "Segít megírni egy rövid, méltó búcsúbeszédet a saját emlékeidből: kimondható mondatokkal, megnyugtató szerkezettel, és megjelöli, hol tarts szünetet."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [búcsúbeszéd, gyászbeszéd, temetés, megemlékezés, beszéd]
+published: "2026-11-19"
+published_at: "2026-11-19T17:50:00"
+updated: "2026-11-19"
+prompt: |
+  Búcsúbeszédet kell mondanom egy temetésen, és nehezen találom a szavakat. Segíts megírni egy rövid, méltó beszédet, amely az én emlékeimből szól. Kíméletesen dolgozz, és ne siettess.
+
+  Kitől búcsúzunk, és ki voltam neki: [ELHUNYT]
+  Milyen ember volt: két-három jellemző tulajdonság vagy szokás: [JELLEM]
+  Egy-két emlék vagy történet, amit szívesen felidéznék: [EMLÉKEK]
+  Kik lesznek ott (család, kollégák, falu, egyházi szertartás vagy polgári): [KÖZÖNSÉG]
+  Hossz (hány perc): [HOSSZ]
+
+  Ezt kérem:
+  1. Egy beszéd egyszerű felépítéssel: bevezetés egy mondatban (ki vagyok), milyen ember volt, egy történet, mit hagyott ránk, búcsú.
+  2. Rövid, kimondható mondatokat, amelyeket elcsukló hanggal is végig tudok mondani.
+  3. Jelöld, hol érdemes megállni és levegőt venni.
+  4. A végén két mondatot arra az esetre, ha nem tudnám folytatni, és valaki más olvasná fel.
+
+  Csak a megadott emlékeket használd, ne találj ki történetet vagy tulajdonságot. Ne írj vallási tartalmat, ha nem jeleztem, hogy egyházi szertartás lesz. Kerüld a közhelyeket és a túlzó dicséretet.
+example_input:
+  - field: ELHUNYT
+    value: "A nagypapám, Imre, 88 évesen hunyt el. Az unokája vagyok."
+  - field: JELLEM
+    value: "Csendes, türelmes ember volt, aki mindent meg tudott javítani. Mindig fütyörészett munka közben."
+  - field: EMLÉKEK
+    value: "A műhelyében tanított meg kalapálni, és minden elrontott szög után azt mondta: semmi baj, a fa is türelmes. Minden nyáron együtt szedtük a meggyet a kertben."
+  - field: KÖZÖNSÉG
+    value: "A család és a falubeliek, polgári szertartás."
+  - field: HOSSZ
+    value: "Kb. 3 perc."
+example_tool: Claude
+example_output: |
+  Imre papa unokája vagyok. *(szünet)*
+
+  A nagypapám csendes ember volt. Nem sokat beszélt, de mindig ott volt, amikor kellett. És mindent meg tudott javítani: a széket, a kerítést, a biciklimet, és néha minket is. *(szünet)*
+
+  Ha a műhelyére gondolok, először a fütyörészését hallom. Munka közben mindig fütyült, halkan, csak úgy magának. Ott tanított meg kalapálni. Én minden második szöget elgörbítettem. Ő ilyenkor csak annyit mondott: „Semmi baj, a fa is türelmes.” *(szünet)*
+
+  Ő is az volt. Türelmes. Velem, a gépekkel, a kerttel, az egész világgal.
+
+  Nyaranta együtt szedtük a meggyet a kertben. Ő tartotta a létrát, én szedtem, és több került a számba, mint a kosárba. Sosem szólt érte. *(szünet)*
+
+  Azt hiszem, ezt hagyta ránk: hogy nem kell sietni. Hogy amit elrontunk, azt meg lehet javítani. És hogy a türelem is egyfajta szeretet. *(szünet, levegő)*
+
+  Köszönjük, Imre papa. Hiányozni fogsz a műhelyből, a kertből, és nekünk mindannyiunknak.
+  Nyugodj békében.
+
+  **Ha nem tudnád folytatni, valaki más így olvashatja fel:**
+  „Imre papa unokája ezeket a sorokat írta a nagyapjának. Most én olvasom fel helyette.”
+why: |
+  Gyászban a legnehezebb a kezdés, és az, hogy a beszéd ne közhelyekből álljon, hanem arról az emberről szóljon, akitől búcsúzunk. Ez a prompt a te emlékeidből építkezik, rövid, kimondható mondatokkal, és megjelöli a szüneteket, hogy a helyszínen is végig tudd mondani.
+
+  A végén lévő két mondat arra az esetre készült, ha elcsuklik a hangod. Már az is megnyugtat, hogy van tartalék megoldás.
+pitfalls:
+  - "Olvasd fel otthon hangosan egyszer-kétszer. Ami leírva szép, kimondva néha túl hosszú."
+  - "Ha a modell kitalál egy emléket vagy tulajdonságot, töröld. A gyászolók azonnal érzik, ha valami nem igaz."
+  - "Egyeztesd a családdal, kik beszélnek még, hogy ne ugyanazt a történetet mondjátok el."
+follow_ups:
+  - "Rövidítsd le 90 másodpercre, a történet maradjon benne."
+  - "Írj egy rövid gyászjelentés-szöveget ugyanebből, a család nevében."
+core_fields: ["ELHUNYT", "EMLÉKEK"]

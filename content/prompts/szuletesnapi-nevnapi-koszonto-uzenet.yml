@@ -1,0 +1,64 @@
+title: Születésnapi és névnapi köszöntő üzenet
+seo_title: 'Születésnapi köszöntő írása AI-jal, személyesen'
+summary: "Rövid, írott köszöntő képeslapra, Messengerre vagy SMS-be a közös emlékeitekből, három hosszban, hogy ne a megszokott „Boldog szülinapot!” menjen el."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [születésnap, névnap, köszöntő, képeslap, jókívánság, évforduló]
+published: "2026-11-19"
+published_at: "2026-11-19T17:40:00"
+updated: "2026-11-19"
+prompt: |
+  Írott köszöntőt szeretnék küldeni valakinek. Ne ünnepi közhelyekből álljon, hanem úgy szóljon, mintha én írtam volna.
+
+  Az alkalom (születésnap, névnap, évforduló, kerek évforduló): [ALKALOM]
+  Kinek írom, és ki vagyok neki: [CÍMZETT]
+  Egy-két közös emlék, szokás vagy jellemző dolog róla: [EMLÉKEK]
+  Hol küldöm el (képeslap, Messenger, SMS, ajándék mellé kártya): [HOL]
+  Hangnem (meghatott, vicces, egyszerű és meleg): [HANGNEM]
+
+  Ezt kérem:
+  1. Három változat: egy egészen rövid (1-2 mondat), egy közepes (3-4 mondat) és egy hosszabb (egy bekezdés).
+  2. Mindegyikben legyen benne legalább egy konkrét részlet az emlékeim közül.
+  3. Ha képeslapra megy, a hosszabb változat férjen el egy kártyán.
+  4. A végén egy-két ötlet, hogyan tehetném még személyesebbé (például egy közös fotó, egy belső poén).
+
+  Ne kezdd azzal, hogy „Ezen a különleges napon”, és ne írj olyan versidézetet, amit nem adtam meg. Ne találj ki emléket, csak azt használd, amit leírtam.
+example_input:
+  - field: ALKALOM
+    value: "Anyukám 60. születésnapja."
+  - field: CÍMZETT
+    value: "Anyukám, a lánya vagyok, két órára lakunk egymástól."
+  - field: EMLÉKEK
+    value: "Minden vasárnap telefonon elmondja, mit főzött. Gyerekkoromban ő tanított biciklizni a ház előtti utcán, és órákig futott mellettem. Most kezdett el kertészkedni, büszke a paradicsomaira."
+  - field: HOL
+    value: "Képeslap az ajándék mellé, és reggel egy Messenger-üzenet."
+  - field: HANGNEM
+    value: "Meleg és egy kicsit vicces."
+example_tool: Claude
+example_output: |
+  **Egészen rövid (Messengerre, reggelre)**
+  Boldog 60. születésnapot, Anya! Ma te ne főzz, majd vasárnap elmeséled, ki főzött helyetted. ❤️
+
+  **Közepes**
+  Boldog születésnapot, Anya! Hatvan év, és még mindig te vagy az, aki a legtöbbet fut mások mellett, ahogy akkor is, amikor biciklizni tanítottál a ház előtt. Köszönöm a vasárnapi hívásokat és a sok türelmet. Idén a paradicsomaidra is koccintunk!
+
+  **Hosszabb (képeslapra)**
+  Drága Anya!
+  Hatvan év, és én még mindig emlékszem, ahogy órákig futottál mellettem az utcán, amíg végre meg nem tanultam biciklizni. Azóta is így csinálod: mellettem vagy, csak most telefonon, minden vasárnap, a heti menüvel együtt. Köszönöm, hogy mindig van időd rám. Kívánok neked egészséget, sok napsütést a kertbe, és olyan termést, amire még a szomszédok is irigykednek. Boldog születésnapot, szeretlek!
+
+  **Hogy még személyesebb legyen**
+  - Tegyél a képeslap mellé egy régi fotót, amelyen együtt biciklizik.
+  - Vasárnap a szokásos hívásban te kérdezd meg elsőként, mit főzött, és mondd el, hogy ma te főzöl neki.
+why: |
+  A legtöbb köszöntő azért felejthető, mert bárkinek szólhatna. Ez a prompt egy-két saját emlékből dolgozik, és három hosszban adja vissza a szöveget, így ugyanabból a gondolatból lesz reggeli üzenet és képeslap is.
+
+  A tiltások (nincs „különleges nap”, nincs kitalált emlék, nincs idegen versidézet) miatt a szöveg a te hangodon szól, nem egy képeslapbolt polcán.
+pitfalls:
+  - "Olvasd fel hangosan: ha valamelyik mondatot sosem mondanád így, írd át."
+  - "Ha a modell mégis kitalál egy emléket vagy részletet, töröld. A címzett azonnal észreveszi."
+  - "Kerek évfordulónál a vicces hangnem jól jöhet, de egy nehezebb időszakban élőnek inkább a meleg, egyszerű változat való."
+follow_ups:
+  - "Írd meg ugyanezt névnapra, rövidebben."
+  - "Írj egy rövid verset ugyanezekből az emlékekből, rím nélkül is jó."
+core_fields: ["ALKALOM", "CÍMZETT", "EMLÉKEK"]

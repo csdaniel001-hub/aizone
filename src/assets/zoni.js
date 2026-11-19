@@ -20,7 +20,7 @@
   }
 
   var norm = function (s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' '); };
-  var STOP = ' hogy egy az a es meg kell kellene akarok szeretnek szeretnem valami valamit amit ami nekem neki tudsz tudnal segits segiteni hogyan mit irj irni keszits keszitsd csinalj csinalni legyen lenne kerlek pls van nincs vagy de is mar most ehhez ahhoz hoz rol ban ben nak nek val vel prompt promptot ';
+  var STOP = ' hogy egy az a es meg kell kellene akarok szeretnek szeretnem valami valamit amit ami nekem neki tudsz tudnal segits segiteni hogyan mit irj irni keszits keszitsd csinalj csinalni legyen lenne kerlek pls van nincs vagy de is mar most ehhez ahhoz hoz rol ban ben nak nek val vel prompt promptot irnek irok kernek csinalnek keresek kezelese kezeles javitasa javitas keszitese keszites tervezese tervezes irasa iras segitseg ';
   // összetett szavak szétszedése a gyakori utótagnál: "marketingterv" -> marketing + terv
   var HEADS = ['bejegyzes', 'strategia', 'koszonto', 'hirdetes', 'ajanlat', 'kampany', 'leiras', 'naptar', 'szoveg', 'beszed', 'otlet', 'level', 'poszt', 'lista', 'cikk', 'terv'];
   var PARTS = {};
@@ -32,18 +32,19 @@
   // magyar ragok miatt szótő helyett szóeleji egyezés: "matricat" -> "matri"
   // magyar toldalékok levágása (ékezet nélkül), hogy "logot", "meset", "kutyamrol" is találjon
   var SUF = ['jaimat','aimat','eimet','ainak','einek','okat','eket','akat','unkat','unknak','nak','nek','bol','rol','tol','hoz','hez','ert','val','vel','ban','ben','nal','nel','ig','ba','be','ra','re','on','en','ot','at','et','ok','ek','ak','om','am','em','unk','ink','ja','je','os','as','es','t','m'];
-  var SYN = { kutya: 'kisallat', kutyam: 'kisallat', kutyus: 'kisallat', kutyusom: 'kisallat', macskam: 'kisallat', cicam: 'kisallat', macska: 'kisallat', cica: 'kisallat', haziallat: 'kisallat', allat: 'kisallat', dal: 'dal', zene: 'dal', song: 'dal', logo: 'logo', cv: 'oneletrajz', resume: 'oneletrajz', fb: 'facebook', insta: 'instagram', ig: 'instagram', email: 'level', mail: 'level', recept: 'recept', mese: 'mese', esti: 'mese', kep: 'kepgeneral', kepe: 'kepgeneral', kepet: 'kepgeneral', kepek: 'kepgeneral', foto: 'foto', ppt: 'prezentaci', powerpoint: 'prezentaci', diasor: 'prezentaci', slide: 'prezentaci', nevnap: 'koszonto', szulinap: 'koszonto', reklam: 'hirdetes', ajanlolevel: 'ajanlas', ajanlolevelet: 'ajanlas' };
+  var SYN = { kutya: 'kisallat', kutyam: 'kisallat', kutyus: 'kisallat', kutyusom: 'kisallat', macskam: 'kisallat', cicam: 'kisallat', macska: 'kisallat', cica: 'kisallat', haziallat: 'kisallat', allat: 'kisallat', dal: 'dal', zene: 'dal', song: 'dal', logo: 'logo', cv: 'oneletrajz', resume: 'oneletrajz', fb: 'facebook', insta: 'instagram', ig: 'instagram', email: 'level', mail: 'level', recept: 'recept', mese: 'mese', esti: 'mese', kep: 'kepgeneral', kepe: 'kepgeneral', kepet: 'kepgeneral', kepek: 'kepgeneral', foto: 'foto', ppt: 'prezentaci', powerpoint: 'prezentaci', diasor: 'prezentaci', slide: 'prezentaci', nevnap: 'koszonto', szulinap: 'koszonto', reklam: 'hirdetes', ajanlolevel: 'ajanlas', ajanlolevelet: 'ajanlas', jegyzokonyv: 'jegyzet', jegyzokonyvet: 'jegyzet' };
+  var SYNV = {}; Object.keys(SYN).forEach(function (k) { SYNV[SYN[k]] = 1; });
+  // egyetlen toldalékot vágunk le: a többszöri vágás túl rövid tőhöz vezetett ("köszöntőt" -> "kosz")
   var stem = function (w) {
-    var changed = true;
-    while (changed && w.length > 3) {
-      if (SYN[w]) return SYN[w];
-      changed = false; for (var i = 0; i < SUF.length; i++) { var x = SUF[i]; if (w.length - x.length >= (x.length === 1 ? 3 : 4) && w.slice(-x.length) === x) { w = w.slice(0, -x.length); changed = true; break; } }
-    }
+    if (SYN[w]) return SYN[w];
+    for (var i = 0; i < SUF.length; i++) { var x = SUF[i]; if (w.length - x.length >= 4 && w.slice(-x.length) === x) { w = w.slice(0, -x.length); break; } }
     return SYN[w] || w;
   };
   // szóeleji egyezés, vagy hosszú közös eleje (összetett szavak: "felmondolevel" ~ "felmondas")
   var match = function (word, t) {
-    if (word.indexOf(t) === 0) return (t.length > 4 || word.length <= t.length + 3) ? 1 : 0;
+    if (word.indexOf(t) === 0) return (t.length > 4 || SYNV[t] || word.length <= t.length + 3) ? 1 : 0;
+    // a szó csak az összetett kérdés eleje ("lakas" ~ "lakasfelujitas"): gyenge egyezés
+    if (word.length >= 5 && word.length < t.length && t.indexOf(word) === 0) return 0.5;
     if (t.length >= 5 && word.length >= 5) { var k = 0; while (k < t.length && k < word.length && t[k] === word[k]) k++; if (k >= 7 || (k >= 5 && k >= 0.75 * Math.min(t.length, word.length))) return 0.8; }
     return 0;
   };
