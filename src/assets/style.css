@@ -2732,3 +2732,5 @@ main:has(.hub-hero){counter-reset:sec 1}
 .zoni-home-form .btn{height:3.1rem;border-radius:0;white-space:nowrap;background:var(--accent);border-color:var(--accent);color:#16171D}
 .zoni-home-form .btn:hover{background:#fff;border-color:#fff;color:#16171D}
 @media (max-width:600px){.zoni-home{grid-template-columns:auto minmax(0,1fr);align-items:start;gap:0 .9rem;padding-top:1.3rem}.zoni-home-bot{width:58px;margin:.15rem 0 0;filter:none}.zoni-home-form{grid-column:1 / -1;flex-direction:column;gap:.5rem;margin-left:calc(-58px - .9rem)}.zoni-home-form input{flex:none;width:100%}.zoni-home-form .btn{width:100%;justify-content:center}}
+/* Mobilon nyitott ablaknál a kerek gomb eltűnik (az ablakon van bezárás), az ablak lejjebb kerül, hogy Zoni ne lógjon a fejlécbe */
+@media (max-width:600px){.zoni-btn.is-open{display:none}.zoni-panel:not(.zoni-panel--page){bottom:.8rem;max-height:calc(100dvh - 13rem)}}
