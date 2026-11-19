@@ -2645,7 +2645,7 @@ main:has(.hub-hero){counter-reset:sec 1}
 @media (max-width:600px){.zh-hero::after{left:calc(5% + 12px);bottom:calc(9% - 6px);width:100px;height:16px;background:radial-gradient(27px 6px at 25px 55%,rgba(10,12,24,.85),rgba(10,12,24,.35) 55%,transparent),radial-gradient(27px 6px at 73px 55%,rgba(10,12,24,.85),rgba(10,12,24,.35) 55%,transparent),radial-gradient(closest-side,rgba(10,12,24,.18),transparent)}}
 /* Zoni chat: modern megjelenés */
 .zoni-panel{border:0;border-top:0;border-radius:20px;overflow:visible;box-shadow:0 30px 80px -30px rgba(20,24,40,.45),0 0 0 1px rgba(20,24,40,.06)}
-.zoni-panel::before{content:"";position:absolute;inset:0 0 auto;height:4px;border-radius:20px 20px 0 0;background:linear-gradient(90deg,var(--accent),#FF9A4D)}
+.zoni-panel::before{content:"";position:absolute;inset:0 0 auto;height:24px;border-radius:20px 20px 0 0;background:linear-gradient(90deg,var(--accent),#FF9A4D);-webkit-mask:linear-gradient(#000,#000) top/100% 4px no-repeat;mask:linear-gradient(#000,#000) top/100% 4px no-repeat;pointer-events:none}
 .zoni-head{border-bottom:1px solid rgba(20,24,40,.07);border-radius:20px 20px 0 0}
 .zoni-mini{flex:none;width:30px;height:30px;border-radius:50%;background:#F1F2F5 center 62%/86% auto no-repeat;box-shadow:0 0 0 1px rgba(20,24,40,.06)}
 .zoni-mini--head{width:34px;height:34px;display:none}
