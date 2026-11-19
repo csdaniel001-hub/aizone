@@ -33,26 +33,30 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
-<section class="now" aria-labelledby="now-cim">
-  <h2 class="now-title" id="now-cim">Most az AIZone-on</h2>
-  <div class="now-cols">
-    <div class="now-col now-col--news">
-      <div class="now-head"><h3>Friss AI hírek</h3><a href="/ai-ujdonsagok/">Összes hír</a></div>
-      <ul>{% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time><strong>{{ u.title }}</strong></a></li>{% endfor %}</ul>
-    </div>
-    <div class="now-col">
-      <div class="now-head"><h3>Új útmutatók</h3><a href="/utmutatok/">Összes útmutató</a></div>
-      <ul>{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><time datetime="{{ g.date }}">{{ g.date | huDate }}, {{ g.minutes }} perc</time><strong>{{ g.title }}</strong></a></li>{% endfor %}</ul>
-    </div>
-    <div class="now-col">
-      <div class="now-head"><h3>Új promptok</h3><a href="/promptok/">Mind a {{ library.prompts.length }} prompt</a></div>
-      <ul>{% for pr in library.prompts | limit(3) %}<li><a href="{{ pr.url }}"><time datetime="{{ pr.published }}">{{ pr.published | huDate }}</time><strong>{{ pr.title }}</strong></a></li>{% endfor %}</ul>
-    </div>
+<p class="sec-no sec-no--row"><b>/ 02</b><span>Így működik</span><i></i></p>
+<div class="how how--top" aria-label="Így működik">
+  <ol class="how-steps">
+    <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
+    <li data-how-step="1"><b>2</b><span><strong>Írd át, ha szeretnéd</strong><em>kitöltés nélkül is működik</em></span></li>
+    <li data-how-step="2"><b>3</b><span><strong>Másold az AI-ba</strong><em>ChatGPT, Claude, Gemini, Copilot</em></span></li>
+  </ol>
+  <div class="how-demo" data-how aria-hidden="true">
+    <span class="how-topic" data-how-topic>Mindennapok</span>
+    <p class="how-line" data-how-line>Tervezz ebédet abból, ami otthon van. Hozzávalók: <mark class="is-typed">krumpli, tojás, kolbász</mark> Ennyi időm van: <mark class="is-typed">30 perc</mark> Ennyi főre főzök: <mark class="is-typed">4 fő</mark> Írd le lépésenként, és szólj, ha valami hiányzik.</p>
+    <span class="how-copied" data-how-copied>Másolva</span>
   </div>
-</section>
+  <script type="application/json" data-how-data>[
+    {"t":"Mindennapok","s":["Tervezz ebédet abból, ami otthon van. Hozzávalók: ",["HOZZÁVALÓK","krumpli, tojás, kolbász"],". Ennyi időm van: ",["IDŐ","30 perc"],". Ennyi főre főzök: ",["HÁNY FŐ","4 fő"],". Írd le lépésenként, és szólj, ha valami hiányzik."]},
+    {"t":"Levelezés","s":["Írj udvarias, de határozott e-mailt. Címzett: ",["CÍMZETT","a szolgáltató ügyfélszolgálata"],". A helyzet: ",["HELYZET","kétszer vonták le a havidíjat"],". Amit kérek: ",["KÉRÉS","visszautalás nyolc napon belül"],". Maradjon rövid és tárgyilagos."]},
+    {"t":"Excel és adatok","s":["Írj képletet magyar nyelvű Excelre. Mit számoljon: ",["MIT SZÁMOLJON","a B oszlop összegét áfával"],". Hol vannak az adatok: ",["TARTOMÁNY","B2:B120"],". Magyarázd el egy mondatban, mit csinál."]},
+    {"t":"Álláskeresés","s":["Szabd az önéletrajzomat erre az állásra. Pozíció: ",["POZÍCIÓ","ügyfélszolgálati csoportvezető"],". Amit kiemelnék: ",["ERŐSSÉG","öt év tapasztalat, tízfős csapat"],". Maradjon egy oldal, és ne találj ki semmit."]},
+    {"t":"Ünnepek","s":["Állíts össze karácsonyi menüt ütemtervvel. Vendégek: ",["VENDÉGEK","8 fő, ebből 2 gyerek"],". Keret: ",["KERET","40 000 Ft"],". Amit előre el lehet készíteni, azt jelöld meg."]},
+    {"t":"Képgenerálás","s":["Készíts portrét. Ki van a képen: ",["SZEREPLŐ","fiatal órásmester a műhelyében"],". Fény: ",["FÉNY","meleg lámpafény"],". Stílus: ",["STÍLUS","filmes, sekély mélységélesség"]]}
+  ]</script>
+</div>
 
 <section class="feature" data-feature aria-label="Kiemelt promptok">
-  <p class="feature-tabline"><b>/ 02</b><span>Kiemelt prompt</span></p>
+  <p class="feature-tabline"><b>/ 03</b><span>Kiemelt prompt</span></p>
   <ul class="feature-stats" aria-label="Az oldal számokban">
     <li><strong>{{ library.prompts.length }}</strong><span>kész prompt</span></li>
     <li><strong>{{ library.categories.length }}</strong><span>téma</span></li>
@@ -76,29 +80,23 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
-<p class="sec-no sec-no--row"><b>/ 03</b><span>Így működik</span><i></i></p>
-<div class="how how--top" aria-label="Így működik">
-  <ol class="how-steps">
-    <li data-how-step="0"><b>1</b><span><strong>Válassz promptot</strong><em>{{ library.prompts.length }} kész minta, témák szerint</em></span></li>
-    <li data-how-step="1"><b>2</b><span><strong>Írd át, ha szeretnéd</strong><em>kitöltés nélkül is működik</em></span></li>
-    <li data-how-step="2"><b>3</b><span><strong>Másold az AI-ba</strong><em>ChatGPT, Claude, Gemini, Copilot</em></span></li>
-  </ol>
-  <div class="how-demo" data-how aria-hidden="true">
-    <span class="how-topic" data-how-topic>Mindennapok</span>
-    <p class="how-line" data-how-line>Tervezz ebédet abból, ami otthon van. Hozzávalók: <mark class="is-typed">krumpli, tojás, kolbász</mark> Ennyi időm van: <mark class="is-typed">30 perc</mark> Ennyi főre főzök: <mark class="is-typed">4 fő</mark> Írd le lépésenként, és szólj, ha valami hiányzik.</p>
-    <span class="how-copied" data-how-copied>Másolva</span>
+<section class="now" aria-labelledby="now-cim">
+  <h2 class="now-title" id="now-cim">Most az AIZone-on</h2>
+  <div class="now-cols">
+    <div class="now-col now-col--news">
+      <div class="now-head"><h3>Friss AI hírek</h3><a href="/ai-ujdonsagok/">Összes hír</a></div>
+      <ul>{% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time><strong>{{ u.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
+    <div class="now-col">
+      <div class="now-head"><h3>Új útmutatók</h3><a href="/utmutatok/">Összes útmutató</a></div>
+      <ul>{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><time datetime="{{ g.date }}">{{ g.date | huDate }}, {{ g.minutes }} perc</time><strong>{{ g.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
+    <div class="now-col">
+      <div class="now-head"><h3>Új promptok</h3><a href="/promptok/">Mind a {{ library.prompts.length }} prompt</a></div>
+      <ul>{% for pr in library.prompts | limit(3) %}<li><a href="{{ pr.url }}"><time datetime="{{ pr.published }}">{{ pr.published | huDate }}</time><strong>{{ pr.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
   </div>
-  <script type="application/json" data-how-data>[
-    {"t":"Mindennapok","s":["Tervezz ebédet abból, ami otthon van. Hozzávalók: ",["HOZZÁVALÓK","krumpli, tojás, kolbász"],". Ennyi időm van: ",["IDŐ","30 perc"],". Ennyi főre főzök: ",["HÁNY FŐ","4 fő"],". Írd le lépésenként, és szólj, ha valami hiányzik."]},
-    {"t":"Levelezés","s":["Írj udvarias, de határozott e-mailt. Címzett: ",["CÍMZETT","a szolgáltató ügyfélszolgálata"],". A helyzet: ",["HELYZET","kétszer vonták le a havidíjat"],". Amit kérek: ",["KÉRÉS","visszautalás nyolc napon belül"],". Maradjon rövid és tárgyilagos."]},
-    {"t":"Excel és adatok","s":["Írj képletet magyar nyelvű Excelre. Mit számoljon: ",["MIT SZÁMOLJON","a B oszlop összegét áfával"],". Hol vannak az adatok: ",["TARTOMÁNY","B2:B120"],". Magyarázd el egy mondatban, mit csinál."]},
-    {"t":"Álláskeresés","s":["Szabd az önéletrajzomat erre az állásra. Pozíció: ",["POZÍCIÓ","ügyfélszolgálati csoportvezető"],". Amit kiemelnék: ",["ERŐSSÉG","öt év tapasztalat, tízfős csapat"],". Maradjon egy oldal, és ne találj ki semmit."]},
-    {"t":"Ünnepek","s":["Állíts össze karácsonyi menüt ütemtervvel. Vendégek: ",["VENDÉGEK","8 fő, ebből 2 gyerek"],". Keret: ",["KERET","40 000 Ft"],". Amit előre el lehet készíteni, azt jelöld meg."]},
-    {"t":"Képgenerálás","s":["Készíts portrét. Ki van a képen: ",["SZEREPLŐ","fiatal órásmester a műhelyében"],". Fény: ",["FÉNY","meleg lámpafény"],". Stílus: ",["STÍLUS","filmes, sekély mélységélesség"]]}
-  ]</script>
-</div>
-
-
+</section>
 
 
 <section class="zoni-home" aria-label="Kérdezd Zonit">
