@@ -3,11 +3,11 @@ title: Adatvédelem és sütik
 seo_title: "Adatvédelmi tájékoztató és sütik"
 description: "Milyen adatokat kezel az AIZone, mit tárol a böngésződ, milyen sütiket használunk a hirdetésekhez, és hogyan élhetsz a jogaiddal."
 order: 4
-updated: "2026-11-16"
+updated: "2026-11-19"
 ---
 Ez a tájékoztató azt mutatja be, milyen adatok keletkeznek, amikor az AIZone oldalt használod, ki kezeli őket, és milyen jogaid vannak. Röviden: az oldal nem kér regisztrációt, saját célra nem készít rólad profilt, és a legtöbb beállításod kizárólag a saját böngésződben marad.
 
-Hatályos: 2026. november 16-tól.
+Hatályos: 2026. november 19-től.
 
 ## Az adatkezelő
 
@@ -75,7 +75,7 @@ A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyi
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
 - **Visszavonás:** a döntésedet bármikor megváltoztathatod a menü alján található **Sütibeállítások** pontban. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
 
-**Látogatottságmérés.** Az oldal a **Google Analytics 4** szolgáltatást használja (szolgáltató: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország). A mérőkód **kizárólag a hozzájárulásod után** töltődik be; hozzájárulás nélkül az oldal semmilyen külső mérőkódot nem futtat.
+**Látogatottságmérés.** Az oldal a **Google Analytics 4** szolgáltatást használja (szolgáltató: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország). A Google Analytics mérőkódja **kizárólag a hozzájárulásod után** töltődik be. Hozzájárulás nélkül csak az alább leírt, süti nélküli Cloudflare-számláló fut.
 
 - **Mit mér:** mely oldalakat nyitották meg, mennyi ideig tartott a látogatás, honnan érkeztek a látogatók, milyen eszközt és böngészőt használnak, nagyjából melyik országból vagy városból jönnek, és milyen műveleteket végeznek az oldalon (például görgetés, kattintás). Ehhez a szolgáltatás sütiket és egy véletlenszerű azonosítót használ. A Google közlése szerint a Google Analytics 4 az IP-címet nem tárolja.
 - **Mit nem kap meg:** a promptok mezőibe beírt szövegedet, a mentett promptjaidat és a jegyzeteidet.
@@ -83,6 +83,16 @@ A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyi
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) bekezdés a) pont).
 - **Megőrzés:** a látogatókhoz köthető adatokat a Google Analytics az általunk beállított ideig, legfeljebb 14 hónapig őrzi meg; az összesített, személyhez nem köthető statisztikák ennél tovább megmaradnak.
 - **Visszavonás:** ugyanúgy működik, mint a hirdetéseknél, a menü alján található **Sütibeállítások** pontban.
+
+**Összesített látogatószámlálás.** Az oldal a **Cloudflare Web Analytics** szolgáltatást is használja (szolgáltató: Cloudflare, Inc., Egyesült Államok), hogy lássuk, nagyjából hányan és mely oldalakat nézik meg.
+
+- **Mit mér:** a megnyitott oldal címét, honnan érkezett a látogató (például egy keresőből vagy a Facebookról), a böngésző és az eszköz típusát, az országot, valamint az oldal betöltési sebességét. Ezekből csak összesített statisztika készül.
+- **Mit nem használ:** a Cloudflare közlése szerint a számláló nem tesz le sütit, nem ír a böngésző helyi tárolójába, és nem azonosítja a látogatókat sem az IP-címük, sem más jellemzőjük alapján. Személyre szabott profil nem készül.
+- **Mit nem kap meg:** a promptok mezőibe beírt szövegedet, a mentett promptjaidat és a jegyzeteidet.
+- **Cél:** az oldal látogatottságának és sebességének mérése, a tartalom fejlesztése.
+- **Jogalap:** jogos érdek (GDPR 6. cikk (1) bekezdés f) pont): az oldal működtetéséhez szükséges tudni, mely tartalmakat használják, és ez a mérés nem azonosít senkit.
+- **Tiltakozás:** a mérés ellen tiltakozhatsz az elérhetőségeinken. A böngésződ követésvédelmi beállításai vagy egy hirdetésblokkoló is letilthatja a számlálót.
+- **A szolgáltató tájékoztatója:** [Cloudflare adatvédelmi irányelvek](https://www.cloudflare.com/privacypolicy/)
 
 ### 5. Megnyitás külső AI-eszközben
 

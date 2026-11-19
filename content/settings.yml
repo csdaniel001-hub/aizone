@@ -8,7 +8,9 @@ featured_prompts: [kenyes-email-megirasa, oneletrajz-allashirdetesre-szabva, het
 consent_banner: true
 # Hozzájárulás NÉLKÜL is betöltődő kód minden oldal <head> részében. Csak olyat írj ide, ami nem követ
 # és nem tesz le sütit: pl. webhely-ellenőrző meta címke vagy a Google által tanúsított sütikezelő (CMP) kódja.
-head_html: ""
+head_html: |
+  <!-- Cloudflare Web Analytics: süti nélküli, összesített látogatószámlálás -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "92c065a42c7c4b4c84b4535c930814d4"}'></script>
 # Hozzájárulás UTÁN betöltődő kód: mérőkód (Analytics), hirdetési script. Csak akkor fut le, ha a látogató
 # elfogadta a sütiket; visszavonáskor az oldal újratölt, és a kód többé nem töltődik be.
 # FIGYELEM: a sütisáv elfogadása jelenleg CSAK a látogatottságmérést engedélyezi. Külső hirdetés (pl. AdSense)
