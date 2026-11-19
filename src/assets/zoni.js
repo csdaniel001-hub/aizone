@@ -76,22 +76,26 @@
   var panel = el('section', 'zoni-panel');
   panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Zoni, a promptkereső segéd'); panel.hidden = true;
   panel.innerHTML =
-    '<img class="zoni-avatar" src="' + IMG('zoni-rest.webp') + '" alt="" width="76" height="110"><header class="zoni-head"><div><strong>Zoni</strong><span>Promptkereső segéd</span></div><button type="button" class="zoni-x" aria-label="Bezárás">×</button></header>' +
+    '<div class="zoni-avatar" aria-hidden="true"></div><header class="zoni-head"><div><strong>Zoni</strong><span>Promptkereső segéd</span></div><button type="button" class="zoni-x" aria-label="Bezárás">×</button></header>' +
     '<div class="zoni-log" aria-live="polite"></div>' +
     '<form class="zoni-form"><label class="sr-only" for="zoni-q">Miben segíthetek?</label><input id="zoni-q" type="text" autocomplete="off" maxlength="120" placeholder="Például: születésnapi köszöntő anyának"><button type="submit" aria-label="Küldés">➤</button></form>' +
     '<p class="zoni-note">Zoni nem mesterséges intelligencia: az oldal promptjai és útmutatói között keres, és amit beírsz, az nem megy el sehova.</p>';
 
 
-  var ANIM = { rest: 0, wave: 1200, think: 0, happy: 840, shrug: 720 }, blobs = {}, animTimer = null;
-  function preload() { Object.keys(ANIM).forEach(function (n) { if (!blobs[n]) blobs[n] = fetch(IMG('zoni-' + n + '.webp')).then(function (r) { return r.blob(); }).catch(function () { return null; }); }); }
+  // képkocka-szalagok: n kocka, ms hossz, loop, és mozgáscsökkentésnél a megmutatott álló kocka
+  var ANIM = { rest: [1, 0, 0, 0], wave: [20, 1200, 0, 4], think: [14, 840, 1, 0], happy: [14, 840, 0, 4], shrug: [12, 720, 0, 6] }, animTimer = null;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function play(n) {
-    var av = panel.querySelector('.zoni-avatar'); if (!av) return;
+    var av = panel.querySelector('.zoni-avatar'), a = ANIM[n]; if (!av) return;
     clearTimeout(animTimer);
-    if (reduce) n = 'rest';
-    preload();
-    blobs[n].then(function (b) { if (!b) return; var old = av.dataset.url; av.dataset.url = URL.createObjectURL(b); av.src = av.dataset.url; if (old) setTimeout(function () { URL.revokeObjectURL(old); }, 500); });
-    if (ANIM[n]) animTimer = setTimeout(function () { play('rest'); }, ANIM[n]);
+    av.style.backgroundImage = 'url("' + IMG('zoni-' + n + '.webp') + '")';
+    av.style.backgroundSize = (a[0] * 100) + '% 100%';
+    av.style.animation = 'none'; void av.offsetWidth;
+    if (a[0] > 1 && !reduce) {
+      av.style.backgroundPosition = '';
+      av.style.animation = 'zoni-sprite ' + a[1] + 'ms steps(' + a[0] + ', jump-none) ' + (a[2] ? 'infinite' : '1') + ' both';
+    } else av.style.backgroundPosition = (a[0] > 1 ? (a[3] / (a[0] - 1)) * 100 : 0) + '% 0';
+    if (!a[2] && a[1]) animTimer = setTimeout(function () { play('rest'); }, reduce ? 1600 : a[1] + 150);
   }
   var log = panel.querySelector('.zoni-log');
   var say = function (html, who) { var b = el('div', 'zoni-msg zoni-msg--' + (who || 'bot'), html); log.appendChild(b); log.scrollTop = log.scrollHeight; return b; };

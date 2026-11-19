@@ -2577,7 +2577,8 @@ main:has(.hub-hero){counter-reset:sec 1}
 .zoni-panel{position:fixed;right:1.1rem;bottom:6.2rem;z-index:71;width:min(370px,calc(100vw - 2.2rem));max-height:min(560px,calc(100vh - 14rem));display:flex;flex-direction:column;background:var(--panel);color:var(--text);border:1px solid var(--line-2);border-top:4px solid var(--accent);box-shadow:0 30px 70px -28px rgba(20,24,40,.5);font-family:var(--body)}
 .zoni-panel[hidden]{display:none}
 .zoni-head{display:flex;align-items:center;gap:.7rem;padding:.7rem .9rem .7rem 6.2rem;border-bottom:1px solid var(--line);min-height:3.4rem}
-.zoni-avatar{position:absolute;left:.6rem;top:-88px;width:76px;height:110px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(20,24,40,.18))}
+.zoni-avatar{position:absolute;left:.5rem;top:-96px;width:83px;height:120px;background-repeat:no-repeat;background-position:0 0;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(20,24,40,.18))}
+@keyframes zoni-sprite{from{background-position:0 0}to{background-position:100% 0}}
 .zoni-head div{display:flex;flex-direction:column;line-height:1.2;flex:1}
 .zoni-head strong{font-size:1.02rem}
 .zoni-head span{font-size:.8rem;color:var(--muted)}
