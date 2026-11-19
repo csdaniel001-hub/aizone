@@ -1,0 +1,102 @@
+title: Téli szünet programterv gyerekekkel
+seo_title: 'Téli szünet gyerekekkel: programterv napokra AI-jal'
+summary: "Napokra bontott program a téli szünetre: otthoni és szabadtéri ötletek, rossz időre tartalék, pihenőnapok, a szülők munkájához és a családi kerethez igazítva."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [téli szünet, gyerek program, karácsonyi szünet, családi program, szünidő]
+published: "2026-11-19"
+published_at: "2026-11-19T18:55:00"
+updated: "2026-11-19"
+prompt: |
+  A téli szünetre szeretnék programtervet a gyerekeimnek, hogy ne a képernyő előtt teljen. Gyakorlott, nyugodt szülőként segíts, aki tudja, hogy a szünet pihenésről is szól.
+
+  A gyerekek (kor, mit szeretnek, mit nem): [GYEREKEK]
+  A szünet napjai, és ki van velük otthon (szülők munkája, nagyszülők): [NAPOK]
+  Hol lakunk, mi érhető el a közelben (park, uszoda, könyvtár, domb szánkózáshoz): [KÖRNYÉK]
+  A családi keret a programokra: [KERET]
+  Amit mindenképp szeretnénk (sütés, ajándékkészítés, rokonlátogatás, pihenés): [KÍVÁNSÁG]
+
+  Ezt kérem:
+  1. Napokra bontott terv: minden napra egy fő program és egy otthoni, kis előkészülettel járó tevékenység.
+  2. Legyen benne legalább két pihenőnap, amikor nincs semmi tervezve.
+  3. Minden szabadtéri programhoz egy rossz idős tartalék.
+  4. Jelöld, mi ingyenes, és mi kerül pénzbe (összeget csak akkor írj, ha megadtam).
+  5. Napi képernyőidő-javaslat helyett egy egyszerű családi szabály, amit a gyerekekkel közösen meg lehet beszélni.
+  6. A nagyszülős napokra egy-két ötlet, ami a nagyszülőnek sem fárasztó.
+
+  Konkrét nyitvatartást, jegyárat ne találj ki; ahol ilyen kell, írd oda, hogy előtte meg kell nézni.
+example_input:
+  - field: GYEREKEK
+    value: "Egy 7 éves lány, aki szeret rajzolni és sütni, és egy 10 éves fiú, aki imád focizni és legózni."
+  - field: NAPOK
+    value: "December 22-től január 4-ig. Mindketten dolgozunk 22-23-án és 29-30-án, ilyenkor a nagymama vigyáz rájuk."
+  - field: KÖRNYÉK
+    value: "Kecskemét, közel van egy park, a városi könyvtár és egy uszoda."
+  - field: KERET
+    value: "Kb. 30 000 Ft a két hétre."
+  - field: KÍVÁNSÁG
+    value: "Mézeskalácssütés, ajándékkészítés a nagyszülőknek, és legalább két teljes pizsamás nap."
+example_tool: Claude
+example_output: |
+  **December 22., hétfő (nagymamánál)**
+  - Fő program: ajándékkészítés a nagyszülőknek, saját rajzokból naptár (ingyenes, papír és ragasztó kell)
+  - Otthon: a fiú legóból „ajándékdobozt” épít a nagypapának
+
+  **December 23., kedd (nagymamánál)**
+  - Fő program: séta a parkban, focilabda a fiúnak, a lánynak rajzfüzet a padra (ingyenes)
+  - Rossz idő esetén: társasjáték nagymamával
+  - Otthon: a mézeskalácstészta előkészítése, hogy holnapra pihenjen
+
+  **December 24., szerda**
+  - Fő program: mézeskalácssütés és díszítés közösen (a hozzávalók kb. 3-4 ezer forint)
+  - Otthon: a nagyszülőknek szánt ajándékok becsomagolása
+
+  **December 25-26.**
+  - Rokonlátogatás, ünnep, semmi más nincs tervezve
+
+  **December 27., szombat: pizsamás nap**
+  - Semmi program. Reggeli ágyban, közös film délután, legózás és rajzolás
+
+  **December 28., vasárnap**
+  - Fő program: uszoda (pénzbe kerül; a nyitvatartást és a jegyárat előtte nézzétek meg)
+  - Rossz idő esetén is működik, mert fedett
+
+  **December 29-30. (nagymamánál)**
+  - Városi könyvtár: gyerekrészleg, könyvválasztás a szünet végére (a nyitvatartást előtte nézzétek meg, ünnepek alatt eltérhet)
+  - Otthon: a lány saját mesekönyvet rajzol a kikölcsönzött könyvek alapján, a fiú legóból megépíti a mese helyszínét
+
+  **December 31., szerda**
+  - Fő program: szilveszteri dekoráció készítése (kb. 2 ezer forint)
+  - Este: családi társasjáték
+
+  **Január 1., csütörtök: pizsamás nap**
+  - Semmi program, pihenés
+
+  **Január 2-3.**
+  - Fő program: focizás a parkban a fiúval, a lány fényképez és „sportriportot” rajzol róla (ingyenes)
+  - Rossz idő esetén: legóverseny otthon, a lány a zsűri
+
+  **Január 4., vasárnap**
+  - Felkészülés az iskolára: táska bepakolása, korai lefekvés
+
+  **Költségek összesen:** a keret nagyobb része az uszodára és a sütésre megy; a többi program ingyenes.
+
+  **Családi szabály a képernyőre**
+  „Előbb a nap programja, utána a képernyő.” Beszéljétek meg együtt, mennyi legyen, és tegyétek ki a hűtőre.
+
+  **Ötletek a nagymamás napokra**
+  - Közös sütés vagy egyszerű rejtvények, amelyekhez nem kell sokat mozogni
+  - A gyerekek „interjút” készítenek a nagymamával arról, milyen volt a karácsony régen
+why: |
+  A két hét szünet könnyen elfolyik a képernyő előtt, vagy épp ellenkezőleg, túlzsúfolódik. Ez a prompt napokra bontja a programot, de kötelezően hagy pihenőnapokat, és minden szabadtéri ötlethez rossz idős tartalékot ad.
+
+  A szülők munkanapjait és a nagyszülők energiáját is figyelembe veszi, a nyitvatartásokat és árakat pedig nem találja ki.
+pitfalls:
+  - "Az ünnepek alatt sok hely zárva van vagy rövidített nyitvatartással működik. Indulás előtt mindig ellenőrizd."
+  - "Ne tömd tele a napokat. A terv akkor jó, ha a gyerekek is szívesen csinálják, nem ha minden óra be van osztva."
+  - "A gyerekek ötleteit is kérdezd meg; ha ők is beleszólhatnak, szívesebben vesznek részt."
+follow_ups:
+  - "Készíts ebből egy hűtőre tehető, gyerekeknek szóló képes napirendet."
+  - "Adj öt további ötletet, ha végig esik az eső."
+core_fields: ["GYEREKEK", "NAPOK", "KÖRNYÉK"]

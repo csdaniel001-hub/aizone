@@ -1,0 +1,92 @@
+title: "Albérlet megtekintése: kérdések és ellenőrzőlista bérlőknek"
+seo_title: 'Albérlet megtekintése: kérdések és lista AI-jal'
+summary: "Mielőtt aláírsz: kérdések a bérbeadónak telefonon és a helyszínen, mit nézz meg a lakásban, mi kerüljön a szerződésbe, és mikor lépj tovább."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [albérlet, lakásbérlés, bérleti szerződés, lakás megtekintés, bérlő]
+published: "2026-11-19"
+published_at: "2026-11-19T18:40:00"
+updated: "2026-11-19"
+prompt: |
+  Albérletet keresek, és fel akarok készülni egy lakás megtekintésére. Gyakorlott, óvatos bérlőként segíts.
+
+  A lakás (méret, hely, emelet, havi díj, kaució): [LAKÁS]
+  Kitől bérelnék (magánszemély, ingatlaniroda), és mit tudok róla: [BÉRBEADÓ]
+  Kik költöznének (egyedül, pár, gyerek, háziállat): [KIK]
+  Mi a legfontosabb nekem (csend, közlekedés, rezsi, bútorozottság): [FONTOS]
+  Ami gyanús vagy kérdéses a hirdetésben: [GYANÚS]
+
+  Ezt kérem:
+  1. 8-10 kérdés telefonra, mielőtt elmegyek megnézni.
+  2. Ellenőrzőlista a helyszínre: nedvesség, penész, ablakok, fűtés, vízállás, villany, zajok, szomszédság, amit laikusként meg tudok nézni.
+  3. Kérdések a rezsiről: mi van benne a díjban, mennyi volt télen, kié a mérőóra.
+  4. Mi kerüljön bele a szerződésbe (felmondási idő, kaució visszafizetése, állapotfelmérés fotókkal, háziállat), ha nem vagy biztos egy jogi részletben, jelezd, hogy szakembernél érdemes ellenőrizni.
+  5. Figyelmeztető jelek, amelyeknél inkább lépjek tovább.
+
+  Ne adj meg konkrét jogszabályt vagy kötelező határidőt. Rövid, kipipálható pontokat írj.
+example_input:
+  - field: LAKÁS
+    value: "45 nm-es, egyszobás, bútorozott lakás Debrecenben, 3. emelet lifttel, 180 000 Ft/hó + rezsi, két havi kaució."
+  - field: BÉRBEADÓ
+    value: "Magánszemély, a hirdetésben csak telefonszám van."
+  - field: KIK
+    value: "Ketten, egy kistestű kutyával."
+  - field: FONTOS
+    value: "Csend, mert az egyikünk otthonról dolgozik, és kiszámítható rezsi."
+  - field: GYANÚS
+    value: "Nagyon olcsó a környékhez képest, és a képek kicsit homályosak."
+example_tool: Claude
+example_output: |
+  **Kérdések telefonra**
+  1. A tulajdonossal beszélek, vagy valaki mással? (Ha nem a tulajdonos, ki ad bérbe, és milyen jogon?)
+  2. Kutyát beengednek? Ha igen, kell-e érte plusz kaució?
+  3. Mennyi volt az átlagos havi rezsi télen, és nyáron?
+  4. Mi van benne a 180 000 Ft-ban, a közös költség például?
+  5. Mióta üres a lakás, és miért költözött ki az előző bérlő?
+  6. Mennyi időre szól a szerződés, és mennyi a felmondási idő?
+  7. Hogyan és mikor kapjuk vissza a kauciót?
+  8. Van-e internet, és ki a szolgáltató?
+  9. Lehet bejelentett lakcím?
+  10. Meg lehet nézni este is, hogy halljuk a környék zajait?
+
+  **Ellenőrzőlista a helyszínen**
+  - [ ] Penész a sarkokban, az ablakok körül, a szekrények mögött (a bútort húzd el egy kicsit)
+  - [ ] Ablakok: zárnak, nem huzatosak
+  - [ ] Fűtés: milyen típusú, működik-e
+  - [ ] Víz: nyomás és melegvíz a csapban és a zuhanyban
+  - [ ] Villany: konnektorok, biztosítéktábla
+  - [ ] Zaj: szomszédok, utca, lift. Állj meg egy percre csendben a szobában
+  - [ ] Mobiltérerő és internet, ha otthonról dolgoztok
+
+  **Kérdések a rezsiről**
+  - Kinek a nevén vannak a közművek, és ki fizeti?
+  - Hol vannak a mérőórák, és a beköltözéskor lefényképezhetitek-e az állásukat?
+  - Van-e tavalyi téli számla, amit megmutatna?
+
+  **Ami kerüljön a szerződésbe**
+  - A bérleti díj, a rezsi és a közös költség pontos megosztása
+  - A kaució összege és a visszafizetés feltételei
+  - Állapotfelmérés fotókkal, mindkét fél aláírásával
+  - A kutya engedélyezése írásban
+  - Felmondási idő mindkét félre
+  A jogi részleteket (például a felmondás szabályait) érdemes szakemberrel vagy egy megbízható mintaszerződéssel összevetni.
+
+  **Figyelmeztető jelek**
+  - Előleget vagy kauciót kér a megtekintés előtt
+  - Nem tudja vagy nem akarja igazolni, hogy ő a tulajdonos
+  - Sürget: „ma este még jönnek mások is”
+  - Nem enged bútort elhúzni, vagy csak sötétben mutatja meg
+  - Az ár jóval a környéki átlag alatt van, és erre nincs magyarázat
+why: |
+  A rossz albérlet ritkán az első napon derül ki: télen jön a penész, a magas rezsi vagy a kaució körüli vita. Ez a prompt előre megírja a kérdéseket, és laikusnak is használható listát ad a megtekintéshez.
+
+  A figyelmeztető jelek külön listája segít kiszűrni a csalásokat, amelyek a túl olcsó, homályos képes hirdetéseknél gyakoriak.
+pitfalls:
+  - "Ez nem jogi tanácsadás. A szerződést aláírás előtt érdemes szakemberrel vagy megbízható mintával összevetni."
+  - "Soha ne fizess előleget vagy kauciót olyan lakásra, amit nem láttál, és ahol nem igazolták a tulajdonjogot."
+  - "Beköltözéskor fényképezd le a lakás állapotát és a mérőórákat, és küldd el e-mailben a bérbeadónak is."
+follow_ups:
+  - "Írj udvarias üzenetet a bérbeadónak, amelyben időpontot kérek és rákérdezek a kutyára."
+  - "Hasonlítsd össze ezt a lakást egy másikkal a fontos szempontjaim alapján."
+core_fields: ["LAKÁS", "BÉRBEADÓ", "KIK"]

@@ -1,0 +1,83 @@
+title: Esküvői meghívó szövege
+seo_title: 'Esküvői meghívó szövege AI-jal, a saját stílusotokban'
+summary: "Meghívószöveg a ti stílusotokban, minden fontos adattal és visszajelzési kéréssel, a kényes kérdések (gyerekek, ajándék) tapintatos megfogalmazásával."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [esküvő, meghívó, esküvői meghívó, lagzi, visszajelzés]
+published: "2026-11-19"
+published_at: "2026-11-19T18:50:00"
+updated: "2026-11-19"
+prompt: |
+  Esküvői meghívót készítünk, és a szövegét kérem. Olyan legyen, mintha mi írtuk volna, ne a nyomdai mintakönyvből.
+
+  A pár neve, az időpont és a helyszínek (szertartás, vacsora): [ALAPADATOK]
+  Milyen stílusú az esküvő és a meghívó (klasszikus, elegáns, laza, kerti, humoros): [STÍLUS]
+  Kinek szól (család, barátok, mindenki): [VENDÉGEK]
+  Visszajelzés: hogyan és meddig: [VISSZAJELZÉS]
+  Kényes kérdések, amelyeket bele kell írni (gyerekek, plusz egy fő, ajándék, öltözék): [KÉNYES]
+
+  Ezt kérem:
+  1. Két változat a választott stílusban: egy rövidebb (egy kártyára) és egy hosszabb (ha van belső lap).
+  2. Minden fontos adat legyen benne, jól tagolva: kik, mikor, hol, mikor jelezzenek vissza.
+  3. A kényes kérdéseket tapintatosan fogalmazd meg, úgy, hogy senki ne érezze magát kihagyva vagy kioktatva.
+  4. Egy rövid idézetjavaslat helyett inkább egy saját, egy mondatos gondolat a párról, a megadott stílusban.
+
+  Ne használj ismert dalszöveget vagy verssort. Ahol adat hiányzik, jelöld így: (HIÁNYZIK: mi).
+example_input:
+  - field: ALAPADATOK
+    value: "Anna és Bence, 2027. június 12., szombat. Szertartás 15 órakor a tihanyi apátság kertjében, vacsora és buli egy közeli borászatban."
+  - field: STÍLUS
+    value: "Laza, kerti, egy kis humorral, de nem bohóckodós."
+  - field: VENDÉGEK
+    value: "Család és barátok, kb. 90 fő."
+  - field: VISSZAJELZÉS
+    value: "Április 30-ig, egy online űrlapon, QR-kóddal."
+  - field: KÉNYES
+    value: "Gyerekeket nem tudunk fogadni a vacsorán. Ajándék helyett a nászútra gyűjtünk. Lapos talpú cipőt javasolunk a fűre."
+example_tool: Claude
+example_output: |
+  **Rövidebb változat (egy kártyára)**
+  Anna és Bence
+  összeházasodik!
+
+  2027. június 12., szombat, 15 óra
+  Tihanyi apátság kertje
+  Utána vacsora és tánc a (HIÁNYZIK: a borászat neve) borászatban.
+
+  Szeretnénk, ha velünk ünnepelnétek.
+  Kérjük, április 30-ig jelezzetek vissza a QR-kóddal.
+
+  **Hosszabb változat (belső lappal)**
+  *Első oldal*
+  Tíz év, két költözés, egy közös kutya, és most már hivatalos is lesz:
+  Anna és Bence összeházasodik.
+
+  Szeretettel hívunk benneteket
+  2027. június 12-én, szombaton 15 órára
+  a tihanyi apátság kertjébe,
+  utána pedig vacsorára és hajnalig tartó táncra
+  a (HIÁNYZIK: a borászat neve) borászatba.
+
+  *Belső lap*
+  **Visszajelzés:** április 30-ig, a QR-kódra kattintva. Sokat segítetek vele a szervezésben!
+  **Gyerekek:** ezt az estét felnőtt ünnepnek szánjuk, ezért a vacsorán gyerekeket nem tudunk fogadni. Köszönjük, hogy megértitek.
+  **Ajándék:** a legnagyobb ajándék, ha ott vagytok. Ha mégis meglepnétek minket, a nászutunkhoz egy kis hozzájárulásnak nagyon örülünk.
+  **Öltözék:** a szertartás a füvön lesz, ezért lapos talpú cipőt javaslunk. A tűsarok a táncparketten még jól jöhet!
+
+  Várunk benneteket!
+  Anna és Bence
+
+  **Megjegyzés:** a „Tíz év, két költözés, egy közös kutya” sort csak akkor hagyd benne, ha igaz rátok. Ezt én nem tudhatom, írd át a saját történetetekre.
+why: |
+  A meghívó a legtöbb esküvőn a mintakönyv első oldaláról jön, és a kényes kérdések (gyerekek, ajándék) vagy kimaradnak, vagy kioktatóan hangzanak. Ez a prompt a ti stílusotokban írja meg, minden fontos adattal, és tapintatos megfogalmazást ad a kényes pontokra.
+
+  A hiányzó adatokat jelöli, így nem nyomtattok rossz helyszínnevet vagy dátumot.
+pitfalls:
+  - "Nyomtatás előtt hárman olvassátok át: a dátum, a napok és a helyszínnév elírása a leggyakoribb hiba."
+  - "Ha a modell kitalál egy részletet a kapcsolatotokról, írd át vagy töröld."
+  - "A díszítéshez és a kártya képi megjelenéséhez az Esküvői meghívó és menükártya díszítése prompt ad mintát."
+follow_ups:
+  - "Írd meg ugyanezt angolul is a külföldi vendégeknek."
+  - "Készíts egy rövid emlékeztető üzenetet a visszajelzés határideje előtt egy héttel."
+core_fields: ["ALAPADATOK", "STÍLUS", "VISSZAJELZÉS"]

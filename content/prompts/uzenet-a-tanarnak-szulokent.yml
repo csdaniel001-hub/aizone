@@ -1,0 +1,74 @@
+title: Üzenet a tanárnak szülőként
+seo_title: 'Üzenet a tanárnak: szülői levél AI-jal, tapintatosan'
+summary: "Hiányzás, rossz jegy, konfliktus az osztályban, egy kérés: tárgyilagos, udvarias szülői üzenet a tanárnak vagy osztályfőnöknek, ami párbeszédet nyit, nem vitát."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szülő, tanár, osztályfőnök, iskola, üzenet, e-kréta]
+published: "2026-11-19"
+published_at: "2026-11-19T18:45:00"
+updated: "2026-11-19"
+prompt: |
+  Üzenetet szeretnék írni a gyermekem tanárának. Segíts úgy megfogalmazni, hogy udvarias és tárgyilagos legyen, és együttműködést kérjen, ne számonkérést.
+
+  Kinek írok (szaktanár, osztályfőnök), és hol (e-mail, iskolai üzenetküldő): [CÍMZETT]
+  A gyerek (osztály, kor) és a helyzet röviden: [HELYZET]
+  Mit tudok biztosan, és mit csak a gyerek meséléséből: [TÉNYEK]
+  Mit szeretnék elérni (információt, megbeszélést, segítséget, egy konkrét kérést): [CÉL]
+  Mennyire vagyok feldúlt, és mit szeretnék elkerülni: [HANGULAT]
+
+  Ezt kérem:
+  1. Egy rövid üzenet (legfeljebb 8-10 mondat): köszönés, a helyzet tárgyilagosan, a kérésem, egy javaslat a folytatásra (például egy rövid megbeszélés).
+  2. Válaszd szét, mit tudok biztosan, és mit hallottam a gyerektől: az utóbbit így jelezd, „úgy tudom”, „a gyerek elmondása szerint”.
+  3. Egy második, még rövidebb változat, ha csak az iskolai üzenetküldőbe írnám.
+  4. A végén két-három mondat, amit érdemes kerülni, és miért.
+
+  Ne hibáztasd a tanárt, ne fenyegess, és ne írd bele más gyerekek nevét. Ha a helyzet komoly (bántalmazás, veszélyeztetés), jelezd, hogy ilyenkor személyes megbeszélést és az iskola vezetésének bevonását érdemes kérni.
+example_input:
+  - field: CÍMZETT
+    value: "Az osztályfőnök, e-mailben."
+  - field: HELYZET
+    value: "A fiam 6. osztályos. Két hete szomorúan jön haza, és azt mondja, az osztályban kinevetik a szünetekben."
+  - field: TÉNYEK
+    value: "Biztosan tudom, hogy két hete nem akar iskolába menni reggelente. A kinevetésről csak tőle tudok, neveket is mondott."
+  - field: CÉL
+    value: "Szeretném, ha az osztályfőnök figyelne rá, és ha lehet, egy rövid személyes megbeszélést kérnék."
+  - field: HANGULAT
+    value: "Aggódom és kicsit dühös vagyok, de nem szeretnék vádaskodni."
+example_tool: Claude
+example_output: |
+  **E-mail az osztályfőnöknek**
+  Tárgy: Rövid megbeszélés kérése, [gyermek neve], 6.b
+
+  Kedves [Osztályfőnök neve]!
+
+  [Gyermek neve] édesanyjaként/édesapjaként írok. Az elmúlt két hétben azt látom, hogy a fiam szomorúan jön haza, és reggelente nem szívesen indul iskolába. Ez nála szokatlan.
+
+  Az ő elmondása szerint a szünetekben néhány osztálytársa kineveti. Ezt csak tőle tudom, ezért szeretném az Ön tapasztalatát is hallani: észrevett-e valamit az utóbbi időben?
+
+  Köszönném, ha az elkövetkező napokban figyelne rá egy kicsit a szünetekben. Szívesen beszélnék Önnel személyesen is egy rövid megbeszélésen, amikor Önnek alkalmas.
+
+  Köszönöm a segítségét!
+  Üdvözlettel:
+  [Név]
+  [Telefonszám]
+
+  **Rövid változat az iskolai üzenetküldőbe**
+  Kedves [Osztályfőnök neve]! [Gyermek neve] két hete szomorúan jön haza, és elmondása szerint a szünetekben kinevetik. Szeretném az Ön tapasztalatát is hallani. Tudnánk egyeztetni egy rövid megbeszélést? Köszönöm: [Név]
+
+  **Ezeket érdemes kerülni**
+  - „Nem értem, hogy ezt hogy nem vette észre.” Számonkérés, és védekezést vált ki ahelyett, hogy együttműködne.
+  - A gyerekek nevei az e-mailben: a gyerek elmondását személyesen meséld el, ott jobban lehet árnyalni.
+  - „Ha nem intézkedik, továbbmegyek.” Ha a helyzet nem javul, később is bevonhatod az iskola vezetését, az első levélben ez fenyegetésnek hat.
+why: |
+  A szülő és a tanár közötti első üzenet sokszor eldönti, hogy együttműködés vagy védekezés lesz-e belőle. Ez a prompt szétválasztja a biztos tényeket attól, amit a gyerektől hallottál, és konkrét, kis lépést kér: figyelmet és egy megbeszélést.
+
+  A „kerülendő mondatok” lista azért hasznos, mert feldúltan a legjobb szándék mellett is könnyű egy vádaskodó mondatot írni.
+pitfalls:
+  - "Ha komoly bántalmazásra vagy veszélyre utaló jelet látsz, ne csak e-mailt írj: kérj személyes megbeszélést, és vond be az iskola vezetését vagy az iskolapszichológust."
+  - "Más gyerekek nevét és a gyerek személyes adatait ne írd be az AI-ba; a helyükre a levélben te írod a neveket."
+  - "Küldés előtt aludj rá egyet, ha nagyon dühös vagy. Másnap is ugyanolyan fontos lesz, de nyugodtabban fogalmazol."
+follow_ups:
+  - "Milyen kérdéseket tegyek fel a személyes megbeszélésen?"
+  - "Hogyan beszélgessek erről otthon a fiammal, hogy elmondja, mi történik?"
+core_fields: ["CÍMZETT", "HELYZET", "CÉL"]
