@@ -186,6 +186,9 @@
     var onPage = !!(host && host.offsetParent !== null);
     if (onPage && !pageMode) {
       pageMode = true; panel.classList.add('zoni-panel--page'); panel.removeAttribute('role'); host.appendChild(panel); btn.hidden = true; open(true);
+      // a főoldali Zoni-sávból érkező kérdést rögtön feltesszük
+      var pq = (location.search.match(/[?&]q=([^&]*)/) || [])[1];
+      if (pq) { try { pq = decodeURIComponent(pq.replace(/\+/g, ' ')).slice(0, 120); } catch (e) { pq = ''; } if (history.replaceState) history.replaceState(null, '', location.pathname + location.hash); if (pq.trim()) setTimeout(function () { ask(pq); }, 400); }
     } else if (!onPage && pageMode) {
       pageMode = false; panel.classList.remove('zoni-panel--page'); panel.setAttribute('role', 'dialog'); document.body.appendChild(panel); btn.hidden = false; open(false);
     }
