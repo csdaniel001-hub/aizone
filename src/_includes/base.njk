@@ -58,7 +58,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
         <li><a href="/kepgaleria/"{% if page.url == '/kepgaleria/' %} aria-current="page"{% endif %}>{{ ui.icon('image') }}Képgaléria</a></li>
         <li><a href="/munkafolyamatok/"{% if '/munkafolyamatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('flow') }}Munkafolyamatok</a></li>
         <li><a href="/gyujtemenyek/"{% if '/gyujtemenyek/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('users') }}Kinek mi való?</a></li>
-        <li><a href="/kerdezd-zonit/"{% if page.url == '/kerdezd-zonit/' %} aria-current="page"{% endif %}>{{ ui.icon('chat') }}Kérdezd Zonit<span class="badge badge--hot">új</span></a></li>
+        <li class="side-zoni"><a class="side-zoni-link" href="/kerdezd-zonit/"{% if page.url == '/kerdezd-zonit/' %} aria-current="page"{% endif %}><span class="side-zoni-face" aria-hidden="true"></span><span class="side-zoni-txt"><b>Kérdezd Zonit</b><small>Megkeresi a promptot</small></span></a></li>
         <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
         <li><a href="/ai-szotar/"{% if page.url == '/ai-szotar/' %} aria-current="page"{% endif %}>{{ ui.icon('tag') }}AI-szótár</a></li>
         <li><a href="/ai-ujdonsagok/"{% if '/ai-ujdonsagok/' in page.url %} aria-current="page"{% endif %}>{{ ui.icon('bolt') }}AI hírek</a></li>
