@@ -107,7 +107,8 @@
   function play(n) {
     var av = document.querySelector('.zoni-oldal .zoni-avatar') || panel.querySelector('.zoni-avatar'), a = ANIM[n]; if (!av) return;
     clearTimeout(animTimer);
-    av.style.backgroundImage = 'url("' + IMG('zoni-' + n + '.webp') + '")';
+    var hd = av.classList.contains('zoni-avatar--big') ? '-hd' : '';
+    av.style.backgroundImage = 'url("' + IMG('zoni-' + n + hd + '.webp') + '")';
     av.style.backgroundSize = (a[0] * 100) + '% 100%';
     av.style.animation = 'none'; void av.offsetWidth;
     if (a[0] > 1 && !reduce) {
