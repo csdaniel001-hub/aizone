@@ -21,11 +21,18 @@
 
   var norm = function (s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' '); };
   var STOP = ' hogy egy az a es meg kell kellene akarok szeretnek szeretnem valami valamit amit ami nekem neki tudsz tudnal segits segiteni hogyan mit irj irni keszits keszitsd csinalj csinalni legyen lenne kerlek pls van nincs vagy de is mar most ehhez ahhoz hoz rol ban ben nak nek val vel prompt promptot ';
-  var tokens = function (q) { return norm(q).split(' ').filter(function (w) { return w.length > 2 && STOP.indexOf(' ' + w + ' ') < 0; }); };
+  // összetett szavak szétszedése a gyakori utótagnál: "marketingterv" -> marketing + terv
+  var HEADS = ['bejegyzes', 'strategia', 'koszonto', 'hirdetes', 'ajanlat', 'kampany', 'leiras', 'naptar', 'szoveg', 'beszed', 'otlet', 'level', 'poszt', 'lista', 'cikk', 'terv'];
+  var PARTS = {};
+  var split = function (w) {
+    for (var i = 0; i < HEADS.length; i++) { var h = HEADS[i], j = w.indexOf(h); if (j >= 4 && w.length - j - h.length <= 3) { PARTS[stem(w)] = [stem(w.slice(0, j)), stem(w.slice(j))]; return [w, w.slice(0, j), w.slice(j)]; } }
+    return [w];
+  };
+  var tokens = function (q) { var out = []; norm(q).split(' ').forEach(function (w) { if (w.length > 2 && STOP.indexOf(' ' + w + ' ') < 0) out = out.concat(split(w)); }); return out; };
   // magyar ragok miatt szótő helyett szóeleji egyezés: "matricat" -> "matri"
   // magyar toldalékok levágása (ékezet nélkül), hogy "logot", "meset", "kutyamrol" is találjon
   var SUF = ['jaimat','aimat','eimet','ainak','einek','okat','eket','akat','unkat','unknak','nak','nek','bol','rol','tol','hoz','hez','ert','val','vel','ban','ben','nal','nel','ig','ba','be','ra','re','on','en','ot','at','et','ok','ek','ak','om','am','em','unk','ink','ja','je','os','as','es','t','m'];
-  var SYN = { kutya: 'kisallat', kutyam: 'kisallat', kutyus: 'kisallat', kutyusom: 'kisallat', macskam: 'kisallat', cicam: 'kisallat', macska: 'kisallat', cica: 'kisallat', haziallat: 'kisallat', allat: 'kisallat', dal: 'dal', zene: 'dal', song: 'dal', logo: 'logo', cv: 'oneletrajz', resume: 'oneletrajz', fb: 'facebook', insta: 'instagram', ig: 'instagram', email: 'level', mail: 'level', recept: 'recept', mese: 'mese', esti: 'mese', kep: 'kepgeneral', kepe: 'kepgeneral', kepet: 'kepgeneral', kepek: 'kepgeneral', foto: 'foto', ppt: 'prezentaci', powerpoint: 'prezentaci', diasor: 'prezentaci', slide: 'prezentaci' };
+  var SYN = { kutya: 'kisallat', kutyam: 'kisallat', kutyus: 'kisallat', kutyusom: 'kisallat', macskam: 'kisallat', cicam: 'kisallat', macska: 'kisallat', cica: 'kisallat', haziallat: 'kisallat', allat: 'kisallat', dal: 'dal', zene: 'dal', song: 'dal', logo: 'logo', cv: 'oneletrajz', resume: 'oneletrajz', fb: 'facebook', insta: 'instagram', ig: 'instagram', email: 'level', mail: 'level', recept: 'recept', mese: 'mese', esti: 'mese', kep: 'kepgeneral', kepe: 'kepgeneral', kepet: 'kepgeneral', kepek: 'kepgeneral', foto: 'foto', ppt: 'prezentaci', powerpoint: 'prezentaci', diasor: 'prezentaci', slide: 'prezentaci', nevnap: 'koszonto', szulinap: 'koszonto', reklam: 'hirdetes', ajanlolevel: 'ajanlas', ajanlolevelet: 'ajanlas' };
   var stem = function (w) {
     var changed = true;
     while (changed && w.length > 3) {
@@ -36,8 +43,8 @@
   };
   // szóeleji egyezés, vagy hosszú közös eleje (összetett szavak: "felmondolevel" ~ "felmondas")
   var match = function (word, t) {
-    if (word.indexOf(t) === 0) return 1;
-    if (t.length >= 5 && word.length >= 5) { var k = 0; while (k < t.length && k < word.length && t[k] === word[k]) k++; if (k >= 6 || (k >= 5 && k >= 0.75 * Math.min(t.length, word.length))) return 0.8; }
+    if (word.indexOf(t) === 0) return (t.length > 4 || word.length <= t.length + 3) ? 1 : 0;
+    if (t.length >= 5 && word.length >= 5) { var k = 0; while (k < t.length && k < word.length && t[k] === word[k]) k++; if (k >= 7 || (k >= 5 && k >= 0.75 * Math.min(t.length, word.length))) return 0.8; }
     return 0;
   };
 
@@ -54,12 +61,14 @@
       all.forEach(function (o) { if (o._w.some(function (f) { return f[0].some(function (w) { return match(w, t); }); })) df++; });
       idf[t] = df ? Math.log(1 + N / df) : 0;
     });
+    // ha az összetett szó egészében is előfordul valahol, a darabjai csak zajt adnának
+    Object.keys(PARTS).forEach(function (w) { if (idf[w]) ts = ts.filter(function (t) { return PARTS[w].indexOf(t) < 0 || t === w; }); });
     var top = ts.reduce(function (a, t) { return idf[t] > (idf[a] || 0) ? t : a; }, ts[0]);
     var score = function (o) {
       var sc = 0, hit = 0, tot = 0;
       ts.forEach(function (t) {
         var got = 0; tot += idf[t];
-        o._w.forEach(function (f) { var words = f[0]; for (var i = 0; i < words.length; i++) { var m = match(words[i], t); if (m) { got = Math.max(got, f[1] * m); break; } } });
+        o._w.forEach(function (f) { var words = f[0]; for (var i = 0; i < words.length; i++) { var m = match(words[i], t); if (m) { got = Math.max(got, f[1] * m); if (m === 1) break; } } });
         if (got) { sc += got * idf[t]; hit += idf[t]; }
       });
       var best = top && o._w[0][0].some ? o._w[0][0].some(function (w) { return match(w, top); }) : false;
