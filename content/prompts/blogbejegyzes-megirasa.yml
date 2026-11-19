@@ -1,0 +1,91 @@
+title: Blogbejegyzés megírása a saját tudásodból
+seo_title: 'Blogbejegyzés írása AI-jal a saját tudásodból'
+summary: "A jegyzeteidből és tapasztalatodból olvasható blogbejegyzést ír: erős nyitás, tagolt szerkezet, a te példáid és hangod, címjavaslatok és kiemelendő mondatok."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [blog, blogbejegyzés, cikkírás, tartalommarketing, szövegírás]
+published: "2026-11-19"
+published_at: "2026-11-19T15:50:00"
+updated: "2026-11-19"
+prompt: |
+  Blogbejegyzést szeretnék írni a vállalkozásom (vagy a saját) oldalára. A szakértelem az enyém, a megfogalmazásban kérek segítséget. Tapasztalt szerkesztőként dolgozz.
+
+  A téma, és mi a kérdés, amire az olvasó választ keres: [TÉMA]
+  Ki olvassa, mennyit tud már a témáról: [OLVASÓ]
+  A jegyzeteim, tapasztalataim, saját példáim (akár rendezetlenül): [JEGYZETEK]
+  Milyen hangon írjak (tegezve, magázva, laza, szakmai): [HANGNEM]
+  Mit tegyen az olvasó a cikk végén: [CÉL]
+  Hossz: [HOSSZ]
+
+  Ezt kérem:
+  1. Öt címjavaslat: kettő kérdés, kettő ígéret, egy meglepő.
+  2. A bejegyzés teljes szövege: az első két mondat azonnal szóljon az olvasó problémájáról, utána tagolt rész alcímekkel, a végén rövid összefoglaló és a felhívás.
+  3. Csak az én példáimat és állításaimat használd. Ahol egy adat vagy példa jól jönne, de nem adtam meg, jelöld így: (IDE EGY PÉLDA: mi).
+  4. A végén: egy 150 karakter körüli összefoglaló a keresőnek, és két mondat, amit a közösségi médiában kiemelhetek.
+
+  Ne kezdd azzal, hogy „A mai rohanó világban”, és kerüld az általános, bármire ráhúzható mondatokat. Rövid bekezdéseket írj.
+example_input:
+  - field: TÉMA
+    value: "Miért reped meg a frissen burkolt fürdőszoba fugája, és mit lehet tenni ellene?"
+  - field: OLVASÓ
+    value: "Lakásfelújítás előtt vagy után álló tulajdonosok, nem szakemberek."
+  - field: JEGYZETEK
+    value: "15 éve burkolok. Leggyakoribb okok: túl hamar használják a zuhanyt (min. 24-48 óra kell), rosszul kevert fugázó, mozgó aljzat, a sarkokba fuga kerül szilikon helyett. Egy ügyfelem kádjánál háromszor javították, végül kiderült, hogy a kád lötyögött. Tipp: a sarkok és a kád széle mindig szilikon. Javítás: kikaparni, újrafugázni, nem rákenni a régire."
+  - field: HANGNEM
+    value: "Tegezve, közvetlenül, mint amikor a helyszínen elmagyarázom."
+  - field: CÉL
+    value: "Kérjen felmérést tőlem, ha nálad is reped."
+  - field: HOSSZ
+    value: "Kb. 600 szó."
+example_tool: Claude
+example_output: |
+  **Címjavaslatok**
+  1. Miért reped meg a fuga az új fürdőszobában?
+  2. Megrepedt a friss fuga? Ezt rontották el, és így javítható
+  3. Így marad ép a fuga évekig: egy burkoló öt tanácsa
+  4. Ne kend rá az újat a régire: a repedt fuga helyes javítása
+  5. A legtöbb repedt fuga egy türelmetlen első zuhanyzással kezdődik
+
+  **Miért reped meg a fuga az új fürdőszobában?**
+
+  Kész a fürdőszoba, szép az új csempe, aztán két hét múlva hajszálrepedés fut végig a kád mellett. Ismerős? Tizenöt éve burkolok, és ez az egyik leggyakoribb kérdés, amit kapok. A jó hír: a legtöbb esetben pontosan tudni lehet, mi okozta, és ki is lehet javítani.
+
+  **Túl korán használtad a zuhanyt**
+  A fugázónak idő kell, hogy megkössön. Ha a burkolás után másnap reggel már zuhanyzol, a víz és a meleg kimossa és meggyengíti. Legalább 24-48 órát várj az első zuhanyzással, és ezt kérdezd meg a burkolódtól is, mert a termék is számít.
+
+  **Rosszul kevert fugázó**
+  Ha a fugázó túl híg vagy túl sűrű, nem lesz elég erős. A túl híg fuga száradáskor összehúzódik és megreped, a túl sűrű morzsolódik. Ezt utólag nem látod, de a repedések mintájából sokszor kiderül. (IDE EGY PÉLDA: hogyan néz ki a túl hígra kevert fuga repedése)
+
+  **Mozog az aljzat vagy a kád**
+  Ha alatta mozog valami, a fuga reped el először, mert az a leggyengébb pont. Volt egy ügyfelem, akinél háromszor javították a kád melletti fugát, mire kiderült, hogy maga a kád lötyögött. Amíg az alap mozog, a fuga újra és újra meg fog repedni.
+
+  **A sarokba fuga került szilikon helyett**
+  A sarkokban és a kád szélénél a falak és a kád kicsit mozognak egymáshoz képest. A merev fuga ezt nem bírja. Ide mindig rugalmas szilikon kell, nem fuga. Ha nálad a sarkokban reped, szinte biztos, hogy ez a gond.
+
+  **Hogyan javítsd?**
+  A leggyakoribb hiba, hogy a repedésre egyszerűen rákenik az új fugázót. Ez pár hétig tart. A helyes javítás: a sérült fugát ki kell kaparni, kitisztítani, és újrafugázni. A sarkokban és a kád szélén a régi anyagot kivenni, és szilikonnal pótolni. Ha a kád vagy az aljzat mozog, azt kell először megoldani.
+
+  **Röviden**
+  Várj 24-48 órát az első zuhanyzással, a sarkokba szilikon kerüljön, és javításnál ne a régire kend az újat. Ha a repedés mindig visszajön, valami mozog alatta.
+
+  Ha nálad is reped a fuga, kérj tőlem felmérést: megnézem, mi okozza, és megmondom, mit érdemes vele csinálni.
+
+  **A keresőnek (kb. 150 karakter)**
+  Miért reped meg a friss fuga a fürdőszobában? Egy 15 éve dolgozó burkoló elmondja a leggyakoribb okokat, és hogy hogyan javítsd jól.
+
+  **Közösségi kiemelések**
+  - „A legtöbb repedt fuga egy túl korai zuhanyzással kezdődik.”
+  - „Volt ügyfelem, akinél háromszor javították a fugát, mire kiderült, hogy a kád lötyög.”
+why: |
+  A gépi blogcikkek azért unalmasak, mert nincs bennük semmi, ami csak a szerzőé lehet. Ez a prompt a te jegyzeteidből és eseteidből ír, és jelöli, hol hiányzik még egy saját példa, ahelyett hogy kitalálna egyet.
+
+  A kész szöveg mellé keresőnek szánt összefoglalót és közösségi kiemelést is ad, így egy menetben megvan minden, ami a megjelenéshez kell.
+pitfalls:
+  - "Olvasd át, és írj bele legalább egy mondatot teljesen a saját szavaiddal. Az olvasó megérzi, ha egy szöveg túl sima."
+  - "Ha a modell mégis kitalál egy példát vagy számot, töröld vagy cseréld valódira."
+  - "A keresőoptimalizálás a jó tartalommal kezdődik: egy cikk egy kérdésre válaszoljon."
+follow_ups:
+  - "Írd át rövidebbre, 300 szóra, egy Facebook-poszthoz."
+  - "Milyen további három blogtémát javasolsz ugyanennek az olvasónak?"
+core_fields: ["TÉMA", "JEGYZETEK"]

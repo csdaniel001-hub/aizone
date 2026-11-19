@@ -1,0 +1,84 @@
+title: Fizetésemelés kérése
+seo_title: 'Fizetésemelés kérése AI-jal: érvek és beszélgetés'
+summary: "Felkészít a fizetésemelésről szóló beszélgetésre: eredményekre épülő érvek, a kért összeg indoklása, nyitómondat, a várható ellenvetések és a tartalék terv."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fizetésemelés, béremelés, bértárgyalás, karrier, munkahely]
+published: "2026-11-19"
+published_at: "2026-11-19T15:45:00"
+updated: "2026-11-19"
+prompt: |
+  Fizetésemelést szeretnék kérni, és fel akarok készülni a beszélgetésre. Tapasztalt karriertanácsadóként segíts, aki egyenesen megmondja, ha gyenge az érvem.
+
+  Munkakör, mióta vagyok itt, és mi a feladatom: [MUNKAKÖR]
+  Mit értem el az utóbbi egy-két évben (számokkal, ha van): [EREDMÉNYEK]
+  Mióta nem volt emelésem, és mennyit szeretnék kérni: [KÉRÉS]
+  Mit tudok a piaci bérekről (hirdetések, ismerősök, felmérés): [PIACI ADAT]
+  Milyen a főnököm, és hogy áll most a cég: [HELYZET]
+  Mi a legfontosabb nekem (pénz, cím, home office, képzés): [PRIORITÁS]
+
+  Ezt kérem:
+  1. Őszinte értékelés: mennyire erős a helyzetem, és mi gyengíti.
+  2. A három legerősebb érvem egy-egy mondatban, eredményre építve, nem arra, hogy mennyi a rezsim.
+  3. A kért összeg indoklása, és egy alsó határ, ami alatt mást kérek helyette.
+  4. Egy rövid nyitás a beszélgetésre (3-4 mondat), természetes hangon.
+  5. A négy legvalószínűbb ellenvetés („most nincs keret”, „majd év végén” stb.), mindegyikre egy nyugodt válasz.
+  6. Ha most nem lehet: mit kérjek helyette, és hogyan rögzítsük, mikor térünk vissza rá.
+  7. Egy rövid e-mail, amit a beszélgetés után küldök az összefoglalóval.
+
+  Ne írj fenyegető vagy ultimátumszerű mondatot. Ha a piaci adatom gyenge, ezt mondd meg, és javasold, honnan szerezzek jobbat.
+example_input:
+  - field: MUNKAKÖR
+    value: "Ügyfélszolgálati csoportvezető egy webáruháznál, 3 éve vagyok itt, 1 éve vezetem a 6 fős csapatot."
+  - field: EREDMÉNYEK
+    value: "Az átlagos válaszidő 26 óráról 9 órára csökkent, bevezettem a válaszsablonokat, a vásárlói elégedettség 4,1-ről 4,6-ra nőtt. Betanítottam két új kollégát."
+  - field: KÉRÉS
+    value: "Másfél éve kaptam utoljára emelést, a csoportvezetői kinevezéskor. Bruttó 15%-ot szeretnék kérni."
+  - field: PIACI ADAT
+    value: "Állásportálokon hasonló pozícióra 10-20%-kal magasabb bért látok, két volt kollégám is többet keres máshol."
+  - field: HELYZET
+    value: "A főnököm korrekt, de óvatos. A cég nő, most nyitottunk egy új országba."
+  - field: PRIORITÁS
+    value: "Elsősorban a pénz, de egy vezetőképzés is érdekelne."
+example_tool: Claude
+example_output: |
+  **1. Mennyire erős a helyzeted?**
+  Erős. Mérhető eredményeid vannak (válaszidő 26 óráról 9 órára, elégedettség 4,1-ről 4,6-ra), vezetői felelősséget viselsz, és a cég bővül, tehát van miből. Ami gyengít: a piaci adatod általános („10-20% magasabb a hirdetésekben”), és két volt kolléga fizetése nem összehasonlítható adat. Az új ország nyitása ráadásul azt is jelentheti, hogy a cég most mindenre spórol. Szerezz pontosabb bérinformációt (lásd 6. pont végén).
+
+  **2. A három legerősebb érved**
+  1. A csapatom átlagos válaszideje 26 óráról 9 órára csökkent, ami kevesebb lemondott rendelést és kevesebb panaszt jelent.
+  2. A vásárlói elégedettség 4,1-ről 4,6-ra nőtt, miközben a csapat létszáma nem nőtt.
+  3. Két új kollégát tanítottam be, és a válaszsablonokkal a csapat új embereket is gyorsabban állít munkába, ami az új ország indulásánál is számít.
+
+  **3. A kért összeg és az alsó határ**
+  Kérj bruttó 15%-ot. Indoklás: másfél éve nem volt emelés, azóta a felelősséged és az eredményeid is nőttek, és a hirdetésekben látott sáv felső részéhez közelít. Alsó határ: 8%. Ha ennél kevesebb jönne, kérd a különbséget más formában: vezetőképzést, egy fél év múlva esedékes újabb tárgyalást írásban rögzítve, vagy egyszeri bónuszt az új ország indulásához kötve.
+
+  **4. Nyitás**
+  „Köszönöm, hogy szántál rá időt. Szeretnék beszélni a fizetésemről. Az elmúlt évben a csapattal 9 órára vittük le a válaszidőt, és nőtt az elégedettség is. Úgy érzem, a munkám és a felelősségem azóta sokat változott, amióta utoljára emelést kaptam, ezért 15%-os emelést szeretnék kérni. Mit gondolsz erről?”
+
+  **5. A várható ellenvetések**
+  - **„Most nincs rá keret.”** „Értem. Mikor lesz, és mi kell ahhoz, hogy akkor erről döntsünk? Rögzítsük az időpontot.”
+  - **„Majd év végén, az értékeléskor.”** „Rendben, de szeretném, ha akkor már ezekkel a számokkal mennénk be. Leírhatjuk, mit vársz addig tőlem?”
+  - **„Ennyit most senki nem kap.”** „Mekkora emelés lehetséges most? Ha nem éri el, amit kértem, beszéljünk a vezetőképzésről vagy egy fél éven belüli újratárgyalásról.”
+  - **„A többiek is kérni fognak.”** „Én az eredményeim alapján kérem, és szívesen megmutatom a számokat bárkinek, aki dönt róla.”
+
+  **6. Ha most nem lehet**
+  Kérd a vezetőképzést, vagy egy írásban rögzített időpontot (például március 31.) a következő tárgyalásra, előre megbeszélt célokkal. Ne zárd le úgy, hogy „majd meglátjuk”.
+  Jobb piaci adathoz: nézd meg a nagy bérfelméréseket és a fizetési sávot is feltüntető álláshirdetéseket, és gyűjts legalább 5 konkrét, hasonló méretű cégtől származó adatot.
+
+  **7. E-mail a beszélgetés után**
+  Tárgy: Köszönöm a mai beszélgetést
+  „Szia [Név]! Köszönöm, hogy ma időt szántál a fizetésemre. Ahogy megbeszéltük: [mi történt, pl. a kérést a következő héten jelzed a vezetésnek / március 31-én visszatérünk rá]. Addig a fő célom [a megbeszélt cél]. Ha bármilyen adatra szükséged van a döntéshez, szívesen összeállítom. Üdv, [Név]”
+why: |
+  A fizetésemelést sokan a saját kiadásaikkal indokolják, pedig a főnököt az érdekli, mit hozol a cégnek. Ez a prompt az eredményeidből építi fel az érveket, és előre felkészít a tipikus kitérő válaszokra.
+
+  Az alsó határ és a tartalék terv miatt akkor sem jössz ki üres kézzel, ha most nincs keret.
+pitfalls:
+  - "Ez nem munkajogi vagy pénzügyi tanácsadás. A szerződésedet és a céges szabályzatot érdemes előtte átnézni."
+  - "A modell piaci bérszámot nem tud biztosan. Bérfelmérésekből, álláshirdetésekből vagy ismerősöktől szerezz adatot."
+  - "Ne olvasd fel a nyitómondatot. Gyakorold el hangosan kétszer, és mondd a saját szavaiddal."
+follow_ups:
+  - "Játszd el a főnökömet, aki azt mondja, most nincs keret. Én válaszolok, te reagálj valósághűen."
+  - "Írd át a nyitást rövidebbre, ha csak öt percem lesz a heti egyeztetés végén."
+core_fields: ["MUNKAKÖR", "EREDMÉNYEK", "KÉRÉS"]

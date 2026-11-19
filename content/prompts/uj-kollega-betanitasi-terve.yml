@@ -1,0 +1,104 @@
+title: Új kolléga betanítási terve az első 30 napra
+seo_title: 'Betanítási terv AI-jal: új kolléga első 30 napja'
+summary: "Onboarding-terv új munkatársnak: első nap, első hét, első hónap, felelősökkel, ellenőrzőpontokkal, és hogy mikor mondhatod, hogy önállóan dolgozik."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [betanítás, onboarding, új kolléga, beilleszkedés, vezetés]
+published: "2026-11-19"
+published_at: "2026-11-19T16:05:00"
+updated: "2026-11-19"
+prompt: |
+  Új kolléga érkezik hozzánk, és szeretnék neki betanítási tervet az első 30 napra, hogy ne a „majd ülj be valaki mellé” módszerrel tanuljon. Tapasztalt csapatvezetőként dolgozz.
+
+  A munkakör, és mit kell tudnia egy hónap múlva önállóan: [MUNKAKÖR]
+  Mennyi tapasztalattal érkezik: [ÚJ KOLLÉGA]
+  A csapat és ki segíthet a betanításban: [CSAPAT]
+  Rendszerek, eszközök, anyagok, amiket meg kell tanulnia: [ESZKÖZÖK]
+  Mi szokott elcsúszni az új embereknél nálunk: [TIPIKUS GOND]
+  Hogyan dolgozunk (iroda, home office, vegyes): [MUNKAREND]
+
+  Ezt kérem:
+  1. Az első nap percre nem, de órára pontosan: kivel találkozik, mit kap meg, mit csinál.
+  2. Az első hét napokra bontva, minden napra egy fő cél és egy kis, valódi feladat.
+  3. A 2-4. hét hetekre bontva: mit tanul, mit csinál már egyedül, kitől kér segítséget.
+  4. Táblázat: feladat, felelős, határidő, kész jelölés.
+  5. Három ellenőrző beszélgetés (1. hét vége, 2. hét vége, 30. nap), mindegyikhez 3-4 kérdés.
+  6. Mérhető jel arra, hogy a 30. napon önállóan dolgozik.
+  7. Egy rövid üdvözlő üzenet, amit az érkezése előtt elküldhetek neki.
+
+  Ne zsúfold túl az első hetet. Ha a megadott idő kevés ahhoz, amit elvárok, mondd meg.
+example_input:
+  - field: MUNKAKÖR
+    value: "Webáruházi ügyfélszolgálatos. Egy hónap múlva önállóan válaszoljon e-mailben és chaten a rendelési, szállítási és visszaküldési kérdésekre."
+  - field: ÚJ KOLLÉGA
+    value: "Volt már telefonos ügyfélszolgálatos, webáruházban még nem dolgozott."
+  - field: CSAPAT
+    value: "6 fős csapat. Egy tapasztalt kolléga, Réka lehet a mentora, én heti egyszer tudok vele leülni."
+  - field: ESZKÖZÖK
+    value: "Jegykezelő rendszer, a webáruház admin felülete, a futárcégek nyomkövetője, a belső válaszsablonok és a visszaküldési szabályzat."
+  - field: TIPIKUS GOND
+    value: "Az újak túl sokáig nem mernek egyedül válaszolni, aztán hirtelen sok jegyet kapnak egyszerre, és elárasztja őket."
+  - field: MUNKAREND
+    value: "Az első két hét irodában, utána heti két nap home office."
+example_tool: Claude
+example_output: |
+  **Első nap (iroda)**
+  - 9:00-9:30: fogadás, körbevezetés, bemutatás a csapatnak.
+  - 9:30-10:30: belépések a jegykezelőbe, a webáruház adminba és a futárcégek nyomkövetőjébe, ellenőrizve, hogy mind működik.
+  - 10:30-12:00: Rékával végignézik, honnan jön egy jegy, és mi történik vele a lezárásig.
+  - 13:00-14:30: a visszaküldési szabályzat közös átolvasása, kérdésekkel.
+  - 14:30-16:00: Réka mellett ülve 10 valódi jegyet néz végig, és mindegyiknél megmondja, melyik sablont választaná.
+  - 16:00-16:30: rövid beszélgetés veled: hogy érezte magát, mi volt sok.
+
+  **Első hét**
+  | Nap | Fő cél | Kis, valódi feladat |
+  | --- | --- | --- |
+  | Kedd | Rendelési kérdések | 5 rendelési jegyre választ ír, Réka átnézi küldés előtt |
+  | Szerda | Szállítási kérdések | 5 szállítási jegynél megkeresi a csomagot a nyomkövetőben, választ ír |
+  | Csütörtök | Visszaküldés | 3 visszaküldési jegy, Rékával együtt dönt |
+  | Péntek | Chat | 1 órát chatel, Réka figyeli, utána megbeszélik |
+
+  **2-4. hét**
+  - **2. hét (még iroda):** napi 10 e-mail-jegy önállóan, Réka naponta egyszer szúrópróbaszerűen átnéz ötöt. Chat napi 2 óra, Réka elérhető.
+  - **3. hét (két nap home office):** napi 15-20 jegy önállóan. A nehéz visszaküldési ügyek még Rékához mennek. Home office napokon reggel 10 perces egyeztetés Rékával.
+  - **4. hét:** teljes jegysor a rendelési, szállítási és visszaküldési témákban. Rékától csak akkor kér segítséget, ha a szabályzat nem ad választ.
+
+  **Feladatlista**
+  | Feladat | Felelős | Határidő | Kész |
+  | --- | --- | --- | --- |
+  | Belépések, eszközök | Te | 1. nap | ☐ |
+  | Szabályzat és sablonok átnézése | Réka | 1. nap | ☐ |
+  | Első önálló e-mail-jegy | Új kolléga | 1. hét | ☐ |
+  | Önálló chat | Új kolléga | 2. hét | ☐ |
+  | Home office indulás | Te | 3. hét | ☐ |
+  | Teljes jegysor | Új kolléga | 4. hét | ☐ |
+
+  **Ellenőrző beszélgetések**
+  - **1. hét vége:** Mi volt a legnehezebb ezen a héten? Melyik rendszerben érzed magad bizonytalannak? Kaptál elég segítséget Rékától? Mit kérdeznél, amit eddig nem mertél?
+  - **2. hét vége:** Hány jegynél kellett segítséget kérned, és miben? Melyik sablon hiányzik vagy nem jó? Hogy érzed, készen állsz a home office-ra?
+  - **30. nap:** Mit csinálsz már teljesen egyedül? Mi az, amiben még bizonytalan vagy? Mit csinálnál másképp a következő új kolléga betanításánál?
+
+  **Mérhető jel a 30. napon**
+  Egy héten át a rendelési, szállítási és visszaküldési jegyek legalább 90%-át segítség nélkül zárja le, a válaszideje a csapat átlagán belül van, és a szúrópróbán nincs szabályzattal ellentétes válasz.
+
+  **A gyakori gondra**
+  Hogy ne árassza el hirtelen a jegysor, a napi jegyszámot fokozatosan emeld (10, 15-20, teljes), és ezt előre mondd meg neki. Így tudja, mi vár rá, és nem az első önálló napon kapja meg az egész sort.
+
+  **Üdvözlő üzenet**
+  „Szia [Név]! Nagyon várunk hétfőn. 9-re gyere az irodába, ott leszek, és bemutatlak a csapatnak. Az első hónapban Réka lesz a mentorod, bármit kérdezhetsz tőle. Ne aggódj, az első napokban senki nem várja, hogy mindent tudj. Hozz magaddal jó kedvet, a kávét mi álljuk!”
+
+  **Elég-e az idő?**
+  Igen, a 30 nap reális a rendelési, szállítási és visszaküldési kérdésekre. Ha közben más típusú jegyek is jönnek (reklamáció, számlázás), azokra érdemes még egy hónapot adni.
+why: |
+  Az új kollégák sokszor az első hetekben döntik el, hogy maradnak-e. Ez a prompt fokozatos tervet készít: minden nap van egy valódi, kicsi feladat, és a terhelés lépésről lépésre nő, nem egyik napról a másikra.
+
+  Az ellenőrző beszélgetések és a 30. napi mérhető jel miatt neked is világos lesz, mikor dolgozhat már önállóan.
+pitfalls:
+  - "Ne másold be a belső rendszerek jelszavait, ügyféladatokat vagy a kolléga személyes adatait a promptba."
+  - "Egyeztesd a tervet a mentorral is. Ha neki nincs rá ideje, a legjobb terv is elcsúszik."
+  - "A munkaszerződés, a próbaidő és a kötelező oktatások a HR-hez tartoznak; a prompt ezekről nem ad tanácsot."
+follow_ups:
+  - "Készíts egy egyoldalas ellenőrzőlistát a mentornak ugyanebből a tervből."
+  - "Írj 10 gyakorló jegyet valósághű vásárlói kérdésekkel, amiken az első héten tanulhat."
+core_fields: ["MUNKAKÖR", "ÚJ KOLLÉGA", "CSAPAT"]

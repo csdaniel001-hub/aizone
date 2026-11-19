@@ -1,0 +1,71 @@
+title: Bocsánatkérő üzenet, ha hibáztál
+seo_title: 'Bocsánatkérő üzenet AI-jal, kertelés nélkül'
+summary: "Őszinte bocsánatkérés munkában vagy magánéletben: vállalja a hibát, kimondja, mit érzett a másik, megmondja, mit teszel jóvá, és nem mentegetőzik."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [bocsánatkérés, bocsánatkérő üzenet, konfliktus, kapcsolat, kommunikáció]
+published: "2026-11-19"
+published_at: "2026-11-19T16:00:00"
+updated: "2026-11-19"
+prompt: |
+  Hibáztam, és bocsánatot szeretnék kérni valakitől. Segíts olyan üzenetet írni, ami őszinte, nem mentegetőzik, és nem terheli a másikra a dolgot. Empatikus, de egyenes kommunikációs tanácsadóként dolgozz.
+
+  Kitől kérek bocsánatot, mi a kapcsolatunk: [KINEK]
+  Mi történt, a saját szemszögemből, őszintén: [MI TÖRTÉNT]
+  Szerintem mit érzett vagy mit veszített ő emiatt: [HATÁS]
+  Mit tudok jóvátenni, vagy mit csinálok másképp ezután: [JÓVÁTÉTEL]
+  Hol küldöm el (üzenet, e-mail, levél, személyesen mondom): [CSATORNA]
+
+  Ezt kérem:
+  1. Az üzenet, amely kimondja, mi volt a hiba, egyes szám első személyben, „de” nélkül.
+  2. Elismeri, mit okozott a másiknak, anélkül, hogy megmondaná, mit kell éreznie.
+  3. Konkrétan leírja a jóvátételt vagy a változást, csak azt, amit megadtam.
+  4. Nem kér azonnali megbocsátást, teret hagy a másiknak.
+  5. Egy rövidebb változat is, ha a csatorna rövid üzenet.
+  6. A végén két-három mondat, amit kerülj, mert mentegetőzésnek hatna, és miért.
+
+  Ne írj túlzó, drámai mondatokat, és ne ígérj olyat, amit nem adtam meg. A hangnem illeszkedjen a kapcsolatunkhoz.
+example_input:
+  - field: KINEK
+    value: "A legjobb barátnőm, 15 éve ismerjük egymást."
+  - field: MI TÖRTÉNT
+    value: "Elfelejtettem a születésnapi vacsoráját, amit hetekkel előtte megbeszéltünk. Késő este jutott eszembe, amikor már írt, hogy hiányoztam. Munkahelyi határidőm volt, de ez nem mentség, a naptáramba sem írtam be."
+  - field: HATÁS
+    value: "Megbántódott, és szerintem úgy érzi, hogy mostanában nem fontos nekem. Pár hónapja már egyszer lemondtam egy találkozót."
+  - field: JÓVÁTÉTEL
+    value: "Elvinném vacsorázni oda, ahova régóta szeretne menni, és a közös programokat ezentúl azonnal beírom a naptáramba."
+  - field: CSATORNA
+    value: "Messengeren írok neki először, aztán személyesen is beszélnék vele."
+example_tool: Claude
+example_output: |
+  **Az üzenet (Messengerre)**
+  „Szia [Név]!
+
+  Elfelejtettem a születésnapi vacsorádat. Hetekkel előtte megbeszéltük, én pedig be sem írtam a naptáramba, és csak késő este jutott eszembe, amikor már írtál. Ez az én hibám, és nagyon sajnálom.
+
+  Tudom, hogy nem ez az első alkalom mostanában, hogy nem voltam ott, amikor kellett volna. Megértem, ha emiatt úgy érzed, hogy nem vagy elég fontos nekem. Pedig az vagy, csak ezt most nem mutattam meg.
+
+  Szeretnélek elvinni vacsorázni oda, ahova már régóta menni szeretnél, amikor neked jó. És a közös programjainkat mostantól azonnal beírom a naptáramba, hogy ilyen többet ne forduljon elő.
+
+  Nem kell most válaszolnod. Ha szeretnéd, beszéljünk személyesen is, amikor neked megfelel.”
+
+  **Rövidebb változat**
+  „Szia [Név]! Elfelejtettem a születésnapi vacsorádat, és ezért nagyon sajnálom. Nem írtam be a naptáramba, ez az én hibám. Tudom, hogy mostanában nem először maradtam el, és megértem, ha ez rosszulesik. Szeretnélek elvinni oda vacsorázni, ahova régóta szeretnél, amikor neked jó, és ígérem, a közös programjainkat mostantól azonnal beírom. Ha szeretnéd, beszéljünk személyesen is.”
+
+  **Ezeket kerüld**
+  - „Sajnálom, de iszonyú határidőm volt.” A „de” után jövő rész kioltja a bocsánatkérést, és a munkát hozza előtérbe.
+  - „Remélem, nem haragszol.” Ezzel arra kéred, hogy gyorsan rendezze el helyetted az érzéseit.
+  - „Ne vedd a szívedre, tudod, hogy fontos vagy.” Megmondja neki, mit érezzen, holott épp az érzéseit kellene elismerni.
+why: |
+  A legtöbb bocsánatkérés egy „de”-n bukik el: „sajnálom, de sok volt a munkám”. Ez a prompt kimondatja a hibát kertelés nélkül, és a jóvátételt konkréttá teszi, ami sokkal többet ér egy szép mondatnál.
+
+  A kerülendő mondatok listája azért hasznos, mert a mentegetőzés gyakran észrevétlenül csúszik bele a szövegbe.
+pitfalls:
+  - "Írd át a saját szavaidra. A másik ismeri a hangodat, és megérzi, ha a szöveg nem tőled jön."
+  - "Csak olyan jóvátételt ígérj, amit meg is tartasz. A második elmaradt ígéret rosszabb az elsőnél."
+  - "Ha komoly sérelemről van szó, a személyes beszélgetés többet ér bármilyen jól megírt üzenetnél."
+follow_ups:
+  - "Mit mondjak, ha személyesen is szóba kerül, és még mindig haragszik?"
+  - "Írd meg ugyanezt munkahelyi helyzetre: elfelejtettem elküldeni egy ügyfélnek az ajánlatot."
+core_fields: ["KINEK", "MI TÖRTÉNT"]

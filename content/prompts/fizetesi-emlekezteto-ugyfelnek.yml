@@ -1,0 +1,95 @@
+title: Fizetési emlékeztető és felszólítás ügyfélnek
+seo_title: 'Fizetési emlékeztető AI-jal: három fokozatban'
+summary: "Lejárt számlára udvarias emlékeztető, határozott második levél és utolsó felszólítás, hogy a pénzed megjöjjön, de az ügyfélkapcsolat se romoljon el."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fizetési emlékeztető, felszólítás, számla, kintlévőség, vállalkozás]
+published: "2026-11-19"
+published_at: "2026-11-19T15:55:00"
+updated: "2026-11-19"
+prompt: |
+  Egy ügyfelem nem fizette ki a számlámat határidőre. Három fokozatú levélsort szeretnék, ami hatásos, de nem rontja el a kapcsolatot. Tapasztalt pénzügyi asszisztensként írj.
+
+  Ki vagyok, mit csinálok: [VÁLLALKOZÁS]
+  Ki az ügyfél, milyen a kapcsolatunk: [ÜGYFÉL]
+  A számla adatai (sorszám, összeg, határidő, mennyit késik): [SZÁMLA]
+  Volt-e már egyeztetés, ígéret, kifogás: [ELŐZMÉNY]
+  Mit szeretnék, ha nem fizet (részlet, munka szüneteltetése, behajtás): [KÖVETKEZŐ LÉPÉS]
+
+  Ezt kérem, e-mailben, tárggyal együtt:
+  1. Első emlékeztető: barátságos, feltételezi, hogy elkerülte a figyelmét. A számla adatai és a fizetési mód legyen benne.
+  2. Második levél (kb. egy héttel később): határozottabb, konkrét új határidővel, és rákérdez, van-e akadálya a fizetésnek. Ajánljon részletfizetést, ha megadtam.
+  3. Utolsó felszólítás: tárgyilagos, rögzíti a késést, és megnevezi a következő lépést, amit megadtam. Ne fenyegessen olyannal, amit nem adtam meg.
+  4. Egy rövid telefonos szöveg, ha inkább felhívnám.
+
+  Ne írj késedelmi kamatot, behajtási költséget vagy jogszabályt, ha nem adtam meg; ha szerinted érdemes, külön jelezd, hogy nézzek utána. Rövid, tiszta mondatokat írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Egyéni vállalkozó fordító vagyok, angol-magyar szakfordítás."
+  - field: ÜGYFÉL
+    value: "Egy gépipari kft., két éve dolgozom nekik, eddig mindig fizettek, csak lassan."
+  - field: SZÁMLA
+    value: "2026/087, bruttó 186 000 Ft, határidő október 31. volt, most 19 napot késik."
+  - field: ELŐZMÉNY
+    value: "A projektmenedzser november 6-án írta, hogy „továbbította a pénzügynek”, azóta semmi."
+  - field: KÖVETKEZŐ LÉPÉS
+    value: "Ha december 5-ig nem fizetnek, az új fordítási megrendeléseiket csak a tartozás rendezése után vállalom."
+example_tool: Claude
+example_output: |
+  **1. Első emlékeztető**
+  Tárgy: Emlékeztető: 2026/087 számla
+  „Kedves [Kapcsolattartó neve]!
+
+  Lehet, hogy elkerülte a figyelmet: a 2026/087 sorszámú, bruttó 186 000 Ft-os számlám fizetési határideje október 31. volt, és még nem érkezett meg az összeg.
+
+  Kérlek, nézd meg, hol tart a kifizetés. A számlát ismét csatolom, a bankszámlaszámom: [számlaszám].
+
+  Ha már elutaltátok, köszönöm, és tekintsd tárgytalannak ezt a levelet.
+
+  Üdvözlettel:
+  [Név]”
+
+  **2. Második levél (kb. egy hét múlva)**
+  Tárgy: Lejárt számla: 2026/087, kérek egy fizetési dátumot
+  „Kedves [Kapcsolattartó neve]!
+
+  November 6-án azt írtad, hogy a 2026/087 számlát továbbítottad a pénzügynek. Azóta nem érkezett meg a bruttó 186 000 Ft, a számla már [X] napja lejárt.
+
+  Kérlek, segíts kideríteni, mi akadályozza a kifizetést. Ha van valami gond a számlával, szívesen javítom. Ha nincs, kérem, hogy november 28-ig utaljátok át az összeget.
+
+  A levelet a pénzügynek is címzem, hogy ne kelljen továbbítani.
+
+  Köszönöm:
+  [Név]”
+
+  **3. Utolsó felszólítás**
+  Tárgy: Utolsó felszólítás: 2026/087 számla, határidő december 5.
+  „Kedves [Kapcsolattartó neve]!
+
+  A 2026/087 sorszámú, bruttó 186 000 Ft-os számla október 31-én lejárt. Azóta két emlékeztetőt küldtem, az összeg nem érkezett meg.
+
+  Kérem, hogy a teljes összeget december 5-ig utaljátok át a [számlaszám] számlára. Ha addig nem érkezik meg, az új fordítási megrendeléseket csak a tartozás rendezése után tudom elvállalni.
+
+  Két éve jól dolgozunk együtt, és szeretném, ha ez így is maradna. Ha a fizetéssel valami gond van, kérlek, jelezd még a határidő előtt.
+
+  Üdvözlettel:
+  [Név]”
+
+  **4. Ha inkább telefonálnál**
+  „Szia, [Név] vagyok, a fordító. A 2026/087-es számla miatt hívlak, 186 000 forintról van szó, október 31-én járt le. Novemberben azt írtad, hogy továbbítottad a pénzügynek, de még nem jött meg. Meg tudod nézni, hol akadt el? Kinek írjak közvetlenül a pénzügyön? És meg tudjuk beszélni, melyik napra várhatom?”
+
+  **Érdemes utánanézni**
+  Vállalkozások között a késedelmes fizetés miatt késedelmi kamat és behajtási költségátalány is felszámítható lehet. Ezt nem írtam bele, mert nem adtad meg; kérdezd meg a könyvelődet, hogy nálad mi alkalmazható, és érdemes-e szerepeltetni a következő számláidon.
+why: |
+  A lejárt számla kínos téma: aki túl kedves, annak nem fizetnek, aki túl kemény, az elveszíti az ügyfelet. Ez a prompt fokozatosan emeli a hangot, és minden levélben ott vannak a pontos adatok, így a pénzügyesnek nem kell visszakérdeznie.
+
+  A következő lépést te határozod meg, ezért a levél nem fenyeget olyasmivel, amit nem akarsz vagy nem tudsz megtenni.
+pitfalls:
+  - "Ez nem jogi tanácsadás. Késedelmi kamatról, behajtásról vagy fizetési meghagyásról kérdezd a könyvelőt vagy egy ügyvédet."
+  - "Az utolsó felszólításban csak olyan lépést írj, amit tényleg meg is teszel. Az üres fenyegetés a következő számlánál visszaüt."
+  - "Az e-mailt lehetőleg a pénzügynek is címezd, ne csak a kapcsolattartódnak."
+follow_ups:
+  - "Írj egy rövid, barátságos köszönőlevelet arra az esetre, ha kifizetik."
+  - "Hogyan fogalmazzam meg a szerződésben a fizetési határidőt, hogy legközelebb ne legyen ilyen?"
+core_fields: ["ÜGYFÉL", "SZÁMLA"]

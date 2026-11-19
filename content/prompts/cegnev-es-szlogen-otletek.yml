@@ -1,0 +1,95 @@
+title: Cégnév és szlogen ötletek
+seo_title: 'Cégnév és szlogen ötletek AI-jal, ellenőrzéssel'
+summary: "Névötletek és szlogenek a vállalkozásodhoz több irányban, kiejthetőségi próbával, és a teendőkkel, amelyekkel ellenőrzöd, hogy a név szabad-e."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [cégnév, szlogen, névötlet, márkanév, arculat]
+published: "2026-11-19"
+published_at: "2026-11-19T15:40:00"
+updated: "2026-11-19"
+prompt: |
+  Nevet és szlogent keresek a vállalkozásomnak (vagy egy termékemnek). Tapasztalt márkanév-tervezőként dolgozz.
+
+  Mit csinálok, kinek: [VÁLLALKOZÁS]
+  Milyen érzést keltsen a név (például megbízható, játékos, prémium): [HANGULAT]
+  Magyar, angol vagy mindegy, és hol fogják hallani, olvasni: [NYELV ÉS HASZNÁLAT]
+  Neveket, amik tetszenek (akár más iparágból), és amik nem: [TETSZIK ÉS NEM]
+  Ami biztosan nem lehet benne: [KIZÁRÁS]
+
+  Ezt kérem:
+  1. 15 névötlet öt különböző irányban (például leíró, kitalált szó, metafora, a hely vagy a személy nevéből, szójáték), irányonként három.
+  2. Mindegyik mellé egy rövid indoklás, és egy jelölés: könnyen kimondható és leírható-e telefonon diktálva.
+  3. Jelöld azokat, amelyek túl általánosak, vagy egy ismert márkára hasonlítanak.
+  4. A három legerősebb névhez két-két szlogen: egy leíró (mit kapok) és egy hangulati (milyen érzés).
+  5. A végén egy rövid ellenőrzőlista: hol nézzem meg, hogy a név szabad-e (cégnév, védjegy, domain, közösségi média), mielőtt beleszeretek.
+
+  Ne állítsd, hogy egy név szabad vagy védett, mert ezt nem tudod ellenőrizni. Kerüld a kliséket („pro”, „expert”, „solutions”), hacsak nem kérem.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Mobil kutyakozmetika: felszerelt kisbusszal megyek ki a gazdikhoz Debrecenben és környékén."
+  - field: HANGULAT
+    value: "Barátságos, kicsit vicces, de megbízható. Ne legyen gyerekes."
+  - field: NYELV ÉS HASZNÁLAT
+    value: "Magyar legyen. A busz oldalára kerül, és telefonon is sokszor mondom be."
+  - field: TETSZIK ÉS NEM
+    value: "Tetszik: Pöttyös, Szamos. Nem tetszik: a Dog Spa, Kutyaszalon Kft. típusú nevek."
+  - field: KIZÁRÁS
+    value: "Ne legyen benne a „mancs” szó, abból már három van a környéken."
+example_tool: Claude
+example_output: |
+  **Leíró nevek**
+  1. **Gurulós Kutyafürdő:** pontosan elmondja, mit kapsz, és hogy hozzád jön. Telefonon: könnyű.
+  2. **Ajtóig Ápolás:** a kényelmet emeli ki. Telefonon: könnyű. *Túl általános lehet, mert nem derül ki, hogy kutyáról van szó.*
+  3. **Kutyabusz Debrecen:** egyszerű, megjegyezhető. Telefonon: könnyű. *Általános, könnyen ütközhet más nevekkel.*
+
+  **Kitalált szavak**
+  4. **Bundibusz:** a „bunda” és a „busz” összevonása, barátságos, de nem gyerekes. Telefonon: könnyű.
+  5. **Fürdöncs:** játékos, kicsit vicces hangzású. Telefonon: közepes, betűzni kell.
+  6. **Szőrmók:** kedves, kutyásoknak ismerős szó. Telefonon: könnyű. *Gyakori becenév, sokan használhatják.*
+
+  **Metaforák**
+  7. **Tiszta Lappancs:** a „tiszta lap” szójátékkal, utal a mosásra. Telefonon: közepes.
+  8. **Habos Fülek:** kép jelenik meg a fejben, vidám, de nem bugyuta. Telefonon: könnyű.
+  9. **Frizura Futár:** a házhoz jövő szolgáltatást erősíti. Telefonon: könnyű.
+
+  **Helyhez vagy személyhez kötött nevek**
+  10. **Cívis Kutyakozmetika:** Debrecenben ismert jelző, megbízható hangulat. Telefonon: könnyű.
+  11. **Nagyerdei Bundások:** helyi kötődés, könnyen megjegyezhető. Telefonon: könnyű. *Szűkítheti, ha a város más részein is dolgozol.*
+  12. **[A keresztneved] Kutyabusza:** személyes, bizalmat ad. Telefonon: könnyű, ha a neved rövid.
+
+  **Szójátékok**
+  13. **Kefe-Busz:** rövid, viccesen hangzik. Telefonon: közepes, kötőjel miatt.
+  14. **Bundaszerviz:** autós hangulat, illik a kisbuszhoz. Telefonon: könnyű.
+  15. **Kutyafuttatás helyett Kutyafürdetés:** humoros, de túl hosszú névnek; inkább szlogennek jó. Telefonon: nehéz.
+
+  **A három legerősebb és a szlogenek**
+  - **Bundibusz**
+    - Leíró: „A kutyakozmetika, ami a házad elé gurul.”
+    - Hangulati: „Tiszta bunda, nyugodt kutya.”
+  - **Habos Fülek**
+    - Leíró: „Fürdetés, nyírás, karomvágás a kapud előtt.”
+    - Hangulati: „Egy kis hab, egy nagy farokcsóválás.”
+  - **Bundaszerviz**
+    - Leíró: „Mobil kutyakozmetika Debrecenben és környékén.”
+    - Hangulati: „Teljes szerviz négy lábra.”
+
+  **Mielőtt beleszeretsz, nézd meg**
+  1. Cégnév: az e-cégjegyzékben és az egyéni vállalkozók nyilvántartásában, van-e hasonló név.
+  2. Védjegy: a Szellemi Tulajdon Nemzeti Hivatala és az EU védjegy-adatbázisában (a kutyakozmetika és állatápolás osztályaiban).
+  3. Domain: szabad-e a .hu cím, és nem túl hasonló-e egy meglévőhöz.
+  4. Facebook és Instagram: foglalt-e a név, és van-e a környéken hasonló nevű kutyás vállalkozás.
+  5. Google-keresés a névre és Debrecenre: ne egy versenytársat dobjon fel elsőnek.
+  Azt, hogy egy név szabad-e, én nem tudom ellenőrizni. Ha komolyan gondolod, kérj szakembertől védjegykutatást.
+why: |
+  A névötletelés ott szokott elakadni, hogy minden javaslat ugyanabba az irányba megy. Ez a prompt öt különböző irányt kér, és mindegyiknél próbára teszi, hogy telefonon diktálva is megállja-e a helyét.
+
+  Az ellenőrzőlista azért van a végén, mert a legszebb név is hiába való, ha már foglalt. Ezt a modell nem tudja megnézni, te igen.
+pitfalls:
+  - "A modell nem tudja ellenőrizni, hogy egy név szabad-e. Nézd meg a cégnyilvántartásban, a védjegy-adatbázisban és a domainek között, mielőtt bármit nyomtatsz."
+  - "Védjegyről vagy cégnévről jogi kérdésben szakember tud biztos választ adni; a prompt eredménye nem jogi tanácsadás."
+  - "Mondd ki hangosan a kedvenceidet, és kérdezz meg három ismerőst. Ami leírva szép, kimondva még lehet kínos."
+follow_ups:
+  - "A kedvenc nevemhez írj még 10 szlogent, rövidebbeket, legfeljebb négy szóval."
+  - "Ugyanebben a hangulatban adj ötleteket a busz oldalára kerülő rövid szövegre."
+core_fields: ["VÁLLALKOZÁS", "HANGULAT"]

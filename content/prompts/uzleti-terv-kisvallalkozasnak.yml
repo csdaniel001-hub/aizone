@@ -1,0 +1,108 @@
+title: Üzleti terv kisvállalkozásnak
+seo_title: 'Üzleti terv AI-jal: kisvállalkozás, számokkal'
+summary: "Az ötletedből és a saját számaidból áttekinthető üzleti tervet készít: piac, ajánlat, bevétel, költség, fedezeti pont, kockázatok, és amit még meg kell tudnod."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [üzleti terv, vállalkozás, induló vállalkozás, pénzügyi terv, fedezeti pont]
+published: "2026-11-19"
+published_at: "2026-11-19T15:30:00"
+updated: "2026-11-19"
+prompt: |
+  Kisvállalkozást indítok (vagy bővítek), és üzleti tervet szeretnék, amit magamnak, egy társnak vagy egy pályázathoz is használhatok. Tapasztalt kisvállalkozási tanácsadóként dolgozz: őszintén, a számokra figyelve.
+
+  A vállalkozás egy mondatban: [ÖTLET]
+  Kinek szól, és hol érem el őket: [CÉLCSOPORT]
+  Kik a versenytársak, és miben vagyok más: [VERSENY]
+  Mit árulok, milyen áron: [AJÁNLAT ÉS ÁR]
+  Induló költségek, amiket tudok: [INDULÓ KÖLTSÉG]
+  Havi fix költségek: [HAVI KÖLTSÉG]
+  Mire van szükségem a tervhez (saját döntés, társ, bank, pályázat): [CÉL]
+
+  Ezt kérem:
+  1. Rövid vezetői összefoglaló (legfeljebb 5 mondat).
+  2. Piac és célcsoport: kik a vevők, mekkora a reális kör, és mi alapján gondolom, hogy vásárolnak.
+  3. Ajánlat és árazás: mi a termék vagy szolgáltatás, miért ennyi az ár.
+  4. Értékesítés és marketing: hogyan jutnak el hozzám az első vevők, az első három hónapra konkrétan.
+  5. Pénzügyi vázlat táblázatban: induló költség, havi fix költség, egy eladás fedezete, és a fedezeti pont (hány eladás kell havonta, hogy nullán legyek). A számolást mutasd meg.
+  6. A három legnagyobb kockázat, és mindegyikhez egy olcsó módszer, amivel indulás előtt kipróbálhatom.
+  7. Nyitott kérdések: milyen adat hiányzik, és honnan szerezhetem meg.
+
+  Csak a megadott számokkal számolj. Ha becsülsz, jelöld (BECSLÉS), és írd mellé, mire alapozod. Adózási kérdésben ne mondj konkrétumot, csak jelezd, mit kérdezzek a könyvelőtől.
+example_input:
+  - field: ÖTLET
+    value: "Hétvégi kenyérsütő és kovászos tanfolyamok kis csoportoknak a saját, felújított konyhámban, Kecskeméten."
+  - field: CÉLCSOPORT
+    value: "25-55 éves, főzni szerető városiak, ajándékba is (párok, születésnap). Instagramon és helyi Facebook-csoportokban érem el őket."
+  - field: VERSENY
+    value: "Budapesten van több ilyen, Kecskeméten egy pékség tart néha bemutatót. Én kis csoportot (max. 6 fő) tartok, mindenki saját kovászt visz haza."
+  - field: AJÁNLAT ÉS ÁR
+    value: "4 órás alaptanfolyam 22 000 Ft/fő, ajándékutalvány is. Később haladó és pizzás alkalom."
+  - field: INDULÓ KÖLTSÉG
+    value: "Második sütő és munkaasztal 650 000 Ft, eszközök (szakajtók, tálak, mérlegek) 180 000 Ft, fotózás és weboldal 120 000 Ft."
+  - field: HAVI KÖLTSÉG
+    value: "Rezsi többlet kb. 35 000 Ft, könyvelő 25 000 Ft, hirdetés 40 000 Ft. Alapanyag kb. 2 500 Ft/fő alkalmanként."
+  - field: CÉL
+    value: "Saját döntés, és meg akarom mutatni a páromnak, hogy megéri-e."
+example_tool: Claude
+example_output: |
+  **1. Vezetői összefoglaló**
+  Hétvégi, legfeljebb hatfős kovászos kenyérsütő tanfolyamok Kecskeméten, a saját felújított konyhádban. Az ismert induló költség 950 000 Ft, a havi fix költség 100 000 Ft. Egy résztvevőn 19 500 Ft fedezet marad, így havonta 6 fizető vendég kell ahhoz, hogy nullán legyél. Havi két telt házas alkalommal 134 000 Ft marad adózás és a saját munkád díja előtt, ezzel a beruházás kb. 7 hónap alatt térül meg. A terv akkor működik, ha az első három hónapban kiderül, hogy havi 12 helyet el tudsz adni.
+
+  **2. Piac és célcsoport**
+  - Főzni szerető 25-55 évesek, akik szeretnének otthon is jó kenyeret sütni.
+  - Párok, akik közös hétvégi programot keresnek.
+  - Ajándékozók: az utalvány születésnapra, évfordulóra, karácsonyra szól.
+  A reális kör nem Kecskemét lakossága, hanem azok, akiket Instagramon és a helyi Facebook-csoportokban elérsz, és fizetnének egy 22 000 Ft-os élményért. Ezt a számot most senki nem tudja; az első hirdetések és előfoglalások mutatják meg (lásd 6. pont). Ami mellette szól: Budapesten több ilyen tanfolyam is él, tehát van rá kereslet, helyben pedig csak alkalmi bemutató van.
+
+  **3. Ajánlat és árazás**
+  4 órás alaptanfolyam, max. 6 fő, mindenki saját kovásszal megy haza. A 22 000 Ft-os ár a kiscsoportos, személyes figyelmet és a hazavitt kovászt fizetteti meg. Az ajándékutalvány ugyanez a termék, csak más csomagolásban, ezért nem kell hozzá külön fejlesztés. A haladó és a pizzás alkalom a visszatérő vendégeknek szól, a tervben nem számolok vele.
+  Figyelj: a kovászos kenyér teljes folyamata nem fér bele 4 órába. Előre előkészített tésztákkal dolgozz, és írd le előre, mit visznek haza (kenyér, formázott tészta, kovász).
+
+  **4. Értékesítés és marketing, első három hónap**
+  | Hónap | Teendő | Cél |
+  | --- | --- | --- |
+  | 1. | Két rövid videó a konyhából és egy kenyér útja tésztától a vágásig; poszt 3-4 helyi Facebook-csoportba; ismerősöknek kedvezményes próbaalkalom | 1 próbaalkalom, 6 visszajelzés, 20 fotó |
+  | 2. | Első két fizetős időpont meghirdetése; utalvány bevezetése; a próbavendégek véleményei kint | 12 eladott hely |
+  | 3. | Karácsonyi utalványkampány; együttműködés egy helyi kávézóval vagy piaccal | 12 hely + 10 utalvány |
+
+  **5. Pénzügyi vázlat**
+  | Tétel | Összeg |
+  | --- | --- |
+  | Induló költség (sütő és asztal 650 000 + eszközök 180 000 + fotó és weboldal 120 000) | 950 000 Ft |
+  | Havi fix költség (rezsi 35 000 + könyvelő 25 000 + hirdetés 40 000) | 100 000 Ft |
+  | Egy résztvevő fedezete (22 000 − 2 500 alapanyag) | 19 500 Ft |
+  | Fedezeti pont (100 000 / 19 500 = 5,13) | 6 fő/hó |
+
+  | Havi résztvevő | Bevétel | Eredmény (fix költség után) |
+  | --- | --- | --- |
+  | 6 fő (1 alkalom) | 132 000 Ft | 17 000 Ft |
+  | 12 fő (2 alkalom) | 264 000 Ft | 134 000 Ft |
+  | 18 fő (3 alkalom) | 396 000 Ft | 251 000 Ft |
+
+  Megtérülés: 950 000 / 134 000 = kb. 7,1 hónap havi két alkalommal. Havi egy alkalommal 950 000 / 17 000 = kb. 56 hónap, vagyis egy alkalom kevés.
+  Ami még nincs benne: adók és járulékok, a saját munkád díja, biztosítás, kártyás fizetés díja, eszközpótlás.
+
+  **6. A három legnagyobb kockázat és az olcsó próba**
+  1. **Nincs elég vevő 22 000 Ft-ért.** Próba: hirdess meg egy időpontot előleggel, mielőtt megveszed a második sütőt. Ha két hét alatt nem telik be, az ár vagy az üzenet nem jó.
+  2. **Egy alkalom több munka, mint gondolod.** Próba: tarts egy próbaalkalmat ismerősöknek, és mérd az előkészítést, a takarítást és a 4 órát együtt.
+  3. **Egy sütő kevés hat főnek.** Próba: a próbaalkalmon nézd meg, hány kenyér fér be egyszerre, és mennyit kell várni. Lehet, hogy elég egy jobb ütemezés.
+
+  **7. Nyitott kérdések**
+  - Hány helyet tudsz eladni havonta? Erre az előfoglalás ad választ.
+  - Kell-e engedély vagy bejelentés a lakásban tartott, ételt adó tanfolyamhoz? Kérdezd meg a jegyzőt vagy az élelmiszer-biztonsági hatóságot.
+  - Milyen vállalkozási formában és hogyan adózik ez mellékállásban vagy főállásban? Ezt a könyvelőtől kérdezd.
+  - Kell-e felelősségbiztosítás, ha vendégek sütnek a konyhádban? Kérj ajánlatot egy biztosítótól.
+why: |
+  Az üzleti tervek többsége vagy túl általános, vagy kitalált számokra épül. Ez a prompt a te számaidból indul, kötelezően megmutatja a fedezeti pont számolását, és külön jelöli, mi becslés.
+
+  A kockázatokhoz olcsó próbát kér, így a terv nem csak papír: megmondja, mit tesztelj, mielőtt pénzt költesz.
+pitfalls:
+  - "Ez nem pénzügyi vagy adótanácsadás. A vállalkozási formáról, az adózásról és a hitelről kérdezd a könyvelőt vagy a bankot."
+  - "Számold újra a táblázatot: a modell néha elszámolja a fedezeti pontot. Egy egyszerű táblázatkezelőben egy perc."
+  - "Ha nem adsz meg költséget, a modell hajlamos kihagyni. Gondold végig a biztosítást, az engedélyeket és a saját béredet is."
+follow_ups:
+  - "Számold újra a pénzügyi vázlatot óvatos, közepes és jó forgatókönyvvel egy táblázatban."
+  - "Írd meg ebből egy egyoldalas összefoglalót a társamnak, közérthetően, szakszavak nélkül."
+  - "Milyen kérdéseket tegyek fel a könyvelőnek az indulás előtt?"
+core_fields: ["ÖTLET", "AJÁNLAT ÉS ÁR", "HAVI KÖLTSÉG"]

@@ -1,0 +1,113 @@
+title: Éves marketingterv kisvállalkozásnak
+seo_title: 'Marketingterv AI-jal: éves terv kisvállalkozásnak'
+summary: "Egy évre szóló marketingterv havi bontásban: célok, csatornák, szezonális csúcsok, keretelosztás és mérés, a te idődhöz és pénzedhez szabva."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [marketingterv, marketing, éves terv, kisvállalkozás, költségkeret]
+published: "2026-11-19"
+published_at: "2026-11-19T15:35:00"
+updated: "2026-11-19"
+prompt: |
+  Éves marketingtervet szeretnék a kisvállalkozásomnak. Nem egyetlen kampányt, hanem egy egész évre szóló, megvalósítható tervet. Gyakorlott kisvállalkozási marketingesként dolgozz.
+
+  Mivel foglalkozom, kik a vevőim: [VÁLLALKOZÁS]
+  Mit szeretnék elérni egy év alatt (lehetőleg számmal): [CÉL]
+  Mi működött és mi nem eddig: [EDDIGI TAPASZTALAT]
+  Szezon: mikor van csúcs és holtidő nálam: [SZEZON]
+  Éves marketingkeret: [KERET]
+  Hetente mennyi időm van marketingre, és van-e segítségem: [IDŐ]
+
+  Ezt kérem:
+  1. Egy-két mondatos fő cél és legfeljebb három mérhető részcél.
+  2. Csatornák: legfeljebb négy, mindegyiknél egy mondat arról, miért pont ez. Ami nem fér bele az időmbe, azt ne javasold.
+  3. Éves ütemterv táblázatban, havonta: fő téma vagy akció, csatornák, teendő, a keretből jutó összeg.
+  4. A szezonális csúcsokra időben készüljünk: jelöld, mikor kell elkezdeni a felkészülést.
+  5. Keretelosztás összesítve csatornánként, egy kis tartalékkal.
+  6. Mérés: havonta mit nézzek meg (legfeljebb öt mutató), és mi alapján döntök arról, hogy valamit abbahagyok.
+  7. Ha a cél a keretből és az időből nem reális, mondd meg, és javasolj kisebbet.
+
+  Ne használj üres marketingszavakat. Minden havi teendő legyen konkrét, olyan, amit egy délután el tudok kezdeni.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kerékpárszerviz és használt kerékpárok adás-vétele Győrben, egy műhely, ketten dolgozunk. Vevők: hétköznapi bringások, diákok, néhány versenyző."
+  - field: CÉL
+    value: "Télen is legyen munka, és a használt bringák eladása havi 4-ről havi 10 darabra nőjön."
+  - field: EDDIGI TAPASZTALAT
+    value: "Google-értékelésekből jön a legtöbb új ügyfél. A Facebook-oldalunk alig él, a fizetett hirdetés egyszer próbáltuk, nem hozott semmit."
+  - field: SZEZON
+    value: "Márciustól júniusig dugig vagyunk, november és február között szinte üres a műhely."
+  - field: KERET
+    value: "Évi 600 000 Ft."
+  - field: IDŐ
+    value: "Hetente kb. 2 óra, senki nem segít."
+example_tool: Claude
+example_output: |
+  **Fő cél**
+  Legyen munka télen is, és a használt kerékpárok eladása havi 4 darabról 10-re nőjön.
+
+  **Részcélok**
+  1. November és február között legalább havi 25 szervizmunka.
+  2. Átlagosan havi 10 eladott használt bringa egy év múlva.
+  3. 60 új Google-értékelés az év végére (most ebből jön a legtöbb ügyfél).
+
+  **Csatornák**
+  - **Google-cégprofil:** innen jönnek most is az ügyfelek; heti egy fotó és minden értékelés megválaszolása 20 perc.
+  - **Használtbringa-hirdetések (Jófogás, Marketplace):** itt keresik a használt kerékpárt, nem a Facebook-oldaladon.
+  - **Helyi Facebook-csoportok és egyetemi csoportok:** ingyenes, és a diákok itt keresnek olcsó bringát.
+  - **Kevés, célzott fizetett hirdetés két időszakra:** télen a szervizakcióra, tavasszal a használt bringákra.
+  A saját Facebook-oldal életben tartását, a hírlevelet és a TikTokot heti 2 órába nem javaslom.
+
+  **Éves ütemterv**
+  | Hónap | Fő téma | Csatornák | Teendő | Keret |
+  | --- | --- | --- | --- | --- |
+  | Január | Téli átvizsgálás | Google, csoportok | Fix áras téli szervizcsomag kiírása, poszt 3 csoportba | 40 000 Ft |
+  | Február | Tavaszi felkészítés előfoglalással | Google, hirdetés | „Foglalj márciusra most” ajánlat, időpontkérés telefonon | 60 000 Ft |
+  | Március | Szezonkezdés | Google, hirdetések | Használt bringák fotózása egységes háttér előtt, 10 hirdetés | 40 000 Ft |
+  | Április | Használt bringák | Jófogás, Marketplace, hirdetés | Hetente 2 új hirdetés, kiemelés a legjobb darabokra | 60 000 Ft |
+  | Május | Diákok és munkába járók | Egyetemi csoportok | Diákkedvezmény a használt bringákra, plakát a koleszban | 30 000 Ft |
+  | Június | Vizsgák utáni eladás | Csoportok | Bringabeszámítás: régit hozz, újabbat vigyél | 30 000 Ft |
+  | Július | Túraszezon | Google | Gyors „túra előtti átnézés” csomag | 20 000 Ft |
+  | Augusztus | Iskolakezdés | Hirdetés, csoportok | Gyerek- és diákbringák kiemelése | 60 000 Ft |
+  | Szeptember | Egyetemkezdés | Egyetemi csoportok, hirdetés | Olcsó, átnézett diákbringák, felvásárlás nyár végén | 60 000 Ft |
+  | Október | Téli tárolás előkészítése | Google, csoportok | Téli tárolás és átvizsgálás csomagban, előfoglalással | 40 000 Ft |
+  | November | Holtszezon kezdete | Hirdetés | Téli szervizakció 10% kedvezménnyel, hirdetés 2 hétig | 60 000 Ft |
+  | December | Ajándék bringa | Jófogás, csoportok | Felújított bringa karácsonyra, ajándékutalvány szervizre | 40 000 Ft |
+
+  **Felkészülés a csúcsra**
+  - A márciusi csúcshoz: január közepén kezdd fotózni és hirdetni a használt bringákat, februárban nyisd meg az előfoglalást.
+  - A téli holtszezonhoz: október elején kezdd a téli csomagot, ne novemberben, amikor már üres a műhely.
+
+  **Keretelosztás**
+  | Csatorna | Összeg |
+  | --- | --- |
+  | Fizetett hirdetés (Facebook, Instagram) | 300 000 Ft |
+  | Hirdetési kiemelések (Jófogás, Marketplace) | 120 000 Ft |
+  | Nyomtatott anyag (plakát, szórólap, utalvány) | 60 000 Ft |
+  | Fotózáshoz háttér és lámpa egyszeri | 60 000 Ft |
+  | Tartalék | 60 000 Ft |
+  | **Összesen** | **600 000 Ft** |
+
+  **Mérés havonta**
+  1. Új szervizmunkák száma.
+  2. Eladott használt bringák száma.
+  3. Új Google-értékelések száma.
+  4. Honnan jött az ügyfél (kérdezd meg mindenkitől, írd fel egy füzetbe).
+  5. Mennyibe került egy eladott bringa vagy szervizmunka a hirdetésből.
+  Ha egy csatornára két hónap alatt költöttél, és egyetlen ügyfél sem jött onnan, állítsd le, és tedd a pénzt a tartalékba.
+
+  **Reális-e a cél?**
+  A téli munka igen. A havi 10 bringa egész évben nem: télen kevesebbet vesznek. Reálisabb cél: éves átlagban havi 8, tavasszal és ősszel havi 12, télen havi 3-4. Ehhez kell elég jó használt bringa is: ha nincs mit eladni, a hirdetés hiába megy.
+why: |
+  A kisvállalkozások marketingje sokszor hónapról hónapra rögtönzés: ami eszedbe jut, azt posztolod. Ez a prompt az egész évet egyben látja, és a holtszezonra időben készít.
+
+  A heti időkeretet és a pénzt is figyelembe veszi, ezért nem javasol öt csatornát, ha csak két órád van, és megmondja, ha a cél túl nagy.
+pitfalls:
+  - "A havi teendőket tedd be a naptáradba, különben a terv a fiókban marad."
+  - "A modell szereti a TikTokot és a hírlevelet mindenhova javasolni. Ha nem fér bele az idődbe, kérd, hogy hagyja ki."
+  - "Negyedévente nézd át a mutatókat, és igazítsd a tervet. Az éves terv kiindulópont, nem kőbe vésett szabály."
+follow_ups:
+  - "Bontsd le a következő hónapot heti teendőkre, napra pontosan."
+  - "Írj három posztötletet a téli szervizakcióhoz, rövid szöveggel."
+  - "Mit csináljak másképp, ha a keretem felére csökken?"
+core_fields: ["VÁLLALKOZÁS", "CÉL", "KERET"]
