@@ -33,6 +33,24 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
+<section class="now" aria-labelledby="now-cim">
+  <h2 class="now-title" id="now-cim">Most az AIZone-on</h2>
+  <div class="now-cols">
+    <div class="now-col now-col--news">
+      <div class="now-head"><h3>Friss AI hírek</h3><a href="/ai-ujdonsagok/">Összes hír</a></div>
+      <ul>{% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><time datetime="{{ u.date }}">{{ u.date | huDate }}</time><strong>{{ u.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
+    <div class="now-col">
+      <div class="now-head"><h3>Új útmutatók</h3><a href="/utmutatok/">Összes útmutató</a></div>
+      <ul>{% for g in library.guides | limit(3) %}<li><a href="{{ g.url }}"><time datetime="{{ g.date }}">{{ g.date | huDate }}, {{ g.minutes }} perc</time><strong>{{ g.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
+    <div class="now-col">
+      <div class="now-head"><h3>Új promptok</h3><a href="/promptok/">Mind a {{ library.prompts.length }} prompt</a></div>
+      <ul>{% for pr in library.prompts | limit(3) %}<li><a href="{{ pr.url }}"><time datetime="{{ pr.published }}">{{ pr.published | huDate }}</time><strong>{{ pr.title }}</strong></a></li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
 <section class="feature" data-feature aria-label="Kiemelt promptok">
   <p class="feature-tabline"><b>/ 02</b><span>Kiemelt prompt</span></p>
   <ul class="feature-stats" aria-label="Az oldal számokban">
