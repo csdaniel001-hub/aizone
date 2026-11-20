@@ -2833,9 +2833,13 @@ main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec
 .art-hero figcaption{margin-top:.55rem;font:600 .72rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 
 /* Útmutatók: húzható előtte-utána és képsor */
-.g-cmp{margin:1.4rem 0;max-width:440px}
+.g-cmp{margin:1.4rem 0;max-width:480px}.g-cmp--wide{max-width:none}
+/* Útmutató: a szöveg 72 karakter széles marad, a fekvő képek, csúszkák és képsorok a teljes cikkszélességet kapják. */
+.prose.guide{max-width:none}.prose.guide>*{max-width:72ch}.prose.guide>.g-cmp{max-width:480px}.prose.guide>.g-cmp--wide,.prose.guide>.g-img,.prose.guide>.g-album{max-width:none}
 .g-cmp-in{position:relative;line-height:0;border-left:6px solid #EC5800}
 .guide .g-cmp img,.guide .g-album img{margin:0;border:0;display:block;width:100%;height:auto}
+.g-img{margin:1.4rem 0}.guide .g-img img{margin:0;border:0;border-left:6px solid #EC5800;display:block;width:auto;max-width:100%;height:auto}
+.g-img figcaption{margin-top:.5rem;font-size:.86rem;line-height:1.4;color:var(--soft)}
 .guide .g-cmp .g-cmp-top{position:absolute;inset:0;height:100%;object-fit:cover;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
 .g-cmp-bar{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
 .g-cmp-bar::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#EC5800;color:#fff;font:700 .8rem/1 var(--mono);padding:.55rem .4rem;white-space:nowrap}
@@ -2843,6 +2847,6 @@ main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec
 .g-cmp-l,.g-cmp-r{position:absolute;top:.6rem;background:#141417;color:#fff;font:600 .68rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:.4rem .5rem;pointer-events:none}
 .g-cmp-l{left:.6rem}.g-cmp-r{right:.6rem}
 .g-cmp figcaption,.g-album figcaption{margin-top:.5rem;font-size:.86rem;line-height:1.4;color:var(--soft)}
-.g-album{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;margin:1.4rem 0}
+.g-album{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.1rem;margin:1.4rem 0}
 .g-album figure{margin:0}
 @media (max-width:600px){.g-album{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;padding-bottom:.4rem}.g-album figure{flex:0 0 76%;scroll-snap-align:start}}

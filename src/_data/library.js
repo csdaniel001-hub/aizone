@@ -132,6 +132,29 @@ export default function () {
 
   // Long guides (toc: true) get anchored h2 headings and a table of contents.
   const anchor = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  // Kép mérete a fájl fejlécéből (WebP, PNG, JPEG), hogy a sablon helyes width/height-ot és álló/fekvő elrendezést kapjon.
+  const imgDims = (src) => {
+    try {
+      const b = fs.readFileSync(path.join('src', src.split('?')[0]));
+      if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+        const c = b.toString('ascii', 12, 16);
+        if (c === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+        if (c === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+        if (c === 'VP8L') { const n = b.readUInt32LE(21); return [1 + (n & 0x3fff), 1 + ((n >> 14) & 0x3fff)]; }
+      }
+      if (b.readUInt32BE(0) === 0x89504e47) return [b.readUInt32BE(16), b.readUInt32BE(20)];
+      if (b[0] === 0xff && b[1] === 0xd8) {
+        for (let i = 2; i < b.length - 9;) {
+          if (b[i] !== 0xff) { i++; continue; }
+          const m = b[i + 1], len = b.readUInt16BE(i + 2);
+          if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+          i += 2 + len;
+        }
+      }
+    } catch (e) { /* hiányzó fájl: méret nélkül */ }
+    return null;
+  };
+  const wh = (d) => (d ? ` width="${d[0]}" height="${d[1]}"` : '');
   const guideHtml = (g) => {
     let html = md.render(g.body || '');
     // {album} és {elotte-utana} bekezdések: az utánuk álló képekből képsor, illetve húzható összehasonlító lesz.
@@ -139,9 +162,15 @@ export default function () {
       const imgs = [...inner.matchAll(/<img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?>/g)].map((x) => ({ src: x[1], alt: x[2], cap: x[3] || '' }));
       if (kind === 'elotte-utana' && imgs.length === 2) {
         const [a, b] = imgs;
-        return `<figure class="g-cmp" style="--p:50%"><div class="g-cmp-in"><img src="${b.src}" alt="${b.alt}" width="640" height="960" loading="lazy"><img class="g-cmp-top" src="${a.src}" alt="${a.alt}" width="640" height="960" loading="lazy"><span class="g-cmp-l">${a.cap}</span><span class="g-cmp-r">${b.cap}</span><i class="g-cmp-bar" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Előtte és utána összehasonlítása" data-cmp></div><figcaption>Húzd a csúszkát jobbra-balra.</figcaption></figure>`;
+        const d = imgDims(b.src) || [640, 960];
+        return `<figure class="g-cmp${d[0] >= d[1] ? ' g-cmp--wide' : ''}" style="--p:50%"><div class="g-cmp-in"><img src="${b.src}" alt="${b.alt}"${wh(d)} loading="lazy"><img class="g-cmp-top" src="${a.src}" alt="${a.alt}"${wh(d)} loading="lazy"><span class="g-cmp-l">${a.cap}</span><span class="g-cmp-r">${b.cap}</span><i class="g-cmp-bar" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Előtte és utána összehasonlítása" data-cmp></div><figcaption>Húzd a csúszkát jobbra-balra.</figcaption></figure>`;
       }
-      return `<div class="g-album">${imgs.map((i) => `<figure><img src="${i.src}" alt="${i.alt}" loading="lazy">${i.cap ? `<figcaption>${i.cap}</figcaption>` : ''}</figure>`).join('')}</div>`;
+      return `<div class="g-album">${imgs.map((i) => `<figure><img src="${i.src}" alt="${i.alt}"${wh(imgDims(i.src))} loading="lazy">${i.cap ? `<figcaption>${i.cap}</figcaption>` : ''}</figure>`).join('')}</div>`;
+    });
+    // Önálló kép (egyedül áll a bekezdésben): figure lesz, a markdown-cím (title) képaláírás.
+    html = html.replace(/<p><img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?><\/p>/g, (m, src, alt, cap) => {
+      const d = imgDims(src);
+      return `<figure class="g-img${d && d[1] > d[0] ? ' g-img--tall' : ''}"><img src="${src}" alt="${alt}"${wh(d)} loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
     });
     if (!g.toc) return { html, toc: [] };
     const toc = [];
