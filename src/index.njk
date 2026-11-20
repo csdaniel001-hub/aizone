@@ -80,7 +80,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 </section>
 
 <section class="now" aria-labelledby="now-cim">
-  <h2 class="now-title sec-no sec-no--row" id="now-cim"><b>/ 04</b><span>Most az AIZone-on</span><i></i></h2>
+  <div class="now-title sec-no sec-no--row"><b aria-hidden="true">/ 04</b><h2 id="now-cim" class="now-h">Most az AIZone-on</h2><i></i></div>
   <div class="now-cols">
     <div class="now-col now-col--news">
       <div class="now-head"><h3>Friss AI hírek</h3><a href="/ai-ujdonsagok/">Összes hír</a></div>
@@ -131,6 +131,17 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
+<section class="section img-band" aria-label="Képgenerálás AI-jal">
+  <div class="img-band-text">
+    <p class="img-band-label">Képgenerálás</p>
+    <h2>Ilyen képet <span class="h-dim">te is készíthetsz</span></h2>
+    <p>Ez a karakter AI-jal készült, egyetlen promptból. Nézd meg a képgeneráló promptokat, és próbáld ki a saját ötleteddel.</p>
+    <ul class="img-band-list">{% set n = 0 %}{% for pr in library.prompts %}{% if pr.category == 'kepgeneralas' and n < 3 %}{% set n = n + 1 %}<li><a href="{{ pr.url }}">{{ pr.title }} {{ ui.icon('arrow-ne') }}</a></li>{% endif %}{% endfor %}</ul>
+    <div class="img-band-actions"><a class="img-band-go" href="/temak/kepgeneralas/">Képgeneráló promptok {{ ui.icon('arrow') }}</a><a class="img-band-alt" href="/geekzone/#gz-galeria">Anime galéria</a></div>
+  </div>
+  <div class="img-band-fig" aria-hidden="true"><img src="/assets/figurak/anime.webp" alt="" width="878" height="1300" loading="lazy" decoding="async"></div>
+</section>
+
 <section class="section section--ruled topics tbox-sec">
   <div class="tbox">
     <div class="tbox-head">
@@ -161,16 +172,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   </div>
 </section>
 
-<section class="section img-band" aria-label="Képgenerálás AI-jal">
-  <div class="img-band-text">
-    <p class="img-band-label">Képgenerálás</p>
-    <h2>Ilyen képet <span class="h-dim">te is készíthetsz</span></h2>
-    <p>Ez a karakter AI-jal készült, egyetlen promptból. Nézd meg a képgeneráló promptokat, és próbáld ki a saját ötleteddel.</p>
-    <ul class="img-band-list">{% set n = 0 %}{% for pr in library.prompts %}{% if pr.category == 'kepgeneralas' and n < 3 %}{% set n = n + 1 %}<li><a href="{{ pr.url }}">{{ pr.title }} {{ ui.icon('arrow-ne') }}</a></li>{% endif %}{% endfor %}</ul>
-    <div class="img-band-actions"><a class="img-band-go" href="/temak/kepgeneralas/">Képgeneráló promptok {{ ui.icon('arrow') }}</a><a class="img-band-alt" href="/geekzone/#gz-galeria">Anime galéria</a></div>
-  </div>
-  <div class="img-band-fig" aria-hidden="true"><img src="/assets/figurak/anime.webp" alt="" width="878" height="1300" loading="lazy" decoding="async"></div>
-</section>
+
 
 {% set gzHome = [] %}{% for n in [1,2,3,4,5,6] %}{% for g in library.animeGallery %}{% if g.home == n %}{% set gzHome = (gzHome.push(g), gzHome) %}{% endif %}{% endfor %}{% endfor %}
 {% if gzHome.length %}
@@ -197,27 +199,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
     <ol class="ga-all-list gp-list" aria-live="polite">{% for g in library.guides %}{% if loop.index > 4 %}<li><a href="{{ g.url }}"><span class="ga-all-d"><time datetime="{{ g.date }}">{{ g.date | huDate }}</time></span><strong>{{ g.title }}</strong><span class="ga-all-m">{{ g.area.title }}, {{ g.minutes }} perc</span></a></li>{% endif %}{% endfor %}</ol>
     <nav class="gp-nav" aria-label="Útmutatók lapozása" hidden></nav>
   </div>
-  <script>
-  (function () {
-    var box = document.querySelector('[data-gpager]'); if (!box) return;
-    var items = [].slice.call(box.querySelectorAll('.gp-list > li')), per = +box.getAttribute('data-per') || 6, pages = Math.ceil(items.length / per), nav = box.querySelector('.gp-nav'), cur = 0;
-    if (pages < 2) return;
-    function btn(label, page, extra, aria) { return '<button type="button" class="gp-b' + (extra || '') + '" data-p="' + page + '"' + (aria ? ' aria-label="' + aria + '"' : '') + '>' + label + '</button>'; }
-    function go(p, focus) {
-      cur = Math.max(0, Math.min(pages - 1, p));
-      items.forEach(function (li, i) { li.hidden = i < cur * per || i >= (cur + 1) * per; });
-      var h = btn('‹', cur - 1, cur === 0 ? ' is-off' : '', 'Előző oldal');
-      for (var i = 0; i < pages; i++) h += btn(i + 1, i, i === cur ? ' is-on' : '', (i + 1) + '. oldal');
-      h += btn('›', cur + 1, cur === pages - 1 ? ' is-off' : '', 'Következő oldal');
-      nav.innerHTML = h; nav.hidden = false;
-      var on = nav.querySelector('.is-on'); if (on) on.setAttribute('aria-current', 'page');
-      nav.querySelectorAll('.is-off').forEach(function (b) { b.disabled = true; });
-      if (focus) { var f = items[cur * per].querySelector('a'); if (f) f.focus({ preventScroll: true }); }
-    }
-    nav.addEventListener('click', function (e) { var b = e.target.closest('[data-p]'); if (b && !b.disabled) go(+b.getAttribute('data-p'), true); });
-    go(0);
-  })();
-  </script>
+
   {% endif %}
 </section>
 {% endif %}
@@ -237,3 +219,37 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
   <p>Válassz egy promptot, és másold vagy nyisd meg egy kattintással ChatGPT-ben, Claude-ban vagy Geminiben. Kitölteni nem kötelező: a szöveges promptoknál az AI megkérdezi, ami hiányzik, a képpromptok pedig mintaadatokkal azonnal generálhatók. Ha a saját adataidat is beírod, pontosabb választ kapsz. Minden prompt mellett látsz egy kitöltött példát a kapott válasszal együtt.</p>
   <p>A jó prompt négy dolgot mond meg a modellnek: <strong>mi a feladat</strong>, <strong>milyen háttérből</strong> dolgozzon, <strong>milyen formában</strong> kéred a választ, és <strong>mit ne csináljon</strong>. A modell hibázhat: számot, idézetet, jogi vagy pénzügyi állítást mindig ellenőrizz. {% for p in library.pages %}{% if p.slug == 'modszertan' %}Bővebben: <a href="{{ p.url }}">{{ p.title | lower }}</a>.{% endif %}{% endfor %}</p>
 </section>
+
+<section class="section section--ruled pa-sec" aria-label="Összes prompt">
+  <div class="section-head" data-label="Promptkönyvtár"><h2>Mind a {{ library.prompts.length }} <span class="h-dim">prompt</span></h2><a href="/promptok/">Keresés és szűrés</a></div>
+  <div class="gp" data-gpager data-per="12">
+    <ol class="pa-list gp-list" aria-live="polite">{% for pr in library.prompts %}<li><a href="{{ pr.url }}"><span class="pa-cat">{{ pr.cat.title }}</span><strong>{{ pr.title }}</strong><em>{{ pr.summary | clip(110) }}</em></a></li>{% endfor %}</ol>
+    <nav class="gp-nav" aria-label="Promptok lapozása" hidden></nav>
+  </div>
+</section>
+<script>
+(function () {
+  document.querySelectorAll('[data-gpager]').forEach(function (box) {
+    var items = [].slice.call(box.querySelectorAll('.gp-list > li')), per = +box.getAttribute('data-per') || 6, pages = Math.ceil(items.length / per), nav = box.querySelector('.gp-nav'), cur = 0;
+    if (pages < 2) return;
+    function btn(label, page, extra, aria) { return '<button type="button" class="gp-b' + (extra || '') + '" data-p="' + page + '"' + (aria ? ' aria-label="' + aria + '"' : '') + '>' + label + '</button>'; }
+    function go(p, focus) {
+      cur = Math.max(0, Math.min(pages - 1, p));
+      items.forEach(function (li, i) { li.hidden = i < cur * per || i >= (cur + 1) * per; });
+      var h = btn('‹', cur - 1, cur === 0 ? ' is-off' : '', 'Előző oldal'), last = -1;
+      for (var i = 0; i < pages; i++) {
+        if (pages > 7 && i !== 0 && i !== pages - 1 && Math.abs(i - cur) > 1) { if (last !== -2) { h += '<span class="gp-gap" aria-hidden="true">…</span>'; last = -2; } continue; }
+        h += btn(i + 1, i, i === cur ? ' is-on' : '', (i + 1) + '. oldal'); last = i;
+      }
+      h += btn('›', cur + 1, cur === pages - 1 ? ' is-off' : '', 'Következő oldal');
+      nav.innerHTML = h; nav.hidden = false;
+      var on = nav.querySelector('.is-on'); if (on) on.setAttribute('aria-current', 'page');
+      nav.querySelectorAll('.is-off').forEach(function (b) { b.disabled = true; });
+      if (focus) { var f = items[cur * per].querySelector('a'); if (f) f.focus({ preventScroll: true }); var t = box.getBoundingClientRect().top; if (t < 0) window.scrollBy(0, t - 90); }
+    }
+    nav.addEventListener('click', function (e) { var b = e.target.closest('[data-p]'); if (b && !b.disabled) go(+b.getAttribute('data-p'), true); });
+    go(0);
+  });
+})();
+</script>
+
