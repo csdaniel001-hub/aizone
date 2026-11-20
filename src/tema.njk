@@ -9,9 +9,13 @@ permalink: "{{ c.url }}"
 ---
 {% import "ui.njk" as ui %}
 {{ ui.crumbs([{ name: 'Promptkönyvtár', url: '/promptok/' }, { name: c.title, url: c.url }], site.url) }}
-<header class="topic-head"{% if c.image %} style="--img:url({{ c.image }})"{% endif %}>
-  <div><h1>{{ c.seo_title or (c.title + ' AI promptok') }}</h1><div class="prose">{{ c.introHtml | safe }}</div></div>
-  {% if c.image %}<img src="{{ c.image }}" alt="" width="200" height="200">{% endif %}
+<header class="feature topic-feat" data-feature aria-labelledby="tema-cim">
+  <p class="feature-tabline"><b>/ Téma</b><span>{{ c.prompts.length }} prompt</span></p>
+  <div class="feature-in topic-in">
+    {% for p in c.prompts | limit(4) %}<div class="topic-slide" data-slide{% if not loop.first %} hidden{% endif %} aria-hidden="true"><div class="feature-bg" data-typer>{{ p.prompt | markPrompt | safe }}</div><script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script></div>{% endfor %}
+    <h1 id="tema-cim">{{ c.seo_title or (c.title + ' AI promptok') }}</h1>
+    <div class="prose topic-intro">{{ c.introHtml | safe }}</div>
+  </div>
 </header>
 
 {{ ui.adslot('list_top', library.ads, site.url, 'category', c.slug) }}

@@ -2811,3 +2811,18 @@ main:has(.hub-hero){counter-reset:sec 1}
 .closer-cta i{width:3.4rem;height:3.4rem;border:0;background:#16171D;color:#fff;font-size:1.3rem;font-weight:700}
 .closer-cta:hover i{background:#fff;color:#16171D}
 .pitch h1{font-size:clamp(2.1rem,3.5vw,3.05rem)!important}@media (max-width:560px){.pitch h1{font-size:2.2rem!important}}
+
+/* Témaoldal fejléce a Kiemelt prompt stílusában */
+.topic-feat{margin-top:4.2rem}
+.topic-in{justify-content:flex-start!important;min-height:0!important;padding:2.2rem clamp(1rem,2.4vw,2rem) 2.4rem!important}
+.topic-in[hidden]{display:flex}
+.topic-in>.topic-slide{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.topic-slide[hidden]{display:none}
+.topic-slide:not([hidden]){animation:feature-in .45s ease both}
+.topic-slide .feature-bg{inset:-.5rem -2rem auto 52%}
+.topic-in h1{position:relative;max-width:min(24ch,60%);hyphens:manual;overflow-wrap:normal;margin:0 0 1rem;color:#fff;font-size:clamp(1.8rem,3vw,2.6rem);text-transform:uppercase;text-shadow:0 2px 24px #0F0F12}
+.topic-intro{position:relative;max-width:min(58ch,52%);color:#C5C6CE;font-size:.97rem;text-shadow:0 1px 14px #0F0F12}
+.topic-intro>*:last-child{margin-bottom:0}
+.topic-intro a{color:#EC5800}
+@media (max-width:900px){.topic-intro,.topic-in h1{max-width:none}.topic-in>.topic-slide{opacity:.3}}
+@media (max-width:560px){.topic-in h1{font-size:1.6rem}}
