@@ -2827,3 +2827,4 @@ main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec
 @media (max-width:900px){.topic-intro,.topic-in h1{max-width:none}.topic-in>.topic-slide{opacity:.3}}
 @media (max-width:560px){.topic-in h1{font-size:1.6rem}}
 .hub-feature{margin-top:4.6rem}
+.zoni-avatar--big,.zoni-avatar--big *{border-radius:0!important}
