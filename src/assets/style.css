@@ -2768,3 +2768,13 @@ main:has(.hub-hero){counter-reset:sec 1}
 @media (max-width:900px){.now-cols{grid-template-columns:1fr;gap:1.8rem}}
 
 .closer{counter-increment:sec}.sec-ctr::before{content:"/ " counter(sec,decimal-leading-zero)}
+
+.pa-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
+.pa-list li[hidden]{display:none}
+.pa-list a{display:grid;gap:.25rem;padding:1rem 0;border-bottom:1px solid var(--line-2);text-decoration:none;color:var(--text);height:100%}
+.pa-list strong{font:700 1.05rem/1.3 var(--display);color:var(--strong)}
+.pa-list a:hover strong{color:var(--accent)}
+.pa-list em{font-style:normal;font-size:.9rem;line-height:1.45;color:var(--soft)}
+.pa-cat{font:600 .72rem/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.gp-gap{display:grid;place-items:center;min-width:1.6rem;color:var(--muted)}
+@media (max-width:700px){.pa-list{grid-template-columns:1fr}}
