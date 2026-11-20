@@ -3,7 +3,7 @@ title: Adatvédelem és sütik
 seo_title: "Adatvédelmi tájékoztató és sütik"
 description: "Milyen adatokat kezel az AIZone, mit tárol a böngésződ, milyen sütiket használunk a hirdetésekhez, és hogyan élhetsz a jogaiddal."
 order: 4
-updated: "2026-11-19"
+updated: "2026-11-20"
 ---
 Ez a tájékoztató azt mutatja be, milyen adatok keletkeznek, amikor az AIZone oldalt használod, ki kezeli őket, és milyen jogaid vannak. Röviden: az oldal nem kér regisztrációt, saját célra nem készít rólad profilt, és a legtöbb beállításod kizárólag a saját böngésződben marad.
 
@@ -60,7 +60,7 @@ Ha e-mailt írsz nekünk, kezeljük a nevedet, az e-mail-címedet és az üzenet
 Az oldalon kétféle hirdetés jelenhet meg:
 
 - **Saját, statikus ajánlók és bannerek.** Ezek egyszerű képek és linkek, sütit nem használnak, és nem követnek.
-- **Külső hirdetési szolgáltató hirdetései (például Google AdSense).** Jelenleg az oldalon nincs ilyen hirdetés, és a sütisáv elfogadása csak a látogatottságmérést engedélyezi. Ha a jövőben bevezetjük, a hirdetésekhez külön, célonként adható hozzájárulást kérünk, és a kódjuk **kizárólag a hozzájárulásod után** töltődik be. A hozzájárulásig az oldal a Google hozzájárulási módjában minden hirdetési és mérési tárolást elutasítottra állít.
+- **Külső hirdetési szolgáltató hirdetései (Google AdSense).** Az oldal betölti a Google AdSense kódját; jelenleg a Google jóváhagyási folyamata zajlik, ezért hirdetés még nem jelenik meg. A hirdetésekhez szükséges, célonként adható hozzájárulást a Google által tanúsított hozzájárulás-kezelő kéri, külön felugró ablakban; személyre szabott hirdetés csak az ott megadott hozzájárulásod után jelenhet meg. A saját sütisávunk elfogadása csak a látogatottságmérést engedélyezi. A hozzájárulásig az oldal a Google hozzájárulási módjában minden hirdetési és mérési tárolást elutasítottra állít.
 
 A hozzájárulásodat a menü alján található **Sütibeállítások** gombbal bármikor visszavonhatod. Ilyenkor az oldal újratölt, és a külső hirdetési vagy mérőkód többé nem töltődik be. A szolgáltató által korábban elhelyezett sütiket az oldal nem tudja törölni; ezeket a böngésződ beállításaiban távolíthatod el.
 

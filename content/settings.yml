@@ -9,18 +9,19 @@ consent_banner: true
 # Hozzájárulás NÉLKÜL is betöltődő kód minden oldal <head> részében. Csak olyat írj ide, ami nem követ
 # és nem tesz le sütit: pl. webhely-ellenőrző meta címke vagy a Google által tanúsított sütikezelő (CMP) kódja.
 head_html: |
+  <!-- Google AdSense: a webhely hitelesítéséhez és a hirdetésekhez. A hirdetési hozzájárulást a Google tanúsított CMP-je kéri (AdSense > Privacy & messaging). -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3935132633491454" crossorigin="anonymous"></script>
   <!-- Cloudflare Web Analytics: süti nélküli, összesített látogatószámlálás -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "92c065a42c7c4b4c84b4535c930814d4"}'></script>
 # Hozzájárulás UTÁN betöltődő kód: mérőkód (Analytics), hirdetési script. Csak akkor fut le, ha a látogató
 # elfogadta a sütiket; visszavonáskor az oldal újratölt, és a kód többé nem töltődik be.
-# FIGYELEM: a sütisáv elfogadása jelenleg CSAK a látogatottságmérést engedélyezi. Külső hirdetés (pl. AdSense)
-# bekapcsolása előtt Google által tanúsított hozzájárulás-kezelő (CMP) kell, külön hirdetési hozzájárulással;
-# hirdetési kódot ezért ide ne tegyél.
+# FIGYELEM: a sütisáv elfogadása CSAK a látogatottságmérést engedélyezi. Az AdSense a head_html-ben van,
+# a hirdetési hozzájárulást a Google tanúsított hozzájárulás-kezelője (CMP) kéri; hirdetési kódot ide ne tegyél.
 head_html_consent: |
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VM0RPT535L"></script>
   <script>gtag('js', new Date()); gtag('config', 'G-VM0RPT535L');</script>
 # Az ads.txt fájl tartalma (pl. google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0). Üresen nem készül ads.txt.
-ads_txt: ""
+ads_txt: "google.com, pub-3935132633491454, DIRECT, f08c47fec0942fa0"
 
 # Az üzemeltető adatai. Az Impresszum, az Adatvédelem és a Rólunk oldal innen veszi őket.
 # Amíg egy mező üres, az oldalakon KITÖLTENDŐ jelenik meg, és a build ellenőrzése hibát jelez, ha az oldal nem piszkozat.
