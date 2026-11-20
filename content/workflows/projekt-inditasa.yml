@@ -1,0 +1,30 @@
+title: "Projekt indítása a nulláról"
+topic: "Vezetés"
+icon: briefcase
+time: "50–80 perc"
+summary: "Egy laza ötletből jóváhagyható alapító dokumentum, tiszta felelősségek, kockázati napló és egy kapacitásterv, amely megmondja, elég ember jut-e rá."
+need: "A projekt rövid leírása, a határidő és a keret, amit tudsz, a szereplők szerepkörrel (nevek nélkül), és a csapat elérhető ideje."
+result: "Egyoldalas alapító dokumentum, RACI mátrix, rangsorolt kockázati napló korai jelzésekkel, kapacitásszámítás és az indítómegbeszélés napirendje."
+related: [projektalapito-dokumentum, raci-felelossegi-matrix, projekt-kockazati-naplo, eroforras-es-kapacitasterv, feladat-delegalasa]
+order: 13
+steps:
+  - phase: "Keret"
+    title: "Mi ez a projekt, és mi nem?"
+    prompt: |
+      Tapasztalt projektmenedzserként készíts egyoldalas projektalapító dokumentumot az alábbi leírásból: cél egy mondatban, üzleti indok, hatókör, külön lista arról, ami nem része a projektnek, három-öt mérhető sikerkritérium, fő mérföldkövek, keret és szerepek. Ne találj ki számot vagy dátumot. A végén sorold fel, amit nem tudtál kitölteni, és milyen kérdéssel derül ki. A projekt leírása:
+  - phase: "Szerepek"
+    title: "Ki dönt miről?"
+    prompt: |
+      Az előző dokumentum alapján bontsd a projektet hat-tíz fő feladatra vagy döntésre, és készíts RACI mátrixot a megadott szereplőkkel: R végzi, A felel és jóváhagy (soronként pontosan egy), C-t meg kell kérdezni, I-t tájékoztatni. Jelöld, hol nincs gazdája egy feladatnak, hol túl sok a C, és ki túlterhelt. Ahol nem egyértelmű az A, írd le a két lehetőséget, ne dönts helyettem. A szereplők:
+  - phase: "Kockázat"
+    title: "Mi romolhat el?"
+    prompt: |
+      Készíts kockázati naplót ehhez a projekthez, legfeljebb tíz sorban, „ha ez történik, akkor ez lesz” formában. Mindegyikhez valószínűség és hatás egytől ötig, szorzat, megelőzés, vészterv, korai jelzés dátummal vagy feltétellel, és felelős szerepkör. Csak olyan kockázatot írj, amely a leírásból konkrétan következik. Táblázatban, a szorzat szerint csökkenő sorrendben. Amitől én magam tartok:
+  - phase: "Kapacitás"
+    title: "Jut rá elég ember?"
+    prompt: |
+      Számold ki, elég-e a csapat ideje erre a projektre. Az elérhető órákból vond le a szabadságot, az állandó feladatokat és a megbeszéléseket, és 80%-os kihasználtsággal tervezz. Vesd össze a becsült munkaigénnyel szerepkörönként, és ha hiány van, adj három forgatókönyvet (átütemezés, hatókör szűkítése, külső segítség), mindegyiknél azzal, mit veszítünk. A számítást írd ki. A csapat és a becslések:
+  - phase: "Indítás"
+    title: "Indítómegbeszélés"
+    prompt: |
+      Az eddigiekből írd meg a 60 perces indítómegbeszélés napirendjét: a hiányzó kérdések az alapító dokumentumból, a RACI vitás sorai, a három legfontosabb kockázat és a kapacitásdöntés. Minden ponthoz írd oda, milyen döntésnek kell a végén megszületnie, és ki hozza meg. Végül egy rövid meghívó e-mail a résztvevőknek.

@@ -1,0 +1,30 @@
+title: "Dashboard a kérdéstől az átadásig"
+topic: "Excel és adatok"
+icon: chart
+time: "60–90 perc"
+summary: "A döntésből indul, nem az adatból: terv, mutatók képlettel, számítások Excelben vagy Power BI-ban, ellenőrzés a forrással, és egy rövid leírás a vezetőnek."
+need: "Ki nézi a dashboardot és milyen döntéshez, az eszköz (Excel, Power BI vagy Looker Studio), és az adatok szerkezete: táblák, oszlopok, frissítés, valódi ügyféladat nélkül."
+result: "Dashboardterv elrendezéssel, mutatónkénti képletek vagy DAX-mértékek, ellenőrzőlista, és egy egyoldalas használati leírás."
+related: [dashboard-megtervezese, kpi-rendszer-tervezese, dax-mertek-power-bi, melyik-diagramot-valasszam, kimutatas-pivot-terv]
+order: 14
+steps:
+  - phase: "Döntés"
+    title: "Milyen kérdésre válaszol?"
+    prompt: |
+      Segíts tisztázni egy dashboard célját, mielőtt tervezek. Kérdezz tőlem egyszerre legfeljebb öt kérdést arról, ki nézi, milyen döntést hoz vele, milyen gyakran, mihez hasonlítja a számokat, és mi nem működik a mostani riportban. A válaszaim után foglald össze egy mondatban, milyen kérdésre kell öt másodperc alatt választ adnia. Amit most tudok:
+  - phase: "Terv"
+    title: "Mutatók és elrendezés"
+    prompt: |
+      Tapasztalt BI-elemzőként tervezd meg a dashboardot az előző összefoglaló és az alábbi adatok alapján: legfeljebb hat fő mutató pontos képlettel és összehasonlítási alappal, elrendezés szöveges vázlattal, diagramtípusok indoklással, szűrők, adatmodell, és amit szándékosan kihagyunk. Ha egy kérdésre az adatból nem lehet választ adni, mondd ki. Az adatok és az eszköz:
+  - phase: "Számítás"
+    title: "Képletek és mértékek"
+    prompt: |
+      Írd meg a terv minden mutatójához a számítást a megadott eszközben: magyar Excelben pontosvesszős képlettel, Power BI-ban DAX-mértékkel VAR változókkal, Looker Studióban számított mezővel. Mindegyikhez írd le, hogyan viselkedik szűrés mellett és az összesítő sorban, és adj egy kézzel utánaszámolható tesztet. Csak létező függvényt használj; ha bizonytalan vagy, jelezd. Az eszköz és a mezők pontos neve:
+  - phase: "Ellenőrzés"
+    title: "Stimmelnek a számok?"
+    prompt: |
+      Beírom a dashboard fő számait és a forrásrendszer saját riportjának számait ugyanarra az időszakra. Vesd össze őket, és ahol eltérés van, sorold fel a lehetséges okokat a legvalószínűbbtel kezdve (szűrés, időzóna, áfa, visszáru, dátummező, ismétlődő sorok), mindegyikhez egy ellenőrző lépéssel. A számok:
+  - phase: "Átadás"
+    title: "Leírás a vezetőnek"
+    prompt: |
+      Írj egyoldalas használati leírást a dashboardhoz annak, aki nézni fogja: mire való, mit jelent a három legfontosabb szám és mikor jó vagy rossz, hogyan használja a szűrőket, honnan és milyen gyakran jön az adat, mit nem mutat a dashboard, és kihez forduljon, ha valami furcsa. Közérthetően, szakszavak nélkül.
