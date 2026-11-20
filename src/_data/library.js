@@ -134,6 +134,15 @@ export default function () {
   const anchor = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const guideHtml = (g) => {
     let html = md.render(g.body || '');
+    // {album} és {elotte-utana} bekezdések: az utánuk álló képekből képsor, illetve húzható összehasonlító lesz.
+    html = html.replace(/<p>\{(album|elotte-utana)\}\s*([\s\S]*?)<\/p>/g, (m, kind, inner) => {
+      const imgs = [...inner.matchAll(/<img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?>/g)].map((x) => ({ src: x[1], alt: x[2], cap: x[3] || '' }));
+      if (kind === 'elotte-utana' && imgs.length === 2) {
+        const [a, b] = imgs;
+        return `<figure class="g-cmp" style="--p:50%"><div class="g-cmp-in"><img src="${b.src}" alt="${b.alt}" width="640" height="960" loading="lazy"><img class="g-cmp-top" src="${a.src}" alt="${a.alt}" width="640" height="960" loading="lazy"><span class="g-cmp-l">${a.cap}</span><span class="g-cmp-r">${b.cap}</span><i class="g-cmp-bar" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Előtte és utána összehasonlítása" data-cmp></div><figcaption>Húzd a csúszkát jobbra-balra.</figcaption></figure>`;
+      }
+      return `<div class="g-album">${imgs.map((i) => `<figure><img src="${i.src}" alt="${i.alt}" loading="lazy">${i.cap ? `<figcaption>${i.cap}</figcaption>` : ''}</figure>`).join('')}</div>`;
+    });
     if (!g.toc) return { html, toc: [] };
     const toc = [];
     html = html.replace(/<h2>(.*?)<\/h2>/g, (m, inner) => { const id = anchor(inner); toc.push({ id, text: inner.replace(/<[^>]+>/g, '') }); return `<h2 id="${id}">${inner}</h2>`; });

@@ -423,6 +423,9 @@ document.documentElement.setAttribute('data-theme', 'light');
   });
   paintFavs();
 
+  /* ---------- before/after comparison slider in guides ---------- */
+  document.addEventListener('input', (e) => { if (e.target.matches('[data-cmp]')) e.target.closest('.g-cmp').style.setProperty('--p', e.target.value + '%'); });
+
   /* ---------- library filters ---------- */
   const form = $('[data-filters]');
   if (form) {

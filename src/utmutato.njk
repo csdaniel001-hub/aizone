@@ -17,6 +17,7 @@ permalink: "{{ g.url }}"
   <p class="gp-where"><a href="{{ g.area.url }}">{{ g.area.title }}</a><span>{{ g.pos }}. lépés a {{ g.total }}-ból</span><span class="gp-dots" aria-hidden="true">{% for x in g.area.items %}<i{% if loop.index == g.pos %} class="on"{% elif loop.index < g.pos %} class="done"{% endif %}></i>{% endfor %}</span></p>
   <p class="meta-row"><span>{{ g.minutes }} perc olvasás</span><span>Frissítve: <time datetime="{{ g.updated or g.date }}">{{ (g.updated or g.date) | huDate }}</time></span></p>
   </header>
+  {% if g.image %}<figure class="art-hero"><img src="{{ g.image }}" alt="{{ g.image_alt or '' }}" width="1632" height="920" fetchpriority="high">{% if g.image_caption %}<figcaption>{{ g.image_caption }}</figcaption>{% endif %}</figure>{% endif %}
   {% if g.toc.length %}<nav class="gd-toc" aria-label="Tartalom"><p class="gd-toc-title">Tartalom</p><ul>{% for t in g.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ul></nav>{% endif %}
   <section class="section prose guide">{{ g.html | safe }}</section>
 </article>
