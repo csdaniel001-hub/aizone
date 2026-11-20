@@ -47,7 +47,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'munka-es-tanulas',
     title: 'Munka és tanulás',
     short: 'Dokumentumok, táblázatok, önéletrajz és tanulás: az AI a mindennapi munkában.',
-    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val'],
+    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'edzestervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val'],
   },
   {
     slug: 'epits-ai-jal',

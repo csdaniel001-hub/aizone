@@ -1,0 +1,64 @@
+title: Edzésnapló áttekintése, fejlődés és elakadás
+summary: 'Bemásolod az elmúlt hetek edzésnaplóját, és megkapod, hol fejlődtél, hol álltál meg, mennyire tartottad a tervet, és mit érdemes változtatni a következő hetekben.'
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- edzésnapló
+- haladáskövetés
+- elemzés
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:26:00"
+updated: '2026-11-20'
+prompt: |
+  Nézd át az edzésnaplómat, tapasztalt edzőként.
+
+  A sportom és a célom: [CÉL]
+  Az edzéstervem, amit követni akartam: [TERV]
+  Az elmúlt hetek naplója (dátum, edzés, eredmény, nehézségérzet): [NAPLÓ]
+  Amit én érzek, vagy ami kérdés bennem: [KÉRDÉS]
+
+  Ezt kérem:
+  1. Tervkövetés: hány tervezett edzésből hány valósult meg, és van-e minta abban, mi marad ki.
+  2. Fejlődés a fő gyakorlatokban vagy távokban, számokkal, hétről hétre.
+  3. Ahol megállt vagy visszaesett az eredmény: mikor kezdődött, és mi történt körülötte a naplóban.
+  4. A nehézségérzet és az eredmények összefüggése: túl könnyűek vagy túl nehezek voltak-e az edzések.
+  5. Legfeljebb három konkrét változtatás a következő négy hétre, edzésszervezési szinten.
+
+  Csak az edzésadatokból dolgozz. Ne adj orvosi, táplálkozási vagy egészségügyi értelmezést; ha a naplóban fájdalom, betegség vagy szokatlan tünet szerepel, csak annyit írj, hogy ezt orvossal érdemes megbeszélni.
+example_input:
+- field: CÉL
+  value: Erősebb felhúzás, heti három erősítő edzéssel
+- field: TERV
+  value: Hétfő, szerda, péntek egész testes edzés; felhúzás minden pénteken, kéthetente 2,5 kg-mal több
+- field: NAPLÓ
+  value: '10.02 P felhúzás 5×100 nehézség 7; 10.09 P 5×100 nehézség 7; 10.16 P 5×102,5 nehézség 8; 10.23 P kimaradt; 10.30 P 5×105 nehézség 9, utolsó sorozat 3 ismétlés; 11.06 P 5×105 nehézség 9; 11.13 P kimaradt. Hétfői és szerdai edzések hiánytalanok.'
+- field: KÉRDÉS
+  value: Úgy érzem, megálltam a felhúzással
+example_tool: Claude
+example_output: |
+  **1. Tervkövetés:** a hétfői és szerdai edzések hiánytalanok; a pénteki hét alkalomból kettő maradt ki (10.23., 11.13.). A kimaradások mind pénteken vannak, épp a felhúzásos napon.
+
+  **2. Fejlődés:** 100 → 102,5 → 105 kg négy hét alatt, ami a tervnek megfelel. A 105 kg-ot kétszer próbáltad, egyszer nem jött ki az utolsó sorozat.
+
+  **3. Megtorpanás:** a nehézségérzet 7-ről 9-re nőtt, közben egy edzés kimaradt. A megállás inkább abból jöhet, hogy a súlyemelés megmaradt kéthetesnek, miközben a pénteki edzések közül kettő elmaradt, így valójában ritkábban gyakoroltál nehéz súllyal.
+
+  **5. Változtatások**
+  1. A felhúzást tedd a hétfői edzésre, ami eddig mindig megvalósult.
+  2. Két hétig maradj 102,5 kg-on, és csak akkor emelj, ha a nehézségérzet 8 alatt van.
+  3. Ha egy felhúzásos edzés kimarad, ne emelj a következőn.
+why: |
+  Az edzésnaplóból sokan csak a legjobb eredményt nézik. A prompt a tervkövetést is megnézi, mert a fejlődés megállása gyakran nem a terven, hanem a kimaradó edzéseken múlik, ahogy a példában is.
+
+  Az egészségügyi értelmezés tiltása szándékos: a napló edzésszervezési kérdésekre ad választ, orvosi kérdésekre nem.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Fájdalom, tartós fáradtság vagy bármilyen panasz esetén fordulj orvoshoz.
+- Az elemzés csak olyan jó, amilyen a napló; ha kimaradnak sorok, a következtetés is pontatlan lesz.
+follow_ups:
+- Írd át a következő négy hét tervét a javaslatok szerint.
+- Készíts naplósablont, hogy a jövőben könnyebb legyen elemezni.

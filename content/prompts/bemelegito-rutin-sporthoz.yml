@@ -1,0 +1,64 @@
+title: Bemelegítő és levezető rutin egy sportághoz
+summary: 'A sportágadhoz és a rendelkezésre álló időhöz igazított bemelegítés és levezetés: mozgások sorrendben, időzítve, hogy minden edzés előtt ugyanazt a rutint futtasd le.'
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- bemelegítés
+- levezetés
+- mobilitás
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:24:00"
+updated: '2026-11-20'
+prompt: |
+  Állíts össze bemelegítő és levezető rutint, tapasztalt edzőként.
+
+  A sportág vagy edzés: [SPORT]
+  Mennyi időm van a bemelegítésre és a levezetésre: [IDŐ]
+  Hol csinálom, és van-e hozzá eszközöm: [HELYSZÍN]
+  Mi esik nehezen, vagy hol érzem merevnek magam: [NEHÉZSÉG]
+
+  Ezt kérem:
+  1. Bemelegítés lépésekben, időzítve: általános átmozgatás, a sportághoz kapcsolódó mozgások, fokozódó intenzitás.
+  2. Minden mozgásnál egy mondat a helyes kivitelezésről.
+  3. Levezetés lépésekben, időzítve.
+  4. Egy rövidített változat arra az esetre, ha kevés az idő.
+  5. Egy egysoros emlékeztető, amit a telefonomba menthetek.
+
+  Ne adj orvosi tanácsot, és ne javasolj olyan mozgást, amely a megadott nehézség miatt kockázatos lehet; ilyenkor írd meg, hogy szakemberrel érdemes egyeztetni.
+example_input:
+- field: SPORT
+  value: Teniszezés, heti kétszer egy óra
+- field: IDŐ
+  value: 10 perc bemelegítés, 5 perc levezetés
+- field: HELYSZÍN
+  value: Szabadtéri pálya, egy gumiszalag van nálam
+- field: NEHÉZSÉG
+  value: Reggelente merev a vállam és a csípőm
+example_tool: Claude
+example_output: |
+  **Bemelegítés (10 perc)**
+  1. Könnyű kocogás a pálya körül, közben oldalazás és keresztlépés (2 perc).
+  2. Karkörzés előre és hátra, majd gumiszalagos széthúzás mellmagasságban, 15 × (2 perc). *Lassan, a lapockát hátrahúzva.*
+  3. Csípőkörzés és lábkilendítés előre-hátra, oldalra, 10 × lábanként (2 perc).
+  4. Kitörés törzsfordítással, 6 × oldalanként (1 perc).
+  5. Árnyékütések ütő nélkül, majd lassú alapütések a partnerrel, fokozatosan gyorsítva (3 perc).
+
+  **Levezetés (5 perc):** séta, majd vállnyújtás, combnyújtás és csípőhajlító-nyújtás, mindegyik 30 mp.
+
+  **Rövid változat (5 perc):** 2, 3 és 5. lépés.
+
+  **Emlékeztető:** „Kocogás, vállszalag, lábkilendítés, kitörés, lassú ütések.”
+why: |
+  A bemelegítés akkor működik, ha minden alkalommal ugyanaz, és nem kell rajta gondolkodni. A prompt ezért fix sorrendet és egy telefonba menthető emlékeztetőt kér, valamint egy rövid változatot, hogy a kevés idő se legyen kifogás.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Ha a merevség fájdalommal jár vagy nem múlik, fordulj orvoshoz vagy gyógytornászhoz.
+- A mozgások sosem fájhatnak; ha valamelyik kellemetlen, hagyd ki.
+follow_ups:
+- Készíts ugyanilyen rutint a futásaim elé.
+- Írd át egy kinyomtatható, egyoldalas lapra.

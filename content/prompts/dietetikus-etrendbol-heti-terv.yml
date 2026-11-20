@@ -1,0 +1,68 @@
+title: Dietetikus étrendjéből főzési és bevásárlóterv
+summary: 'Ha már van étrended dietetikustól vagy orvostól, az AI beosztja a hetedre: mit mikor főzz, mit készíts elő hétvégén, mit vigyél az edzésnapokra, és mi kerüljön a bevásárlólistára.'
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- étrend
+- bevásárlólista
+- előfőzés
+- edzésnapok
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:27:00"
+updated: '2026-11-20'
+prompt: |
+  Segíts beosztani a heti főzést és bevásárlást egy meglévő étrend alapján, tapasztalt háztartásszervezőként.
+
+  Az étrendem, ahogy a dietetikustól vagy orvostól kaptam: [ÉTREND]
+  Az edzéseim napjai és időpontjai: [EDZÉSEK]
+  Mennyi időm van főzni hétköznap és hétvégén: [FŐZÉSI IDŐ]
+  Hol vásárolok, és mit tudok előre elkészíteni és tárolni: [KÖRÜLMÉNYEK]
+
+  Ezt kérem:
+  1. Heti beosztás napokra: melyik étkezés mikor, az edzésidőpontokhoz igazítva, kizárólag az étrendben szereplő ételekből.
+  2. Hétvégi előfőzési terv: mit készíts elő, milyen sorrendben, nagyjából mennyi idő alatt.
+  3. Mit csomagolj az edzésnapokra, és hogyan tárold.
+  4. Bevásárlólista kategóriák szerint, a heti mennyiségekkel, az étrendben megadott adagok alapján.
+  5. Ha egy étel nem fér bele az időbe, egy egyszerűbb elkészítési mód ugyanabból az alapanyagból.
+
+  Ne változtass az étrend tartalmán, adagjain vagy összetételén, és ne adj táplálkozási vagy egészségügyi tanácsot. Ha valami nem egyértelmű az étrendben, ne találd ki: írd meg, mit kell megkérdeznem a dietetikustól.
+example_input:
+- field: ÉTREND
+  value: 'Reggeli: zabkása gyümölccsel vagy teljes kiőrlésű kenyér túróval. Ebéd: csirke, hal vagy hüvelyes, mellé barna rizs vagy burgonya és zöldség. Uzsonna: joghurt és egy marék dió. Vacsora: tojásos étel vagy saláta sajttal, teljes kiőrlésű pékáruval.'
+- field: EDZÉSEK
+  value: Kedd és csütörtök este 18 órakor, szombaton reggel 9-kor
+- field: FŐZÉSI IDŐ
+  value: Hétköznap legfeljebb 20 perc, vasárnap 2 óra
+- field: KÖRÜLMÉNYEK
+  value: Hétvégén egyszer nagyobb bevásárlás, munkahelyen van hűtő és mikró
+example_tool: Claude
+example_output: |
+  **1. Beosztás (részlet)**
+  - *Kedd:* reggel zabkása, ebéd sült csirke barna rizzsel és párolt brokkolival (vasárnapi előfőzésből), uzsonna 16:30-kor joghurt és dió, edzés után otthon tojásos vacsora.
+  - *Szombat:* edzés előtt kenyér túróval, utána uzsonna joghurttal és dióval, ebéd hal burgonyával.
+
+  **2. Vasárnapi előfőzés (kb. 1 óra 45 perc)**
+  1. Barna rizs és burgonya főzése egyszerre (40 perc).
+  2. Közben csirkemell a sütőben (35 perc).
+  3. Zöldségek felaprítása és párolása (20 perc).
+  4. Lencse főzése a csütörtöki ebédhez (25 perc).
+  5. Adagolás dobozokba, hétfő és szerda közötti napokra.
+
+  **3. Edzésnapokra:** a munkahelyi hűtőben ebéd és uzsonna; a joghurtot és a diót külön dobozban.
+
+  **Kérdezd meg a dietetikustól:** az étrendben nincs megadva, hogy az esti edzés után a vacsora ugyanakkora adag-e, mint más napokon.
+why: |
+  Sokan kapnak étrendet szakembertől, és a legnehezebb a hétköznapi megvalósítás: mikor főzzenek, mit vigyenek magukkal. A prompt csak ebben segít, és szándékosan nem nyúl az étrend tartalmához. Amit az étrend nem mond meg, azt nem találja ki, hanem kérdésként visszaadja.
+pitfalls:
+- Ez nem táplálkozási vagy egészségügyi tanácsadás. Az étrend tartalmáról és bármilyen változtatásról a dietetikusod vagy az orvosod dönt.
+- Ételallergia vagy -intolerancia esetén minden összetevőt ellenőrizz a csomagoláson; az AI ezt nem tudja helyetted megtenni.
+- Ha nincs szakembertől kapott étrended, ez a prompt nem pótolja azt.
+follow_ups:
+- Készíts ebből kinyomtatható heti lapot a hűtőre.
+- Írd át a bevásárlólistát úgy, hogy a bolt sorrendjét kövesse.

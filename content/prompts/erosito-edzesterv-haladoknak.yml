@@ -1,0 +1,70 @@
+title: Erősítő edzésterv haladóknak
+summary: 'Ha egy ideje edzel, de megállt a fejlődés: ciklusokra bontott erősítő terv a célodhoz, gyakorlatcserékkel, terhelésemeléssel és könnyített hetekkel.'
+category: sport
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- erősítés
+- edzésterv
+- konditerem
+- periodizáció
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:21:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts ciklusokra bontott erősítő edzéstervet, tapasztalt erőedzőként.
+
+  A célom (erő, izomtömeg, sportághoz kiegészítő edzés): [CÉL]
+  Mióta edzek, mit és hogyan most: [JELENLEGI EDZÉS]
+  A fő gyakorlataim jelenlegi eredményei: [EREDMÉNYEK]
+  Hetente hány alkalom, mennyi idő, milyen eszközök: [KERETEK]
+  Ami nem megy, vagy amit kerülnöm kell: [KORLÁTOK]
+
+  Ezt kérem:
+  1. Egy 8-12 hetes terv ciklusokra bontva, a ciklusok célja egy mondatban.
+  2. Heti beosztás: melyik nap mi, gyakorlatok, sorozat, ismétlés, pihenőidő.
+  3. A terhelés emelése: milyen szabály szerint növeld a súlyt vagy az ismétlést.
+  4. Könnyített hét: mikor, és mitől könnyebb.
+  5. Gyakorlatcsere-lehetőségek, ha egy eszköz foglalt vagy egy gyakorlat nem megy.
+  6. Hogyan méred a ciklus végén, hogy fejlődtél-e.
+
+  Csak a megadott korlátokkal összeegyeztethető gyakorlatot javasolj. Ne adj orvosi, táplálkozási vagy étrend-kiegészítő tanácsot.
+example_input:
+- field: CÉL
+  value: Erősebb guggolás és felhúzás, közben ne romoljon a kocogásom
+- field: JELENLEGI EDZÉS
+  value: Két éve edzek heti háromszor, egész testes edzéssel; fél éve nem nőnek a súlyok
+- field: EREDMÉNYEK
+  value: Guggolás 5 × 80 kg, felhúzás 5 × 100 kg, fekvenyomás 5 × 60 kg
+- field: KERETEK
+  value: Heti 3 alkalom, 75 perc, teljesen felszerelt konditerem
+- field: KORLÁTOK
+  value: A fej fölé nyomást nem szeretem, kellemetlen a vállamnak
+example_tool: Claude
+example_output: |
+  **Ciklusok:** 1-4. hét: több ismétlés közepes súllyal, a technika és a munkabírás miatt. 5. hét: könnyített. 6-9. hét: kevesebb ismétlés, nagyobb súly. 10. hét: felmérés.
+
+  **Heti beosztás (1-4. hét)**
+  - *Hétfő:* guggolás 4 × 6, román felhúzás 3 × 8, evezés kötélen 3 × 10, plank 3 × 40 mp.
+  - *Szerda:* fekvenyomás 4 × 6, kitörés 3 × 10 lábanként, lehúzás 3 × 10.
+  - *Péntek:* felhúzás 4 × 5, ferde pados nyomás 3 × 8, sétálás súllyal 3 × 30 m.
+
+  **Terhelésemelés:** ha minden sorozat minden ismétlése tiszta technikával megvan, a következő alkalommal 2,5 kg-mal nehezebb. Ha két egymás utáni alkalommal nem jön ki, maradsz.
+
+  **Vállkímélő csere:** fej fölé nyomás helyett ferde pados nyomás vagy fekvőtámasz.
+
+  **Felmérés a 10. héten:** a guggolás és a felhúzás 5 ismétléses súlya, összevetve a kiindulóval.
+why: |
+  A haladók megtorpanásának leggyakoribb oka, hogy hónapokig ugyanazt csinálják ugyanazzal a súllyal. A ciklusokra bontás és az egyértelmű emelési szabály kimozdít ebből, a könnyített hét pedig megakadályozza, hogy a fáradtság felhalmozódjon.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Fájdalom vagy sérülés esetén fordulj orvoshoz vagy gyógytornászhoz, és ne edz át rajta.
+- A nehéz alapgyakorlatok technikáját érdemes edzővel ellenőriztetni, mielőtt a súlyt emeled.
+- Az AI által javasolt súlyok és ismétlések kiindulópontok; igazítsd a saját napi formádhoz.
+follow_ups:
+- Készíts edzésnapló-táblázatot ehhez a tervhez.
+- Írd meg a 6-9. hét részletes beosztását.

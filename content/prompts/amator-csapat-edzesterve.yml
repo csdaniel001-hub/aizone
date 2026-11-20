@@ -1,0 +1,64 @@
+title: Edzésterv amatőr csapatnak
+summary: 'Amatőr foci-, kosár- vagy kézilabdacsapat edzőjének: egy edzés percre bontva és egy hónapos terv, amely a csapat létszámához, szintjéhez és a pálya adottságaihoz igazodik.'
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- csapatsport
+- edzésterv
+- foci
+- edző
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:23:00"
+updated: '2026-11-20'
+prompt: |
+  Tervezz edzést amatőr csapatnak, tapasztalt csapatsport-edzőként.
+
+  A sportág, a csapat és a szint: [CSAPAT]
+  Hányan jönnek általában, és mennyire változó: [LÉTSZÁM]
+  Edzésidő, pálya és eszközök: [KERETEK]
+  Amiben fejlődni akarunk, vagy ami a meccseken nem megy: [FEJLESZTENDŐ]
+
+  Ezt kérem:
+  1. Egy edzés percre bontva: bemelegítés, technikai rész, játékos gyakorlat, meccsszerű játék, levezetés.
+  2. Minden gyakorlatnál: létszám, terület mérete, szabályok, mire figyeljen az edző, és hogyan lehet nehezíteni.
+  3. Változat arra az esetre, ha a vártnál kevesebben jönnek.
+  4. Egy négyhetes terv: hetente melyik fejlesztendő terület kerül előtérbe.
+  5. Két mondat, amit az edzés elején elmondok a csapatnak, hogy tudják, mire megy ki a mai edzés.
+
+  A gyakorlatok legyenek játékosak, és mindenki sokat legyen labdával. Ne adj orvosi vagy sérülésekkel kapcsolatos tanácsot.
+example_input:
+- field: CSAPAT
+  value: Kispályás focicsapat, 30-45 éves munkatársak, hobbiszinten, céges bajnokságban
+- field: LÉTSZÁM
+  value: Általában 10-14 fő, néha csak 8
+- field: KERETEK
+  value: Heti egy edzés, 75 perc, műfüves kispálya, 10 bója, 8 labda, mezek két színben
+- field: FEJLESZTENDŐ
+  value: Labdavesztés után mindenki megáll, és gyorsan gólt kapunk
+example_tool: Claude
+example_output: |
+  **Fókusz:** visszatámadás labdavesztés után.
+
+  - **0-12. perc, bemelegítés:** kocogás, mozgékonyság, utána 5 a 2 ellen passzkör (rondó) két csoportban.
+  - **12-30. perc, „5 másodperc” játék:** 20 × 25 m-es terület, 4 a 4 ellen, két kapu nélkül. Labdavesztés után a csapatnak 5 másodperce van visszaszerezni; ha sikerül, pont. *Az edző figyeljen:* a labdához legközelebbi két játékos azonnal megy, a többiek zárnak.
+  - **30-50. perc, kiskapus játék:** ugyanez a szabály, kapukkal. *Nehezítés:* 3 másodperc.
+  - **50-70. perc, meccs:** a visszatámadásból szerzett gól kettőt ér.
+  - **70-75. perc, levezetés:** kocogás, nyújtás.
+
+  **Ha csak 8-an vagytok:** 3 a 3 ellen, két szélső szabad játékossal, akik mindig a labdás csapatot segítik.
+
+  **Amit az elején mondasz:** „Ma azt gyakoroljuk, mit csinálunk a labdavesztés utáni öt másodpercben. Aki a labdához legközelebb van, megy, a többiek zárnak.”
+why: |
+  Az amatőr csapatoknál a létszám mindig bizonytalan, ezért a prompt kér egy kis létszámú változatot is. A meccshelyzetből indul („gyorsan gólt kapunk”), és ehhez illeszt játékos gyakorlatot, nem száraz gyakorlatsort.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Sérülés vagy panasz esetén a játékos forduljon orvoshoz.
+- A terület méretét a saját pályádhoz igazítsd; a megadott számok kiindulópontok.
+follow_ups:
+- Készíts a következő edzésre egy tervet a befejezésre (lövésre).
+- Írj rövid üzenetet a csapat csoportjába az edzés fókuszáról.

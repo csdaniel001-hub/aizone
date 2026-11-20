@@ -1,0 +1,76 @@
+title: Futóedzésterv egy célversenyre
+summary: 'A versenydátumból, a jelenlegi edzettségedből és a heti idődből hétről hétre felépített futóterv: alapozás, terhelés, könnyítés a verseny előtt, és mit csinálj, ha kimarad egy hét.'
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- futás
+- edzésterv
+- verseny
+- félmaraton
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:20:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts futóedzéstervet egy célversenyre, tapasztalt futóedzőként.
+
+  A verseny és a dátuma: [VERSENY]
+  A célom (befutás, időeredmény): [CÉL]
+  Most hetente ennyit futok, és ez a legutóbbi eredményem: [JELENLEGI SZINT]
+  Hetente hány nap és mennyi időm van: [IDŐ]
+  Egyéb sport vagy kötöttség: [EGYÉB]
+
+  Ezt kérem:
+  1. A felkészülés szakaszai a verseny dátumáig, hetekre bontva: alapozás, terhelés, könnyítés.
+  2. Minden hétre a futások: típus (könnyű, tempó, résztávos, hosszú), időtartam vagy táv, és a tempó az érzet szerint is (például „még beszélgetni tudsz”).
+  3. A heti össztáv alakulása, és hogy hol vannak könnyebb hetek.
+  4. A verseny hete napról napra, és a versenyre vonatkozó tempóterv.
+  5. Mit csinálj, ha kimarad egy edzés vagy egy egész hét.
+  6. Egy mondat arról, reális-e a cél a megadott idő alatt, és ha nem, mi lenne az.
+
+  A terhelést fokozatosan emeld, a hétről hétre növekedés legyen mérsékelt. Ne adj orvosi, táplálkozási vagy étrendi tanácsot; ha a leírásom alapján ilyen kérdés merül fel, írd meg, hogy szakemberrel érdemes egyeztetni.
+example_input:
+- field: VERSENY
+  value: Félmaraton, április 12.
+- field: CÉL
+  value: 2 óra 5 percen belül
+- field: JELENLEGI SZINT
+  value: Hetente kétszer futok 5-6 km-t; októberben egy 10 km-es versenyt 56 perc alatt futottam
+- field: IDŐ
+  value: Heti 4 nap, hétköznap legfeljebb egy óra, hétvégén több
+- field: EGYÉB
+  value: Hetente egyszer úszom
+example_tool: Claude
+example_output: |
+  **Szakaszok (19 hét):** alapozás december 1-től január 25-ig, terhelés január 26-tól március 22-ig, könnyítés március 23-tól április 12-ig.
+
+  **Egy alapozó hét (4. hét)**
+  - Kedd: 40 perc könnyű futás, végig beszélgetős tempóban.
+  - Csütörtök: 35 perc könnyű futás, a végén 6 × 20 mp lazán gyorsuló futás.
+  - Szombat: 60 perc hosszú futás, könnyű tempóban.
+  - Vasárnap: úszás, ahogy eddig.
+
+  **Egy terhelő hét (12. hét)**
+  - Kedd: 15 perc bemelegítés, 5 × 1 km 10 km-es versenytempóban, 2 perc kocogással közte, 10 perc levezetés.
+  - Csütörtök: 45 perc, ebből 20 perc tempófutás („kényelmesen kemény”).
+  - Szombat: 15 km hosszú futás könnyű tempóban.
+
+  **Ha kimarad egy hét:** ne pótold, folytasd az előző hét tervével, és csak utána lépj tovább.
+
+  **Reális?** A 10 km-es 56 perces eredményből a 2:05 elérhető cél ennyi felkészülési idővel.
+why: |
+  A legtöbb kezdő futóterv túl gyorsan emeli a terhelést, és nem számol azzal, hogy kimarad egy hét. A prompt ezért szakaszokat, könnyebb heteket és egy „mi van, ha” szabályt is kér.
+
+  A tempót érzet szerint is leírja, mert nem mindenkinek van órája, és a nap formája is változik.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Ha fájdalmat, szokatlan tünetet érzel, állj meg, és fordulj orvoshoz vagy gyógytornászhoz.
+- A tervet a saját érzeted szerint igazítsd. Ha egy hét túl nehéz, ismételd meg, mielőtt továbblépsz.
+- Az eredmény-előrejelzés becslés, a versenynap körülményei (idő, pálya) sokat számítanak.
+follow_ups:
+- Készíts ebből táblázatot, amelyben kipipálhatom az edzéseket.
+- Írd meg, mire figyeljek a versenyreggelen percről percre.

@@ -1,0 +1,67 @@
+title: Edzésnapló és haladáskövetés táblázatban
+summary: 'Megtervezi az edzésnaplódat Excelben vagy Google Táblázatokban: milyen oszlopok kellenek, milyen képletek számolják a heti összesítést, és milyen diagramon látod a fejlődést.'
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- edzésnapló
+- haladáskövetés
+- Excel
+- táblázat
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:25:00"
+updated: '2026-11-20'
+prompt: |
+  Tervezz edzésnaplót táblázatkezelőben, sportolót segítő adatelemzőként.
+
+  A sportom és az edzéseim jellege: [SPORT]
+  Mit szeretnék követni: [MIT KÖVETEK]
+  Melyik programban vezetem, és milyen eszközön töltöm ki: [ESZKÖZ]
+  Mire szeretnék választ kapni a naplóból: [KÉRDÉSEK]
+
+  Ezt kérem:
+  1. A napló munkalapjai, és mindegyiken az oszlopok: név, formátum, példa egy sorra.
+  2. Legördülő listák, ahol a kitöltést gyorsítják.
+  3. Heti összesítő: képletek a megadott programhoz (magyar Excelnél magyar függvénynevekkel, pontosvesszővel).
+  4. Két-három diagram, amely a kérdéseimre válaszol, és melyik adatból készüljön.
+  5. Hogyan legyen gyors a kitöltés telefonon, egy edzés után legfeljebb egy percben.
+
+  A naplóba csak sportteljesítmény és edzésadat kerüljön. Ne adj orvosi, táplálkozási vagy egészségügyi értelmezést az adatokhoz.
+example_input:
+- field: SPORT
+  value: Heti három erősítő edzés és két futás
+- field: MIT KÖVETEK
+  value: Gyakorlatok súlya és ismétlése, futások távja és ideje, és hogy mennyire éreztem nehéznek az edzést
+- field: ESZKÖZ
+  value: Google Táblázatok, telefonról töltöm ki
+- field: KÉRDÉSEK
+  value: Nő-e a guggolásom, és tartom-e a heti öt edzést
+example_tool: Claude
+example_output: |
+  **1. Munkalapok**
+  - *Erősítés:* Dátum (dátum), Gyakorlat (lista), Súly kg (szám), Ismétlés (szám), Sorozat (szám), Nehézség 1-10 (lista). Példa: 2026.11.20 | Guggolás | 80 | 5 | 4 | 7
+  - *Futás:* Dátum, Táv km, Idő (pp:mm), Tempó (képlet), Nehézség 1-10.
+  - *Hét:* heti összesítő.
+
+  **3. Képletek (Google Táblázatok)**
+  - Tempó percben/km: `=(D2*24*60)/C2`, a D oszlop idő formátumú.
+  - Heti edzésszám: `=COUNTIFS(Erősítés!A:A;">="&A2;Erősítés!A:A;"<"&A2+7)+COUNTIFS(Futás!A:A;">="&A2;Futás!A:A;"<"&A2+7)`, ahol A2 a hét hétfője.
+  - Heti legjobb guggolás: `=MAXIFS(Erősítés!C:C;Erősítés!B:B;"Guggolás";Erősítés!A:A;">="&A2;Erősítés!A:A;"<"&A2+7)`
+
+  **4. Diagramok:** vonaldiagram a heti legjobb guggolásról; oszlopdiagram a heti edzésszámról, az 5-ös célnál vízszintes vonallal.
+
+  **5. Gyors kitöltés:** a Google Táblázatok telefonos appjában a legördülő listákkal egy sor három koppintás és két szám.
+why: |
+  A legtöbb edzésnapló azért marad abba, mert a kitöltés túl sokáig tart, vagy mert senki nem néz rá. A prompt ezért a kérdésekből indul, és csak azt az oszlopot veszi fel, amely választ ad rájuk, a kitöltési időt pedig egy percben maximálja.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. A napló az edzésről szól; egészségügyi adatot és panaszt orvossal beszélj meg.
+- A képleteket próbáld ki két-három kézzel ellenőrzött soron, mielőtt rájuk építesz.
+- A Google Táblázatok és a magyar Excel függvénynevei eltérhetnek; ha hibát kapsz, másold vissza a hibaüzenetet.
+follow_ups:
+- Írd át a képleteket magyar Excelre.
+- Tervezz havi összefoglaló lapot ugyanebből a naplóból.

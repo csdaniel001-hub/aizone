@@ -1,0 +1,64 @@
+title: Rövid otthoni edzés eszköz nélkül
+summary: 'Ha csak 15-25 perced van és nincs eszközöd: saját testsúlyos edzések a célodhoz, három nehézségi szinttel, hogy mindig tudj mit választani a napi formádhoz.'
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- otthoni edzés
+- saját testsúly
+- edzésterv
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:22:00"
+updated: '2026-11-20'
+prompt: |
+  Állíts össze rövid, eszköz nélküli otthoni edzéseket, tapasztalt személyi edzőként.
+
+  A célom: [CÉL]
+  Mennyi időm van egy edzésre, és hetente hányszor: [IDŐ]
+  A lakás és a körülmények (hely, zaj, szomszédok): [KÖRÜLMÉNYEK]
+  Mennyire vagyok edzett most: [SZINT]
+
+  Ezt kérem:
+  1. Három különböző edzés, amelyeket váltogathatok, mindegyik a megadott időkeretben.
+  2. Edzésenként: rövid bemelegítés, a fő rész (gyakorlat, ismétlés vagy idő, pihenő), levezetés.
+  3. Minden gyakorlatnál egy könnyebb és egy nehezebb változat.
+  4. Melyik napon melyiket csináljam, és hogyan nehezítsek két hét után.
+  5. Egy „fáradt napi” változat, ami tíz perc alatt megvan.
+
+  Csak csendes, ugrás nélküli gyakorlatot javasolj, ha a körülmények ezt kérik. Ne adj orvosi, táplálkozási vagy étrendi tanácsot.
+example_input:
+- field: CÉL
+  value: Erősebb láb és törzs, jobb állóképesség
+- field: IDŐ
+  value: 20 perc, heti négyszer, reggel munka előtt
+- field: KÖRÜLMÉNYEK
+  value: Panellakás, alattunk laknak, reggel 6-kor nem ugrálhatok
+- field: SZINT
+  value: Hetente kétszer biciklizem, egyébként nem edzek
+example_tool: Claude
+example_output: |
+  **A edzés: láb és törzs (20 perc)**
+  - Bemelegítés (3 perc): helyben menetelés térdemeléssel, csípőkörzés, karkörzés.
+  - Fő rész, 3 kör, a gyakorlatok között 20 mp pihenő:
+    - Guggolás 15 × (könnyebb: székre ülés és felállás; nehezebb: 3 mp lassú leengedés)
+    - Hátrafelé kitörés 10 lábanként (könnyebb: kapaszkodva; nehezebb: lent 2 mp megállás)
+    - Plank 40 mp (könnyebb: térden; nehezebb: lábemeléssel)
+    - Farizomhíd 15 × (nehezebb: egy lábon)
+  - Levezetés (2 perc): combnyújtás, gyermekpóz.
+
+  **Fáradt napi változat (10 perc):** 2 kör guggolás, plank, farizomhíd, a könnyebb változatokkal.
+
+  **Két hét után:** minden körhöz még egy kört adsz, vagy a nehezebb változatra váltasz.
+why: |
+  Az otthoni edzés ritkán a gyakorlatokon bukik el, inkább azon, hogy egy fáradt reggelen túl soknak tűnik. A három szint és a tízperces változat azt szolgálja, hogy mindig legyen egy választható, elvégezhető edzés.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Ha valamelyik gyakorlat fájdalmat okoz, hagyd ki, és ha nem múlik, fordulj orvoshoz.
+- A csendes gyakorlatoknál is figyelj a technikára; egy tükör vagy egy telefonos videó sokat segít.
+follow_ups:
+- Készíts ebből egy négyhetes, kipipálható naptárat.
+- Adj két újabb edzést, hogy legyen változatosság.

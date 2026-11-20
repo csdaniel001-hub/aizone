@@ -1,0 +1,67 @@
+title: Versenynap csomaglistája és időterve
+summary: 'Futóverseny, triatlon, túra vagy kupa előtt: mit csomagolj, mikor indulj, mit intézz előző nap, és percre bontott menetrend a verseny reggelére, hogy semmi ne maradjon ki.'
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- verseny
+- csomaglista
+- felkészülés
+- sport
+published: '2026-11-20'
+published_at: "2026-11-20T11:28:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts csomaglistát és időtervet egy versenynapra, tapasztalt versenyszervezőként.
+
+  A verseny, a helyszín, a rajt időpontja: [VERSENY]
+  Hogyan jutok oda, és mennyi idő az út: [UTAZÁS]
+  Mit kell előre intézni (rajtszám, nevezés, csomagmegőrző): [TEENDŐK]
+  Az időjárás-előrejelzés és amit tudok a pályáról: [KÖRÜLMÉNYEK]
+
+  Ezt kérem:
+  1. Csomaglista kategóriák szerint: verseny közben, előtte, utána, okmányok és apróságok.
+  2. Előző napi teendők időrendben.
+  3. A verseny reggelének menetrendje percre bontva, a rajttól visszaszámolva, tartalékidővel.
+  4. Mit csinálj, ha valami közbejön (késés, elfelejtett tárgy, rossz idő).
+  5. Egy rövid lista, amit a rajt előtt utoljára átnézel.
+
+  Ne adj orvosi, táplálkozási vagy étrendi tanácsot.
+example_input:
+- field: VERSENY
+  value: Félmaraton Budapesten, rajt 9:00-kor, a Hősök tere környékén
+- field: UTAZÁS
+  value: Kispestről metróval megyek, kb. 35 perc
+- field: TEENDŐK
+  value: A rajtszámot előző nap kell átvenni a versenyközpontban; csomagmegőrző van
+- field: KÖRÜLMÉNYEK
+  value: Reggel 8 fok, délre 15 fok, szél nincs
+example_tool: Claude
+example_output: |
+  **1. Csomaglista (részlet)**
+  - *Verseny közben:* futócipő, ruha a 8 és 15 fok közötti időre, rajtszám tűkkel vagy övvel, óra feltöltve.
+  - *Előtte:* régi pulóver, amit a rajtnál levehetsz, eldobható esőkabát.
+  - *Utána:* száraz póló, meleg felső, papucs.
+  - *Okmányok:* személyi, bérlet, telefon, egy kevés készpénz.
+
+  **3. Reggeli menetrend**
+  - 6:15 ébresztő
+  - 7:20 indulás otthonról (35 perc út + 15 perc tartalék)
+  - 8:10 érkezés, csomagleadás
+  - 8:30 bemelegítés
+  - 8:45 beállás a rajtzónába
+  - 9:00 rajt
+
+  **4. Ha késel:** a csomagmegőrzőt hagyd ki, a táskát vidd vissza, vagy add oda a kísérődnek.
+why: |
+  A versenynap stresszének nagy része a szervezésből jön: elfelejtett rajtszám, késés, rossz ruha. A prompt a rajttól visszafelé számol, és tartalékot tesz a menetrendbe, mert reggel minden lassabb, mint gondolnád.
+pitfalls:
+- Ez nem egészségügyi tanácsadás. Ha rosszul érzed magad a verseny napján, ne indulj el, és kérj segítséget a helyszíni egészségügyi szolgálattól.
+- A rajt- és csomagleadási időket mindig a verseny hivatalos tájékoztatójából ellenőrizd.
+follow_ups:
+- Készíts ebből kinyomtatható, kipipálható listát.
+- Írd meg ugyanezt egy kétnapos versenyre szállással.
