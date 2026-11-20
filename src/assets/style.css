@@ -2779,3 +2779,35 @@ main:has(.hub-hero){counter-reset:sec 1}
 .gp-gap{display:grid;place-items:center;min-width:1.6rem;color:var(--muted)}
 @media (max-width:700px){.pa-list{grid-template-columns:1fr}}
 .now-h{margin:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;white-space:nowrap}
+
+/* ===== Arculat 2026-11: műszaki plakát forma ===== */
+:root{--cut-shape:none;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*,*::before,*::after{border-radius:0!important}
+.side-zoni-face,.side-zoni-face *,.zoni-btn,.zoni-btn *,.zoni-avatar,.zoni-avatar *,.zoni-panel img{border-radius:50%!important}
+.sec-no,.section-head[data-label]::before,.now-col time,.feature-tabline,.zoni-home-tag{font-family:var(--mono)!important;letter-spacing:.08em}
+.sec-no b,.now-title b{color:#EC5800}
+.sec-no i{background:var(--strong);height:1px}
+.pitch-asks a,.btn{box-shadow:none!important}
+.top-search input{background:var(--panel);box-shadow:inset 0 0 0 1px rgba(var(--ghost),.2)}
+.pitch h1,.section-head h2,.closer h2{font-weight:900;line-height:1.06!important;letter-spacing:-.025em!important}
+.section-head h2,.closer h2{text-transform:uppercase}
+.section-head h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+.section--ruled,.now{border-top:0!important;padding-top:0!important;margin-top:3.6rem}
+.section--ruled::before,.section--ruled::after,.now::before{display:none!important}
+.section-head[data-label]{row-gap:.9rem}
+.section-head[data-label]::before{content:"/ " counter(sec,decimal-leading-zero) "\2003" attr(data-label)!important;color:var(--strong);font-size:.74rem;flex:0 0 auto!important;margin-bottom:0!important;align-self:center;order:-1}
+.section-head[data-label]::after{content:"";order:0;flex:1 1 calc(100% - 15rem);height:1px;background:var(--strong);align-self:center;margin-left:.2rem}
+.section-head[data-label]>*{order:1}
+.now-col{border-top:3px solid var(--strong)}
+.now-col--news{border-top-color:#EC5800}
+.now-head h3{text-transform:uppercase;letter-spacing:.02em;font-size:.95rem;white-space:nowrap}
+.how{background:var(--panel);box-shadow:inset 0 0 0 1px rgba(var(--ghost),.18)}
+.zoni-home,.img-band{position:relative;border:0;margin-inline:0;padding-left:calc(2.6rem + 1.6rem)}
+.zoni-home::before,.img-band::before{position:absolute;left:0;top:0;bottom:0;width:2.6rem;display:flex;align-items:center;justify-content:center;background:#EC5800;color:#141417;writing-mode:vertical-rl;transform:rotate(180deg);font:700 .78rem/1 var(--mono);letter-spacing:.22em;text-transform:uppercase}
+.zoni-home::before{content:"Zoni / promptkereső"}
+.img-band::before{content:"Képgenerálás / galéria"}
+.zoni-home-form input{box-shadow:none}
+.closer .btn--line{box-shadow:inset 0 0 0 1.5px currentColor!important}
+.closer-cta i{width:3.4rem;height:3.4rem;border:0;background:#16171D;color:#fff;font-size:1.3rem;font-weight:700}
+.closer-cta:hover i{background:#fff;color:#16171D}
+.pitch h1{font-size:clamp(2.1rem,3.5vw,3.05rem)!important}@media (max-width:560px){.pitch h1{font-size:2.2rem!important}}
