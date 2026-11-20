@@ -1,0 +1,73 @@
+title: Terv és tény eltérésének elemzése
+summary: 'A költségvetés vagy az értékesítési terv soraiból megmutatja, hol a nagy eltérés, mennyi ebből az ár, a mennyiség vagy az időzítés hatása, és mire kell figyelni a következő hónapban.'
+category: excel
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- kontrolling
+- költségvetés
+- elemzés
+- terv
+- Excel
+published: '2026-11-20'
+published_at: "2026-11-20T09:42:00"
+updated: '2026-11-20'
+prompt: |
+  Elemezd a terv és a tény eltérését tapasztalt kontrollerként.
+
+  Mi a terület és az időszak: [IDŐSZAK ÉS TERÜLET]
+  A sorok tervvel és ténnyel (ha van, mennyiséggel és egységárral is): [ADATOK]
+  Amit tudok az időszakról: [HÁTTÉR]
+  Mekkora eltérés számít lényegesnek nálunk: [LÉNYEGESSÉGI HATÁR]
+
+  Ezt kérem:
+  1. Táblázat: sor, terv, tény, eltérés összegben és százalékban, kedvező vagy kedvezőtlen.
+  2. Csak a lényegességi határ feletti sorok elemzése. Ahol van mennyiség és egységár, bontsd szét az eltérést mennyiségi és árhatásra, a képlettel együtt.
+  3. Mindegyiknél: egyszeri vagy tartós eltérés, és időzítési kérdés-e (például később érkezett számla).
+  4. Előrejelzés: ha a tartós eltérések maradnak, mennyi lesz az év végi eltérés.
+  5. Három kérdés, amelyet a terület vezetőjének fel kell tenni.
+  6. A számításokhoz magyar Excel-képlet, pontosvesszővel.
+
+  Minden összeget számolj utána, és a végén ellenőrizd, hogy a részhatások összege kiadja-e a teljes eltérést. Ahol az adat nem elég a bontáshoz, írd ki.
+example_input:
+- field: IDŐSZAK ÉS TERÜLET
+  value: Egy pékségüzem alapanyagköltsége, harmadik negyedév
+- field: ADATOK
+  value: 'Liszt: terv 42 tonna × 210 Ft/kg, tény 45 tonna × 238 Ft/kg. Vaj: terv 3,0 tonna × 2 900 Ft/kg, tény 2,8 tonna × 3 100 Ft/kg. Csomagolóanyag: terv 2,4 M Ft, tény 3,1 M Ft (nincs mennyiségi adat).'
+- field: HÁTTÉR
+  value: Augusztusban új partner lett egy szállodalánc, július közepén a lisztbeszállító áremelést jelentett be.
+- field: LÉNYEGESSÉGI HATÁR
+  value: 300 ezer Ft vagy 5%
+example_tool: Claude
+example_output: |
+  **1. Eltérések**
+
+  | Sor | Terv | Tény | Eltérés | |
+  |---|---|---|---|---|
+  | Liszt | 8 820 000 Ft | 10 710 000 Ft | +1 890 000 Ft (+21,4%) | kedvezőtlen |
+  | Vaj | 8 700 000 Ft | 8 680 000 Ft | -20 000 Ft (-0,2%) | lényegtelen |
+  | Csomagolóanyag | 2 400 000 Ft | 3 100 000 Ft | +700 000 Ft (+29,2%) | kedvezőtlen |
+
+  **2. Liszt bontása**
+  - Mennyiségi hatás: (45 000 - 42 000) kg × 210 Ft = **630 000 Ft**
+  - Árhatás: (238 - 210) Ft × 45 000 kg = **1 260 000 Ft**
+  - Ellenőrzés: 630 000 + 1 260 000 = 1 890 000 Ft, egyezik.
+
+  **3. Jelleg.** A mennyiségi hatás valószínűleg az új szállodai partner; ha a bevétel is nőtt, ez nem probléma. Az árhatás tartós: a beszállító áremelése a negyedik negyedévet is érinti.
+
+  **6. Excel:** mennyiségi hatás `=(C2-B2)*D2`, árhatás `=(F2-D2)*C2`, ahol B a tervezett, C a tényleges mennyiség, D a tervezett, F a tényleges egységár.
+why: |
+  Egy „+21%” önmagában nem mond semmit: lehet benne több eladás, ami jó hír, és drágulás, ami rossz. A mennyiségi és árhatás szétbontása megmutatja, melyik melyik.
+
+  A záró ellenőrzés (a részek összege kiadja-e az egészet) a leggyorsabb módja annak, hogy elkapd a modell számolási hibáit.
+pitfalls:
+- Minden számítást ellenőrizz Excelben a megadott képletekkel, mielőtt riportba kerül.
+- Ha nincs mennyiségi adat, a bontás nem végezhető el. Ne fogadd el, ha a modell becsült mennyiséggel számol.
+- A szöveg nem könyvelési vagy pénzügyi tanácsadás; a számviteli besorolásról a könyvelőd dönt.
+follow_ups:
+- Írj ebből egy bekezdéses magyarázatot az ügyvezetőnek.
+- Készíts negyedéves előrejelzést három forgatókönyvvel.

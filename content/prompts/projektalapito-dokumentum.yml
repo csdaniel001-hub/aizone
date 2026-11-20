@@ -1,0 +1,76 @@
+title: Projektalapító dokumentum (project charter)
+summary: 'Egy ötletből vagy megbízásból egyoldalas alapító dokumentumot készít: miért csináljuk, mi része és mi nem, mitől lesz sikeres, mennyibe kerül, és ki mit hagy jóvá. Rákérdez a hiányzó pontokra is.'
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- projektmenedzsment
+- projektindítás
+- tervezés
+- hatókör
+- vezetés
+published: '2026-11-20'
+published_at: "2026-11-20T09:48:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts projektalapító dokumentumot tapasztalt projektmenedzserként.
+
+  A projekt ötlete vagy a megbízás, ahogy most tudom: [ÖTLET]
+  Miért most, milyen probléma vagy lehetőség miatt: [INDOK]
+  Ismert keretek (határidő, költségkeret, csapat): [KERETEK]
+  A megbízó és a fő érintettek: [ÉRINTETTEK]
+
+  A dokumentum részei, legfeljebb egy oldalon:
+  1. Cél egy mondatban, és az üzleti indok számokkal, ha vannak.
+  2. Hatókör: mi része a projektnek, és külön lista arról, mi nem.
+  3. Sikerkritériumok: három-öt mérhető feltétel, amelyből a projekt végén látszik, hogy sikerült.
+  4. Fő mérföldkövek dátummal.
+  5. Költségkeret és erőforrás.
+  6. Szerepek: megbízó, projektvezető, döntéshozók.
+  7. Feltételezések és a három legnagyobb kockázat.
+  8. Jóváhagyás: ki írja alá, és mikor.
+
+  A végén sorold fel, amit a leírásomból nem tudtál kitölteni, és milyen kérdéssel derül ki. Ne találj ki számot vagy dátumot.
+example_input:
+- field: ÖTLET
+  value: Az értékesítők papíron vezetett látogatási jelentéseit egy egyszerű mobilos űrlapra cseréljük
+- field: INDOK
+  value: A jelentések egy-két hét késéssel érnek be, sok elvész, és a vezetőség nem látja, melyik partnernél mi történt
+- field: KERETEK
+  value: Május végéig működjön, legfeljebb 3 millió Ft külső költség, belső informatikus heti egy nappal
+- field: ÉRINTETTEK
+  value: Kereskedelmi igazgató (megbízó), 14 területi értékesítő, belső informatikus, pénzügy
+example_tool: Claude
+example_output: |
+  **Cél:** május 31-ig minden értékesítői látogatásról 24 órán belül rögzített, kereshető jelentés készüljön mobilról.
+
+  **Hatókör**
+  - *Része:* mobilos űrlap, kötelező mezők, a jelentések kereshető listája a vezetőknek, a 14 értékesítő betanítása.
+  - *Nem része:* CRM bevezetése, a régi papíralapú jelentések digitalizálása, jutalékszámítás.
+
+  **Sikerkritériumok**
+  1. A látogatások legalább 90%-áról 24 órán belül van jelentés (június havi mérés).
+  2. Egy jelentés kitöltése legfeljebb öt perc.
+  3. A kereskedelmi igazgató havi áttekintése a listából készül, nem e-mailekből.
+
+  **Feltételezések:** minden értékesítőnek van céges okostelefonja; a jelenlegi papírlap mezői jó kiindulópontot adnak.
+
+  **Hiányzik:**
+  - Van-e már céges rendszer (például Microsoft 365), amelyben az űrlap elkészülhet, vagy új eszköz kell?
+  - Ki hagyja jóvá a költségkeret felhasználását?
+  - Kell-e a jelentésekből adatot átadni a pénzügynek, és milyen formában?
+why: |
+  Egy projekt fele a „mi nem része” mondaton dől el: ha nincs leírva, menet közben minden belekerül. A prompt ezért külön listát kér a hatókörön kívüli dolgokról, és mérhető sikerkritériumokat, hogy a végén ne vita legyen, hanem mérés.
+
+  A „hiányzik” lista az indítómegbeszélés napirendje lesz.
+pitfalls:
+- A számokat és dátumokat a megbízóval egyeztesd. Ha az AI kitalált valamit, töröld.
+- Az alapító dokumentum jóváhagyás nélkül csak vázlat; legyen rajta aláírás vagy írásos elfogadás.
+- Személyes adatot (dolgozói neveket, ügyféladatokat) ne írj a promptba; elég a szerepkör.
+follow_ups:
+- Készíts RACI mátrixot ehhez a projekthez.
+- Írd meg az indítómegbeszélés napirendjét a hiányzó kérdésekkel.

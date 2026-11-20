@@ -1,0 +1,68 @@
+title: Havi vezetői riport a számokból
+summary: 'Beírod a hónap számait, és olyan riportot kapsz, amely nem csak felsorolja őket: megmondja, mi változott, mi okozhatta, mi a teendő, és miben kell döntés.'
+category: irodai-munka
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- riport
+- jelentés
+- vezetés
+- elemzés
+- havi zárás
+published: '2026-11-20'
+published_at: "2026-11-20T09:41:00"
+updated: '2026-11-20'
+prompt: |
+  Írj havi vezetői riportot tapasztalt pénzügyi elemzőként.
+
+  A terület és a riport címzettje: [TERÜLET ÉS CÍMZETT]
+  A hónap számai, a terv vagy célérték és az előző hónap: [SZÁMOK]
+  Amit a hónapban tudok, ami magyarázhatja a számokat: [HÁTTÉR]
+  Amiben a vezetőtől döntést vagy segítséget kérek: [KÉRÉS]
+
+  A riport felépítése:
+  1. Három mondat összefoglaló: hogyan teljesítettünk, mi a legfontosabb változás, mi a teendő.
+  2. Fő számok táblázatban: tény, terv, eltérés számban és százalékban, előző hónap.
+  3. A három legnagyobb eltérés magyarázata. Mindegyiknél külön jelöld, mi tény a számokból, mi a háttér alapján valószínű ok, és mi csak feltételezés.
+  4. Kockázatok és lehetőségek a következő hónapra, a várható hatás nagyságrendjével.
+  5. Döntést igénylő kérdések, mindegyiknél a lehetőségekkel és a javaslatommal.
+
+  Számolj utána minden eltérésnek és százaléknak, és ha valamelyik szám nem stimmel a többivel, jelezd. Ne találj ki okot, amit a háttér nem támaszt alá. Legfeljebb egy oldal.
+example_input:
+- field: TERÜLET ÉS CÍMZETT
+  value: Egy 40 fős ügyfélszolgálati központ; a riport az üzemeltetési igazgatónak megy
+- field: SZÁMOK
+  value: 'Októberi beérkező hívások: 18 400 (terv 16 000, szeptember 15 900). Elérhetőség: 82% (cél 90%, szeptember 91%). Átlagos kezelési idő: 6,1 perc (szeptember 5,4). Túlóra: 410 óra (terv 150).'
+- field: HÁTTÉR
+  value: Október 7-én élesedett az új számlázási rendszer; a számlakép megváltozott, sokan erről érdeklődtek. Két kolléga hosszabb betegszabadságon volt.
+- field: KÉRÉS
+  value: Novemberre három fő átmeneti kölcsönzése a back office-ból, vagy a túlórakeret megemelése
+example_tool: Claude
+example_output: |
+  **Összefoglaló.** Októberben 15%-kal több hívás érkezett a tervezettnél, főként az új számlakép miatt, ezért az elérhetőség 82%-ra esett a 90%-os cél alól. A túlóra a tervezett közel háromszorosa. Novemberre átmeneti létszámbővítést kérek.
+
+  | Mutató | Tény | Terv | Eltérés | Szeptember |
+  |---|---|---|---|---|
+  | Hívások | 18 400 | 16 000 | +2 400 (+15,0%) | 15 900 |
+  | Elérhetőség | 82% | 90% | -8 százalékpont | 91% |
+  | Kezelési idő | 6,1 perc | n. a. | | 5,4 perc |
+  | Túlóra | 410 óra | 150 óra | +260 óra (+173%) | n. a. |
+
+  **1. Hívásszám (+15%).** *Tény:* a növekedés október 7. után kezdődött. *Valószínű ok:* az új számlakép; ezt a hívásokhoz rögzített témakódokkal érdemes igazolni. *Feltételezés:* hogy november közepére lecseng.
+
+  **5. Döntés.** A) Három fő kölcsönzése a back office-ból négy hétre. B) A túlórakeret emelése. Javaslatom az A: a túlóra már most a terv közel háromszorosa, és a kezelési idő növekedése fáradtságra is utalhat.
+why: |
+  A rossz havi riport felsorolja a számokat, a jó megmondja, mi következik belőlük. A prompt ezért szétválasztja a tényt, a valószínű okot és a feltételezést: a vezető így látja, mire építhet döntést.
+
+  Az utánaszámolás kérése nem dísz. A modellek meglepően gyakran tévednek a százalékoknál és a százalékpontoknál, ezért külön kérni kell, és utána neked is ellenőrizni.
+pitfalls:
+- Minden számot és százalékot ellenőrizz a forrásadatban, mielőtt elküldöd. A modell számolhat rosszul.
+- Az okokat csak akkor írd tényként, ha adat támasztja alá. A „valószínű ok” még nem bizonyíték.
+- Bizalmas pénzügyi adatot csak olyan AI-eszközbe írj, amelyet a munkahelyed jóváhagyott.
+follow_ups:
+- Készíts ebből egy dias összefoglalót a vezetői megbeszélésre.
+- Írd meg a riport kísérő e-mailjét három mondatban.

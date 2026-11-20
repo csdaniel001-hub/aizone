@@ -1,0 +1,72 @@
+title: Mérési terv weboldalhoz (GA4 események)
+summary: 'Az üzleti célokból olyan mérési tervet készít, amelyet a fejlesztő be tud építeni: mely eseményeket kövesd, milyen paraméterekkel, mi számít konverziónak, és mit ne mérj.'
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- analitika
+- Google Analytics
+- GA4
+- mérés
+- konverzió
+published: '2026-11-20'
+published_at: "2026-11-20T09:44:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts mérési tervet tapasztalt webanalitikusként.
+
+  A weboldal és az üzleti modell: [WEBOLDAL]
+  Az üzleti célok, amelyekről a mérésnek számot kell adnia: [CÉLOK]
+  Amit most mérünk, és ami hiányzik: [JELENLEGI MÉRÉS]
+  Eszközök (GA4, Tag Manager, CRM, hirdetési fiókok): [ESZKÖZÖK]
+
+  Ezt kérem:
+  1. Célonként egy-két kérdés, amelyre a mérésnek választ kell adnia.
+  2. Eseménylista táblázatban: eseménynév (kisbetű, aláhúzásjel), mikor sül el pontosan, paraméterek, konverzió-e. Ahol a GA4-nek van ajánlott eseményneve, azt használd.
+  3. Egyéni dimenziók és mutatók, amelyeket a GA4-ben regisztrálni kell.
+  4. Mit nem mérünk: személyes adat, felesleges kattintások, és miért.
+  5. Hozzájárulás: mely mérések futnak csak a sütihozzájárulás után, és mi történik nélküle.
+  6. Tesztelési lista a bevezetéshez (DebugView, Tag Manager előnézet).
+  7. Három riport vagy felfedezés, amelyet a bevezetés után érdemes összerakni.
+
+  Ha egy célhoz a weboldalon belüli mérés nem elég (például offline eladás), mondd ki, és javasolj megoldást.
+example_input:
+- field: WEBOLDAL
+  value: Egy könyvelőiroda honlapja, szolgáltatásoldalakkal, árajánlatkérő űrlappal és blogcikkekkel
+- field: CÉLOK
+  value: 'Több árajánlatkérés kisvállalkozásoktól; kiderüljön, melyik blogcikk hoz ügyfelet'
+- field: JELENLEGI MÉRÉS
+  value: Alap GA4 oldalmegtekintésekkel, az űrlapküldés nincs mérve
+- field: ESZKÖZÖK
+  value: GA4, Google Tag Manager, Google Ads kampány, az ajánlatkérések e-mailben jönnek
+example_tool: Claude
+example_output: |
+  **2. Események (részlet)**
+
+  | Esemény | Mikor | Paraméterek | Konverzió |
+  |---|---|---|---|
+  | generate_lead | sikeres ajánlatkérés után, a köszönőüzenet megjelenésekor | form_name, service, company_size | igen |
+  | form_start | az űrlap első mezőjébe kattintáskor | form_name | nem |
+  | click_phone | a telefonszám-linkre kattintáskor | page_type | igen, másodlagos |
+  | file_download | árlista PDF letöltésekor | file_name | nem |
+
+  A `generate_lead` a GA4 ajánlott eseményneve, így a jelentések és a Google Ads is felismeri.
+
+  **4. Nem mérjük:** az űrlapba írt nevet, e-mailt és telefonszámot. Ezek személyes adatok, a GA4 szabályai szerint sem kerülhetnek be. A `company_size` csak kategória legyen (1 fő, 2 és 9 fő között, 10 fő felett).
+
+  **Offline lezárás:** az, hogy egy ajánlatkérésből lett-e ügyfél, a webes mérésből nem látszik. Ha az ajánlatkérés kap egy azonosítót, és havonta táblázatban jelölöd, melyikből lett szerződés, a blogcikkek valódi értéke is kiszámolható.
+why: |
+  A legtöbb GA4-fiók azért haszontalan, mert mindent mér, csak azt nem, ami az üzlethez kell. A prompt a célokból indul, és az eseményekhez pontos elsülési feltételt kér: a „gombnyomásra” és a „sikeres küldés után” két nagyon különböző szám.
+
+  A „mit nem mérünk” rész véd a leggyakoribb hibától: személyes adat kerül paraméterbe.
+pitfalls:
+- A hozzájárulásra vonatkozó szabályokat a saját sütikezelő megoldásodhoz igazítsd. A szöveg nem jogi tanácsadás.
+- Az eseményneveket ellenőrizd a GA4 aktuális ajánlott eseménylistájában.
+- Bevezetés után egy hétig nézd a DebugView-t és a valós számokat, mielőtt kampánydöntést hozol rájuk.
+follow_ups:
+- Írd meg a Tag Manager beállításait lépésről lépésre a generate_lead eseményhez.
+- Tervezz havi riportot ezekre az eseményekre Looker Studióban.

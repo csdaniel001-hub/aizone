@@ -1,0 +1,70 @@
+title: RACI felelősségi mátrix projekthez
+summary: 'A feladatokból és a szereplőkből elkészíti, ki végzi, ki felel érte, kit kell megkérdezni és kit tájékoztatni. Rámutat a lyukakra is: hol nincs gazdája egy feladatnak, és hol van túl sok.'
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- projektmenedzsment
+- RACI
+- felelősség
+- csapat
+- vezetés
+published: '2026-11-20'
+published_at: "2026-11-20T09:46:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts RACI felelősségi mátrixot tapasztalt projektmenedzserként.
+
+  A projekt és a célja: [PROJEKT]
+  A fő feladatok vagy döntések: [FELADATOK]
+  A szereplők szerepkörrel: [SZEREPLŐK]
+  Ahol most súrlódás vagy félreértés van: [GONDOK]
+
+  A betűk jelentése: R végzi a munkát, A felel érte és jóváhagyja (soronként pontosan egy), C-t meg kell kérdezni előtte, I-t tájékoztatni kell utána.
+
+  Ezt kérem:
+  1. Mátrix táblázatban: sorok a feladatok, oszlopok a szereplők.
+  2. Ellenőrzés: van-e olyan sor, ahol nincs vagy több A van, ahol nincs R, vagy ahol mindenki C (lassú döntés).
+  3. Szereplőnként: túlterhelt-e, és hány A van nála.
+  4. A súrlódási pontoknál javaslat, hogyan tisztázza a mátrix a helyzetet.
+  5. Egy bekezdés, amellyel a csapatnak bemutatom a mátrixot.
+
+  Ha egy feladatnál nem egyértelmű, ki legyen az A, ne dönts helyettem: írd le a két lehetőséget és a következményeiket.
+example_input:
+- field: PROJEKT
+  value: Új webshop indítása egy kozmetikai márkának, áprilisi élesítéssel
+- field: FELADATOK
+  value: 'Termékfotók, termékleírások, árazás, fizetési mód kiválasztása, ÁSZF és adatkezelés, kampány az indulásra, élesítés jóváhagyása'
+- field: SZEREPLŐK
+  value: Ügyvezető, marketingvezető, webfejlesztő ügynökség, termékmenedzser, külső jogász
+- field: GONDOK
+  value: 'A termékleírásokat a marketing és a termékmenedzser is a sajátjának tekinti, és mindketten átírják a másikét'
+example_tool: Claude
+example_output: |
+  | Feladat | Ügyvezető | Marketingvezető | Ügynökség | Termékmenedzser | Jogász |
+  |---|---|---|---|---|---|
+  | Termékleírások | I | A | I | R | |
+  | Árazás | A | C | | R | |
+  | Fizetési mód | A | C | R | | C |
+  | ÁSZF és adatkezelés | A | I | C | | R |
+  | Indulási kampány | I | A, R | C | C | |
+  | Élesítés jóváhagyása | A | C | R | C | C |
+
+  **2. Ellenőrzés.** Minden sorban pontosan egy A van. Az élesítés jóváhagyásánál négy C szerepel: ez lassíthatja a döntést, érdemes rögzíteni, hogy a C-k véleménye egy közös átadási megbeszélésen hangzik el, határidővel.
+
+  **4. Termékleírások.** A termékmenedzser írja (R), mert ő ismeri az összetevőket és az állításokat; a marketingvezető hagyja jóvá (A) a hangnem miatt. Szabály: a marketing nem írja át a tartalmat, hanem megjegyzést tesz, és a termékmenedzser javít. A kozmetikumokra vonatkozó állításoknál érdemes a jogászt C-nek felvenni.
+why: |
+  A projektek nagy része nem a munkán csúszik el, hanem azon, hogy nem világos, ki dönt. A RACI ezt egy táblázatban teszi láthatóvá, a „soronként pontosan egy A” szabály pedig kizárja a két főnököt és a gazdátlan feladatot.
+
+  A prompt a súrlódási pontokra külön javaslatot kér, mert a mátrix ott a leghasznosabb, ahol most vita van.
+pitfalls:
+- A mátrixot a csapattal közösen véglegesítsd. Ha felülről jön, a gyakorlatban nem fogják követni.
+- A jogi és a megfelelőségi felelősséget a szerződések és a belső szabályzat határozza meg, nem a mátrix.
+- Kis projektnél ne bontsd túl: tíz-tizenöt sor bőven elég.
+follow_ups:
+- Írd meg a csapatnak szóló e-mailt, amelyben bemutatom a mátrixot.
+- Készíts kockázati naplót ehhez a projekthez.
