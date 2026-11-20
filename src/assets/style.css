@@ -2783,7 +2783,7 @@ main:has(.hub-hero){counter-reset:sec 1}
 /* ===== Arculat 2026-11: műszaki plakát forma ===== */
 :root{--cut-shape:none;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
 *,*::before,*::after{border-radius:0!important}
-.side-zoni-face,.side-zoni-face *,.zoni-btn,.zoni-btn *,.zoni-avatar,.zoni-avatar *,.zoni-panel img{border-radius:50%!important}
+.side-zoni-face,.side-zoni-face *,.zoni-btn,.zoni-btn img,.zoni-avatar,.zoni-avatar *,.zoni-panel img{border-radius:50%!important}
 .sec-no,.section-head[data-label]::before,.now-col time,.feature-tabline,.zoni-home-tag{font-family:var(--mono)!important;letter-spacing:.08em}
 .sec-no b,.now-title b{color:#EC5800}
 .sec-no i{background:var(--strong);height:1px}
