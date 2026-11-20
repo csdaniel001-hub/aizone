@@ -34,8 +34,7 @@ document.documentElement.setAttribute('data-theme', 'light');
   });
 
   /* ---------- hero: several featured prompts take turns; the blanks of the visible one fill themselves in ---------- */
-  const featureBox = $('[data-feature]');
-  if (featureBox) {
+  $$('[data-feature]').forEach((featureBox) => {
     const slides = $$('[data-slide]', featureBox), nav = $('[data-feature-nav]', featureBox), dots = $$('[data-feature-dot]', featureBox);
     let cur = 0, timers = [], auto = null, hold = false;
     const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
@@ -77,7 +76,7 @@ document.documentElement.setAttribute('data-theme', 'light');
       featureBox.addEventListener('focusout', () => { hold = false; });
     }
     show(0);
-  }
+  });
 
   /* ---------- news ticker under the top bar ---------- */
   const ticks = $$('[data-tick]');
