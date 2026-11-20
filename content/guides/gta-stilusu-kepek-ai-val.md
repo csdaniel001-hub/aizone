@@ -1,10 +1,10 @@
 ---
 title: "GTA VI stílusú képek AI-jal: a prompt, ami tényleg működik"
 seo_title: "GTA VI stílusú képek AI-jal: prompt Geminihez"
-summary: "Kipróbált prompt Geminihez és Midjourney-hez, amely a GTA VI plakátjainak képi világát hozza: vékony kontúr, sárga peremfény, lila sziluettháttér."
+summary: "Kipróbált prompt Geminihez és Midjourney-hez a GTA VI plakátjainak stílusában, és így alakíthatod át vele a saját autódról vagy magadról készült fotót."
 date: "2026-11-20"
 updated: "2026-11-20"
-minutes: 12
+minutes: 15
 order: 34
 toc: true
 image: /assets/utmutatok/gta-hero.webp
@@ -14,7 +14,7 @@ related: [karakter-illusztracio, portre-kitalalt-szemelyrol, plakat-hatter-szove
 ---
 A GTA VI plakátjait és szereplőképeit első pillantásra fel lehet ismerni. Sokan szeretnének ilyen képet magukról vagy egy kitalált szereplőről, csakhogy a legtöbb próbálkozásból képregényes, neonos, vastag kontúros rajz lesz, ami inkább a húsz évvel ezelőtti részekre emlékeztet.
 
-Mi is belefutottunk ebbe. Ez az útmutató azt a promptot adja a kezedbe, amelyik végül bevált, és megmutatja azokat a próbálkozásokat is, amelyek nem.
+Mi is belefutottunk ebbe. Ez az útmutató azt a promptot adja a kezedbe, amelyik végül bevált, megmutatja, hogyan alakítsd át vele a saját autódról vagy magadról készült fotót, és azokat a próbálkozásokat is, amelyek nem jöttek be.
 
 **Minden képet mi készítettünk az itt közölt promptokkal, Geminiben, Midjourney-ben és ChatGPT-ben, utómunka nélkül.** A fő eszköz a Gemini, mert ingyen is kipróbálható, és ezzel a prompttal adta a legmegbízhatóbb eredményt.
 
@@ -129,9 +129,106 @@ Néhány tanács a szereplő mondatához:
 - **Három-négy jellemző elég:** haj, ruha, egy kiegészítő, testtartás. A hosszú, túlbonyolított szereplőleírás nálunk rontott az eredményen.
 - **Képarány:** írd a prompt legvégére, például „Vertical 9:16 image” vagy „Wide 16:9 image”.
 
-## 4. Autó a főszerepben
+## 4. A saját autódból vagy a saját fotódból
 
-A sorozathoz hozzátartoznak az autók, de itt követtük el a legtöbb hibát (lásd a 6. lépést). Ami bevált: az autó legyen a kép egyetlen témája, ember nélkül, és álljon. A stílusrész ugyanaz, csak a „figure” szó helyére „car” kerül.
+A legtöbben nem kitalált szereplőt szeretnének, hanem a saját autójukat vagy saját magukat látni ebben a stílusban. Ehhez ugyanaz a prompt kell, csak az első mondatát cseréled le: nem leírod, mi legyen a képen, hanem azt kéred, hogy a generátor a feltöltött fotót rajzolja újra.
+
+Geminiben így csináld:
+
+1. Kattints a szövegmező bal oldalán a **+** jelre, és töltsd fel a fotót. Az első feltöltésnél a Gemini egy rövid nyilatkozatot kér arról, hogy jogod van a képhez; ezt egyszer kell elfogadni.
+2. Másold mellé a lenti promptok közül a megfelelőt.
+3. Ha a rendszám, egy felirat vagy más részlet zavar, ugyanabban a beszélgetésben kérd meg, hogy vegye le.
+
+### A saját autód
+
+Az autós példához a „saját fotót” is Geminivel készítettük: egy hétköznapi, telefonnal fotózott CUPRA Formentort egy budapesti mellékutcában. A te fotódnál ez a lépés kimarad, egyszerűen a sajátodat töltöd fel.
+
+```
+Redraw the car in the attached photo as an official-artwork-
+style digital illustration for a modern open-world crime
+game set in Florida. Keep the exact same car: model, body
+shape, color, wheels and viewing angle. Move it to an empty
+beachfront parking lot. The car is fully colored and highly
+detailed: realistic proportions, clean thin dark outlines,
+crisp hard-edged angular shadow shapes and reflections on
+the paint, bright warm yellow rim light on the edges of the
+car, pink tints in the shadows. The entire background is a
+flat monochrome lavender-purple duotone: simple low-contrast
+silhouettes of palm trees and art deco hotels in two purple
+tones with no detail and no green, under a smooth pastel
+gradient sky from violet to pink to peach orange at the
+horizon. Strong separation between the detailed car and the
+flat purple background. No people, no added text or logos,
+blank license plate. Wide 16:9 image.
+```
+
+A rendszámot a stílusos képen egy második, rövid kéréssel tüntettük el teljesen:
+
+```
+Same image, same car, same style and background, but remove
+the license plate completely: no plate and no plate holder,
+the front bumper is clean and painted in that area. Wide
+16:9 image.
+```
+
+Húzd a csúszkát:
+
+{elotte-utana}
+![Telefonos fotó: sötétszürke CUPRA Formentor parkol egy esős budapesti mellékutcában, ősszel](/assets/utmutatok/gta-sajat-auto-elotte.webp "A feltöltött fotó")
+![Ugyanaz a sötétszürke CUPRA Formentor illusztrációként egy tengerparti parkolóban, mögötte lila pálmák és art deco épületek, rendszám nélkül](/assets/utmutatok/gta-sajat-auto-utana.webp "Gemini, rendszám nélkül")
+
+Nagyítva is átnéztük: a típus, a szín, a felni és a nézőpont is megmaradt, a lökhárító a rendszám helyén tiszta. A márkajelzés a rácson maradt. Saját autónál ez rendben van, hiszen erről ismerhető fel a kocsi.
+
+*Mire figyelj az autós fotónál:*
+
+- **Az egész autó látsszon,** mind a négy kerékkel, ne vágja le a kép széle.
+- **Elölről, háromnegyedes szögből** fotózz, ahogy a példán. Ebből a nézetből lesz a leglátványosabb.
+- **A „Keep the exact same car” mondat** a lényeg. Enélkül a generátor gyakran egy hasonló, de más típust rajzol.
+- **A háttér cserélhető:** a „beachfront parking lot” helyett írhatsz például „a coastal highway at sunset” vagy „a motel parking lot” hátteret.
+
+### Saját magad
+
+Valós ember fotóját nem töltöttük fel, ezért a példához egy Geminivel generált, fotószerű kitalált nő képét használtuk. Ugyanazt a nőt, akit a 2. lépés stílusleírás nélküli képén láthattál.
+
+```
+Redraw the person in the attached photo as an official-
+artwork-style digital illustration for a modern open-world
+crime game set in Florida. Keep the same face, hairstyle,
+clothing and pose, so the person stays recognizable. Waist-
+up portrait, looking at the camera. The figure is fully
+colored and highly detailed: realistic proportions, lifelike
+face, clean thin dark outlines, crisp hard-edged angular
+shadow shapes, bright warm yellow rim light on the edges of
+the figure, pink tints in the shadows. The entire background
+is a flat monochrome lavender-purple duotone: simple low-
+contrast silhouettes of palm trees and art deco hotels in
+two purple tones with no detail and no green, under a smooth
+pastel gradient sky from violet to pink to peach orange at
+the horizon. Strong separation between the detailed warm
+figure and the flat purple background. No vehicles, no text,
+no logos. Vertical 9:16 image.
+```
+
+{elotte-utana}
+![Fotószerű kép: rövid, platinaszőke hajú nő mentazöld ingben, karba tett kézzel egy pálmafás sétányon](/assets/utmutatok/gta-elotte.webp "A feltöltött fotó")
+![Ugyanaz a nő illusztrációként: rövid, platinaszőke haj, napszemüveg a fején, mentazöld ing, karba tett kéz, mögötte lila pálmák és art deco épületek](/assets/utmutatok/gta-sajat-portre-utana.webp "Gemini, ugyanazzal a nővel")
+
+A haj, a napszemüveg, az ing, a nyaklánc és a testtartás is megmaradt, az arc felismerhető. A kezeket nagyítva is ellenőriztük, rendben vannak.
+
+Jó kiindulás az olyan fotó, amelyen jól látszik az arcod, nem takarja kéz vagy napszemüveg, egyenletes a fény, és legalább derékig látszol. Ha az eredmény nem hasonlít rád eléggé, kérd újra ugyanabban a beszélgetésben: „Keep the face exactly as in the photo, only change the art style.”
+
+Kinek a fotójával dolgozhatsz?
+
+- **A sajátoddal** bármikor.
+- **Más felnőttével** csak az engedélyével.
+- **Gyerekfotót** ne tölts fel.
+- **Hírességről** ne készíts ilyet: valódi, ismert személy képe félrevezető lehet, és sértheti a személyiségi jogait.
+
+Erről bővebben a [saját fotó átalakítása AI-jal](/utmutatok/sajat-foto-atalakitasa-ai-val/) útmutató szól.
+
+## 5. Autó a főszerepben
+
+A sorozathoz hozzátartoznak az autók, de itt követtük el a legtöbb hibát (lásd a 7. lépést). Ami bevált: az autó legyen a kép egyetlen témája, ember nélkül, és álljon. A stílusrész ugyanaz, csak a „figure” szó helyére „car” kerül.
 
 ```
 Official-artwork-style digital illustration for a modern
@@ -160,9 +257,9 @@ image.
 - **„parked”:** álló autónál nem tud elromlani a haladási irány.
 - **„the whole car visible with all four wheels”:** az autó nem lóg ki a képből. Ebből a szögből a negyedik kereket takarja a karosszéria, ez így természetes.
 - **„no badges, blank license plate”:** nincs márkajelzés és nincs kitalált rendszám.
-- **„no people”:** ember és autó együtt a legkockázatosabb párosítás, erről a 6. lépés szól.
+- **„no people”:** ember és autó együtt a legkockázatosabb párosítás, erről a 7. lépés szól.
 
-## 5. Ugyanez Midjourney-ben
+## 6. Ugyanez Midjourney-ben
 
 Ha van Midjourney-előfizetésed, ugyanazt a promptot változtatás nélkül beírhatod. Mi 2:3 képaránnyal futtattuk. Négy képet kaptunk, közülük ez volt a legjobb:
 
@@ -177,7 +274,7 @@ Miben más, mint a Gemini képe?
 
 Melyiket válaszd? Geminivel gyorsabban jutsz megbízható eredményre, és nem kell hozzá előfizetés. Ha plakátra szánod a képet, és van türelmed válogatni, a Midjourney látványosabb.
 
-## 6. Amit elrontottunk, hogy neked ne kelljen
+## 7. Amit elrontottunk, hogy neked ne kelljen
 
 Az első változatokat ChatGPT-ben készítettük egy másik stílusleírással: vastag fekete kontúr, cel shading, telített naplementeszínek. Ezekből négy dolgot tanultunk.
 
@@ -201,7 +298,7 @@ Két további tapasztalat Geminiből:
 - **A játék nevének beírása nem segített.** Amikor a leírás helyett egyszerűen „GTA VI stílust” kértünk, rosszabb képet kaptunk, mint a fenti prompttal. A stílust leírni kell, nem megnevezni.
 - **A túlbonyolított szereplő is rontott.** Minél több apró részletet írtunk a szereplőről, annál jobban eltért a kép a stílustól.
 
-## 7. Ellenőrizd nagyítva
+## 8. Ellenőrizd nagyítva
 
 Kicsiben szinte minden AI-kép jól néz ki. Mielőtt bárhová felteszed, nagyítsd ki, és menj végig ezen a listán:
 
@@ -213,28 +310,6 @@ Kicsiben szinte minden AI-kép jól néz ki. Mielőtt bárhová felteszed, nagy�
 - **Értelmes-e a jelenet?** Arra néz az autó, amerre az út visz? Onnan jön a fény, ahonnan az árnyék mutatja?
 
 Ha egy kép hibás, generáld újra ugyanazzal a prompttal, ez általában gyorsabb, mint javíttatni. A generátorok futtatásonként mást adnak, ezért egy jó prompt mellett is előfordul gyengébb kép.
-
-## 8. A saját fotódból
-
-A legtöbben magukról szeretnének ilyen képet. **Ezt a részt nem teszteltük**, mert nem töltöttünk fel fotót valós személyről. A módszer a fenti promptból következik, de az eredményért itt nem tudunk kezeskedni.
-
-Töltsd fel a fotót Geminibe vagy ChatGPT-be, és a szereplő mondata helyére ezt írd:
-
-```
-Waist-up portrait of the person in the attached photo. Keep
-their face, hairstyle and body shape recognizable.
-```
-
-A prompt többi része maradjon. Jó kiindulás az olyan fotó, amelyen jól látszik az arcod, egyenletes a fény, és derékig látszol.
-
-Kinek a fotójával dolgozhatsz?
-
-- **A sajátoddal** bármikor.
-- **Más felnőttével** csak az engedélyével.
-- **Gyerekfotót** ne tölts fel.
-- **Hírességről** ne készíts ilyet: valódi, ismert személy képe félrevezető lehet, és sértheti a személyiségi jogait.
-
-Erről bővebben a [saját fotó átalakítása AI-jal](/utmutatok/sajat-foto-atalakitasa-ai-val/) útmutató szól.
 
 ## 9. Mit ne kérj, és mire használhatod?
 
@@ -257,6 +332,7 @@ Ha sorozatot készítenél ugyanazzal a szereplővel, az [egységes képi stílu
 ## Mire figyelj?
 
 - A stílust írd le, ne a játék nevét kérd. A prompt második feléhez ne nyúlj, csak a szereplőt és a háttér tárgyát cseréld.
+- Saját fotónál a „Keep the exact same car” vagy „Keep the same face” mondat tartja meg az eredetit. A rendszámot egy második kéréssel tüntetheted el.
 - Embert és autót ne tegyél egy képre, amíg nem megy biztosan külön-külön.
 - Minden képet nézz át nagyítva: kezek, szemek, kerekek, arányok, és hogy értelmes-e a jelenet.
 - Más ember fotóját csak az engedélyével használd, gyerekfotót és hírességet egyáltalán ne.
