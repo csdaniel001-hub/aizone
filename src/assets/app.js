@@ -399,7 +399,7 @@ document.documentElement.setAttribute('data-theme', 'light');
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-copy],[data-copy-from]'); if (!b) return;
     if (b.dataset.copy) copy(b.dataset.copy);
-    else { const el = document.getElementById(b.dataset.copyFrom); if (el) copy(el.textContent.trim(), 'Lépés másolva'); }
+    else { const el = document.getElementById(b.dataset.copyFrom); if (el) copy(el.textContent.trim(), b.dataset.copyMsg || 'Lépés másolva'); }
   });
 
   /* ---------- favourites ---------- */

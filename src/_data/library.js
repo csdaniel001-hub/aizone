@@ -172,6 +172,14 @@ export default function () {
       const d = imgDims(src);
       return `<figure class="g-img${d && d[1] > d[0] ? ' g-img--tall' : ''}"><img src="${src}" alt="${alt}"${wh(d)} loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
     });
+    // Kódblokkok: a ```prompt blokk a promptoldal lapjához hasonló dobozt kap, a többi kód feliratos dobozt; mindkettő másolható.
+    let blk = 0;
+    html = html.replace(/<pre><code(?: class="language-([\w-]+)")?>([\s\S]*?)<\/code><\/pre>/g, (m, lang, code) => {
+      const id = `${g.slug}-blokk-${++blk}`, isPrompt = lang === 'prompt';
+      return `<div class="g-code${isPrompt ? ' g-code--prompt' : ''}"><div class="g-code-head"><span>[ ${isPrompt ? 'Prompt' : 'Kód'} ]</span><button type="button" class="g-code-copy" data-copy-from="${id}" data-copy-msg="${isPrompt ? 'Prompt másolva' : 'Kód másolva'}">Másolás</button></div><pre id="${id}"><code>${code}</code></pre></div>`;
+    });
+    // A „Mire figyelj?” rész kiemelt dobozt kap.
+    html = html.replace(/<h2>Mire figyelj\?<\/h2>\s*(<ul>[\s\S]*?<\/ul>)/, '<section class="g-note"><h2>Mire figyelj?</h2>$1</section>');
     if (!g.toc) return { html, toc: [] };
     const toc = [];
     html = html.replace(/<h2>(.*?)<\/h2>/g, (m, inner) => { const id = anchor(inner); toc.push({ id, text: inner.replace(/<[^>]+>/g, '') }); return `<h2 id="${id}">${inner}</h2>`; });

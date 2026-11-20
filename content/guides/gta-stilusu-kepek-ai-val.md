@@ -34,24 +34,8 @@ Amikor a prompt csak annyit mond, hogy „naplementés Miami, erős kontúr, tel
 
 Ezt másold be egy az egyben. Angolul hagytuk, mert a stílus- és fényleírásokat a képgenerátorok így értik a legpontosabban.
 
-```
-Official-artwork-style digital illustration for a modern
-open-world crime game set in Florida. Waist-up portrait of a
-confident woman in her early thirties with short platinum
-blonde hair, round sunglasses pushed up on her head, a mint
-green bowling shirt and a thin gold chain, arms crossed,
-looking at the camera. The figure is fully colored and
-highly detailed: realistic proportions, lifelike face, clean
-thin dark outlines, crisp hard-edged angular shadow shapes,
-bright warm yellow rim light on the edges of the figure,
-pink tints in the shadows. The entire background is a flat
-monochrome lavender-purple duotone: simple low-contrast
-silhouettes of palm trees and art deco hotels in two purple
-tones with no detail and no green, under a smooth pastel
-gradient sky from violet to pink to peach orange at the
-horizon. Strong separation between the detailed warm figure
-and the flat purple background. No vehicles, no text, no
-logos
+```prompt
+Official-artwork-style digital illustration for a modern open-world crime game set in Florida. Waist-up portrait of a confident woman in her early thirties with short platinum blonde hair, round sunglasses pushed up on her head, a mint green bowling shirt and a thin gold chain, arms crossed, looking at the camera. The figure is fully colored and highly detailed: realistic proportions, lifelike face, clean thin dark outlines, crisp hard-edged angular shadow shapes, bright warm yellow rim light on the edges of the figure, pink tints in the shadows. The entire background is a flat monochrome lavender-purple duotone: simple low-contrast silhouettes of palm trees and art deco hotels in two purple tones with no detail and no green, under a smooth pastel gradient sky from violet to pink to peach orange at the horizon. Strong separation between the detailed warm figure and the flat purple background. No vehicles, no text, no logos
 ```
 
 A cikk tetején látható fekvő kép ebből a szövegből készült Geminiben. Egy másik futtatásból, álló képarányban ez lett:
@@ -74,13 +58,8 @@ A két arc különbözik, mert a generátor minden futtatásnál új szereplőt 
 
 Ugyanazt a szereplőt kértük stílusleírás nélkül is, új beszélgetésben:
 
-```
-Generate an image: Waist-up portrait of a confident woman in
-her early thirties with short platinum blonde hair, round
-sunglasses pushed up on her head, a mint green bowling shirt
-and a thin gold chain, arms crossed, looking at the camera.
-Background: palm trees and art deco hotels at sunset. No
-vehicles, no text, no logos. Vertical 9:16 image.
+```prompt
+Generate an image: Waist-up portrait of a confident woman in her early thirties with short platinum blonde hair, round sunglasses pushed up on her head, a mint green bowling shirt and a thin gold chain, arms crossed, looking at the camera. Background: palm trees and art deco hotels at sunset. No vehicles, no text, no logos. Vertical 9:16 image.
 ```
 
 Húzd a csúszkát a két kép között:
@@ -100,24 +79,8 @@ A promptnak két része van, és csak az egyikhez kell hozzányúlnod.
 
 Példa: ötvenes férfi egy út menti motel előtt. A szereplő mondatát és a háttérben az „art deco hotels” részt „a roadside motel”-re cseréltük, a többi változatlan:
 
-```
-Official-artwork-style digital illustration for a modern
-open-world crime game set in Florida. Waist-up portrait of a
-man in his fifties with slicked-back gray hair and a short
-gray beard, wearing an open coral short-sleeve shirt with a
-palm leaf pattern over a white t-shirt, hands in his
-pockets, looking at the camera. The figure is fully colored
-and highly detailed: realistic proportions, lifelike face,
-clean thin dark outlines, crisp hard-edged angular shadow
-shapes, bright warm yellow rim light on the edges of the
-figure, pink tints in the shadows. The entire background is
-a flat monochrome lavender-purple duotone: simple low-
-contrast silhouettes of palm trees and a roadside motel in
-two purple tones with no detail and no green, under a smooth
-pastel gradient sky from violet to pink to peach orange at
-the horizon. Strong separation between the detailed warm
-figure and the flat purple background. No vehicles, no text,
-no logos
+```prompt
+Official-artwork-style digital illustration for a modern open-world crime game set in Florida. Waist-up portrait of a man in his fifties with slicked-back gray hair and a short gray beard, wearing an open coral short-sleeve shirt with a palm leaf pattern over a white t-shirt, hands in his pockets, looking at the camera. The figure is fully colored and highly detailed: realistic proportions, lifelike face, clean thin dark outlines, crisp hard-edged angular shadow shapes, bright warm yellow rim light on the edges of the figure, pink tints in the shadows. The entire background is a flat monochrome lavender-purple duotone: simple low- contrast silhouettes of palm trees and a roadside motel in two purple tones with no detail and no green, under a smooth pastel gradient sky from violet to pink to peach orange at the horizon. Strong separation between the detailed warm figure and the flat purple background. No vehicles, no text, no logos
 ```
 
 ![Illusztráció: ősz, hátrafésült hajú, szakállas férfi korallszínű pálmamintás ingben, zsebre tett kézzel, mögötte lila motel- és pálmasziluettek](/assets/utmutatok/gta-gemini-ferfi.webp "Gemini, első futtatás.")
@@ -143,32 +106,14 @@ Geminiben így csináld:
 
 Az autós példához a „saját fotót” is Geminivel készítettük: egy hétköznapi, telefonnal fotózott CUPRA Formentort egy budapesti mellékutcában. A te fotódnál ez a lépés kimarad, egyszerűen a sajátodat töltöd fel.
 
-```
-Redraw the car in the attached photo as an official-artwork-
-style digital illustration for a modern open-world crime
-game set in Florida. Keep the exact same car: model, body
-shape, color, wheels and viewing angle. Move it to an empty
-beachfront parking lot. The car is fully colored and highly
-detailed: realistic proportions, clean thin dark outlines,
-crisp hard-edged angular shadow shapes and reflections on
-the paint, bright warm yellow rim light on the edges of the
-car, pink tints in the shadows. The entire background is a
-flat monochrome lavender-purple duotone: simple low-contrast
-silhouettes of palm trees and art deco hotels in two purple
-tones with no detail and no green, under a smooth pastel
-gradient sky from violet to pink to peach orange at the
-horizon. Strong separation between the detailed car and the
-flat purple background. No people, no added text or logos,
-blank license plate. Wide 16:9 image.
+```prompt
+Redraw the car in the attached photo as an official-artwork- style digital illustration for a modern open-world crime game set in Florida. Keep the exact same car: model, body shape, color, wheels and viewing angle. Move it to an empty beachfront parking lot. The car is fully colored and highly detailed: realistic proportions, clean thin dark outlines, crisp hard-edged angular shadow shapes and reflections on the paint, bright warm yellow rim light on the edges of the car, pink tints in the shadows. The entire background is a flat monochrome lavender-purple duotone: simple low-contrast silhouettes of palm trees and art deco hotels in two purple tones with no detail and no green, under a smooth pastel gradient sky from violet to pink to peach orange at the horizon. Strong separation between the detailed car and the flat purple background. No people, no added text or logos, blank license plate. Wide 16:9 image.
 ```
 
 A rendszámot a stílusos képen egy második, rövid kéréssel tüntettük el teljesen:
 
-```
-Same image, same car, same style and background, but remove
-the license plate completely: no plate and no plate holder,
-the front bumper is clean and painted in that area. Wide
-16:9 image.
+```prompt
+Same image, same car, same style and background, but remove the license plate completely: no plate and no plate holder, the front bumper is clean and painted in that area. Wide 16:9 image.
 ```
 
 Húzd a csúszkát:
@@ -190,23 +135,8 @@ Nagyítva is átnéztük: a típus, a szín, a felni és a nézőpont is megmara
 
 Valós ember fotóját nem töltöttük fel, ezért a példához egy Geminivel generált, fotószerű kitalált nő képét használtuk. Ugyanazt a nőt, akit a 2. lépés stílusleírás nélküli képén láthattál.
 
-```
-Redraw the person in the attached photo as an official-
-artwork-style digital illustration for a modern open-world
-crime game set in Florida. Keep the same face, hairstyle,
-clothing and pose, so the person stays recognizable. Waist-
-up portrait, looking at the camera. The figure is fully
-colored and highly detailed: realistic proportions, lifelike
-face, clean thin dark outlines, crisp hard-edged angular
-shadow shapes, bright warm yellow rim light on the edges of
-the figure, pink tints in the shadows. The entire background
-is a flat monochrome lavender-purple duotone: simple low-
-contrast silhouettes of palm trees and art deco hotels in
-two purple tones with no detail and no green, under a smooth
-pastel gradient sky from violet to pink to peach orange at
-the horizon. Strong separation between the detailed warm
-figure and the flat purple background. No vehicles, no text,
-no logos. Vertical 9:16 image.
+```prompt
+Redraw the person in the attached photo as an official- artwork-style digital illustration for a modern open-world crime game set in Florida. Keep the same face, hairstyle, clothing and pose, so the person stays recognizable. Waist- up portrait, looking at the camera. The figure is fully colored and highly detailed: realistic proportions, lifelike face, clean thin dark outlines, crisp hard-edged angular shadow shapes, bright warm yellow rim light on the edges of the figure, pink tints in the shadows. The entire background is a flat monochrome lavender-purple duotone: simple low- contrast silhouettes of palm trees and art deco hotels in two purple tones with no detail and no green, under a smooth pastel gradient sky from violet to pink to peach orange at the horizon. Strong separation between the detailed warm figure and the flat purple background. No vehicles, no text, no logos. Vertical 9:16 image.
 ```
 
 {elotte-utana}
@@ -230,24 +160,8 @@ Erről bővebben a [saját fotó átalakítása AI-jal](/utmutatok/sajat-foto-at
 
 A sorozathoz hozzátartoznak az autók, de itt követtük el a legtöbb hibát (lásd a 7. lépést). Ami bevált: az autó legyen a kép egyetlen témája, ember nélkül, és álljon. A stílusrész ugyanaz, csak a „figure” szó helyére „car” kerül.
 
-```
-Official-artwork-style digital illustration for a modern
-open-world crime game set in Florida. A classic black muscle
-car parked at an angle on an empty beachfront parking lot,
-seen from a front three-quarter view, the whole car visible
-with all four wheels, no people. The car is fully colored
-and highly detailed: realistic proportions, clean thin dark
-outlines, crisp hard-edged angular shadow shapes and
-reflections on the paint, bright warm yellow rim light on
-the edges of the car, pink tints in the shadows. The entire
-background is a flat monochrome lavender-purple duotone:
-simple low-contrast silhouettes of palm trees and art deco
-hotels in two purple tones with no detail and no green,
-under a smooth pastel gradient sky from violet to pink to
-peach orange at the horizon. Strong separation between the
-detailed car and the flat purple background. No people, no
-text, no logos, no badges, blank license plate. Wide 16:9
-image.
+```prompt
+Official-artwork-style digital illustration for a modern open-world crime game set in Florida. A classic black muscle car parked at an angle on an empty beachfront parking lot, seen from a front three-quarter view, the whole car visible with all four wheels, no people. The car is fully colored and highly detailed: realistic proportions, clean thin dark outlines, crisp hard-edged angular shadow shapes and reflections on the paint, bright warm yellow rim light on the edges of the car, pink tints in the shadows. The entire background is a flat monochrome lavender-purple duotone: simple low-contrast silhouettes of palm trees and art deco hotels in two purple tones with no detail and no green, under a smooth pastel gradient sky from violet to pink to peach orange at the horizon. Strong separation between the detailed car and the flat purple background. No people, no text, no logos, no badges, blank license plate. Wide 16:9 image.
 ```
 
 ![Illusztráció: fekete izomautó elölről, háromnegyedes nézetben egy üres parkolóban, mögötte lila pálmák és art deco épületek sziluettje, pasztell naplementés ég](/assets/utmutatok/gta-gemini-auto.webp "Gemini, első futtatás. Üres rendszámtábla, márkajelzés nélkül.")
