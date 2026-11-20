@@ -1,248 +1,263 @@
 ---
-title: "GTA VI stílusú képek AI-jal: így készül a betöltőképernyő-hangulat"
-seo_title: "GTA VI stílusú képek AI-jal, lépésről lépésre"
-summary: "Festett, napfényes, plakátszerű képek a GTA-borítók hangulatában: hogyan írd le a stílust név és logó nélkül, és hogyan alakítsd át a saját fotódat."
+title: "GTA VI stílusú képek AI-jal: a prompt, ami tényleg működik"
+seo_title: "GTA VI stílusú képek AI-jal: prompt Geminihez"
+summary: "Kipróbált prompt Geminihez és Midjourney-hez, amely a GTA VI plakátjainak képi világát hozza: vékony kontúr, sárga peremfény, lila sziluettháttér."
 date: "2026-11-20"
 updated: "2026-11-20"
-minutes: 14
+minutes: 12
 order: 34
 toc: true
-image: /assets/utmutatok/gta-autos-jelenet.webp
-image_alt: "Fekete izomautó driftel egy esős, neonfényes éjszakai felüljárón, mögötte felhőkarcolók és pálmafák"
-image_caption: "Az útmutató autós promptjával készült ChatGPT-ben"
+image: /assets/utmutatok/gta-hero.webp
+image_alt: "Illusztráció: platinaszőke, rövid hajú nő mentazöld ingben, karba tett kézzel, mögötte lila pálma- és szállodasziluettek, pasztell naplementés ég"
+image_caption: "Az útmutató promptjával készült Geminiben, utómunka nélkül"
 related: [karakter-illusztracio, portre-kitalalt-szemelyrol, plakat-hatter-szoveghellyel, egyseges-kepi-stilus-sorozathoz]
 ---
-A Grand Theft Auto sorozat borítói és betöltőképei saját műfajt teremtettek: festett hatású, erős kontúrú illusztrációk, napfényben úszó tengerparti város, sportautók, pálmafák, és egy-egy szereplő, aki magabiztosan néz a kamerába. A GTA VI körüli felhajtás miatt most sokan szeretnének ilyen képet magukról, a barátaikról vagy egy kitalált szereplőről.
+A GTA VI plakátjait és szereplőképeit első pillantásra fel lehet ismerni. Sokan szeretnének ilyen képet magukról vagy egy kitalált szereplőről, csakhogy a legtöbb próbálkozásból képregényes, neonos, vastag kontúros rajz lesz, ami inkább a húsz évvel ezelőtti részekre emlékeztet.
 
-Az AI-képgenerátorokkal ez néhány perc alatt elkészül, de két buktatója van. Az egyik, hogy ha egyszerűen beírod a játék nevét, sok generátor nem teljesíti a kérést, vagy egészen mást ad, mint amit vártál. A másik, hogy a játék szereplői, logója és betűtípusa a kiadó védett szellemi tulajdona, ezeket nem szabad lemásolni.
+Mi is belefutottunk ebbe. Ez az útmutató azt a promptot adja a kezedbe, amelyik végül bevált, és megmutatja azokat a próbálkozásokat is, amelyek nem.
 
-Ez az útmutató megmutatja, hogyan írd le **magát a stílust** úgy, hogy a generátor pontosan értse, és hogyan készíts saját, egyedi képet, amely a hangulatot hozza, de nem másolat.
+**Minden képet mi készítettünk az itt közölt promptokkal, Geminiben, Midjourney-ben és ChatGPT-ben, utómunka nélkül.** A fő eszköz a Gemini, mert ingyen is kipróbálható, és ezzel a prompttal adta a legmegbízhatóbb eredményt.
 
-**Minden kép ebben az útmutatóban a lent közölt promptokkal készült ChatGPT-ben, képszerkesztős utómunka nélkül.** A rosszul sikerült próbálkozásokat is megmutatjuk, mert azokból lehet a legtöbbet tanulni.
+## 1. Mitől GTA VI-os egy kép?
 
-## 1. Mitől „GTA-s” egy kép?
+Ha szétszeded a stílust, öt dolog adja ki. A prompt mind az ötöt külön megnevezi, ezért működik.
 
-Mielőtt promptot írsz, érdemes szétszedni, mi adja ezt a hangulatot. Ha ezeket az elemeket egyenként leírod, a generátor sokkal jobban eltalálja, mint a játék nevéből.
+1. **Részletes, valósághű alak.** Az arc és az arányok élethűek, nem rajzfilmesek. A figura teljes színben, sok részlettel készül.
+2. **Vékony, sötét kontúr.** Tiszta, finom vonal fut a figura körül. A vastag, képregényes tusvonal a régebbi részek jellemzője.
+3. **Szögletes, éles szélű árnyékfoltok.** Az árnyék nem lágy átmenet, hanem határozott, sarkos folt az arcon és a ruhán.
+4. **Meleg, sárga peremfény és rózsaszín árnyék.** A figura szélén világos, sárgás fénycsík fut végig, mintha hátulról sütné a nap. Az árnyékos részekbe rózsaszín vegyül.
+5. **Lapos, lila háttér.** Ez a legfontosabb. A háttér két lila árnyalatból álló sziluett: pálmák és art deco épületek részletek nélkül. Fölötte sima pasztell ég, amely lilából rózsaszínen át barackszínbe megy át. A részletes, meleg figura ettől válik el élesen a háttértől.
 
-**A rajzstílus**
-- festett, digitális illusztráció, nem fotó;
-- erős, fekete tusvonal a körvonalaknál;
-- kevés, határozott árnyéklépcső (ezt angolul „cel shading”-nek hívják);
-- kissé idealizált, magazinborító-szerű arcok és alakok.
+Amikor a prompt csak annyit mond, hogy „naplementés Miami, erős kontúr, telített színek”, a generátor részletes, színes hátteret rajzol autókkal és neonfényekkel. Az szép lehet, de más stílus.
 
-**A színek és a fény**
-- telített, meleg naplementeszínek: narancs, rózsaszín, lila ég;
-- erős napfény, kontrasztos, hosszú árnyékok;
-- éjszakai változatban neonfények, rózsaszín és türkiz.
+## 2. A prompt
 
-**A helyszín**
-- napfényes, trópusi nagyváros: pálmafák, tengerpart, art deco épületek, autópálya-felüljárók;
-- mocsaras, vidéki tájak, motel, benzinkút: az amerikai Dél hangulata.
-
-**A kompozíció**
-- egy szereplő vagy egy pár középen, derékig vagy térdig, a kamerába néz;
-- gyakran alulról fényképezett, „hősies” szögből;
-- a klasszikus borítókon több kis képkocka egy rácsban, mint egy képregényoldal.
-
-## 2. Amit ne tegyél bele
-
-Ez nem csak udvariassági kérdés. A stílus, vagyis a festett hatás, a színek, a kompozíció, nem védett, ezt bárki használhatja. Ami viszont védett:
-
-- **a játék szereplői:** ne kérd, hogy a képen a GTA VI főszereplői legyenek, és ne próbáld leírással újraalkotni őket;
-- **a logó és a cím:** ne kérj „GTA” vagy „Grand Theft Auto” feliratot, és a jellegzetes betűtípust se;
-- **a kiadó neve és emblémái;**
-- **a játék konkrét képei:** ne tölts fel referenciának hivatalos borítót vagy képernyőképet.
-
-Ráadásul a legtöbb képgenerátor a márkanevekre és ismert szereplőkre eleve óvatosabban reagál. Ha leírod a stílust, jobb eredményt kapsz, és nem kell attól tartanod, hogy a kép jogot sért.
-
-## 3. Melyik képgenerátort használd?
-
-A stílus a legtöbb mai képgenerátorral elkészíthető. Ha a saját fotódat szeretnéd átalakítani, olyan eszköz kell, amelyik képet is tud fogadni (ChatGPT, Gemini és több más generátor is tudja).
-
-Egy tipp: a képpromptokat a legtöbb generátor angolul érti a legpontosabban, főleg a stílus- és fényleírásoknál. Az alábbi mintákat ezért angolul adjuk meg, mellettük magyar magyarázattal. Ha magyarul írod, az is működik, csak kevésbé kiszámítható. Erről bővebben a [Magyarul vagy angolul?](/utmutatok/magyarul-vagy-angolul/) útmutatóban olvashatsz.
-
-## 4. A prompt felépítése
-
-Egy jó prompt öt részből áll. Mindig ebben a sorrendben gondold végig:
-
-1. **Ki van a képen?** Kor, kinézet, ruha, testtartás, arckifejezés.
-2. **Hol?** Helyszín, napszak.
-3. **Milyen a fény és a színvilág?**
-4. **Milyen a stílus?** Itt jönnek az 1. lépés elemei.
-5. **Milyen a kompozíció és a képarány?** Álló vagy fekvő, honnan nézünk.
-
-Ez a felépítés minden képpromptnál működik. Részletesen a [képgeneráló prompt felépítése](/utmutatok/kepgeneralo-prompt-felepitese/) útmutató írja le.
-
-### 4.1. A stílusblokk, amit mindig bemásolhatsz
-
-Ezt a részt érdemes elmenteni, és minden prompt végére odatenni. Ez hozza a hangulatot:
+Ezt másold be egy az egyben. Angolul hagytuk, mert a stílus- és fényleírásokat a képgenerátorok így értik a legpontosabban.
 
 ```
-Stylized digital illustration in the style of a 2020s open-world crime
-game loading screen: bold black ink outlines, cel-shaded lighting with
-two or three tone steps, saturated sunset colors (orange, hot pink,
-violet sky), strong sunlight with long shadows, glossy magazine-cover
-look. No text, no logos.
+Official-artwork-style digital illustration for a modern
+open-world crime game set in Florida. Waist-up portrait of a
+confident woman in her early thirties with short platinum
+blonde hair, round sunglasses pushed up on her head, a mint
+green bowling shirt and a thin gold chain, arms crossed,
+looking at the camera. The figure is fully colored and
+highly detailed: realistic proportions, lifelike face, clean
+thin dark outlines, crisp hard-edged angular shadow shapes,
+bright warm yellow rim light on the edges of the figure,
+pink tints in the shadows. The entire background is a flat
+monochrome lavender-purple duotone: simple low-contrast
+silhouettes of palm trees and art deco hotels in two purple
+tones with no detail and no green, under a smooth pastel
+gradient sky from violet to pink to peach orange at the
+horizon. Strong separation between the detailed warm figure
+and the flat purple background. No vehicles, no text, no
+logos
 ```
 
-A „No text, no logos” a végén fontos: enélkül a generátor néha kitalált feliratokat vagy logószerű foltokat rajzol a képre.
+A cikk tetején látható fekvő kép ebből a szövegből készült Geminiben. Egy másik futtatásból, álló képarányban ez lett:
 
-**Mit tesz hozzá a stílusblokk?** Ugyanazt a jelenetet kértük kétszer, két külön beszélgetésben: egyszer stílusblokk nélkül, egyszer azzal. A leírás szóról szóra azonos volt.
+![Illusztráció álló képen: rövid, platinaszőke hajú nő pálmamintás mentazöld ingben, karba tett kézzel, mögötte halvány lila pálma- és épületsziluettek](/assets/utmutatok/gta-gemini-no.webp "Gemini, álló képarányban. Vékony kontúr, sárga peremfény a kar és a váll szélén, kétszínű lila háttér.")
+
+A két arc különbözik, mert a generátor minden futtatásnál új szereplőt talál ki. A stílus viszont mindkétszer ugyanaz maradt, és ez a lényeg.
+
+### Melyik mondat mit csinál?
+
+- **„Official-artwork-style digital illustration for a modern open-world crime game set in Florida”:** megadja a műfajt a játék neve nélkül. A „modern” szó számít, enélkül a régebbi, képregényes stílus felé húz.
+- **„Waist-up portrait … looking at the camera”:** a szereplő leírása. Ezt a részt cseréled majd a sajátodra.
+- **„clean thin dark outlines, crisp hard-edged angular shadow shapes”:** vékony kontúr és sarkos árnyékfoltok.
+- **„bright warm yellow rim light … pink tints in the shadows”:** a sárga peremfény és a rózsaszín árnyék.
+- **„flat monochrome lavender-purple duotone … no detail and no green”:** a kétszínű lila háttér. A „no green” azért kell, mert a generátor különben zöldre színezi a pálmákat, és odavan a hatás.
+- **„Strong separation between the detailed warm figure and the flat purple background”:** kimondja, hogy a figura és a háttér másképp legyen megrajzolva.
+- **„No vehicles, no text, no logos”:** nem kerül a képre autó, kitalált felirat és logószerű folt.
+
+### Mennyit számít a stílusleírás?
+
+Ugyanazt a szereplőt kértük stílusleírás nélkül is, új beszélgetésben:
+
+```
+Generate an image: Waist-up portrait of a confident woman in
+her early thirties with short platinum blonde hair, round
+sunglasses pushed up on her head, a mint green bowling shirt
+and a thin gold chain, arms crossed, looking at the camera.
+Background: palm trees and art deco hotels at sunset. No
+vehicles, no text, no logos. Vertical 9:16 image.
+```
+
+Húzd a csúszkát a két kép között:
 
 {elotte-utana}
-![Fotószerű kép: sötét, hullámos hajú nő karba tett kézzel egy tengerparti sétányon, mögötte piros veterán kabrió és pasztellszínű szállodák](/assets/utmutatok/gta-elotte.webp "Stílusblokk nélkül")
-![Ugyanez a jelenet festett, erős kontúrú illusztrációként, rózsaszín-lila naplementével](/assets/utmutatok/gta-portre.webp "Stílusblokkal")
+![Fotószerű kép: rövid, platinaszőke hajú nő mentazöld ingben, karba tett kézzel egy pálmafás sétányon, mögötte kivilágított art deco szállodák naplementekor](/assets/utmutatok/gta-elotte.webp "Stílusleírás nélkül")
+![Illusztráció: rövid, platinaszőke hajú nő mentazöld ingben, karba tett kézzel, mögötte lila sziluettek és pasztell ég](/assets/utmutatok/gta-gemini-no.webp "A teljes prompttal")
 
-Stílusblokk nélkül a ChatGPT egy szép, de teljesen átlagos fotót adott. A stílusblokkal ugyanabból a leírásból lett a vastag kontúros, naplementés borítókép. A különbséget tehát nem a jelenet leírása adja, hanem az az öt sor.
+Stílusleírás nélkül a Gemini egy hétköznapi fotót adott. A szereplő leírása tehát keveset számít, a stílust a prompt második fele hozza.
 
-### 4.2. Első példa: kitalált szereplő portréja
+## 3. Így cseréld le a szereplőt
+
+A promptnak két része van, és csak az egyikhez kell hozzányúlnod.
+
+- **Cserélhető:** a „Waist-up portrait of …” kezdetű mondat (ki van a képen, mit visel, mit csinál), és a háttérsziluett tárgya (itt „palm trees and art deco hotels”).
+- **Marad szóról szóra:** minden más.
+
+Példa: ötvenes férfi egy út menti motel előtt. A szereplő mondatát és a háttérben az „art deco hotels” részt „a roadside motel”-re cseréltük, a többi változatlan:
 
 ```
-Waist-up portrait of a confident woman in her early thirties with wavy
-dark hair, sunglasses pushed up on her head, a white tank top and a thin
-gold chain, arms crossed, looking at the camera. Behind her, slightly
-out of focus, a red vintage convertible parked along an ocean boulevard
-with palm trees and pastel art deco hotels, golden hour. Realistic size
-proportions between the person and the car.
-[ide jön a stílusblokk]
-Eye-level camera, vertical 2:3.
+Official-artwork-style digital illustration for a modern
+open-world crime game set in Florida. Waist-up portrait of a
+man in his fifties with slicked-back gray hair and a short
+gray beard, wearing an open coral short-sleeve shirt with a
+palm leaf pattern over a white t-shirt, hands in his
+pockets, looking at the camera. The figure is fully colored
+and highly detailed: realistic proportions, lifelike face,
+clean thin dark outlines, crisp hard-edged angular shadow
+shapes, bright warm yellow rim light on the edges of the
+figure, pink tints in the shadows. The entire background is
+a flat monochrome lavender-purple duotone: simple low-
+contrast silhouettes of palm trees and a roadside motel in
+two purple tones with no detail and no green, under a smooth
+pastel gradient sky from violet to pink to peach orange at
+the horizon. Strong separation between the detailed warm
+figure and the flat purple background. No vehicles, no text,
+no logos
 ```
 
-Ugyanezzel a felépítéssel, másik szereplővel és helyszínnel (férfi virágmintás ingben, motel előtt, szürkületkor) készült a második portré:
+![Illusztráció: ősz, hátrafésült hajú, szakállas férfi korallszínű pálmamintás ingben, zsebre tett kézzel, mögötte lila motel- és pálmasziluettek](/assets/utmutatok/gta-gemini-ferfi.webp "Gemini, első futtatás.")
+
+Néhány tanács a szereplő mondatához:
+
+- **A kéz legyen egyszerű helyzetben.** Karba tett vagy zsebre tett kéznél ritkább a torz ujj. A kéz az AI-képek leggyengébb pontja.
+- **Derékig érő képet kérj** („waist-up portrait”). Így az arc elég nagy ahhoz, hogy részletes legyen.
+- **Három-négy jellemző elég:** haj, ruha, egy kiegészítő, testtartás. A hosszú, túlbonyolított szereplőleírás nálunk rontott az eredményen.
+- **Képarány:** írd a prompt legvégére, például „Vertical 9:16 image” vagy „Wide 16:9 image”.
+
+## 4. Autó a főszerepben
+
+A sorozathoz hozzátartoznak az autók, de itt követtük el a legtöbb hibát (lásd a 6. lépést). Ami bevált: az autó legyen a kép egyetlen témája, ember nélkül, és álljon. A stílusrész ugyanaz, csak a „figure” szó helyére „car” kerül.
+
+```
+Official-artwork-style digital illustration for a modern
+open-world crime game set in Florida. A classic black muscle
+car parked at an angle on an empty beachfront parking lot,
+seen from a front three-quarter view, the whole car visible
+with all four wheels, no people. The car is fully colored
+and highly detailed: realistic proportions, clean thin dark
+outlines, crisp hard-edged angular shadow shapes and
+reflections on the paint, bright warm yellow rim light on
+the edges of the car, pink tints in the shadows. The entire
+background is a flat monochrome lavender-purple duotone:
+simple low-contrast silhouettes of palm trees and art deco
+hotels in two purple tones with no detail and no green,
+under a smooth pastel gradient sky from violet to pink to
+peach orange at the horizon. Strong separation between the
+detailed car and the flat purple background. No people, no
+text, no logos, no badges, blank license plate. Wide 16:9
+image.
+```
+
+![Illusztráció: fekete izomautó elölről, háromnegyedes nézetben egy üres parkolóban, mögötte lila pálmák és art deco épületek sziluettje, pasztell naplementés ég](/assets/utmutatok/gta-gemini-auto.webp "Gemini, első futtatás. Üres rendszámtábla, márkajelzés nélkül.")
+
+*Amit a prompt az autónál külön kér:*
+
+- **„parked”:** álló autónál nem tud elromlani a haladási irány.
+- **„the whole car visible with all four wheels”:** az autó nem lóg ki a képből. Ebből a szögből a negyedik kereket takarja a karosszéria, ez így természetes.
+- **„no badges, blank license plate”:** nincs márkajelzés és nincs kitalált rendszám.
+- **„no people”:** ember és autó együtt a legkockázatosabb párosítás, erről a 6. lépés szól.
+
+## 5. Ugyanez Midjourney-ben
+
+Ha van Midjourney-előfizetésed, ugyanazt a promptot változtatás nélkül beírhatod. Mi 2:3 képaránnyal futtattuk. Négy képet kaptunk, közülük ez volt a legjobb:
+
+![Festői hatású illusztráció: szőke, bubifrizurás nő mentazöld ingben, karba tett kézzel, alulról nézve, a haján és a vállán sárga peremfény, mögötte lila pálmák és rózsaszín art deco épületek](/assets/utmutatok/gta-midjourney.webp "Midjourney, ugyanazzal a prompttal. A négy változatból választottuk.")
+
+Miben más, mint a Gemini képe?
+
+- **Festőibb és részletesebb a figura.** A sárga peremfény és a szögletes árnyékfoltok erősebbek, ezekben a Midjourney közelebb áll az eredeti plakátokhoz.
+- **A háttér kevésbé lapos.** Az épületek rózsaszínbe hajlanak, és több rajtuk a részlet. A Gemini pontosabban tartotta a kétszínű lila sziluettet.
+- **Magától alsó kameraállást választott,** ami illik a műfajhoz.
+- **Válogatni kell.** A négy képből kettőn furcsán álltak az ujjak, ezeket kihagytuk.
+
+Melyiket válaszd? Geminivel gyorsabban jutsz megbízható eredményre, és nem kell hozzá előfizetés. Ha plakátra szánod a képet, és van türelmed válogatni, a Midjourney látványosabb.
+
+## 6. Amit elrontottunk, hogy neked ne kelljen
+
+Az első változatokat ChatGPT-ben készítettük egy másik stílusleírással: vastag fekete kontúr, cel shading, telített naplementeszínek. Ezekből négy dolgot tanultunk.
 
 {album}
-![Festett stílusú portré: sötét, hullámos hajú nő karba tett kézzel, mögötte piros veterán kabrió, pálmafák és art deco szállodák naplementében](/assets/utmutatok/gta-portre.webp "A fenti prompttal, új beszélgetésben, első próbálkozásra.")
-![Festett stílusú portré: borostás férfi virágmintás ingben, zsebre tett kézzel egy rózsaszín neonfényes motel előtt, a parkolóban régi szedán](/assets/utmutatok/gta-ferfi-portre.webp "Ugyanaz a stílusblokk, másik szereplő és helyszín. Szintén elsőre.")
+![Képregényes stílusú portré: sötét hajú nő karba tett kézzel, mögötte részletesen megrajzolt piros kabrió, pálmák és szállodák](/assets/utmutatok/gta-portre.webp "1. Rossz stílus. Vastag kontúr, részletes, színes háttér: ez képregény, a lila sziluettháttérnek nyoma sincs.")
+![Hibás kép: nő egy oldalnézetből ábrázolt piros kabrió előtt áll, az autó feltűnően kicsi hozzá képest](/assets/utmutatok/gta-hiba-arany.webp "2. Rossz arány. Az autó teteje alig ér a nő csípőjéig.")
+![Hibás kép: nő egy piros kabrió elejének dől, a fényszórók ferdén állnak, és nem illeszkednek a karosszériához](/assets/utmutatok/gta-hiba-lampa.webp "3. Torz részlet. Az előtérbe került autóorron a fényszórók elcsúsztak.")
 
-*Mit csinál az egyes rész, és miért így:*
+**1. A „vastag kontúr, cel shading” leírás a régi stílust hozza.** Elsőre mi is így írtuk le a stílust, és képregényt kaptunk. A GTA VI képi világát a vékony kontúr és a lapos lila háttér adja.
 
-- **„Waist-up portrait”:** derékig érő kép. A szereplő van a középpontban, a kéz és a láb kevesebb hibalehetőséget ad.
-- **„Arms crossed” és „hands in his pockets”:** a kéz az AI-képek leggyengébb pontja. Ha a kéz egyszerű helyzetben van vagy nem is látszik, sokkal ritkább a hatujjas, torz kéz.
-- **„Behind her, slightly out of focus”:** az autó csak háttér. Így a generátornak nem kell minden részletét pontosan megrajzolnia.
-- **„Realistic size proportions”:** kimondja, hogy az ember és az autó mérete legyen arányos.
-- **„Eye-level camera”:** szemmagasságból nézünk, nincs torzító perspektíva.
+**2. Ember és autó egy képen: itt csúszik el a legtöbb.** Az autó hol túl kicsi lett, hol félig eltűnt a szereplő mögött. Ezért kér a végleges portréprompt autó nélküli hátteret („No vehicles”), az autós prompt pedig ember nélküli képet.
 
-**Miért nem úgy, ahogy elsőre próbáltuk?** Az első promptunk látványosabbnak ígérkezett: a nő a kocsinak dől, alulról fényképezve, háromnegyedes alakkal. Két hibás képet kaptunk:
+**3. Ami az előtérben van, azt a generátornak pontosan meg kell rajzolnia.** A fényszóró, a kerék és a kéz torzul a leggyakrabban. Minél kevesebb bonyolult tárgy van elöl, annál kevesebb a hiba.
 
-{album}
-![Hibás kép: a nő egy piros kabrió elejének dől, a kép előterében a fényszórók ferdén, a karosszériából kilógva állnak](/assets/utmutatok/gta-hiba-lampa.webp "1. hiba: az alacsony kameraállás az előtérbe hozta a kocsi orrát, a fényszórók ferdék és nem illeszkednek a karosszériához.")
-![Hibás kép: a nő egy oldalnézetből ábrázolt piros kabrió előtt áll, az autó feltűnően kicsi hozzá képest](/assets/utmutatok/gta-hiba-arany.webp "2. hiba: a javítás után a kocsi túl kicsi lett a nőhöz képest, a teteje alig ér a csípőjéig.")
+**4. A mozgó autó irányát a generátor nem ellenőrzi.** A „driftelő autó a felüljárón” látványos képet adott, csak éppen fizikailag értelmetlent. Álló autóval ez a hiba nem fordulhat elő.
 
-A tanulság: **minél több bonyolult tárgy van az előtérben, annál több a hiba.** Az autók, a kezek, a kerekek és a fényszórók részletei torzulnak a leggyakrabban. Ha a fő téma egy ember, a tárgyakat tedd a háttérbe. Ha a fő téma az autó (mint a következő példában), akkor az embert hagyd ki, vagy legyen alig látható.
+![Hibás kép: fekete izomautó egy esős felüljárón keresztben, a korlát felé tart, miközben az út másfelé kanyarodik](/assets/utmutatok/gta-hiba-irany.webp "Az autó keresztben áll a sávokon, és a korlát felé tart.")
 
-### 4.3. Második példa: autós jelenet
+Két további tapasztalat Geminiből:
 
-```
-A black muscle car drifting on a wet highway overpass at night, city
-skyline with neon signs in the background, motion blur on the wheels,
-rain reflections in pink and teal.
-[ide jön a stílusblokk, de a „sunset colors” helyett: neon pink and
-teal night lighting]
-Wide cinematic shot, horizontal 16:9.
-```
+- **A játék nevének beírása nem segített.** Amikor a leírás helyett egyszerűen „GTA VI stílust” kértünk, rosszabb képet kaptunk, mint a fenti prompttal. A stílust leírni kell, nem megnevezni.
+- **A túlbonyolított szereplő is rontott.** Minél több apró részletet írtunk a szereplőről, annál jobban eltért a kép a stílustól.
 
-![Fekete izomautó driftel egy esős, éjszakai felüljárón, kerekei vizet fröcskölnek, mögötte rózsaszín és türkiz neonfényes felhőkarcolók és pálmafák](/assets/utmutatok/gta-autos-jelenet.webp)
+## 7. Ellenőrizd nagyítva
 
-*Ez az autós jelenet ChatGPT-ben, első próbálkozásra.* Itt az autó a főszereplő, a sofőr csak egy sziluett. Figyeld meg a rózsaszín és türkiz tükröződéseket a vizes aszfalton: ezt a „rain reflections in pink and teal” rész hozta. Egy apróság: a „no text” ellenére a hűtőrácson megjelent egy apró, olvashatatlan embléma. Ilyenkor ezt a részt egyszerűen kivágod, vagy újragenerálod.
+Kicsiben szinte minden AI-kép jól néz ki. Mielőtt bárhová felteszed, nagyítsd ki, és menj végig ezen a listán:
 
-*Mit csinál:* az éjszakai változatban a naplemente helyett neonfény van. Ezt a stílusblokkban is át kell írni, különben a generátor összekeveri a kettőt.
+- **Kezek és ujjak:** megvan mind az öt, nem olvadnak össze?
+- **Arc és szemek:** egyforma méretűek a szemek, egy irányba néznek?
+- **Kerekek, lámpák, tükrök:** szimmetrikusak, a helyükön vannak?
+- **Arányok:** az ember, az autó és az épületek mérete stimmel egymáshoz képest?
+- **Feliratok és logók:** nem került a képre kitalált szöveg vagy márkajelzés?
+- **Értelmes-e a jelenet?** Arra néz az autó, amerre az út visz? Onnan jön a fény, ahonnan az árnyék mutatja?
 
-### 4.4. Harmadik példa: a klasszikus rácsos borító
+Ha egy kép hibás, generáld újra ugyanazzal a prompttal, ez általában gyorsabb, mint javíttatni. A generátorok futtatásonként mást adnak, ezért egy jó prompt mellett is előfordul gyengébb kép.
 
-A betöltőképek és borítók ismertetőjele a több kis képkockából álló rács. Ezt is lehet kérni, de a generátorok ezzel küzdenek a legjobban, ezért légy nagyon konkrét:
+## 8. A saját fotódból
+
+A legtöbben magukról szeretnének ilyen képet. **Ezt a részt nem teszteltük**, mert nem töltöttünk fel fotót valós személyről. A módszer a fenti promptból következik, de az eredményért itt nem tudunk kezeskedni.
+
+Töltsd fel a fotót Geminibe vagy ChatGPT-be, és a szereplő mondata helyére ezt írd:
 
 ```
-A poster made of six rectangular panels in a 3 by 2 grid with thin white
-borders, like a comic book page. Panel 1: a woman in sunglasses on a
-yacht. Panel 2: a man holding a duffel bag in a motel parking lot.
-Panel 3: a red sports car on a beach road. Panel 4: a neon-lit night
-club entrance. Panel 5: an alligator in a swamp at sunset. Panel 6:
-a police helicopter over the skyline.
-[ide jön a stílusblokk]
-Vertical 2:3.
+Waist-up portrait of the person in the attached photo. Keep
+their face, hairstyle and body shape recognizable.
 ```
 
-![Hat képkockából álló, képregényoldalszerű plakát fehér keretekkel: nő napszemüvegben egy jachton, férfi sporttáskával egy motel parkolójában, piros sportautó a tengerparti úton, neonfényes szórakozóhely bejárata, aligátor egy mocsárban naplementében, rendőrségi helikopter a felhőkarcolók fölött](/assets/utmutatok/gta-racsos-borito.webp)
+A prompt többi része maradjon. Jó kiindulás az olyan fotó, amelyen jól látszik az arcod, egyenletes a fény, és derékig látszol.
 
-*A rácsos borító ChatGPT-ben, mind a hat panellel, a megadott sorrendben.* A színvilág minden panelen egységes maradt, mert a stílusblokk az egész képre vonatkozik. Ez a legnagyobb előnye annak, ha egyben kéred, és nem paneleként külön.
-
-Ha nálad mégis elcsúszik a rács, vagy kevesebb panel jön ki, kérj kevesebbet (négyet 2 × 2-ben), vagy készítsd el a paneleket külön-külön, és rakd össze egy képszerkesztőben vagy Canvában.
-
-## 5. A saját fotódból
-
-A legnépszerűbb felhasználás: a saját fotódat alakítod át ilyen stílusúvá. Így csináld:
-
-### 5.1. Válassz jó fotót
-
-- jól látszik az arcod, nem takarja napszemüveg vagy kéz;
-- egyenletes, nem túl sötét fény;
-- egyszerű háttér, mert úgyis le fogod cserélni;
-- derékig vagy mellig érő kép, nem csak egy arc közelről.
-
-### 5.2. A prompt a feltöltött képhez
-
-Töltsd fel a fotót, és írd mellé:
-
-```
-Turn the person in the attached photo into a character on a stylized
-crime game loading screen. Keep their face, hairstyle and body shape
-recognizable. Change the outfit to [például: a pastel linen shirt and
-sunglasses] and the background to [például: a sunny beach boulevard
-with palm trees and a vintage convertible].
-[ide jön a stílusblokk]
-Vertical 2:3.
-```
-
-A „Keep their face recognizable” rész nélkül a generátor gyakran egy általános arcot rajzol helyetted. Ha így is túlságosan eltér, írd hozzá: „Do not change facial features, only the art style.”
-
-### 5.3. Kinek a fotójával dolgozhatsz?
+Kinek a fotójával dolgozhatsz?
 
 - **A sajátoddal** bármikor.
-- **Más felnőttével** csak az engedélyével, és ne olyan helyzetben ábrázold, amit ő kínosnak érezne.
-- **Gyerekfotót** ne tölts fel. Ennek adatvédelmi okai vannak, és sok szolgáltatás szabályai is tiltják.
-- **Hírességekről** ne készíts ilyet. Valódi, ismert személy képe könnyen félrevezető, és sértheti a személyiségi jogait.
+- **Más felnőttével** csak az engedélyével.
+- **Gyerekfotót** ne tölts fel.
+- **Hírességről** ne készíts ilyet: valódi, ismert személy képe félrevezető lehet, és sértheti a személyiségi jogait.
 
-Bővebben a [saját fotó átalakítása AI-jal](/utmutatok/sajat-foto-atalakitasa-ai-val/) útmutatóban olvashatsz arról, mire figyelj a feltöltésnél.
+Erről bővebben a [saját fotó átalakítása AI-jal](/utmutatok/sajat-foto-atalakitasa-ai-val/) útmutató szól.
 
-## 6. Felirat a képre, logó nélkül
+## 9. Mit ne kérj, és mire használhatod?
 
-A borítóhangulathoz gyakran hozzátartozik egy nagy, félkövér cím. A játék logóját ne használd, de egy saját címet igen: a neved, egy esemény neve („Péter 30. szülinapja”), vagy egy kitalált városnév.
+A stílus (vonalvezetés, színek, kompozíció) önmagában nem védett. A játék konkrét elemei viszont igen, ezeket hagyd ki:
 
-Két lehetőséged van:
+- **a játék szereplőit:** ne kérd őket név szerint, és ne próbáld leírással újraalkotni őket;
+- **a logót, a címet és a jellegzetes betűtípust;**
+- **a hivatalos képeket:** ne tölts fel referenciának borítót, plakátot vagy képernyőképet.
 
-1. **A generátorral íratod rá.** Írd a promptba pontosan, idézőjelben: `Large bold title text at the bottom: "BALATON NIGHTS"`. A mai generátorok rövid feliratokat már elég jól írnak, de ékezetes betűknél gyakran hibáznak. Ha a szöveg hibás, kérd újra, vagy válaszd a második módszert.
-2. **Utólag teszed rá.** Készíts képet szöveg nélkül („no text”), és a feliratot Canvában vagy más képszerkesztőben add hozzá. Ez a megbízhatóbb, főleg magyar szövegnél. Ha előre helyet akarsz hagyni a címnek, a [plakátháttér szöveghellyel](/promptok/plakat-hatter-szoveghellyel/) prompt segít.
+Ha feliratot szeretnél a képre (a neved, egy szülinap, egy kitalált városnév), generálj szöveg nélküli képet, és a szöveget utólag tedd rá Canvában vagy más képszerkesztőben. Az ékezetes betűket a generátorok gyakran elrontják. Ha előre helyet hagynál a címnek, a [plakátháttér szöveghellyel](/promptok/plakat-hatter-szoveghellyel/) prompt segít.
 
-## 7. Finomítás: ha nem az jön ki, amit vártál
+Felhasználás:
 
-Ritkán jön ki elsőre tökéletes kép. A leggyakoribb gondok és a megoldásuk:
+- **Profilképnek, baráti csoportba, meghívóra:** nyugodtan, ha a fentieket betartottad.
+- **Közösségi médiában:** kapcsold be a platform AI-jelölését, ha van. Erről az [AI-képek a marketingben](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/) útmutató ír.
+- **Üzleti célra, reklámban, terméken:** légy óvatos. Egy kép, amely félreérthetően a játékra utal, a kiadó védjegyjogait sértheti. Előtte kérj jogi véleményt, és olvasd el a képgenerátor felhasználási feltételeit.
 
-- **Túl valósághű, fotószerű lett.** Erősítsd a stílusblokkot: „flat cel-shaded illustration, thick ink outlines, not photorealistic”.
-- **Túl rajzfilmes, gyerekes lett.** Írd hozzá: „mature, realistic proportions, detailed painted textures”.
-- **Fakók a színek.** Írd hozzá: „highly saturated, high contrast, vivid sunset palette”.
-- **Az arc nem hasonlít rád.** Kérj kisebb változtatást: előbb csak a stílust váltsd, és a hátteret egy második körben cseréld le.
-- **Furcsa kéz, ujjak, autókerék, fényszóró.** Generálj újra, vagy egyszerűsítsd a jelenetet: a kéz legyen zsebben vagy karba téve, az autó kerüljön a háttérbe (lásd a 4.2. lépés hibás példáit).
-- **Rosszak a méretarányok** (túl kicsi autó, túl nagy fej). Írd bele: „realistic size proportions”, és add meg, mi mihez képest mekkora, például „the car roof reaches her chest”.
-- **Kitalált logók és feliratok jelennek meg.** Írd a prompt végére még egyszer: „no text, no logos, no watermark”.
-
-**Mindig nézd át nagyítva a képet, mielőtt felhasználod.** Kicsiben szinte minden AI-kép jól néz ki. A hibák nagyítva derülnek ki: nézd meg sorban a kezeket és az ujjakat, az arcot és a szemeket, a kerekeket és a lámpákat, a feliratokat, és azt, hogy a tárgyak mérete arányos-e egymáshoz.
-
-**Tipp a teszt alapján:** ChatGPT-ben egy beszélgetésen belül a stílus „megmarad”. Amikor három stílusblokkos kép után egy rövid, stílusblokk nélküli promptot írtunk, az is festett, naplementés képet adott. Ez kényelmes, ha sorozatot készítesz. Ha viszont más stílust szeretnél, vagy tisztán akarod látni, mit tud egy prompt, nyiss új beszélgetést.
-
-**Tipp:** ha egy kép majdnem jó, ne kezdd elölről. A legtöbb generátorban ugyanabban a beszélgetésben kérhetsz módosítást: „Ugyanez, de a háttérben legyen naplemente, és a ruha legyen fehér.”
-
-Ha több képet szeretnél ugyanazzal a szereplővel, például egy egész sorozatot, az [egységes képi stílus egy sorozathoz](/promptok/egyseges-kepi-stilus-sorozathoz/) prompt és a [karakterlap több nézetből](/promptok/karakterlap-tobb-nezetbol/) prompt segít, hogy a szereplő minden képen ugyanúgy nézzen ki.
-
-## 8. Mire használhatod a képet?
-
-- **Saját profilképnek, baráti csoportba, szülinapi meghívóra:** nyugodtan, ha a fenti szabályokat betartottad (saját fotó vagy engedély, nincs logó, nincs játékszereplő).
-- **Közösségi médiában:** ha a kép valósághű embert ábrázol, a platformok egyre inkább elvárják az AI-címkét. Kapcsold be a platform saját jelölését. Erről az [AI-képek a marketingben](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/) útmutató ír részletesen.
-- **Üzleti célra, reklámban, termékeken:** itt légy óvatos. Bár a stílus nem védett, egy olyan kép, amely félreérthetően a játékra utal, a kiadó védjegyjogait sértheti. Kereskedelmi felhasználás előtt kérj jogi véleményt, és nézd meg a képgenerátor felhasználási feltételeit is.
+Ha sorozatot készítenél ugyanazzal a szereplővel, az [egységes képi stílus egy sorozathoz](/promptok/egyseges-kepi-stilus-sorozathoz/) prompt segít.
 
 ## Mire figyelj?
 
-- A stílust írd le, ne a játék nevét, szereplőit vagy logóját kérd. Így jobb eredményt kapsz, és nem sértesz jogot.
-- Minden képet nézz át nagyítva, mielőtt felhasználod: kezek, kerekek, lámpák, arányok, feliratok.
-- Más ember fotóját csak az engedélyével használd, gyerekfotót és hírességet pedig egyáltalán ne.
-- Ékezetes feliratot inkább utólag tegyél a képre, a generátorok ebben még gyakran hibáznak.
+- A stílust írd le, ne a játék nevét kérd. A prompt második feléhez ne nyúlj, csak a szereplőt és a háttér tárgyát cseréld.
+- Embert és autót ne tegyél egy képre, amíg nem megy biztosan külön-külön.
+- Minden képet nézz át nagyítva: kezek, szemek, kerekek, arányok, és hogy értelmes-e a jelenet.
+- Más ember fotóját csak az engedélyével használd, gyerekfotót és hírességet egyáltalán ne.
 - A szöveg nem jogi tanácsadás. Üzleti felhasználás előtt kérj szakmai véleményt.
