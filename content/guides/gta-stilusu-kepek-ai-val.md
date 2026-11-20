@@ -15,6 +15,8 @@ Az AI-képgenerátorokkal ez néhány perc alatt elkészül, de két buktatója 
 
 Ez az útmutató megmutatja, hogyan írd le **magát a stílust** úgy, hogy a generátor pontosan értse, és hogyan készíts saját, egyedi képet, amely a hangulatot hozza, de nem másolat.
 
+**Az útmutató összes képe a lent közölt promptokkal készült ChatGPT-ben, egyetlen próbálkozásra, utómunka nélkül.** Így pontosan látod, mire számíthatsz, ha bemásolod őket.
+
 ## 1. Mitől „GTA-s” egy kép?
 
 Mielőtt promptot írsz, érdemes szétszedni, mi adja ezt a hangulatot. Ha ezeket az elemeket egyenként leírod, a generátor sokkal jobban eltalálja, mint a játék nevéből.
@@ -93,6 +95,10 @@ trees and pastel art deco hotels behind her, golden hour.
 Low camera angle, three-quarter body shot, vertical 2:3.
 ```
 
+![Festett, erős kontúrú illusztráció: sötét, hullámos hajú nő napszemüveggel a fején, fehér trikóban, piros veterán kabriónak dőlve, mögötte pálmafák, pasztellszínű art deco szállodák és rózsaszín-lila naplemente](/assets/utmutatok/gta-portre.webp)
+
+*Ez lett belőle ChatGPT-ben, első próbálkozásra.* Jól látszik, mit hoz a stílusblokk: vastag fekete körvonal, kevés árnyéklépcső a bőrön és a trikón, telített naplemente, és a pálmák árnyéka a kocsi motorháztetőjén tükröződik. Az alacsony kameraállás miatt hat magazinborítónak.
+
 *Mit csinál az egyes rész:* a szereplő leírása konkrét, de kitalált személy. A helyszín a trópusi tengerparti várost adja. Az alacsony kameraállás a „hősies” borítóhatást hozza.
 
 ### 4.3. Második példa: autós jelenet
@@ -105,6 +111,10 @@ rain reflections in pink and teal.
 teal night lighting]
 Wide cinematic shot, horizontal 16:9.
 ```
+
+![Fekete izomautó driftel egy esős, éjszakai felüljárón, kerekei vizet fröcskölnek, mögötte rózsaszín és türkiz neonfényes felhőkarcolók és pálmafák](/assets/utmutatok/gta-autos-jelenet.webp)
+
+*Ez az autós jelenet, szintén első próbálkozásra.* Figyeld meg a rózsaszín és türkiz tükröződéseket a vizes aszfalton: ezt a „rain reflections in pink and teal” rész hozta. Egy apróság: a „no text” ellenére a hűtőrácson megjelent egy apró, olvashatatlan embléma. Ilyenkor ezt a részt egyszerűen kivágod, vagy újragenerálod.
 
 *Mit csinál:* az éjszakai változatban a naplemente helyett neonfény van. Ezt a stílusblokkban is át kell írni, különben a generátor összekeveri a kettőt.
 
@@ -123,7 +133,11 @@ a police helicopter over the skyline.
 Vertical 2:3.
 ```
 
-Ha a rács elcsúszik, vagy kevesebb panel jön ki, kérj kevesebbet (négyet 2 × 2-ben), vagy készítsd el a paneleket külön-külön, és rakd össze egy képszerkesztőben vagy Canvában.
+![Hat képkockából álló, képregényoldalszerű plakát fehér keretekkel: nő napszemüvegben egy jachton, férfi sporttáskával egy motel parkolójában, piros sportautó a tengerparti úton, neonfényes szórakozóhely bejárata, aligátor egy mocsárban naplementében, rendőrségi helikopter a felhőkarcolók fölött](/assets/utmutatok/gta-racsos-borito.webp)
+
+*A rácsos borító is elsőre sikerült, mind a hat panellel, a megadott sorrendben.* A színvilág minden panelen egységes maradt, mert a stílusblokk az egész képre vonatkozik. Ez a legnagyobb előnye annak, ha egyben kéred, és nem paneleként külön.
+
+Ha nálad mégis elcsúszik a rács, vagy kevesebb panel jön ki, kérj kevesebbet (négyet 2 × 2-ben), vagy készítsd el a paneleket külön-külön, és rakd össze egy képszerkesztőben vagy Canvában.
 
 ## 5. A saját fotódból
 
@@ -180,6 +194,8 @@ Ritkán jön ki elsőre tökéletes kép. A leggyakoribb gondok és a megoldásu
 - **Az arc nem hasonlít rád.** Kérj kisebb változtatást: előbb csak a stílust váltsd, és a hátteret egy második körben cseréld le.
 - **Furcsa kéz, ujjak, autókerék.** Generálj újra, vagy kérd, hogy a kéz legyen zsebben, a kormányon, vagy ne látsszon.
 - **Kitalált logók és feliratok jelennek meg.** Írd a prompt végére még egyszer: „no text, no logos, no watermark”.
+
+**Tipp a teszt alapján:** ChatGPT-ben ugyanazon a beszélgetésen belül a stílus „megmarad”. Amikor a három kép után egy rövid, stílusblokk nélküli promptot írtunk („a confident woman with wavy dark hair leaning against a red convertible on a beach boulevard”), az is ugyanilyen festett, naplementés képet adott. Ez kényelmes, ha egy sorozatot készítesz: elég az első képnél bemásolni a stílusblokkot. Ha viszont egy teljesen más stílusú képet szeretnél, nyiss új beszélgetést.
 
 **Tipp:** ha egy kép majdnem jó, ne kezdd elölről. A legtöbb generátorban ugyanabban a beszélgetésben kérhetsz módosítást: „Ugyanez, de a háttérben legyen naplemente, és a ruha legyen fehér.”
 
