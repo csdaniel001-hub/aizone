@@ -2199,7 +2199,7 @@ main:has(.gz-hero){counter-reset:sec 0}
 .hub-guide-steps a:hover,.hub-guide-steps a:focus-visible{border-color:var(--accent);color:var(--accent)}
 .hub-guide-card .k-btn{flex:0 0 auto;background:#EC5800;color:#fff;padding:0 1.3rem}
 .hub-guide-card:hover .k-btn{background:#FF6A14}
-main:has(.hub-hero){counter-reset:sec 1}
+main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec 2}
 .guide img{display:block;max-width:100%;height:auto;border-radius:0;border:1px solid var(--line-2);margin:1.2rem 0 .5rem}
 /* Főoldali rovatok: bal oldalt bevezető, jobb oldalt álló kártyák képernyőképpel */
 .hub-split{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,2.05fr);gap:1.4rem;align-items:stretch}
@@ -2826,3 +2826,4 @@ main:has(.hub-hero){counter-reset:sec 1}
 .topic-intro a{color:#EC5800}
 @media (max-width:900px){.topic-intro,.topic-in h1{max-width:none}.topic-in>.topic-slide{opacity:.3}}
 @media (max-width:560px){.topic-in h1{font-size:1.6rem}}
+.hub-feature{margin-top:4.6rem}

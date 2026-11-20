@@ -18,6 +18,28 @@ eleventyComputed:
   <p class="lead">{{ hub.lead }}</p>
 </header>
 
+{% set hf = [] %}{% for p in library.prompts %}{% if hf.length < 5 and p.example and ((hub.prompts and p.slug in hub.prompts) or (not hub.prompts and p.category in hub.cats)) %}{% set hf = (hf.push(p), hf) %}{% endif %}{% endfor %}
+{% if hf.length %}
+<section class="feature hub-feature" data-feature aria-label="Kiemelt promptok: {{ hub.title }}">
+  <p class="feature-tabline"><b>/ 02</b><span>Kiemelt prompt</span></p>
+  {% for p in hf %}
+  <div class="feature-in" data-slide{% if not loop.first %} hidden{% endif %}>
+    <div class="feature-bg" data-typer aria-hidden="true">{{ p.prompt | markPrompt | safe }}</div>
+    <script type="application/json" data-typer-data>{{ p.example | jsonScript | safe }}</script>
+    <h2><a href="{{ p.url }}">{{ p.title | nobreak | safe }}</a></h2>
+    <p class="feature-sum">{{ p.summary | clip(150) }}</p>
+    <p class="feature-by"><span>Kitöltés nélkül is másolható</span><a href="{{ p.cat.url }}">{{ p.cat.title }}</a></p>
+    <p class="feature-actions"><a class="feature-go" href="{{ p.url }}">Megnézem a promptot <i aria-hidden="true">→</i></a></p>
+  </div>
+  {% endfor %}
+  <div class="feature-nav" data-feature-nav hidden>
+    <button type="button" data-feature-prev aria-label="Előző kiemelt prompt">‹</button>
+    <div class="feature-dots">{% for p in hf %}<button type="button" data-feature-dot="{{ loop.index0 }}" aria-label="{{ loop.index }}. kiemelt prompt: {{ p.title }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+    <button type="button" data-feature-next aria-label="Következő kiemelt prompt">›</button>
+  </div>
+</section>
+{% endif %}
+
 {% if hub.guide %}{% for g in library.guides %}{% if g.slug == hub.guide %}
 <section class="section section--ruled hub-guide">
   <div class="section-head" data-label="Kezdd itt"><h2>A teljes útmutató, <span class="h-dim">lépésről lépésre</span></h2></div>
