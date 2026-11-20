@@ -1,0 +1,95 @@
+title: WordPress blokkminta (pattern) szavakból
+summary: 'Leírod, milyen szekciót szeretnél (például árazótáblát vagy ügyfélvéleményeket), és megkapod a WordPress blokkminta kódját, amit a témába tehetsz, vagy a szerkesztőbe beilleszthetsz.'
+category: honlapkeszites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- WordPress
+- blokkminta
+- pattern
+- weboldal
+- sablon
+published: '2026-11-20'
+published_at: "2026-11-20T12:41:00"
+updated: '2026-11-20'
+prompt: |
+  Készíts WordPress blokkmintát (block pattern), tapasztalt WordPress-témafejlesztőként.
+
+  Milyen szekció legyen, és mi kerüljön bele: [SZEKCIÓ]
+  A téma színeinek és betűméreteinek slugjai, ha vannak: [TÉMA]
+  Hova kerül: a téma patterns mappájába, vagy beillesztem a szerkesztőbe: [HASZNÁLAT]
+  A szöveg, amivel feltöltsem (ha nincs, írj valósághű magyar mintaszöveget): [SZÖVEG]
+
+  Ezt kérem:
+  1. A teljes kód. Ha a patterns mappába kerül, PHP-fájl a szükséges fejléccel (Title, Slug, Categories), alatta a blokkjelöléssel. Ha a szerkesztőbe illesztem, csak a blokkjelölés.
+  2. Csak a WordPress beépített blokkjait használd (group, columns, heading, paragraph, buttons, image), egyéni CSS nélkül.
+  3. A színeket és méreteket a téma slugjaival add meg, ne kódolt értékekkel.
+  4. Mobilon is jól mutasson: írd le, hogyan viselkednek az oszlopok kis kijelzőn.
+  5. Egy mondat arról, hova tegyem a fájlt, és hol jelenik meg a szerkesztőben.
+
+  Ellenőrizd, hogy minden nyitó blokkmegjegyzésnek van-e záró párja, mert különben a szerkesztő érvénytelennek jelzi a blokkot.
+example_input:
+- field: SZEKCIÓ
+  value: Háromoszlopos árazótábla csomagokkal (Alap, Vállalkozói, Prémium), mindegyik alatt gombbal
+- field: TÉMA
+  value: 'Színek: primary, accent, base, contrast. Betűméretek: small, medium, large, x-large'
+- field: HASZNÁLAT
+  value: A téma patterns mappájába
+- field: SZÖVEG
+  value: 'Alap: 25 000 Ft/hó, egyéni vállalkozóknak. Vállalkozói: 45 000 Ft/hó, kft-knek. Prémium: egyedi ár, bérszámfejtéssel.'
+example_tool: Claude
+example_output: |
+  **patterns/arazotabla.php**
+  ```php
+  <?php
+  /**
+   * Title: Árazótábla, három csomag
+   * Slug: konyveloiroda/arazotabla
+   * Categories: featured
+   */
+  ?>
+  <!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
+  <div class="wp-block-group alignwide">
+    <!-- wp:heading {"textAlign":"center"} -->
+    <h2 class="wp-block-heading has-text-align-center">Csomagjaink</h2>
+    <!-- /wp:heading -->
+    <!-- wp:columns -->
+    <div class="wp-block-columns">
+      <!-- wp:column {"backgroundColor":"base"} -->
+      <div class="wp-block-column has-base-background-color has-background">
+        <!-- wp:heading {"level":3} -->
+        <h3 class="wp-block-heading">Alap</h3>
+        <!-- /wp:heading -->
+        <!-- wp:paragraph {"fontSize":"x-large"} -->
+        <p class="has-x-large-font-size">25 000 Ft/hó</p>
+        <!-- /wp:paragraph -->
+        <!-- wp:paragraph -->
+        <p>Egyéni vállalkozóknak.</p>
+        <!-- /wp:paragraph -->
+      </div>
+      <!-- /wp:column -->
+    </div>
+    <!-- /wp:columns -->
+  </div>
+  <!-- /wp:group -->
+  ```
+  (A másik két oszlop ugyanígy épül fel; a gombok a Buttons blokkal kerülnek az oszlopok aljára.)
+
+  **4. Mobilon:** a Columns blokk alapból egymás alá rendezi az oszlopokat kis kijelzőn.
+
+  **5. Hol jelenik meg:** a fájl a téma patterns mappájába kerül, a szerkesztőben a Minták között, a Kiemelt kategóriában találod.
+why: |
+  A blokkminta újrahasználható szekció: egyszer elkészíted, utána bármelyik oldalon egy kattintással beszúrható. A prompt azért kér téma-slugokat kódolt színek helyett, mert így a minta automatikusan követi a téma színeit, ha később változtatsz rajtuk.
+
+  A záró blokkmegjegyzések ellenőrzése a leggyakoribb hibát szűri ki: egy hiányzó lezárás után a szerkesztő érvénytelen tartalmat jelez.
+pitfalls:
+- Mielőtt élő oldalra teszed, próbáld ki tesztoldalon: illeszd be a szerkesztőbe, és nézd meg, nem jelez-e érvénytelen blokkot.
+- Az árakat és a szolgáltatások leírását mindig a saját adataidra cseréld.
+- Ha a téma frissül, a patterns mappába tett saját fájlok elveszhetnek; saját témában vagy gyerektémában tárold őket.
+follow_ups:
+- Készíts ugyanilyen stílusú ügyfélvélemény-szekciót.
+- Írd át úgy, hogy a középső csomag ki legyen emelve.

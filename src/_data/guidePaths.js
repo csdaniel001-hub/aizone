@@ -53,7 +53,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'epits-ai-jal',
     title: 'Építs AI-jal',
     short: 'Nagyobb projektek Claude-dal: weboldal, keresőbarát felépítés, saját mesekönyv.',
-    guides: ['weblap-epitese-claude-dal', 'geo-ai-indexeles-webfejlesztoknek', 'mesekonyv-irasa-claude-dal'],
+    guides: ['weblap-epitese-claude-dal', 'wordpress-sablon-keszitese-ai-val', 'geo-ai-indexeles-webfejlesztoknek', 'mesekonyv-irasa-claude-dal'],
   },
   {
     slug: 'csalad-es-mindennapok',

@@ -1,0 +1,93 @@
+title: WordPress blokktéma tervezése theme.json-nal
+summary: 'A vállalkozásod arculatából WordPress blokktéma terve: színpaletta, betűk és térközök theme.json formában, a szükséges sablonok listája, és hogy mit állíts be az Oldalszerkesztőben.'
+category: honlapkeszites
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- WordPress
+- blokktéma
+- theme.json
+- weboldal
+- sablon
+published: '2026-11-20'
+published_at: "2026-11-20T12:40:00"
+updated: '2026-11-20'
+prompt: |
+  Tervezz WordPress blokktémát tapasztalt WordPress-témafejlesztőként.
+
+  A vállalkozás és a weboldal célja: [VÁLLALKOZÁS]
+  Az arculat: színek, betűtípusok, hangulat, ha van: [ARCULAT]
+  Milyen oldalak lesznek a honlapon: [OLDALAK]
+  Hogyan építem: kóddal, vagy az Oldalszerkesztőben a Create Block Theme bővítménnyel: [MÓDSZER]
+
+  Ezt kérem:
+  1. Színpaletta 5-7 színnel: név, slug, hexakód, és hogy mire való (háttér, szöveg, kiemelés). Ellenőrizd, hogy a szöveg és a háttér kontrasztja elég-e az olvashatósághoz.
+  2. Betűk: legfeljebb két család, szerepük, és egy betűméret-skála slugokkal.
+  3. Térközök és tartalomszélesség (contentSize, wideSize).
+  4. A theme.json fájl a fentiekkel, a jelenlegi sémaverzióval, kommentek nélkül, hogy beilleszthető legyen.
+  5. A szükséges sablonok és sablonrészek listája (például index, page, single, header, footer), egy mondattal, hogy mi kerül bele.
+  6. Ha az Oldalszerkesztőben építem: lépésről lépésre, mit hol állítsak be, és mikor exportáljam a témát.
+  7. Ellenőrzőlista az élesítés előtt.
+
+  Csak a WordPress dokumentációjában létező theme.json-beállítást használj. Ha valamiben bizonytalan vagy, jelezd.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Kisvárosi könyvelőiroda, a cél, hogy a vállalkozók ajánlatot kérjenek
+- field: ARCULAT
+  value: Sötétkék és meleg sárga logó, megbízható, de nem merev hangulat
+- field: OLDALAK
+  value: Kezdőlap, Szolgáltatások, Árak, Rólunk, Blog, Kapcsolat
+- field: MÓDSZER
+  value: Az Oldalszerkesztőben a Create Block Theme bővítménnyel, kódolni nem tudok
+example_tool: Claude
+example_output: |
+  **1. Színpaletta**
+
+  | Név | Slug | Hex | Szerep |
+  |---|---|---|---|
+  | Mélykék | primary | #1E3A5F | fejléc, gombok |
+  | Napsárga | accent | #F2B33D | kiemelés, ikonok |
+  | Papír | base | #FAF8F4 | háttér |
+  | Tinta | contrast | #1C1F24 | szöveg |
+  | Ködszürke | muted | #6B7280 | másodlagos szöveg |
+
+  A napsárga a papír háttéren szövegszínnek túl világos: csak ikonnak és háttérkiemelésnek használd, mélykék vagy tinta szöveggel.
+
+  **4. theme.json (részlet)**
+  ```json
+  {
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+      "color": {
+        "palette": [
+          { "slug": "primary", "color": "#1E3A5F", "name": "Mélykék" },
+          { "slug": "accent", "color": "#F2B33D", "name": "Napsárga" },
+          { "slug": "base", "color": "#FAF8F4", "name": "Papír" },
+          { "slug": "contrast", "color": "#1C1F24", "name": "Tinta" }
+        ]
+      },
+      "layout": { "contentSize": "720px", "wideSize": "1160px" }
+    },
+    "styles": {
+      "color": { "background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)" }
+    }
+  }
+  ```
+
+  **6. Az Oldalszerkesztőben:** Megjelenés, Szerkesztő, Stílusok. Itt add meg a színeket és a betűket. Utána a Create Block Theme bővítmény menüjében mentsd a változásokat a téma fájljaiba, végül exportáld a témát ZIP-fájlként.
+why: |
+  A WordPress-téma lelke ma a theme.json: ebben van a színpaletta, a betűk és a térközök, és ebből dolgozik a szerkesztő is. A prompt ezért először a tervezési döntéseket kéri, és csak utána a fájlt, a kontrasztellenőrzéssel együtt.
+
+  A módszer mezője azért kell, mert kódolni nem tudó felhasználónak az Oldalszerkesztős lépésekre van szüksége, nem kódra.
+pitfalls:
+- A témát először tesztoldalon próbáld ki, ne az élő honlapon, és előtte készíts mentést.
+- A theme.json sémája WordPress-verziónként változhat; ha a szerkesztő hibát jelez, másold vissza az AI-nak a hibaüzenetet.
+- Betűtípusnál ellenőrizd a licencet, és lehetőleg a saját tárhelyedről töltsd be.
+follow_ups:
+- Írd meg a header és a footer sablonrész blokkjelölését ehhez a témához.
+- Készíts egy második stílusváltozatot sötét háttérrel.
