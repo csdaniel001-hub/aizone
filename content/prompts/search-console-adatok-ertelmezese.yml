@@ -1,0 +1,77 @@
+title: Search Console-adatok értelmezése és teendők belőlük
+seo_title: Search Console-adatok értelmezése AI-jal
+summary: Exportáltad a Search Console adatait, de nem tudod, mit kezdj velük? Kapsz elemzést a lehetőségekről, a gyengülő oldalakról és egy rövid teendőlistát.
+category: seo
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Search Console
+- SEO
+- elemzés
+- kattintási arány
+- kulcsszavak
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts értelmezni a Google Search Console teljesítményadataimat.
+
+  Az export (lekérdezések vagy oldalak: kattintás, megjelenés, CTR, átlagos pozíció), két időszak, ha van: [ADATOK]
+  A webhely és a célja: [WEBHELY]
+  Mit szeretnék megtudni: [KÉRDÉS]
+
+  Kérem:
+  1. A legnagyobb lehetőségeket: sok megjelenés, de alacsony kattintási arány, vagy 5-15. hely körüli pozíció, ahol kis javítás sokat hozhat.
+  2. A gyengülő oldalakat vagy lekérdezéseket, ha két időszakot adtam meg.
+  3. Mi lehet a mögöttes ok (például a cím nem illik a kereséshez, vagy a találati oldalon más típusú tartalom van), feltételezésként.
+  4. Egy rövid, rangsorolt teendőlistát.
+
+  Csak a megadott számokból dolgozz, és mutasd meg, melyik sor alapján mondod. Az okokat feltételezésként fogalmazd meg. Ne ígérj helyezésjavulást.
+example_input:
+- field: ADATOK
+  value: 'Lekérdezés | Kattintás | Megjelenés | CTR | Pozíció
+
+    kovászos kenyér recept | 120 | 9500 | 1,3% | 7,8
+
+    kovász készítése | 340 | 4200 | 8,1% | 3,2
+
+    teljes kiőrlésű kenyér | 15 | 3100 | 0,5% | 14,5
+
+    kenyérsütő gép kenyér | 60 | 1800 | 3,3% | 6,1'
+- field: WEBHELY
+  value: Házi sütős blog.
+- field: KÉRDÉS
+  value: Mire figyeljek a következő hónapban?
+example_tool: Claude
+example_output: |
+  **Legnagyobb lehetőségek**
+  1. **„kovászos kenyér recept”:** 9500 megjelenés, de csak 1,3% kattintási arány a 7,8-as átlagos pozíción. Ez a legnagyobb lehetőség, mert sokan látják, de kevesen kattintanak.
+     *Feltételezés:* a cím vagy a leírás nem elég vonzó, vagy a találati oldalon más típusú tartalom (videó, képes recept) áll előtted.
+  2. **„teljes kiőrlésű kenyér”:** 3100 megjelenés a 14,5-es pozíción. A második oldal elején van, ahol kevesen kattintanak.
+     *Feltételezés:* lehet, hogy nincs erre a kifejezésre külön, jól felépített oldalad, vagy a meglévő nem válaszol a keresésre elég jól.
+
+  **Ami jól megy**
+  - **„kovász készítése”:** 8,1% kattintási arány a 3,2-es pozíción. Ezt az oldalt ne változtasd meg nagyon, de nézd meg, mi működik benne, és használd a többinél is.
+
+  **Gyengülés**
+  Csak egy időszakot adtál meg, ezért a gyengülést nem tudom megítélni. Ha két hónap adatát összeveted, látszik.
+
+  **Teendők, rangsorolva**
+  1. „kovászos kenyér recept”: nézd meg a találati oldalt, mi áll előtted, és írd át a title-t és a meta descriptiont. Ha mások képes, lépésenkénti receptet adnak, a tiédnél is legyen ez jól látható.
+  2. „teljes kiőrlésű kenyér”: nézd meg, van-e erre a témára külön, alapos oldalad. Ha nincs, vagy gyenge, frissítsd vagy írj egyet.
+  3. Egy hónap múlva nézd meg ugyanezeket a sorokat.
+
+  *A változtatások hatása nem azonnali, és nem garantált. A pozíció több tényezőtől függ.*
+why: |
+  A „sok megjelenés, alacsony kattintás” és a „második oldal eleje” a két leggyakoribb lehetőség a Search Console-adatokban, mert itt egy kis javítás is sokat hozhat. A sorok szerinti hivatkozás miatt a javaslatok ellenőrizhetők.
+
+  A feltételezések jelölése és a helyezés ígéretének tilalma azért fontos, mert az adatok csak a tüneteket mutatják, az okokat a találati oldal és a tartalom megnézése árulja el.
+pitfalls:
+- 'Az átlagos pozíció egy átlag: egy lekérdezésnél nagyon eltérő helyezések is lehetnek mögötte, főleg kevés adatnál.'
+- A kattintási arányt a találati oldal elemei (képek, videók, kiemelt válaszok) is befolyásolják. Mindig nézd meg magad a keresést.
+follow_ups:
+- Írj új title- és meta description-változatokat a „kovászos kenyér recept” oldalra.
+- Hogyan hasonlítsam össze két hónap adatait egy táblázatban?

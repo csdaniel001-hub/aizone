@@ -1,0 +1,96 @@
+title: Szövegként beírt és vegyes formátumú dátumok rendbetétele
+seo_title: Vegyes dátumformátumok javítása Excelben
+summary: A dátumok egy része balra igazodik, más része amerikai sorrendben van, és semmi nem rendezhető? Kapsz diagnózist, javító képleteket és egy ellenőrzési lépést.
+category: excel
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Excel
+- dátum
+- adattisztítás
+- szövegfüggvények
+- importálás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  A táblázatomban a dátumok vegyes formátumban vannak, és nem tudok velük számolni. Segíts rendbe tenni.
+
+  Néhány példa a dátumokra, ahogy most a cellákban vannak: [PÉLDÁK]
+  Honnan jöttek az adatok (export, kézi beírás, másik program): [FORRÁS]
+  Program, nyelv és területi beállítás: [PROGRAM]
+
+  Kérem:
+  1. Egy diagnózist: melyik példa valódi dátum, melyik szöveg, és melyiknél nem egyértelmű a nap és a hónap sorrendje.
+  2. Egy módszert, amivel ezt az egész oszlopra megnézhetem (például egy ellenőrző képlet).
+  3. Javító képleteket a szöveges dátumokra, a programom nyelvén, és mellé az angol függvényneveket.
+  4. Mit kezdjek a nem egyértelmű esetekkel (például 03/04/2026).
+  5. Hogyan ellenőrizzem a javítás után, hogy minden rendben van.
+
+  Ne találgass a nem egyértelmű dátumoknál: jelezd, hogy a forrás alapján kell eldönteni. Ha egy függvény neve nem biztos, jelezd.
+example_input:
+- field: PÉLDÁK
+  value: '2026.03.15.
+
+    2026-03-15
+
+    15/03/2026
+
+    03/04/2026
+
+    március 15, 2026
+
+    46096'
+- field: FORRÁS
+  value: Két különböző rendszerből exportált adat, és van, amit kézzel írtak be.
+- field: PROGRAM
+  value: Magyar Excel 365, magyar területi beállítás.
+example_tool: Claude
+example_output: |
+  **Diagnózis**
+  | Példa | Mi ez valószínűleg | Megjegyzés |
+  |---|---|---|
+  | 2026.03.15. | magyar beállításnál valószínűleg valódi dátum | ellenőrizd az igazítást |
+  | 2026-03-15 | valódi dátum vagy szöveg | ellenőrizni |
+  | 15/03/2026 | szöveg | nap/hónap/év, egyértelmű, mert nincs 15. hónap |
+  | 03/04/2026 | szöveg | **nem egyértelmű**: március 4. vagy április 3.? |
+  | március 15, 2026 | szöveg | |
+  | 46096 | valódi dátum, csak számként formázva | formázd dátumnak |
+
+  **Ellenőrzés az egész oszlopra**
+  Egy segédoszlopban:
+  ```
+  =SZÁM(A2)
+  ```
+  Angolul: `ISNUMBER`. Ha IGAZ, az Excel dátumként (számként) kezeli. Ha HAMIS, szöveg.
+
+  **Javítás**
+  - *nn/hh/éééé formátum (15/03/2026):*
+  ```
+  =DÁTUM(JOBB(A2;4); KÖZÉP(A2;4;2); BAL(A2;2))
+  ```
+  Angolul: `DATE`, `RIGHT`, `MID`, `LEFT`.
+  - *éééé-hh-nn, ha szöveg:* az **Adatok > Szövegből oszlopok** varázslóban az utolsó lépésnél dátumformátumként (ÉHN) is beolvasható.
+  - *„március 15, 2026”:* ezt a legbiztosabb kézzel vagy egy hónapnév-táblázattal átírni, mert a hónapnevek felismerése a nyelvi beállítástól függ.
+  *A függvényneveket a saját Exceledben ellenőrizd.*
+
+  **Nem egyértelmű esetek (03/04/2026)**
+  Nézd meg, melyik rendszerből jött a sor. Ha az a rendszer amerikai formátumot használ (hónap/nap), akkor március 4. Ha európait, április 3. Ha egy oszlopban vegyesen vannak, jelöld meg ezeket a sorokat, és a forrás alapján döntsd el. Ne alkalmazz rájuk egy képletet vakon.
+
+  **Ellenőrzés a javítás után**
+  1. A SZÁM ellenőrző oszlopban minden sor IGAZ legyen.
+  2. Rendezd a dátumokat növekvő sorrendbe: a legkorábbi és a legkésőbbi dátum legyen reális.
+  3. Nézz meg 5-10 sort kézzel a forrással összevetve, köztük a nem egyértelműeket is.
+why: |
+  A diagnózis az első lépés, mert a vegyes dátumoknál nem egy, hanem több különböző hiba van, és mindegyik más javítást kér. Az ellenőrző képlet az egész oszlopra megmutatja, hány sorban van gond.
+
+  A nem egyértelmű dátumok óvatos kezelése a legfontosabb rész: a nap és a hónap felcserélése csendes hiba, ami nem ad hibaüzenetet, de minden számítást elront.
+pitfalls:
+- 'Az importálás előtt állítsd be a forrás formátumát, ha lehet: sok gond megelőzhető, ha a dátumok már jó formátumban érkeznek.'
+- Egy javító képlet után az eredeti oszlopot ne töröld, amíg nem ellenőrizted a javítást.
+follow_ups:
+- Írj egy képletet, ami automatikusan felismeri a három leggyakoribb formátumot.
+- Hogyan állítsam be, hogy a CSV-importnál jól jöjjenek be a dátumok?

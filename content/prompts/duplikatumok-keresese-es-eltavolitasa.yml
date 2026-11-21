@@ -1,0 +1,84 @@
+title: Duplikátumok keresése és eltávolítása biztonságosan
+seo_title: Duplikátumok keresése és eltávolítása Excelben
+summary: Ugyanaz az ügyfél háromszor szerepel a listában, kicsit másképp írva? Kapsz módszert a pontos és a „majdnem” egyezések megtalálására, mielőtt bármit törölnél.
+category: excel
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Excel
+- duplikátum
+- adattisztítás
+- ismétlődések
+- Google Táblázatok
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Duplikátumok vannak a táblázatomban, segíts megtalálni és rendbe tenni őket.
+
+  A táblázat (oszlopok, hány sor, mi az, ami egy sort egyedivé tesz): [TÁBLÁZAT]
+  Néhány példa a duplikátumokra (kitalált vagy anonimizált adatokkal): [PÉLDÁK]
+  Program és nyelv: [PROGRAM]
+
+  Kérem:
+  1. Egy lépést, amivel először csak megjelölöm a duplikátumokat, törlés nélkül.
+  2. Módszert a pontos egyezésekre (például feltételes formázás vagy képlet), a programom nyelvén, és mellé az angol függvénynevet.
+  3. Módszert a „majdnem” egyezésekre (eltérő kis- és nagybetű, szóköz, ékezet), például egy tisztított segédoszloppal.
+  4. Hogyan döntsem el, melyik sort tartsam meg, ha két sor eltérő adatot tartalmaz.
+  5. A törlést csak a végén, és egy mentés után.
+
+  Ha egy menü vagy függvény neve verziófüggő, jelezd. Ne javasolj olyan lépést, ami visszavonhatatlanul töröl, figyelmeztetés nélkül.
+example_input:
+- field: TÁBLÁZAT
+  value: 'Ügyféllista, kb. 2000 sor: név, e-mail, telefon, város, utolsó vásárlás dátuma. Egy ügyfelet az e-mail-cím azonosít.'
+- field: PÉLDÁK
+  value: 'kiss.anna@pelda.hu | Kiss Anna | Budapest
+
+    Kiss.Anna@pelda.hu | Kiss Anna | Budapest
+
+    kiss.anna@pelda.hu  | Kiss A. | Bp.'
+- field: PROGRAM
+  value: Magyar nyelvű Excel 365.
+example_tool: Claude
+example_output: |
+  **1. Először: mentés és jelölés**
+  Készíts egy másolatot a munkafüzetről. Minden további lépést előbb jelöléssel csinálj, ne törléssel.
+
+  **2. Tisztított segédoszlop**
+  A példáidban a különbség a kis- és nagybetű és egy felesleges szóköz. Készíts egy új oszlopot (például G), amiben az e-mail tisztított változata van:
+  ```
+  =KISBETŰ(KIMETSZ(B2))
+  ```
+  Angolul: `LOWER`, `TRIM`. Így a „Kiss.Anna@pelda.hu” és a „kiss.anna@pelda.hu ” is ugyanaz lesz. *A függvénynevet a saját Exceledben ellenőrizd a Függvény beszúrása ablakban.*
+
+  **3. Hányszor szerepel?**
+  Egy másik segédoszlopban (H):
+  ```
+  =DARABTELI($G$2:$G$2001; G2)
+  ```
+  Angolul: `COUNTIF`. Ahol ez 1-nél nagyobb, ott duplikátum van.
+
+  **4. Kiemelés**
+  A H oszlopra szűrve láthatod az összes duplikátumot. Rendezd a G oszlop szerint, hogy az azonos e-mailek egymás alá kerüljenek.
+
+  **5. Melyiket tartsd meg?**
+  Ha két sor eltér (például az egyikben „Bp.”, a másikban „Budapest”):
+  - Tartsd meg azt, amelyiknek a legfrissebb az utolsó vásárlás dátuma.
+  - A hiányzó adatokat (például telefon) egészítsd ki a másik sorból, mielőtt törlöd.
+  - Ha nem egyértelmű, jelöld meg kézi ellenőrzésre.
+
+  **6. Törlés a végén**
+  Ha minden duplikátumot átnéztél, a megmaradó sorokból készíthetsz tiszta listát. Az **Adatok > Ismétlődések eltávolítása** menü (angolul: Remove Duplicates) gyors, de a tisztított G oszlop alapján futtasd, és csak a mentés után. Ez a lépés a megjelölt sorokat azonnal törli.
+why: |
+  A jelölés és a mentés a törlés előtt a legfontosabb biztonsági lépés: egy duplikátum eltávolítása után nehéz visszahozni, ha kiderül, hogy a két sor mégis más volt. A tisztított segédoszlop azért kell, mert a valódi listákban a duplikátumok ritkán pontosan egyformák.
+
+  A „melyiket tartsd meg” szabályok azért fontosak, mert a duplikátumok gyakran részben eltérő adatot tartalmaznak, és rossz választásnál értékes információ veszhet el.
+pitfalls:
+- Személyes adatot tartalmazó listát ne másolj be AI-eszközbe. A módszerhez kitalált, hasonló szerkezetű példák elegendőek.
+- 'A név szerinti egyezés nem elég biztos: két különböző embernek is lehet ugyanaz a neve. Mindig egy egyedi azonosító (itt az e-mail) legyen az alap.'
+follow_ups:
+- Hogyan kezeljem, ha egy ügyfél két különböző e-mail-címmel szerepel?
+- Írd meg ugyanezt Google Táblázatokra.
