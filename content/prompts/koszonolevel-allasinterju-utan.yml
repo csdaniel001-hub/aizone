@@ -1,0 +1,80 @@
+title: Köszönőlevél állásinterjú után
+seo_title: 'Köszönőlevél állásinterjú után: rövid e-mail'
+summary: Jól ment az interjú, és küldenél egy rövid, emlékezetes köszönőlevelet? Kapsz egy személyes, konkrét levelet, ami a beszélgetés egy részletére épül.
+category: allaskereses
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- állásinterjú
+- köszönőlevél
+- utánkövetés
+- e-mail
+- jelentkezés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj rövid köszönőlevelet egy állásinterjú utánra.
+
+  A pozíció és a cég: [POZÍCIÓ]
+  Kivel beszéltem: [KIVEL]
+  Egy-két konkrét dolog, ami szóba került, és ami érdekes volt: [RÉSZLETEK]
+  Ha volt olyan, amit nem mondtam el jól, vagy kiegészítenék: [KIEGÉSZÍTÉS]
+
+  A levél:
+  - legyen rövid, legfeljebb 120 szó,
+  - egy konkrét részletre utaljon a beszélgetésből,
+  - ha van kiegészítés, egy mondatban tartalmazza,
+  - ne kérdezze, mikor döntenek, ha erről már volt szó.
+
+  Adj két változatot: egy tegeződőt és egy magázódót. Ne legyen benne túlzó lelkesedés vagy hízelgés.
+example_input:
+- field: POZÍCIÓ
+  value: Projektkoordinátor egy rendezvényszervező cégnél.
+- field: KIVEL
+  value: A projektvezetővel, Annával és a HR-es kollégával.
+- field: RÉSZLETEK
+  value: Anna mesélt egy fesztiválról, ahol az eső miatt egy nap alatt kellett mindent áthelyezni. Erre én is a saját esetemmel válaszoltam.
+- field: KIEGÉSZÍTÉS
+  value: Arra a kérdésre, hogy milyen eszközt használok a projektkövetéshez, csak az Excelt mondtam, pedig a Trellót is használtam.
+example_tool: Claude
+example_output: |
+  **Tegeződő változat**
+  Tárgy: Köszönöm a mai beszélgetést
+
+  Szia Anna!
+
+  Köszönöm a mai beszélgetést. Nagyon tetszett a fesztiválos történeted, amikor az eső miatt egy nap alatt kellett mindent áthelyezni. Pont az ilyen helyzetek miatt vonz ez a munka.
+
+  Egy dolgot kiegészítenék: a projektkövetéshez nemcsak Excelt, hanem Trellót is használtam az előző munkahelyemen.
+
+  Köszönöm még egyszer a lehetőséget, és szívesen dolgoznék veletek.
+
+  [Név]
+
+  **Magázódó változat**
+  Tárgy: Köszönöm a mai beszélgetést
+
+  Kedves Anna!
+
+  Köszönöm a mai beszélgetést. Különösen érdekes volt a fesztiválos eset, amikor az eső miatt egy nap alatt kellett mindent áthelyezni. Pont az ilyen helyzetek miatt vonz ez a munka.
+
+  Egy dolgot kiegészítenék: a projektkövetéshez nemcsak Excelt, hanem Trellót is használtam az előző munkahelyemen.
+
+  Köszönöm még egyszer a lehetőséget.
+
+  Üdvözlettel:
+  [Név]
+why: |
+  A beszélgetésből vett konkrét részlet azért fontos, mert megmutatja, hogy figyeltél, és a levél nem egy sablon. A kiegészítés egy mondatban lehetőséget ad egy kihagyott információ pótlására, anélkül, hogy egy újabb interjút kérnél.
+
+  A túlzó lelkesedés és a hízelgés tilalma miatt a levél profi marad, és nem kelt kínos érzést a címzettben.
+pitfalls:
+- A levelet még aznap vagy másnap küldd el. Egy hét múlva már keveset ér.
+- Ha több emberrel beszéltél, elég a fő interjúztatónak írni, a HR-est másolatban teheted.
+follow_ups:
+- Írj egy rövid levelet, ha két hét múlva sem jön válasz.
+- Hogyan válaszoljak, ha visszahívnak egy második körre?

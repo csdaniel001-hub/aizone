@@ -1,0 +1,68 @@
+title: Sorozat ajánlása egy barátnak, spoiler nélkül
+seo_title: 'Sorozat ajánlása barátnak: spoilermentes pitch'
+summary: Imádsz egy sorozatot, és szeretnéd, ha a barátod is megnézné, de nem akarod lelőni a poént? Kapsz egy rövid, személyre szabott, spoilermentes ajánlót.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- sorozatajánló
+- spoiler
+- barátok
+- üzenet
+- streaming
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék egy sorozatot ajánlani egy barátomnak úgy, hogy kedvet kapjon hozzá, de ne áruljak el semmit.
+
+  A sorozat: [SOROZAT]
+  Mit szeretek benne (a saját szavaimmal): [AMIT SZERETEK]
+  A barátom ízlése (mit szeret, mit nem): [BARÁT]
+  Hol látom, hogy elakadhat (például lassú kezdés): [ELAKADÁS]
+
+  Kérem:
+  1. Egy rövid üzenetet (legfeljebb 80 szó), amit elküldhetek neki, a saját hangomon.
+  2. Egy mondatot arról, miért pont neki fog tetszeni, az ízlése alapján.
+  3. Ha van lassú kezdés vagy nehéz rész, egy spoilermentes „tarts ki” tanácsot (például hány részig).
+  4. Mit ne mondjak róla, mert már az is elárulna valamit.
+
+  Semmilyen cselekményfordulatot ne írj le. Ha egy részlet már spoilernek számíthat, hagyd ki. Ha a sorozat részleteiben (hány rész, hol érhető el) nem vagy biztos, jelezd.
+example_input:
+- field: SOROZAT
+  value: Severance (Végkielégítés)
+- field: AMIT SZERETEK
+  value: A rejtély, a furcsa irodai hangulat, és hogy minden résszel kicsit többet értesz.
+- field: BARÁT
+  value: Szereti a rejtélyes sorozatokat és a fekete humort, de unja, ha valami lassan indul.
+- field: ELAKADÁS
+  value: Az első rész szerintem lassú, és furcsa.
+example_tool: Claude
+example_output: |
+  **Üzenet**
+  Szia! Muszáj megnézned a Severance-t. Egy irodáról szól, ahol minden olyan furcsa, hogy az első részben még nem is érted, mi történik, és pont ez a jó benne. Rejtélyes, sokszor sötéten vicces, és minden résszel kicsit többet értesz. Az első rész lassú, de adj neki legalább két-három részt, utána nem fogod tudni abbahagyni.
+
+  **Miért neked**
+  A rejtély és a fekete humor pont a te ízlésed, és itt a kettő együtt van.
+
+  **Tarts ki**
+  Az első egy-két rész inkább hangulatot épít. Ha a harmadik rész után sem köt le, akkor tényleg nem a te sorozatod.
+
+  **Mit ne mondj**
+  - Ne mondd el, mi a cég és a munka lényege, az első rész egyik élménye, hogy ezt fokozatosan érted meg.
+  - Ne mondd meg, mi történik az évad végén, és azt se, hogy „a vége nagyon durva”, mert az is elvárást kelt.
+
+  *Hogy a sorozat hol érhető el most Magyarországon, nézd meg a streamingszolgáltatónál, mert ez változhat.*
+why: |
+  A barát ízlésére szabott üzenet azért működik, mert nem egy általános ajánló, hanem azt mondja el, miért pont neki tetszene. A „tarts ki” tanács a legfontosabb, ha a sorozat lassan indul: sok jó sorozatot az első rész után feladnak.
+
+  A „mit ne mondj” lista azért hasznos, mert gyakran már egy lelkes megjegyzés is elárul valamit, ami elrontja az élményt.
+pitfalls:
+- Ne küldj több üzenetet, ha nem kezdi el rögtön. Egy jó ajánlás akkor is hat, ha hetekkel később nézi meg.
+- Ha a barátod elkezdte, ne kérdezd minden nap, hol tart. Hagyd, hogy ő meséljen.
+follow_ups:
+- Írj ugyanilyen ajánlót egy könyvsorozathoz.
+- Ha megnézte az első évadot, milyen kérdésekkel indítsunk egy beszélgetést, spoiler nélkül annak, aki még nem nézte?

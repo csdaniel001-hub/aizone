@@ -1,0 +1,78 @@
+title: 'Csapatszintű évértékelés: eredmények, tanulságok, jövő év'
+seo_title: 'Csapat évértékelése: eredmények és tanulságok'
+summary: Év vége, és szeretnéd a csapattal közösen átnézni, mi sikerült és mi nem. Kapsz egy közös értékelő alkalmat, összefoglalót és a jövő évi fókuszokat.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- évértékelés
+- csapat
+- retrospektív
+- célkitűzés
+- vezetés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék a csapattal közösen visszatekinteni az évre. Segíts megtervezni.
+
+  A csapat (létszám, terület): [CSAPAT]
+  Az év fő eseményei, eredményei és nehézségei, amennyit tudok: [ÉV]
+  Az év elején kitűzött célok, ha voltak: [CÉLOK]
+  Mennyi időnk van rá: [IDŐ]
+
+  Kérem:
+  1. Egy közös értékelő alkalom menetét: hogyan gyűjtsük össze a sikereket, a nehézségeket és a tanulságokat, úgy, hogy mindenki szóhoz jusson.
+  2. Egy összefoglaló vázat az év végére: célok és eredmények, a három legfontosabb siker, a három legfontosabb tanulság, köszönetek.
+  3. Javaslatot a jövő évi 2-3 fókuszra a tanulságok alapján, de úgy, hogy azokat a csapat döntse el.
+
+  A célok teljesülését csak a megadott adatokból értékeld. Ha egy célnál nincs adat, jelöld. Ne nevezz meg egyéni hibásokat.
+example_input:
+- field: CSAPAT
+  value: 8 fős webfejlesztő csapat egy közepes cégnél.
+- field: ÉV
+  value: Kiadtuk az új webshopot, két hónap késéssel. Bevezettük a kódáttekintést. Két kolléga elment, egy új jött. Volt egy nagyobb leállás májusban.
+- field: CÉLOK
+  value: 1. Új webshop júniusig. 2. Tesztlefedettség 60%-ra. 3. Kevesebb hétvégi ügyelet.
+- field: IDŐ
+  value: Egy 90 perces alkalom decemberben.
+example_tool: Claude
+example_output: |
+  **Az alkalom menete (90 perc)**
+  1. **Nyitás (10 perc):** a cél: nem hibást keresünk, hanem tanulunk az évből.
+  2. **Idővonal (15 perc):** egy közös táblán vagy falon a hónapok. Mindenki felragaszt cetliket: mi történt, ami fontos volt neki.
+  3. **Sikerek (15 perc):** mindenki ír két dolgot, amire büszke. Csoportosítás.
+  4. **Nehézségek (20 perc):** mi volt nehéz, és miért. A májusi leállás és a csúszás itt kerülhet elő, rendszerszinten, nem személyekre.
+  5. **Tanulságok (15 perc):** mit csinálnánk másképp? Három legfontosabb kiválasztása szavazással.
+  6. **Jövő év (10 perc):** a tanulságokból 2-3 fókusz, közösen.
+  7. **Köszönetek (5 perc).**
+
+  **Összefoglaló váz**
+  *Célok és eredmények*
+  | Cél | Eredmény |
+  |---|---|
+  | Új webshop júniusig | Elkészült, két hónap késéssel |
+  | Tesztlefedettség 60% | *nincs adat, ellenőrizni* |
+  | Kevesebb hétvégi ügyelet | *nincs adat, ellenőrizni* |
+
+  *Siker:* [a csapat szavazása alapján]
+  *Tanulság:* [a csapat szavazása alapján]
+  *Köszönet:* a távozó két kollégának is, és az újnak a beilleszkedésért.
+
+  **Lehetséges fókuszok (a csapat döntse el)**
+  - Reálisabb határidők és korábbi jelzés, ha csúszás várható (a webshop késése alapján).
+  - Az ügyelet terhének csökkentése (ha az adatok ezt mutatják).
+  - [...]
+why: |
+  A közös idővonal azért működik, mert mindenki a saját emlékeivel járul hozzá, és kiderül, mi volt fontos a csapatnak, nem csak a vezetőnek. A sikerek előbb jönnek, mint a nehézségek, ami megkönnyíti az őszinte beszélgetést.
+
+  A célok adat nélküli értékelésének tilalma és a hibások megnevezésének kerülése azért fontos, mert egy évértékelés akkor ér valamit, ha pontos és biztonságos, és nem vádaskodás.
+pitfalls:
+- Ha volt egy nagyobb kudarc, mint a leállás, és már készült róla elemzés, hivatkozz rá, ne kezdjétek újra.
+- A jövő évi fókuszokat ne te döntsd el előre. Ha a csapat érzi, hogy a válasz már megvan, nem fog őszintén beszélni.
+follow_ups:
+- Írj egy rövid év végi köszönő levelet a csapatnak az összefoglaló alapján.
+- Hogyan mérjük jövőre a kiválasztott fókuszokat?

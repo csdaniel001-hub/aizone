@@ -1,0 +1,81 @@
+title: Gyakornoki jelentkezés pályakezdőként, tapasztalat nélkül
+seo_title: 'Gyakornoki jelentkezés pályakezdőként: levél és CV'
+summary: Nincs munkatapasztalatod, de van egyetemi projekted, önkéntes munkád vagy hobbid? Ezekből kapsz erős bemutatkozó levelet és önéletrajzpontokat, túlzás nélkül.
+category: allaskereses
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- gyakornok
+- pályakezdő
+- motivációs levél
+- önéletrajz
+- egyetem
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Gyakornoki helyre jelentkeznék, de még nincs munkatapasztalatom. Segíts.
+
+  A hirdetés vagy a cég és a pozíció: [HIRDETÉS]
+  Amit eddig csináltam (tanulmányok, projektek, önkéntes munka, diákmunka, hobbi): [TAPASZTALAT]
+  Miért érdekel ez a hely: [MOTIVÁCIÓ]
+
+  Kérem:
+  1. Válaszd ki a tapasztalataim közül azt a 3-4 dolgot, ami ehhez a pozícióhoz a legjobban kapcsolódik, és mondd meg, miért.
+  2. Írj belőlük önéletrajzpontokat, igével kezdve, eredménnyel, ahol van.
+  3. Írj egy rövid bemutatkozó levelet (legfeljebb 200 szó), ami a motivációmmal kezd, és a tapasztalataimat a pozícióhoz köti.
+  4. Mondd meg, mire készüljek, ha az interjún a tapasztalat hiányára kérdeznek.
+
+  Ne nagyítsd fel, amit csináltam. Egy egyetemi csoportmunkát ne írj „projektvezetésnek”, ha nem én vezettem. Ha egy eredmény hiányzik, kérdezz rá.
+example_input:
+- field: HIRDETÉS
+  value: 'Marketing gyakornok egy hazai kozmetikai webshopnál. Elvárás: közösségi média ismerete, jó íráskészség, Excel alapok.'
+- field: TAPASZTALAT
+  value: '- Kommunikáció szakos hallgató, 3. év.
+
+    - Egyetemi csoportprojektben egy kitalált márka kampányát terveztük, én írtam a posztokat.
+
+    - Egy éve önkéntesként kezelem egy állatmenhely Instagram-oldalát, kb. 3000 követő.
+
+    - Nyáron egy fagyizóban dolgoztam.'
+- field: MOTIVÁCIÓ
+  value: Érdekel a kozmetika, és szeretném látni, hogyan működik egy webshop marketingje a valóságban.
+example_tool: Claude
+example_output: |
+  **A legfontosabbak ehhez a pozícióhoz**
+  1. **Az állatmenhely Instagram-oldala.** Ez a legerősebb, mert valódi, folyamatos közösségimédia-munka. *Kérdés:* tudsz számot mondani? Mennyivel nőtt a követők száma, vagy volt-e egy poszt, ami különösen jól ment?
+  2. **Az egyetemi kampányprojekt.** A posztok írása a jó íráskészséget mutatja.
+  3. **A fagyizó.** Vevőkkel való kapcsolat, megbízhatóság. Röviden, de érdemes szerepeltetni.
+  4. *Excel:* nem szerepel a tapasztalataidban. Ha használtál valamire (beadandó, menhelyi nyilvántartás), írd meg.
+
+  **Önéletrajzpontok**
+  - *Állatmenhely, önkéntes közösségimédia-kezelő (2025-től):* Kezelem a menhely Instagram-oldalát (kb. 3000 követő), heti [X] posztot és sztorit készítek. [Eredmény, ha van]
+  - *Egyetemi kampányprojekt:* Megírtam egy kitalált márka kampányának közösségimédia-posztjait egy négyfős csoportban.
+  - *Fagyizó, nyári munka:* Vendégek kiszolgálása csúcsidőben.
+
+  **Bemutatkozó levél**
+  Kedves [Név]!
+
+  Évek óta érdekel a kozmetika, és szeretném megtapasztalni, hogyan működik egy webshop marketingje a valóságban. Ezért jelentkezem a marketing gyakornoki pozícióra.
+
+  Egy éve önkéntesként kezelem egy állatmenhely Instagram-oldalát, amelynek kb. 3000 követője van. Itt tanultam meg, hogyan lehet rendszeresen olyan tartalmat készíteni, ami egy közösséget megszólít. Az egyetemen egy kampányprojektben én írtam a posztokat, és a kommunikáció szakon a jó írás az alapok része.
+
+  Szívesen tanulok, és a webshopotok marketingjéből is szeretnék minél többet megérteni. Örülnék egy beszélgetésnek.
+
+  [Név]
+
+  **Ha a tapasztalatra kérdeznek**
+  „Munkahelyi tapasztalatom még nincs, de a menhely oldalát egy éve önállóan kezelem, és ott [eredmény] tanultam meg. Ezt szeretném egy valódi webshopnál továbbvinni.”
+why: |
+  A tapasztalatok kiválasztása és a pozícióhoz kötése azért fontos, mert pályakezdőként nem a munkatapasztalat mennyisége, hanem a kapcsolódó, valódi tevékenységek mutatják meg, mire vagy képes. A rákérdezés a számokra segít, hogy egy önkéntes munka is mérhető eredményként jelenjen meg.
+
+  A felnagyítás tilalma azért kell, mert egy gyakornoki interjún a kérdező könnyen rákérdez a részletekre, és egy túlzás azonnal kiderül.
+pitfalls:
+- Ha a menhely oldalának adatait említed, nézd meg, nem bizalmas-e, és ha kell, kérdezd meg a menhelyet.
+- A levelet mindig szabd az adott céghez. Egy általános levél pályakezdőként még inkább hátrány.
+follow_ups:
+- Készíts nekem 5 valószínű interjúkérdést erre a pozícióra.
+- Hogyan mutassam be a menhelyi Instagram-munkámat egy portfólióban?

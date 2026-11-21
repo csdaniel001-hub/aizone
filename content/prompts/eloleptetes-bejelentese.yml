@@ -1,0 +1,76 @@
+title: Előléptetés bejelentése a csapatnak
+seo_title: Előléptetés bejelentése a csapatnak
+summary: Valaki a csapatból vezető lesz, akár a korábbi kollégái vezetője. Kapsz bejelentési sorrendet, egy rövid szöveget és tanácsot azoknak, akik szintén pályáztak.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- előléptetés
+- bejelentés
+- csapat
+- vezetés
+- belső kommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Előléptetést kell bejelentenem a csapatnak. Segíts felkészülni.
+
+  Kit léptetünk elő, milyen szerepbe, mikortól: [ELŐLÉPTETÉS]
+  Miért ő (amit nyilvánosan elmondhatunk): [OK]
+  Ki pályázott még, vagy kinek fájhat a döntés: [ÉRINTETTEK]
+  Mi változik a csapatnak (kinek jelentenek, ki mit csinál): [VÁLTOZÁS]
+
+  Kérem:
+  1. A bejelentés sorrendjét: kivel beszéljek előbb négyszemközt, és mikor jön a csapat.
+  2. Egy rövid bejelentő szöveget a csapatmegbeszélésre vagy e-mailbe, legfeljebb 150 szóban.
+  3. Egy beszélgetési vázat azokkal, akik szintén pályáztak, és nem ők kapták meg.
+  4. Néhány tanácsot az előléptetett kollégának az első hetekre, ha a korábbi kollégái vezetője lesz.
+
+  Ne tegyél a szövegbe olyan értékelést a többiekről, ami összehasonlításnak hathat. Ne ígérj a nem nyerteseknek semmit, amit nem adtam meg.
+example_input:
+- field: ELŐLÉPTETÉS
+  value: Szabó Lilla január 1-től a hatfős támogatási csapat vezetője lesz.
+- field: OK
+  value: Három éve a csapat tagja, ő vezette a tavaszi rendszerváltást, és ő tanította be az új kollégákat.
+- field: ÉRINTETTEK
+  value: Egy másik csapattag, Gábor is pályázott. Ő régebb óta van a cégnél.
+- field: VÁLTOZÁS
+  value: A csapat januártól Lillának jelent, eddig nekem jelentettek. Lilla a saját munkája egy részét átadja.
+example_tool: Claude
+example_output: |
+  **Sorrend**
+  1. **Gábor, négyszemközt, a bejelentés előtt** (lehetőleg egy-két nappal előtte, de legkésőbb aznap reggel). Ne a csapatmegbeszélésen tudja meg.
+  2. **Lilla:** egyeztessétek, mit mondtok, és hogyan mutatkozik be új szerepben.
+  3. **A csapat:** egy rövid megbeszélésen, és utána e-mailben.
+
+  **Bejelentés**
+  „Szeretnék bejelenteni egy változást: január 1-től Szabó Lilla lesz a támogatási csapat vezetője.
+
+  Lilla három éve dolgozik velünk. Ő vezette a tavaszi rendszerváltást, és az új kollégák közül többeket ő tanított be. Januártól a csapat neki jelent, én pedig továbbra is elérhető vagyok mindenkinek.
+
+  A következő hetekben Lilla mindenkivel leül egyénileg. Kérlek, támogassátok őt az új szerepben. Gratulálok, Lilla!”
+
+  **Beszélgetés Gáborral**
+  - *Nyitás:* „Szeretném, ha tőlem tudnád meg előbb: a vezetői pozícióra Lillát választottuk.”
+  - *Indoklás röviden, tényszerűen:* mi alapján döntöttetek, összehasonlítás nélkül.
+  - *Meghallgatás:* „Tudom, hogy ez csalódás. Mit gondolsz róla?” Hagyj időt.
+  - *A jövő:* „Szeretném, ha beszélnénk arról, mi a következő lépés neked.” *(Csak olyat ígérj, amit valóban meg tudsz adni.)*
+
+  **Tanácsok Lillának**
+  - Az első hetekben főleg kérdezz és figyelj, ne változtass rögtön.
+  - Gáborral is ülj le, ugyanúgy, mint a többiekkel. Ismerd el a tapasztalatát.
+  - A korábbi közvetlen viszonyok megmaradhatnak, de a döntéseket átláthatóan hozd meg, hogy senki ne érezze, hogy valaki előnyben van.
+why: |
+  A sorrend azért kulcsfontosságú, mert aki szintén pályázott, annak nagyon rosszul esik, ha a csapattal együtt tudja meg a döntést. A négyszemközti beszélgetés megadja a lehetőséget a csalódás feldolgozására, és megőrzi a bizalmat.
+
+  Az összehasonlítás tilalma azért kell, mert egy nyilvános bejelentésben bármilyen utalás a többiekre sértő lehet, és rontja a csapat légkörét.
+pitfalls:
+- A döntés indoklásánál maradj a tényeknél, és ne mondj semmit, ami a többiek gyengeségére utal.
+- Ha a döntés munkaszerződés-módosítással jár, előbb a HR-rel egyeztesd a részleteket és az időzítést.
+follow_ups:
+- Írj egy 30 napos tervet Lillának az új szerepére.
+- Mit tegyek, ha Gábor a beszélgetés után felmondással fenyeget?

@@ -1,0 +1,80 @@
+title: Távmunkás vagy hibrid csapat együttműködési megállapodása
+seo_title: 'Távmunkás csapat szabályai: együttműködési megállapodás'
+summary: Ki mikor elérhető, hol kérdezünk, mikor kell kamera? Kapsz egy közösen kitölthető megállapodásvázat, amely a csapat valós gondjaira épül.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- távmunka
+- hibrid munka
+- csapatszabályok
+- kommunikáció
+- együttműködés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Távmunkás vagy hibrid csapatunk van. Segíts közös együttműködési megállapodást készíteni.
+
+  A csapat (létszám, hol dolgoznak, időzónák, munkarend): [CSAPAT]
+  Milyen eszközöket használunk (chat, e-mail, videóhívás, projektkezelő): [ESZKÖZÖK]
+  Mi okoz most gondot: [GONDOK]
+
+  Kérem:
+  1. Egy megállapodásvázat témánként: elérhetőség, melyik csatornát mire használjuk, válaszidők, megbeszélések, dokumentálás, döntéshozatal, sürgős esetek.
+  2. Mindegyik témánál egy javaslatot, a gondjaink alapján, és egy kérdést, amit a csapatnak közösen kell eldöntenie.
+  3. Egy javaslatot, hogyan fogadjuk el közösen, és mikor nézzük át.
+
+  Ne írj elő munkajogi szabályt (munkaidő, túlóra). Ezek a munkaszerződés és a cég szabályzatának részei. Jelezd, ha egy téma ide tartozik.
+example_input:
+- field: CSAPAT
+  value: 9 fő, ebből 4 teljesen távmunkában, más városokban. A többiek heti két napot járnak be. Egy időzóna.
+- field: ESZKÖZÖK
+  value: Teams chat és videóhívás, e-mail, Jira.
+- field: GONDOK
+  value: Minden kérdés chaten jön, és mindenki azonnal választ vár. A távmunkások kimaradnak az irodában hozott döntésekből. Túl sok megbeszélés van.
+example_tool: Claude
+example_output: |
+  **Elérhetőség**
+  *Javaslat:* mindenki a naptárában jelölje, mikor dolgozik, és mikor nem zavarható (fókuszidő).
+  *Kérdés a csapatnak:* van-e közös idősáv (például 10-15 óra), amikor mindenki elérhető?
+
+  **Csatornák**
+  | Mire | Hol |
+  |---|---|
+  | Sürgős, azonnal kell | telefon vagy a chatben @említés, a „sürgős” szóval |
+  | Kérdés, ami ráér pár órát | chat, a csapat csatornájában |
+  | Feladat, teendő | Jira |
+  | Hivatalos, külső | e-mail |
+  *Kérdés a csapatnak:* mi számít sürgősnek?
+
+  **Válaszidők**
+  *Javaslat:* chaten pár órán belül, e-mailben egy munkanapon belül. Az azonnali választ csak a „sürgős” üzenetekre várjuk.
+  *Kérdés:* megfelel ez mindenkinek?
+
+  **Döntések**
+  *Javaslat:* minden döntést, ami a csapatot érinti, írásban is rögzítünk a csapat csatornájában vagy a Jirában, akkor is, ha az irodában született. Így a távmunkások is látják.
+  *Kérdés:* ki felel azért, hogy egy irodai döntés bekerüljön?
+
+  **Megbeszélések**
+  *Javaslat:* minden megbeszélésnek legyen napirendje. Ha valami írásban is elintézhető, ne legyen belőle megbeszélés. Hetente egy megbeszélésmentes nap.
+  *Kérdés:* melyik nap legyen az?
+
+  **Ide nem tartozik**
+  A munkaidő, a túlóra és az elérhetőség munkaidőn kívül munkajogi kérdés. Ezekről a munkaszerződés és a cég szabályzata rendelkezik, egyeztesd a HR-rel.
+
+  **Elfogadás és átnézés**
+  Küldd ki a vázat előre, a csapatmegbeszélésen együtt döntsétek el a kérdéseket, és három hónap múlva nézzétek át: mi működik, mi nem.
+why: |
+  A gondokra épülő javaslatok miatt a megállapodás a csapat valós problémáit oldja meg, és nem egy általános szabálylista lesz. A közösen eldöntendő kérdések teszik a megállapodást a csapat sajátjává, amit sokkal szívesebben betartanak.
+
+  A munkajogi témák elkülönítése azért fontos, mert egy belső megállapodás nem írhatja felül a munkaszerződést, és ez félreértéshez vezethet.
+pitfalls:
+- A megállapodás a vezetőre is vonatkozik. Ha te azonnal választ vársz, a csapat sem fogja betartani.
+- Ne legyen túl hosszú. Egy oldal elég, a többi a gyakorlatban alakul.
+follow_ups:
+- Írj egy rövid, egyoldalas változatot, amit kitűzhetünk a csapatcsatornába.
+- Hogyan vonjuk be jobban a távmunkásokat a hibrid megbeszéléseken?

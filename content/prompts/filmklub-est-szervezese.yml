@@ -1,0 +1,76 @@
+title: Filmklub-est szervezése beszélgetési kérdésekkel
+seo_title: 'Filmklub-est szervezése: filmválasztás, kérdések'
+summary: Barátokkal vagy egy közösségben filmklubot tartanál? Kapsz filmválasztási szempontokat, spoilermentes felvezetőt és beszélgetési kérdéseket a vetítés utánra.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- filmklub
+- film
+- beszélgetés
+- közösség
+- program
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Filmklub-estet szervezek. Segíts megtervezni.
+
+  Kik lesznek ott (létszám, kor, mennyire filmrajongók): [RÉSZTVEVŐK]
+  A téma vagy a film, ha már van: [TÉMA]
+  Mennyi idő van a vetítés után beszélgetni: [IDŐ]
+
+  Kérem:
+  1. Ha még nincs film, 4-5 javaslatot a témához, mindegyiknél egy mondattal, miért jó beszélgetésre, és milyen korhatáros.
+  2. Egy rövid, spoilermentes felvezetőt (legfeljebb 1 perc), amit a vetítés előtt elmondhatok.
+  3. 8-10 beszélgetési kérdést a vetítés utánra, a könnyebbektől a mélyebbek felé.
+  4. Egy-két ötletet, hogyan kezdjem el a beszélgetést, ha senki nem szólal meg.
+
+  A filmek adatait (rendező, év, korhatár) csak akkor írd, ha biztos vagy benne, egyébként jelezd, hogy ellenőrizni kell. Arra is emlékeztess, hogy nyilvános vetítéshez vetítési jog kellhet.
+example_input:
+- field: RÉSZTVEVŐK
+  value: 10 barát, 25-40 évesek, vegyes, van, aki nagyon szereti a filmeket, van, aki csak a társaság miatt jön.
+- field: TÉMA
+  value: Tudományos-fantasztikus filmek, amik az emberi kapcsolatokról szólnak.
+- field: IDŐ
+  value: Kb. 45 perc.
+example_tool: Claude
+example_output: |
+  **Filmjavaslatok**
+  1. **Her (A nő)**, Spike Jonze, 2013. Egy férfi és egy mesterséges intelligencia kapcsolatáról. Jó kiindulópont arról beszélni, mitől valódi egy kapcsolat.
+  2. **Érkezés (Arrival)**, Denis Villeneuve, 2016. A kommunikációról és az időről, egy személyes történettel a középpontban.
+  3. **Moon (Hold)**, Duncan Jones, 2009. Magányról és identitásról, egyetlen helyszínen.
+  4. **Egy makulátlan elme örök ragyogása**, Michel Gondry, 2004. Az emlékekről és a szerelemről, egy sci-fi ötlettel.
+  *A korhatár-besorolást és a magyar címet a vetítés előtt ellenőrizd, ezek eltérhetnek.*
+
+  **Felvezető (az Érkezéshez)**
+  „Ma egy sci-fit nézünk, de nem űrcsatákról szól. Egy nyelvész a főszereplő, akit arra kérnek, hogy próbáljon kommunikálni valakivel, akit senki nem ért. Figyeljétek, hogyan mesél a film az időről. Utána sok kérdésünk lesz.”
+
+  **Beszélgetési kérdések**
+  1. Mi volt az első érzésed a film végén?
+  2. Melyik jelenet maradt meg a legjobban?
+  3. Mit gondolsz a főszereplő döntéséről? Te mit tettél volna?
+  4. Hogyan mesél a film az időről? Mi változott, amikor megértetted?
+  5. Mit jelent a film szerint kommunikálni valakivel, aki teljesen más?
+  6. [...]
+  10. Ha egy mondatban kellene összefoglalnod, miről szól a film, mi lenne az?
+
+  **Ha senki nem szólal meg**
+  - Kérj mindenkitől egy szót, ami eszébe jut a filmről, körben.
+  - Kezdd a saját véleményeddel, és kérdezd meg, ki gondolja másképp.
+
+  **Vetítési jog**
+  Otthoni, baráti vetítéshez általában nem kell külön engedély, de nyilvános vagy belépődíjas vetítéshez vetítési jog kellhet. Ezt a forgalmazónál érdemes megkérdezni.
+why: |
+  A könnyebbtől a mélyebb felé haladó kérdések azért működnek, mert egy vegyes társaságban mindenki bekapcsolódhat, és a beszélgetés fokozatosan mélyül. A spoilermentes felvezető kíváncsiságot kelt anélkül, hogy elrontaná az élményt.
+
+  A filmadatok óvatos kezelése azért fontos, mert a magyar címek és a korhatár-besorolások eltérhetnek, a modell pedig ezekben tévedhet.
+pitfalls:
+- Ha a filmben vannak megrázó jelenetek, a felvezetőben jelezd, hogy senki ne érezze magát rosszul váratlanul.
+- Csak legális forrásból vetíts, és nyilvános eseménynél kérdezd meg a vetítési jogot.
+follow_ups:
+- Készíts egy négyalkalmas filmklub-sorozatot ugyanebben a témában.
+- Írj egy rövid meghívót a filmklub-estre.
