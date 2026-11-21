@@ -1,0 +1,88 @@
+title: Előfizetések átnézése és felesleges szolgáltatások lemondása
+seo_title: 'Előfizetések átnézése és lemondása: lista'
+summary: 'Streaming, appok, edzőterem, felhő: havonta észrevétlenül elmegy rájuk egy csomó pénz. Kapsz áttekintő táblát, döntési szempontokat és lemondó üzenetet.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- előfizetés
+- spórolás
+- pénzügyek
+- streaming
+- lemondás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretném átnézni az előfizetéseimet, és lemondani, ami felesleges.
+
+  Az előfizetéseim (név, havi vagy éves díj, mikor használtam utoljára, ha tudom): [ELŐFIZETÉSEK]
+  Mi fontos nekem, mit használok rendszeresen: [SZOKÁSOK]
+  Mennyit szeretnék spórolni: [CÉL]
+
+  Kérem:
+  1. Egy táblázatot: név, havi költség (az éveset havira átszámolva), utolsó használat, és egy javaslat: megtartom, lemondom, szüneteltetem, olcsóbb csomagra váltok.
+  2. Az összesített havi és éves költséget most, és a javaslatok után. Mutasd a számítást.
+  3. Három kérdést, amivel eldönthetem, mi kell valóban.
+  4. Hogyan találjak meg rejtett előfizetéseket (bankszámlakivonat, alkalmazásboltok).
+  5. Egy rövid, udvarias lemondó üzenetet, ha egy szolgáltatónál írásban kell lemondani.
+
+  Csak a megadott összegekkel számolj. A lemondási feltételekről (felmondási idő, hűségidő) ne állíts semmit, azt a szerződésben kell ellenőrizni.
+example_input:
+- field: ELŐFIZETÉSEK
+  value: 'Netflix: 4 490 Ft/hó, hetente használom
+
+    HBO Max: 3 490 Ft/hó, két hónapja nem néztem
+
+    Spotify: 1 990 Ft/hó, naponta
+
+    Edzőterem: 14 000 Ft/hó, havonta kétszer megyek
+
+    Felhőtárhely: 9 990 Ft/év, a fotóim vannak rajta
+
+    Egy nyelvtanuló app: 29 990 Ft/év, egyszer használtam'
+- field: SZOKÁSOK
+  value: Zenét és sorozatot naponta. Sportolni szeretnék, de most kevés az időm.
+- field: CÉL
+  value: Havonta legalább 10 000 Ft.
+example_tool: Claude
+example_output: |
+  **Áttekintés**
+  | Előfizetés | Havi költség | Utolsó használat | Javaslat |
+  |---|---|---|---|
+  | Netflix | 4 490 Ft | hetente | megtartom |
+  | HBO Max | 3 490 Ft | 2 hónapja | lemondom, és ha jön egy jó sorozat, egy hónapra újra előfizetek |
+  | Spotify | 1 990 Ft | naponta | megtartom |
+  | Edzőterem | 14 000 Ft | havonta 2× | alkalmi jegy vagy bérletváltás, ha van ilyen. Havi 2 alkalommal ez alkalmanként 7 000 Ft |
+  | Felhőtárhely | 9 990 / 12 ≈ 833 Ft | folyamatosan | megtartom, a fotók miatt fontos |
+  | Nyelvtanuló app | 29 990 / 12 ≈ 2 499 Ft | egyszer | a következő megújítás előtt lemondom |
+
+  **Összesítés**
+  *Most:* 4 490 + 3 490 + 1 990 + 14 000 + 833 + 2 499 = **27 302 Ft/hó**, kb. 327 600 Ft/év.
+  *Javaslatok után* (HBO Max és az app lemondva, az edzőtermet nem számolom, mert az a lehetőségektől függ): 4 490 + 1 990 + 14 000 + 833 = **21 313 Ft/hó**. Ez havi kb. 6 000 Ft spórolás.
+  *Ha az edzőtermet alkalmi jegyre cseréled*, és az alkalmanként X Ft, a havi költség 2 × X. A 10 000 Ft-os cél akkor jön ki, ha 5 989 + (14 000 − 2 × X) legalább 10 000, vagyis ha egy alkalom legfeljebb kb. 4 990 Ft.
+
+  **Kérdések**
+  1. Használtam az elmúlt egy hónapban?
+  2. Ha most kellene előfizetnem, megtenném?
+  3. Van ingyenes vagy olcsóbb megoldás ugyanerre?
+
+  **Rejtett előfizetések**
+  - Nézd át az elmúlt három hónap bankszámlakivonatát, és keresd az ismétlődő tételeket.
+  - A telefonod alkalmazásboltjában az előfizetések menüben a telefonon keresztül fizetettek is látszanak.
+
+  **Lemondó üzenet**
+  Tisztelt Ügyfélszolgálat! Szeretném lemondani a(z) [szolgáltatás] előfizetésemet, [ügyfélazonosító / e-mail-cím] azonosítóval, a legközelebbi lehetséges időponttal. Kérem, erősítsék meg a lemondást írásban. Köszönöm: [Név]
+why: |
+  A havi költségre átszámolás azért fontos, mert az éves díjakat könnyű elfelejteni, és csak így látszik, mennyi megy el valójában havonta. A „szüneteltetem vagy újra előfizetek” javaslat sokszor jobb, mint a végleges lemondás, mert a streamingnél könnyen lehet ki-be lépni.
+
+  A lemondási feltételek tiltása azért kell, mert ezek szolgáltatónként és szerződésenként eltérnek, és a modell nem ismeri a te szerződésedet.
+pitfalls:
+- Az éves előfizetéseket a megújítás előtt mondd le, mert a megújítás után gyakran nem jár vissza a pénz.
+- A lemondás után kérj írásos visszaigazolást, és nézd meg a következő havi kivonatot, valóban nem vonták-e le az összeget.
+follow_ups:
+- Készíts egy egyszerű táblázatot az előfizetések megújítási dátumairól.
+- Milyen kérdéseket tegyek fel az edzőteremnek a bérletváltásról?

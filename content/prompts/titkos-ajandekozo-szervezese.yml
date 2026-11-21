@@ -1,0 +1,74 @@
+title: Titkos ajándékozó (angyalkázás) megszervezése
+seo_title: Titkos ajándékozó (angyalkázás) szervezése
+summary: 'Baráti társaság, iroda vagy család: ki kinek vesz ajándékot? Kapsz szabályokat, sorsolási módszert online is, értékhatárt és egy meghívó üzenetet.'
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- angyalkázás
+- titkos ajándékozó
+- karácsony
+- iroda
+- sorsolás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Titkos ajándékozót (angyalkázást) szervezek. Segíts megtervezni.
+
+  Kik vesznek részt (létszám, mennyire ismerik egymást, személyesen vagy távolról): [RÉSZTVEVŐK]
+  Mikor lesz az ajándékozás: [IDŐPONT]
+  Kb. mennyit költene mindenki: [ÉRTÉKHATÁR]
+
+  Kérem:
+  1. Egyszerű szabályokat: értékhatár, határidők, mi számít jó ajándéknak, és mit kerüljünk (például túl személyes vagy kínos ajándék).
+  2. Sorsolási módszert, amivel senki nem húzza saját magát, és a szervező sem tudja meg, ki kit húzott. Papíros és online változatot is.
+  3. Egy kívánságlista-ötletet: mit írjon mindenki magáról, hogy könnyebb legyen ajándékot választani.
+  4. Egy meghívó üzenetet a csapatchatbe vagy e-mailbe.
+  5. Mit csináljunk, ha valaki az utolsó pillanatban kiesik.
+
+  Konkrét sorsolóoldalt ne nevezz meg, csak azt, mire figyeljek egy ilyen eszköz kiválasztásánál.
+example_input:
+- field: RÉSZTVEVŐK
+  value: 14 kolléga egy irodában, ketten távmunkában dolgoznak, vidéken.
+- field: IDŐPONT
+  value: December 19., a karácsonyi ebéden.
+- field: ÉRTÉKHATÁR
+  value: Kb. 3000-4000 Ft.
+example_tool: Claude
+example_output: |
+  **Szabályok**
+  - **Értékhatár:** 3000-4000 Ft. Ennél ne költs többet, hogy senki ne érezze kínosan magát.
+  - **Határidők:** sorsolás december 5-ig, ajándékozás december 19-én, az ebéden.
+  - **Jó ajándék:** valami, amit az illető tényleg használ vagy szeret, a kívánságlistája alapján.
+  - **Kerüld:** túl személyes ajándék (ruhanemű, kozmetikum), vicces ajándék, ami valakit kínos helyzetbe hozhat, alkohol, ha nem tudod, iszik-e.
+  - **Távmunkásoknak:** az ő ajándékukat postán vagy futárral december 15-ig érdemes elküldeni, vagy az ebéden átadni, ha bejönnek.
+
+  **Sorsolás**
+  *Papíron:* írd fel mindenki nevét egy cetlire, és a húzásnál ha valaki magát húzza, rakja vissza és húzzon újra. Hátránya, hogy a távmunkásoknak valakinek húznia kell, és a szervező is részt vesz.
+  *Online:* egy titkos ajándékozó sorsolóeszköz, amely mindenkinek e-mailben küldi el, kit húzott. Választáskor figyelj arra, hogy:
+  - ne kérjen több adatot, mint egy név és egy e-mail-cím,
+  - a szervező ne lássa a párosításokat,
+  - lehessen kívánságlistát megadni.
+
+  **Kívánságlista**
+  Mindenki írjon három dolgot magáról: mit szeret (kávé, könyv, növény), mit nem szeret, és egy konkrét dolgot, aminek örülne.
+
+  **Meghívó**
+  Sziasztok! Idén is angyalkázunk a december 19-i karácsonyi ebéden. Értékhatár: 3000-4000 Ft. December 5-ig mindenki kap egy e-mailt, kit húzott. Kérlek, addig írjátok meg a kívánságlistátokat: három dolog, amit szeretsz, amit nem, és egy, aminek örülnél. A távmunkás kollégák ajándékát postán is küldhetjük. Kérdés esetén szóljatok!
+
+  **Ha valaki kiesik**
+  A szervező egy tartalékajándékot is vesz, vagy aki az illetőt húzta, kap egy másik nevet.
+why: |
+  Az értékhatár és a „kerüld” lista a legtöbb kínos helyzetet megelőzi, ami egy munkahelyi ajándékozásnál előfordulhat. A kívánságlista miatt senkinek nem kell találgatnia, és mindenki olyasmit kap, aminek örül.
+
+  A sorsolóeszköz kiválasztási szempontjai azért fontosak, mert sok ilyen oldal több adatot kér, mint amennyi szükséges, és a munkahelyi e-mail-címek megadása adatvédelmi kérdés is.
+pitfalls:
+- Ne legyen kötelező a részvétel. Aki nem szeretne, az ne érezze rosszul magát emiatt.
+- Ha valaki más vallású vagy nem ünnepli a karácsonyt, nevezd egyszerűen év végi ajándékozásnak.
+follow_ups:
+- Adj 10 ajándékötletet 4000 Ft alatt, kollégáknak.
+- Írj emlékeztetőt december 15-re.

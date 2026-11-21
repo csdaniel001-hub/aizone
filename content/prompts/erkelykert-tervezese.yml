@@ -1,0 +1,86 @@
+title: Erkélykert tervezése a saját erkélyedre
+seo_title: 'Erkélykert tervezése: növények és ültetési terv'
+summary: Kis erkély, sok ötlet? Az erkélyed fekvéséből és méretéből növénylistát, edényterv, ültetési naptárat és öntözési rutint kapsz, kezdőknek is.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- erkély
+- kertészkedés
+- fűszernövény
+- virág
+- lakás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék erkélykertet. Segíts megtervezni.
+
+  Az erkély (méret, emelet, merre néz, mennyi napot kap): [ERKÉLY]
+  Mit szeretnék (fűszer, zöldség, virág, árnyék, magánszféra): [CÉL]
+  Mennyi időm van rá, és mennyire értek hozzá: [TAPASZTALAT]
+  Keret: [KERET]
+
+  Kérem:
+  1. 8-12 növényt, ami illik a fekvéshez és a célomhoz, mindegyiknél egy mondattal: mennyi napot kér, mekkora edény kell, és mennyire könnyű.
+  2. Egy elrendezési javaslatot (mi hova kerüljön: fal, korlát, sarok).
+  3. Ültetési naptárat a magyar éghajlathoz: mit mikor vessek vagy ültessek.
+  4. Egy egyszerű öntözési és ápolási rutint, és mit csináljak, ha elutazom.
+  5. Mire figyeljek egy erkélyen (szél, a ház szabályai, súly, lefolyó víz a szomszédra).
+
+  Ha egy növény mérgező lehet háziállatra vagy gyerekre, jelezd. Az erkély teherbírásáról ne mondj számot, azt a ház kezelője vagy egy szakember tudja.
+example_input:
+- field: ERKÉLY
+  value: 1,5 x 4 méteres erkély, 5. emelet, délnyugati fekvés, délután 4-5 óra nap.
+- field: CÉL
+  value: Fűszernövények főzéshez, néhány virág, és egy kis árnyék nyáron.
+- field: TAPASZTALAT
+  value: Kezdő vagyok, hetente pár órát szánnék rá. Van egy macskánk.
+- field: KERET
+  value: Kb. 40 000 Ft az induláshoz.
+example_tool: Claude
+example_output: |
+  **Növények**
+  | Növény | Nap | Edény | Nehézség | Macska |
+  |---|---|---|---|---|
+  | Bazsalikom | sok | 2-3 literes | könnyű | |
+  | Rozmaring | sok, a hőséget is bírja | 5+ literes | könnyű | |
+  | Kakukkfű | sok | balkonláda | nagyon könnyű | |
+  | Menta | félárnyék is jó | külön edény, mert elburjánzik | könnyű | **mérgező lehet** |
+  | Petrezselyem | félárnyék is jó | balkonláda | könnyű | **mérgező lehet** |
+  | Muskátli | sok | balkonláda | könnyű | **mérgező lehet** |
+  | Levendula | sok | 10+ literes | könnyű | **mérgező lehet** |
+  | Futóbab vagy díszbab rácson | sok | nagy láda | könnyű | |
+
+  Több állatvédelmi lista szerint ezek macskára mérgezőek lehetnek, de az üres sor sem jelenti, hogy egy növény biztosan ártalmatlan. Vásárlás előtt kérdezd meg az állatorvost, vagy nézd meg egy mérgező növényeket listázó állatvédelmi oldalon. A jelölt növényeket tedd olyan helyre, ahová a macska nem fér hozzá, vagy válassz helyettük mást.
+
+  **Elrendezés**
+  - *A fal mellé, a szélvédett részre:* a nagyobb edények (rozmaring, levendula).
+  - *A korlátra, akasztós ládában:* kakukkfű, muskátli. Csak olyan tartót használj, ami biztonságosan rögzíthető, 5. emeleten ez különösen fontos.
+  - *Egy sarokba, rácson:* futóbab, ami nyárra árnyékot ad.
+
+  **Ültetési naptár**
+  - *Március-április:* bazsalikom, futóbab vetése bent, ablakpárkányon.
+  - *Május közepe (a fagyok után):* minden kikerül az erkélyre.
+  - [...]
+
+  **Öntözés és ápolás**
+  Délnyugati, napos erkélyen nyáron naponta, a nagy hőségben akár reggel és este is öntözni kell. Ha elutazol, egy egyszerű csepegtető vagy az edények egy tálcába állítása pár napig segít. Hosszabb útra kérj meg valakit.
+
+  **Mire figyelj**
+  - A lefolyó öntözővíz ne csöpögjön a szomszéd erkélyére: alátét minden edény alá.
+  - 5. emeleten erős lehet a szél: a magas növényeket rögzítsd.
+  - Nézd meg a ház szabályait, mit lehet a korlátra szerelni.
+why: |
+  A fekvés és a napórák megadása dönti el, mi marad életben: egy délnyugati erkélyen más növény érzi jól magát, mint egy északin. A háziállat megemlítése miatt a lista a macska biztonságát is szem előtt tartja.
+
+  A teherbírásra és a mérgezőségre vonatkozó óvatosság azért fontos, mert ezekben egy téves állítás valódi kárt okozhat, és a pontos választ csak szakember vagy megbízható forrás adja meg.
+pitfalls:
+- A nagy, földdel teli edények nehezek. Ha sok nagy edényt tervezel, kérdezd meg a ház kezelőjét az erkély teherbírásáról.
+- A balkonláda-tartókat úgy rögzítsd, hogy egy erős szél se tudja lefújni. Magasan ez balesetveszélyes.
+follow_ups:
+- Milyen fűszernövényeket tudok télen az ablakpárkányon tartani?
+- Készíts egy egyszerű bevásárlólistát a 40 000 Ft-os keretre.

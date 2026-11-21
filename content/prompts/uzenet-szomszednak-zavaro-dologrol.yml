@@ -1,0 +1,71 @@
+title: Üzenet a szomszédnak egy zavaró dologról
+seo_title: Üzenet a szomszédnak zavaró zajról, problémáról
+summary: 'Zaj, szag vagy parkolás: jóban szeretnél maradni a szomszéddal, de szólnod kell. Kapsz egy udvarias, konkrét üzenetet és egy beszélgetési tervet.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szomszéd
+- konfliktus
+- társasház
+- üzenet
+- kommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szólnom kell a szomszédnak valamiről, ami zavar. Segíts megírni.
+
+  Mi a gond, mióta és milyen gyakran: [GOND]
+  Kivel van a gond, és milyen most a viszonyunk: [SZOMSZÉD]
+  Hogyan szeretném jelezni (cetli, üzenet, személyesen): [FORMA]
+  Mit szeretnék elérni: [CÉL]
+
+  Kérem:
+  1. Egy rövid, udvarias üzenetet, ami konkrétan megmondja, mi a gond és mikor, nem vádol, és javasol egy megoldást.
+  2. Ha személyesen szólok: egy nyitómondatot és egy rövid beszélgetési tervet.
+  3. Mit tegyek, ha nem változik semmi (például közös képviselő, házirend), lépésenként, fokozatosan.
+
+  Ne fenyegessen, ne legyen passzív-agresszív. Jogi lépést ne javasolj első körben. Ha a gond veszélyes (például beázás, gázszag), jelezd, hogy azonnal kell szólni, akár a közös képviselőnek vagy a szolgáltatónak is.
+example_input:
+- field: GOND
+  value: A felettünk lakók hétköznap esténként 23 óra után is hangosan zenélnek, kb. heti háromszor, két hónapja.
+- field: SZOMSZÉD
+  value: Fiatal pár, kb. fél éve költöztek be. Köszönünk egymásnak, de nem beszélgettünk még.
+- field: FORMA
+  value: Inkább írásban, egy cetlit tennék a postaládájukba, vagy ajtóra.
+- field: CÉL
+  value: Hogy hétköznap 22 óra után halkabb legyen. Nem akarok rossz viszonyt.
+example_tool: Claude
+example_output: |
+  **Cetli**
+  Sziasztok!
+
+  Az alattatok lévő lakásból írunk (2. emelet, [szám]). Az utóbbi hetekben hétköznap esténként, 23 óra után is elég jól áthallatszik hozzánk a zene, és ilyenkor nehezen tudunk elaludni, mert korán kelünk.
+
+  Lehet, hogy nem is tudtátok, mennyire áthallatszik, a panelben ez meglepően erős. Meg tudnánk beszélni, hogy hétköznap 22 óra után kicsit halkabb legyen? Ha bármikor nálunk lenne hangos valami, nyugodtan szóljatok ti is.
+
+  Köszönjük!
+  [Nevek], [elérhetőség, ha szeretnéd]
+
+  **Ha mégis személyesen**
+  *Nyitás:* „Sziasztok, mi lakunk alattatok. Van egy perc? Lenne egy kérdésünk a zenével kapcsolatban.”
+  *Terv:* mondd el, mikor és mit hallasz, kérdezd meg, ők hogyan látják, és állapodjatok meg egy időpontban.
+
+  **Ha nem változik**
+  1. Pár hét után még egy barátságos jelzés, személyesen.
+  2. Ha továbbra sem, nézd meg a ház házirendjét, van-e benne csendes időszak, és szólj a közös képviselőnek.
+  3. Csak ha ezek sem segítenek, jöhet szóba más lépés. Ilyenkor érdemes utánanézni, milyen szabályok vonatkoznak a csendháborításra a településeden.
+why: |
+  A konkrét időpont és gyakoriság miatt az üzenet nem általános panasz, hanem egy megoldható kérés. A „lehet, hogy nem is tudtátok” mondat lehetőséget ad a szomszédnak, hogy ne érezze magát megtámadva, és könnyebben változtasson.
+
+  A fokozatos lépések azért fontosak, mert a legtöbb szomszédvita egy jól megírt első üzenettel megoldódik, és egy túl korai fenyegetés csak elmérgesíti a helyzetet.
+pitfalls:
+- Ne írj név nélküli cetlit. A névtelen üzenet fenyegetőbbnek hat, és nehezebb rá válaszolni.
+- 'Ha a gond veszélyes (beázás, gázszag, tűzveszély), ne cetlivel kezdd: azonnal szólj, és ha kell, hívd a szolgáltatót vagy a közös képviselőt.'
+follow_ups:
+- Írj egy rövid köszönő üzenetet, ha megváltozik a helyzet.
+- Hogyan írjak a közös képviselőnek, ha nem változik?

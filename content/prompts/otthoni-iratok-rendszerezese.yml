@@ -1,0 +1,87 @@
+title: Otthoni iratok rendszerezése papíron és digitálisan
+seo_title: 'Otthoni iratok rendszerezése: mappák és lista'
+summary: Szerződések, számlák, garanciajegyek egy fiókban? Kapsz egy egyszerű mappaszerkezetet, egy megőrzési listát és egy éves rendrakási rutint.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- iratrendezés
+- otthon
+- szervezés
+- digitalizálás
+- rendrakás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretném rendbe tenni az otthoni iratainkat. Segíts egy rendszert kitalálni.
+
+  Milyen iratok vannak (amennyire tudom): [IRATOK]
+  Papír vagy digitális (vagy mindkettő), és milyen eszközeim vannak: [FORMA]
+  Kik használják még (család, közös háztartás): [KIK]
+
+  Kérem:
+  1. Egy egyszerű mappaszerkezetet (legfeljebb 8-10 fő mappa), ami papíron és a gépen is ugyanaz.
+  2. Egy fájlelnevezési szabályt a digitális iratokhoz, példákkal.
+  3. Egy listát, melyik irattípust érdemes sokáig megőrizni, és melyik dobható ki egy idő után. A pontos megőrzési időt ne írd le, ha nem vagy biztos, hanem jelezd, hol érdemes utánanézni.
+  4. Egy évi egyszeri rendrakási rutint.
+  5. Mire figyeljek a digitális tárolásnál (mentés, jelszó, ki fér hozzá).
+
+  Ez nem jogi vagy adótanácsadás, és ezt jelezd is a végén.
+example_input:
+- field: IRATOK
+  value: Lakásbérleti szerződés, munkaszerződések, bérpapírok, közüzemi számlák, garanciajegyek, orvosi papírok, autós iratok, adóbevallások, bankszámlakivonatok.
+- field: FORMA
+  value: Most papíron egy dobozban. Telefonnal be tudnám szkennelni, és van egy felhőtárhelyünk.
+- field: KIK
+  value: Én és a párom.
+example_tool: Claude
+example_output: |
+  **Mappaszerkezet (papíron és digitálisan is)**
+  1. Lakás (bérleti szerződés, rezsi)
+  2. Munka (szerződések, bérpapírok)
+  3. Pénzügy (bankszámla, adó)
+  4. Egészség
+  5. Autó
+  6. Garanciák és vásárlások
+  7. Személyes (bizonyítványok, oklevelek)
+  8. Archív (lezárt ügyek)
+
+  **Fájlnevek**
+  `ÉÉÉÉ-HH-NN_kategória_mi_kié`
+  Példák:
+  - `2026-03-01_lakas_berleti-szerzodes_kozos.pdf`
+  - `2026-11-05_garancia_mosogep.pdf`
+  - `2025_ado_bevallas_anna.pdf`
+  A dátum elöl azért jó, mert így a fájlok maguktól sorba rendeződnek.
+
+  **Mit érdemes megőrizni**
+  - *Hosszan:* szerződések (amíg érvényesek, és utána is egy ideig), adóbevallások és a hozzájuk tartozó igazolások, bizonyítványok, orvosi leletek.
+  - *A garancia lejártáig:* garanciajegyek és vásárlási számlák.
+  - *Egy idő után kidobható:* régi közüzemi számlák, ha nincs vita velük.
+  A pontos megőrzési időket az adóhatóság és a szolgáltatók tájékoztatójában nézd meg, mert iratonként eltérnek.
+
+  **Éves rendrakás (például januárban)**
+  1. Az előző év papírjainak szkennelése, ami még nincs.
+  2. A lejárt garanciák és ügyek átrakása az Archívba.
+  3. Ami már nem kell, iratmegsemmisítőbe vagy apróra tépve a szemétbe.
+
+  **Digitális tárolás**
+  - Legyen egy második mentés is (külső merevlemez vagy másik tárhely), ne csak a felhő.
+  - A felhőfiókon legyen kétlépcsős azonosítás.
+  - Beszéljétek meg, ki mihez fér hozzá, például az orvosi papírok legyenek-e közösek.
+
+  *Ez a lista nem jogi vagy adótanácsadás.*
+why: |
+  Az azonos papír- és digitális szerkezet azért fontos, mert így mindkét helyen ugyanott keresed az iratot, és nem kell két rendszert fejben tartani. A dátummal kezdődő fájlnév az egyik legegyszerűbb és leghatékonyabb szokás.
+
+  A megőrzési időkre vonatkozó óvatosság azért kell, mert ezek irattípustól és jogszabálytól függenek, egy rossz szám miatt pedig kidobhatsz valamit, ami később kellene.
+pitfalls:
+- Az eredeti papírokat, amelyeknek jogi jelentősége van (például szerződés, okirat), szkennelés után se dobd ki.
+- Személyes adatot tartalmazó iratot ne tölts fel olyan helyre, amit mások is elérnek, és ne küldd el AI-eszközbe.
+follow_ups:
+- Hogyan szkenneljek jó minőségben telefonnal?
+- Készíts egy egyszerű táblázatot a garanciák lejáratának követésére.

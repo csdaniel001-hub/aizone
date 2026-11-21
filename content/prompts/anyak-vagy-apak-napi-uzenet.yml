@@ -1,0 +1,75 @@
+title: Anyák vagy apák napi üzenet, ami tényleg róla szól
+seo_title: Anyák napi vagy apák napi üzenet írása
+summary: Nem akarsz sablonverset? A közös emlékeitekből személyes üzenet lesz kártyára, levélbe vagy egy rövid köszöntőbe, a te hangodon, túlzott pátosz nélkül.
+category: unnepek
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- anyák napja
+- apák napja
+- köszöntő
+- kártya
+- személyes üzenet
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék személyes üzenetet írni anyák vagy apák napjára.
+
+  Kinek szól, és milyen a kapcsolatunk: [KINEK]
+  Két-három emlék vagy jellemző dolog róla: [EMLÉKEK]
+  Hol jelenik meg (kártya, levél, szóban, üzenet): [FORMA]
+  A hangnem, ami illik hozzánk: [HANGNEM]
+
+  Kérem:
+  1. Három változatot: egy rövid (kártyára, 2-3 mondat), egy közepes (levél, 100-150 szó), és egy szóban elmondható (fél perc).
+  2. Mindegyik a megadott emlékekre épüljön, ne általános dicséretre.
+  3. A végén egy-két ötletet, mivel lehetne kiegészíteni (például egy közös fotó, egy apró szokás felidézése).
+
+  Ne írj verset, hacsak nem kérem. Kerüld a túlzó, általános kifejezéseket („a világ legjobb anyukája”). Ha a kapcsolat bonyolult, ne erőltess olyan érzelmet, amit nem írtam.
+example_input:
+- field: KINEK
+  value: Az édesapámnak. Jó a kapcsolatunk, de nem szoktunk érzelmesen beszélni.
+- field: EMLÉKEK
+  value: '- Minden vasárnap palacsintát sütött, és mindig az első elrontott volt.
+
+    - Megtanított biciklizni a ház előtti utcán, és órákig futott mellettem.
+
+    - Ha valami elromlott, mindig azt mondta: „megnézzük, mi a baja”.'
+- field: FORMA
+  value: Kártya és egy rövid szöveg, amit szóban mondok el az ebédnél.
+- field: HANGNEM
+  value: Kicsit humoros, nem túl érzelmes.
+example_tool: Claude
+example_output: |
+  **Rövid (kártyára)**
+  Apa, köszönöm a vasárnapi palacsintákat, még az elsőt is. És hogy mindig volt egy „megnézzük, mi a baja”, amikor szükségem volt rá.
+
+  **Közepes (levél)**
+  Apa!
+
+  Nem szoktunk ilyeneket mondani egymásnak, ezért most leírom. Emlékszem, ahogy a ház előtt órákig futottál mellettem, amíg megtanultam biciklizni. Akkor nem tudtam, hogy ez mennyi türelem volt. Most már tudom.
+
+  A vasárnapi palacsinta is a mi dolgunk maradt, az első elrontottal együtt. Ha valami elromlik nálam, még mindig a te mondatod jut eszembe: „megnézzük, mi a baja.” És általában meg is nézem.
+
+  Köszönöm. Boldog apák napját!
+
+  **Szóban (fél perc)**
+  „Apa, nem fogok hosszú beszédet tartani, mert tudom, hogy nem szereted. Csak annyit: köszönöm a palacsintákat, a biciklizést, és hogy mindig megnézted, mi a baja. Ezt én is megtanultam tőled. Boldog apák napját!”
+
+  **Kiegészítés**
+  - Egy régi fotó kettőtökről a biciklivel, ha van.
+  - Vasárnap süssetek együtt palacsintát, és most te sütöd az elsőt.
+why: |
+  A konkrét emlékekre épülő szöveg azért működik, mert az üzenet róla szól, nem egy általános szülőről. A három hosszúság segít, hogy a forma illeszkedjen a helyzethez: egy kártyára más fér, mint egy levélbe.
+
+  A pátosz és a túlzó kifejezések kerülése, valamint a hangnem megadása miatt a szöveg úgy hangzik, mintha te írtad volna, és nem lesz kínos azoknak sem, akik nem szoktak érzelmesen beszélni.
+pitfalls:
+- Olvasd fel hangosan, és cserélj ki minden szót, amit te nem mondanál.
+- A magyar anyák napja május első vasárnapja. Az apák napja Magyarországon kevésbé elterjedt, és többféle dátumon is ünneplik, ezt érdemes a családdal egyeztetni.
+follow_ups:
+- Írj ugyanebből egy változatot a nagyapámnak.
+- Írj egy rövid verset az emlékekből, ha mégis kérnék.

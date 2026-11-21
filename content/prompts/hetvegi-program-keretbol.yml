@@ -1,0 +1,79 @@
+title: Hétvégi programötletek keretből, a saját környékeden
+seo_title: Hétvégi programötletek szűk keretből
+summary: Unalmas hétvégék, kevés pénz? Az érdeklődésetekből és a keretből programötleteket kapsz, ingyenes és fizetős változattal, és egy listát, hol érdemes utánanézni.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- hétvége
+- program
+- család
+- spórolás
+- szabadidő
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Hétvégi programot keresünk. Segíts ötletekkel.
+
+  Kik vagyunk (életkor, gyerekek, kutya), mit szeretünk: [KIK]
+  Hol lakunk, és mennyit utaznánk: [HELY]
+  A keret egy hétvégére: [KERET]
+  Az évszak és a várható idő: [IDŐ]
+
+  Kérem:
+  1. 10 programötletet, vegyesen: ingyenes, olcsó és egy-két „kiruccanós”. Mindegyiknél: mit csinálunk, kinek jó, mennyibe kerülhet nagyjából (ingyenes, olcsó, közepes), és mi a teendő esős időben.
+  2. Egy példa hétvégét a keretre szabva.
+  3. Hol érdemes utánanézni a helyi eseményeknek (milyen típusú oldalak, helyek).
+
+  Konkrét helyszínt, nyitvatartást vagy árat ne állíts biztosként, mert nem tudod, mi van most nyitva. Ha konkrét helyet említesz, jelezd, hogy ellenőrizni kell.
+example_input:
+- field: KIK
+  value: Két felnőtt, egy 6 és egy 10 éves gyerek, és egy kutya. Szeretünk kirándulni és társasjátékozni.
+- field: HELY
+  value: Győr környéke, legfeljebb egy óra autóval.
+- field: KERET
+  value: Kb. 15 000 Ft a hétvégére, benzinnel együtt.
+- field: IDŐ
+  value: November vége, hideg, néha esik.
+example_tool: Claude
+example_output: |
+  **Ötletek**
+  | Program | Kinek | Költség | Ha esik |
+  |---|---|---|---|
+  | Kirándulás egy közeli erdőben vagy folyóparton, termosz teával | mindenki, a kutya is | ingyenes (benzin) | rövidebb séta esőkabátban, utána otthon forró csoki |
+  | Kincskeresés a lakásban vagy a parkban | a gyerekek | ingyenes | lakásban |
+  | Társasjáték-délután saját játékokkal, vagy egy társasjátékklubban | mindenki | ingyenes vagy olcsó | ugyanaz |
+  | Könyvtár, gyerekprogrammal | a gyerekek | ingyenes vagy olcsó | ugyanaz |
+  | Adventi vásár egy közeli városban | mindenki | olcsó, ha nem költetek sokat | fedett részek |
+  | Múzeum családi programmal | a gyerekek | közepes | ugyanaz |
+  | Közös sütés, mézeskalács | mindenki | olcsó | ugyanaz |
+  | [...] | | | |
+
+  **Példa hétvége (15 000 Ft)**
+  - *Szombat délelőtt:* kirándulás, termosz, szendvicsek otthonról. Benzin: [ezt a saját autódhoz számold].
+  - *Szombat délután:* mézeskalácssütés otthon. Alapanyag: olcsó.
+  - *Vasárnap délelőtt:* adventi vásár, a gyerekeknek egy-egy apró dologgal, ha van rá keret.
+  - *Vasárnap délután:* társasjáték.
+  Ez a terv nagyjából belefér a keretbe, de a vásáron érdemes előre megbeszélni a gyerekekkel, mennyit költhetnek.
+
+  **Hol nézz utána**
+  - A városi önkormányzat és a környező települések eseménynaptára.
+  - A helyi könyvtár és a múzeumok programjai.
+  - Helyi Facebook-csoportok és közösségi oldalak.
+  - Turistaegyesületek útvonalai a kirándulásokhoz.
+
+  *A konkrét helyszíneket, nyitvatartást és árakat indulás előtt ellenőrizd.*
+why: |
+  A vegyes ingyenes, olcsó és kiruccanós ötletek miatt mindig van választás, akár az időjárás, akár a pénz szab határt. Az esős változat azért fontos novemberben, mert enélkül sok terv az utolsó pillanatban borul.
+
+  A konkrét helyszínek és árak óvatos kezelése azért kell, mert ezek gyakran változnak, és a modell nem tudja, mi van most nyitva.
+pitfalls:
+- Kutyával nézd meg előre, hová lehet bevinni. Sok múzeum és rendezvény nem kutyabarát.
+- A gyerekek is választhassanak a listából, így szívesebben jönnek.
+follow_ups:
+- Írj egy egyszerű kincskereső játékot a 6 és a 10 évesnek.
+- Milyen társasjátékok jók erre a korosztályra?

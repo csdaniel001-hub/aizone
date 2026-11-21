@@ -1,0 +1,95 @@
+title: Lakásfelújítás ütemterve és költségvetése
+seo_title: Lakásfelújítás ütemterve és költségvetése
+summary: Fürdőszoba, konyha vagy az egész lakás? Kapsz egy sorrendhelyes ütemtervet, egy költségvetési vázat tartalékkal és kérdéseket a szakembereknek.
+category: mindennapok
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- felújítás
+- lakás
+- ütemterv
+- költségvetés
+- szakemberek
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Lakásfelújításba kezdek. Segíts megtervezni.
+
+  Mit szeretnék felújítani: [MUNKÁK]
+  A lakás (méret, kor, emelet, társasház vagy családi ház): [LAKÁS]
+  Közben ott lakunk-e, és meddig tarthat: [KÖRÜLMÉNYEK]
+  A keret: [KERET]
+
+  Kérem:
+  1. A munkák helyes sorrendjét (mi előzze meg a mit, például víz- és villanyszerelés a burkolás előtt), indoklással.
+  2. Egy ütemtervet hetekre bontva, a szakemberek egymásra épülésével, és hol vannak a szokásos csúszási pontok.
+  3. Egy költségvetési táblázat vázát, üres összegekkel, és egy tartalék sorral. A tartalék arányát a lakás korától függően javasold, és indokold.
+  4. Kérdéseket, amelyeket az árajánlat előtt a szakembereknek érdemes feltenni.
+  5. Mit kell elintézni előre (például társasházban a közös képviselő értesítése, engedélyek).
+
+  Konkrét árat ne írj, mert ezek gyorsan változnak. Engedélyezési szabályt ne találj ki, jelezd, hol kell utánanézni.
+example_input:
+- field: MUNKÁK
+  value: Fürdőszoba teljes felújítása (kád helyett zuhany), és a konyha villanyhálózatának cseréje.
+- field: LAKÁS
+  value: 55 m², 1970-es panel, 3. emelet, társasház.
+- field: KÖRÜLMÉNYEK
+  value: Közben ott lakunk, két hét alatt szeretnénk végezni.
+- field: KERET
+  value: Kb. 3 millió Ft.
+example_tool: Claude
+example_output: |
+  **Sorrend**
+  1. **Bontás** (fürdő): régi csempe, kád.
+  2. **Villanyszerelés** (konyha és fürdő együtt): falon belüli munka, a burkolás előtt kell.
+  3. **Vízszerelés** (fürdő): a zuhany lefolyója és vezetékei. Panelben a lefolyás iránya és a födém miatt ez a legkritikusabb pont.
+  4. **Vízszigetelés** a zuhany körül.
+  5. **Burkolás.**
+  6. **Szerelvények**, zuhanyfal, mosdó.
+  7. **Festés**, takarítás.
+
+  **Ütemterv (2 hét helyett reálisan 3)**
+  - *1. hét:* bontás (1-2 nap), villany (2-3 nap), víz (1-2 nap)
+  - *2. hét:* vízszigetelés és száradás (a gyártó szerinti idő, ezt nem érdemes siettetni), burkolás
+  - *3. hét:* szerelvények, festés
+  **Csúszási pontok:** a burkoló ráérése, a száradási idő, és ha bontáskor rejtett hiba (régi csövek, vizes fal) derül ki.
+
+  Két hét akkor reális, ha a szakemberek egymás után, csúszás nélkül jönnek. Panelben, ahol ott laktok, ezt nem érdemes erre tervezni.
+
+  **Költségvetési váz**
+  | Tétel | Anyag | Munkadíj | Összesen |
+  |---|---|---|---|
+  | Bontás és sitt elszállítása | | | |
+  | Villanyszerelés | | | |
+  | Vízszerelés | | | |
+  | Vízszigetelés és burkolás | | | |
+  | Zuhanykabin, szerelvények | | | |
+  | Festés | | | |
+  | **Tartalék** | | | **a teljes keret 15-20%-a** |
+
+  Egy 1970-es panelnél a falak és csövek mögött gyakran meglepetés vár, ezért a magasabb tartalék indokolt.
+
+  **Kérdések a szakembereknek**
+  1. Mikor tud kezdeni, és hány napra számol?
+  2. Az anyagot ő hozza vagy mi?
+  3. Mi történik, ha bontáskor rejtett hiba derül ki?
+  4. [...]
+
+  **Előre elintézni**
+  - A közös képviselő értesítése, a ház szabályai szerint (zajos munka ideje, sitt elhelyezése).
+  - Hogy a felújítás bejelentés- vagy engedélyköteles-e (például a fürdő átalakítása a strangot érinti-e): ezt a közös képviselőtől és az önkormányzattól kérdezd meg.
+  - Mosdás és WC megoldása a felújítás alatt.
+why: |
+  A helyes sorrend a felújítás legfontosabb része: ha a burkolás előbb jön, mint a villany, mindent újra kell bontani. Az ütemterv csúszási pontjai segítenek reális elvárást kialakítani, és nem a szakembereken idegeskedni.
+
+  Az árak és az engedélyek tiltása azért fontos, mert ezek gyorsan változnak és helyfüggők, egy téves információ pedig sokba kerülhet.
+pitfalls:
+- Írásos árajánlatot kérj, tételesen, és több szakembertől is.
+- A vízszigetelés száradási idejét ne siettesd, mert a hibája évek múlva, a szomszédnál derül ki.
+follow_ups:
+- Hogyan oldjuk meg a fürdést a felújítás alatt?
+- Írj e-mailt a közös képviselőnek a felújításról.

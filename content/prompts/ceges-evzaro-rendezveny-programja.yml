@@ -1,0 +1,88 @@
+title: Céges évzáró rendezvény programja
+seo_title: Céges évzáró rendezvény programja és terve
+summary: Év végi összejövetelt szervezel a csapatnak? Kapsz programtervet, ami nem csak evésből és beszédekből áll, feladatlistát és befogadó ötleteket.
+category: unnepek
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- évzáró
+- céges rendezvény
+- karácsonyi buli
+- csapatépítés
+- szervezés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Céges évzáró rendezvényt szervezek. Segíts megtervezni.
+
+  A cég és a csapat (létszám, hangulat, mennyire ismerik egymást): [CSAPAT]
+  Időpont, helyszín, időtartam: [KERETEK]
+  Keret: [KERET]
+  Ami tavaly jól vagy rosszul ment: [TAVALY]
+
+  Kérem:
+  1. Programot óráról órára: érkezés, köszöntő, egy-két közös program, evés, kötetlen rész, zárás.
+  2. 4-5 közös programötletet, ami nem kínos, és mindenki részt vehet benne (az introvertáltak is). Jelöld, melyik mennyi előkészítést kíván.
+  3. Feladatlistát határidőkkel.
+  4. Ötleteket a befogadó rendezvényhez: alkoholmentes italok, étrendi igények, akadálymentesség, aki nem ünnepli a karácsonyt.
+  5. Egy rövid meghívót.
+
+  Konkrét helyszínt vagy szolgáltatót ne javasolj. Az alkohollal kapcsolatban legyél visszafogott, ne a program középpontja legyen.
+example_input:
+- field: CSAPAT
+  value: 35 fős szoftvercég, sokan távmunkában dolgoznak, ezért ritkán találkoznak. Vegyes korosztály.
+- field: KERETEK
+  value: December 12., péntek délután 4-től este 9-ig, egy bérelt rendezvényteremben.
+- field: KERET
+  value: Fejenként kb. 15 000 Ft.
+- field: TAVALY
+  value: Tavaly csak vacsora volt, és a többség 8 után hazament. Sokan mondták, hogy nem volt kivel beszélgetni, mert mindenki a saját csapatával ült.
+example_tool: Claude
+example_output: |
+  **Program**
+  - **16:00 érkezés:** forró ital, könnyű falatok. Névkártya mindenkinek, a csapat nevével, mert sokan nem ismerik egymást.
+  - **16:30 köszöntő:** legfeljebb 10 perc, az év 3-4 fontos pillanatával.
+  - **16:45 első közös program:** vegyes csapatos kvíz (lásd lent).
+  - **17:45 vacsora:** kevert ültetéssel, nem csapatonként.
+  - **19:00 második program:** választható állomások.
+  - **20:00 kötetlen rész.**
+  - **21:00 zárás.**
+
+  **Közös programok**
+  | Program | Miért jó | Előkészítés |
+  |---|---|---|
+  | Vegyes csapatos kvíz a cég évéről | keveri a csapatokat, mindenki hozzá tud szólni | közepes |
+  | Választható állomások: társasjáték, fotósarok, csendes beszélgetősarok | az introvertáltaknak is van hely | kevés |
+  | „Ki mondta?” idézetek a céges chatből, előre engedélyt kérve | sok nevetés | közepes |
+  | Közös kreatív feladat (például mézeskalácsdíszítés) | kötetlen beszélgetést ad | kevés |
+
+  **Feladatok**
+  | Feladat | Határidő |
+  |---|---|
+  | Helyszín és étel véglegesítése | november 21. |
+  | Meghívó kiküldése, étrendi igények bekérése | november 24. |
+  | Kvízkérdések összegyűjtése | december 5. |
+  | [...] | |
+
+  **Befogadó rendezvény**
+  - Jó alkoholmentes italok is legyenek, ne csak víz.
+  - Az étrendi igényeket (vegetáriánus, gluténmentes, allergiák) előre kérd be.
+  - Ellenőrizd, hogy a helyszín akadálymentes-e.
+  - Nevezd „évzárónak”, ne karácsonyi bulinak, ha nem mindenki ünnepli a karácsonyt.
+
+  **Meghívó**
+  Sziasztok! December 12-én, pénteken 16 órától évzárót tartunk. Lesz kvíz, vacsora, társasjáték és sok beszélgetés, hogy végre személyesen is találkozzunk. Kérlek, november 24-ig jelezd, jössz-e, és ha van étrendi igényed. A távolabb élő kollégák utazásáról [itt írd meg a cég szabályát].
+why: |
+  A tavalyi tapasztalat adja a terv kulcsát: a kevert ültetés és a vegyes csapatos kvíz pont arra a gondra felel, hogy mindenki a saját csapatával ült. A választható állomások azért fontosak, mert nem mindenki szereti a közös, hangos programokat.
+
+  A befogadó szempontok azért kapnak külön helyet, mert egy céges rendezvény akkor sikeres, ha senki nem érzi kívülállónak magát.
+pitfalls:
+- Az idézetes játékhoz kérd az érintettek engedélyét, és ne legyen benne semmi, ami valakit kínos helyzetbe hoz.
+- A távmunkás kollégák utazását és szállását tisztázd időben, mert ez a részvételükön múlhat.
+follow_ups:
+- Írj 20 kvízkérdést a cég évéről, a megadott események alapján.
+- Írj egy rövid köszöntőt az ügyvezetőnek.

@@ -1,0 +1,90 @@
+title: Családi fotók rendezése és biztonsági mentése
+seo_title: Családi fotók rendezése és mentése lépésenként
+summary: Ezer fotó a telefonon, régi gépen, felhőben és fiókban? Kapsz rendezési tervet, mappaszerkezetet, a 3-2-1 mentési szabályt és egy családi albumötletet.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- fotók
+- biztonsági mentés
+- rendrakás
+- család
+- digitalizálás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretném rendbe tenni és biztonságba helyezni a családi fotóinkat.
+
+  Hol vannak most a fotók (telefonok, régi gép, felhő, papírképek): [HOL]
+  Mennyi lehet nagyjából, és milyen időszakból: [MENNYISÉG]
+  Mennyi időm van rá, és mennyire értek a technikához: [IDŐ]
+  Mi a célom (csak biztonság, rendezés, album, megosztás a családdal): [CÉL]
+
+  Kérem:
+  1. Egy lépésenkénti tervet: összegyűjtés, duplikátumok, rendezés, mentés.
+  2. Egy egyszerű mappaszerkezetet és fájlnévszabályt.
+  3. A biztonsági mentés szabályát érthetően (például 3-2-1), és hogy ez nálam hogyan nézne ki.
+  4. Mit kezdjek a papírképekkel.
+  5. Hogyan osszam meg a családdal úgy, hogy ne vesszen el semmi.
+
+  Konkrét szolgáltatót vagy árat ne javasolj, csak a típusát (felhő, külső merevlemez). Figyelmeztess, hogy a gyerekekről készült képek megosztásánál legyek óvatos.
+example_input:
+- field: HOL
+  value: Két telefon, egy régi laptop, egy felhőtárhely, és egy doboz papírfotó a nagyszülőktől.
+- field: MENNYISÉG
+  value: Kb. 20-25 ezer digitális kép 2010-től, és pár száz papírkép.
+- field: IDŐ
+  value: Hétvégente pár óra, alap számítógépes tudással.
+- field: CÉL
+  value: Biztonság elsősorban, aztán egy rendezett archívum, és évente egy nyomtatott fotókönyv.
+example_tool: Claude
+example_output: |
+  **Lépések**
+  1. **Mentés előbb, rendezés utána.** Mielőtt bármit törölnél, másolj mindent egy külső merevlemezre egy „NYERS” mappába. Így ha a rendezés közben hibázol, semmi nem vész el.
+  2. **Összegyűjtés:** a telefonokról, a laptopról és a felhőből egy helyre.
+  3. **Duplikátumok:** egy duplikátumkereső programmal. Csak a pontos egyezéseket töröld automatikusan, a hasonlókat nézd át.
+  4. **Rendezés:** évenként, azon belül hónaponként vagy eseményenként.
+  5. **Mentés véglegesen** (lásd lent).
+
+  **Mappák és fájlnevek**
+  ```
+  Fotók/
+    2010/
+      2010-07_Balaton/
+      2010-12_Karácsony/
+    2011/
+    ...
+    Papírképek/
+      Nagyszülők/
+  ```
+  A fájlneveket nem kell átírni, a dátum a mappanevekben van. Ha mégis, a `ÉÉÉÉ-HH-NN_esemény_szám` formátum jól rendeződik.
+
+  **A 3-2-1 szabály nálad**
+  - **3** példány: az eredeti a gépen, egy a külső merevlemezen, egy a felhőben.
+  - **2** különböző tárolón: a merevlemez és a felhő.
+  - **1** a lakáson kívül: a felhő ezt megoldja.
+  Évente egyszer nézd meg, hogy a külső merevlemez működik-e, és megnyílnak-e róla a képek.
+
+  **Papírképek**
+  Szkenneld be őket, vagy fotózd le jó fényben. A hátoldalukon lévő írást (nevek, dátumok) is fotózd le, mert ez az, ami a legkönnyebben elveszik. Kérdezd meg a nagyszülőket, ki van a képeken, amíg lehet.
+
+  **Megosztás a családdal**
+  Egy közös megosztott albumba csak másolatokat tegyetek, az archívum maradjon a tiéd.
+  A gyerekekről készült képeket csak zárt családi körben oszd meg, és nézd meg a megosztás beállításait: ne legyen nyilvános link.
+
+  **Éves fotókönyv**
+  Év végén a mappából válogasd ki a 40-60 legjobbat, és abból készüljön a könyv.
+why: |
+  A „mentés előbb, rendezés utána” szabály a legfontosabb: a legtöbb fotó nem a gép elvesztésekor, hanem egy figyelmetlen rendrakás közben vész el. A 3-2-1 szabály a saját eszközeidre lefordítva válik kézzelfoghatóvá.
+
+  A papírképek hátoldalának lefotózása és a nagyszülők megkérdezése azért kap külön figyelmet, mert ez az az információ, ami később már nem pótolható.
+pitfalls:
+- A duplikátumkereső programokat óvatosan használd, és előbb mindig legyen mentésed.
+- A felhőben tárolt képek akkor is elveszhetnek, ha a fiók elérhetetlenné válik. Ezért kell a külső merevlemez is.
+follow_ups:
+- Hogyan szkenneljek be sok papírképet gyorsan, otthon?
+- Hogyan válasszam ki a 40-60 legjobb képet egy évből?
