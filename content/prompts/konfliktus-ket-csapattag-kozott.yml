@@ -1,0 +1,82 @@
+title: 'Konfliktus két csapattag között: közvetítő beszélgetés'
+seo_title: 'Konfliktuskezelés két kolléga között: lépések'
+summary: Két kolléga nem tud együtt dolgozni, és ez már a csapatra is hat. Kapsz előkészítő kérdéseket, egy közös beszélgetés menetét és egy megállapodásvázat.
+category: vezetes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- konfliktuskezelés
+- mediáció
+- csapat
+- vezetés
+- együttműködés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Két csapattagom között konfliktus van, segíts felkészülni a kezelésére.
+
+  Mi történt, és mióta (csak tények, ahogy én láttam): [HELYZET]
+  Ki ők, mi a szerepük: [SZEREPLŐK]
+  Hogyan hat ez a munkára és a csapatra: [HATÁS]
+  Mit próbáltam eddig: [EDDIG]
+
+  Kérem:
+  1. Egy előkészítő beszélgetést külön-külön mindkettőjükkel: mit kérdezzek, mire figyeljek.
+  2. A közös beszélgetés menetét: nyitás, a két nézőpont, a közös cél, a megállapodás.
+  3. Mondatokat, amelyekkel semleges maradok, és nem állok egyik oldalra sem.
+  4. Egy egyszerű megállapodásvázat, amit a végén közösen kitöltünk.
+  5. Mikor kell a HR-t vagy külső segítséget bevonni.
+
+  Ne ítélkezz arról, kinek van igaza. Ha a helyzetben zaklatás, megkülönböztetés vagy fenyegetés jele van, írd le, hogy ilyenkor nem közvetítő beszélgetés, hanem a HR és a vonatkozó szabályzat szerinti eljárás a teendő.
+example_input:
+- field: HELYZET
+  value: Két hónapja feszült a viszony. Megbeszéléseken félbeszakítják egymást, és az egyik kolléga panaszkodott, hogy a másik nem adja át időben a feladatait, ezért ő csúszik a határidőkkel.
+- field: SZEREPLŐK
+  value: Anna, tervező, aprólékos, határidős. Gergő, fejlesztő, gyors, de sokszor az utolsó pillanatban adja át a munkát.
+- field: HATÁS
+  value: A csapat kerüli, hogy közös megbeszélésen mindketten ott legyenek. Egy projekt egy hetet csúszott.
+- field: EDDIG
+  value: Egyszer szóltam mindkettőjüknek, hogy legyenek türelmesebbek egymással.
+example_tool: Claude
+example_output: |
+  **Előkészítő beszélgetés (külön-külön)**
+  *Cél:* meghallgatni, nem dönteni.
+  - „Hogyan látod a helyzetet a közös munkában?”
+  - „Mi az, ami a legjobban nehezíti a munkádat?”
+  - „Mi kellene ahhoz, hogy jobban működjön?”
+  - „Mit gondolsz, a másik mit lát ebből?”
+  Figyelj arra, hogy mindkettőjükkel ugyanannyi idő és ugyanolyan kérdések legyenek.
+
+  **A közös beszélgetés menete**
+  1. **Nyitás:** „Azért ülünk le, mert mindkettőtök munkája fontos, és szeretném, ha jobban tudnátok együtt dolgozni. Nem azt keressük, ki a hibás.”
+  2. **Két nézőpont:** mindketten elmondják, megszakítás nélkül. A végén a másik a saját szavaival visszamondja, amit hallott.
+  3. **Közös cél:** „Mindketten azt szeretnétek, hogy a projekt időben elkészüljön. Ebben egyetértünk?”
+  4. **Megoldás:** konkrét, kis lépések. Például: mikor és hogyan adja át Gergő a munkát, és mikor jelez Anna, ha valami hiányzik.
+
+  **Semleges mondatok**
+  - „Hallom, hogy neked ez fontos. Gergő, te hogyan látod?”
+  - „Most ne azt nézzük, mi történt múlt héten, hanem hogy a következő átadásnál mi legyen.”
+
+  **Megállapodásváz**
+  | Mit | Ki | Mikor | Hogyan nézzük át |
+  |---|---|---|---|
+  | Átadás legkésőbb a határidő előtt [ ] nappal | Gergő | | heti egyéni megbeszélésen |
+  | Visszajelzés az átadott munkáról [ ] napon belül | Anna | | |
+  | Ha akadály van, jelzés azonnal a közös csatornán | mindketten | | |
+
+  **Mikor kell HR vagy külső segítség**
+  Ha a beszélgetés után sem javul, vagy ha bármelyikük személyes támadásról, megalázásról vagy fenyegetésről számol be. Ilyenkor nem közvetítő beszélgetés kell, hanem a HR és a cég szabályzata szerinti eljárás.
+why: |
+  A külön előkészítő beszélgetések azért fontosak, mert a közös beszélgetésen mindkét fél csak akkor nyílik meg, ha előtte érezte, hogy meghallgatták. A „visszamondás” technikája csökkenti a félreértést, és lassítja a vitát.
+
+  A megállapodás konkrét lépésekkel azért kell, mert a „legyetek türelmesebbek” típusú kérés nem ad kapaszkodót. A lassú átadás itt egy folyamatkérdés, amit meg lehet oldani.
+pitfalls:
+- Ne beszélj az egyik félről a másik háta mögött a csapatban. A konfliktus kezelése maradjon a három érintett között.
+- Ha egyértelmű, hogy az egyik fél nem tartja be a megállapodást, azt már egyéni teljesítménybeszélgetésen kezeld, ne újabb közös beszélgetésen.
+follow_ups:
+- Mit tegyek, ha a közös beszélgetés vitába torkollik?
+- Hogyan kövessem a megállapodást a következő hónapban?

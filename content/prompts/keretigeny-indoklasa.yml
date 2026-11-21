@@ -1,0 +1,90 @@
+title: Keretigény vagy beruházási kérés indoklása
+seo_title: 'Keretigény indoklása: beruházási kérés írása'
+summary: Pénzt kérsz egy eszközre, emberre vagy projektre? Kapsz egyoldalas indoklást, költség-haszon vázlatot, alternatívákat és válaszokat az ellenvetésekre.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- költségvetés
+- beruházás
+- indoklás
+- business case
+- döntéskérés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Keretet vagy beruházást kérek. Segíts megírni az indoklást.
+
+  Mit kérek, mennyiért: [KÉRÉS]
+  Mi a mostani helyzet, és mi a gond vele: [HELYZET]
+  Mi a várható haszon (számokkal, ha vannak): [HASZON]
+  Kinek írom, és mi a fontos neki: [DÖNTÉSHOZÓ]
+
+  Kérem:
+  1. Egyoldalas indoklást: a kérés egy mondatban, a probléma, a javasolt megoldás, a költség, a haszon, a kockázat, a következő lépés.
+  2. Egy egyszerű költség-haszon táblát a megadott számokból, és jelöld, mi a becslés és mi a mért adat.
+  3. Két-három alternatívát, a „nem csinálunk semmit” lehetőséggel együtt, és miért a javasolt a jobb.
+  4. A valószínű ellenvetéseket és rövid válaszokat.
+
+  Csak a megadott számokat használd. Ha a haszon nem számszerűsíthető, mondd ki, és írd le, hogyan lehetne mérni. Megtérülési időt csak akkor számolj, ha minden adat megvan, és mutasd a számítást.
+example_input:
+- field: KÉRÉS
+  value: Egy jegykezelő rendszer éves előfizetése a belső informatikai támogatáshoz, évi 1 200 000 Ft.
+- field: HELYZET
+  value: Az informatikai kérések e-mailben és szóban jönnek. Gyakran elvesznek, és senki nem látja, mi van folyamatban.
+- field: HASZON
+  value: A két informatikus becslése szerint hetente összesen kb. 5 órát töltenek a kérések keresésével és egyeztetésével. Átlagos óraköltségük (bérrel, járulékkal) kb. 8000 Ft.
+- field: DÖNTÉSHOZÓ
+  value: A pénzügyi igazgató. Neki a megtérülés és a kiszámíthatóság a fontos.
+example_tool: Claude
+example_output: |
+  **Indoklás**
+  *Kérés:* évi 1 200 000 Ft egy jegykezelő rendszerre a belső informatikai támogatáshoz.
+
+  *Probléma:* az informatikai kérések most e-mailben és szóban érkeznek. Elvesznek, és nem látszik, mi van folyamatban, ezért az informatikusok sok időt töltenek keresgéléssel és egyeztetéssel.
+
+  *Megoldás:* jegykezelő rendszer: minden kérés egy helyen, állapottal és felelőssel.
+
+  *Költség:* évi 1 200 000 Ft.
+
+  *Haszon:* lásd a táblát. Ezen felül: átlátható terhelés, kevesebb elveszett kérés, de ezek nem számszerűsíthetők a megadott adatokból.
+
+  *Kockázat:* a bevezetés első hónapjaiban a kollégáknak meg kell szokniuk, hogy ne e-mailben kérjenek.
+
+  *Következő lépés:* egy hónapos próbaidőszak, ha a szolgáltató ad ilyet.
+
+  **Költség-haszon**
+  | Tétel | Érték | Forrás |
+  |---|---|---|
+  | Éves költség | 1 200 000 Ft | ajánlat |
+  | Megtakarított idő | 5 óra/hét × 48 hét = 240 óra/év | *becslés* (az informatikusoké) |
+  | Az idő értéke | 240 × 8000 Ft = 1 920 000 Ft/év | *becslés* |
+  | Különbség | +720 000 Ft/év | *becslésből számolva* |
+
+  A megtérülés az informatikusok becslésén múlik. Ha a megtakarítás csak heti 3 óra, az idő értéke 1 152 000 Ft, ami nagyjából a költséggel egyezik.
+
+  **Alternatívák**
+  1. *Semmi:* nincs költség, de a heti 5 óra továbbra is elmegy.
+  2. *Közös táblázat vagy megosztott postafiók:* olcsó, de nincs állapotkövetés és felelős.
+  3. *Jegykezelő (javasolt).*
+
+  **Ellenvetések**
+  - *„Biztos, hogy heti 5 óra?”* Ez becslés. Javaslom, hogy két hétig mérjük, mielőtt döntünk. [...]
+  - *„Nem elég egy táblázat?”* [...]
+
+  **Mérés a bevezetés után**
+  Kérések száma, átlagos megoldási idő, és az informatikusok heti időráfordítása egyeztetésre.
+why: |
+  A becslés és a mért adat szétválasztása a pénzügyi döntéshozónál a hitelesség alapja: ha egy becslést mért adatként mutatsz be, és kiderül, az egész kérés gyengül. Az érzékenységi példa (mi van, ha csak 3 óra) megmutatja, mennyire stabil az érv.
+
+  A „nem csinálunk semmit” alternatíva azért kell, mert a döntéshozó mindig ezzel hasonlítja össze a kérést, ezért jobb, ha te mondod ki előre.
+pitfalls:
+- A heti 48 munkahét feltételezés, igazítsd a saját szabadságolási rendetekhez.
+- 'Ha a szolgáltató ad próbaidőszakot, az erősebb érv bármilyen becslésnél: mérd meg a valós megtakarítást.'
+follow_ups:
+- Írj kísérő e-mailt a pénzügyi igazgatónak.
+- Készíts egy kéthetes mérési tervet az informatikusoknak.

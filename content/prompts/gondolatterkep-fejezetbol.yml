@@ -1,0 +1,102 @@
+title: Gondolattérkép egy tankönyvi fejezetből
+seo_title: Gondolattérkép készítése tankönyvi fejezetből
+summary: Egy hosszú fejezet, és nem látod a szerkezetét? Kapsz egy szöveges gondolattérképet ágakkal és kapcsolatokkal, amit lerajzolhatsz vagy eszközbe tehetsz.
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- gondolattérkép
+- mind map
+- jegyzet
+- tanulás
+- összefoglalás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts gondolattérképet ebből a tananyagból.
+
+  A fejezet vagy a jegyzet: [ANYAG]
+  Mire használom (vizsga, felelet, megértés): [CÉL]
+
+  Kérem:
+  1. A központi témát és 4-6 fő ágat.
+  2. Minden ágon 2-5 kulcsszót vagy rövid kifejezést, nem egész mondatokat.
+  3. Jelöld a kapcsolatokat az ágak között (például „ez okozza ezt”, „ez ennek a példája”).
+  4. A térképet behúzásos listaként, és egy Mermaid mindmap kódként is, amit egy eszközbe beilleszthetek.
+  5. Három kérdést, amellyel ellenőrizhetem, értem-e a térképet.
+
+  Csak a megadott anyagból dolgozz. Ha az anyagban valami nem egyértelmű, jelezd.
+example_input:
+- field: ANYAG
+  value: 'Az ipari forradalom Angliában kezdődött a 18. század második felében. Okai: a mezőgazdaság fejlődése (több élelem, munkaerő szabadult fel), a szén- és vasérc-készletek, a gyarmatokról érkező tőke és nyersanyag. Fontos találmányok: a gőzgép (James Watt tökéletesítette), a fonógép, a mechanikus szövőszék. Következményei: a gyárak megjelenése, a városok gyors növekedése, a munkásosztály kialakulása, rossz munkakörülmények, később munkásmozgalmak.'
+- field: CÉL
+  value: Felelet a következő történelemórán.
+example_tool: Claude
+example_output: |
+  **Behúzásos lista**
+  - **Ipari forradalom**
+    - **Hol és mikor?**
+      - Anglia
+      - 18. század második fele
+    - **Okok**
+      - mezőgazdaság fejlődése → több élelem, felszabaduló munkaerő
+      - szén és vasérc
+      - tőke és nyersanyag a gyarmatokról
+    - **Találmányok**
+      - gőzgép (James Watt tökéletesítette)
+      - fonógép
+      - mechanikus szövőszék
+    - **Következmények**
+      - gyárak
+      - városok gyors növekedése
+      - munkásosztály
+      - rossz munkakörülmények → munkásmozgalmak
+
+  **Kapcsolatok**
+  - Felszabaduló munkaerő (okok) → munkásosztály (következmények)
+  - Szén (okok) → a gőzgép üzemanyaga (találmányok)
+  - Találmányok → gyárak
+
+  **Mermaid kód**
+  ```
+  mindmap
+    root((Ipari forradalom))
+      Hol és mikor
+        Anglia
+        18. század második fele
+      Okok
+        Mezőgazdaság fejlődése
+        Szén és vasérc
+        Tőke és nyersanyag a gyarmatokról
+      Találmányok
+        Gőzgép, James Watt
+        Fonógép
+        Mechanikus szövőszék
+      Következmények
+        Gyárak
+        Városok növekedése
+        Munkásosztály
+        Rossz munkakörülmények
+        Munkásmozgalmak
+  ```
+
+  **Ellenőrző kérdések**
+  1. Hogyan függ össze a mezőgazdaság fejlődése a munkásosztály kialakulásával?
+  2. Miért volt fontos a szén a gőzgép szempontjából?
+  3. Milyen következménye volt a rossz munkakörülményeknek?
+
+  **Megjegyzés:** a szén és a gőzgép kapcsolatát az anyag nem mondja ki szó szerint, ez az én következtetésem. Ellenőrizd a tankönyvben.
+why: |
+  A kulcsszavas ágak és a kapcsolatok miatt a térkép a szerkezetet mutatja meg, nem a szöveget ismétli. A felelethez ez azért jó, mert a kapcsolatok mentén el tudod mondani, mi miből következik.
+
+  A kétféle formátum azért kell, mert a behúzásos lista papíron lerajzolható, a Mermaid kódot pedig sok jegyzet- és diagramkészítő eszköz megjeleníti.
+pitfalls:
+- A legjobb, ha a térképet kézzel is lerajzolod. A rajzolás maga is segít megjegyezni.
+- Ha a modell olyan kapcsolatot húz, ami nincs az anyagban, ellenőrizd a tankönyvben, mielőtt megtanulod.
+follow_ups:
+- Mondd el a térkép alapján egy kétperces feleletet, és javítsd a hibáimat.
+- Készíts tanulókártyákat ebből a térképből.

@@ -1,0 +1,77 @@
+title: Nyelvtani szabály megértése a saját példáidon
+seo_title: Nyelvtani szabály magyarázata saját példákkal
+summary: A tankönyvi magyarázat nem ül meg? A saját mondataidon keresztül magyarázzuk el a szabályt, gyakorlófeladatokkal és a jellemző hibáiddal.
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- nyelvtan
+- nyelvtanulás
+- angol
+- német
+- gyakorlás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Nem értem ezt a nyelvtani szabályt: [SZABÁLY]
+
+  A nyelv és a szintem: [NYELV]
+  Néhány mondat, amit írtam, és amiben szerintem hibáztam: [MONDATAIM]
+  Mit szeretnék vele kifejezni általában (milyen helyzetekben kell): [HELYZET]
+
+  Kérem:
+  1. A szabályt egyszerűen, legfeljebb öt mondatban, a magyarral összevetve, ha ez segít.
+  2. A mondataimat javítva, és mindegyiknél egy mondatban, mi volt a hiba.
+  3. Egy egyszerű döntési kérdést vagy lépést, amivel eldönthetem, mikor melyik formát használjam.
+  4. 8 gyakorlómondatot, a megoldásokkal a végén, külön.
+
+  Ha egy szabálynak vannak kivételei, a leggyakoribbakat említsd meg, de ne terhelj túl. Ha a mondataim mindegyike jó, mondd meg.
+example_input:
+- field: SZABÁLY
+  value: Mikor present perfect és mikor past simple angolul.
+- field: NYELV
+  value: Angol, kb. B1.
+- field: MONDATAIM
+  value: 'I have seen this film last week.
+
+    I lived here since 2020.
+
+    Did you ever been to London?'
+- field: HELYZET
+  value: Munkahelyi e-mailekben és beszélgetésben, amikor valamiről beszámolok.
+example_tool: Claude
+example_output: |
+  **A szabály röviden**
+  A past simple befejezett múlt, konkrét időponttal vagy időszakkal, ami már elmúlt (yesterday, last week, in 2020). A present perfect a múltat a jelenhez köti: vagy nincs megadva, mikor történt, vagy egészen mostanáig tart. Magyarul mindkettőt múlt idővel mondjuk, ezért keverjük őket.
+
+  **A mondataid javítva**
+  1. *I have seen this film last week.* → **I saw this film last week.** A „last week” konkrét, elmúlt időpont, ezért past simple.
+  2. *I lived here since 2020.* → **I have lived here since 2020.** A „since” azt jelenti, hogy 2020 óta egészen mostanáig, ezért present perfect.
+  3. *Did you ever been to London?* → **Have you ever been to London?** Az „ever” az egész életedre kérdez, mostanáig, ezért present perfect. A „did” után amúgy sem állhat „been”.
+
+  **Döntési kérdés**
+  Megmondod vagy tudod, *mikor* történt, és az az idő már lezárult? → past simple.
+  Nem fontos, mikor, vagy egészen mostanáig tart? → present perfect.
+
+  **Gyakorlás**
+  1. I ___ (send) the report yesterday.
+  2. We ___ (work) on this project since March.
+  3. ___ you ___ (finish) the presentation yet?
+  4. [...]
+
+  **Megoldások**
+  1. sent 2. have worked / have been working 3. Have, finished [...]
+why: |
+  A saját hibás mondataid javítása a leghatékonyabb tanulás, mert pont azt a gondolkodást javítja, amit te csinálsz. A magyarral való összevetés megmutatja, honnan jön a hiba: a magyarban egy múlt idő van, az angolban kettő.
+
+  A döntési kérdés azért fontos, mert egy egyszerű kérdés beszéd közben is gyorsan alkalmazható, egy hosszú szabálylista nem.
+pitfalls:
+- A brit és az amerikai angol néha eltér ebben (az amerikai gyakrabban használ past simple-t a „just” és „already” mellett). Ha az egyik változatot tanulod, mondd meg.
+- A gyakorlómondatok megoldását csak utána nézd meg, és ahol hibáztál, kérdezz rá, miért.
+follow_ups:
+- Adj 10 nehezebb mondatot, ahol a present perfect continuous is szóba jön.
+- Javítsd ki ezt az e-mailt, és mutasd meg az igeidőhibákat.

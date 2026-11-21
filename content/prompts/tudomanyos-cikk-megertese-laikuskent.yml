@@ -1,0 +1,75 @@
+title: Tudományos cikk megértése laikusként
+seo_title: Tudományos cikk megértése laikusként AI-jal
+summary: Egy kutatás, amiről a hírekben olvastál, vagy egy cikk az iskolához. Kapsz közérthető összefoglalót, a módszer gyengéit és azt, mit állít és mit nem.
+category: tanulas
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- tudományos cikk
+- kutatás
+- kritikai olvasás
+- összefoglaló
+- forráskritika
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megérteni ezt a tudományos cikket. Laikus vagyok a témában.
+
+  A cikk (absztrakt, vagy a szöveg részei): [CIKK]
+  Miért olvasom, mit szeretnék megtudni: [CÉL]
+  Ahol hallottam róla (hírcikk, poszt), ha van: [HÍR]
+
+  Kérem:
+  1. Közérthető összefoglalót legfeljebb 150 szóban: mit vizsgáltak, hogyan, mit találtak.
+  2. A módszer fontos részleteit: hány résztvevő vagy minta, milyen típusú vizsgálat (például megfigyeléses vagy kísérleti), mi volt az összehasonlítás alapja.
+  3. Mit állít a cikk, és mit nem. Különösen: ok-okozatot vagy csak összefüggést mutat?
+  4. Ha megadtam a hírt, mennyire egyezik az a cikk állításaival.
+  5. A szakkifejezéseket, egy-egy mondatban.
+
+  Csak a megadott szövegből dolgozz. Ha valami nincs benne (például a minta mérete), írd le, hogy hiányzik. Ne adj egészségügyi tanácsot a cikk alapján.
+example_input:
+- field: CIKK
+  value: 'Absztrakt: Egy megfigyeléses vizsgálatban 2400 felnőtt kávéfogyasztási szokásait és alvásminőségét kérdőívvel mértük. A napi három csészénél több kávét fogyasztók körében gyengébb önbevallásos alvásminőséget találtunk, az életkorra és a nemre korrigálva.'
+- field: CÉL
+  value: Érdekel, hogy tényleg rosszabbul alszik-e, aki sok kávét iszik.
+- field: HÍR
+  value: 'Egy poszt szerint „tudósok bebizonyították: a kávé tönkreteszi az alvásodat”.'
+example_tool: Claude
+example_output: |
+  **Összefoglaló**
+  A kutatók 2400 felnőttet kérdeztek meg arról, mennyi kávét isznak, és milyennek érzik az alvásukat. Azt találták, hogy akik napi háromnál több csészét isznak, azok rosszabbnak értékelik az alvásukat. Az eredményt az életkor és a nem hatásával korrigálták.
+
+  **A módszer**
+  - 2400 felnőtt.
+  - *Megfigyeléses* vizsgálat: nem osztották csoportokba az embereket, csak megkérdezték őket.
+  - Az alvást *önbevallással*, kérdőívvel mérték, nem műszerrel.
+  - Korrigáltak az életkorra és a nemre, de más tényezőkre (például munkarend, stressz) az absztrakt alapján nem.
+
+  **Mit állít és mit nem**
+  - *Állítja:* a sok kávét fogyasztók rosszabbnak érzik az alvásukat.
+  - *Nem állítja:* hogy a kávé *okozza* a rosszabb alvást. Lehet fordítva is: aki rosszul alszik, napközben több kávét iszik. Vagy egy harmadik tényező (például éjszakai műszak) mindkettőre hat.
+
+  **A poszt és a cikk**
+  A poszt („bebizonyították”, „tönkreteszi”) jóval erősebbet állít, mint a cikk. Egy megfigyeléses vizsgálat összefüggést mutat, ok-okozati bizonyítékot nem.
+
+  **Szakkifejezések**
+  - *Megfigyeléses vizsgálat:* a kutatók csak megfigyelik, ami van, nem avatkoznak be.
+  - *Önbevallás:* a résztvevők maguk mondják meg, nem mérik.
+  - *Korrigálás:* a kutatók statisztikailag kiszűrik bizonyos tényezők hatását.
+
+  **Ami hiányzik az absztraktból**
+  Mekkora a különbség, és milyen országban, milyen időszakban készült.
+why: |
+  A módszer és a vizsgálattípus kiemelése azért fontos, mert ettől függ, mennyire lehet hinni egy eredménynek, és ez a hírekből gyakran kimarad. Az „állítja és nem állítja” rész tanít meg a leggyakoribb hibát felismerni: az összefüggést okként tálalják.
+
+  A hír és a cikk összevetése gyakorlati forráskritika, amit később saját magad is el tudsz végezni.
+pitfalls:
+- Az absztrakt nem a teljes cikk. A fontos részletek (korlátok, mértékek) gyakran csak a teljes szövegben vannak.
+- Egy cikk soha nem a teljes kép. Ha döntést hoznál (például egészségügyi kérdésben), kérdezz szakembert, ez nem tanácsadás.
+follow_ups:
+- Milyen vizsgálattal lehetne kideríteni, hogy a kávé okozza-e?
+- Hogyan keressek a témában összefoglaló tanulmányt (metaanalízist)?

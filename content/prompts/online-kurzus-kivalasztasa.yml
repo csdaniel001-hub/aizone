@@ -1,0 +1,84 @@
+title: Online kurzus kiválasztása több ajánlat közül
+seo_title: 'Online kurzus kiválasztása: szempontok, kérdések'
+summary: Három kurzus, mind ígér valamit. Kapsz szempontrendszert, egy összehasonlító táblát a megadott adatokból és kérdéseket, amiket vásárlás előtt érdemes feltenni.
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- online kurzus
+- képzés
+- továbbtanulás
+- összehasonlítás
+- vásárlás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Online kurzust választanék. Segíts összehasonlítani őket.
+
+  Mit szeretnék megtanulni, és mire használnám: [CÉL]
+  A kurzusok (cím, ár, időtartam, tartalom, oktató, amit tudok róluk): [KURZUSOK]
+  Mennyi időm van hetente, és hogyan tanulok szívesen: [IDŐ]
+
+  Kérem:
+  1. Szempontrendszert, ami a célomhoz illik (például gyakorlati feladatok, visszajelzés, aktualitás, közösség, tanúsítvány).
+  2. Összehasonlító táblázatot a megadott adatokból, és jelöld, mi hiányzik.
+  3. Figyelmeztető jeleket, amelyekre egy kurzushirdetésnél érdemes figyelni.
+  4. Kérdéseket, amelyeket vásárlás előtt feltehetek a szervezőnek.
+
+  Csak a megadott információt használd a kurzusokról. Ne állíts semmit az oktatóról vagy a kurzus minőségéről, amit nem adtam meg.
+example_input:
+- field: CÉL
+  value: Adatelemzést szeretnék tanulni, hogy a jelenlegi marketinges munkámban jobban értsem a számokat. Később talán váltanék.
+- field: KURZUSOK
+  value: 'A: 8 hetes, élő online órák heti egyszer, 180 000 Ft, mentorral, a végén egy saját projekt.
+
+    B: Felvett videók, 40 óra anyag, 25 000 Ft, a saját tempódban, tanúsítvánnyal, a hirdetés szerint „munkát garantál”.
+
+    C: 12 hetes, egyetemi szervezésű, 120 000 Ft, kéthetente feladat értékeléssel.'
+- field: IDŐ
+  value: Hetente 4-5 óra, esténként. Jobban tanulok, ha van határidő.
+example_tool: Claude
+example_output: |
+  **Szempontok a célodhoz**
+  1. Gyakorlati feladatok saját adaton vagy életszerű adaton.
+  2. Visszajelzés valakitől a munkádra.
+  3. Határidők és ritmus (ezt kiemelted).
+  4. Mennyire illik a marketinges munkádhoz.
+  5. Ár.
+
+  **Összehasonlítás**
+  | | A | B | C |
+  |---|---|---|---|
+  | Forma | élő órák, mentor | felvett videók | feladatok értékeléssel |
+  | Időtartam | 8 hét | saját tempó | 12 hét |
+  | Ár | 180 000 Ft | 25 000 Ft | 120 000 Ft |
+  | Visszajelzés | mentor, saját projekt | *nincs adat* | kéthetente |
+  | Határidő | heti óra | nincs | kéthetente |
+  | Hiányzó adat | mit használnak (eszközök), heti terhelés | ki az oktató, frissítés dátuma | heti terhelés, mit tanítanak pontosan |
+
+  **Figyelmeztető jelek**
+  - **„Munkát garantál” (B):** ezt egy kurzus nem tudja ígérni. Kérdezd meg, mit értenek alatta, és mi történik, ha nem kapsz munkát.
+  - Ha nem derül ki, mikor frissítették utoljára az anyagot, egy gyorsan változó szakmában ez fontos.
+
+  **Kérdések a szervezőknek**
+  1. Milyen eszközöket és programokat tanítotok (például Excel, SQL, Python, valamilyen vizualizációs eszköz)?
+  2. Hány óra munkát jelent hetente a feladatokkal együtt?
+  3. Lehet-e mintaórát vagy mintafeladatot látni?
+  4. Mi a visszatérítési feltétel, ha az első héten kiderül, hogy nem nekem való?
+
+  **A célod és a ritmusod alapján**
+  Az A és a C illik jobban, mert van határidő és visszajelzés, amit fontosnak mondtál. A B olcsó, de a ritmusod alapján könnyen félbemaradhat. A döntéshez a hiányzó adatokat érdemes bekérni.
+why: |
+  A célhoz igazított szempontrendszer miatt nem az ár vagy a marketingszöveg dönt, hanem az, hogy mire lesz szükséged. A „hiányzó adat” sor megmutatja, mit kell még megtudnod, mielőtt fizetsz.
+
+  A tiltás, hogy a modell az oktatóról vagy a minőségről állítson valamit, azért fontos, mert ezekről nincs megbízható információja, és egy téves dicséret vagy kritika félrevezető lenne.
+pitfalls:
+- Keress független véleményeket korábbi résztvevőktől, ne csak a kurzus oldalán lévő idézeteket nézd.
+- Ha a munkáltatód támogatja a képzést, kérdezd meg, milyen feltételekkel, és van-e előnyben részesített szolgáltató.
+follow_ups:
+- Írj e-mailt az A kurzus szervezőjének a kérdéseimmel.
+- Készíts egy 4 hetes ingyenes tanulási tervet, amivel kipróbálhatom, érdekel-e.

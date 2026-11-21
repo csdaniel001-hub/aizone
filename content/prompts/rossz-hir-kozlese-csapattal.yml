@@ -1,0 +1,80 @@
+title: Rossz hír közlése a csapattal
+seo_title: 'Rossz hír közlése a csapattal: felkészülés'
+summary: Elmarad a bónusz, leállítanak egy projektet, vagy átszervezés jön. Kapsz egy egyenes, emberi közlési tervet, szöveget és válaszokat a nehéz kérdésekre.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vezetés
+- rossz hír
+- kommunikáció
+- változás
+- csapatmegbeszélés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Rossz hírt kell közölnöm a csapatommal. Segíts felkészülni.
+
+  Mi a hír: [HÍR]
+  Miért történt, amennyit elmondhatok: [OK]
+  Kit hogyan érint: [HATÁS]
+  Mit tudok és mit nem tudok még: [AMIT TUDOK]
+  Hogyan közlöm (megbeszélés, egyénileg, e-mail): [FORMA]
+
+  Kérem:
+  1. A közlés sorrendjét: ki tudja meg először, egyéni beszélgetések kellenek-e előtte.
+  2. A nyitó szöveget, legfeljebb 150 szóban: a hír az első két mondatban, kertelés nélkül.
+  3. 6-8 valószínű nehéz kérdést, és őszinte válaszokat, a „még nem tudom” esetekre is.
+  4. Mit csináljak utána: egyéni beszélgetések, követő üzenet, mikor jelentkezem újra.
+
+  Ne szépítsd a hírt, és ne ígérj semmit, ami nincs a megadottakban. Ha a hír munkajogi kérdést érint, jelezd, hogy a HR-rel egyeztessek. Ez nem jogi tanácsadás.
+example_input:
+- field: HÍR
+  value: Az idei éves bónuszt a cég nem fizeti ki, mert a cég nem érte el az éves eredménycélt.
+- field: OK
+  value: A cég két nagy ügyfelet elveszített az év második felében. Ez nem a csapat teljesítményén múlt.
+- field: HATÁS
+  value: A csapat 9 tagja számított rá, a bónusz átlagosan egyhavi fizetés körüli.
+- field: AMIT TUDOK
+  value: Tudom, hogy a béremelés januárban megmarad. Nem tudom, lesz-e jövőre bónusz.
+- field: FORMA
+  value: Csapatmegbeszélés pénteken, a cég hivatalos e-mailje után.
+example_tool: Claude
+example_output: |
+  **Sorrend**
+  1. A hivatalos e-mail előtt: ha van a csapatban valaki, akit különösen érint (például tudod, hogy a bónuszra tervezett), egy rövid egyéni beszélgetés.
+  2. A hivatalos e-mail után, minél hamarabb: a csapatmegbeszélés. Ne hagyd, hogy napokig csak az e-mailből és a folyosói hírekből tudjanak.
+
+  **Nyitó szöveg**
+  „Az e-mailt már láttátok, de szeretném nektek személyesen is elmondani: idén a cég nem fizet bónuszt, mert nem értük el az éves eredménycélt.
+
+  Ez nem a ti munkátokon múlt. A cég két nagy ügyfelet elveszített az év második felében, és emiatt maradtunk el a céltól. Tudom, hogy sokan számítottatok rá, és ez nagy csalódás. Nekem is az.
+
+  Amit biztosan tudok: a januári béremelés megmarad. Amit még nem tudok: lesz-e jövőre bónusz. Ha megtudom, elsőként nektek mondom el.
+
+  Most szeretném meghallgatni, mi van bennetek, és amire tudok, válaszolok.”
+
+  **Nehéz kérdések**
+  1. *„Miért csak most szóltok?”* [Ha volt jel korábban, ismerd el. Ha nem tudtál róla, mondd ki.]
+  2. *„Akkor jövőre se lesz?”* „Nem tudom. Nem akarok olyat ígérni, amit nem tudok betartani.”
+  3. *„A vezetők kapnak bónuszt?”* [Ezt előre tudd meg, mert biztosan felmerül.]
+  4. *„Mit tehetünk mi azért, hogy jövőre legyen?”* [...]
+
+  **Utána**
+  - A következő két hétben egyéni beszélgetés mindenkivel, ne csak a megszokott menetrend szerint.
+  - Egy rövid követő üzenet a megbeszélés után, a fő pontokkal.
+  - Egy időpont, amikor visszatérsz a jövő évi kérdésre.
+why: |
+  A hír az első két mondatban azért fontos, mert a kertelés csak növeli a feszültséget, és a csapat úgyis érzi, hogy valami rossz jön. A „tudom és nem tudom” szétválasztása építi a bizalmat: az őszinte „nem tudom” sokkal jobb, mint egy ígéret, amit később vissza kell vonni.
+
+  A nehéz kérdésekre való felkészülés megóvja a megbeszélést attól, hogy egy váratlan kérdés miatt bizonytalannak vagy kitérőnek tűnj.
+pitfalls:
+- Ne beszélj rosszat a felsővezetésről a csapat előtt, még ha egyet is értesz a csapat csalódottságával. Tartsd magad a tényekhez.
+- Számíts arra, hogy valaki ezután más állást kezd keresni. Az egyéni beszélgetéseken ezt nyíltan is felhozhatod.
+follow_ups:
+- Írj egy rövid követő e-mailt a megbeszélés utánra.
+- Hogyan beszéljek egyénileg azzal a kollégával, aki a bónuszból tervezett?

@@ -1,0 +1,80 @@
+title: Új vezetőként bemutatkozás a csapatnak
+seo_title: Új vezető bemutatkozása a csapatnak
+summary: Új csapatot kapsz, és az első benyomás számít. Kapsz rövid bemutatkozó beszédet, egy első hónapos tervet és kérdéseket az egyéni ismerkedő beszélgetésekhez.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- új vezető
+- bemutatkozás
+- első 90 nap
+- csapatépítés
+- egyéni beszélgetés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Új vezetőként kezdek egy csapatnál. Segíts a bemutatkozásban és az első hetekben.
+
+  A csapat (létszám, terület, előzmények, például ki vezette eddig): [CSAPAT]
+  Ki vagyok, mi a hátterem: [ÉN]
+  Mit várnak tőlem a felettesek: [ELVÁRÁS]
+  Amit eddig hallottam a csapatról: [AMIT HALLOTTAM]
+
+  Kérem:
+  1. Egy rövid bemutatkozást az első csapatmegbeszélésre (legfeljebb 2 perc elmondva): ki vagyok, hogyan szeretek dolgozni, mit fogok csinálni az első hetekben.
+  2. Egy első 30 napos tervet: mit akarok megérteni, kivel beszélek, mit nem változtatok meg még.
+  3. 8-10 kérdést az egyéni ismerkedő beszélgetésekhez.
+  4. Hibákat, amiket új vezetőként érdemes elkerülni ebben a helyzetben.
+
+  A bemutatkozás ne legyen tele ígéretekkel. Ne kritizáld az előző vezetőt, és ne mondj olyat, amit nem tudsz még betartani.
+example_input:
+- field: CSAPAT
+  value: 7 fős ügyfélkapcsolati csapat egy közepes szoftvercégnél. Az előző vezető fél éve ment el, azóta a legtapasztaltabb kolléga vitte ideiglenesen.
+- field: ÉN
+  value: Kívülről jövök, egy másik cégnél vezettem hasonló csapatot három évig.
+- field: ELVÁRÁS
+  value: Javuljon a meglévő ügyfelek megtartása, és legyen rendszeresebb a riportolás.
+- field: AMIT HALLOTTAM
+  value: A csapat fáradt, mert fél évig vezető nélkül dolgozott. Az ideiglenes vezető maga is jelentkezett a pozícióra.
+example_tool: Claude
+example_output: |
+  **Bemutatkozás**
+  „Sziasztok, [Név] vagyok. Az elmúlt három évben egy másik cégnél vezettem hasonló ügyfélkapcsolati csapatot, előtte magam is ügyfélkapcsolati munkatárs voltam.
+
+  Tudom, hogy az elmúlt fél év nem volt könnyű, és azt is, hogy [ideiglenes vezető neve] közben nagyon sokat vitt a vállán. Ezt szeretném megköszönni neki, és nektek is.
+
+  Az első hetekben főleg tanulni szeretnék: hogyan dolgoztok, mi működik jól, és mi az, ami akadályoz. Mindenkivel szeretnék egyénileg is leülni a következő két hétben.
+
+  Nem fogok rögtön mindent megváltoztatni. Ha valamin változtatunk, azt veletek együtt döntjük el.”
+
+  **Első 30 nap**
+  - *1-2. hét:* egyéni beszélgetés mindenkivel, az ideiglenes vezetővel elsőként és hosszabban. Ügyfélhívások meghallgatása.
+  - *3. hét:* a meglévő riportok és az ügyfélmegtartási adatok áttekintése.
+  - *4. hét:* összefoglaló a csapatnak és a felettesnek: mit láttam, mi a következő lépés.
+  - *Ami nem változik még:* a meglévő folyamatok és megbeszélések rendje.
+
+  **Kérdések az egyéni beszélgetésekre**
+  1. Mi az, amit a munkádban a legjobban szeretsz?
+  2. Mi az, ami a legtöbb energiádat elviszi?
+  3. Mit gondolsz, mi működik jól a csapatban, amit nem szabad elrontanom?
+  4. Ha egy dolgot megváltoztathatnál, mi lenne az?
+  5. Hogyan szereted, ha visszajelzést kapsz?
+  6. [...]
+
+  **Hibák, amiket kerülj**
+  - Az ideiglenes vezetővel való beszélgetést ne halaszd el. Ő pályázott a pozícióra, és ez nehéz helyzet neki. Ismerd el a munkáját, és kérdezd meg, mit szeretne a jövőben.
+  - Ne hozd a régi céged módszereit rögtön, „mi ott így csináltuk” mondatokkal.
+why: |
+  A tanulásra épülő bemutatkozás azért működik, mert egy fáradt csapat nem gyors változásokat, hanem figyelmet vár. Az ideiglenes vezető elismerése és a vele való első beszélgetés a legérzékenyebb pont, ezért kap külön figyelmet.
+
+  Az ígéretek és az előző vezető kritikájának tilalma azért fontos, mert ezekkel az első héten lehet a legtöbb bizalmat elveszíteni.
+pitfalls:
+- Az egyéni beszélgetéseken elhangzottakat kezeld bizalmasan. Ha valamit a csapat elé vinnél, kérdezd meg előtte az illetőt.
+- Az elvárásokat (megtartás, riport) a 30 nap után kezd el, előbb értsd meg, miért úgy működnek most a dolgok, ahogy.
+follow_ups:
+- Hogyan vezessem le a beszélgetést az ideiglenes vezetővel?
+- Írj egy 30 napos összefoglaló sablont a felettesemnek.

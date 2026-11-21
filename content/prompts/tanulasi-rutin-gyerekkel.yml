@@ -1,0 +1,74 @@
+title: Tanulási rutin kitalálása a gyerekkel együtt
+seo_title: Tanulási rutin kialakítása gyerekkel
+summary: Esténként küzdelem a házi feladat? Kapsz egy közösen kitölthető heti rutint, rövid tanulási blokkokat és ötleteket, mit csinálj, amikor elakad vagy elfárad.
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szülőknek
+- házi feladat
+- tanulási rutin
+- általános iskola
+- motiváció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék a gyerekemmel közösen egy tanulási rutint kialakítani.
+
+  A gyerek életkora, osztálya, és mi megy neki nehezen: [GYEREK]
+  A délutánjaink (különóra, sport, mikor érünk haza): [NAPIREND]
+  Mi a gond most: [GOND]
+
+  Kérem:
+  1. Egy heti rutintervet a napirendünk köré, rövid tanulási blokkokkal és szünetekkel. Az idők legyenek javaslatok, amit a gyerekkel együtt igazítunk.
+  2. Egy beszélgetési javaslatot, hogyan vonjam be a gyereket a tervbe.
+  3. Ötleteket arra, mit csináljak, amikor elakad, sír vagy feladja (a feladat helyett nem megoldani).
+  4. Egy egyszerű, a gyereknek való követőtáblát.
+
+  Ne adj egészségügyi vagy diagnosztikai tanácsot. Ha a nehézségek tartósak, javasold, hogy beszéljek a tanítóval vagy iskolapszichológussal.
+example_input:
+- field: GYEREK
+  value: 9 éves lány, 3. osztály. A matek szöveges feladatok és az olvasás megy nehezen.
+- field: NAPIREND
+  value: Hétfőn és szerdán úszás 16-17 óráig, 17:30-ra érünk haza. A többi nap 16 órára vagyunk otthon.
+- field: GOND
+  value: A házi feladat sokszor estig elhúzódik, mert közben elkalandozik, és a végén mindketten idegesek vagyunk.
+example_tool: Claude
+example_output: |
+  **Heti rutin (javaslat)**
+  | Nap | Mikor | Mit |
+  |---|---|---|
+  | Hétfő, szerda | 17:45 uzsonna, 18:00-18:40 | Csak a kötelező házi, két rövid blokkban, köztük 5 perc szünet |
+  | Kedd, csütörtök | 16:15 uzsonna, 16:30-17:20 | Házi, utána 10 perc közös olvasás |
+  | Péntek | 16:30-17:00 | Rövid, könnyű ismétlés, vagy szabad, ha nincs házi |
+  | Hétvége | | Szabad, vagy egy közös olvasás, ha kedve van |
+
+  A blokkok 15-20 percesek, utána rövid szünet. Ha egy blokk alatt végez, nem kell tovább ülnie.
+
+  **A beszélgetés**
+  „Szeretném, ha kevesebbet idegeskednénk a házin. Kitalálnál velem egy tervet?” Kérdezd meg: mikor érzi magát a legjobban délután? Mi az, ami segít neki figyelni (zene nélkül, asztalnál, a szobájában)? Mit szeretne csinálni a házi után jutalomként?
+
+  **Ha elakad**
+  - *Szöveges feladatnál:* kérd meg, hogy olvassa fel hangosan, és mondja el a saját szavaival, mit kérdez a feladat. Rajzoljátok le.
+  - *Ha sír vagy feladja:* álljatok meg két percre, igyon egy pohár vizet, és utána kezdjétek a könnyebb részével.
+  - *Ha elkalandozik:* tegyetek ki egy homokórát vagy időzítőt a blokk idejére.
+
+  **Követőtábla**
+  Egy egyszerű táblázat a hét napjaival, és egy matrica minden nap, amikor a rutin szerint ment. Nem a hibátlan házi a cél, hanem hogy a rutin megvan.
+
+  **Ha a nehézségek tartósak**
+  Ha az olvasás vagy a matek hónapok óta nehéz, és a gyakorlás sem segít, beszélj a tanítóval vagy az iskolapszichológussal.
+why: |
+  A rövid blokkok és a napirendhez igazított időpontok miatt a tanulás nem nyúlik estig, és a gyerek tudja, mikor van vége. A közös tervezés azért fontos, mert a gyerek jobban betartja azt, amibe beleszólhatott.
+
+  Az „elakad” részben a megoldás helyett a gyerek gondolkodását segítő kérdések állnak, mert a cél az, hogy önállóbb legyen, nem az, hogy a szülő csinálja meg a házit.
+pitfalls:
+- Egy rutin kialakulása hetekig is eltarthat. Az első héten ne várj tökéletes eredményt.
+- Ne a követőtábla legyen a büntetés eszköze. A hiányzó matrica is rendben van, ha másnap folytatjátok.
+follow_ups:
+- Adj ötleteket, hogyan gyakoroljuk játékosan a szöveges feladatokat.
+- Hogyan beszéljek a tanítóval, hogy ne tűnjön panaszkodásnak?

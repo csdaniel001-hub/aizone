@@ -1,0 +1,91 @@
+title: Munkaköri leírás egy meglévő szerephez
+seo_title: Munkaköri leírás írása meglévő pozícióhoz
+summary: A kolléga már évek óta dolgozik, de nincs pontos leírása a munkájának. Kapsz egy közösen kitölthető kérdéssort és egy rendezett, felelősségekre bontott leírást.
+category: vezetes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- munkaköri leírás
+- HR
+- felelősségek
+- szervezet
+- vezetés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Munkaköri leírást szeretnék egy meglévő szerephez. Segíts megírni.
+
+  A szerep, és amit most csinál a kolléga (feladatok, gyakoriság): [FELADATOK]
+  Kinek jelent, kivel dolgozik együtt: [KAPCSOLATOK]
+  Miért kell a leírás (új kolléga, átszervezés, értékelés): [CÉL]
+
+  Kérem:
+  1. Egy kérdéssort, amit a kollégával közösen végigmegyünk, mielőtt véglegesítjük (mit csinál valójában, mi maradt ki).
+  2. A munkaköri leírást: a szerep célja egy mondatban, fő felelősségek csoportosítva (legfeljebb 5-6 csoport), döntési jogkör, kapcsolatok, szükséges tudás és készségek.
+  3. Jelöld, mi az, ami a feladatlistából hiányzik egy ilyen szerephez, vagy ami valószínűleg nem ide tartozik.
+
+  A leírásban ne szerepeljen bér vagy munkajogi feltétel, ezek a szerződés részei. A végleges formát a HR-rel egyeztessem, mert a cégnek lehet saját sablonja.
+example_input:
+- field: FELADATOK
+  value: 'Iroda-asszisztens egy 25 fős cégnél:
+
+    - telefon és e-mail fogadása (napi)
+
+    - irodaszer és konyhai rendelés (heti)
+
+    - új kollégák belépésének intézése: belépőkártya, laptop igénylése (alkalmanként)
+
+    - tárgyalófoglalás és vendégfogadás (napi)
+
+    - a cégvezető naptárának kezelése (napi)
+
+    - a karácsonyi buli szervezése (évente)
+
+    - a beérkező számlák továbbítása a könyvelésnek (heti)'
+- field: KAPCSOLATOK
+  value: A cégvezetőnek jelent. Együtt dolgozik a könyveléssel, az informatikussal és a beszállítókkal.
+- field: CÉL
+  value: A kolléga jövőre szülési szabadságra megy, helyettest keresünk.
+example_tool: Claude
+example_output: |
+  **Kérdéssor a kollégával**
+  1. Mi az, amit a listán nem látunk, de rendszeresen csinálsz?
+  2. Melyik feladat viszi el a legtöbb idődet egy átlagos héten?
+  3. Miben döntesz magad, és miben kérdezel meg mást?
+  4. Milyen programokat, rendszereket használsz?
+  5. Mi az, amit a legnehezebb lenne átadni egy újonnan érkezőnek?
+
+  **Munkaköri leírás: iroda-asszisztens**
+  *A szerep célja:* az iroda zavartalan működésének biztosítása és a cégvezető adminisztratív támogatása.
+
+  *Fő felelősségek*
+  1. **Fogadás és kommunikáció:** telefon és e-mail fogadása, vendégfogadás, tárgyalófoglalás.
+  2. **Cégvezetői támogatás:** a cégvezető naptárának kezelése.
+  3. **Iroda működése:** irodaszer és konyhai beszerzés, kapcsolattartás a beszállítókkal.
+  4. **Belépő kollégák:** belépőkártya, eszközigénylés az informatikussal közösen.
+  5. **Pénzügyi adminisztráció:** a beérkező számlák továbbítása a könyvelésnek.
+  6. **Rendezvények:** céges események, például az évzáró buli szervezése.
+
+  *Döntési jogkör:* [a kérdéssor 3. pontja alapján töltsd ki, például beszerzési értékhatár]
+
+  *Kapcsolatok:* a cégvezetőnek jelent. Együttműködik a könyveléssel, az informatikussal és a beszállítókkal.
+
+  *Szükséges tudás és készségek:* [...]
+
+  **Hiányzó vagy kérdéses pontok**
+  - A kilépő kollégák ügyintézése (eszközök visszavétele, kártyák letiltása) hiányzik a listából, pedig a belépés párja.
+  - A cégvezetői naptárkezelés bizalmas információkhoz is hozzáférést adhat. Érdemes rögzíteni, mi a titoktartási elvárás.
+why: |
+  A közös kérdéssor azért fontos, mert a meglévő szerepekben sok olyan feladat van, amit csak az tud, aki csinálja. Ezek egy helyettesítésnél pont hiányozni fognak. A felelősségi csoportok miatt a leírás nem egy hosszú teendőlista, hanem megmutatja a szerep szerkezetét.
+
+  A hiányzó pontok jelzése (például a kilépés) segít, hogy a leírás teljesebb legyen, mint a mostani gyakorlat.
+pitfalls:
+- A munkaköri leírás munkajogi dokumentum is lehet. A végleges változatot a HR-rel vagy munkajogásszal egyeztesd, ez nem jogi tanácsadás.
+- A kolléga a leírást egy értékelésnél vagy vitában is előveheti. Csak olyan felelősséget írj bele, amit valóban vár tőle a cég.
+follow_ups:
+- Írj ebből álláshirdetést a helyettesítésre.
+- Készíts átadási ellenőrzőlistát a szülési szabadság előtti hetekre.

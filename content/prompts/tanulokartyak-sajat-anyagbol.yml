@@ -1,0 +1,90 @@
+title: Tanulókártyák a saját anyagodból, ismétlési tervvel
+seo_title: Tanulókártyák készítése saját anyagból AI-jal
+summary: 'Szótár, képletek, évszámok vagy fogalmak: a jegyzetedből kérdés-válasz kártyák lesznek, Anki-ba importálható formában, egy egyszerű ismétlési tervvel.'
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- tanulókártya
+- Anki
+- ismétlés
+- memorizálás
+- vizsga
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts tanulókártyákat a saját anyagomból.
+
+  A tananyag (jegyzet, szöveg, lista): [ANYAG]
+  Mire kell a vizsgán vagy dolgozatban emlékeznem: [CÉL]
+  Mikor van a vizsga: [IDŐPONT]
+
+  Kérem:
+  1. Kártyákat kérdés-válasz formában. Egy kártya egy dolgot kérdezzen, a válasz legyen rövid.
+  2. Változatos kérdéstípusokat: definíció, „mi a különbség”, „mi következik ebből”, és ahol lehet, fordított kártyát is.
+  3. A kártyákat táblázatban, és egy pontosvesszővel elválasztott, Anki-ba importálható formában is (kérdés;válasz).
+  4. Egy egyszerű ismétlési tervet a vizsga időpontjáig.
+
+  Csak az anyagban szereplő információból készíts kártyát. Ha az anyagban hiba vagy ellentmondás van, jelezd külön, de ne javítsd ki magadtól.
+example_input:
+- field: ANYAG
+  value: 'Sejtbiológia jegyzet:
+
+    - A mitokondrium a sejt energiatermelő sejtszervecskéje, itt zajlik a sejtlégzés nagy része.
+
+    - A riboszóma a fehérjeszintézis helye.
+
+    - A sejtmag tartalmazza a DNS-t.
+
+    - A növényi sejtben van sejtfal és zöld színtest, az állatiban nincs.'
+- field: CÉL
+  value: 'Témazáró dolgozat 9. osztályban: sejtszervecskék és feladatuk, növényi és állati sejt különbségei.'
+- field: IDŐPONT
+  value: Egy hét múlva.
+example_tool: Claude
+example_output: |
+  **Kártyák**
+  | Kérdés | Válasz |
+  |---|---|
+  | Mi a mitokondrium feladata? | Energiatermelés, itt zajlik a sejtlégzés nagy része. |
+  | Melyik sejtszervecskében zajlik a sejtlégzés nagy része? | A mitokondriumban. |
+  | Hol történik a fehérjeszintézis? | A riboszómán. |
+  | Mi a riboszóma feladata? | Fehérjeszintézis. |
+  | Mit tartalmaz a sejtmag? | A DNS-t. |
+  | Mi a különbség a növényi és az állati sejt között (két dolog)? | A növényi sejtben van sejtfal és zöld színtest, az állatiban nincs. |
+  | Van-e sejtfal az állati sejtben? | Nincs. |
+
+  **Anki-importhoz**
+  ```
+  Mi a mitokondrium feladata?;Energiatermelés, itt zajlik a sejtlégzés nagy része.
+  Melyik sejtszervecskében zajlik a sejtlégzés nagy része?;A mitokondriumban.
+  Hol történik a fehérjeszintézis?;A riboszómán.
+  Mi a riboszóma feladata?;Fehérjeszintézis.
+  Mit tartalmaz a sejtmag?;A DNS-t.
+  Mi a különbség a növényi és az állati sejt között (két dolog)?;A növényi sejtben van sejtfal és zöld színtest, az állatiban nincs.
+  Van-e sejtfal az állati sejtben?;Nincs.
+  ```
+
+  **Ismétlési terv (egy hét)**
+  - 1. nap: minden kártya egyszer, a rosszul tudottak még egyszer a nap végén.
+  - 2. nap: minden kártya.
+  - 4. nap: minden kártya, a nehezek kétszer.
+  - 6. nap: csak a nehezek.
+  - 7. nap (dolgozat előtti este): gyors átfutás, ne tanulj újat.
+
+  **Megjegyzés az anyaghoz**
+  A jegyzet szerint a DNS a sejtmagban van. Ez igaz, de a mitokondriumnak és a zöld színtestnek is van saját DNS-e. Kérdezd meg a tanárodat, ez kell-e a dolgozathoz.
+why: |
+  Az egy kártya, egy dolog szabály azért fontos, mert a hosszú válaszokat nehéz felidézni, és nem derül ki, mit nem tudsz. A fordított kártyák (feladat felől és sejtszervecske felől is) erősebb emléknyomot adnak.
+
+  Az anyaghoz kötés és a hibák külön jelzése miatt a kártyák pontosan azt kérdezik, amit a dolgozaton is kérhetnek, és nem a modell tudását.
+pitfalls:
+- Ne csak olvasd a kártyákat. Próbáld meg előbb fejből válaszolni, és csak utána nézd meg a választ.
+- Az Anki importálásánál állítsd be a pontosvesszőt elválasztóként. Ha a válaszban is van pontosvessző, cseréld le.
+follow_ups:
+- Készíts még 10 kártyát a nehezebb kérdésekből.
+- Kérdezz ki a kártyák alapján, egyenként.
