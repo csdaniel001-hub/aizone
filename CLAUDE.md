@@ -60,6 +60,17 @@ Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, á
 - A „Magyarul, ingyen, regisztráció nélkül” szöveg sehol nem szerepelhet.
 - Jogi, pénzügyi és egészségügyi témánál jelezni kell, hogy a szöveg nem tanácsadás.
 
+### Íráskor szem előtt tartani (nem merev szabályok)
+
+Ezek irányok, nem sablonok. Mindig a témához, az olvasóhoz és a szöveg műfajához igazodj: egy hír, egy útmutató, egy gamer prompt és egy jogi témájú szöveg mást kíván. Ha egy irány az adott szövegben erőltetettnek hatna, ne alkalmazd.
+
+- Úgy szóljon, ahogy egy magyar ember mondaná. Ha egy fordulat fordításnak hangzik, írd át.
+- A cím legyen konkrét, és derüljön ki belőle, mire való. Ne egy sablonba töltsd a címeket, hanem mindegyiket külön fogalmazd meg.
+- Inkább rövid, világos mondatok, kevés fölösleges jelzővel. Hivatalos, körmondatos szerkezetet csak ott, ahol a műfaj kéri.
+- Az első mondat vigye bele az olvasót a témába, ne körülményes felvezetés legyen.
+- Átlátható szerkezet és egyértelmű lezárás vagy következő lépés, a szöveg hosszához mérten.
+- Ha egy szabályt sok elemre alkalmaznál (például több száz címre), előbb nézd meg néhány valódi példán, hogy nem lesz-e tőle magyartalan vagy egyhangú.
+
 ## Tiltások
 
 - Valós, felismerhető személy képe és védett karakter nem szerepelhet.
