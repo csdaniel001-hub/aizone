@@ -31,7 +31,7 @@ A pontozást utána a CRM-ben vagy egy táblázatban te magad vezeted be, az AI 
 
 ## 2. Felkészülés egy hívásra tíz perc alatt
 
-Egy jó első hívás azon múlik, mennyire érted az ügyfél helyzetét, mielőtt megszólal. Az AI-val nyilvános forrásokból gyorsan összeállíthatsz egy felkészülési lapot: a cég weboldalából, friss híreiből, álláshirdetéseiből (ezekből sokszor kiderül, mire készülnek) és a nyilvános beszámolóiból.
+Egy jó első hívás azon múlik, mennyire érted az ügyfél helyzetét, mielőtt megszólal. Az AI-jal nyilvános forrásokból gyorsan összeállíthatsz egy felkészülési lapot: a cég weboldalából, friss híreiből, álláshirdetéseiből (ezekből sokszor kiderül, mire készülnek) és a nyilvános beszámolóiból.
 
 ```prompt
 Hívásra készülök a(z) [CÉG NEVE] céggel. Ezeket a nyilvános információkat gyűjtöttem össze: [WEBOLDAL SZÖVEGE, HÍREK, ÁLLÁSHIRDETÉSEK].
@@ -51,7 +51,7 @@ Ha az AI-eszközöd tud keresni a weben, a forrásgyűjtést is rábízhatod, de
 
 ## 3. Utánkövetés: itt vész el a legtöbb üzlet
 
-Sok üzlet csak többszöri megkeresés után zárul, mégis sokan egy-két levél után feladják. Az AI-val előre megírhatsz egy utánkövető levélsorozatot, amelynek minden eleme ad valami újat, és nem csak annyit kérdez, hogy „megkaptad-e az előzőt”.
+Sok üzlet csak többszöri megkeresés után zárul, mégis sokan egy-két levél után feladják. Az AI-jal előre megírhatsz egy utánkövető levélsorozatot, amelynek minden eleme ad valami újat, és nem csak annyit kérdez, hogy „megkaptad-e az előzőt”.
 
 ```prompt
 Írj öt lépésből álló utánkövető sorozatot egy ajánlathoz, amelyre nem jött válasz.
@@ -114,7 +114,7 @@ Készíts belőle:
 
 ## 7. Hol vesznek el az üzletek? A pipeline elemzése
 
-Havonta egyszer töltsd le az értékesítési folyamatban lévő üzletek adatait, vagyis a pipeline-t (személyes adatok nélkül: szakasz, érték, forrás, hány napja áll az adott szakaszban), és nézd át az AI-val:
+Havonta egyszer töltsd le az értékesítési folyamatban lévő üzletek adatait, vagyis a pipeline-t (személyes adatok nélkül: szakasz, érték, forrás, hány napja áll az adott szakaszban), és nézd át az AI-jal:
 
 ```prompt
 Itt az értékesítési pipeline-unk exportja: [TÁBLÁZAT].

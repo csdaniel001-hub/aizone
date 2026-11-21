@@ -8,7 +8,7 @@ minutes: 10
 order: 58
 related: [ai-irta-kod-magyarazata, szabalyfajl-a-kodolo-ai-nak, uj-funkcio-kis-lepesben]
 ---
-Sok cégnél tilos a forráskódot felhős AI-ba másolni. Mások egyszerűen nem szeretnék, hogy a kódjuk egy külső szerverre kerüljön, vagy nem akarnak havidíjat fizetni a kódkiegészítésért. Ilyenkor jön jól a helyben futó modell: a kódszerkesztő és a kódoló agent a saját gépeden futó AI-val dolgozik.
+Sok cégnél tilos a forráskódot felhős AI-ba másolni. Mások egyszerűen nem szeretnék, hogy a kódjuk egy külső szerverre kerüljön, vagy nem akarnak havidíjat fizetni a kódkiegészítésért. Ilyenkor jön jól a helyben futó modell: a kódszerkesztő és a kódoló agent a saját gépeden futó AI-jal dolgozik.
 
 Az elvárásokat viszont érdemes rendben tartani. Egy otthoni gépen futó modell a nagy felhős kódoló modellekhez képest gyengébb, főleg a hosszú, több fájlon átívelő feladatokban. Kódkiegészítésre, magyarázatra, kisebb függvényekre, tesztekre és egyszerűbb hibakeresésre viszont jól használható.
 
@@ -65,7 +65,7 @@ Fontos tudni: ilyenkor a Claude Code felülete a te gépeden futó modellel dolg
 
 ## Hogyan dolgozz vele, hogy működjön?
 
-A helyi modellekkel ugyanazok a módszerek működnek, mint a felhős kódoló AI-val, csak még fontosabbak, mert a modell kevésbé bocsát meg:
+A helyi modellekkel ugyanazok a módszerek működnek, mint a felhős kódoló AI-jal, csak még fontosabbak, mert a modell kevésbé bocsát meg:
 
 - **Kis lépésekben.** Egy feladat, egy függvény, egy hiba. A „csináld meg az egész felhasználókezelést” típusú kérés helyben szinte biztosan félremegy. Az [új funkció kis lépésben](/promptok/uj-funkcio-kis-lepesben/) prompt segít így megfogalmazni.
 - **Szabályfájl.** Írd le egy fájlba a projekt szabályait: milyen nyelvet és könyvtárakat használ, mihez ne nyúljon. A kódoló agentek ezt minden munkamenet elején beolvassák. Ehhez a [szabályfájl a kódoló AI-nak](/promptok/szabalyfajl-a-kodolo-ai-nak/) prompt ad kész szerkezetet.

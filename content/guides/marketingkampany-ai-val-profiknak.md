@@ -15,7 +15,7 @@ Ez az útmutató egy teljes kampányon vezet végig. A lépések bármelyik csat
 
 ## 1. Valós adatból indulj, ne kitalált vevőből
 
-A leggyakoribb hiba, hogy az AI-val találtatod ki a célcsoportot: „Anna, 35 éves, két gyereke van, Budapesten él”. Az ilyen leírás hihetően hangzik, de semmi köze a valódi vevőidhez, és minden belőle született szöveg is általános marad.
+A leggyakoribb hiba, hogy az AI-jal találtatod ki a célcsoportot: „Anna, 35 éves, két gyereke van, Budapesten él”. Az ilyen leírás hihetően hangzik, de semmi köze a valódi vevőidhez, és minden belőle született szöveg is általános marad.
 
 Gyűjts inkább nyers anyagot arról, hogyan beszélnek a vevőid a saját szavaikkal:
 
@@ -120,7 +120,7 @@ A becslésre ne hagyatkozz vakon: az AI tévedhet a számolásban, és a hirdet�
 
 A kampányok kiértékelése sokszor ott bukik el, hogy fél év múlva senki sem tudja, melyik link melyik hirdetésből jött. Rögzíts egységes elnevezési szabályt a linkek követőparamétereire (UTM-paraméterekre) és a hirdetések neveire, és ezt használja mindenki.
 
-Az AI-val gyorsan összeállíthatsz egy táblázatot, amely a mátrix minden cellájához egységes séma szerint előállítja a követőlinkeket, például: forrás, csatorna, kampánynév, vevőcsoport, változat. Kérd, hogy csak kisbetűt, ékezet nélküli szavakat és kötőjelet használjon, mert az ékezetes vagy szóközt tartalmazó paraméterek a mérőeszközökben szétszóródhatnak több sorra.
+Az AI-jal gyorsan összeállíthatsz egy táblázatot, amely a mátrix minden cellájához egységes séma szerint előállítja a követőlinkeket, például: forrás, csatorna, kampánynév, vevőcsoport, változat. Kérd, hogy csak kisbetűt, ékezet nélküli szavakat és kötőjelet használjon, mert az ékezetes vagy szóközt tartalmazó paraméterek a mérőeszközökben szétszóródhatnak több sorra.
 
 ## 7. Kiértékelés: mit tanultunk, nem csak mi nyert
 

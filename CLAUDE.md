@@ -66,6 +66,7 @@ A szakkifejezésnél azt a szót használd, amit a magyar felhasználók tényle
 
 - **AI agent, agent** (nem „ügynök”), magyar ragokkal: agentek, agentet, agentből, agentje. Melléknévként: agentikus. A ChatGPT funkciója: agent mód.
 - **chat** (nem „csevegő”, „csevegés”): bemásolod a chatbe, új chatet nyitsz, chatelsz. A termékekre többes számban: **chatbotok** (nem „csevegőrobot”, nem „chatek”).
+- **AI-jal** (nem „AI-val”), mert „éj-áj”-nak ejtjük; ugyanígy: AI-ját, AI-jához. Az URL-ekben (slug) maradhat „ai-val”.
 - **LLM**, első említésnél: nagy nyelvi modell
 - **system prompt**, **few-shot prompting**, **chain of thought**, **RAG**, **knowledge cutoff**, **temperature**: angolul, első említésnél egy rövid magyar magyarázattal
 - Maradhat magyarul, mert így használják: prompt, token, hallucináció, kontextusablak, finomhangolás, képgenerátor, képarány, negatív prompt

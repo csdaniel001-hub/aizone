@@ -92,7 +92,7 @@ Minden kiválasztott javításhoz kell egy feltevés és egy mérőszám, külö
 - **Kiindulási érték:** a jelenlegi arány.
 - **Határidő:** mikor nézed meg újra.
 
-Az AI-val minden kiválasztott javításhoz megíratható ez a négy elem, és ahol lehet, tervezz A/B tesztet. Az [A/B teszt terve és kiértékelése](/promptok/ab-teszt-terve-es-kiertekelese/) prompt segít eldönteni, elég-e a forgalmad egy értelmezhető teszthez.
+Az AI-jal minden kiválasztott javításhoz megíratható ez a négy elem, és ahol lehet, tervezz A/B tesztet. Az [A/B teszt terve és kiértékelése](/promptok/ab-teszt-terve-es-kiertekelese/) prompt segít eldönteni, elég-e a forgalmad egy értelmezhető teszthez.
 
 ## 7. A térkép formája
 

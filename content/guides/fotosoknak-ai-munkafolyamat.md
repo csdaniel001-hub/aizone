@@ -74,7 +74,7 @@ Ugyanez a módszer a saját weboldaladon is működik. A képek helyettesítő s
 
 ## 5. Ügyfélkommunikáció, amely időt spórol
 
-A fotós munka jelentős része levelezés. Néhány sablon, amelyet érdemes egyszer megírni az AI-val, és utána csak a konkrétumokat cserélni benne:
+A fotós munka jelentős része levelezés. Néhány sablon, amelyet érdemes egyszer megírni az AI-jal, és utána csak a konkrétumokat cserélni benne:
 
 - **Fotózás előtti tájékoztató:** mit hozzon az ügyfél, mit vegyen fel, mire számítson, hogyan zajlik a fotózás.
 - **Átadó levél:** hol éri el a képeket, meddig, és milyen felhasználási jogot kap hozzájuk.
@@ -84,7 +84,7 @@ A fotós munka jelentős része levelezés. Néhány sablon, amelyet érdemes eg
 
 ## 6. Árazás: számold ki, mennyit kell kérned
 
-Sok fotós a konkurencia áraihoz igazodik, és csak az év végén derül ki, hogy a sok munka mellett alig marad valami. Az AI-val gyorsan összeállíthatsz egy árkalkulációt:
+Sok fotós a konkurencia áraihoz igazodik, és csak az év végén derül ki, hogy a sok munka mellett alig marad valami. Az AI-jal gyorsan összeállíthatsz egy árkalkulációt:
 
 ```prompt
 Segíts kiszámolni, mennyit kell kérnem egy fotózásért.
