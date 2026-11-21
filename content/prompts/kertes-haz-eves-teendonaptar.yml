@@ -1,0 +1,74 @@
+title: Kertes ház éves teendőnaptára
+seo_title: Kertes ház éves teendőnaptára havonta
+summary: 'Ereszcsatorna, kazán, kert, kémény: a ház sok dolga egy-egy évszakhoz kötődik. A saját házadból havi teendőnaptár lesz, emlékeztetőkkel és szakember-listával.'
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- ház
+- karbantartás
+- kert
+- naptár
+- otthon
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék egy éves teendőnaptárat a házunkhoz és a kertünkhöz.
+
+  A ház (kor, fűtés, tető, víz és csatorna, más fontos rendszerek): [HÁZ]
+  A kert (méret, mi van benne): [KERT]
+  Mit csinálunk magunk, és mihez hívunk szakembert: [KI CSINÁLJA]
+
+  Kérem:
+  1. Egy havi bontású naptárat a ház és a kert teendőivel.
+  2. Jelöld, mi az, amit szakembernek kell elvégeznie vagy ellenőriznie, és mi az, amit magunk is megcsinálhatunk.
+  3. A biztonsági szempontból fontos teendőket emeld ki (például fűtés, kémény, gáz, villany).
+  4. Egy rövid listát arról, mit érdemes feljegyezni egy „ház naplóba” (dátum, mit csináltunk, ki, mennyiért).
+
+  A kötelező ellenőrzések gyakoriságáról (például kéményseprés, gázkészülék) ne írj konkrét szabályt, csak jelezd, hogy a helyi szolgáltatónál vagy a vonatkozó előírásban kell utánanézni.
+example_input:
+- field: HÁZ
+  value: 1990-es családi ház, gázkazánnal és radiátorokkal, cserépteteje van, ereszcsatornával. Saját fúrt kút a kerthez, a ház közműves vízre és csatornára van kötve.
+- field: KERT
+  value: Kb. 600 m², gyep, néhány gyümölcsfa, egy kis zöldséges.
+- field: KI CSINÁLJA
+  value: A kertet és az egyszerűbb dolgokat magunk, a kazánt és a tetőt szakemberrel.
+example_tool: Claude
+example_output: |
+  **Havi naptár**
+  | Hónap | Ház | Kert |
+  |---|---|---|
+  | Január | Radiátorok légtelenítése, ha nem melegszenek egyenletesen | Gyümölcsfák metszésének tervezése |
+  | Február | | Gyümölcsfák metszése (fagymentes napon) |
+  | Március | A tető ellenőrzése a tél után, kívülről nézve (szakember, ha hiányzó cserép látszik) | Gyep gereblyézése, zöldséges előkészítése |
+  | Április | Ereszcsatorna tisztítása | Vetés, ültetés, a kút indítása |
+  | Május | | Fűnyírás rendszeresen, öntözés |
+  | Június | | Öntözés, gyomlálás |
+  | Július | | Öntözés, gyümölcsszedés |
+  | Augusztus | **Kazán éves karbantartása, a fűtési szezon előtt** (szakember) | |
+  | Szeptember | **Kémény ellenőrzése** (a szolgáltató szerint) | Gyep felülvetése |
+  | Október | Ablakok és ajtók tömítésének átnézése | Lombgyűjtés, a kút téliesítése |
+  | November | Ereszcsatorna tisztítása a lombhullás után | A kerti csapok elzárása és leürítése a fagy előtt |
+  | December | Füstérzékelő és szén-monoxid-érzékelő tesztelése | |
+
+  **Biztonsági teendők**
+  - A **gázkazán** karbantartását évente érdemes elvégeztetni, a fűtési szezon előtt.
+  - A **kéményseprés** és a gázkészülékek ellenőrzésének gyakoriságát a helyi kéményseprő szolgáltatónál vagy a vonatkozó előírásban nézd meg.
+  - Legyen **szén-monoxid-érzékelő** a kazán közelében, és teszteld rendszeresen.
+
+  **Ház napló**
+  Dátum, mit csináltatok, ki csinálta, mennyibe került, és ha van, a számla vagy a garancia helye. Ebből évek múlva is látszik, mikor volt utoljára karbantartás, és eladáskor is hasznos.
+why: |
+  A havi bontás azért működik, mert a ház teendői évszakhoz kötődnek: a kazánt a fűtési szezon előtt, az ereszt a lombhullás után kell rendbe tenni. A szakember és a saját munka szétválasztása segít előre egyeztetni időpontot, mielőtt mindenki egyszerre keresi a szerelőket.
+
+  A kötelező ellenőrzések szabályainak tiltása azért fontos, mert ezek változhatnak, és helyi szolgáltatótól függenek, egy rossz információ pedig biztonsági kockázat.
+pitfalls:
+- A gázzal és a villannyal kapcsolatos munkát ne végezd magad, ha nincs hozzá szakképesítésed.
+- A tetőre ne mássz fel biztosítás nélkül. A tetőt kívülről, a földről vagy egy ablakból is meg lehet nézni.
+follow_ups:
+- Készíts ebből naptárbejegyzéseket emlékeztetővel.
+- Mit nézzek meg a kazánnál, mielőtt hívom a szerelőt?

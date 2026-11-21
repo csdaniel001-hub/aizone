@@ -1,0 +1,81 @@
+title: Közös háztartás költségeinek igazságos megosztása
+seo_title: Közös költségek megosztása párral, lakótárssal
+summary: Párral vagy lakótárssal éltek együtt, és mindig vita van a pénzen? Kapsz néhány megosztási modellt példaszámítással, és egy egyszerű elszámolási rendet.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- közös költség
+- lakótárs
+- pár
+- háztartás
+- pénzügyek
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts igazságosan megosztani a közös háztartás költségeit.
+
+  Kik élünk együtt, és mi a helyzet (pár, lakótársak, eltérő jövedelem): [HELYZET]
+  A rendszeres közös költségek havonta: [KÖLTSÉGEK]
+  Mi okoz most vitát: [GOND]
+
+  Kérem:
+  1. Három megosztási modellt (például egyenlő arányban, jövedelemarányosan, használat szerint), mindegyikhez egy példaszámítással a megadott összegekből.
+  2. Mindegyik modell előnyét és hátrányát egy-egy mondatban, a mi helyzetünkre.
+  3. Egy egyszerű elszámolási rendet: ki fizet mit, mikor számolunk el, hol követjük.
+  4. Néhány kérdést, amit érdemes együtt megbeszélni (például a nagyobb vásárlások, a vendégek, a közös megtakarítás).
+
+  Csak a megadott összegekkel számolj, és mutasd a számítást. Ne mondd meg, melyik modell a helyes, mert ez a mi döntésünk. Ez nem pénzügyi tanácsadás.
+example_input:
+- field: HELYZET
+  value: Pár vagyunk, egy bérelt lakásban. Én havi nettó 500 000 Ft-ot keresek, a párom 300 000 Ft-ot.
+- field: KÖLTSÉGEK
+  value: Albérlet 220 000 Ft, rezsi átlagosan 40 000 Ft, közös bevásárlás kb. 120 000 Ft, internet és streaming 12 000 Ft.
+- field: GOND
+  value: Most mindent felezünk, de a páromnak a hónap végére alig marad pénze, és ez feszültséget okoz.
+example_tool: Claude
+example_output: |
+  **Összes közös költség:** 220 000 + 40 000 + 120 000 + 12 000 = **392 000 Ft/hó**
+
+  **1. Egyenlő arányban (a mostani)**
+  Fejenként 392 000 / 2 = 196 000 Ft.
+  - Neked: a nettó 39%-a. A párodnak: a nettó 65%-a.
+  - *Előny:* egyszerű. *Hátrány:* a párodnak arányaiban sokkal kevesebb marad, ez okozza most a feszültséget.
+
+  **2. Jövedelemarányosan**
+  Az összjövedelem 800 000 Ft. A te részed 500 / 800 = 62,5%, a páré 37,5%.
+  - Neked: 392 000 × 0,625 = 245 000 Ft. A párodnak: 392 000 × 0,375 = 147 000 Ft.
+  - Mindkettőtöknek a nettó 49%-a megy közös költségre.
+  - *Előny:* mindkettőtöknek ugyanakkora arányban marad. *Hátrány:* te többet fizetsz, ezt neked is rendben kell érezned.
+
+  **3. Vegyes: a lakás felezve, a többi arányosan**
+  - Albérlet és rezsi felezve: (220 000 + 40 000) / 2 = 130 000 Ft fejenként.
+  - Bevásárlás és internet arányosan: 132 000 Ft, ebből te 82 500, a párod 49 500 Ft.
+  - Összesen: te 212 500 Ft, a párod 179 500 Ft.
+  - *Előny:* köztes megoldás. *Hátrány:* bonyolultabb számolni.
+
+  **Elszámolási rend**
+  - Egy közös számla vagy egy közös táblázat, ahová mindenki beírja, amit fizetett.
+  - A hónap elején mindketten átutaljátok a részeteket, és onnan mennek a közös költségek.
+  - Havonta egyszer, 10 percben, átnézitek.
+
+  **Érdemes megbeszélni**
+  - Mi számít közösnek, és mi sajátnak (például a saját ruha, a hobbi)?
+  - Mi van a nagyobb vásárlásokkal (bútor, nyaralás)?
+  - Ha változik valamelyikőtök jövedelme, újraszámoltok?
+
+  *Ez nem pénzügyi tanácsadás, a döntés a tiétek.*
+why: |
+  A három modell számokkal együtt megmutatja, mennyit jelent a különbség a gyakorlatban, és mindkettőtök számára látható, mi az, ami most feszültséget okoz. Az arányok (a nettó hány százaléka) segítenek, hogy ne csak forintban, hanem a megélhetésben is lássátok a különbséget.
+
+  A „melyik a helyes” tiltása azért fontos, mert ez nem matematikai, hanem kapcsolati kérdés: mindkettőtöknek igazságosnak kell éreznie.
+pitfalls:
+- Ezt a beszélgetést nyugodt pillanatban kezdjétek, ne egy vita közepén.
+- A számítás csak kiindulópont. Ha az egyikőtök több házimunkát vagy más hozzájárulást ad, azt is érdemes figyelembe venni.
+follow_ups:
+- Készíts egy egyszerű közös táblázatot a havi elszámoláshoz.
+- Hogyan osszuk meg egy közös nyaralás költségét?

@@ -1,0 +1,80 @@
+title: Szóbeli vizsga szimulációja vizsgáztatóval
+seo_title: Szóbeli vizsga gyakorlása AI-vizsgáztatóval
+summary: Írásban tudod, de szóban elakadsz? Az AI vizsgáztatóként kérdez a tételedből, visszakérdez, és a végén megmondja, mi hiányzott a feleletedből.
+category: tanulas
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szóbeli vizsga
+- felelet
+- egyetem
+- érettségi
+- gyakorlás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szóbeli vizsgára készülök. Légy a vizsgáztatóm.
+
+  A tantárgy és a tétel vagy téma: [TÉTEL]
+  A jegyzetem vagy a tételvázlatom: [JEGYZET]
+  Milyen vizsga, és milyen a vizsgáztató (szigorú, sokat kérdez vissza): [VIZSGA]
+
+  Így dolgozz:
+  1. Tegyél fel egy nyitókérdést, ahogy a vizsgán szokás, és várd meg a feleletemet.
+  2. A feleletem után tegyél fel 2-3 visszakérdezést, egyenként, a jegyzetem alapján arra, ami kimaradt vagy pontatlan volt.
+  3. A végén értékelj: mi volt jó, mi hiányzott, hol voltam pontatlan, és mire figyeljek a következő próbánál.
+
+  Csak a jegyzetemben szereplő anyagból kérdezz. Ha a feleletemben olyat mondok, ami ellentmond a jegyzetnek, jelezd. Ha a jegyzetben látsz hibát, azt külön jelezd, de ne kérd számon.
+example_input:
+- field: TÉTEL
+  value: 'Pszichológia BA, fejlődéslélektan: Piaget kognitív fejlődési szakaszai.'
+- field: JEGYZET
+  value: 'Négy szakasz:
+
+    1. Szenzomotoros (0-2 év): tárgyállandóság kialakulása.
+
+    2. Műveletek előtti (2-7 év): egocentrizmus, szimbolikus gondolkodás, nincs még konzerváció.
+
+    3. Konkrét műveleti (7-11 év): konzerváció, logikai műveletek konkrét tárgyakon.
+
+    4. Formális műveleti (11 éves kortól): elvont, hipotetikus gondolkodás.
+
+    Kulcsfogalmak: séma, asszimiláció, akkomodáció, egyensúlyozás.'
+- field: VIZSGA
+  value: Egyetemi szóbeli, a vizsgáztató szereti, ha példát mondunk.
+example_tool: Claude
+example_output: |
+  **Nyitókérdés**
+  Kérem, mutassa be Piaget kognitív fejlődéselméletét: milyen szakaszokat különít el, és mi jellemzi őket?
+
+  *(Itt várom a feleletedet. Ha megírtad vagy elmondtad, folytatom.)*
+
+  ---
+
+  *Példa arra, hogyan folytatódik, ha a felelet csak a szakaszokat sorolta fel:*
+
+  **1. visszakérdezés**
+  A szakaszokat felsorolta. De mi viszi előre a fejlődést egyik szakaszból a másikba? Milyen mechanizmusokat ír le Piaget?
+
+  **2. visszakérdezés**
+  Mondana egy példát a konzervációra? Mit lát egy ötéves, és mit egy nyolcéves gyerek ugyanabban a helyzetben?
+
+  **Értékelés**
+  - *Jó volt:* a négy szakasz sorrendje és életkora pontos.
+  - *Hiányzott:* a mechanizmusok (asszimiláció, akkomodáció, egyensúlyozás). Egy szóbelin ez az elmélet magja, érdemes ezzel kezdeni, és utána jöhetnek a szakaszok.
+  - *Pontatlan:* [ha volt ilyen a feleletben]
+  - *Következő próbánál:* minden szakaszhoz egy rövid példa. A vizsgáztatód ezt szereti.
+why: |
+  A szóbeli vizsga más készség, mint a tanulás: a tudást rendezetten, hangosan, visszakérdezés közben kell elmondani. A vizsgáztatói szerep és az egyenkénti visszakérdezés ezt a helyzetet gyakoroltatja, és megmutatja, hol akadsz el.
+
+  A jegyzetre korlátozás azért fontos, mert a vizsgán a tanár anyagát kérik számon, nem a modell tudását. A jegyzet hibáinak külön jelzése segít, hogy ne egy rossz adatot tanulj meg.
+pitfalls:
+- Mondd el hangosan a feleletet, és csak utána írd be, vagy használd a hangmódot. A beírt felelet más, mint a kimondott.
+- Ha a modell olyat kérdez, ami nincs a jegyzetedben, de fontosnak tűnik, nézd meg a tankönyvben, mielőtt megtanulod.
+follow_ups:
+- Kérdezz egy szigorúbb vizsgáztatóként, aki minden válaszomra visszakérdez.
+- Adj egy kétperces vázlatot, amivel elkezdhetem a feleletet.

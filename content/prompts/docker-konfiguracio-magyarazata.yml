@@ -1,0 +1,103 @@
+title: Docker-konfiguráció megértése és átnézése
+seo_title: Dockerfile és docker-compose magyarázata AI-jal
+summary: Örököltél egy Dockerfile-t vagy compose-fájlt, és nem érted? Soronkénti magyarázatot kapsz, biztonsági és méretbeli átnézéssel, javítási javaslattal.
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Docker
+- docker-compose
+- konténer
+- DevOps
+- biztonság
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Magyarázd el ezt a Docker-konfigurációt, és nézd át.
+
+  A fájl vagy fájlok: [KONFIGURÁCIÓ]
+  Mire használjuk (fejlesztés, éles, mindkettő): [HASZNÁLAT]
+  Mennyire értek a Dockerhez: [TUDÁS]
+
+  Kérem:
+  1. Soronként vagy blokkonként, mit csinál, a tudásszintemhez igazítva.
+  2. Biztonsági gondokat (például titok a képben, rendszergazdaként futó folyamat, nyitva hagyott portok).
+  3. Méretbeli és sebességbeli gondokat (például rossz rétegsorrend, felesleges fájlok a képben).
+  4. A javított változatot, magyarázattal, mit változtattál.
+
+  Ha egy utasítás vagy kapcsoló verziófüggő, jelezd. Ne javasolj olyan változtatást, ami a fejlesztői és az éles környezet különbsége miatt eltörhet valamit, figyelmeztetés nélkül.
+example_input:
+- field: KONFIGURÁCIÓ
+  value: 'FROM node:20
+
+    COPY . /app
+
+    WORKDIR /app
+
+    RUN npm install
+
+    ENV API_KEY=sk_live_123abc
+
+    EXPOSE 3000
+
+    CMD ["npm", "start"]'
+- field: HASZNÁLAT
+  value: Élesben is ezt használjuk.
+- field: TUDÁS
+  value: Alapokat értem, a rétegekről nem sokat tudok.
+example_tool: Claude
+example_output: |
+  **Mit csinál**
+  - `FROM node:20`: a kiinduló kép, benne a Node.js 20.
+  - `COPY . /app`: a teljes projektmappát bemásolja a képbe.
+  - `WORKDIR /app`: ide lép be a további parancsoknál.
+  - `RUN npm install`: telepíti a függőségeket.
+  - `ENV API_KEY=...`: beállít egy környezeti változót a képben.
+  - `EXPOSE 3000`: jelzi, hogy az alkalmazás a 3000-es porton figyel.
+  - `CMD ["npm", "start"]`: ezzel indul a konténer.
+
+  **Biztonsági gondok**
+  1. **Élő API-kulcs a képben.** Az `ENV API_KEY=sk_live_...` benne marad a képben, és bárki kiolvashatja, aki hozzáfér. **Ezt a kulcsot most érdemes lecserélni (visszavonni és újat kérni)**, mert valószínűleg már több helyre is eljutott. A kulcsot futáskor add át, környezeti változóként vagy titokkezelőből.
+  2. **Rendszergazdaként fut.** A Node alapkép alapból root felhasználóval futtat. A hivatalos Node képekben van egy `node` nevű felhasználó, azzal érdemes futtatni.
+  3. **`COPY .` mindent bemásol,** akár a `.env` fájlt vagy a `.git` mappát is. Kell egy `.dockerignore`.
+
+  **Méret és sebesség**
+  - A `COPY .` az `npm install` előtt van, ezért minden kódváltozásnál újratelepíti a függőségeket. Ha előbb csak a `package*.json` fájlokat másolod, a függőségek rétege gyorsítótárból jön.
+  - Élesben `npm ci` és a fejlesztői függőségek kihagyása.
+
+  **Javított változat**
+  ```dockerfile
+  FROM node:20-slim
+  WORKDIR /app
+  COPY package*.json ./
+  RUN npm ci --omit=dev
+  COPY . .
+  USER node
+  EXPOSE 3000
+  CMD ["npm", "start"]
+  ```
+  És egy `.dockerignore`:
+  ```
+  node_modules
+  .git
+  .env
+  ```
+
+  **Figyelem**
+  - A `-slim` képből hiányozhatnak rendszercsomagok. Ha valamelyik függőséged natív modult fordít, ez eltörhet. Teszteld.
+  - Az `--omit=dev` kapcsoló az npm újabb verzióiban érhető el. Régebbinél `--production`.
+  - Ha az alkalmazás a buildhez fejlesztői függőséget használ (például TypeScript fordítás), többlépcsős build kell.
+why: |
+  A tudásszinthez igazított magyarázat miatt nemcsak a javított fájlt kapod meg, hanem azt is megérted, miért jobb. A biztonsági átnézés a legfontosabb rész: a képbe égetett titok az egyik leggyakoribb és legsúlyosabb hiba.
+
+  A verziófüggő és környezetfüggő változtatásokra vonatkozó figyelmeztetések azért kellenek, mert egy élesben futó konfiguráció módosítása váratlan hibát okozhat.
+pitfalls:
+- 'Ha egy élő kulcs bekerült egy képbe vagy a verziókezelőbe, a törlés nem elég: vond vissza és cseréld le.'
+- Valódi titkot soha ne másolj be AI-eszközbe. A példában is csak egy kitalált kulcs szerepel.
+follow_ups:
+- Írd át többlépcsős buildre TypeScript-fordítással.
+- Írj egy docker-compose fájlt fejlesztéshez, adatbázissal.

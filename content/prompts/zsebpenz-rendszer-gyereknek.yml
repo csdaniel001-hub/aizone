@@ -1,0 +1,76 @@
+title: Zsebpénz-rendszer gyereknek, a pénzügyi tudatosságért
+seo_title: 'Zsebpénz-rendszer gyereknek: összeg és szabályok'
+summary: Mennyi legyen, mire költheti, és mi legyen a megtakarítással? Kapsz életkorhoz illő zsebpénz-rendszert szabályokkal, követőtáblával és beszélgetésötletekkel.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- zsebpénz
+- gyerek
+- pénzügyi nevelés
+- megtakarítás
+- szülőknek
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék zsebpénz-rendszert bevezetni a gyerekemnek. Segíts kitalálni.
+
+  A gyerek életkora, és mit vesz most magának, ha vesz: [GYEREK]
+  Mennyit tudunk adni, és milyen gyakran: [KERET]
+  Mit szeretnék, hogy megtanuljon: [CÉL]
+
+  Kérem:
+  1. Egy rendszert: mennyi, milyen gyakran, mire költheti, mit fizetünk továbbra is mi.
+  2. Egy egyszerű megtakarítási szabályt (például egy rész megy félre egy célra), és hogyan tegyük ezt kézzelfoghatóvá.
+  3. Hogyan kezeljük a gyakori helyzeteket: elfogy a hét közepén, kölcsönt kér, ajándékba pénzt kap.
+  4. Egy követőtáblát, amit ő vezet.
+  5. Néhány kérdést, amit közösen megbeszélhetünk a pénzről, az életkorához illően.
+
+  Ne kösd a zsebpénzt a házimunkához, hacsak nem írom, hogy ezt szeretném. Ne mondj konkrét összeget ajánlásként: a megadott keretből dolgozz.
+example_input:
+- field: GYEREK
+  value: 10 éves, most mindent mi veszünk meg neki. Néha kér édességet vagy kártyákat a gyűjteményéhez.
+- field: KERET
+  value: Hetente 1500 Ft-ot tudunk adni.
+- field: CÉL
+  value: Hogy megtanulja beosztani a pénzt, és spórolni valamire, amit nagyon szeretne.
+example_tool: Claude
+example_output: |
+  **A rendszer**
+  - **Összeg:** heti 1500 Ft, minden vasárnap, ugyanabban az időben.
+  - **Erre költheti:** édesség, gyűjtőkártyák, apró játékok, ha a barátaival elmennek valahova.
+  - **Mi fizetjük továbbra is:** iskolai dolgok, ruha, a születésnapi ajándékok a barátainak (ezeket együtt veszitek).
+
+  **Megtakarítás**
+  - Egy egyszerű szabály: minden hétből 500 Ft megy egy „cél” perselybe, 1000 Ft-ot elkölthet.
+  - A cél legyen konkrét: például egy társasjáték vagy egy nagyobb kártyacsomag. Írjátok fel az árát és egy képet a perselyre.
+  - Heti 500 Ft-tal egy 6000 Ft-os célt 12 hét alatt ér el. Ezt is írjátok fel, hogy lássa, mikor lesz meg.
+
+  **Gyakori helyzetek**
+  - **Elfogy a hét közepén:** ne adj pótlást. Beszéljétek meg, mit csinálna másképp a következő héten. Ez a tanulás legfontosabb része.
+  - **Kölcsönt kér:** megengedhető, de legyen szabálya: legfeljebb egy heti zsebpénz, és a következő hétből levonod.
+  - **Ajándékba pénzt kap:** beszéljétek meg, mennyit tesz a célba, és mennyit költ el. Ő döntsön, de segíts neki gondolkodni.
+
+  **Követőtábla**
+  | Hét | Kaptam | Elköltöttem | Mire | Félretettem | A célban összesen |
+  |---|---|---|---|---|---|
+  | 1. | 1500 | | | 500 | 500 |
+
+  **Beszélgetésötletek**
+  - „Mit vennél, ha két hétig spórolnál?”
+  - „Megérte ez az édesség? Inkább ezt, vagy a kártyákat?”
+  - „Mit gondolsz, mennyibe kerül egy heti bevásárlás?”
+why: |
+  A rendszeres, előre megbeszélt összeg és a „mire költheti” lista adja a keretet, amelyen belül a gyerek valódi döntéseket hozhat. A megtakarítás kézzelfoghatóvá tétele (kép, ár, hetek száma) azért fontos, mert egy tízévesnek a „később” nehezen megfogható.
+
+  A „ne adj pótlást” szabály a legfontosabb tanulási pont: ha a pénz elfogy, és utána újra van, a beosztás nem tanulható meg.
+pitfalls:
+- Ne használd a zsebpénzt büntetésre vagy jutalomra a viselkedésért. A rendszer akkor működik, ha kiszámítható.
+- Hagyd, hogy néha rosszul döntsön. Egy elköltött zsebpénzből többet tanul, mint egy szülői tiltásból.
+follow_ups:
+- Hogyan vezessünk be később bankkártyát vagy gyerekszámlát?
+- Milyen játékkal lehet a pénzbeosztást gyakorolni?

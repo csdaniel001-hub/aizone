@@ -1,0 +1,80 @@
+title: Hivatkozások és irodalomjegyzék rendbetétele
+seo_title: Irodalomjegyzék és hivatkozások rendbetétele (APA)
+summary: A szakdolgozat vagy beadandó hivatkozásai össze-vissza vannak formázva? Egységes irodalomjegyzéket kapsz a választott stílusban, és a hiányzó adatok listáját.
+category: tanulas
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- hivatkozás
+- irodalomjegyzék
+- APA
+- szakdolgozat
+- beadandó
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts rendbe tenni a dolgozatom irodalomjegyzékét.
+
+  A hivatkozási stílus, amit a tanszék kér: [STÍLUS]
+  A forrásaim, ahogy most le vannak írva: [FORRÁSOK]
+
+  Kérem:
+  1. Az irodalomjegyzéket egységesen, a kért stílusban, a stílus szerinti sorrendben.
+  2. Minden forrásnál jelöld, ha hiányzik egy szükséges adat (például kiadó, évfolyam, oldalszám, DOI, elérés dátuma), és ne töltsd ki magadtól.
+  3. Egy-egy példát arra, hogyan néz ki a szövegközi hivatkozás ebben a stílusban.
+  4. Ha egy forrás típusa nem egyértelmű (könyvfejezet, folyóiratcikk, weboldal), kérdezz rá.
+
+  Ne találj ki adatot, és ne „javíts” meg címet vagy szerzőnevet. Ha egy forrás gyanúsnak tűnik (például nem találsz rá jellemző adatot), jelezd, hogy ellenőrizni kell.
+example_input:
+- field: STÍLUS
+  value: APA 7. kiadás, a tanszéki útmutató szerint.
+- field: FORRÁSOK
+  value: 'Kiss Péter: A digitális olvasás, 2019, Budapest
+
+    Nagy A., Tóth B. (2021). Online tanulás a járvány alatt. Magyar Pedagógia 121(2)
+
+    https://www.pelda.hu/cikk/olvasasi-szokasok
+
+    Smith, J. 2020. Reading in the Digital Age. Oxford University Press'
+example_tool: Claude
+example_output: |
+  **Irodalomjegyzék (APA 7)**
+
+  Kiss, P. (2019). *A digitális olvasás*. [Kiadó hiányzik].
+
+  Nagy, A., & Tóth, B. (2021). Online tanulás a járvány alatt. *Magyar Pedagógia, 121*(2), [oldalszámok hiányoznak]. [DOI, ha van]
+
+  Smith, J. (2020). *Reading in the digital age*. Oxford University Press.
+
+  [Szerző vagy szervezet hiányzik]. ([Év hiányzik]). *[Cím hiányzik]*. Pelda.hu. https://www.pelda.hu/cikk/olvasasi-szokasok
+
+  **Hiányzó adatok**
+  | Forrás | Hiányzik |
+  |---|---|
+  | Kiss (2019) | kiadó |
+  | Nagy és Tóth (2021) | oldalszámok, DOI (ha van) |
+  | pelda.hu | szerző vagy szervezet, év, cím |
+
+  **Megjegyzések**
+  - APA 7-ben a kiadás helyét (Budapest) már nem kell megadni, ezért kimaradt.
+  - Az angol könyvcímben APA szerint csak az első szó és a tulajdonnevek kezdődnek nagybetűvel, ezért lett „Reading in the digital age”. Ha a tanszéki útmutató mást kér, azt kövesd.
+  - A magyar nyelvű forrásoknál a „&” helyett a tanszék kérhet „és”-t. Ezt nézd meg az útmutatóban.
+
+  **Szövegközi hivatkozás**
+  - Egy szerző: (Kiss, 2019)
+  - Két szerző: (Nagy & Tóth, 2021)
+  - Szó szerinti idézetnél oldalszámmal: (Smith, 2020, p. 45) *(az oldalszám itt csak minta)*
+why: |
+  Az egységes stílus a dolgozat formai értékelésének egyik legfontosabb része, és kézzel a leghosszabb munka. A hiányzó adatok táblázata pontosan megmutatja, melyik forrásnál kell még utánanézned.
+
+  A kitalált adat tiltása azért kiemelten fontos, mert a modellek hajlamosak hihető, de nem létező kiadót, oldalszámot vagy akár forrást is generálni. Egy kitalált hivatkozás egy dolgozatban komoly gond.
+pitfalls:
+- Minden forrást ellenőrizz az eredetiben, vagy a könyvtári katalógusban. Az AI által „javított” adat is lehet hibás.
+- A tanszéki útmutató mindig felülírja az általános stílusszabályt. Ha eltérést látsz, az útmutatót kövesd.
+follow_ups:
+- Ellenőrizd, hogy a szövegközi hivatkozásaim mind szerepelnek-e az irodalomjegyzékben.
+- Írd át ugyanezt MLA stílusra.

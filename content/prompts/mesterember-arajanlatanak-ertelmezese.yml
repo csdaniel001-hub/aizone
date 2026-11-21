@@ -1,0 +1,80 @@
+title: Mesterember árajánlatának értelmezése és összevetése
+seo_title: Mesterember árajánlatának értelmezése, összevetése
+summary: Két-három árajánlat, mindegyik másképp részletezve. Kapsz egy összevethető táblázatot, a hiányzó tételek listáját és kérdéseket, mielőtt igent mondasz.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- árajánlat
+- felújítás
+- mesterember
+- összehasonlítás
+- otthon
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Árajánlatokat kaptam egy munkára. Segíts értelmezni és összevetni őket.
+
+  A munka: [MUNKA]
+  Az árajánlatok szövege vagy tételei (a cégnév helyett betűjel): [AJÁNLATOK]
+
+  Kérem:
+  1. Egy összehasonlító táblázatot: tételek, anyag, munkadíj, határidő, garancia, fizetési feltételek.
+  2. Mi az, ami az egyik ajánlatban benne van, a másikban nincs (például bontás, sittszállítás, anyag, áfa).
+  3. Mi tűnik szokatlannak vagy hiányosnak, amire rá kell kérdezni.
+  4. Kérdéseket mindegyik ajánlattevőnek.
+  5. Mit érdemes írásban rögzíteni, mielőtt elfogadom.
+
+  Ne mondd meg, melyik a jobb, mert a munka minőségét nem látod. Ne becsülj piaci árat, csak az ajánlatokat vesd össze egymással.
+example_input:
+- field: MUNKA
+  value: Fürdőszoba csempézése, kb. 20 m² fal és 5 m² padló.
+- field: AJÁNLATOK
+  value: 'A: munkadíj 380 000 Ft, anyag a megrendelőé, kezdés 3 hét múlva, 5 munkanap.
+
+    B: 520 000 Ft "komplett", kezdés jövő héten.
+
+    C: munkadíj 12 000 Ft/m², ragasztó és fugázó benne, bontás külön 60 000 Ft, áfa nélkül.'
+example_tool: Claude
+example_output: |
+  **Összehasonlítás**
+  | | A | B | C |
+  |---|---|---|---|
+  | Munkadíj | 380 000 Ft | *nincs külön* | 25 m² × 12 000 = 300 000 Ft |
+  | Anyag | a megrendelőé | „komplett”, de *nem derül ki, mi* | ragasztó és fugázó benne, a csempe *nincs* |
+  | Bontás | *nincs említve* | *nem derül ki* | 60 000 Ft |
+  | Áfa | *nincs említve* | *nincs említve* | **nincs benne** |
+  | Kezdés | 3 hét múlva | jövő héten | *nincs megadva* |
+  | Időtartam | 5 munkanap | *nincs megadva* | *nincs megadva* |
+  | Garancia | *nincs* | *nincs* | *nincs* |
+
+  **C összesen az ajánlat szerint:** 300 000 + 60 000 = 360 000 Ft, de ehhez jön az áfa, ha a vállalkozó áfás, és a csempe ára.
+
+  **Ami hiányzik vagy szokatlan**
+  - A B ajánlat „komplett” szava bármit jelenthet. Kérj tételes bontást.
+  - Egyik sem ír garanciát. Kérdezz rá.
+  - A bontás csak a C-ben szerepel. Az A és B esetében kérdezd meg, benne van-e.
+  - A sitt elszállítása sehol sincs említve.
+
+  **Kérdések**
+  - *Mindenkinek:* benne van-e a bontás és a sitt elszállítása? Mennyi a garancia? Hogyan kell fizetni (előleg, részletek)?
+  - *A:* milyen ragasztót és fugázót kell vennem, és mennyit?
+  - *B:* mit tartalmaz pontosan a „komplett”? A csempét is?
+  - *C:* mennyi az áfa, és mikor tud kezdeni?
+
+  **Írásban rögzítsd**
+  Tételes ár, mi van benne és mi nincs, kezdés és befejezés, fizetési ütemezés, garancia, és mi történik, ha bontáskor rejtett hiba derül ki.
+why: |
+  A tételes táblázat azért fontos, mert a különböző formában megírt ajánlatok első ránézésre nem összevethetők: egy alacsonyabb végösszeg mögött gyakran hiányzó tétel áll. A hiányok és a szokatlan pontok kigyűjtése adja a kérdéseket, amiket az ajánlattevőknek feltehetsz.
+
+  A „melyik a jobb” tiltása azért kell, mert a munka minősége, a megbízhatóság és a referenciák nem látszanak az ajánlatból. Ezeket neked kell ellenőrizned.
+pitfalls:
+- Kérj referenciát vagy korábbi munkáról fotót, és ha lehet, beszélj egy korábbi ügyféllel.
+- Nagy előleget csak írásos megállapodás után fizess, és mindig kérj róla számlát vagy nyugtát.
+follow_ups:
+- Írj egy udvarias e-mailt a B ajánlattevőnek a tételes bontás kéréséhez.
+- Írj egy egyszerű megállapodásvázlatot a kiválasztott mesterrel.

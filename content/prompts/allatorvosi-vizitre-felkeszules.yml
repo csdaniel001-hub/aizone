@@ -1,0 +1,83 @@
+title: 'Állatorvosi vizitre felkészülés: tünetnapló és kérdések'
+seo_title: 'Állatorvosi vizitre felkészülés: napló, kérdések'
+summary: A rendelőben mindig elfelejted a felét? A megfigyeléseidből rendezett tünetnapló, egy kérdéslista és egy jegyzetsablon lesz, diagnózis nélkül.
+category: mindennapok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- háziállat
+- állatorvos
+- kutya
+- macska
+- felkészülés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Állatorvoshoz viszem a kedvencemet, segíts felkészülni.
+
+  Az állat (faj, fajta, kor, súly, ha tudom): [ÁLLAT]
+  Amit megfigyeltem, mióta, milyen gyakran: [MEGFIGYELÉSEK]
+  Gyógyszerek, táp, oltások, korábbi betegségek: [HÁTTÉR]
+
+  Kérem:
+  1. A megfigyeléseimből egy rendezett, időrendi tünetnaplót, amit megmutathatok az orvosnak.
+  2. Egy listát, mit vigyek magammal (például oltási könyv, a táp neve, fotó vagy videó a tünetről).
+  3. 6-8 kérdést, amit érdemes feltenni.
+  4. Egy jegyzetsablont, amibe a vizit alatt írhatok.
+  5. Mely jelek esetén ne várjak a megbeszélt időpontig, hanem forduljak azonnal ügyeletes állatorvoshoz.
+
+  Ne állíts fel diagnózist, és ne javasolj gyógyszert vagy adagot. A jelek listájánál az általános figyelmeztető jeleket írd le, és hangsúlyozd, hogy kétség esetén az állatorvos dönt.
+example_input:
+- field: ÁLLAT
+  value: Macska, 9 éves, ivartalanított nőstény, kb. 5 kg.
+- field: MEGFIGYELÉSEK
+  value: Kb. két hete többet iszik, mint korábban. Gyakrabban jár az almozóba, és a csomók nagyobbak. Az étvágya jó, de mintha fogyott volna egy kicsit.
+- field: HÁTTÉR
+  value: Szárazeledelt kap, nem szed gyógyszert, az oltásai rendben vannak.
+example_tool: Claude
+example_output: |
+  **Tünetnapló**
+  | Mióta | Mi | Milyen gyakran / mennyire |
+  |---|---|---|
+  | kb. 2 hete | Többet iszik | [ha tudod, hányszor tölteted újra a tálat] |
+  | kb. 2 hete | Gyakrabban jár az almozóba, nagyobb csomók | [naponta hányszor cseréled] |
+  | nem tudni | Mintha fogyott volna | [ha van korábbi súlyadat, írd ide] |
+  | | Étvágy | jó |
+
+  **Mit vigyél**
+  - Oltási könyv
+  - A szárazeledel neve és fajtája (egy fotó a zacskóról elég)
+  - Ha lehet, egy friss vizeletminta. Kérdezd meg előre a rendelőt, kérnek-e, és hogyan gyűjtsd.
+  - A napló kinyomtatva vagy a telefonodon
+
+  **Kérdések**
+  1. Milyen vizsgálatokat javasol, és mit mutatnak ki?
+  2. Mikor lesznek meg az eredmények?
+  3. Mire figyeljek otthon addig?
+  4. Kell-e változtatni az etetésen, amíg nincs eredmény?
+  5. Mi a következő lépés, ha az eredmény rendben van, és mi, ha nem?
+  6. Mennyibe kerülnek a vizsgálatok? (Ha ez fontos, nyugodtan kérdezd meg előre.)
+
+  **Jegyzetsablon**
+  - Mit vizsgáltak:
+  - Mit mondott az orvos:
+  - Milyen vizsgálatot kértek, és mikor lesz eredmény:
+  - Teendőim otthon:
+  - Következő időpont:
+
+  **Mikor ne várj**
+  Ha a macska nem eszik vagy nem iszik egy napnál tovább, ismételten hány, nem tud vizelni vagy erőlködik az almozóban, nagyon levert, vagy nehezen lélegzik, fordulj azonnal ügyeletes állatorvoshoz. Ezek általános figyelmeztető jelek, kétség esetén mindig hívd fel a rendelőt vagy az ügyeletet.
+why: |
+  A rendezett tünetnapló azért fontos, mert a rendelőben izgalomban könnyű elfelejteni, mióta és milyen gyakran történik valami, pedig az orvosnak pont ezek az adatok segítenek. A kérdéslista és a jegyzetsablon miatt a vizit után is pontosan tudod, mi a teendőd.
+
+  A diagnózis és a gyógyszer tiltása azért kell, mert a tünetek mögött sokféle ok állhat, és csak az állatorvos tudja vizsgálattal eldönteni, mi a baj.
+pitfalls:
+- Ne adj az állatnak emberi gyógyszert, és ne kezdj kezelést az állatorvos véleménye nélkül.
+- 'A „mintha fogyott volna” megfigyelésnél segít, ha otthon megméred: állj a mérlegre vele együtt, majd nélküle, és vond ki.'
+follow_ups:
+- Hogyan mérjem otthon, mennyit iszik a macska?
+- Írd át ugyanezt egy kutyára, aki sántít.

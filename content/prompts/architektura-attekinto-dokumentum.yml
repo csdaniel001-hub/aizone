@@ -1,0 +1,95 @@
+title: Architektúra-áttekintő dokumentum egy meglévő rendszerről
+seo_title: Architektúra-dokumentáció meglévő rendszerről
+summary: Új kolléga jön, és senki nem tudja egy oldalon elmagyarázni a rendszert? A leírásodból áttekintő dokumentum lesz ábrával, adatfolyammal és döntésekkel.
+category: fejlesztes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- architektúra
+- dokumentáció
+- onboarding
+- rendszerterv
+- Mermaid
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj architektúra-áttekintő dokumentumot a rendszerünkről.
+
+  A rendszer részei, ahogy le tudom írni (szolgáltatások, adatbázisok, külső rendszerek): [RÉSZEK]
+  Hogyan mozog az adat egy tipikus kérésnél: [ADATFOLYAM]
+  Fontos döntések, amelyeket korábban hoztunk, és az okuk: [DÖNTÉSEK]
+  Kinek szól: [OLVASÓ]
+
+  Kérem:
+  1. Egy egybekezdéses összefoglalót: mit csinál a rendszer, és milyen fő részekből áll.
+  2. Egy ábrát Mermaid-kódban a fő részekről és kapcsolataikról.
+  3. Részenként: mi a feladata, milyen technológiával készült, ki a gazdája, ha megadtam.
+  4. Egy tipikus kérés útját lépésenként.
+  5. A fontos döntéseket röviden (döntés, ok, következmény).
+  6. „Nyitott kérdések és ismert gondok” részt.
+
+  Csak a megadott információt használd. Ha valami nem egyértelmű (például melyik szolgáltatás írja az adatbázist), tedd a nyitott kérdések közé, ne találd ki.
+example_input:
+- field: RÉSZEK
+  value: Webes frontend (React), egy API szolgáltatás (Node.js), PostgreSQL adatbázis, egy háttérfeladat-futtató (e-mailek, számlák), Redis a sorhoz és a gyorsítótárhoz, külső fizetési szolgáltató, külső e-mail-küldő.
+- field: ADATFOLYAM
+  value: A felhasználó rendel a frontenden, az API elmenti a rendelést, meghívja a fizetési szolgáltatót, és egy feladatot tesz a sorba a visszaigazoló e-mailhez. A háttérfeladat-futtató elküldi az e-mailt.
+- field: DÖNTÉSEK
+  value: Az e-mail-küldés azért ment háttérfeladatba, mert a külső szolgáltató néha lassú volt, és a rendelés emiatt időtúllépésbe futott.
+- field: OLVASÓ
+  value: Új fejlesztők az első héten.
+example_tool: Claude
+example_output: |
+  ## Összefoglaló
+  A rendszer egy webshop rendelési folyamatát szolgálja ki. A felhasználó egy React frontenden rendel, a kéréseket egy Node.js API kezeli, az adatok PostgreSQL-ben vannak. A lassú vagy ismételhető feladatok (e-mail, számla) egy háttérfeladat-futtatóhoz kerülnek, Redis-alapú soron keresztül.
+
+  ## Ábra
+  ```mermaid
+  flowchart LR
+    FE[Frontend React] --> API[API Node.js]
+    API --> DB[(PostgreSQL)]
+    API --> PAY[Fizetési szolgáltató]
+    API --> Q[(Redis sor)]
+    Q --> W[Háttérfeladat-futtató]
+    W --> MAIL[E-mail-küldő]
+    W --> DB
+    API --> CACHE[(Redis gyorsítótár)]
+  ```
+
+  ## Részek
+  | Rész | Feladat | Technológia |
+  |---|---|---|
+  | Frontend | felhasználói felület | React |
+  | API | üzleti logika, rendelés, fizetés indítása | Node.js |
+  | Adatbázis | rendelések, felhasználók | PostgreSQL |
+  | Sor és gyorsítótár | háttérfeladatok sora, gyorsítótár | Redis |
+  | Háttérfeladat-futtató | e-mailek, számlák | *nincs megadva* |
+
+  ## Egy rendelés útja
+  1. A felhasználó a frontenden leadja a rendelést.
+  2. Az API elmenti a rendelést az adatbázisba.
+  3. Az API meghívja a fizetési szolgáltatót.
+  4. Az API egy feladatot tesz a sorba a visszaigazoló e-mailhez.
+  5. A háttérfeladat-futtató felveszi a feladatot, és elküldi az e-mailt.
+
+  ## Döntések
+  - **Az e-mail háttérfeladatban megy.** *Ok:* a külső e-mail-küldő lassúsága időtúllépést okozott a rendelésnél. *Következmény:* a rendelés gyorsabb, de az e-mail késhet, és a sor állapotát figyelni kell.
+
+  ## Nyitott kérdések és ismert gondok
+  - Mi történik, ha a fizetés sikeres, de a sorba tétel nem sikerül?
+  - A háttérfeladat-futtató technológiája és a számlázás pontos menete nincs leírva.
+  - Mire használja az API a gyorsítótárat?
+why: |
+  Az egy oldalon áttekinthető dokumentum és az ábra adja meg az új kollégának a térképet, amelyen elhelyezheti a kódot, amit olvas. A kérés útja lépésenként a leggyorsabb módja annak, hogy megértse, hogyan működnek együtt a részek.
+
+  A döntések rögzítése azért fontos, mert a „miért így van” kérdésre később senki nem fog emlékezni. A nyitott kérdések listája pedig megmutatja, hol hiányos a csapat közös tudása.
+pitfalls:
+- A dokumentumot tedd a kód mellé (például a tárolóba), és frissítsd, amikor egy nagyobb döntés születik.
+- Belső címeket, jelszavakat és hozzáférési adatokat ne írj a dokumentumba.
+follow_ups:
+- Írj egy döntési jegyzőkönyvet (ADR) az e-mail háttérfeladatba helyezéséről.
+- Hogyan kezeljük a fizetés sikeres, sorba tétel sikertelen esetet?

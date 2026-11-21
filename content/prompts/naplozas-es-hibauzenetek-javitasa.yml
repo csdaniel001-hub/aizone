@@ -1,0 +1,90 @@
+title: Naplózás és hibaüzenetek javítása, hogy a hiba megtalálható legyen
+seo_title: 'Naplózás (logging) javítása: hibák nyomon követése'
+summary: Élesben hiba van, de a naplóból semmi nem derül ki? A kódod alapján javaslatot kapsz, mit, hol és milyen szinten naplózz, személyes adatok kiszivárgása nélkül.
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- naplózás
+- logging
+- hibakezelés
+- backend
+- üzemeltetés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Nézd át a kódom naplózását és hibakezelését, és javasolj javítást.
+
+  A kód (a fontos részek): [KÓD]
+  Nyelv, keretrendszer, és hova mennek a naplók: [KÖRNYEZET]
+  Milyen hibát nem tudtunk legutóbb kinyomozni a naplókból: [ESET]
+
+  Kérem:
+  1. Hol hiányzik naplózás, ami egy hiba nyomozásánál kellene (például külső hívás, döntési pont, kivétel).
+  2. Melyik naplóbejegyzés felesleges vagy túl zajos.
+  3. Milyen szinten naplózzunk (debug, info, warning, error), és miért.
+  4. Milyen azonosítót érdemes minden bejegyzéshez csatolni (például kérésazonosító), hogy egy kérés útja követhető legyen.
+  5. Mi az, amit soha ne naplózzunk (jelszó, token, teljes kártyaszám, személyes adat), és hol van ilyen kockázat a kódban.
+  6. A javított kódrészletet.
+
+  Ha a naplózó könyvtár vagy a beállítás verziófüggő, jelezd.
+example_input:
+- field: KÓD
+  value: "def create_order(user, cart, payment_token):\n    try:\n        order = Order.create(user=user, items=cart.items)\n        resp = payments.charge(payment_token, order.total)\n        order.mark_paid(resp.id)\n        return order\n    except Exception as e:\n        print(\"error\", e)\n        return None"
+- field: KÖRNYEZET
+  value: Python 3.12, Flask, a naplók egy felhős naplógyűjtőbe mennek.
+- field: ESET
+  value: 'Egy ügyfél azt mondta, levonták a pénzt, de nincs rendelése. A naplóban csak annyi volt: „error Timeout”.'
+example_tool: Claude
+example_output: |
+  **A legnagyobb gondok**
+  1. **A `print` nem napló.** Nincs szintje, időbélyege, és nem tudni, melyik kéréshez tartozik.
+  2. **A kivétel elnyelődik.** A `return None` miatt a hívó nem tudja, mi történt, és a stack trace is elvész.
+  3. **Nem látszik, hol tartott a folyamat.** Az eseted pont ilyen: a terhelés valószínűleg sikerült, de a `mark_paid` előtt vagy közben jött az időtúllépés. A naplóból ez nem derül ki.
+
+  **Mit naplózz**
+  - *info:* rendelés létrehozva (rendelésazonosító), fizetés indítva, fizetés sikeres (fizetési azonosító), rendelés fizetettre állítva.
+  - *error:* bármelyik lépés hibája, a stack trace-szel és azzal, melyik lépésnél történt.
+  - Minden bejegyzéshez: kérésazonosító, rendelésazonosító, felhasználóazonosító (nem név, nem e-mail).
+
+  **Soha ne naplózd**
+  A `payment_token`-t, kártyaadatot, e-mail-címet, címet. A `resp` objektumot se naplózd egészében, mert tartalmazhat érzékeny mezőt.
+
+  **Javított kód**
+  ```python
+  import logging
+  log = logging.getLogger(__name__)
+
+  def create_order(user, cart, payment_token, request_id):
+      ctx = {"request_id": request_id, "user_id": user.id}
+      order = Order.create(user=user, items=cart.items)
+      ctx["order_id"] = order.id
+      log.info("order created", extra=ctx)
+      try:
+          resp = payments.charge(payment_token, order.total)
+      except payments.Timeout:
+          log.error("payment timeout, charge status unknown", extra=ctx, exc_info=True)
+          raise
+      ctx["payment_id"] = resp.id
+      log.info("payment charged", extra=ctx)
+      order.mark_paid(resp.id)
+      log.info("order marked paid", extra=ctx)
+      return order
+  ```
+
+  **Fontos a te esetedhez**
+  Időtúllépésnél a fizetés állapota ismeretlen: lehet, hogy a terhelés megtörtént. Ilyenkor nem elég naplózni: kell egy folyamat, ami utólag lekérdezi a fizetési szolgáltatónál a terhelés állapotát. Nézd meg, a szolgáltatód ajánl-e erre megoldást (például ismételhető kérésazonosítót).
+why: |
+  A konkrét eset (levonták, de nincs rendelés) mutatja meg, mi hiányzik: a folyamat lépései és az, hogy melyik lépésnél jött a hiba. A kérésazonosító miatt egy ügyfél panaszánál egyetlen kereséssel látod a teljes utat.
+
+  A „soha ne naplózd” rész azért fontos, mert a naplók gyakran több helyre jutnak el, mint az adatbázis, és egy naplóba írt token vagy személyes adat komoly biztonsági és adatvédelmi gond.
+pitfalls:
+- 'A naplógyűjtő megőrzési idejét és hozzáférését is nézd át: ki látja a naplókat, és meddig.'
+- A `extra` mezők megjelenítése a naplóformázótól függ. Ellenőrizd, hogy a gyűjtőben tényleg megjelennek-e.
+follow_ups:
+- Írj egy utólagos ellenőrző folyamatot a bizonytalan állapotú fizetésekre.
+- Hogyan állítsak be strukturált (JSON) naplózást Flaskben?

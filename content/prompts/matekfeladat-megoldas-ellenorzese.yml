@@ -1,0 +1,69 @@
+title: Saját matekmegoldás ellenőrzése lépésenként
+seo_title: Matekfeladat megoldásának ellenőrzése lépésenként
+summary: 'Megoldottad, de nem tudod, jó-e? Lépésenként ellenőrizzük: hol csúszott el, miért, és mi a következő helyes lépés, a teljes megoldás elárulása nélkül.'
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- matematika
+- házi feladat
+- ellenőrzés
+- hibakeresés
+- tanulás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Megoldottam egy matekfeladatot, és szeretném ellenőrizni.
+
+  A feladat: [FELADAT]
+  Az én megoldásom, lépésenként: [MEGOLDÁSOM]
+  Hányadik osztályos vagy milyen szintű anyag: [SZINT]
+
+  Kérem:
+  1. Nézd végig a lépéseimet sorban, és mondd meg, melyik lépésig helyes.
+  2. Ha hibát találsz, mutasd meg, melyik lépésben van, és magyarázd el, miért hiba, egy-két mondatban.
+  3. Ne add meg a teljes helyes megoldást. Csak a hibás lépés helyett a következő helyes lépést mutasd meg, és hagyd, hogy én folytassam.
+  4. Ha a megoldásom jó, mondd meg, és ha van rövidebb út, említsd meg.
+
+  Minden számolást ellenőrizz újra, mielőtt hibának jelölöd. Ha a feladat szövege nem egyértelmű, jelezd.
+example_input:
+- field: FELADAT
+  value: 'Oldd meg az egyenletet: 3(x - 4) = 2x + 5'
+- field: MEGOLDÁSOM
+  value: '1. 3x - 4 = 2x + 5
+
+    2. 3x - 2x = 5 + 4
+
+    3. x = 9'
+- field: SZINT
+  value: 8. osztály.
+example_tool: Claude
+example_output: |
+  **Ellenőrzés lépésenként**
+
+  **1. lépés: itt a hiba.**
+  A zárójel felbontásánál a 3-mal a zárójelen belül mindkét tagot meg kell szorozni: a 4-et is.
+  3(x - 4) = 3 · x - 3 · 4 = 3x - 12
+  Te csak az x-et szoroztad meg 3-mal, a 4-et nem.
+
+  **A helyes következő lépés:**
+  3x - 12 = 2x + 5
+
+  Innen folytasd ugyanúgy, ahogy a 2. lépésben csináltad: vidd át az x-es tagokat az egyik oldalra, a számokat a másikra. A 2. és 3. lépésed módszere jó volt, csak a hibás számmal számoltál tovább.
+
+  **Ellenőrzési tipp**
+  Ha megvan az eredmény, helyettesítsd vissza az eredeti egyenletbe, és nézd meg, mindkét oldalon ugyanaz jön-e ki. A te mostani x = 9 eredményeddel: bal oldal 3 · (9 - 4) = 15, jobb oldal 2 · 9 + 5 = 23. Nem egyenlő, ezért tudható, hogy valahol hiba van.
+why: |
+  A lépésenkénti ellenőrzés megmutatja, pontosan hol csúszott el a gondolatmenet, és hogy a módszered többi része jó volt. Ez sokkal többet tanít, mint ha csak a helyes végeredményt látnád.
+
+  A teljes megoldás tiltása azért fontos, mert a gyakorlás akkor ér valamit, ha a hibás lépés után te folytatod. A visszahelyettesítéses ellenőrzés egy olyan módszer, amit később a modell nélkül is használhatsz.
+pitfalls:
+- Az AI is tévedhet a számolásban. Ha valami furcsának tűnik, kérd meg, hogy ellenőrizze újra, vagy helyettesíts vissza magad.
+- Dolgozatnál és vizsgán ez nem használható, ott a saját ellenőrzésed számít. Gyakorold be a visszahelyettesítést.
+follow_ups:
+- Adj három hasonló egyenletet gyakorlásra, megoldókulccsal a végén.
+- Magyarázd el a zárójelfelbontást egy ábrával vagy hasonlattal.

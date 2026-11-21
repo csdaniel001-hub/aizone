@@ -1,0 +1,88 @@
+title: Terheléses teszt terve egy várható csúcs előtt
+seo_title: Terheléses teszt terve forgalmi csúcs előtt
+summary: Kampány vagy akció jön, és nem tudod, bírja-e a rendszer? Kapsz forgatókönyveket, mérőszámokat, sikerkritériumot és egy biztonságos futtatási tervet.
+category: fejlesztes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- terheléses teszt
+- teljesítmény
+- skálázás
+- DevOps
+- kampány
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Terheléses tesztet tervezek egy várható forgalmi csúcs előtt. Segíts megtervezni.
+
+  A rendszer és a fő felhasználói utak: [RENDSZER]
+  A várható csúcs (mikor, mekkora, mire alapozom a becslést): [CSÚCS]
+  A mostani forgalom és a jelenlegi infrastruktúra, amennyit tudok: [MOST]
+  Eszközök, amiket használhatunk: [ESZKÖZÖK]
+
+  Kérem:
+  1. 3-4 tesztforgatókönyvet a fő felhasználói utakra, a felhasználók arányával.
+  2. Terhelési profilokat (fokozatos felfutás, csúcs, kitartás), a várható csúcsból kiindulva.
+  3. Mit mérjünk (válaszidő percentilisek, hibaarány, erőforrások), és mi a sikerkritérium.
+  4. Hol várható a szűk keresztmetszet, és mit figyeljünk közben.
+  5. Biztonsági szabályokat a futtatáshoz (hol futtatjuk, kit értesítünk, külső szolgáltatók).
+
+  A számokat csak a megadott adatokból számold, és mutasd a számítást. Ha egy becslés bizonytalan, adj tartományt.
+example_input:
+- field: RENDSZER
+  value: 'Webshop: termékoldalak böngészése, kosár, fizetés. A fizetés külső szolgáltatón megy.'
+- field: CSÚCS
+  value: Black Friday-akció, a tavalyi csúcs a mostani átlagos forgalom kb. ötszöröse volt, idén nagyobb kampány lesz.
+- field: MOST
+  value: Átlagosan kb. 20 kérés másodpercenként napközben. Két alkalmazásszerver és egy adatbázis.
+- field: ESZKÖZÖK
+  value: k6 vagy JMeter, és van egy tesztkörnyezet, ami kisebb, mint az éles.
+example_tool: Claude
+example_output: |
+  **Forgatókönyvek**
+  | Forgatókönyv | Arány | Lépések |
+  |---|---|---|
+  | Böngésző | 70% | kezdőlap, kategória, 3 termékoldal |
+  | Keresgélő | 15% | keresés, szűrés, 2 termékoldal |
+  | Kosaras | 10% | termékoldal, kosárba tétel, kosár |
+  | Vásárló | 5% | kosár, pénztár, fizetés (a fizetési szolgáltató *tesztkörnyezetével*) |
+
+  **Terhelési cél**
+  - Tavalyi csúcs: 20 × 5 = 100 kérés/s.
+  - Idén nagyobb kampány, ezért tartomány: 150-200 kérés/s cél, és egy 300 kérés/s-os teszt, hogy lássuk, hol a határ.
+
+  **Profilok**
+  1. *Felfutás:* 0-tól 200 kérés/s-ig, 15 perc alatt.
+  2. *Csúcs:* 200 kérés/s, 30 percig.
+  3. *Határkeresés:* 300 kérés/s-ig, amíg a sikerkritérium sérül.
+  4. *Kitartás:* 120 kérés/s, 2 óráig, hogy kiderüljön, van-e memóriaszivárgás vagy lassan telő sor.
+
+  **Mit mérj, és mi a siker**
+  - Válaszidő: a kérések 95%-a [X] ms alatt *(ezt a csapat döntse el, a mostani értékből kiindulva)*.
+  - Hibaarány: 1% alatt.
+  - Erőforrás: CPU, memória, adatbázis-kapcsolatok száma, lassú lekérdezések.
+
+  **Várható szűk keresztmetszet**
+  Egy adatbázis két alkalmazásszerver mögött: valószínűleg az adatbázis-kapcsolatok vagy a lassú lekérdezések (keresés, szűrés) fogynak el először.
+
+  **A tesztkörnyezet kisebb az élesnél**
+  Az eredményeket nem lehet egy az egyben átvinni. Ha a tesztkörnyezet fele akkora, a kapott határ nagyjából jelzés értékű, nem pontos szám. Ha lehet, az éleshez hasonló méretű környezetben fuss egy végső tesztet.
+
+  **Biztonsági szabályok**
+  - Ne élesben futtasd, ha nem egyeztetted.
+  - A fizetési szolgáltatót csak a tesztkörnyezetén keresztül terheld, és nézd meg a feltételeit a terheléses tesztekről.
+  - Értesítsd előre a tárhelyszolgáltatót vagy a felhőszolgáltatót, ha a feltételeik ezt kérik.
+why: |
+  A forgatókönyvek aránya azért fontos, mert a valódi forgalom nagy része böngészés, és egy csak a fizetést terhelő teszt rossz képet ad. A terhelési cél kiszámítása a megadott adatokból és a tartomány miatt a terv átlátható, és látszik, mennyire bizonytalan a becslés.
+
+  A külső szolgáltatókra vonatkozó szabály azért kell, mert egy fizetési vagy e-mail-szolgáltató valódi rendszerének terhelése szerződésszegés vagy tiltás lehet.
+pitfalls:
+- 'A kitartási tesztet ne hagyd ki: sok hiba csak órák után jön elő.'
+- A teszt után az eredményekből csináljatok konkrét teendőlistát, különben a teszt csak egy szám marad.
+follow_ups:
+- Írj egy k6-szkriptet a Böngésző forgatókönyvre.
+- Mit tegyünk, ha az adatbázis-kapcsolatok fogynak el először?

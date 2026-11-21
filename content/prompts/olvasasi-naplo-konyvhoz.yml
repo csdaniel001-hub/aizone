@@ -1,0 +1,79 @@
+title: Olvasási napló és könyvjegyzet, amiből később is tanulsz
+seo_title: Olvasási napló és könyvjegyzet készítése
+summary: Elolvasol egy szakkönyvet, és egy hónap múlva semmire nem emlékszel? A jegyzeteidből rendezett könyvjegyzet lesz fő gondolatokkal és teendőkkel.
+category: tanulas
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- olvasás
+- könyvjegyzet
+- szakkönyv
+- önfejlesztés
+- jegyzetelés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts rendezett könyvjegyzetet készíteni a saját jegyzeteimből.
+
+  A könyv címe és szerzője: [KÖNYV]
+  Miért olvastam, mit vártam tőle: [CÉL]
+  A jegyzeteim, aláhúzásaim, gondolataim olvasás közben (a saját szavaimmal): [JEGYZETEK]
+
+  Kérem:
+  1. A könyv 3-5 fő gondolatát, a jegyzeteim alapján, a saját szavaimhoz közel.
+  2. Mindegyikhez egy kérdést, amivel a saját életemre vagy munkámra alkalmazhatom.
+  3. Egy rövid listát arról, mit fogok kipróbálni belőle, konkrétan.
+  4. Amivel nem értek egyet, vagy ami kérdéses maradt, külön.
+  5. Egy háromsoros összefoglalót, amit fél év múlva is elolvasok.
+
+  Csak a jegyzeteimből dolgozz. Ne egészítsd ki a könyv tartalmát a saját tudásodból, és ne idézz a könyvből, mert az idézet pontatlan lehet.
+example_input:
+- field: KÖNYV
+  value: Egy szakkönyv a szokások kialakításáról.
+- field: CÉL
+  value: Szeretnék rendszeresen sportolni és kevesebbet telefonozni este.
+- field: JEGYZETEK
+  value: '- A kis lépés jobb, mint a nagy fogadalom. Kezdd úgy, hogy szinte nevetségesen könnyű legyen.
+
+    - A környezet fontosabb, mint az akaraterő. Ami szem előtt van, azt csinálod.
+
+    - Kösd az új szokást egy meglévőhöz („a reggeli kávé után...”).
+
+    - Nem a cél a fontos, hanem az, hogy kivé akarsz válni. Ezt nem teljesen értem.
+
+    - A rossz szokásnál fordítva: tedd nehezebbé.'
+example_tool: Claude
+example_output: |
+  **Fő gondolatok**
+  1. **Kezdd nevetségesen kicsiben.** A kis lépés könnyebben marad meg, mint a nagy fogadalom.
+     *Kérdés:* mi a legkisebb sportos lépés, amit holnap meg tudok csinálni?
+  2. **A környezet erősebb, mint az akaraterő.** Ami szem előtt van, azt csinálod.
+     *Kérdés:* mi van most szem előtt este, és mi lenne, ha a telefon nem a kanapé mellett lenne?
+  3. **Kösd az új szokást egy meglévőhöz.**
+     *Kérdés:* melyik napi szokásom után tudnék tornázni?
+  4. **A rossz szokást tedd nehezebbé.**
+     *Kérdés:* mi tenné nehezebbé az esti telefonozást?
+
+  **Kipróbálom**
+  - A reggeli kávé után 5 perc torna, minden nap, két hétig.
+  - Este 9-kor a telefon a konyhában töltődik, nem a nappaliban.
+
+  **Kérdéses maradt**
+  „Nem a cél a fontos, hanem az, hogy kivé akarsz válni.” Ezt nem teljesen értetted. Érdemes újraolvasni azt a fejezetet, vagy megkérdezni valakit, aki olvasta.
+
+  **Három sorban**
+  Kezdj kicsiben, és kösd a meglévő szokásaidhoz. A környezeted dönt, nem az akaraterőd. A rossz szokásokat tedd nehezebbé, a jókat könnyebbé.
+why: |
+  A saját jegyzetekre épülő összefoglaló azért marad meg, mert a te gondolkodásodat rendezi, nem egy idegen összefoglalót olvasol. A kérdések és a „kipróbálom” lista miatt a könyvből tett lesz, nem csak tudás.
+
+  A kiegészítés és az idézés tiltása azért fontos, mert a modell a könyv tartalmát pontatlanul vagy más könyvvel keverve is felidézheti, és a jegyzeted ettől megbízhatatlanná válna.
+pitfalls:
+- Olvasás közben jegyzetelj, ne a végén. A friss gondolatok sokkal értékesebbek.
+- Két hét múlva nézd meg a „kipróbálom” listát. A jegyzet akkor ért valamit, ha valami változott.
+follow_ups:
+- Készíts egy kéthetes kipróbálási tervet a jegyzetből.
+- Hogyan rendezzem egy helyre az összes könyvjegyzetemet?
