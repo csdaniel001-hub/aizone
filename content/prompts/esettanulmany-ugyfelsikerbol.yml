@@ -45,7 +45,7 @@ example_input:
   value: „Végre nem a telefon mellett ülünk, hanem fuvart szervezünk.” (operatív vezető)
 example_tool: Claude
 example_output: |
-  # 70%-kal kevesebb státuszhívás: így szervez fuvart telefonálás helyett a Példa Fuvar
+  ### 70%-kal kevesebb státuszhívás: így szervez fuvart telefonálás helyett a Példa Fuvar
 
   | | |
   |---|---|
@@ -54,19 +54,19 @@ example_output: |
   | **Megoldás** | Mobilos státuszjelentő alkalmazás, kéthetes betanítással |
   | **Eredmény** | 70%-kal kevesebb státuszhívás három hónap alatt |
 
-  ## A kihívás
+  #### A kihívás
   A Példa Fuvar fuvarszervezői naponta két-három órát töltöttek azzal, hogy telefonon érdeklődtek a sofőröknél: hol jár a szállítmány, mikor ér oda. Ez az idő hiányzott a fuvarok szervezéséből.
 
-  ## A megoldás
+  #### A megoldás
   [...] A sofőrök két hét alatt tanulták meg az alkalmazás használatát.
 
-  ## Az eredmény
+  #### Az eredmény
   A cég saját mérése szerint három hónap után 70%-kal csökkent a státuszhívások száma.
 
   > „Végre nem a telefon mellett ülünk, hanem fuvart szervezünk.”
   > *Operatív vezető, Példa Fuvar Kft.*
 
-  ## Tanulság hasonló cégeknek
+  #### Tanulság hasonló cégeknek
   [...]
 
   **Jóváhagyatni az ügyféllel:** a cégnév és a város megjelenése, a 70%-os adat és a mérés módja, az idézet és a beosztás.
