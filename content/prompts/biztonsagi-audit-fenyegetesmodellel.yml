@@ -1,4 +1,5 @@
-title: Biztonsági audit fenyegetésmodellel
+title: "Ki élhet vissza az alkalmazásoddal? Biztonsági átnézés"
+seo_title: "Biztonsági audit fenyegetésmodellel AI-jal"
 summary: 'Végigveszi, ki és hogyan élhetne vissza az alkalmazásoddal, majd a kódot a tipikus hibákra nézi át: jogosultság, bemenet, titkok, függőségek. Súlyosság szerint rangsorol, és jelzi, amit a beillesztett részből nem lát.'
 category: vibe-coding
 level: profi
