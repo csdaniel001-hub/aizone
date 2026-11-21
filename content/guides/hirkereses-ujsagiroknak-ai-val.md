@@ -63,7 +63,7 @@ Az `after:` és `before:` kifejezésekről a Google keresési összekötője, Da
 site:openai.com OR site:help.openai.com after:2026-11-20
 ```
 
-## 4. AI-jal kutatni: gyors, de mindent ellenőrizni kell
+## 4. Kutatás AI-jal: gyorsabb, de mindent ellenőrizz
 
 A keresésre képes AI-chatek (a ChatGPT, a Claude, a Gemini vagy a Perplexity) percek alatt összeállítanak egy témalistát több forrásból. Ez nagy segítség, főleg nemzetközi és ázsiai forrásoknál. De a lista csak kiindulópont, nem kész anyag.
 
