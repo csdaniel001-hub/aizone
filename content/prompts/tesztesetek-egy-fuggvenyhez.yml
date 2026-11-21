@@ -1,4 +1,4 @@
-title: "Tesztek írása egy függvényhez, szélső esetekkel"
+title: "Tesztesetek egy függvényhez, szélső esetekkel"
 seo_title: "Tesztesetek írása függvényhez AI-jal"
 summary: "Előbb listát kapsz arról, mit érdemes tesztelni (normál, szélső és hibás esetek), és csak a jóváhagyásod után készül el a tesztkód a projekted keretrendszerében."
 category: fejlesztes

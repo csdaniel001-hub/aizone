@@ -1,4 +1,4 @@
-title: "Mit teszteljünk az alkalmazásban? Tesztterv"
+title: "Tesztterv a legfontosabb felhasználói utakra"
 seo_title: "Tesztterv alkalmazáshoz a kritikus utakra"
 summary: Kockázat szerint rangsorolja, mit kell tesztelni az alkalmazásodban, majd megírja a legfontosabb teszteket. Kézzel elvégezhető ellenőrzőlistát is ad azoknak, akik nem írnak automata tesztet.
 category: vibe-coding

@@ -1,4 +1,4 @@
-title: "Naplózás javítása, hogy élesben is megtaláld a hibát"
+title: "Naplózási javaslatok élesben nyomozható hibákhoz"
 seo_title: 'Naplózás (logging) javítása: hibák nyomon követése'
 summary: Élesben hiba van, de a naplóból semmi nem derül ki? A kódod alapján javaslatot kapsz, mit, hol és milyen szinten naplózz, személyes adatok kiszivárgása nélkül.
 category: fejlesztes

@@ -1,4 +1,4 @@
-title: "Szabályfájl, hogy a kódoló AI mindig ugyanúgy dolgozzon"
+title: "Szabályfájl a kódoló AI-nak"
 seo_title: "Szabályfájl a kódoló AI-nak (AGENTS.md, CLAUDE.md)"
 summary: "Projektszabályok egy fájlban (AGENTS.md, CLAUDE.md vagy Cursor-szabályok), hogy az AI minden alkalommal ugyanúgy dolgozzon: mit használhat, mihez ne nyúljon, és mikor kérdezzen."
 category: vibe-coding
