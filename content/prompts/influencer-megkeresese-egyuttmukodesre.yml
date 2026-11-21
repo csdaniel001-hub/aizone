@@ -1,0 +1,81 @@
+title: Influencer vagy tartalomgyártó megkeresése együttműködésre
+seo_title: 'Influencer megkeresése: első üzenet és brief'
+summary: Egy tartalomgyártóval dolgoznál együtt, de nem tudod, hogyan kezdj bele? Kapsz kiválasztási szempontokat, egy első üzenetet és egy együttműködési vázat.
+category: marketing
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- influencer marketing
+- együttműködés
+- tartalomgyártó
+- brief
+- közösségi média
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Egy tartalomgyártóval (influencerrel) szeretnék együtt dolgozni. Segíts felkészülni.
+
+  A márkám vagy termékem: [MÁRKA]
+  Kit néztem ki, és miért (téma, közönség, stílus, amit láttam tőle): [TARTALOMGYÁRTÓ]
+  Mit szeretnék elérni: [CÉL]
+  Mit tudok kínálni (termék, díjazás, más): [AJÁNLAT]
+
+  Kérem:
+  1. Szempontokat, amelyek alapján ellenőrizhetem, illik-e hozzám (közönség, hitelesség, korábbi együttműködések), és mit kérdezzek tőle.
+  2. Egy rövid, személyes első üzenetet (legfeljebb 120 szó), ami megmutatja, hogy ismerem a munkáját.
+  3. Egy egyszerű együttműködési vázat: mit kérek, mit adok, határidők, jóváhagyás, felhasználási jogok.
+  4. Mire figyeljek jogilag és etikailag (például a reklám jelölése).
+
+  Ne ígérj számokat vagy eredményt az ő nevében. A jelölési szabályokról ne írj részletes jogi szabályt, de jelezd, hogy a fizetett együttműködést egyértelműen jelölni kell, és hol érdemes utánanézni. Ez nem jogi tanácsadás.
+example_input:
+- field: MÁRKA
+  value: Kézműves teakeverékek webshopja, magyar gyógynövényekből.
+- field: TARTALOMGYÁRTÓ
+  value: Egy hazai Instagram-tartalomgyártó, aki lassú életről, könyvekről és otthoni rutinokról posztol, kb. 25 ezer követővel. Tavaly egy kerámiás műhellyel dolgozott együtt.
+- field: CÉL
+  value: Hogy több ember ismerje meg a márkát, főleg 25-40 éves nők.
+- field: AJÁNLAT
+  value: Egy válogatott teacsomag, és díjazás, amiről egyeztetnék.
+example_tool: Claude
+example_output: |
+  **Illik-e hozzád? Ellenőrizd**
+  - A közönsége: kérj tőle statisztikát (életkor, ország, nem). A 25 ezer követő akkor ér sokat, ha nagyrészt magyar és a célcsoportodba tartozik.
+  - A korábbi együttműködései: illettek-e a stílusához, vagy minden héten mást reklámoz?
+  - A kommentek: valódi beszélgetések vannak, vagy csak emojik?
+  - Kérdezd meg, milyen formában szeret dolgozni (poszt, történet, rövid videó).
+
+  **Első üzenet**
+  Szia [Név]!
+
+  [Márka] vagyok, magyar gyógynövényekből készítünk teakeverékeket. Régóta követem a lassú reggelekről szóló posztjaidat, és a tavalyi kerámiás együttműködésed is nagyon tetszett, mert egyáltalán nem hatott reklámnak.
+
+  Szívesen küldenék neked egy válogatást a teáinkból, és ha tetszenek, beszélnénk egy fizetett együttműködésről is. Ha érdekel, megírod, hogyan szeretsz ilyenkor dolgozni?
+
+  Köszönöm: [Név]
+
+  **Együttműködési váz**
+  | Pont | Tartalom |
+  |---|---|
+  | Mit kérek | [például 1 poszt és 3 történet] |
+  | Mit adok | teacsomag és [díjazás] |
+  | Határidők | tervezet [dátum], megjelenés [dátum] |
+  | Jóváhagyás | a szöveget és a képet egyszer átnézem, de a stílusa az övé marad |
+  | Felhasználási jog | használhatom-e a képeit a saját oldalamon, mennyi ideig |
+  | Jelölés | a fizetett együttműködést egyértelműen jelölni kell |
+
+  **Jogi és etikai szempontok**
+  A fizetett vagy ajándékkal kapott együttműködést egyértelműen jelölni kell a posztban. A pontos szabályokat a fogyasztóvédelmi hatóság és a Gazdasági Versenyhivatal tájékoztatóiban, valamint a platform irányelveiben nézd meg. Teánál figyelj arra, hogy a poszt ne tegyen egészségügyi állítást (például „gyógyít”), mert ezt külön szabályok korlátozzák.
+why: |
+  A kiválasztási szempontok azért vannak elöl, mert a követőszám önmagában keveset mond: egy kisebb, de illeszkedő közönség többet ér egy nagy, de idegen közönségnél. A személyes első üzenet azért működik, mert a tartalomgyártók sok sablonos megkeresést kapnak, és azonnal érzik, ki ismeri a munkájukat.
+
+  A jelölésre és az egészségügyi állításokra vonatkozó figyelmeztetés azért fontos, mert ezek a leggyakoribb jogi buktatók egy ilyen együttműködésben.
+pitfalls:
+- Ne írd elő pontosan, mit mondjon. A hitelesség az, amiért vele dolgozol.
+- Az együttműködés feltételeit írásban rögzítsd, akár egy egyszerű e-mailben, és a díjazásnál számolj az adózással is.
+follow_ups:
+- Írj egy rövid briefet, amit az együttműködés elején elküldök neki.
+- Hogyan mérjem, hogy sikeres volt-e az együttműködés?

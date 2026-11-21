@@ -1,0 +1,77 @@
+title: Ajánlói program kisvállalkozásnak
+seo_title: Ajánlói program indítása kisvállalkozásnak
+summary: A legjobb ügyfeleid az elégedett ügyfelek ismerősei. Kapsz egy egyszerű ajánlói programot jutalommal, szabályokkal, kommunikációval és mérési tervvel.
+category: marketing
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- ajánlói program
+- ügyfélszerzés
+- szájreklám
+- kisvállalkozás
+- hűségprogram
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Ajánlói programot szeretnék indítani. Segíts megtervezni.
+
+  A vállalkozás, és kik az ügyfelek: [VÁLLALKOZÁS]
+  Most honnan jönnek az új ügyfelek: [FORRÁSOK]
+  Mit tudok jutalomként adni (kedvezmény, szolgáltatás, ajándék), és mennyit ér meg egy új ügyfél: [JUTALOM]
+
+  Kérem:
+  1. Egy egyszerű programot: ki kap mit (az ajánló és az új ügyfél is), mikor, milyen feltétellel.
+  2. Szabályokat, amelyek világosak, és nem lehet könnyen visszaélni velük.
+  3. Hogyan és mikor kérjük meg az ügyfeleket, hogy ajánljanak (például egy jól sikerült munka után), egy üzenetsablonnal.
+  4. Hogyan kövessük, ki kit ajánlott, egyszerű eszközzel.
+  5. Mit mérjünk három hónap után.
+
+  A jutalom értékét a megadottakból javasold, és mutasd meg, miért éri meg. Jogi vagy adózási kérdésnél jelezd, hogy könyvelővel egyeztessek.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Kis takarítócég, rendszeres lakástakarítás, kb. 60 visszatérő ügyfél.
+- field: FORRÁSOK
+  value: Főleg szájreklám és egy helyi Facebook-csoport.
+- field: JUTALOM
+  value: Egy takarítás ára kb. 15 000 Ft. Egy rendszeres ügyfél havonta átlagosan két takarítást kér.
+example_tool: Claude
+example_output: |
+  **A program**
+  - **Az ajánló kap:** egy alkalommal 50% kedvezményt (7 500 Ft értékben), amikor az ajánlott ügyfél a második takarítását is igénybe vette.
+  - **Az új ügyfél kap:** az első takarításra 20% kedvezményt (3 000 Ft értékben).
+
+  **Miért éri meg?**
+  Egy rendszeres ügyfél havonta kb. 2 × 15 000 = 30 000 Ft forgalmat hoz. A két kedvezmény együtt 10 500 Ft, ami egy új ügyfél első havi forgalmának kb. harmada. Ha az ügyfél több hónapig marad, a kedvezmény ennél is kisebb arányt jelent.
+
+  **Szabályok**
+  - Az ajánlói kedvezmény akkor jár, ha az új ügyfél a második takarítást is igénybe vette. Így nem lehet egyetlen alkalommal visszaélni vele.
+  - Egy új ügyfél csak egy ajánlóhoz tartozhat.
+  - A kedvezmény nem váltható készpénzre, és [X] hónapig használható fel.
+
+  **Mikor kérjük?**
+  Egy jól sikerült takarítás után, amikor az ügyfél megdicséri a munkát.
+  *Üzenet:* „Örülünk, hogy elégedett volt! Ha van ismerőse, akinek jól jönne egy megbízható takarító, ajánljon minket: ő az első takarításon 20% kedvezményt kap, Ön pedig egy fél árú takarítást, amikor ő másodszor is minket választ.”
+
+  **Követés**
+  Egy egyszerű táblázat: új ügyfél neve, ki ajánlotta, első és második takarítás dátuma, kedvezmény kiadva-e.
+
+  **Három hónap után mérd**
+  - Hány új ügyfél jött ajánlással?
+  - Közülük hányan maradtak rendszeres ügyfelek?
+  - Mennyi kedvezményt adtatok ki, és mennyi forgalmat hoztak az új ügyfelek?
+
+  A kedvezmények könyvelését és számlázását egyeztesd a könyvelőddel.
+why: |
+  A második alkalomhoz kötött jutalom azért fontos, mert így csak a valódi, visszatérő ügyfél után fizetsz, és nehezebb visszaélni vele. A számítás megmutatja, hogy a jutalom arányban áll azzal, amit egy új ügyfél hoz.
+
+  Az ajánlás kérésének időzítése (egy dicséret után) a program legfontosabb része: ekkor az ügyfél a legszívesebben mond igent.
+pitfalls:
+- A programot ne tedd bonyolulttá. Ha egy mondatban nem tudod elmondani, az ügyfelek sem fogják megjegyezni.
+- Az ügyfelek adatait (ki kit ajánlott) kezeld a vonatkozó adatvédelmi szabályok szerint, és csak annyit tárolj, amennyi szükséges.
+follow_ups:
+- Írj egy kis kártyát, amit a takarítás után az ügyfélnél hagyhatunk.
+- Írj egy posztot a helyi Facebook-csoportba a programról.

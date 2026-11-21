@@ -1,0 +1,80 @@
+title: Kommentvihar kezelése a közösségi médiában
+seo_title: Negatív kommentáradat kezelése a közösségi médiában
+summary: Hirtelen sok negatív komment jött egy posztra. Kapsz helyzetfelmérést, egy nyilvános választ, belső teendőket és döntési szempontokat, mikor ne válaszolj.
+category: marketing
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- kríziskommunikáció
+- közösségi média
+- kommentek
+- reputáció
+- ügyfélkommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Kommentvihar van a közösségi oldalunkon. Segíts kezelni.
+
+  Mi történt, mire reagálnak az emberek: [MI TÖRTÉNT]
+  A kommentek jellemző tartalma (néhány példa, nevek nélkül): [KOMMENTEK]
+  Mi igaz ebből, és mi nem, amennyire tudom: [TÉNYEK]
+  Mit tudunk tenni: [LEHETŐSÉGEK]
+
+  Kérem:
+  1. Egy helyzetfelmérést: jogos kritika, félreértés, vagy szervezett támadás, és mi ennek a jele.
+  2. Egy nyilvános választ: elismeri, ami jogos, tényszerűen tisztázza, ami félreértés, és megmondja, mit teszünk.
+  3. Sablonválaszokat a jellemző kommenttípusokra, és mikor érdemes privát üzenetben folytatni.
+  4. Mikor ne válaszoljunk, és mit töröljünk vagy rejtsünk el (például sértő, fenyegető, személyes adatot tartalmazó komment), a platform szabályai szerint.
+  5. Belső teendőket az első 24 órára.
+
+  Ne hibáztassuk a kommentelőket, és ne vitatkozzunk. Ne ígérjünk olyat, ami nincs a lehetőségek között. Ha a helyzet jogi következménnyel járhat, jelezd, hogy jogász bevonása kell.
+example_input:
+- field: MI TÖRTÉNT
+  value: Egy pékség posztolt egy új, drágább kenyeret. Valaki megosztotta, és azt írta, hogy „ugyanazt a kenyeret árulják drágábban, csak új néven”.
+- field: KOMMENTEK
+  value: „Ez átverés.” / „Mostantól máshol veszek.” / „Ugyanaz a kenyér, ne nézzetek hülyének.” / Néhány védő komment törzsvásárlóktól.
+- field: TÉNYEK
+  value: Az új kenyér hosszabb kelesztéssel, más liszttel készül, ezért drágább. A régi kenyér is megmaradt a kínálatban, ugyanazon az áron. Ezt a posztban nem írtuk le.
+- field: LEHETŐSÉGEK
+  value: Elmagyarázhatjuk a különbséget, kóstolót tarthatunk a boltban.
+example_tool: Claude
+example_output: |
+  **Helyzetfelmérés**
+  Ez inkább **félreértés**, mint szervezett támadás: a posztból nem derült ki, hogy a régi kenyér megmaradt, és miben más az új. A kritika egy része jogos, mert a poszt valóban nem mondta el ezt. A szervezett támadás jelei (sok új, profilkép nélküli fiók, szó szerint ismétlődő szöveg) itt nem látszanak.
+
+  **Nyilvános válasz (a poszt alá, kitűzve)**
+  Köszönjük, hogy szóltatok, és igazatok van: a posztból nem derült ki, hogy mi a különbség. Pótoljuk.
+
+  A régi, megszokott kenyerünk ugyanazon az áron marad a polcon. Az új kenyér egy másik recept: [liszt típusa], és hosszabb ideig, [X] órán át kelesztjük, ezért drágább.
+
+  Ha szeretnéd megkóstolni a kettőt egymás mellett, [dátum]-án kóstolót tartunk a boltban.
+
+  **Sablonválaszok**
+  - *„Ez átverés.”* → „Értjük, miért tűnt így. A régi kenyér ugyanazon az áron megmaradt, az új egy másik recept. Itt írtuk le a részleteket: [link a kitűzött válaszhoz].”
+  - *„Máshol veszek.”* → „Sajnáljuk, hogy így érzed. Ha egyszer arra jársz, gyere el a kóstolóra.”
+  - *Védő törzsvásárlók:* egy rövid köszönet elég, ne hívd őket vitába.
+
+  **Mikor ne válaszolj**
+  - Ha valaki már a harmadik kommentjében is ugyanazt írja, és nem kérdez, hanem vitatkozik.
+  - A sértő, fenyegető vagy személyes adatot tartalmazó kommenteket a platform szabályai szerint rejtsd el vagy töröld. A puszta kritikát ne töröld.
+
+  **Az első 24 óra**
+  1. A kitűzött válasz azonnal.
+  2. A poszt kiegészítése a különbséggel.
+  3. A boltban az eladók tudják, mit mondjanak, ha kérdezik.
+  4. A kóstoló időpontjának megszervezése.
+  5. A kommentek figyelése este és másnap reggel.
+why: |
+  A helyzetfelmérés az első lépés, mert egy félreértést másképp kell kezelni, mint egy szervezett támadást. A jogos rész elismerése azonnal csökkenti a feszültséget, mert a kommentelők azt érzik, hogy meghallgatták őket.
+
+  A „mikor ne válaszolj” rész azért fontos, mert egy kommentvihar alatt a legkönnyebb hiba a vitába bocsátkozás, ami csak tovább viszi a posztot.
+pitfalls:
+- Ne válaszolj egyszerre a cég nevében és magánprofilról. Egy hang legyen, a céges profilé.
+- A kritikus kommentek tömeges törlése szinte mindig rosszabb, mint maga a kritika. Csak azt töröld, ami a platform szabályait sérti.
+follow_ups:
+- Írj egy rövid posztot a kóstolóról.
+- Hogyan kerüljük el legközelebb, hogy egy új termék posztja így félremenjen?

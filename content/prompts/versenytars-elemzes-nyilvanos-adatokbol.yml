@@ -1,0 +1,83 @@
+title: Versenytárs-elemzés nyilvános információkból
+seo_title: Versenytárs-elemzés nyilvános adatokból AI-jal
+summary: Mit csinálnak a versenytársaid, és hol tudsz más lenni? A saját gyűjtésedből összehasonlító táblázat, pozicionálási térkép és néhány kipróbálható ötlet lesz.
+category: marketing
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- versenytárs-elemzés
+- pozicionálás
+- piackutatás
+- stratégia
+- kisvállalkozás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Versenytárs-elemzést szeretnék a saját gyűjtésem alapján.
+
+  Az én vállalkozásom: [ÉN]
+  A versenytársak, és amit róluk gyűjtöttem (honlap, árak, kommunikáció, vélemények, nyilvános információ): [VERSENYTÁRSAK]
+  Mit szeretnék megtudni: [KÉRDÉS]
+
+  Kérem:
+  1. Egy összehasonlító táblázatot: kínálat, ár, kinek szól, fő üzenet, erősség, gyengeség a megadott adatok alapján.
+  2. Egy egyszerű pozicionálási térképet két tengellyel, amit én választok vagy te javasolsz, szövegesen leírva.
+  3. Hol van rés: mi az, amit senki nem csinál, vagy rosszul csinál, és ami illik hozzám.
+  4. 3 kipróbálható ötletet, kicsiben.
+  5. Mi az, ami a gyűjtésemből hiányzik, és érdemes még utánanézni.
+
+  Csak a megadott információt használd a versenytársakról. Ne találj ki árat, számot vagy állítást róluk, és ne minősítsd őket sértően.
+example_input:
+- field: ÉN
+  value: Kutyakozmetika egy budapesti kerületben, egy fő, időpontra, kistestű kutyákra specializálódva.
+- field: VERSENYTÁRSAK
+  value: 'A: nagy kozmetikalánc, több szalon, online foglalás, minden méretű kutya. Árak a honlapon. Vélemények: gyors, de „futószalag”.
+
+    B: kis szalon a szomszéd kerületben, csak telefonos foglalás, nincs honlap, csak Facebook. Vélemények: nagyon kedves, de nehéz időpontot kapni.
+
+    C: mobil kutyakozmetika, házhoz megy. Drágább. Kevés vélemény.'
+- field: KÉRDÉS
+  value: Miben lehetnék más, és mit kommunikáljak?
+example_tool: Claude
+example_output: |
+  **Összehasonlítás**
+  | | Én | A: lánc | B: kis szalon | C: mobil |
+  |---|---|---|---|---|
+  | Kínálat | kistestűek, időpontra | minden méret | *nincs adat* | házhoz megy |
+  | Foglalás | [?] | online | csak telefon | *nincs adat* |
+  | Ár | [?] | a honlapon | *nincs adat* | a megadottak szerint drágább |
+  | Erősség | specializáció | gyors, sok szalon | kedves, személyes | kényelem |
+  | Gyengeség | egy fő, kapacitás | „futószalag” érzés | nehéz időpontot kapni | kevés vélemény |
+
+  **Pozicionálási térkép**
+  *Vízszintes tengely:* személyes ↔ gyors, nagy volumenű
+  *Függőleges tengely:* könnyű foglalás ↔ nehéz foglalás
+  - A: gyors, könnyű foglalás.
+  - B: személyes, nehéz foglalás.
+  - C: személyes, foglalás *ismeretlen*.
+  - **Rés:** személyes és könnyű foglalás. Ide kerülhetsz.
+
+  **Rés és ami illik hozzád**
+  A B kedvessége és a te specializációd, de online foglalással. A kistestű kutyák gazdái gyakran félnek a „futószalagtól”, mert a kis kutya érzékenyebb.
+
+  **Kipróbálható ötletek**
+  1. Online foglalás, és a foglalásnál egy rövid kérdőív a kutyáról (félős-e, mire érzékeny).
+  2. Egy „első látogatás” ajánlat, ahol a kutya megismerheti a helyet.
+  3. Kommunikáció: „Kis kutyákra specializálva, nyugodt tempóban.”
+
+  **Ami hiányzik a gyűjtésből**
+  A B és C árai, a C foglalási módja, és a saját áraid a többihez képest.
+why: |
+  A saját gyűjtésre épülő elemzés azért megbízható, mert a modell nem lát bele a versenytársak üzletébe, és ha kitalálna adatot, téves döntést hoznál rá. A pozicionálási térkép egy pillantással megmutatja a rést.
+
+  A kicsiben kipróbálható ötletek azért kellenek, mert a rés feltételezés: csak a valódi vásárlói reakció mutatja meg, hogy tényleg érdekel-e valakit.
+pitfalls:
+- A versenytársak véleményeiből csak mintát vegyél, és ne idézd őket nyilvánosan a saját kommunikációdban.
+- Ne kommunikálj a versenytársak ellen („nem futószalag, mint mások”). Mondd el, mi vagy te.
+follow_ups:
+- Írj kezdőlap-szöveget erre a pozicionálásra.
+- Hogyan teszteljem az „első látogatás” ajánlatot egy hónapig?

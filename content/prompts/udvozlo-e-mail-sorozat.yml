@@ -1,0 +1,94 @@
+title: Üdvözlő e-mail-sorozat új feliratkozóknak
+seo_title: Üdvözlő e-mail-sorozat új feliratkozóknak
+summary: Valaki feliratkozott a hírleveledre. Kapsz egy négy-öt levélből álló üdvözlő sorozatot ütemezéssel, tárgysorokkal és egy-egy céllal levelenként.
+category: marketing
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- e-mail marketing
+- hírlevél
+- automatizálás
+- üdvözlő sorozat
+- feliratkozók
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj üdvözlő e-mail-sorozatot az új feliratkozóimnak.
+
+  A vállalkozás, és mit kap, aki feliratkozik: [VÁLLALKOZÁS]
+  Hogyan iratkoznak fel (milyen ígérettel, ajándékkal): [FELIRATKOZÁS]
+  Mit szeretnék, hogy a sorozat végére megtegyen az olvasó: [CÉL]
+  A hangnem: [HANGNEM]
+
+  Kérem:
+  1. 4-5 levelet, ütemezéssel (melyik nap megy ki).
+  2. Levelenként: egy célt, egy tárgysort és előnézeti szöveget, és a levél szövegét (legfeljebb 200 szó).
+  3. Csak egy cselekvésre hívás levelenként.
+  4. Egy-két mondatot arról, mit mérjek a sorozatnál.
+
+  Ne ígérj olyan kedvezményt vagy ajándékot, amit nem adtam meg. Minden levél végén maradjon hely a leiratkozási linknek.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Online jógaórák kezdőknek, havidíjas tagsággal.
+- field: FELIRATKOZÁS
+  value: A honlapon egy ingyenes 15 perces reggeli jógavideóért cserébe.
+- field: CÉL
+  value: Hogy kipróbálja az egy hetes ingyenes tagságot.
+- field: HANGNEM
+  value: Nyugodt, barátságos, tegező, nem nyomulós.
+example_tool: Claude
+example_output: |
+  **Ütemezés**
+  1. levél: azonnal | 2. levél: 2. nap | 3. levél: 4. nap | 4. levél: 7. nap | 5. levél: 10. nap
+
+  **1. levél: a megígért videó**
+  *Cél:* megkapja, amiért feliratkozott.
+  *Tárgy:* Itt a 15 perces reggeli jógád
+  *Előnézet:* Egy matrac és egy csendes sarok elég hozzá.
+
+  Szia!
+
+  Köszönöm, hogy feliratkoztál. Itt a megígért 15 perces reggeli jógavideó: [link]
+
+  Nem kell hozzá semmi különleges: egy matrac vagy egy puha szőnyeg, és egy csendes sarok. Ha az elején még nem megy minden mozdulat, az teljesen rendben van.
+
+  Holnapután írok egy pár tippet, hogyan legyen ebből szokás.
+
+  [Név]
+  [Leiratkozás]
+
+  **2. levél: szokás**
+  *Cél:* segíteni, hogy rendszeresen csinálja.
+  *Tárgy:* Hogyan lesz a 15 percből szokás?
+  [...]
+
+  **3. levél: a kezdők kérdései**
+  *Cél:* a leggyakoribb aggodalmak (nem vagyok hajlékony, nincs időm) megválaszolása.
+  [...]
+
+  **4. levél: az ingyenes hét**
+  *Cél:* az egy hetes ingyenes tagság kipróbálása.
+  *Tárgy:* Kipróbálnád egy hétig, ingyen?
+  *Előnézet:* Napi rövid órák kezdőknek, kötelezettség nélkül.
+  [...]
+  *Gomb:* Kipróbálom az ingyenes hetet
+
+  **5. levél: utolsó emlékeztető**
+  [...]
+
+  **Mit mérj**
+  A megnyitási arányt és a kattintásokat levelenként, és hogy a 4. és 5. levél után hányan kezdik el az ingyenes hetet. Ha egy levél után sokan leiratkoznak, azt érdemes átírni.
+why: |
+  Az első levél a megígért ajándékot adja, mert a feliratkozó ezt várja, és itt dől el, hogy a további leveleket is megnyitja-e. A sorozat lassan halad a cél felé: először segít, aztán válaszol a kételyekre, és csak utána kér.
+
+  A levelenkénti egy cél és egy cselekvésre hívás miatt az olvasó nem bizonytalanodik el, és könnyű mérni, melyik levél működik.
+pitfalls:
+- Az e-mail-marketinghez a feliratkozó hozzájárulása kell. Ellenőrizd, hogy a feliratkozási űrlap erre egyértelműen kitér-e.
+- Ha a jóga egészségügyi kérdést érint (például fájdalom, sérülés), ne adj tanácsot a levélben, inkább javasold, hogy kérdezzen orvost.
+follow_ups:
+- Írd meg a 2. és 3. levelet teljes szöveggel.
+- Írj egy sorozatot azoknak, akik az ingyenes hét után nem fizettek elő.
