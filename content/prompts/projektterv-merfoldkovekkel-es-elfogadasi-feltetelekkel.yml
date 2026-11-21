@@ -1,4 +1,5 @@
-title: "Projektterv mérföldkövekkel AI-kódoláshoz"
+title: "Projektterv AI-kódoláshoz"
+seo_title: Projektterv AI-kódoláshoz mérföldkövekkel
 summary: 'Az ötletedből olyan tervet ír, amelyet a kódoló AI lépésenként végre tud hajtani: hatókör, adatmodell, mérföldkövek, és mindegyiknél az, hogy miből látod, hogy kész. Külön listázza, ami szándékosan kimarad.'
 category: vibe-coding
 level: profi
@@ -86,4 +87,3 @@ pitfalls:
 follow_ups:
 - Írd meg az M1 mérföldkő promptját a Cursor számára, a szabályfájlomra hivatkozva.
 - Készíts tesztelési ellenőrzőlistát az összes elfogadási feltételből.
-seo_title: Projektterv AI-kódoláshoz mérföldkövekkel

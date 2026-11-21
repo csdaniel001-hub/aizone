@@ -1,4 +1,4 @@
-title: "Módszeres hibakeresési terv feltevésekkel"
+title: "Hibakeresés módszeresen, feltevésekkel"
 summary: 'Megállítja a találgatós javítgatást: a tünetekből rangsorolt feltevéseket állít fel, mindegyikhez egy ellenőrző lépést ad, és csak a bizonyított ok után javít. A javítás a lehető legkisebb marad.'
 category: vibe-coding
 level: profi
