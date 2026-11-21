@@ -47,7 +47,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'munka-es-tanulas',
     title: 'Munka és tanulás',
     short: 'Dokumentumok, táblázatok, önéletrajz és tanulás: az AI a mindennapi munkában.',
-    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'edzestervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val', 'diktalas-chatgpt-ben', 'allasinterju-felkeszules-ai-val', 'nyelvtanulas-ai-val', 'hivatalos-ugyintezes-ai-val', 'sajat-promptkonyvtar-epitese'],
+    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'edzestervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val', 'diktalas-chatgpt-ben', 'allasinterju-felkeszules-ai-val', 'nyelvtanulas-ai-val', 'sajat-promptkonyvtar-epitese', 'megbeszelesek-ai-val'],
   },
   {
     slug: 'epits-ai-jal',
@@ -65,7 +65,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'csalad-es-mindennapok',
     title: 'Család és mindennapok',
     short: 'Az AI otthon: gyerekekkel, vásárláskor és a közös alkotásban.',
-    guides: ['ai-a-csaladban-gyerekekkel', 'ai-a-haztartasban', 'utazas-tervezese-ai-val', 'szemelyes-szovegek-ai-val', 'unnepi-vasarlas-ai-val'],
+    guides: ['ai-a-csaladban-gyerekekkel', 'ai-a-haztartasban', 'utazas-tervezese-ai-val', 'szemelyes-szovegek-ai-val', 'unnepi-vasarlas-ai-val', 'hivatalos-ugyintezes-ai-val', 'rendezvenyszervezes-ai-val'],
     also: ['mesekonyv-irasa-claude-dal'],
   },
 ];
