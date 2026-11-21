@@ -13,7 +13,7 @@
   <div class="hot-slide{% if loop.first %} is-on{% endif %}" data-hot-slide role="tabpanel" aria-label="{{ loop.index }} / {{ hotItems.length }}"{% if not loop.first %} inert aria-hidden="true"{% endif %}>
     <div class="hot-text">
       <p class="hot-kick">{{ it.h.kicker }}</p>
-      <p class="hot-title"><a href="{{ it.h.url }}">{{ it.title }}</a></p>
+      <p class="hot-title"><a href="{{ it.h.url }}">{{ it.title | replace("GTA VI", "GTA VI") }}</a></p>
       <p class="hot-sum">{{ it.summary }}</p>
       <a class="btn btn--primary hot-go" href="{{ it.h.url }}" tabindex="-1" aria-hidden="true">Elolvasom</a>
     </div>
