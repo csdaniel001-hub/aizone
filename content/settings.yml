@@ -12,32 +12,33 @@ hot_topics:
     title: Megjelent a GTA VI. Így készíts ilyen képet magadról vagy az autódról
     image: /assets/utmutatok/gta-hero.webp
     image_alt: Illusztráció GTA VI stílusban, lila sziluettháttér előtt álló nővel
+  - url: /utmutatok/lokalis-ai/
+    kicker: Új rovat · Lokális AI
+    short: AI a saját gépeden
+    title: AI a saját számítógépeden, akár internet nélkül is
+    summary: "Kilenc útmutató a gépigénytől a telepítésen át a képgenerálásig, a programozásig és a hangleiratig: LM Studio, Ollama, ComfyUI, Whisper."
+    panel: Lokális AI
+    panel_label: 9 új útmutató
+    tone: dark
+  - url: /utmutatok/marketingcsapat-ai-agentekbol/
+    kicker: Útmutató · AI agentek
+    short: Marketing AI agentekkel
+    panel: AI agentek
+    panel_label: Egy teljes marketingcsapat
+    tone: accent
   - url: /ai-ujdonsagok/chatgpt-space-plus/
     kicker: Hír · OpenAI
     short: ChatGPT Space Plusban
     panel: ChatGPT Space
     panel_label: Plus-előfizetéssel
-    tone: accent
-  - url: /utmutatok/#szakmak-halado
-    kicker: Útmutatók · Haladó
-    short: Szakmák haladó szinten
-    title: Haladó útmutatók kódoláshoz, marketinghez és értékesítéshez
-    summary: "Nyolc profi munkafolyamat másolható promptokkal: PPC, SaaS, logisztika, vásárlói út és fotózás is."
-    panel: Profiknak
-    panel_label: 8 új útmutató
-    tone: dark
-  - url: /ai-ujdonsagok/gemini-mac-szamitogep-hasznalat/
-    kicker: Hír · Google
-    short: Gemini a Macen
-    panel: Gemini a Macen
-    panel_label: Kattint és gépel helyetted
     tone: light
-  - url: /utmutatok/diktalas-chatgpt-ben/
-    kicker: Útmutató · ChatGPT
-    short: Diktálás ChatGPT-ben
-    panel: Mondd, ne gépeld
-    panel_label: Élő diktálás, korlát nélkül
-    tone: accent
+  - url: /utmutatok/ai-gyorstalpalo-kezdoknek/
+    kicker: Útmutató · Kezdőknek
+    short: AI gyorstalpaló
+    title: "AI gyorstalpaló: az első beszélgetéstől a hasznos válaszig"
+    panel: Kezdőknek
+    panel_label: Tíz perc, és érteni fogod
+    tone: dark
 featured_prompts: [kenyes-email-megirasa, oneletrajz-allashirdetesre-szabva, heti-menu-es-bevasarlolista, excel-keplet-magyar-excelre, filmes-jelenet, szemelyes-dal-ajandekba, jatekajanlo-az-izlesed-alapjan]
 # Sütisáv: kapcsold be, ha hozzájárulást igénylő hirdetést vagy mérőkódot használsz.
 consent_banner: true
