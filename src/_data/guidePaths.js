@@ -56,6 +56,23 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     guides: ['weblap-epitese-claude-dal', 'wordpress-sablon-keszitese-ai-val', 'geo-ai-indexeles-webfejlesztoknek', 'mesekonyv-irasa-claude-dal'],
   },
   {
+    slug: 'lokalis-ai',
+    title: 'Lokális AI',
+    short: 'AI a saját gépeden, internet nélkül: gépigény, telepítés, modellek, képek, kód, videó és hangleirat.',
+    page: true,
+    seoTitle: 'Lokális AI: AI-modellek futtatása a saját gépen',
+    description: 'Hogyan futtass AI-t a saját gépeden? Kilenc magyar útmutató: gépigény, LM Studio, Ollama, modellek, képgenerálás, programozás, videó és hangleirat.',
+    intro: `A ChatGPT, a Claude és a Gemini a fejlesztő cég szerverein fut, és amit beírsz, az elmegy hozzájuk. A lokális AI ennek a fordítottja: letöltesz egy nyílt modellt, és a saját gépeden futtatod, internet nélkül is. Ez érzékeny iratoknál, tömeges feladatoknál és korlátlan képgenerálásnál nagy előny, cserébe erősebb gép kell hozzá, és a minőség nem éri el a legjobb felhős modellekét.
+
+Ez az útvonal kilenc útmutatóból áll. Az első kettő segít eldönteni, megéri-e neked, és mi fut el a gépeden. Utána jön a telepítés kezdőknek (LM Studio) és haladóknak (Ollama), a modellcsaládok rangsor nélküli bemutatása, végül a képgenerálás, a programozás, a videókészítés és a hangfelvételek leírása, mindegyik lépésről lépésre.`,
+    faq: [
+      { q: 'Mi az a lokális AI?', a: 'Olyan AI-modell, amely a saját számítógépeden fut, nem egy cég szerverén. Letöltesz egy nyílt modellt, és egy ingyenes programmal (például LM Studióval vagy Ollamával) futtatod. Amit beírsz, az a gépeden marad.' },
+      { q: 'Milyen gép kell hozzá?', a: 'A legtöbb a memórián múlik: a modellnek bele kell férnie a videokártya memóriájába (VRAM), Apple chipes Macen a közös memóriába. 8 GB-tal kisebb modellek futnak, 16-24 GB-tal már komolyan használható modellek is. A gépigényről szóló útmutató memóriánként mutat példákat.' },
+      { q: 'Olyan jó, mint a ChatGPT?', a: 'Nem egészen. Egy otthoni gépen futó modell a legjobb felhős modelleknél jellemzően gyengébb, főleg összetett feladatokban és magyarul. Egyszerűbb és ismétlődő feladatokra viszont sokszor elég, és az adat közben nem hagyja el a gépet.' },
+    ],
+    guides: ['lokalis-ai-mire-jo', 'lokalis-ai-gepigeny', 'lm-studio-telepitese', 'ollama-telepitese', 'lokalis-modellek-attekintese', 'kepgeneralas-sajat-gepen', 'programozas-lokalis-ai-val', 'video-generalas-sajat-gepen', 'hangleirat-sajat-gepen'],
+  },
+  {
     slug: 'szakmak-halado',
     title: 'Szakmák haladó szinten',
     short: 'Profi munkafolyamatok kódoláshoz, marketinghez, PPC-hez, értékesítéshez, SaaS-hez, logisztikához és fotósoknak.',
