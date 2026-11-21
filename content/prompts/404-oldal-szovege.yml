@@ -1,0 +1,71 @@
+title: Hibaoldal (404) szövege, ami tovább segít
+seo_title: 404-es hibaoldal szövege, ami továbbvisz
+summary: A látogató rossz linkre kattintott, és most egy üres hibaoldalt lát. Kapsz rövid, barátságos szöveget és egy listát, milyen linkek vigyék tovább.
+category: honlapkeszites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- '404'
+- hibaoldal
+- felhasználói élmény
+- mikroszöveg
+- honlap
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj szöveget a honlapom 404-es (nem található) hibaoldalára.
+
+  A honlap és a látogatók (miért jönnek, mit keresnek leggyakrabban): [HONLAP]
+  A hangnem: [HANGNEM]
+  A legfontosabb oldalak, ahová tovább lehet menni: [OLDALAK]
+
+  Kérem:
+  1. Egy rövid címet és 1-2 mondatot, ami megmondja, mi történt, és nem hibáztatja a látogatót.
+  2. 3-5 linket, ahová a legvalószínűbben tovább akar menni, rövid felirattal.
+  3. Ha van kereső, egy rövid felhívást a használatára.
+  4. Két változatot: egy semlegeset és egy, a márkához illő, könnyedebbet.
+
+  A szöveg legyen rövid. Ne használj szakzsargont (például „HTTP-hiba”), és ne tégy bele olyan humort, ami egy bosszús látogatónak rosszul eshet.
+example_input:
+- field: HONLAP
+  value: 'Egy cukrászda honlapja: torták rendelése, nyitvatartás, menü. A legtöbben a tortarendelést vagy a nyitvatartást keresik.'
+- field: HANGNEM
+  value: Kedves, közvetlen, tegező.
+- field: OLDALAK
+  value: Tortarendelés, Menü, Nyitvatartás és elérhetőség, Kezdőlap.
+example_tool: Claude
+example_output: |
+  **Semleges változat**
+  ### Ez az oldal nem található
+  Lehet, hogy elköltözött, vagy elírás van a címben. Ezek közül talán valamelyiket keresed:
+
+  - Tortát rendelnék → `/tortarendeles`
+  - Menü → `/menu`
+  - Nyitvatartás és elérhetőség → `/kapcsolat`
+  - Vissza a kezdőlapra → `/`
+
+  **Könnyedebb változat**
+  ### Ez a szelet sajnos elfogyott
+  Az oldalt, amit kerestél, nem találjuk. De a torták még megvannak:
+
+  - Tortát rendelek → `/tortarendeles`
+  - Mi van ma a pultban? → `/menu`
+  - Mikor vagytok nyitva? → `/kapcsolat`
+  - Kezdőlap → `/`
+
+  **Megjegyzés**
+  A tortarendelés az első link, mert a látogatók többsége azt keresi. A linkcímeket igazítsd a honlapod valódi címeihez.
+why: |
+  A hibaoldal azért fontos, mert egy látogató, aki ide jut, könnyen elhagyja az oldalt. A legkeresettebb oldalak linkjei azonnal visszavezetik oda, ahová valószínűleg menni akart.
+
+  A két változat lehetőséget ad, hogy a márka hangjához igazodj, de a humor tiltása bosszús látogatók esetén megóv attól, hogy a hibaoldal még rosszabb élményt adjon.
+pitfalls:
+- A hibaoldal valóban 404-es állapotkódot adjon vissza, ne átirányítson a kezdőlapra. Ezt a fejlesztővel vagy a tárhely beállításainál ellenőrizd.
+- 'Nézd meg időnként a hibaoldal látogatottságát: ha egy régi link sok embert hoz ide, érdemes átirányítást beállítani.'
+follow_ups:
+- Írj ugyanilyen szöveget a webshop üres kosár oldalára.
+- Hogyan találom meg, mely régi linkek vezetnek hibaoldalra?

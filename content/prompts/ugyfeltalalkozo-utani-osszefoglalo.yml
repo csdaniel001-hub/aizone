@@ -1,0 +1,93 @@
+title: Összefoglaló e-mail ügyféltalálkozó után
+seo_title: Összefoglaló e-mail ügyféltalálkozó után
+summary: Jó volt a találkozó, de egy hét múlva mindenki másra emlékszik. A jegyzeteidből rövid összefoglaló lesz döntésekkel, felelősökkel és következő lépéssel.
+category: ertekesites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- ügyféltalálkozó
+- utánkövetés
+- e-mail
+- B2B
+- teendők
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj összefoglaló e-mailt egy ügyféltalálkozó után.
+
+  A találkozó (kivel, miről, mikor): [TALÁLKOZÓ]
+  A jegyzeteim: [JEGYZETEK]
+  Mi a következő lépés, amit szeretnék: [KÖVETKEZŐ LÉPÉS]
+
+  Kérem:
+  - Egy rövid köszönő nyitást.
+  - Az elhangzottak lényegét 3-5 pontban.
+  - A döntéseket külön.
+  - A teendőket táblázatban: mit, ki, meddig.
+  - A következő lépést egyértelműen, egy konkrét időpont-javaslattal.
+
+  Legfeljebb 200 szó legyen. Csak azt írd bele, ami a jegyzetekben szerepel. Ha valami nem egyértelmű (például ki a felelős egy teendőért), jelöld, hogy tisztázni kell.
+example_input:
+- field: TALÁLKOZÓ
+  value: Online egyeztetés egy étteremlánc marketingvezetőjével, a közösségimédia-kezelésünkről.
+- field: JEGYZETEK
+  value: '- 3 étterem, mindegyiknek külön Instagram
+
+    - most egy gyakornok posztol, rendszertelenül
+
+    - havi 12 poszt / étterem + sztorik
+
+    - fotózás: havonta egy fotózási nap mind a 3 helyen?
+
+    - ajánlatot kér jövő hét szerdáig
+
+    - a menü januárban változik, előtte kéne kezdeni
+
+    - ők küldenek: arculati kézikönyv, belépés a fiókokba'
+- field: KÖVETKEZŐ LÉPÉS
+  value: Az ajánlat bemutatása egy rövid hívásban.
+example_tool: Claude
+example_output: |
+  **Tárgy:** Összefoglaló: közösségimédia-kezelés a három étteremnek
+
+  Kedves [Név]!
+
+  Köszönöm a mai beszélgetést. Röviden összefoglalom, amiről szó volt.
+
+  **A lényeg**
+  - Mindhárom étteremnek külön Instagram-fiókja van, most rendszertelenül posztolnak.
+  - Éttermenként havi 12 posztot és rendszeres sztorikat terveztünk.
+  - A januári menüváltás előtt jó lenne elindulni.
+
+  **Döntés**
+  - Az ajánlatot jövő hét szerdáig küldöm.
+
+  **Teendők**
+  | Mit | Ki | Meddig |
+  |---|---|---|
+  | Ajánlat | mi | jövő hét szerda |
+  | Arculati kézikönyv | ti | *időpont tisztázandó* |
+  | Hozzáférés a fiókokhoz | ti | *időpont tisztázandó* |
+
+  **Nyitott kérdés**
+  A havi fotózási nap mindhárom helyszínen: ezt az ajánlatban két változatban mutatom meg.
+
+  **Következő lépés**
+  Az ajánlatot egy 20 perces hívásban mutatnám be. Jó lenne csütörtökön vagy pénteken délelőtt?
+
+  Üdvözlettel:
+  [Név]
+why: |
+  Az összefoglaló azért fontos, mert egy találkozó után mindenki kicsit másra emlékszik, és az írásos rögzítés megelőzi a félreértést. A teendők táblázata egyértelművé teszi, ki mit vállalt, és a következő lépés konkrét időpont-javaslattal tartja a lendületet.
+
+  A tisztázandó pontok jelölése azért kell, mert egy jegyzetből könnyű olyat beleolvasni, ami el sem hangzott, és ez az ügyféllel való kapcsolatban kínos lehet.
+pitfalls:
+- A találkozó után még aznap küldd el. Egy nap múlva a hatása a felére csökken.
+- A belépési adatokat soha ne e-mailben kérd vagy fogadd. Javasolj biztonságos megosztást, például a platform saját jogosultságkezelését.
+follow_ups:
+- Írd meg az ajánlatot két változatban, a fotózással és anélkül.
+- Írj emlékeztetőt, ha szerdáig nem jön meg az arculati kézikönyv.

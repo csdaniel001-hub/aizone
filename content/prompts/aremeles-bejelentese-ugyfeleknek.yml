@@ -1,0 +1,84 @@
+title: Áremelés bejelentése meglévő ügyfeleknek
+seo_title: 'Áremelés bejelentése ügyfeleknek: levél'
+summary: Emelned kell az áraidon, és félsz, hogy elveszíted az ügyfeleket? Kapsz egy egyenes, tisztességes bejelentést indoklással és válaszokkal a kérdésekre.
+category: ertekesites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- áremelés
+- ügyfélkommunikáció
+- árazás
+- e-mail
+- ügyfélmegtartás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Áremelést kell bejelentenem a meglévő ügyfeleimnek. Segíts megírni.
+
+  Mit árulok, kiknek: [VÁLLALKOZÁS]
+  Mennyivel emelek, mikortól: [EMELÉS]
+  Miért (valós okok): [OK]
+  Mit tudok adni azoknak, akik régóta velem vannak (ha van ilyen): [ENGEDMÉNY]
+
+  Kérem:
+  1. Egy bejelentő levelet (legfeljebb 200 szó): az emelés az elején, mikortól, miért, mi marad változatlan, és mit tehet az ügyfél.
+  2. Egy rövidebb változatot SMS-re vagy üzenetre, ha kell.
+  3. 5 valószínű kérdést vagy kifogást, és rövid válaszokat.
+  4. Javaslatot az időzítésre: mennyivel előre szóljak.
+
+  Ne szépítsd az emelést, és ne kérj bocsánatot túlzottan. Ne ígérj olyat, ami nincs a megadottakban. Ha a szerződés szerint az áremeléshez külön feltétel kell, jelezd, hogy ezt ellenőrizni kell.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Könyvelőiroda, kb. 40 kisvállalkozás és egyéni vállalkozó ügyfél, havidíjas könyveléssel.
+- field: EMELÉS
+  value: A havidíjak 12%-kal nőnek, február 1-től.
+- field: OK
+  value: Két éve nem emeltünk, közben a bérek és a szoftverköltségek is jelentősen nőttek. Egy új kollégát is felvettünk, hogy gyorsabban válaszoljunk.
+- field: ENGEDMÉNY
+  value: Aki legalább öt éve ügyfél, annak csak 8% az emelés.
+example_tool: Claude
+example_output: |
+  **Bejelentő levél**
+  Tárgy: Változik a könyvelési díj február 1-től
+
+  Kedves [Név]!
+
+  Február 1-től 12%-kal emeljük a könyvelési havidíjainkat. A te új havidíjad [új összeg] lesz.
+
+  Két éve nem változtattunk az árainkon. Azóta a bérek és a könyvelőprogramok költségei is jelentősen nőttek. Közben egy új kollégát is felvettünk, hogy gyorsabban tudjunk válaszolni a kérdéseidre.
+
+  Ami nem változik: ugyanaz a csapat, ugyanaz a szolgáltatás, és ugyanúgy elérhetsz minket telefonon és e-mailben.
+
+  *[Csak az öt évnél régebbi ügyfeleknek:]* Mivel több mint öt éve dolgozunk együtt, nálad az emelés 8%. Köszönjük a hűségedet.
+
+  Ha kérdésed van, írj vagy hívj nyugodtan.
+
+  Üdvözlettel:
+  [Név]
+
+  **Rövid változat**
+  Kedves [Név]! Február 1-től a könyvelési díjunk [új összeg] lesz. A részleteket e-mailben küldtük. Kérdés esetén hívj nyugodtan. [Iroda neve]
+
+  **Valószínű kérdések**
+  1. *„Miért ennyi?”* „Két éve nem emeltünk, és azóta a béreink és a szoftverköltségeink is jelentősen nőttek. Szeretnénk ugyanazt a színvonalat tartani.”
+  2. *„Máshol olcsóbb.”* „Lehet. Mi a gyors elérhetőséget és azt kínáljuk, hogy ugyanaz a kolléga ismeri a cégedet. Ha szeretnéd, átnézzük, mit kapsz most.”
+  3. *„Lehet kevesebb szolgáltatással olcsóbban?”* [Döntsd el előre, van-e ilyen lehetőség.]
+  4. *„Felmondhatom?”* [A szerződés felmondási feltételeit nézd meg.]
+  5. [...]
+
+  **Időzítés**
+  Legalább 30 nappal előtte érdemes szólni, de ha a szerződés ennél hosszabb értesítési időt ír elő, azt kell betartani. *Ezt ellenőrizd a szerződésben.*
+why: |
+  Az emelés az első mondatban azért fontos, mert a kertelés gyanút kelt, és az ügyfél úgyis a számot keresi. Az indoklás tényeken alapul, és a „mi nem változik” rész megnyugtat, hogy a szolgáltatás ugyanaz marad.
+
+  A túlzott bocsánatkérés tilalma azért kell, mert egy tisztességes áremelés üzleti döntés, nem hiba. A szerződési feltételek ellenőrzése pedig védi meg a vállalkozást a jogi vitáktól.
+pitfalls:
+- Ha a szerződés szerint az áremeléshez írásos értesítés vagy egy bizonyos határidő kell, azt tartsd be. Ez nem jogi tanácsadás.
+- A legfontosabb ügyfeleidet érdemes előbb telefonon felhívni, és csak utána elküldeni a levelet.
+follow_ups:
+- Írj egy rövid forgatókönyvet a telefonos bejelentéshez.
+- Hogyan válaszoljak, ha egy ügyfél felmond az emelés miatt?

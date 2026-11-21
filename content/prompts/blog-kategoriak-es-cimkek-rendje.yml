@@ -1,0 +1,87 @@
+title: Blog kategóriáinak és címkéinek rendbetétele
+seo_title: Blog kategóriák és címkék rendbetétele
+summary: Ötven kategória, kétszáz címke, és senki nem találja a cikkeket? A listádból tiszta, 5-8 kategóriás rendszer lesz, összevonási tervvel és átirányítással.
+category: honlapkeszites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- blog
+- kategóriák
+- címkék
+- tartalomstruktúra
+- SEO
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts rendbe tenni a blogom kategóriáit és címkéit.
+
+  A mostani kategóriák és címkék, a cikkek számával, ha tudom: [LISTA]
+  Miről szól a blog, és kik olvassák: [BLOG]
+  Platform (például WordPress): [PLATFORM]
+
+  Kérem:
+  1. Egy új kategóriarendszert, 5-8 fő kategóriával. Minden cikknek egy fő kategóriája legyen.
+  2. Egy összevonási táblázatot: régi kategória vagy címke, új kategória vagy címke, vagy törlés.
+  3. Címkézési szabályt: mire valók a címkék a kategóriákhoz képest, és mikor hozzunk létre újat.
+  4. Mi a teendő a régi kategória- és címkeoldalakkal (átirányítás vagy megszüntetés), és mit nézzek meg előtte (forgalom, külső linkek).
+  5. Egy rövid útmutatót a szerzőknek, egy bekezdésben.
+
+  A régi oldalak sorsáról ne dönts helyettem, csak javasolj. Ha egy kategória forgalmát nem adtam meg, jelezd, hogy ezt érdemes megnézni a döntés előtt.
+example_input:
+- field: LISTA
+  value: 'Kategóriák: Receptek (80), Sütemények (25), Torták (12), Levesek (18), Vegán (9), Tippek (30), Konyhai tippek (14), Eszközök (7), Hírek (5), Egyéb (22)
+
+    Címkék: csoki, csokoládé, gyors, 30 perc alatt, karácsony, ünnepi, glutén, gluténmentes, és még kb. 150 másik'
+- field: BLOG
+  value: Házi főzős blog, főleg recepteket keresnek a látogatók.
+- field: PLATFORM
+  value: WordPress.
+example_tool: Claude
+example_output: |
+  **Új kategóriák (6)**
+  1. Sütemények és torták
+  2. Levesek
+  3. Főételek
+  4. Vegán és mentes
+  5. Konyhai tippek és eszközök
+  6. Ünnepi receptek
+
+  **Összevonás**
+  | Régi | Új | Megjegyzés |
+  |---|---|---|
+  | Receptek (80) | szétosztás a 2-4. és 6. kategóriába | a „Receptek” túl általános, mert majdnem minden recept |
+  | Sütemények (25), Torták (12) | Sütemények és torták | |
+  | Levesek (18) | Levesek | |
+  | Vegán (9) | Vegán és mentes | |
+  | Tippek (30), Konyhai tippek (14), Eszközök (7) | Konyhai tippek és eszközök | |
+  | Hírek (5) | törlés vagy Konyhai tippek | *nézd meg a forgalmat* |
+  | Egyéb (22) | szétosztás | az „Egyéb” cikkeket egyenként érdemes besorolni |
+
+  **Címkék**
+  - *csoki, csokoládé* → csokoládé
+  - *gyors, 30 perc alatt* → gyors (30 perc alatt)
+  - *karácsony, ünnepi* → karácsony (az „Ünnepi receptek” kategória mellett)
+  - *glutén, gluténmentes* → gluténmentes
+
+  **Címkézési szabály**
+  A kategória azt mondja meg, *mi* a cikk (leves, sütemény). A címke azt, *milyen* (gyors, csokoládés, gluténmentes). Egy cikknek legfeljebb 3-5 címkéje legyen. Új címkét csak akkor hozz létre, ha legalább 3-4 cikk tartozik hozzá.
+
+  **Régi oldalak**
+  Mielőtt megszüntetsz egy kategória- vagy címkeoldalt, nézd meg a forgalmát (Search Console vagy a látogatottsági statisztika), és hogy hivatkoznak-e rá kívülről. Ha igen, irányítsd át (301) az új, legközelebbi kategóriára. A WordPressben erre vannak átirányítási bővítmények. Ha egy oldalnak nincs forgalma és külső linkje, megszüntetheted.
+
+  **Útmutató a szerzőknek**
+  Minden cikk egy fő kategóriát kap a hat közül. Címkét csak a meglévő listából válassz, legfeljebb ötöt. Ha új címkére van szükség, szólj, és együtt döntjük el.
+why: |
+  A kevés, egyértelmű kategória azért fontos, mert a látogató így gyorsan eligazodik, és a keresők is jobban értik a blog szerkezetét. A „mi a cikk” és a „milyen a cikk” szétválasztása egyszerű szabály, amit minden szerző be tud tartani.
+
+  A régi oldalak óvatos kezelése azért kell, mert egy forgalmas kategóriaoldal megszüntetése átirányítás nélkül látogatókat és keresési helyezést veszíthet.
+pitfalls:
+- A kategóriák átnevezése megváltoztathatja az URL-eket. Nézd meg, a WordPress-beállításaid szerint a kategória része-e a cikkek címének.
+- Az átrendezést egy mentés után, és ha lehet, tesztkörnyezetben próbáld ki.
+follow_ups:
+- Írj kategórialeírásokat a hat új kategóriához.
+- Hogyan sorolom be gyorsan az „Egyéb” 22 cikkét?

@@ -1,0 +1,72 @@
+title: Hírlevél-feliratkozó doboz szövege a saját honlapodra
+seo_title: Hírlevél-feliratkozó doboz szövege honlapra
+summary: Senki nem iratkozik fel a hírleveledre? Kapsz konkrét ígéretre épülő feliratkozó szöveget, gombfeliratot és adatvédelmi rövid szöveget több helyre.
+category: honlapkeszites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- hírlevél
+- feliratkozás
+- mikroszöveg
+- e-mail marketing
+- honlap
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj szöveget a honlapom hírlevél-feliratkozó dobozához.
+
+  Mit kap, aki feliratkozik (milyen gyakran, milyen tartalom): [TARTALOM]
+  Kik a látogatók, és miért jönnek az oldalra: [LÁTOGATÓK]
+  Hol jelenik meg a doboz (cikk alján, oldalsávban, felugró ablakban): [HELY]
+
+  Kérem:
+  1. Egy címet, ami konkrétan megmondja, mit kap a feliratkozó.
+  2. Egy rövid alszöveget (legfeljebb 2 mondat).
+  3. Egy gombfeliratot, ami a cselekvést mondja.
+  4. Egy rövid szöveget a gomb alá az adatkezelésről (például leiratkozás bármikor), és egy helyet az adatvédelmi tájékoztató linkjének.
+  5. Változatokat a megadott helyekre.
+
+  Ne ígérj olyan tartalmat vagy gyakoriságot, ami nincs a megadottakban. Az adatvédelmi szöveg ne helyettesítse az adatvédelmi tájékoztatót, csak utaljon rá.
+example_input:
+- field: TARTALOM
+  value: Havi egy levél, benne egy szezonális recept, egy konyhai tipp és a kertészet újdonságai.
+- field: LÁTOGATÓK
+  value: Egy kis gyógynövénykertészet honlapja, a látogatók hobbikertészek és főzni szeretők.
+- field: HELY
+  value: A blogcikkek alján és az oldalsávban.
+example_tool: Claude
+example_output: |
+  **Blogcikk alján**
+  ### Havonta egy recept és egy kerti tipp
+  Minden hónap elején küldünk egy szezonális receptet a kertünk növényeiből, egy konyhai tippet és a kertészet újdonságait.
+
+  [E-mail-cím]
+  **[Kérem a havi levelet]**
+
+  *Havonta egy levél, bármikor leiratkozhatsz. [Adatvédelmi tájékoztató]*
+
+  **Oldalsáv (rövidebb)**
+  ### Havi recept a kertből
+  Egy levél havonta, receptekkel és kerti tippekkel.
+
+  [E-mail-cím]
+  **[Feliratkozom]**
+
+  *Bármikor leiratkozhatsz. [Adatvédelem]*
+
+  **Megjegyzés**
+  A „Kérem a havi levelet” gombfelirat konkrétabb, mint a „Feliratkozás”, és azt mondja, amit a látogató kap. Az oldalsávban a rövidebb „Feliratkozom” is elég, mert a cím már elmondja, mit kap.
+why: |
+  A konkrét ígéret (havonta egy recept és egy tipp) azért működik, mert a látogató pontosan tudja, mit kap és milyen gyakran, és ez csökkenti a félelmet a túl sok levéltől. A cselekvést mondó gombfelirat egyértelműbb, mint az általános „Küldés”.
+
+  Az adatvédelmi szöveg rövid utalása azért kell, mert a feliratkozónak tudnia kell, mi történik az adatával, de a részletes tájékoztatót egy külön oldal adja meg.
+pitfalls:
+- A feliratkozáshoz az adatkezelésről szóló tájékoztatás szükséges. Ellenőrizd, hogy az adatvédelmi tájékoztatód naprakész-e, és ha bizonytalan vagy, kérdezz szakembert.
+- Ha megígérted, hogy havonta egy levél jön, tartsd be. A gyakoribb levelek miatt az emberek leiratkoznak.
+follow_ups:
+- Írd meg az első hírlevelet a feliratkozóknak.
+- Írj egy rövid köszönő oldalt a feliratkozás utánra.
