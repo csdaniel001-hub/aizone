@@ -1,0 +1,85 @@
+title: Szponzor megkeresése helyi sportegyesületnek
+seo_title: 'Szponzor megkeresése sportegyesületnek: levél'
+summary: Mezre, utazásra vagy pályabérlésre kell pénz? Kapsz szponzori csomagokat, egy személyes megkereső levelet és egy egyszerű beszámolót a szezon végére.
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szponzoráció
+- sportegyesület
+- támogatás
+- helyi vállalkozás
+- levél
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szponzort keresek a sportegyesületünknek. Segíts felkészülni.
+
+  Az egyesület (sport, korosztály, létszám, eredmények, közösség): [EGYESÜLET]
+  Mire kell a pénz, és mennyi: [CÉL]
+  Kiket keresnék meg (helyi vállalkozások típusa, kapcsolat velük): [KIKET]
+  Mit tudunk adni cserébe (felület, megjelenés, események): [AMIT ADUNK]
+
+  Kérem:
+  1. 2-3 szponzori csomagot (például fő támogató, támogató, barát), mindegyikben: mit adunk, és mit kérünk. Az összegeket a célból és a megadott adatokból javasold.
+  2. Egy rövid, személyes megkereső levelet (legfeljebb 200 szó), ami a vállalkozás szempontjából mondja el, miért éri meg.
+  3. Egy listát, mit vigyünk egy személyes találkozóra.
+  4. Egy egyszerű beszámolósablont a szezon végére a szponzoroknak.
+
+  Ne ígérj olyan elérést vagy számot (nézők, követők), ami nincs a megadottakban. Az adózási és szerződéses kérdéseknél jelezd, hogy könyvelővel vagy jogásszal egyeztessünk.
+example_input:
+- field: EGYESÜLET
+  value: Kisvárosi utánpótlás-kosárlabdaegyesület, 45 gyerek 8-16 éves korig, négy csapat. Tavaly a megyei bajnokságban két csapat dobogós lett. Hazai meccseken átlag 60-80 néző, főleg szülők.
+- field: CÉL
+  value: Új mez a négy csapatnak és két idegenbeli torna buszköltsége, összesen kb. 900 000 Ft.
+- field: KIKET
+  value: 'Helyi vállalkozások: pékség, autószerviz, fogorvosi rendelő, egy építőipari cég. Néhány szülő náluk dolgozik.'
+- field: AMIT ADUNK
+  value: Logó a mezen, molinó a teremben, említés a Facebook-oldalon (kb. 1200 követő), meghívás a szezonzáróra.
+example_tool: Claude
+example_output: |
+  **Szponzori csomagok**
+  | Csomag | Összeg | Mit adunk |
+  |---|---|---|
+  | Fő támogató (1 hely) | 400 000 Ft | Logó a mez elején mind a négy csapatnál, molinó a teremben, havi egy Facebook-poszt, meghívás a szezonzáróra |
+  | Támogató (2 hely) | 200 000 Ft | Logó a mez hátulján két csapatnál, molinó, negyedévente egy Facebook-említés |
+  | Barát (több hely) | 50 000 Ft | Név a molinón és a szezonzáró köszönetlistáján |
+
+  1 × 400 000 + 2 × 200 000 + 2 × 50 000 = 900 000 Ft. Így a cél akkor is elérhető, ha a Barát csomagból több jön, és egy Támogató elmarad.
+
+  **Megkereső levél**
+  Tárgy: Helyi gyerekek, helyi támogató: a [egyesület] új szezonja
+
+  Kedves [Név]!
+
+  [Egyesület] vagyok, 45 helyi gyerek kosárlabdaedzője. Tavaly két csapatunk is dobogós lett a megyei bajnokságban, és idén szeretnénk új mezben, két idegenbeli tornán is képviselni a várost.
+
+  Ehhez keresünk helyi támogatókat. A hazai meccseinken átlagosan 60-80 néző van, főleg helyi családok, és a Facebook-oldalunkat kb. 1200-an követik. A támogatók logója a mezen és a teremben is megjelenik, egész szezonban.
+
+  Szívesen bemutatnám a lehetőségeket egy rövid találkozón. Mikor lenne alkalmas?
+
+  Köszönöm: [Név, elérhetőség]
+
+  **Találkozóra**
+  - Egy-két fotó a csapatokról (a szülők engedélyével)
+  - A csomagok egy oldalon
+  - Egy mezminta vagy látványterv a logó helyével
+
+  **Beszámoló a szezon végére**
+  Köszönet, mit sikerült megvalósítani a támogatásból (mez, tornák), eredmények, fotók, a megjelenések listája (posztok, meccsek), és egy meghívó a jövő szezonra.
+
+  *A szponzori szerződés és az elszámolás adózási kérdéseit egyeztessétek könyvelővel.*
+why: |
+  A csomagok azért működnek, mert a vállalkozás egyértelműen látja, mit kap a pénzéért, és több szinten is be tud szállni. A levél a vállalkozás szemszögéből mutatja be a helyi közönséget és a megjelenést, ami a döntéshez számít.
+
+  A számok kitalálásának tilalma fontos, mert egy helyi kapcsolatban a túlzott ígéret gyorsan kiderül, és a következő évi támogatás múlhat rajta.
+pitfalls:
+- Gyerekekről készült fotót csak a szülők írásos hozzájárulásával használj szponzori anyagban.
+- 'A szponzorációt írásban rögzítsétek: összeg, mit kap cserébe, meddig.'
+follow_ups:
+- Írj egy köszönő posztot a Facebook-oldalra a fő támogatóról.
+- Hogyan pályázhatnánk sportegyesületi támogatásra?

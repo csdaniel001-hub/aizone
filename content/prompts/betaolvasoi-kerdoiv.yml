@@ -1,0 +1,79 @@
+title: Bétaolvasói kérdőív a kéziratodhoz
+seo_title: Bétaolvasói kérdőív készítése a kézirathoz
+summary: Odaadod a kéziratot néhány olvasónak, de csak annyit mondanak, hogy „tetszett”? Kapsz egy célzott kérdőívet, amiből valódi, használható visszajelzés lesz.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- bétaolvasó
+- visszajelzés
+- kérdőív
+- kézirat
+- szerkesztés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Bétaolvasóknak adom oda a kéziratomat. Segíts kérdőívet összeállítani.
+
+  A regény (műfaj, terjedelem, célközönség): [REGÉNY]
+  Kik lesznek a bétaolvasók (hányan, olvassák-e ezt a műfajt): [OLVASÓK]
+  Mi az, amiben bizonytalan vagyok, amire különösen kíváncsi vagyok: [BIZONYTALANSÁG]
+
+  Kérem:
+  1. Egy rövid bevezetőt az olvasóknak: mit kérek tőlük, és hogy az őszinte vélemény segít a legjobban.
+  2. Egy kérdőívet három részben: olvasás közben (fejezetenként vagy részenként), a végén, és a bizonytalanságaimra szabott kérdések.
+  3. Legyenek benne konkrét kérdések (például hol tetted le a könyvet, melyik szereplőt nem értetted), ne csak „tetszett-e”.
+  4. Néhány tippet, hogyan dolgozzam fel a visszajelzéseket, ha ellentmondanak egymásnak.
+
+  Legfeljebb 15-20 kérdés legyen összesen, hogy ne legyen fárasztó kitölteni.
+example_input:
+- field: REGÉNY
+  value: Fiatal felnőtt fantasy, kb. 300 oldal, 14-18 éveseknek.
+- field: OLVASÓK
+  value: 'Öt olvasó: két 16 éves, egy könyvtáros, két felnőtt barát, aki szereti a fantasyt.'
+- field: BIZONYTALANSÁG
+  value: Nem tudom, túl lassú-e az első három fejezet, és hihető-e a főszereplő döntése a 12. fejezetben.
+example_tool: Claude
+example_output: |
+  **Bevezető az olvasóknak**
+  Köszönöm, hogy elolvasod a kéziratomat! Ez még nem a végleges változat, ezért a legtöbbet az őszinte véleményed segít. Ha valami unalmas, érthetetlen vagy nem hihető, azt szeretném a legjobban tudni. Nem kell szépen fogalmaznod, és nem kell minden kérdésre válaszolnod.
+
+  **1. Olvasás közben**
+  1. Hol tetted le a könyvet úgy, hogy nem volt kedved folytatni? (Fejezet vagy oldal.)
+  2. Hol nem tudtad letenni?
+  3. Volt olyan rész, amit nem értettél, vagy ahol el kellett visszalapoznod?
+  4. Volt olyan szereplő, akit összekevertél valakivel?
+
+  **2. A végén**
+  5. Ki volt a kedvenc szereplőd, és miért?
+  6. Kit nem szerettél, vagy kit nem értettél?
+  7. Melyik jelenet maradt meg a legjobban?
+  8. Kielégítő volt a befejezés? Ha nem, mi hiányzott?
+  9. Ha egy barátodnak ajánlanád, mit mondanál neki róla egy mondatban?
+  10. Milyen könyvekre emlékeztetett?
+
+  **3. Amire különösen kíváncsi vagyok**
+  11. Az első három fejezet: ha egy skálán 1-től 5-ig értékelnéd, mennyire akartad folytatni a 3. fejezet végén?
+  12. Volt-e olyan pont az első három fejezetben, ahol unatkoztál?
+  13. A 12. fejezetben Lili döntése: hihető volt? Értetted, miért döntött így?
+  14. Ha nem, mi hiányzott hozzá, hogy hihető legyen?
+
+  **A visszajelzések feldolgozása**
+  - Ha egy dolgot több olvasó is említ, az szinte biztosan fontos.
+  - Ha csak egy olvasó említi, és a többiek ellenkezőjét mondják, mérlegeld, de nem kötelező változtatni.
+  - A célközönséghez tartozó olvasók (itt a két 16 éves) véleményének nagyobb súlyt adhatsz a hangulatot és a tempót illetően.
+  - Nem kell minden javaslatot elfogadnod. A visszajelzés arról szól, mit érzett az olvasó, a megoldás a te dolgod.
+why: |
+  A konkrét kérdések (hol tetted le, kit kevertél össze) olyan információt adnak, amit egy általános „tetszett” sosem: megmutatják, hol szakad meg az olvasói élmény. A bizonytalanságaidra szabott kérdések miatt pont azokról a részekről kapsz visszajelzést, ahol a legnagyobb szükséged van rá.
+
+  A kérdések számának korlátozása azért fontos, mert egy túl hosszú kérdőívet a bétaolvasók félbehagynak, vagy csak felületesen töltenek ki.
+pitfalls:
+- Kiskorú bétaolvasóknál kérd a szülők beleegyezését, és csak a korosztályuknak megfelelő kéziratot adj nekik.
+- Ne vitatkozz a bétaolvasókkal a visszajelzésükről. Köszönd meg, és később döntsd el, mit kezdesz vele.
+follow_ups:
+- Készíts egy táblázatot, amiben az öt olvasó visszajelzéseit összesíthetem.
+- Hogyan kérjek visszajelzést egy szakmai szerkesztőtől?

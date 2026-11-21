@@ -1,0 +1,82 @@
+title: 'Háttérkutatás egy regényhez: korszak, szakma, helyszín'
+seo_title: 'Háttérkutatás regényhez: korszak, szakma, helyszín'
+summary: Egy szakma, korszak vagy helyszín, amit hitelesen kell megírnod? Kapsz kutatási kérdéslistát, forrástípusokat és egy listát, mit ellenőrizz szakemberrel.
+category: regenyiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- háttérkutatás
+- hitelesség
+- történelmi regény
+- szakma
+- regényírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  A regényemhez háttérkutatást kell végeznem. Segíts megtervezni.
+
+  Miről kell hitelesen írnom (szakma, korszak, helyszín, intézmény): [TÉMA]
+  Mennyire áll ez a regény középpontjában: [SÚLY]
+  Amit már tudok róla: [AMIT TUDOK]
+
+  Kérem:
+  1. Egy kérdéslistát, csoportosítva: mindennapi részletek (mit csinál, mit lát, milyen szavakat használ), szabályok és eljárások, tipikus hibák, amiket az írók elkövetnek.
+  2. Forrástípusokat, ahol ezeknek utána tudok nézni (például szakmai kézikönyv, korabeli sajtó, levéltár, interjú egy szakemberrel).
+  3. Egy listát arról, mit kell mindenképp szakemberrel ellenőriznem.
+  4. Egy egyszerű jegyzetsablont a kutatáshoz.
+
+  Konkrét tényt, dátumot, szabályt vagy szakkifejezést csak úgy írj, hogy jelzed: ellenőrizni kell. A cél a jó kérdések, nem a kész válaszok, mert a tudásod pontatlan lehet.
+example_input:
+- field: TÉMA
+  value: A főszereplő tűzvizsgáló Magyarországon, napjainkban.
+- field: SÚLY
+  value: 'Nagy: a nyomozás nagy része helyszíni vizsgálat, és a szakmája a jellemének része.'
+- field: AMIT TUDOK
+  value: Szinte semmit, csak filmekből.
+example_tool: Claude
+example_output: |
+  **Kérdések**
+  *Mindennapi részletek*
+  - Hogyan néz ki egy tűzvizsgáló munkanapja? Mennyi időt tölt helyszínen és mennyit irodában?
+  - Milyen felszerelése van a helyszínen? Mit visel?
+  - Milyen szavakat használnak egymás közt? Van-e szakmai szleng?
+  - Mit lát, érez, szagol egy kiégett épületben, napokkal a tűz után?
+
+  *Szabályok és eljárások*
+  - Milyen szervezethez tartozik egy tűzvizsgáló? *(ellenőrizni)*
+  - Ki dönti el, hogy egy tüzet gyújtogatásként vizsgálnak-e tovább, és mikor kerül az ügy a rendőrséghez? *(ellenőrizni)*
+  - Milyen mintákat vesz, és hová kerülnek?
+  - Milyen dokumentumot ír a végén?
+
+  *Tipikus írói hibák*
+  - Egy tűzvizsgáló egyedül nyomoz, mint egy detektív. Valójában valószínűleg csapatban és más szervekkel együtt dolgozik. *(ellenőrizni)*
+  - Az eredmény egy nap alatt megvan. A valóságban a laborvizsgálat időbe telik.
+
+  **Forrástípusok**
+  - A katasztrófavédelem nyilvános anyagai, tájékoztatói.
+  - Szakmai folyóiratok, kézikönyvek.
+  - Interjú egy tűzvizsgálóval vagy tűzoltóval: ez a legértékesebb, mert a mindennapi részleteket csak tőlük tudod meg.
+  - Helyi sajtó beszámolói tűzesetekről.
+
+  **Mindenképp ellenőrizd szakemberrel**
+  - A szervezeti felállást és a hatásköröket.
+  - Az eljárás lépéseit és a szakkifejezéseket.
+  - Mit szabad egy tűzvizsgálónak, és mit nem (például kihallgathat-e valakit).
+
+  **Jegyzetsablon**
+  | Kérdés | Válasz | Forrás | Ellenőrizve? | Felhasználom a regényben (fejezet) |
+  |---|---|---|---|---|
+why: |
+  A kérdéslista azért értékesebb, mint egy kész összefoglaló, mert a jó kérdések vezetnek el a hiteles részletekhez, és a modell válaszai egy ilyen szűk szakmai területen könnyen pontatlanok. A „tipikus írói hibák” rész megmutatja, hol bukhat el a hitelesség a szakmabeli olvasók szemében.
+
+  A szakember bevonása azért kap külön helyet, mert a mindennapi részleteket (szag, szleng, hangulat) csak valaki tudja elmondani, aki maga is csinálja.
+pitfalls:
+- Ha interjút kérsz egy szakembertől, mondd meg, hogy regényhez kell, és kérdezd meg, megnevezheted-e a köszönetnyilvánításban.
+- A hitelesség nem azt jelenti, hogy minden részletet le kell írni. Válaszd ki azt a néhány pontos részletet, ami életet ad a jelenetnek.
+follow_ups:
+- Írj interjúkérdéseket egy tűzvizsgálónak, egy órára.
+- Hogyan építsem be a kutatást úgy, hogy ne legyen ismeretterjesztő a szöveg?

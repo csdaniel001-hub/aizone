@@ -1,0 +1,74 @@
+title: Fejezetnyitó és fejezetzáró erősítése
+seo_title: 'Fejezet eleje és vége: hogyan legyen erősebb'
+summary: Az olvasó egy fejezet végén dönti el, továbblapoz-e. A szövegedből elemzést és több javaslatot kapsz a nyitó és záró bekezdésre, a te hangodon.
+category: regenyiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- fejezet
+- szerkesztés
+- feszültség
+- olvasói élmény
+- regényírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts erősebbé tenni a fejezetem elejét és végét.
+
+  A fejezet első és utolsó egy-két bekezdése: [SZÖVEG]
+  Mi történik a fejezetben röviden: [TARTALOM]
+  Mi történik a következő fejezetben: [KÖVETKEZŐ]
+
+  Kérem:
+  1. Elemezd a nyitást: mennyire ránt be, mikor derül ki, kivel, hol, és mi a tét.
+  2. Elemezd a zárást: ad-e okot a továbblapozásra (nyitott kérdés, döntés, fordulat, érzelmi csúcs), vagy túl kerekre zár.
+  3. Javasolj két-két változatot a nyitásra és a zárásra, a stílusomhoz és a hangomhoz igazítva.
+  4. Mondd meg, melyik változat milyen hatást ér el, és mi a kockázata.
+
+  Ne változtass a cselekményen, és ne tegyél bele új eseményt. Ha egy javaslathoz módosítani kellene valamit a tartalmon, csak jelezd.
+example_input:
+- field: SZÖVEG
+  value: 'Nyitás: „Reggel hét óra volt. Réka felkelt, megmosakodott, és kávét főzött. Az ablakon át látta a ködös mezőt. Eszébe jutott, hogy ma megy vissza a faluba.”
+
+    Zárás: „Este hazaért, lefeküdt, és sokáig nem tudott elaludni. Másnap folytatni akarta a vizsgálatot.”'
+- field: TARTALOM
+  value: Réka visszamegy a faluba, és a harmadik leégett pajtánál észreveszi ugyanazt a gyújtóanyagot, mint a gyerekkori tűznél.
+- field: KÖVETKEZŐ
+  value: Réka felkeresi az anyját, hogy rákérdezzen a gyerekkori tűzre.
+example_tool: Claude
+example_output: |
+  **A nyitás elemzése**
+  A nyitás egy szokásos reggeli rutin. Az olvasó nem tud meg semmit a tétről, és a fontos információ („ma megy vissza a faluba”) csak a negyedik mondatban jön. A ködös mező jó kép, de elsikkad.
+
+  **A zárás elemzése**
+  A zárás kerekre zár: hazament, lefeküdt, folytatni akarja. Az olvasónak nincs kérdése, csak egy holnapi teendő. Pedig a fejezet legfontosabb pillanata, a gyújtóanyag felismerése, sokkal erősebb zárást adna.
+
+  **Nyitás, A változat: azonnal a helyzetbe**
+  „Harmadszor ment vissza a faluba, és a köd még mindig nem szállt fel a mezőről.”
+  *Hatás:* rögtön érezni az ismétlődést és a nyomasztó hangulatot. *Kockázat:* a reggeli rutin eltűnik, ha az fontos volt Réka jellemzéséhez.
+
+  **Nyitás, B változat: egy belső kép**
+  „Réka reggel úgy főzte a kávét, mintha nem tudná, hová készül.”
+  *Hatás:* belső feszültség, Réka kerülni szeretné a napot. *Kockázat:* kicsit sejtelmesebb, mint a szöveged többi része.
+
+  **Zárás, A változat: a felismerésnél vágni**
+  A fejezet zárjon a gyújtóanyag felismerésénél, például: „Ugyanaz a szag volt. Pontosan ugyanaz, mint akkor éjjel.”
+  *Hatás:* az olvasó azonnal lapoz, mert tudni akarja, mit jelent. *Kockázat:* a hazaérést és az álmatlanságot át kell tenni a következő fejezet elejére, vagy el kell hagyni.
+
+  **Zárás, B változat: a döntésnél vágni**
+  „Tudta, hogy holnap az anyjához kell mennie. És azt is, hogy az anyja hazudni fog.”
+  *Hatás:* a következő fejezet konfliktusát előre jelzi. *Kockázat:* a „hazudni fog” állítás új információ. Ha Réka ezt nem gondolhatja, ne használd.
+why: |
+  A fejezet eleje és vége a két legkritikusabb pont: az egyik behúzza az olvasót, a másik továbblapoztatja. Az elemzés megmutatja, miért gyenge a mostani változat, a két-két javaslat pedig választási lehetőséget ad.
+
+  A cselekmény megváltoztatásának tilalma azért fontos, mert a javaslatoknak a te történetedet kell erősíteniük, nem egy másikat. A kockázatok jelzése segít, hogy tudatosan válassz.
+pitfalls:
+- Nem minden fejezetnek kell függővéggel zárulnia. Ha minden fejezet így végződik, az olvasó elfárad. Váltogasd.
+- A javasolt mondatokat írd át a saját hangodra. A cél a szerkezet, nem a modell mondatai.
+follow_ups:
+- Nézd át ugyanígy a következő fejezet nyitását, hogy jól kapcsolódjon.
+- Melyik fejezeteim zárulnak túl kerekre? Itt a zárásuk.

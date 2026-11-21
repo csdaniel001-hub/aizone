@@ -1,0 +1,84 @@
+title: Gumicsere-szezon üzenetei szervizügyfeleknek
+seo_title: 'Gumicsere-szezon: emlékeztető üzenetek ügyfeleknek'
+summary: Jön a gumicsere-szezon, és mindenki egyszerre akar időpontot. Kapsz időzített üzenetsorozatot SMS-re és e-mailre, foglalási felhívással, nyomulás nélkül.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- gumicsere
+- szerviz
+- SMS
+- emlékeztető
+- szezonális kampány
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj üzeneteket a gumicsere-szezonra a szervizünk ügyfeleinek.
+
+  A szerviz, és mit kínálunk (csere, tárolás, ellenőrzés): [SZERVIZ]
+  Mikor kezdődik a szezon nálunk, és mikor a legzsúfoltabb: [IDŐZÍTÉS]
+  Hogyan lehet időpontot foglalni: [FOGLALÁS]
+  Csatornák (SMS, e-mail): [CSATORNÁK]
+
+  Kérem:
+  1. Egy üzenetsorozatot: korai felhívás, emlékeztető, utolsó szabad időpontok. Mindegyiknél, mikor menjen ki.
+  2. Mindegyikből egy SMS-változatot (legfeljebb 160 karakter) és egy e-mail-változatot.
+  3. Egy rövid üzenetet azoknak, akiknek nálunk van a gumijuk tárolva.
+  4. Egy-két mondatot arról, mit mondjanak a kollégák, ha valaki telefonon kérdez.
+
+  Ne írj bele árat vagy akciót, ha nem adtam meg. Ne használj ijesztgetést. A közlekedési szabályokra csak úgy utalj, hogy ellenőrizni kell, ne állíts konkrét előírást.
+example_input:
+- field: SZERVIZ
+  value: Kisvárosi gumiszerviz, csere, tárolás és futómű-ellenőrzés.
+- field: IDŐZÍTÉS
+  value: Október közepétől, a legnagyobb roham az első hidegebb napok után van.
+- field: FOGLALÁS
+  value: Online foglalás a honlapon, vagy telefonon.
+- field: CSATORNÁK
+  value: SMS azoknak, akik hozzájárultak, és e-mail.
+example_tool: Claude
+example_output: |
+  **Ütemezés**
+  1. Korai felhívás: október eleje
+  2. Emlékeztető: október közepe
+  3. Utolsó szabad időpontok: amikor a naptár kezd betelni
+
+  **1. Korai felhívás**
+  *SMS (114 karakter a helyőrzőkkel, a valódi linkkel és névvel ez változik):*
+  Jön a téli gumicsere szezonja. Foglalj most, amíg még bőven van időpont: [link] vagy [telefonszám]. [Szerviz neve]
+
+  *E-mail:*
+  Tárgy: Téli gumicsere: foglalj időpontot a roham előtt
+
+  Szia [Név]!
+  Hamarosan jön a téli gumicsere szezonja. Tapasztalataink szerint az első hidegebb napok után mindenki egyszerre szeretne időpontot, ezért érdemes most foglalni, amíg még sok a szabad hely.
+  Foglalás: [link] vagy [telefonszám].
+  Ha nálunk van tárolva a gumid, azt is előkészítjük.
+  [Szerviz neve]
+
+  **2. Emlékeztető**
+  *SMS:* [...]
+
+  **3. Utolsó szabad időpontok**
+  *SMS:* [...]
+
+  **Tárolt gumik**
+  *SMS (104 karakter a helyőrzőkkel):*
+  A téli gumid nálunk van, és várja a cserét. Foglalj időpontot: [link] vagy [telefonszám]. [Szerviz neve]
+
+  **Ha valaki telefonon kérdez**
+  „Most még több szabad időpontunk van, mint majd az első hideg napok után. Ha nálunk tárolja a gumit, előre kikészítjük. Mikor lenne jó?” Ha a szabályokról kérdeznek: „Az aktuális előírásokat a KRESZ-ben érdemes megnézni, de a csere időpontját mi az időjáráshoz és az autó használatához szoktuk igazítani.”
+why: |
+  Az időzített sorozat azért működik, mert a korai felhívás elosztja a terhelést, és az ügyfél is jobban jár, ha nem a roham közepén kell időpontot keresnie. A rövid SMS-változat azért fontos, mert egy SMS-ben csak egy dolog fér el: mi a teendő, és hol.
+
+  A hozzájárulás és az ijesztgetés tilalma azért kell, mert a marketing célú üzenetekhez az ügyfél engedélye szükséges, és egy kisvárosi szervizben a bizalom a legfontosabb.
+pitfalls:
+- SMS-t és marketing e-mailt csak azoknak küldj, akik hozzájárultak, és minden üzenetben legyen leiratkozási lehetőség.
+- Az SMS hossza az ékezetes betűk miatt eltérhet. Küldés előtt nézd meg a szolgáltatónál, hány üzenetnek számít.
+follow_ups:
+- Írj üzenetsorozatot a tavaszi gumicserére is.
+- Írj egy rövid, a honlapra kitehető tájékoztatót a gumitárolásról.

@@ -1,0 +1,80 @@
+title: 'Cím a regényednek: ötletek és próba'
+seo_title: 'Regénycím ötletek: cím keresése a könyvednek'
+summary: Kész a kézirat, de nincs címe, vagy a munkacím nem az igazi? Kapsz címötleteket különböző irányokból, és egy próbát, hogy melyik mit ígér az olvasónak.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- regénycím
+- könyvcím
+- kiadás
+- marketing
+- ötletelés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Címet keresek a regényemnek.
+
+  Műfaj, célközönség, hangulat: [ALAPADATOK]
+  Miről szól, és mi a központi képe vagy motívuma: [TÉMA]
+  A munkacím, és mi nem tetszik benne: [MUNKACÍM]
+  Néhány cím, ami tetszik más könyvekből, és miért: [MINTÁK]
+
+  Kérem:
+  1. 12-15 címötletet, csoportosítva: motívumból, szereplőből vagy helyből, kérdésből vagy ellentétből, egy kulcsmondatból.
+  2. Mindegyiknél egy fél mondatot: mit ígér az olvasónak, és milyen műfajt sugall.
+  3. A három legerősebbet, indoklással.
+  4. Ellenőrző kérdéseket: könnyű-e kimondani, megjegyezni, keresni, és nem téveszthető-e össze egy ismert könyvvel.
+
+  Ne másolj ismert könyvcímet. Ha egy ötlet egy ismert címre emlékeztet, jelezd. Hogy egy cím foglalt-e, azt nem tudod ellenőrizni, ezért ezt is jelezd.
+example_input:
+- field: ALAPADATOK
+  value: Lélektani krimi, felnőtteknek, nyomasztó, vidéki hangulat.
+- field: TÉMA
+  value: Egy tűzvizsgáló nő gyújtogatásokat nyomoz egy faluban, és kiderül, hogy a tüzek a saját gyerekkori házuk leégésére emlékeztetnek. A központi kép a hamu és az emlékezés.
+- field: MUNKACÍM
+  value: Hamvak alatt. Kicsit túl szokványosnak érzem.
+- field: MINTÁK
+  value: Szeretem a rövid, egy-két szavas, kicsit rejtélyes címeket.
+example_tool: Claude
+example_output: |
+  **Motívumból**
+  - *Parázs*: lappangó veszélyt ígér, ami bármikor fellobbanhat.
+  - *Ami a tűz után marad*: emlékezésre, veszteségre utal.
+  - *Hamuszín*: nyomasztó, vidéki hangulat, kicsit lírai.
+
+  **Helyből vagy szereplőből**
+  - *A tűzvizsgáló*: egyértelmű műfaj, krimi.
+  - *Égett falu*: erős, de túl konkrét lehet.
+
+  **Ellentétből vagy kérdésből**
+  - *Ki gyújtotta?*: klasszikus krimi-ígéret, de kevésbé lélektani.
+  - *Hideg tűz*: ellentét, lélektani feszültség.
+
+  **Kulcsmondatból**
+  - *Arra az éjszakára nem emlékszem*: lélektani, az emlékezés kerül előtérbe.
+  [...]
+
+  **A három legerősebb**
+  1. **Parázs.** Rövid, rejtélyes, és pontosan a regény lényegét fogja meg: valami, ami a felszín alatt ég.
+  2. **Hamuszín.** Egyedi, hangulatos, a vidéki nyomasztó légkört hozza.
+  3. **Arra az éjszakára nem emlékszem.** Hosszabb, de a lélektani krimik között az ilyen mondatcímek jól működnek.
+
+  **Ellenőrzés**
+  - Mondd ki hangosan: könnyű-e kimondani, és egyértelmű-e, hogyan írják?
+  - Keress rá egy online könyváruházban és a könyvtári katalógusban: van-e ilyen című könyv, főleg hasonló műfajban. *Ezt én nem tudom ellenőrizni.*
+  - A „Parázs” gyakori szó lehet könyvcímekben. Ha van hasonló című krimi, érdemes alcímet adni.
+why: |
+  A különböző irányokból jövő ötletek azért hasznosak, mert egy cím nemcsak név, hanem ígéret is: műfajt, hangulatot és kérdést ad az olvasónak. A „mit ígér” rész segít eldönteni, melyik illik ahhoz, amit a regény valóban ad.
+
+  Az ismert címek másolásának tilalma és a foglaltság ellenőrzésének jelzése azért fontos, mert egy már létező cím összetévesztést okozhat.
+pitfalls:
+- 'Kérdezz meg néhány olvasót a célközönségből: melyik cím után vennék kézbe a könyvet?'
+- Ha kiadónál jelenik meg, a cím végső kiválasztásába a kiadónak is beleszólása lehet.
+follow_ups:
+- Írj alcímet a „Parázs” mellé.
+- Melyik cím illene egy sorozat első kötetéhez, ha folytatás is lesz?

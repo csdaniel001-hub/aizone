@@ -1,0 +1,77 @@
+title: Sportegyesület közösségi oldalának havi posztterve
+seo_title: Sportegyesület Facebook-posztterve egy hónapra
+summary: Az egyesület oldala csak meccseredményekből áll, vagy hetekig csend van rajta? Kapsz egy havi posztnaptárat témákkal, kész szövegekkel és fotózási tippekkel.
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- közösségi média
+- sportegyesület
+- Facebook
+- posztterv
+- kommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts egy havi posztnaptárat készíteni a sportegyesületünk közösségi oldalára.
+
+  Az egyesület és a közönség (szülők, szurkolók, tagok): [EGYESÜLET]
+  A hónap eseményei (meccsek, edzések, rendezvények): [ESEMÉNYEK]
+  Ki kezeli az oldalt, és mennyi ideje van rá: [KEZELŐ]
+
+  Kérem:
+  1. Egy négyhetes naptárat, hetente 2-3 poszttal, változatos témákkal (eredmény, edzésélet, bemutatkozás, köszönet, felhívás).
+  2. Minden poszthoz egy rövid, kész szöveget.
+  3. Fotózási tippeket telefonra, és hogy mire figyeljünk a gyerekekről készült képeknél.
+  4. Egy ötletlistát a csendes hetekre.
+
+  A posztokban ne legyen gyerek vezetékneve vagy más azonosító adat. Ne ígérj eredményt vagy eseményt, ami nincs a megadottakban.
+example_input:
+- field: EGYESÜLET
+  value: Vidéki úszóegyesület, 60 gyerek, 6-14 évesek. A közönség főleg szülők és nagyszülők.
+- field: ESEMÉNYEK
+  value: 'December 6.: házi Mikulás-verseny. December 14.: megyei verseny. December 20.: utolsó edzés a szünet előtt, közös ünneplés.'
+- field: KEZELŐ
+  value: Egy önkéntes szülő, heti egy órája van rá.
+example_tool: Claude
+example_output: |
+  **Naptár**
+  | Hét | Nap | Téma | Szöveg |
+  |---|---|---|---|
+  | 1. | hétfő | Felhívás | Szombaton jön a Mikulás-verseny! 🎅 Minden úszónk indul, a szülőket és nagyszülőket szeretettel várjuk a lelátóra, 9 órától. |
+  | 1. | szombat | Esemény | Ma délelőtt a Mikulás-verseny! Képek hamarosan. |
+  | 2. | hétfő | Köszönet | Köszönjük mindenkinek a szombati Mikulás-versenyt! Minden úszónk nagyon ügyes volt. [fotó] |
+  | 2. | csütörtök | Felhívás | Szombaton megyei verseny. Szurkoljatok nekünk! 💪 |
+  | 3. | hétfő | Eredmény | Szombaton a megyei versenyen [eredmények, keresztnévvel vagy csapatként]. Gratulálunk mindenkinek, aki elindult! |
+  | 3. | csütörtök | Edzésélet | Egy átlagos szerdai edzés, ahogy a medence széléről látszik. [rövid videó] |
+  | 4. | hétfő | Felhívás | Pénteken az utolsó edzés az ünnepek előtt, utána közös ünneplés. |
+  | 4. | szombat | Köszönet | Köszönjük ezt az évet az úszóknak, az edzőknek és minden szülőnek. Boldog ünnepeket! |
+
+  **Fotózás telefonnal**
+  - Nappali fénynél a medence felőli oldalról, a lelátóról.
+  - Ne villanjon a vaku a versenyzők szemébe.
+  - Inkább csapatképek és távolabbról készült képek, mint egyéni közeli portrék.
+
+  **Gyerekek a képeken**
+  - Csak azoknak a gyerekeknek a képét tedd fel, akiknek a szülei hozzájárultak. Érdemes ezt a szezon elején írásban bekérni.
+  - Vezetéknevet, iskolát, más azonosítót ne írj ki.
+  - Öltözőben soha ne fotózz.
+
+  **Csendes hetekre**
+  - Bemutatkozik egy edző.
+  - Úszótipp a szülőknek (például mit hozzon a gyerek az edzésre).
+  - Egy régi fotó az egyesület múltjából.
+why: |
+  A változatos témák miatt az oldal nem csak eredményekről szól, hanem a közösségről, és a szülők szívesebben követik. A kész szövegek azért kellenek, mert egy önkéntesnek heti egy órája van: így a posztolás néhány perc.
+
+  A gyerekekre vonatkozó szabályok azért kapnak külön helyet, mert egy egyesületi oldal nyilvános, és a kiskorúak képeivel és adataival különösen óvatosan kell bánni.
+pitfalls:
+- A szülői hozzájárulást írásban kérd be, és tartsd nyilván, ki nem szeretné, hogy a gyereke képe megjelenjen.
+- A kommenteket figyeld, és a sértő vagy gyerekeket érintő kommenteket azonnal rejtsd el.
+follow_ups:
+- Írj ötletlistát a januári edzéskezdéshez.
+- Hogyan kérjem be a szülői hozzájárulást egyszerűen?

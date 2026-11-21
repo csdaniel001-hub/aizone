@@ -1,0 +1,73 @@
+title: Próbaút forgatókönyve, ami a vevőről szól
+seo_title: Próbaút forgatókönyve autókereskedőknek
+summary: A próbaút a döntés pillanata, mégis sokszor csak egy kör a háztömb körül. Kapsz útvonaltervet, kérdéseket, megmutatandó funkciókat és egy természetes lezárást.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- próbaút
+- értékesítés
+- autókereskedés
+- vevőélmény
+- forgatókönyv
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts forgatókönyvet egy próbaúthoz.
+
+  Az autó és a fő erősségei: [AUTÓ]
+  A vevő (mire használná, mi fontos neki, kivel jön): [VEVŐ]
+  Mennyi idő van, és milyen útvonal érhető el a kereskedés körül: [ÚTVONAL]
+
+  Kérem:
+  1. Egy útvonaltervet szakaszokra bontva (város, gyorsabb út, parkolás), és hogy melyik szakaszon mit érdemes kipróbálnia.
+  2. Mit mutassak meg indulás előtt, és mit hagyjak, hogy ő fedezze fel.
+  3. Kérdéseket útközben, amelyek kiderítik, mi tetszik neki és mi nem, nyomulás nélkül.
+  4. Egy természetes lezárást a próbaút után, a következő lépés felajánlásával.
+
+  Ne javasolj olyan vezetési helyzetet, ami szabálytalan vagy veszélyes lehet. Csak a megadott tulajdonságokat emeld ki.
+example_input:
+- field: AUTÓ
+  value: Kompakt SUV, hibrid, magas üléspozíció, nagy csomagtartó, tolatókamera, adaptív tempomat.
+- field: VEVŐ
+  value: Fiatal pár egy kisgyerekkel, most egy régi kisautójuk van. Fontos nekik a biztonság és a hely. A babakocsit is bepakolnák.
+- field: ÚTVONAL
+  value: 25 perc, a kereskedés mellett van egy lakóövezet, egy négysávos út és egy bevásárlóközpont parkolója.
+example_tool: Claude
+example_output: |
+  **Indulás előtt (5 perc)**
+  - Mutasd meg az ülés és a tükrök beállítását, és hagyd, hogy a vezető beállítsa magának.
+  - **Csomagtartó:** ha a babakocsit elhozták, pakolják be most. Ez nekik fontosabb lehet, mint bármi a műszerfalon.
+  - A gyerekülés helye és rögzítése: mutasd meg, hol van.
+  - Ennyi. A többit fedezzék fel útközben.
+
+  **Útvonal**
+  1. **Lakóövezet (7 perc):** csendes, lassú tempó. A hibrid itt sokszor elektromosan megy, ezért halk. Figyeljék meg.
+  2. **Négysávos út (10 perc):** itt kipróbálható az adaptív tempomat, ha a forgalom engedi. Mutasd meg, hogyan kapcsolják be, aztán hagyd, hogy a vezető döntse el, használja-e.
+  3. **Bevásárlóközpont parkolója (5 perc):** tolatás egy parkolóhelyre a tolatókamerával. Ez egy kisgyerekes családnak mindennapos helyzet lesz.
+  4. **Vissza a kereskedésbe (3 perc).**
+
+  **Kérdések útközben**
+  - „Hogy érzitek az üléspozíciót a mostani autóhoz képest?”
+  - „Mit gondoltok, elfér a hétvégi bevásárlás és a babakocsi együtt?”
+  - „Van valami, ami nem tetszik, vagy furcsa?”
+  A kérdések között hagyj csendet. A vevőknek idő kell, hogy érezzék az autót.
+
+  **Lezárás**
+  „Köszönöm, hogy kipróbáltátok. Mi tetszett a legjobban, és mi volt, amiben bizonytalanok vagytok?”
+  Ha pozitívak: „Szívesen összeállítok egy ajánlatot erre a változatra, és átnézzük együtt. Most beszéljük meg, vagy küldjem el, és hívjalak holnap?”
+  Ha bizonytalanok: „Teljesen érthető. Ha szeretnétek, egy hétvégére is el tudjátok vinni, vagy megnézhetünk egy másik változatot is.” *(Csak akkor ajánld, ha a kereskedés ezt lehetővé teszi.)*
+why: |
+  A vevő élethelyzetére épülő útvonal (csomagtartó, parkolás, tempomat) azért működik, mert a próbaút az ő mindennapjait mutatja meg, nem a kereskedő kedvenc funkcióit. A csend és a nyitott kérdések miatt a vevő valódi véleményt mond.
+
+  A szabálytalan vezetési helyzetek tilalma biztonsági okból fontos: a próbaút alatt a kereskedés is felelős a történtekért.
+pitfalls:
+- A próbaút előtt ellenőrizd a vezetői engedélyt, és a kereskedés szabályai szerint rögzítsd az adatokat.
+- Ne beszélj végig a próbaúton. Ha folyamatosan magyarázol, a vevő nem tudja megérezni az autót.
+follow_ups:
+- Írj utánkövető üzenetet a próbaút utánra.
+- Hogyan kezeljem, ha a pár egyik tagja lelkes, a másik nem?

@@ -1,0 +1,78 @@
+title: Szervizajánlat elmagyarázása az ügyfélnek
+seo_title: Szervizajánlat elmagyarázása az ügyfélnek
+summary: A szerelő listája tele van szakszóval, az ügyfél csak a végösszeget látja. Kapsz érthető magyarázatot, sürgősségi sorrendet és telefonos forgatókönyvet.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szerviz
+- ügyfélkommunikáció
+- árajánlat
+- szervizfelvétel
+- autó
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szervizfelvevőként el kell magyaráznom egy ügyfélnek a szervizajánlatot. Segíts.
+
+  Az autó és az ügyfél (mennyire ért hozzá, mire használja az autót): [AUTÓ ÉS ÜGYFÉL]
+  A szerelő megállapításai és az ajánlat tételei: [AJÁNLAT]
+  Mi az, amit a szerelő sürgősnek tart, és mi az, ami várhat: [SÜRGŐSSÉG]
+
+  Kérem:
+  1. Minden tételt egyszerű szavakkal: mi ez, mi a gond vele, és mi történhet, ha nem javítják meg.
+  2. Egy sorrendet: biztonsági szempontból sürgős, hamarosan esedékes, várhat.
+  3. Egy telefonos forgatókönyvet: hogyan kezdjem, hogyan mondjam el a sürgős tételt, hogyan kezeljem, ha az ügyfél soknak tartja.
+  4. Egy rövid írásos összefoglalót, amit SMS-ben vagy e-mailben elküldhetek.
+
+  Csak a megadott megállapításokból dolgozz, és ne nagyítsd fel a kockázatot, hogy több munkát adjunk el. Ha a sürgősséget a szerelő nem adta meg, jelezd, hogy rá kell kérdezni.
+example_input:
+- field: AUTÓ ÉS ÜGYFÉL
+  value: Ötéves kompakt autó, egy idősebb hölgy viszi, főleg városban jár vele. Nem ért az autókhoz.
+- field: AJÁNLAT
+  value: '1. Első fékbetétek kopottak, 2 mm, csere: [összeg]
+
+    2. Első féktárcsák a kopási határ közelében: [összeg]
+
+    3. Ablaktörlő lapátok csíkoznak: [összeg]
+
+    4. Klímaszűrő szennyezett: [összeg]
+
+    5. Olajcsere és szűrő, esedékes: [összeg]'
+- field: SÜRGŐSSÉG
+  value: A szerelő szerint a fékbetét sürgős. A tárcsát a betéttel együtt érdemes cserélni. A többi várhat.
+example_tool: Claude
+example_output: |
+  **A tételek egyszerűen**
+  1. **Első fékbetétek.** Ezek fékezéskor szorulnak a kerékhez. 2 mm már nagyon kevés. Ha tovább kopnak, gyengül a fékezés, és a fém a fémhez érhet.
+  2. **Első féktárcsák.** Ezekhez szorulnak a betétek. Már közel vannak a kopási határhoz. Ha most a betéttel együtt cseréljük, nem kell külön, később még egyszer szétszerelni.
+  3. **Ablaktörlő lapátok.** Csíkot hagynak, esőben rosszabb a kilátás.
+  4. **Klímaszűrő.** Az utastérbe jutó levegőt szűri. Ha szennyezett, rosszabb a levegő, és a klíma gyengébben működhet.
+  5. **Olajcsere.** Rendszeres karbantartás, most esedékes.
+
+  **Sorrend**
+  - **Biztonsági szempontból sürgős:** fékbetét (és vele a tárcsa).
+  - **Hamarosan:** ablaktörlő, olajcsere.
+  - **Várhat:** klímaszűrő.
+
+  **Telefonos forgatókönyv**
+  *Nyitás:* „Jó napot, [Név], a szervizből hívom az autója miatt. Megvan a szerelő véleménye, elmondanám röviden, mi a fontos, és mi várhat.”
+  *A sürgős tétel:* „A legfontosabb az első fék. A fékbetétek nagyon elkoptak, ezeket a biztonság miatt most mindenképp javaslom kicserélni. A szerelő azt javasolja, hogy a féktárcsákat is cseréljük vele együtt, mert azok is a határon vannak, és így nem kell még egyszer szétszedni.”
+  *Ha soknak tartja:* „Teljesen megértem. Ha most csak egy dolgot csinálunk, az a fék legyen. A többit, az olajcserét és a többit, egy következő alkalomra is tehetjük.”
+
+  **Írásos összefoglaló**
+  Kedves [Név]! Ahogy telefonon beszéltük: az első fékbetétek csere szükséges, a biztonság miatt ezt javasoljuk most, a féktárcsákkal együtt. Az olajcsere és az ablaktörlő lapát hamarosan esedékes, a klímaszűrő várhat. Az árakat mellékeltem. Kérem, jelezze, melyiket készítsük el.
+why: |
+  Az egyszerű magyarázat és a „mi történhet, ha nem javítják” rész miatt az ügyfél érti, miért kell a munka, és könnyebben dönt. A sürgősségi sorrend bizalmat épít: az ügyfél látja, hogy nem mindent egyszerre akarnak eladni neki.
+
+  A kockázat felnagyításának tilalma azért fontos, mert egy szervizben a bizalom hosszú távon többet ér egy-egy plusz munkánál, és a túlzott ijesztgetés gyorsan kiderül.
+pitfalls:
+- 'A biztonsági tételnél legyél egyértelmű: ha az ügyfél nem kéri a cserét, ezt írásban is rögzítsd.'
+- Az árakat mindig előre mondd meg, és a munka elkezdése előtt kérj jóváhagyást.
+follow_ups:
+- Írj egy emlékeztetőt a későbbre hagyott tételekről, két hónap múlva.
+- Hogyan magyarázzam el ugyanezt egy autókhoz értő ügyfélnek?
