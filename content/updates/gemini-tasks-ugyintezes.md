@@ -24,7 +24,7 @@ Ingyenessé tette a Google a Gemini alkalmazás Tasks módját, amelyben a meste
 
 ## Miért figyelj rá akkor is, ha itthon még nem elérhető?
 
-Mert most először fordul elő, hogy egy nagy AI-ügynök ingyen, egy széles körben használt alkalmazásban intézhet valódi ügyeket. A [Meta Muse](/ai-ujdonsagok/meta-muse-telefonal-helyetted/) hasonló telefonálós funkciója például fizetős, és csak az Egyesült Államokban működik. Az uniós bevezetés jellemzően később jön, ha egyáltalán jön, mert itt szigorúbbak az adatvédelmi és az AI-szabályok.
+Mert most először fordul elő, hogy egy nagy AI agent ingyen, egy széles körben használt alkalmazásban intézhet valódi ügyeket. A [Meta Muse](/ai-ujdonsagok/meta-muse-telefonal-helyetted/) hasonló telefonálós funkciója például fizetős, és csak az Egyesült Államokban működik. Az uniós bevezetés jellemzően később jön, ha egyáltalán jön, mert itt szigorúbbak az adatvédelmi és az AI-szabályok.
 
 A feladatokat végző modellről külön is írtunk: [Gemini 4 Hydrogen](/ai-ujdonsagok/gemini-4-hydrogen/).
 

@@ -14,7 +14,7 @@ features:
   - name: Olcsóbb, a cég mérése szerint
     text: "A Microsoft négy programozási teszt átlagára hivatkozva azt állítja, hogy a MAI Code 2 a GPT-6.1 Sol teljesítményének 98 százalékát hozza, nagyjából 40 százaléknyi költséggel. Az összehasonlítás 50 százalékos bevezető árral számol, ez később változhat."
   - name: A nehéz munkát nem neki szánják
-    text: "A Microsoft maga jelzi, hogy a modellek még nincsenek felkészítve a nagyon nehéz, hosszan futó, sok lépésből álló ügynöki munkára és a kutatási szintű problémákra. Ezekhez továbbra is a nagyobb modellek valók."
+    text: "A Microsoft maga jelzi, hogy a modellek még nincsenek felkészítve a nagyon nehéz, hosszan futó, sok lépésből álló agentikus munkára és a kutatási szintű problémákra. Ezekhez továbbra is a nagyobb modellek valók."
 sources:
   - title: "MAI Code 2 and Code 2 Flash: Everyday coding at scalable prices (Microsoft AI)"
     url: "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"

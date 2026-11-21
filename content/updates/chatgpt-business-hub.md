@@ -13,8 +13,8 @@ features:
     text: "A vállalkozás tulajdonosa igényelheti a cége adatlapját, igazolja magát, és frissítheti a megjelenő információkat."
   - name: Statisztika az AI-említésekről
     text: "A felület megmutatja például, hányszor említette a ChatGPT a céget, és hány kattintás érkezett a weboldalra."
-  - name: Termékadatok és saját ügynök
-    text: "Termékfeed is csatlakoztatható, a jogosult cégek pedig saját Business Agentet hozhatnak létre, amely a vevők kérdéseire válaszol. Az ügynököt közzététel előtt át kell nézni."
+  - name: Termékadatok és saját agent
+    text: "Termékfeed is csatlakoztatható, a jogosult cégek pedig saját Business Agentet hozhatnak létre, amely a vevők kérdéseire válaszol. Az agentet közzététel előtt át kell nézni."
   - name: Változik a hangalapú mód
     text: "Ugyanezen a napon az OpenAI bejelentette, hogy december 11-én kivezeti a korábbi Advanced és Standard hangmódot, és az újabb hangmodelljére áll át."
 sources:

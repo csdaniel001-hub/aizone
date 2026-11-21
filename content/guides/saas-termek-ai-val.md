@@ -88,7 +88,7 @@ Számolj kóddal:
 Ne állítsd, hogy egy jellemző okozza a megmaradást. Csak azt írd le, hogy együtt jár vele, és javasolj kísérletet, amellyel az ok-okozati kapcsolat ellenőrizhető.
 ```
 
-Az utolsó bekezdés kulcsfontosságú. Ha a megmaradó ügyfelek több csapattagot hívnak meg, abból még nem következik, hogy a meghívásra ösztönzés megtartja az ügyfeleket. Lehet, hogy egyszerűen a nagyobb cégek maradnak, és ők hívnak meg több embert. Ezt csak kísérlettel lehet szétválasztani.
+Az utolsó bekezdés a legfontosabb. Ha a megmaradó ügyfelek több csapattagot hívnak meg, abból még nem következik, hogy a meghívásra ösztönzés megtartja az ügyfeleket. Lehet, hogy egyszerűen a nagyobb cégek maradnak, és ők hívnak meg több embert. Ezt csak kísérlettel lehet szétválasztani.
 
 ## 6. Árazás és csomagok
 

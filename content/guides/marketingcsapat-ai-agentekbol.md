@@ -1,32 +1,32 @@
 ---
-title: "Marketingcsapat AI-ügynökökből: szerepek, átadás, ellenőrzés"
-seo_title: "AI-ügynökök a marketingben: így építs csapatot"
-summary: "Kutató, szövegíró, lektor, elemző: így építs AI-ügynökökből marketingcsapatot közös márkakönyvvel, feladatlappal és egy végigvitt kampánypéldával."
+title: "Marketingcsapat AI agentekből: szerepek, átadás, ellenőrzés"
+seo_title: "AI agentek a marketingben: így építs csapatot"
+summary: "Kutató, szövegíró, lektor, elemző: így építs AI agentekből marketingcsapatot közös márkakönyvvel, feladatlappal és egy végigvitt kampánypéldával."
 date: "2026-11-21"
 updated: "2026-11-21"
 minutes: 14
 order: 51
 related: [ugyfelszolgalati-hangnem-utmutato, vevoi-velemenyek-elemzese, karacsonyi-kampany-kisvallalkozasnak, ab-teszt-terve-es-kiertekelese]
 ---
-Egy egész marketingcsapatot fel lehet építeni AI-ügynökökből, de nem úgy, ahogy a hirdetések ígérik. Nem dőlsz hátra, miközben a gépek kampányt visznek helyetted. Inkább olyan, mintha kapnál hat-hét nagyon gyors, fáradhatatlan gyakornokot: mindegyik ért valamihez, egyik sem dönt, és mindegyik munkáját át kell nézni. A marketingvezető te maradsz.
+Egy egész marketingcsapatot fel lehet építeni AI agentekből, de nem úgy, ahogy a hirdetések ígérik. Nem dőlsz hátra, miközben a gépek kampányt visznek helyetted. Inkább olyan, mintha kapnál hat-hét nagyon gyors, fáradhatatlan gyakornokot: mindegyik ért valamihez, egyik sem dönt, és mindegyik munkáját át kell nézni. A marketingvezető te maradsz.
 
-Ha ezt elfogadod, a nyereség óriási. Egy kis cégnél vagy egyszemélyes vállalkozásnál a kutatás, a szövegírás, a hirdetésváltozatok és a heti riport napokat visz el. Jól felállított ügynökcsapattal ebből órák lesznek, és a te időd arra jut, amire egy gép nem képes: dönteni, ízlést vinni a munkába és felelősséget vállalni.
+Ha ezt elfogadod, a nyereség óriási. Egy kis cégnél vagy egyszemélyes vállalkozásnál a kutatás, a szövegírás, a hirdetésváltozatok és a heti riport napokat visz el. Jól felállított agentcsapattal ebből órák lesznek, és a te időd arra jut, amire egy gép nem képes: dönteni, ízlést vinni a munkába és felelősséget vállalni.
 
-![Ábra: a marketingvezető feladatlapot ad a kutatónak, onnan a munka a stratégán, a szövegírón és a lektoron át visszakerül hozzá jóváhagyásra, majd a hirdetéskezelőhöz és az elemzőhöz; minden ügynök ugyanabból a márkakönyvből dolgozik](/assets/utmutatok/ai-marketingcsapat.svg "Minden ügynök ugyanabból a márkakönyvből dolgozik, és minden anyag nálad fut össze jóváhagyásra.")
+![Ábra: a marketingvezető feladatlapot ad a kutatónak, onnan a munka a stratégán, a szövegírón és a lektoron át visszakerül hozzá jóváhagyásra, majd a hirdetéskezelőhöz és az elemzőhöz; minden agent ugyanabból a márkakönyvből dolgozik](/assets/utmutatok/ai-marketingcsapat.svg "Minden agent ugyanabból a márkakönyvből dolgozik, és minden anyag nálad fut össze jóváhagyásra.")
 
-## Mit értünk itt ügynökön?
+## Mit nevezünk agentnek?
 
-Az „ügynök” szót sokféle dologra használják, ezért érdemes három szintet megkülönböztetni:
+Az „agent” szót sokféle dologra használják, ezért érdemes három szintet megkülönböztetni:
 
 1. **Szerepre szabott asszisztens.** Egy csevegő állandó utasításokkal és háttéranyaggal, amely mindig ugyanazt a szerepet tölti be. Ilyen a ChatGPT-ben egy projekt vagy egy egyedi GPT, a Claude-ban egy projekt vagy egy skill, a Geminiben egy Gem. Ez a legegyszerűbb, és a haszon nagy része már itt megvan.
-2. **Eszközt használó ügynök.** Böngészik, fájlokat olvas, dokumentumot készít, és összeköthető más alkalmazásokkal. Ilyen a ChatGPT ügynök módja, a Claude a csatlakoztatott alkalmazásokkal, vagy a Gemini kísérleti ügynöke.
+2. **Eszközt használó agent.** Böngészik, fájlokat olvas, dokumentumot készít, és összeköthető más alkalmazásokkal. Ilyen a ChatGPT agent módja, a Claude a csatlakoztatott alkalmazásokkal, vagy a Gemini kísérleti agentje.
 3. **Ütemezett folyamat.** Egy feladat, amely magától lefut megadott időben, például hétfő reggel. Mindhárom nagy csevegőben van ilyen a fizetős csomagokban: a ChatGPT-ben és a Claude-ban ütemezett feladatnak, a Geminiben ütemezett műveletnek hívják.
 
 A nevek és a pontos funkciók gyorsan változnak, és csomagonként eltérnek. Indulj az első szinttel: ha az működik, jöhet a többi.
 
 ## 1. lépés: A közös alap, a márkakönyv
 
-Mielőtt egyetlen ügynököt is beállítanál, írj meg egy dokumentumot, amelyből mindegyik dolgozni fog. Ez a márkakönyv. Enélkül minden ügynök a saját fejétől ír, és a csapatod hét különböző hangon fog beszélni.
+Mielőtt egyetlen agentet is beállítanál, írj meg egy dokumentumot, amelyből mindegyik dolgozni fog. Ez a márkakönyv. Enélkül minden agent a saját fejétől ír, és a csapatod hét különböző hangon fog beszélni.
 
 Mi legyen benne?
 
@@ -34,15 +34,15 @@ Mi legyen benne?
 - **Kinek szóltok:** a fő vevőcsoportok, a saját szavaikkal leírva. Ehhez a legjobb alapanyag a valódi vásárlói értékelés és az ügyfélszolgálati levél.
 - **Hangnem:** tegeztek vagy magáztok, mennyire vagytok lazák, milyen szavakat soha nem használtok.
 - **Termékek és árak:** a pontos, aktuális lista.
-- **Bizonyítható állítások:** amit igazolni tudtok (díj, vásárlói szám, garancia, szállítási idő). Az ügynökök csak ezeket állíthatják.
+- **Bizonyítható állítások:** amit igazolni tudtok (díj, vásárlói szám, garancia, szállítási idő). Az agentek csak ezeket állíthatják.
 - **Tilos:** amit soha nem írtok le, például versenytárs lejáratása, egészségre vonatkozó ígéret, „a legjobb Magyarországon”.
 
-A „bizonyítható állítások” lista a legfontosabb. Az AI szívesen ír olyat, hogy „több ezer elégedett vásárló”, akkor is, ha ilyet sosem mondtál neki. Ha a lista ott van, a lektor ügynök ehhez tudja mérni a szövegeket.
+A „bizonyítható állítások” lista a legfontosabb. Az AI szívesen ír olyat, hogy „több ezer elégedett vásárló”, akkor is, ha ilyet sosem mondtál neki. Ha a lista ott van, a lektor agent ehhez tudja mérni a szövegeket.
 
 Ha nincs időd megírni, kérdeztesd ki magad:
 
 ```prompt
-Segíts megírni a cégem márkakönyvét, amelyet AI-ügynökök fognak
+Segíts megírni a cégem márkakönyvét, amelyet AI agentek fognak
 használni. Kérdezz ki egyenként: egyszerre csak egy kérdést tegyél
 fel, és várd meg a válaszomat.
 
@@ -133,7 +133,7 @@ Az „és ne keress erőltetve” sor nem díszítés. Enélkül a lektor minden
 
 ## 4. lépés: Az átadás, ahol a csapatok elvéreznek
 
-Az ügynökcsapatok ott romlanak el, ahol az emberi csapatok is: az átadásnál. A kutató mást ért „célcsoporton”, mint a szövegíró, a szövegíró nem tudja, hogy az akció csak december 15-ig tart, és már kész is a baj. Ezért minden munka egy feladatlappal indul, és minden ügynök ugyanazt a formát kapja.
+Az agentekből álló csapatok ott romlanak el, ahol az emberi csapatok is: az átadásnál. A kutató mást ért „célcsoporton”, mint a szövegíró, a szövegíró nem tudja, hogy az akció csak december 15-ig tart, és már kész is a baj. Ezért minden munka egy feladatlappal indul, és minden agent ugyanazt a formát kapja.
 
 ```prompt
 FELADATLAP
@@ -147,7 +147,7 @@ Mérőszám: [MIBŐL LÁTJUK, HOGY BEVÁLT]
 Mellékletek: [MILYEN ANYAGOT KAP MELLÉ]
 ```
 
-A feladatlapot te töltöd ki, minden kampány elején egyszer. Öt perc, és utána minden ügynök ugyanabból dolgozik.
+A feladatlapot te töltöd ki, minden kampány elején egyszer. Öt perc, és utána minden agent ugyanabból dolgozik.
 
 ## 5. lépés: Egy kampány végigfuttatva
 
@@ -180,7 +180,7 @@ A karácsonyi kampány egészének megtervezéséhez a [karácsonyi kampány kis
 
 ## 6. lépés: Mit automatizálj, és mit ne?
 
-Ha a csapat bevált, csábító mindent ütemezni. Egy egyszerű szabály segít: **az ügynök javasol, az ember élesít.**
+Ha a csapat bevált, csábító mindent ütemezni. Egy egyszerű szabály segít: **az agent javasol, az ember élesít.**
 
 | Nyugodtan ütemezheted | Mindig ember csinálja |
 |---|---|
@@ -201,7 +201,7 @@ Négy hét után nézd meg:
 - **Melyik hibát találja meg a lektor újra és újra?** Ha mindig ugyanazt, akkor nem a szöveget kell javítani, hanem a szövegíró utasítását vagy a márkakönyvet.
 - **Jobbak lettek-e az eredmények**, vagy csak több anyag készül?
 
-Az utolsó kérdés a legfontosabb. Az ügynökcsapat könnyen gyárt sok közepes anyagot. Ha a több anyag nem hoz több eladást, kevesebbet csinálj, de jobban.
+Az utolsó kérdés a legfontosabb. Egy agentekből álló csapat könnyen gyárt sok közepes anyagot. Ha a több anyag nem hoz több eladást, kevesebbet csinálj, de jobban.
 
 A szerepek utasításait tartsd rendben egy helyen, verzióval, hogy lásd, mi változott. Ebben a [saját promptkönyvtár építése](/utmutatok/sajat-promptkonyvtar-epitese/) útmutató segít.
 
@@ -210,6 +210,6 @@ A szerepek utasításait tartsd rendben egy helyen, verzióval, hogy lásd, mi v
 - **Vásárlói adat ne kerüljön a csevegőbe név szerint.** Értékelést, levelet, CRM-exportot csak név, e-mail-cím és telefonszám nélkül másolj be, és nézd meg a céges fiók adatkezelési beállításait. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **A reklámállításokért te felelsz, nem az AI.** Ha egy hirdetés valótlant vagy félrevezetőt állít, azért a cég felel. Ezért kell a bizonyítható állítások listája és a lektor.
 - **Az AI-tartalom jelölése.** Az EU AI-rendeletének átláthatósági szabályai 2026. augusztus 2. óta alkalmazandók: ha valósághűnek tűnő képet vagy videót készítesz AI-jal, vagy egy AI-csevegő beszél az ügyfeleiddel, azt jelezni kell. A hirdetési platformoknak is vannak saját jelölési szabályaik. A képekről az [AI-képek a marketingben](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/) útmutató szól. Ez nem jogi tanácsadás, konkrét esetben kérdezz meg szakembert.
-- **Hirdetési fiókhoz és jelszóhoz ne adj hozzáférést.** Az ügynök ne tudjon pénzt költeni. A beállítást te végezd el a kész terv alapján.
-- **A márkakönyv élő dokumentum.** Ha változik egy ár vagy egy szabály, egy helyen írd át, és minden ügynök azt fogja használni.
+- **Hirdetési fiókhoz és jelszóhoz ne adj hozzáférést.** Az agent ne tudjon pénzt költeni. A beállítást te végezd el a kész terv alapján.
+- **A márkakönyv élő dokumentum.** Ha változik egy ár vagy egy szabály, egy helyen írd át, és minden agent azt fogja használni.
 - **Kicsiben kezdd.** Szövegíró és lektor, egy kampányon. Ha működik, jöhet a kutató, aztán a többi.

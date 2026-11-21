@@ -47,7 +47,7 @@ example_output: |
 
   **Csevegőbe:** Megvan a rendelésed! Ha raktáron van, 3-5 munkanapon belül nálad lesz.
 why: |
-  A sablonok azért ridegek, mert hivatali nyelven íródtak, pedig az ügyfél hétköznapi választ vár. A „ne tegyél bele új ígéretet" szabály kulcsfontosságú: a modell hajlamos bocsánatot kérni és kárpótlást felajánlani, amit a cégnek aztán tartania kellene.
+  A sablonok azért ridegek, mert hivatali nyelven íródtak, pedig az ügyfél hétköznapi választ vár. A „ne tegyél bele új ígéretet" szabály a legfontosabb: a modell hajlamos bocsánatot kérni és kárpótlást felajánlani, amit a cégnek aztán tartania kellene.
 pitfalls:
   - "A jogilag kötött szövegeket (ÁSZF-hivatkozás, elállási tájékoztató) ne írasd át; azokat hagyd változatlanul."
   - "Az átírt sablont élesítés előtt olvassa el valaki, aki a folyamatot ismeri."

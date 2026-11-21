@@ -16,8 +16,8 @@ features:
   text: A ChatGPT keresni tud a leveleid között, összefoglalja a postaládát, megnézi a napirendedet és módosítja a naptárbejegyzéseket.
 - name: Fiókváltás (október 30.)
   text: Egyszerre két fiókba lehetsz bejelentkezve a telefonon, és a Beállításokban válthatsz köztük. Mindkettő megtartja a saját beszélgetéseit, memóriáját és előfizetését.
-- name: Üzenet az ügynöknek (béta)
-  text: Az Egyesült Államokban a Pro előfizetők SMS-jellegű üzenetben is írhatnak a ChatGPT ügynökének. Ez Magyarországon nem érhető el.
+- name: Üzenet az agentnek (béta)
+  text: Az Egyesült Államokban a Pro előfizetők SMS-jellegű üzenetben is írhatnak a ChatGPT agentjének. Ez Magyarországon nem érhető el.
 sources:
 - title: ChatGPT Release Notes (OpenAI Help Center)
   url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes

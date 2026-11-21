@@ -98,7 +98,7 @@ A Google a hirdetések és a mérés során jellemzően az IP-címedet, a megnyi
 
 A promptoknál található „Megnyitás” gombok a kitöltött szöveget átadják a kiválasztott szolgáltatásnak (például a ChatGPT-nek, a Claude-nak vagy a Gemininek).
 
-**Hogyan történik az átadás?** A ChatGPT és a Claude esetében a szöveg a megnyitott link részeként jut el a szolgáltatóhoz. Ez azt jelenti, hogy a prompt a szolgáltató kiszolgálójának naplójában és a saját böngésződ előzményei között is megjelenhet. A mi szerverünkhöz a szöveg ilyenkor sem kerül el. Hosszabb promptnál, valamint a Gemininél az oldal a szöveget a vágólapra másolja, és te illeszted be az új lapon. Ha nem szeretnéd, hogy a szöveg a linkbe kerüljön, használd a „Másolás” gombot, és nyisd meg az eszközt külön.
+**Hogyan történik az átadás?** A ChatGPT és a Claude esetében a szöveg a megnyitott link részeként jut el a szolgáltatóhoz, így a prompt a szolgáltató kiszolgálójának naplójában és a saját böngésződ előzményei között is megjelenhet. A mi szerverünkhöz a szöveg ilyenkor sem kerül el. Hosszabb promptnál, valamint a Gemininél az oldal a szöveget a vágólapra másolja, és te illeszted be az új lapon. Ha nem szeretnéd, hogy a szöveg a linkbe kerüljön, használd a „Másolás” gombot, és nyisd meg az eszközt külön.
 
 Az átadástól kezdve az adott szolgáltató saját adatkezelési szabályai érvényesek, amelyekre nincs ráhatásunk. A szolgáltatók a beállításaidtól és az előfizetésedtől függően a beírt szöveget a modelljeik fejlesztésére is felhasználhatják; ezt a saját fiókodban tudod szabályozni. A tájékoztatóik:
 

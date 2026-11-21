@@ -45,4 +45,4 @@ Az adattisztítás logikája bármelyik csevegővel követhető. Az [adattisztí
 
 ## Érdemes követni: Autopilot
 
-A csomag legnagyobb ígérete az Autopilot, egy folyamatosan futó személyes ügynök. Egyelőre csak a korai hozzáférésű programban próbálható ki, szélesebb megjelenésre nincs dátum.
+A csomag legnagyobb ígérete az Autopilot, egy folyamatosan futó személyes agent. Egyelőre csak a korai hozzáférésű programban próbálható ki, szélesebb megjelenésre nincs dátum.

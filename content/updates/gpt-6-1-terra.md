@@ -32,7 +32,7 @@ Kiadta a GPT-6.1 Terrát október 26-án az OpenAI. A középkategóriás modell
 
 ## Hová illik a Terra?
 
-Az OpenAI modelljei három méretben jönnek, a Terra a középső. A legtöbb hétköznapi és irodai feladatra ez a kategória való: elég okos, és közben gyors. Az újdonság lényege, hogy a modell jobban „lát”: képernyőképet, űrlapot, rajzot pontosabban értelmez, és ügynökként megbízhatóbban kattint végig egy folyamatot.
+Az OpenAI modelljei három méretben jönnek, a Terra a középső. A legtöbb hétköznapi és irodai feladatra ez a kategória való: elég okos, és közben gyors. Az újdonság lényege, hogy a modell jobban „lát”: képernyőképet, űrlapot, rajzot pontosabban értelmez, és agentként megbízhatóbban kattint végig egy folyamatot.
 
 Fizető ChatGPT-felhasználóként a Work felületen találkozhatsz vele. Ha csak csevegsz és nem bízol rá többlépéses feladatot, a különbséget alig fogod érezni.
 
@@ -42,6 +42,6 @@ Mert az olcsóbb modell több helyre kerül be. Azok az alkalmazások, amelyek a
 
 ## Mire figyelj, ha az AI kattint helyetted?
 
-A sajtóbeszámolók megjegyzik, hogy a nagyobb képesség mellett a biztonsági oldalon is maradtak kérdések. Amikor egy ügynök a te nevedben kezel alkalmazásokat, érdemes szűkre szabni, mihez fér hozzá, és a visszavonhatatlan lépéseknél (küldés, törlés, fizetés) megtartani a jóváhagyást magadnak.
+A sajtóbeszámolók megjegyzik, hogy a nagyobb képesség mellett a biztonsági oldalon is maradtak kérdések. Amikor egy agent a te nevedben kezel alkalmazásokat, érdemes szűkre szabni, mihez fér hozzá, és a visszavonhatatlan lépéseknél (küldés, törlés, fizetés) megtartani a jóváhagyást magadnak.
 
 A feladatot előbb tervezd meg szövegben: az [automatizálás megtervezése](/promptok/automatizalas-megtervezese/) prompt lépésekre bontja, mit bízhatsz gépre és mit nem.

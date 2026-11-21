@@ -10,7 +10,7 @@ Magyar nyelvű, statikus Eleventy-oldal AI-promptokkal, hírekkel, útmutatókka
 ## Minden élesítés előtt kötelező
 
 ```
-rm -rf _site && npx eleventy --quiet && node lib/og.js && node lib/check.js && node lib/dupcheck.js
+rm -rf _site && npx eleventy --quiet && node lib/og.js && node lib/check.js && node lib/dupcheck.js && node lib/szohasznalat.js
 ```
 
 Dizájn-, sablon- vagy CSS-módosításnál ezen felül, helyi szerverrel (`python3 -m http.server 8765 -d _site`): `python3 lib/layoutcheck.py`. Ez 360 és 1920 px között hét szélességen nézi a fő oldaltípusokat (kilógás, szótagonként törő vagy kilógó cím), és csak 0 hibával mehet ki.
@@ -59,6 +59,18 @@ Ha nincs olyan anyag, amely megüti a szintet, nem megy ki semmi. Töltelék, á
 - `seo_title`: legfeljebb 55 karakter, a keresett kifejezéssel az elején. `summary`: 110 és 160 karakter között, teljes mondatokkal.
 - A „Magyarul, ingyen, regisztráció nélkül” szöveg sehol nem szerepelhet.
 - Jogi, pénzügyi és egészségügyi témánál jelezni kell, hogy a szöveg nem tanácsadás.
+
+### Szóhasználat (kötelező)
+
+A szakkifejezésnél azt a szót használd, amit a magyar felhasználók ténylegesen mondanak és keresnek, akkor is, ha angol. Erőltetett magyar megfelelőt ne gyárts. Új, itt nem szereplő szakkifejezésnél előbb kérdezd meg a tulajdonost.
+
+- **AI agent, agent** (nem „ügynök”), magyar ragokkal: agentek, agentet, agentből, agentje. Melléknévként: agentikus. A ChatGPT funkciója: agent mód.
+- **chatbot** (nem „csevegőrobot”)
+- **LLM**, első említésnél: nagy nyelvi modell
+- **system prompt**, **few-shot prompting**, **chain of thought**, **RAG**, **knowledge cutoff**, **temperature**: angolul, első említésnél egy rövid magyar magyarázattal
+- Maradhat magyarul, mert így használják: prompt, token, hallucináció, kontextusablak, finomhangolás, képgenerátor, képarány, negatív prompt
+
+A `lib/szohasznalat.js` a tiltott szavakat és az ismert gépies fordulatokat kiszűri; hiba esetén semmi nem mehet ki.
 
 ### Íráskor szem előtt tartani (nem merev szabályok)
 

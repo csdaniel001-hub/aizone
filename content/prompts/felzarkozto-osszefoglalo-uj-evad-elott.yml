@@ -54,7 +54,7 @@ example_output: |
 why: |
   A „meddig láttam” mező szabja meg a spoilerhatárt, a saját emlékeid pedig segítenek a modellnek, hogy ne a nulláról magyarázzon. A szereplőnkénti szerkezet gyorsan áttekinthető.
 
-  A bizonytalanság jelölése kulcsfontosságú: a modell részletekben tévedhet, és egy kitalált jelenet rosszabb, mint egy kihagyott.
+  A bizonytalanság jelölése a legfontosabb: a modell részletekben tévedhet, és egy kitalált jelenet rosszabb, mint egy kihagyott.
 pitfalls:
 - 'A modell néha összekeveri az évadokat. Ha valami ismeretlennek tűnik, kérdezz rá: „ez melyik részben volt?”.'
 - Nagyon friss sorozatoknál az előző évadot sem biztos, hogy ismeri. Ilyenkor a hivatalos összefoglaló biztosabb.

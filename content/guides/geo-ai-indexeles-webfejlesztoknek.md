@@ -76,7 +76,7 @@ Mire figyelj közben:
 
 A robots.txt csak kérés. A CDN vagy a tűzfal viszont még a szervered előtt megállítja a kérést, és ilyenkor hiába engedsz meg valamit a fájlban. A Google útmutatója is külön kiemeli, hogy a feltérképezést a CDN és a tárhely sem akadályozhatja.
 
-Konkrét példa a Cloudflare: 2026. szeptember 15-től az új domaineknél és az ingyenes csomagoknál alapból tiltja a tanító és az ügynök típusú robotokat azokon az oldalakon, ahol hirdetés fut. A Help Net Security beszámolója szerint ha a tanító robotokat tiltod, a több szerepet ellátó robotok (például a Googlebot, az Applebot és a Bingbot) is fennakadhatnak. Ezt a beállítást egyszer, tudatosan érdemes átnézni.
+Konkrét példa a Cloudflare: 2026. szeptember 15-től az új domaineknél és az ingyenes csomagoknál alapból tiltja a tanító és az agent típusú robotokat azokon az oldalakon, ahol hirdetés fut. A Help Net Security beszámolója szerint ha a tanító robotokat tiltod, a több szerepet ellátó robotok (például a Googlebot, az Applebot és a Bingbot) is fennakadhatnak. Ezt a beállítást egyszer, tudatosan érdemes átnézni.
 
 Az ellenőrzéshez a hálózaton át kérd le a fájlt, ne a szerveren lévő példányt nézd. Előfordulhat, hogy a CDN menet közben módosítja:
 

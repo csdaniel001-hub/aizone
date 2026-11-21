@@ -14,7 +14,7 @@ features:
   - name: Copilot Code
     text: "Szöveges leírásból irányítópultot, nyilvántartót vagy kisebb alkalmazást épít. A kész alkalmazás a cég saját, védett környezetében fut, és az informatikusok a Microsoft 365 felügyeleti központból kezelik. A Microsoft decemberre ígéri az általános elérhetőséget."
   - name: Workspaces és Autopilot
-    text: "A Workspaces közös tér egy csapatnak, a munkájának és a Copilotnak, a korábbi Copilot Notebooks utódja. Az Autopilot saját azonosítóval és memóriával dolgozó, folyamatosan futó ügynök, amelyet a Teamsben meg is lehet szólítani. Mindkettő csak a Frontier programban érhető el."
+    text: "A Workspaces közös tér egy csapatnak, a munkájának és a Copilotnak, a korábbi Copilot Notebooks utódja. Az Autopilot saját azonosítóval és memóriával dolgozó, folyamatosan futó agent, amelyet a Teamsben meg is lehet szólítani. Mindkettő csak a Frontier programban érhető el."
   - name: Fájlrendezés és hibakeresés a Windowsban
     text: "Előzetes változatban a Windows Copilotja szöveges kérésre megkeresi, rendezi, áthelyezi, másolja vagy átnevezi a fájlokat, és a rendszer diagnosztikai adataiból megmagyarázza egy hiba valószínű okát. A funkciót a beállításokban neked kell bekapcsolnod."
 sources:

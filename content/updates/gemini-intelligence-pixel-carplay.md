@@ -32,7 +32,7 @@ Több telefonra is eljuttatta a Google a Gemini Intelligence funkcióit. A Gemin
 
 A Google közleménye nem sorolja fel a támogatott nyelveket, csak annyit ír, hogy a funkciók országonként és nyelvenként eltérnek. Magyar nyelvű működésről nem találtunk megerősítést, ezért ne erre alapozz telefonvásárlást. A feladatautomatizálás új országai között Magyarország nincs ott.
 
-Ami érdekes, az a váltás. Eddig a telefonos asszisztens válaszolt, most kattint is helyetted: megnyitja az alkalmazást, kitölti a rendelést, és a végén neked kell jóváhagynod. Ez ugyanaz az ügynöki működés, amiről a [ChatGPT Wallet](/ai-ujdonsagok/chatgpt-wallet/) híre is szólt, csak a zsebedben.
+Ami érdekes, az a váltás. Eddig a telefonos asszisztens válaszolt, most kattint is helyetted: megnyitja az alkalmazást, kitölti a rendelést, és a végén neked kell jóváhagynod. Ez ugyanaz az agentikus működés, amiről a [ChatGPT Wallet](/ai-ujdonsagok/chatgpt-wallet/) híre is szólt, csak a zsebedben.
 
 ## Mit tanulj belőle már most?
 

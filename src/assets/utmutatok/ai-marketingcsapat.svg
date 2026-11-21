@@ -34,7 +34,7 @@
 <line x1="340" y1="532" x2="302" y2="532" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
 <path d="M60 532H30V82H58" fill="none" stroke="#666A77" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
 <text x="22" y="307" transform="rotate(-90 22 307)" text-anchor="middle" font-size="14" fill="#666A77">tanulságok a következő feladatlapba</text>
-<text x="320" y="622" text-anchor="middle" font-size="15" fill="#666A77">Minden ügynök ebből dolgozik</text>
+<text x="320" y="622" text-anchor="middle" font-size="15" fill="#666A77">Minden agent ebből dolgozik</text>
 <rect x="60" y="640" width="520" height="90" fill="#FFFFFF" stroke="#141417" stroke-width="2"/><rect x="60" y="640" width="8" height="90" fill="#EC5800"/>
 <text x="320" y="676" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Márkakönyv</text>
 <text x="320" y="704" text-anchor="middle" font-size="15" fill="#666A77">hangnem, termékek, bizonyítható állítások, tiltások</text>

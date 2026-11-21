@@ -43,7 +43,7 @@ Sok hasonló eszköz átveszi az egeret, így amíg dolgozik, a gépet nem tudod
 
 A Google szerint a funkció angolul, az Egyesült Államokban indul, 18 év feletti, személyes fiókkal rendelkező Google AI Plus, Pro és Ultra előfizetőknek. Apple szilíciumos Mac és legalább macOS Sequoia 15.0 kell hozzá. Arról, hogy mikor és milyen nyelveken bővül, a bejelentés nem szól. Magyar felhasználóként tehát egyelőre csak figyelni tudod.
 
-Közben az irány egyértelmű: a nagy asszisztensek a válaszadástól a feladatok elvégzése felé mozdulnak. A Microsoft Copilotja és az OpenAI ügynökei is hasonló irányba mennek, így érdemes most átgondolni, mely munkáidat bíznád rá szívesen egy ilyen eszközre, és melyeket nem.
+Közben az irány egyértelmű: a nagy asszisztensek a válaszadástól a feladatok elvégzése felé mozdulnak. A Microsoft Copilotja és az OpenAI agentjei is hasonló irányba mennek, így érdemes most átgondolni, mely munkáidat bíznád rá szívesen egy ilyen eszközre, és melyeket nem.
 
 ## Mire figyelj?
 

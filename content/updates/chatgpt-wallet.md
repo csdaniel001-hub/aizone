@@ -1,16 +1,16 @@
 ---
-title: "Fizetni is tud mostantól a ChatGPT ügynöke"
+title: "Fizetni is tud mostantól a ChatGPT agentje"
 seo_title: "ChatGPT Wallet: mit tud, és kinek érhető el?"
 date: "2026-11-13"
 vendor: OpenAI
 tool: chatgpt
-summary: "Az OpenAI elindította a ChatGPT Walletet: az ügynök segít kiválasztani a terméket, és a jóváhagyásod után ki is fizeti. Egyelőre szűk amerikai körben érhető el."
+summary: "Az OpenAI elindította a ChatGPT Walletet: az agent segít kiválasztani a terméket, és a jóváhagyásod után ki is fizeti. Egyelőre szűk amerikai körben érhető el."
 availability: "Szűk amerikai körben; Magyarországról nem érhető el."
 related: [termekleiras-webshopba, gyik-blokk-valodi-kerdesekbol, vevoi-velemenyek-elemzese]
 updated: "2026-11-15"
 features:
   - name: Vásárlás a beszélgetésből
-    text: "A ChatGPT ügynöke (az OpenAI elnevezésével: dot) segít dönteni, majd a nevedben le is zárja a vásárlást. Ehhez előbb fel kell venned egy bankkártyát a Walletbe."
+    text: "A ChatGPT agentje (az OpenAI elnevezésével: dot) segít dönteni, majd a nevedben le is zárja a vásárlást. Ehhez előbb fel kell venned egy bankkártyát a Walletbe."
   - name: Minden fizetést te hagysz jóvá
     text: "A vásárlás előtt látod a kereskedőt, a tételeket és a végösszeget, és biometrikus azonosítással (például arcfelismeréssel vagy ujjlenyomattal) engedélyezed."
   - name: Szűk indulás
@@ -23,7 +23,7 @@ sources:
   - title: "ChatGPT frissítések, 2026. november (Releasebot)"
     url: "https://releasebot.io/updates/openai/chatgpt"
 ---
-Elindította a ChatGPT Walletet az OpenAI: az ügynök segít kiválasztani a terméket, és a felhasználó jóváhagyása után ki is fizeti. A szolgáltatás egyelőre szűk amerikai körben érhető el, Magyarországról nem.
+Elindította a ChatGPT Walletet az OpenAI: az agent segít kiválasztani a terméket, és a felhasználó jóváhagyása után ki is fizeti. A szolgáltatás egyelőre szűk amerikai körben érhető el, Magyarországról nem.
 
 ## Itthon egyelőre nem elérhető
 
@@ -36,9 +36,9 @@ Ha webshopod van, érdemes figyelni az irányt: egyre több vásárlás indulhat
 Nem kell megvárnod, amíg a funkció ideér. Ugyanaz a munka a hagyományos keresőben is megtérül.
 
 1. **Írd ki, amit a vevő kérdezne.** Méret, anyag, kompatibilitás, szállítási idő, visszaküldés. Amit csak képen mutatsz meg, azt egy AI nem olvassa ki megbízhatóan. A szöveghez a [termékleírás webshopba](/promptok/termekleiras-webshopba/) prompt ad szerkezetet.
-2. **Az ár és a készlet mindenhol ugyanaz legyen.** Ha a termékoldal, a termékfeed és a kosár mást mond, egy ügynök vagy rossz ajánlatot ad, vagy kihagy.
+2. **Az ár és a készlet mindenhol ugyanaz legyen.** Ha a termékoldal, a termékfeed és a kosár mást mond, egy agent vagy rossz ajánlatot ad, vagy kihagy.
 3. **Gyűjts valódi véleményeket.** Az ajánlások a vásárlói tapasztalatokra támaszkodnak, a kitalált dicséret pedig hamar kibukik.
 
 ## Vásárlóként: jóváhagyni továbbra is neked kell
 
-Az ügynöki fizetés lényege, hogy a végső gombot te nyomod meg. Amikor egy ilyen eszköz ideér, a jóváhagyás előtt mindig nézd meg a végösszeget, a szállítási címet és azt, hogy előfizetést vagy egyszeri vásárlást indítasz-e. A Google hasonló irányba indult a telefonokon: [Gemini Intelligence](/ai-ujdonsagok/gemini-intelligence-pixel-carplay/).
+Az agentikus fizetés lényege, hogy a végső gombot te nyomod meg. Amikor egy ilyen eszköz ideér, a jóváhagyás előtt mindig nézd meg a végösszeget, a szállítási címet és azt, hogy előfizetést vagy egyszeri vásárlást indítasz-e. A Google hasonló irányba indult a telefonokon: [Gemini Intelligence](/ai-ujdonsagok/gemini-intelligence-pixel-carplay/).

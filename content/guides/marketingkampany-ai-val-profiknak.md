@@ -137,7 +137,7 @@ Itt a kampány eredménye változatonként és vevőcsoportonként: [TÁBLÁZAT]
 Ne magyarázz meg olyan különbséget, amely a véletlen műve is lehet.
 ```
 
-Az utolsó mondat itt is kulcsfontosságú. Az AI szívesen gyárt magyarázatot minden számhoz, a kis mintából adódó különbségekhez is. A jó kiértékelés azt is kimondja, amit nem tudunk.
+Itt is az utolsó mondat a legfontosabb. Az AI szívesen gyárt magyarázatot minden számhoz, a kis mintából adódó különbségekhez is. A jó kiértékelés azt is kimondja, amit nem tudunk.
 
 ## 8. Ami a profikat megkülönbözteti
 

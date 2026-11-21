@@ -39,7 +39,7 @@ A funkciót az oldalsávban, a Space menüpont alatt találod, a korábbi Librar
 
 Itt a legnagyobb a korlát. A megosztott oldalt vagy bemutatót csak az nyithatja meg, akinek van rá engedélye, és Plus, Pro, Business vagy Enterprise fiókkal, Space-hozzáféréssel lép be. Ingyenes fiókkal nem lehet megnézni, nyilvános linket pedig nem lehet készíteni. Ha tehát egy ügyfélnek vagy egy ingyenes ChatGPT-t használó kollégának küldenéd, ő nem fogja tudni megnyitni.
 
-Ha van saját ChatGPT-ügynököd (az OpenAI ezeket dotnak hívja), a kiadási jegyzet szerint azt is meghívhatod közreműködőnek. Hogy ez Magyarországon működik-e, a bejegyzés nem részletezi.
+Ha van saját ChatGPT-agented (az OpenAI ezeket dotnak hívja), a kiadási jegyzet szerint azt is meghívhatod közreműködőnek. Hogy ez Magyarországon működik-e, a bejegyzés nem részletezi.
 
 ## Magyarországon is érkezik
 

@@ -44,7 +44,7 @@ Egy mondatnyi kérésből teljes programot rak össze: melyik nap hová menj, mi
 ## Mire figyelj?
 
 - **A nyelv kérdése nyitott.** A források nem sorolják fel a támogatott nyelveket, így az sem biztos, hogy magyarul is kérdezhetsz.
-- **A telefonáló ügynök nálunk még nem él.** Az időpontkeresés és a hívás amerikai funkció, európai dátumot a Google nem közölt.
+- **A telefonáló agent nálunk még nem él.** Az időpontkeresés és a hívás amerikai funkció, európai dátumot a Google nem közölt.
 - **A nyitvatartást ellenőrizd.** Ünnepek körül a térképes adatok gyakran pontatlanok. Ha egy megállón múlik a nap, nézd meg a hely saját oldalát is.
 - **Az AI terve javaslat, nem menetrend.** A menetidőket és a távolságokat érdemes józan ésszel átnézni, mielőtt elindulsz.
 

@@ -15,7 +15,7 @@ features:
     text: "A Google közlése szerint az alaptalan állítások aránya a korábbi ötödére csökkent. Ez gyártói adat, független mérés még kevés van róla."
   - name: Ott van, ahol eddig is dolgoztál
     text: "Nem új alkalmazás: a modell a Gemini appban és a Google keresőben kezdett megjelenni. Az ingyenes felhasználóknál a rendszer a kérdés alapján, automatikusan választ modellt."
-  - name: Erősebb programozásban és ügynöki feladatokban
+  - name: Erősebb programozásban és agentikus feladatokban
     text: "A kiadás fő üzenete a fejlesztőknek szól: gyorsabb és megbízhatóbb több lépésből álló, automatizált feladatoknál."
 sources:
   - title: "Google Gemini modellek: adatok és megjelenési dátumok (NHIMG)"
