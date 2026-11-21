@@ -2870,7 +2870,7 @@ main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec
 .guide .g-note li{color:#D6D7DD}.guide .g-note strong,.guide .g-note a{color:#fff}
 
 /* „Most felkapott” slider a főoldal tetején */
-.hot{position:relative;margin:0 calc(-1*clamp(1rem,2.4vw,2rem)) 2.4rem;padding:0 clamp(1rem,2.4vw,2rem) 1.2rem clamp(3.6rem,5vw,4.6rem);background:#141417;color:#fff}
+.hot{position:relative;margin:-1.6rem calc(-1*clamp(1rem,2.4vw,2rem)) 2.4rem;padding:0 clamp(1rem,2.4vw,2rem) 1.2rem clamp(3.6rem,5vw,4.6rem);background:#141417;color:#fff}
 .hot::before{content:"Most felkapott";position:absolute;left:0;top:0;bottom:0;width:2.6rem;display:flex;align-items:center;justify-content:center;background:#EC5800;color:#141417;writing-mode:vertical-rl;transform:rotate(180deg);font:700 .7rem/1 var(--mono,ui-monospace,monospace);letter-spacing:.14em;text-transform:uppercase}
 .hot-head{display:flex;align-items:center;gap:1.2rem;padding:1.1rem 0 .9rem;border-bottom:1px solid #2E2F36}
 .hot-tab{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#8D8F9B;white-space:nowrap}.hot-tab b{color:#EC5800;font-weight:700}
