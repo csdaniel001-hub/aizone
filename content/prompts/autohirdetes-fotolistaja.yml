@@ -1,0 +1,73 @@
+title: Fotólista és képsorrend autóhirdetéshez
+seo_title: 'Autóhirdetés fotói: lista és sorrend'
+summary: A hirdetés első képei döntik el, rákattintanak-e. Kapsz egy fotólistát, képsorrendet és gyakorlati tanácsokat helyszínhez, fényhez és előkészítéshez.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autóhirdetés
+- fotózás
+- használt autó
+- hirdetés
+- értékesítés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megtervezni a fotókat egy autóhirdetéshez.
+
+  Az autó: [AUTÓ]
+  Hol és mivel fotózom (telefon, fényképezőgép, telephely, utca): [KÖRÜLMÉNYEK]
+  Mi az, amit ki kell emelni, és van-e hiba, amit őszintén meg kell mutatni: [KIEMELÉS]
+
+  Kérem:
+  1. Fotólistát 15-20 képpel, a hirdetésben megjelenő sorrendben.
+  2. Minden képhez: szög, magasság, mi legyen a képen, mire figyeljek.
+  3. Tanácsokat a helyszínhez és a fényhez.
+  4. Előkészítési ellenőrzőlistát fotózás előtt.
+
+  A rendszámot a fotókon ki kell takarni vagy el kell kerülni, ezt jelezd ott, ahol látszana.
+example_input:
+- field: AUTÓ
+  value: Fekete Volkswagen Golf, 2017, bőrülésekkel, panorámatetővel.
+- field: KÖRÜLMÉNYEK
+  value: Telefonnal, a kereskedés udvarán, ahol sok más autó is áll.
+- field: KIEMELÉS
+  value: A panorámatető és a bőrbelső. A bal hátsó ajtón van egy kisebb horpadás.
+example_tool: Claude
+example_output: |
+  **Fotólista sorrendben**
+  1. Elölnézet háromnegyedes szögből, bal elölről, kb. derékmagasságból. Ez a borítókép. Rendszámot takard ki.
+  2. Hátulnézet háromnegyedesen, jobb hátulról. Rendszám kitakarva.
+  3. Oldalnézet teljesen oldalról.
+  4. A panorámatető belülről, nyitott rolóval, felfelé fotózva.
+  5. A műszerfal és a középkonzol a vezetőülés mögül.
+  6. A bőr első ülések a nyitott ajtón át.
+  7. A hátsó üléssor.
+  8. [...]
+  15. **A horpadás a bal hátsó ajtón**, közelről és egy kicsit távolabbról is, hogy lehessen látni a méretét.
+  16. A szervizkönyv és a kulcsok.
+
+  **Helyszín és fény**
+  - Fekete autónál a tükröződés a legnagyobb gond. A borús idő vagy az árnyékos rész jobb, mint a tűző nap.
+  - Állj úgy, hogy a háttérben ne legyen másik autó. Ha az udvar zsúfolt, keress egy szabad sarkot, vagy fotózz közelebbről, hogy a háttér kimaradjon.
+  - Telefonnál ne használd a digitális zoomot, inkább menj közelebb.
+
+  **Előkészítés**
+  - [ ] kívül-belül tisztítás, a fekete fényezésen ne maradjon vízfolt
+  - [ ] személyes tárgyak eltávolítása
+  - [ ] kerekek egyenesbe állítva
+  - [ ] [...]
+why: |
+  A sorrend azért fontos, mert a legtöbb érdeklődő csak az első három-négy képet nézi meg alaposan, a többit átlapozza. A kiemelések és a hiba külön megadása miatt az erősségek elöl, a hiba pedig őszintén, de jó helyen jelenik meg.
+
+  A rendszám kitakarása adatvédelmi és biztonsági okból is fontos, ezért kérdezi rá a prompt képenként.
+pitfalls:
+- A hibát ne rejtsd el a fotókon. Ha a vevő a helyszínen veszi észre, az egész hirdetés hitelét veszti.
+- 'Szűrőket és erős utómunkát ne használj: a színeknek a valóságot kell mutatniuk.'
+follow_ups:
+- Írj hirdetésszöveget a fotók mellé.
+- Milyen rövid videót érdemes még felvenni az autóról?

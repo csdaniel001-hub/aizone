@@ -1,0 +1,73 @@
+title: Autóátadás forgatókönyve az új tulajdonosnak
+seo_title: Autóátadás forgatókönyve kereskedőknek
+summary: Az átadás az a pillanat, amire a vevő emlékezni fog. Kapsz egy időre bontott forgatókönyvet, ellenőrzőlistát és egy követő üzenetet.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- autóátadás
+- vevőélmény
+- kereskedés
+- forgatókönyv
+- értékesítés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts forgatókönyvet egy autó átadásához az új tulajdonosnak.
+
+  Az autó és a felszereltség, amit érdemes megmutatni: [AUTÓ]
+  A vevő (tapasztalat, kivel jön, mi volt fontos neki a vásárlásnál): [VEVŐ]
+  Mennyi idő van rá: [IDŐ]
+
+  Kérem:
+  1. Időre bontott menetrendet: fogadás, papírok, bemutatás az autóban, próbakör vagy beállítások, búcsú.
+  2. Mit mutassak meg a vevő igényei alapján, és mit hagyjak egy későbbi alkalomra, hogy ne legyen túl sok.
+  3. Ellenőrzőlistát az átadás előttre (tisztaság, tankolás vagy töltöttség, dokumentumok, kulcsok).
+  4. Egy rövid követő üzenetet 2-3 nappal az átadás utánra.
+
+  Garanciáról, szervizintervallumról vagy árról ne írj konkrétumot, azt a márka és a szerződés határozza meg. Ezeknél hagyj helyet, amit én töltök ki.
+example_input:
+- field: AUTÓ
+  value: Új Škoda Enyaq, elektromos, hőszivattyúval, digitális kijelzővel, mobilalkalmazással.
+- field: VEVŐ
+  value: Negyvenes pár, első elektromos autójuk. A nő napi 60 km-t ingázik vele. A töltés és a hatótáv aggasztotta őket.
+- field: IDŐ
+  value: Egy óra.
+example_tool: Claude
+example_output: |
+  **Menetrend (60 perc)**
+  - 0-5 perc: fogadás, kávé, az autó letakarva vagy kiemelt helyen áll.
+  - 5-15 perc: papírok, gyorsan. A részleteket a vevő magával viheti.
+  - 15-40 perc: bemutatás az autóban, a töltéssel kezdve, mert ez aggasztotta őket.
+  - 40-55 perc: közös beállítások: mobilalkalmazás párosítása, ülés és tükör, kedvenc rádió vagy telefonkapcsolat.
+  - 55-60 perc: közös fotó, ha szeretnék, búcsú.
+
+  **Mit mutass meg most**
+  - Hogyan kell otthon és nyilvános töltőn tölteni, lépésről lépésre, a töltőkábel helyével.
+  - Hol látszik a hatótáv, és hogyan becsüli az autó. Napi 60 km mellett nyugodtan elmondhatod, hogy ez a hatótáv töredéke, de az autó pontos adatát nézd meg a dokumentációban.
+  - Az előklimatizálás a mobilalkalmazásból, téli reggelekre.
+
+  **Mit hagyj későbbre**
+  Vezetéstámogató rendszerek finomhangolása, menüpontok mélyebb beállításai. Ajánld fel, hogy egy hét múlva szívesen átnézitek.
+
+  **Ellenőrzőlista átadás előtt**
+  - [ ] belül és kívül tiszta, fóliák eltávolítva
+  - [ ] akkumulátor feltöltve [érték]
+  - [ ] [...]
+
+  **Követő üzenet**
+  Kedves [Név]! Remélem, jól indultak az első napok az Enyaq-kal. Ha bármi kérdés felmerült a töltéssel vagy a beállításokkal kapcsolatban, írjanak vagy hívjanak bátran. [...]
+why: |
+  A vevő aggodalmaira építő sorrend miatt az átadás a legfontosabb kérdéssel indul, így a vevő megnyugodva hajt el. A „mit hagyj későbbre” rész azért kell, mert egy órába zsúfolt minden funkció elfelejtődik, egy későbbi alkalom viszont újabb kapcsolódási pont.
+
+  A garancia és az ár tiltása védi meg attól, hogy a forgatókönyvbe téves, márkától eltérő adat kerüljön.
+pitfalls:
+- A hatótávra és a töltési időre csak a gyártó hivatalos adatait mondd, és jelezd, hogy télen ezek eltérhetnek.
+- Ne hosszabbítsd túl az átadást. Ha a vevő láthatóan elfáradt, ajánlj fel egy második alkalmat.
+follow_ups:
+- Írj ugyanebből egy változatot használt autó átadására.
+- Készíts egyoldalas „első hét” kártyát, amit a vevő magával visz.

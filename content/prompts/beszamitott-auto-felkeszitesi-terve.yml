@@ -1,0 +1,70 @@
+title: Beszámított használt autó felkészítési terve
+seo_title: 'Használt autó felkészítése eladásra: terv'
+summary: 'Bejött egy beszámított autó: mit javíts meg, és mit ne? Kapsz egy költség-haszon alapú felkészítési listát és egy hirdetésre kész összefoglalót.'
+category: autokereskedes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- használt autó
+- beszámítás
+- felkészítés
+- költség
+- hirdetés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts eldönteni, mit készítsünk fel egy beszámított használt autón eladás előtt.
+
+  Az autó (típus, évjárat, km, felszereltség): [AUTÓ]
+  Az átvételi állapotfelmérés és a hibák: [HIBÁK]
+  A beszámítási ár és a tervezett eladási árkategória: [ÁR]
+
+  Kérem:
+  1. A hibákat sorold három csoportba: biztonsági vagy kötelező (ezt meg kell csinálni), eladást erősen javító, és nem éri meg. Mindegyiknél egy mondat indoklás.
+  2. Javasolj sorrendet és időzítést, hogy az autó minél hamarabb hirdethető legyen.
+  3. Írj 3-4 mondatot a hirdetéshez: mi készült el, és mit érdemes őszintén jelezni.
+
+  Javítási árat ne találj ki, a költségoszlopot hagyd üresen, azt mi töltjük ki az árajánlatok alapján.
+example_input:
+- field: AUTÓ
+  value: Toyota Corolla, 2018, 142 000 km, ferdehátú, hibrid.
+- field: HIBÁK
+  value: Elöl kopott gumik (2-3 mm), karcos első lökhárító, a hátsó ülésen égésfolt, a klíma gyengén hűt, a szervizkönyv hiánytalan, egy kulcs van a kettő helyett.
+- field: ÁR
+  value: Középkategóriás ár, a piacon sok hasonló hirdetés van.
+example_tool: Claude
+example_output: |
+  **1. Biztonsági vagy kötelező**
+  | Tétel | Indoklás | Költség |
+  |---|---|---|
+  | Első gumik cseréje | 2-3 mm-es mintánál a legtöbb vevő azonnal kifogásolja, és a tapadás is gyengül, főleg télen. | |
+
+  **2. Eladást erősen javító**
+  | Tétel | Indoklás | Költség |
+  |---|---|---|
+  | Klíma ellenőrzése és töltése | A próbaúton feltűnik, és a vevő nagyobb hibára gyanakszik. | |
+  | Lökhárító javítása vagy fényezése | Ez látszik a fotókon elsőként. Sok hasonló hirdetés között a megjelenés dönt. | |
+  | Belső takarítás, égésfolt javítása | Olcsóbb kárpitjavítással gyakran eltüntethető. | |
+
+  **3. Nem éri meg vagy elég jelezni**
+  - Második kulcs: a pótlás drága lehet. Őszintén jelezni a hirdetésben, és árban figyelembe venni.
+
+  **Sorrend**
+  1. Klíma és gumi (szerviz, egy nap). 2. Lökhárító (fényezőnél pár nap). 3. Takarítás a végén, közvetlenül a fotózás előtt.
+
+  **A hirdetéshez**
+  Vezetett szervizkönyvvel, friss első gumikkal és átvizsgált klímával. A lökhárítót javítottuk, a belső teret alaposan kitakarítottuk. Egy kulccsal adjuk el, ezt az árban figyelembe vettük.
+why: |
+  A három csoport arra kényszerít, hogy minden javítást az eladásra gyakorolt hatása alapján mérlegelj, ne csak a hibalista szerint. A hirdetésszöveg ugyanebből készül, így az őszinte jelzés és a felkészítés összhangban van.
+
+  Az üres költségoszlop azért marad, mert a javítási árakat csak a saját szervizetek ajánlata alapján lehet pontosan tudni.
+pitfalls:
+- A biztonsági hibát (fék, gumi, kormány) soha ne sorold a „nem éri meg” csoportba, akármennyi is a költség.
+- Amit nem javítotok meg, azt írd bele a hirdetésbe is. Egy rejtett hiba később sokkal többe kerül.
+follow_ups:
+- Írj teljes hirdetésszöveget ebből.
+- Milyen kérdéseket tesz fel valószínűleg a vevő a próbaúton?

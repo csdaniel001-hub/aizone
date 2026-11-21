@@ -1,0 +1,79 @@
+title: Autóértékesítő heti akcióterve a nyitott ügyekből
+seo_title: Autóértékesítő heti akcióterve AI-jal
+summary: 'Sok érdeklődő, néhány ajánlat, pár félbehagyott ügy. A listádból heti tervet kapsz: kit hívj először, mit mondj, és mikor engedd el.'
+category: autokereskedes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- értékesítés
+- leadkezelés
+- heti terv
+- utánkövetés
+- CRM
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts összerakni a heti akciótervemet a nyitott ügyeim alapján.
+
+  A nyitott ügyek (név helyett kód, autó, státusz, utolsó kapcsolat, megjegyzés): [ÜGYEK]
+  A heti célom: [CÉL]
+  Mennyi időm van telefonálásra és találkozókra: [IDŐ]
+
+  Kérem:
+  1. Rangsorold az ügyeket: melyik a legközelebb a döntéshez, és melyik hűl ki, ha most nem lépek.
+  2. Minden ügyhöz egy konkrét következő lépést, egy mondatot, amivel nyitok, és egy határidőt.
+  3. Jelöld, melyik ügyet érdemes elengedni vagy hosszú távú utánkövetésre tenni.
+  4. Napokra bontott tervet az időkeretem alapján.
+
+  Ne javasolj nyomást gyakorló vagy félrevezető érvet, és ne találj ki akciót vagy kedvezményt.
+example_input:
+- field: ÜGYEK
+  value: 'A1: SUV, próbaút megvolt, ajánlatot kért, 5 napja nem válaszol
+
+    A2: családi kombi, finanszírozást mérlegel, holnapra várja a kalkulációt
+
+    A3: városi kisautó, csak érdeklődött, 3 hete
+
+    A4: használt kisbusz, beszámítást akar, a felértékelésre vár
+
+    A5: céges flotta 4 autóra, első találkozó lezajlott'
+- field: CÉL
+  value: Két szerződés a héten, és a flottaügy továbbvitele.
+- field: IDŐ
+  value: Naponta kb. 2 óra telefon, csütörtök délután szabad találkozóra.
+example_tool: Claude
+example_output: |
+  **Rangsor**
+  1. **A2:** a döntés közel, holnap kalkulációt vár. Ha késel, máshol kér ajánlatot.
+  2. **A4:** a felértékelés a te oldaladon akad el. Amíg nincs meg, ő sem tud dönteni.
+  3. **A1:** még meleg, de öt nap csend figyelmeztető jel.
+  4. **A5:** nagy érték, hosszabb folyamat, most a következő lépés időpontja a fontos.
+  5. **A3:** hideg, hosszú távú utánkövetés.
+
+  **Következő lépések**
+  - **A2, hétfő:** kalkuláció elküldése délelőtt, hívás délután. Nyitás: „Átküldtem a kalkulációt, átbeszéljük együtt, hogy minden sor érthető legyen?”
+  - **A4, hétfő:** a felértékelés lezárása a használtautós kollégával, kedd reggel hívás az eredménnyel.
+  - **A1, kedd:** hívás, nem e-mail. Nyitás: „Az ajánlattal kapcsolatban szeretném megkérdezni, maradt-e nyitott kérdés, vagy valami nem illik az elképzeléseihez.”
+  - **A5, szerda:** javaslat a következő találkozóra csütörtök délutánra, a flotta igényeinek összefoglalójával.
+  - **A3:** rövid üzenet a hét végén, aztán havi egy kapcsolat.
+
+  **Napokra bontva**
+  - Hétfő: A2, A4 előkészítés
+  - Kedd: A4, A1
+  - Szerda: A5 előkészítés, A2 utánkövetés
+  - Csütörtök: A5 találkozó
+  - Péntek: A3, heti zárás
+why: |
+  A „melyik hűl ki” szempont fontosabb, mint az, hogy melyik ügy a legnagyobb: egy döntés előtt álló vevőnél egy nap késés is sokat számít. A nyitómondatok miatt a hívás nem a „csak érdeklődöm” sablonnal indul.
+
+  A nyomásgyakorlás és a kitalált kedvezmény tiltása azért kell, mert ezek rövid távon működhetnek, de rontják a bizalmat és a márka megítélését.
+pitfalls:
+- Vevőneveket és elérhetőségeket ne másolj be. A kódok elegendőek az AI-nak.
+- A rangsor csak javaslat. Ha egy vevőt személyesen jobban ismersz, a saját megérzésed felülírhatja.
+follow_ups:
+- Írj e-mailt A1-nek, ha telefonon nem érem el.
+- Hogyan készüljek fel az A5 flottatalálkozóra?

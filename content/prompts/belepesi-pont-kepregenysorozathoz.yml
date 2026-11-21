@@ -1,0 +1,65 @@
+title: Hol kezdjem? Belépési pont egy képregénysorozathoz
+seo_title: 'Képregénysorozat: hol kezdjem? AI prompt'
+summary: Évtizedek óta futó képregényhős vagy mangasorozat, és nem tudod, hol kezdj? Kapsz három belépési pontot az ízlésed és a kereted szerint.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- képregény
+- manga
+- olvasás
+- kezdőknek
+- ajánló
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Bele szeretnék kezdeni ebbe: [SOROZAT VAGY SZEREPLŐ], de nem tudom, hol érdemes.
+
+  Amit eddig ismerek belőle (filmből, sorozatból, játékból): [AMIT ISMEREK]
+  Milyen történeteket szeretek: [ÍZLÉS]
+  Mennyit költenék, és milyen formában olvasnék (papír, digitális, magyar kiadás): [KERET]
+
+  Javasolj három belépési pontot. Mindegyiknél írd le:
+  - a történet vagy gyűjtőkötet címét,
+  - miért jó kezdésnek, és mennyi előismeret kell hozzá,
+  - milyen hangulatú, és kinek nem ajánlod.
+
+  Ne árulj el cselekményfordulatot. Ha nem vagy biztos benne, hogy van magyar kiadása, írd le, hogy ellenőrizni kell, és ne találj ki kiadót vagy címet.
+example_input:
+- field: SOROZAT VAGY SZEREPLŐ
+  value: Batman
+- field: AMIT ISMEREK
+  value: A Christopher Nolan-féle filmtrilógiát láttam.
+- field: ÍZLÉS
+  value: Sötétebb, nyomozós, felnőtt hangvételű történetek, nem túl sok szuperhős-crossover.
+- field: KERET
+  value: Kötetenként 6-8 ezer forint, papíron, angolul is elolvasom.
+example_tool: Claude
+example_output: |
+  **1. Batman: Year One (Frank Miller, David Mazzucchelli)**
+  - **Miért jó kezdésnek:** Batman első évét meséli el, nulla előismeret kell hozzá. Rövid, egy kötet.
+  - **Hangulat:** földhözragadt, noiros, Gordon felügyelő legalább annyira főszereplő, mint Batman. A Nolan-filmek egyik fő ihletője.
+  - **Kinek nem:** aki látványos, nagy csatákat vár.
+
+  **2. Batman: The Long Halloween (Jeph Loeb, Tim Sale)**
+  - **Miért jó kezdésnek:** önálló, egy éven átívelő nyomozás egy sorozatgyilkos után. A Year One után különösen jól működik.
+  - **Hangulat:** maffiatörténet és krimi, sok ismert gonosz rövid szerepekkel.
+  - **Kinek nem:** aki nem szereti a lassabban építkező történeteket.
+
+  **3. [...]**
+
+  **Magyar kiadás:** több klasszikus Batman-történet megjelent magyarul is, de hogy épp ezek közül melyik kapható most, azt a hazai képregényboltokban érdemes ellenőrizni.
+why: |
+  A „mit ismerek” mező miatt a javaslat oda köt, ahonnan jössz: aki a filmekből érkezik, annak más a jó kezdés, mint egy játékosnak. Az „ízlés” és a „kinek nem” rész segít, hogy ne egy általános toplistát kapj.
+
+  A kiadóra és a magyar megjelenésre vonatkozó óvatosság azért kell, mert ezekben a modell gyakran téved, a kapható kötetek pedig folyamatosan változnak.
+pitfalls:
+- A kiadások és gyűjtőkötetek címe országonként eltérhet. Vásárlás előtt nézd meg a pontos tartalmat.
+- 'Mangánál figyelj a kötetszámra: egy hosszú sorozat elkezdése komoly anyagi elköteleződés lehet.'
+follow_ups:
+- Ha az első tetszett, mi legyen a következő három?
+- Melyik kapható digitálisan, és hol?

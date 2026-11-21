@@ -1,0 +1,77 @@
+title: Cosplayfotózás terve helyszínnel és képlistával
+seo_title: 'Cosplayfotózás terve: helyszín és képlista'
+summary: Fotózást szerveznél a kész jelmezedhez? Kapsz helyszínötleteket, képlistát, időtervet és egy rövid üzenetet a fotósnak.
+category: geek-kultura
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- cosplay
+- fotózás
+- helyszín
+- képlista
+- tervezés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Fotózást szervezek a cosplayemhez. Segíts megtervezni.
+
+  A karakter és a jelmez: [KARAKTER]
+  Hol lakom, és mennyit utaznék: [HELYSZÍN]
+  Ki fotóz, és milyen felszereléssel: [FOTÓS]
+  Mikor lenne: [IDŐPONT]
+
+  Készíts:
+  1. Három helyszínötletet, amely illik a karakter hangulatához, mindegyiknél a nehézségekkel (engedély, tömeg, fény).
+  2. Képlistát 10-12 beállítással: póz, kivágás, hangulat.
+  3. Időtervet a fotózás napjára, öltözéssel, sminkkel, szünetekkel.
+  4. Csomaglistát a sérülékeny jelmezrészekhez.
+  5. Rövid, barátságos üzenetet a fotósnak az elképzeléseimmel.
+
+  Ha egy helyszínen fotózáshoz engedély kellhet, ezt jelezd, de konkrét szabályt vagy díjat ne találj ki.
+example_input:
+- field: KARAKTER
+  value: Egy sötét fantasy játék lovagja, szürke, kopott páncélban, köpennyel és hosszú karddal.
+- field: HELYSZÍN
+  value: Budapest, legfeljebb másfél óra autóval.
+- field: FOTÓS
+  value: Egy hobbifotós barátom, tükörreflexes géppel, vaku nélkül.
+- field: IDŐPONT
+  value: December eleje, egy szombat délután.
+example_tool: Claude
+example_output: |
+  **Helyszínek**
+  1. **Várrom a környéken:** tökéletes hangulat. Nehézség: belépődíj vagy engedély lehet, hétvégén turisták. Érdemes előre rákérdezni.
+  2. **Ködös, lombhullató erdő:** decemberben kopár fák, szürke ég, illik a kopott páncélhoz. Nehézség: sár, hideg, korán sötétedik.
+  3. **Régi ipari épület, kőfal:** [...]
+
+  **Képlista**
+  1. Teljes alak, kard a földbe szúrva, kamera alacsonyról.
+  2. Félalak, köpeny a szélben, profilból.
+  3. Közeli a sisakról vagy az arcról, oldalfényben.
+  [...]
+
+  **Időterv**
+  - 11:00 indulás, már részben beöltözve
+  - 12:30 érkezés, páncél és köpeny felvétele (30 perc)
+  - 13:00-14:30 fotózás, félóránként szünet
+  - 15:00 után fogy a fény decemberben, addigra a fontos képek legyenek meg
+
+  **Csomaglista**
+  Javítókészlet (ragasztópisztoly, szigszalag, biztosítótű), [...]
+
+  **Üzenet a fotósnak**
+  Szia! Szombaton egy sötét, ködös, „elhagyott lovag” hangulatot szeretnék. [...]
+why: |
+  A helyszín, a fény és az időzítés együtt dönti el a fotók minőségét, ezért kéri a prompt az évszakot és az időpontot is. A képlista miatt a fotózás alatt nem kell improvizálnotok, és a fotós is tudja, mire készüljön.
+
+  Az engedélyekre vonatkozó óvatosság azért fontos, mert sok várnál, parkban és épületnél külön szabály van a fotózásra, és ezt csak a helyszíntől lehet biztosan megtudni.
+pitfalls:
+- Decemberben délután négy körül már sötétedik. A fontos beállításokat tedd a fotózás elejére.
+- Fegyverkellékkel nyilvános helyen feltűnést kelthetsz. Szállításkor tartsd tokban, és ha kell, kérdezd meg a helyszínt.
+follow_ups:
+- Milyen utómunka illene a hangulathoz?
+- Írj egy rövid posztot a képekhez, a fotós megjelölésével.

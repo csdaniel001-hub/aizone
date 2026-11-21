@@ -1,0 +1,90 @@
+title: 'Git-baj elhárítása: elrontott merge, rossz ágra commitolás'
+seo_title: 'Git hiba javítása: rossz commit, merge, rebase'
+summary: Rossz ágra commitoltál, félresikerült a rebase, vagy eltűnt egy munkád? Biztonságos, lépésenkénti mentési tervet kapsz, mentési ponttal.
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- git
+- hibaelhárítás
+- merge
+- rebase
+- verziókezelés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Bajba kerültem gittel, segíts biztonságosan rendbe tenni.
+
+  Mit csináltam (parancsok, amennyire emlékszem): [MIT CSINÁLTAM]
+  A git status és a git log --oneline -10 kimenete: [KIMENET]
+  Mi a cél állapot: [CÉL]
+  Felküldtem már a távoli tárolóba (push)? [PUSH]
+
+  Kérem:
+  1. Először mondd meg, hogyan készítsek mentési pontot (például egy biztonsági ágat), mielőtt bármit csinálok.
+  2. Utána lépésenként a parancsokat, mindegyik mellé egy mondatot, mit csinál.
+  3. Jelöld, melyik parancs írja át a történetet, és mi a teendő, ha már push-oltam és mások is használják az ágat.
+  4. A végén: hogyan ellenőrzöm, hogy minden rendben van.
+
+  Ha a kimenetből nem egyértelmű a helyzet, előbb kérdezz.
+example_input:
+- field: MIT CSINÁLTAM
+  value: A main ágon dolgoztam a feature/kosar ág helyett, és három commitot csináltam.
+- field: KIMENET
+  value: 'On branch main
+
+    Your branch is ahead of ''origin/main'' by 3 commits.
+
+    a1b2c3d kosár: mennyiség módosítása
+
+    d4e5f6a kosár: törlés gomb
+
+    0789abc kosár: új oldal
+
+    9f8e7d6 (origin/main) README frissítés'
+- field: CÉL
+  value: A három commit a feature/kosar ágon legyen, a main pedig egyezzen az origin/main-nel.
+- field: PUSH
+  value: Nem, még nem küldtem fel.
+example_tool: Claude
+example_output: |
+  **1. Mentési pont**
+  ```
+  git branch mentes-kosar
+  ```
+  Ez egy ág a mostani állapotodról. Bármi történik, a három commitod itt megvan.
+
+  **2. A commitok átvitele**
+  ```
+  git branch feature/kosar
+  ```
+  Ha a feature/kosar még nem létezik: ez létrehozza a mostani állapotból, a három committal együtt.
+  Ha már létezik és vannak rajta saját commitok, akkor ehelyett: `git switch feature/kosar`, majd `git cherry-pick 0789abc d4e5f6a a1b2c3d`.
+
+  **3. A main visszaállítása**
+  ```
+  git switch main
+  git reset --hard origin/main
+  ```
+  ⚠ Ez átírja a helyi main-t: a három commit eltűnik róla. Mivel nem push-oltál, ez biztonságos, és a commitok a feature/kosar és a mentes-kosar ágon megvannak. Nem commitolt változásaid is elvesznek, ezért előtte nézd meg a `git status`-t.
+
+  **4. Ellenőrzés**
+  ```
+  git log --oneline -4 feature/kosar
+  git status
+  ```
+  A feature/kosar ágon a három commit, a main-en pedig „up to date with origin/main” állapot kell legyen. Ha minden jó, a mentési ágat törölheted: `git branch -D mentes-kosar`.
+why: |
+  A mentési ág az első lépés, mert a gitben szinte minden visszahozható, ha van mire hivatkozni. A git status és log kimenete miatt a modell a te valós helyzetedre ad parancsot, nem egy általános receptre.
+
+  A push kérdése dönti el, mennyire veszélyes a történet átírása: helyben nyugodtan lehet, közös ágon viszont mások munkáját is tönkreteheti.
+pitfalls:
+- A `reset --hard` a nem commitolt változásokat is törli. Előtte commitold vagy tedd félre őket (`git stash`).
+- Ha már push-oltál egy közös ágra, ne írd át a történetet egyeztetés nélkül. Ilyenkor a `git revert` a biztonságosabb.
+follow_ups:
+- Hogyan hozok vissza egy véletlenül törölt ágat?
+- Mi a különbség a merge és a rebase között az én esetemben?

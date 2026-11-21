@@ -1,0 +1,78 @@
+title: Flottaajánlat kisvállalkozásnak
+seo_title: Céges flottaajánlat írása kisvállalkozásnak
+summary: Egy kisvállalkozás három-öt autót keres. Kapsz igényfelmérő kérdéssort, ajánlatszerkezetet és teljes költséges összehasonlítást, kitalált számok nélkül.
+category: autokereskedes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- flotta
+- céges autó
+- B2B
+- ajánlat
+- TCO
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Flottaajánlatot készítek egy kisvállalkozásnak. Segíts felépíteni.
+
+  A cég és amit eddig tudok: [CÉG]
+  Szóba jöhető modellek: [MODELLEK]
+  Amit kínálni tudunk (finanszírozás, szerviz, csereautó stb.): [SZOLGÁLTATÁSOK]
+
+  Kérem:
+  1. Igényfelmérő kérdéssort a következő találkozóra (használat, km, sofőrök, töltés vagy tankolás, döntéshozók).
+  2. Ajánlatszerkezetet: vezetői összefoglaló, javasolt konfiguráció, költségek, szolgáltatások, következő lépések.
+  3. Egy teljes költséges (TCO) összehasonlító táblázat vázát a szóba jöhető modellekre: milyen sorok legyenek benne, üres értékekkel.
+  4. Három kérdést, amelyekre a cégvezető valószínűleg rákérdez, és hogyan válaszolj.
+
+  Árat, adókedvezményt vagy támogatást ne írj, mert ezek változnak, és a cég helyzetétől függenek. Jelöld, hol kell könyvelőt vagy pénzügyi szakértőt bevonni.
+example_input:
+- field: CÉG
+  value: Villanyszerelő cég, 12 fő, három szerelő autót és egy irodai autót cserélnének. Budapest és Pest megye, napi sok rövid út, szerszámok szállítása.
+- field: MODELLEK
+  value: Kisáruszállító dízel és elektromos változatban, egy kompakt személyautó az irodának.
+- field: SZOLGÁLTATÁSOK
+  value: Tartós bérlet és hitel, szervizcsomag, csereautó szerviz idejére.
+example_tool: Claude
+example_output: |
+  **Igényfelmérő kérdések**
+  - Átlagosan hány km-t tesz meg naponta egy szerelő autó, és mennyi a leghosszabb napi út?
+  - Az autók éjszakára a telephelyen állnak, vagy a szerelők hazaviszik? Van-e lehetőség töltésre a telephelyen vagy otthon?
+  - Mekkora a szerszám és anyag súlya és mérete, kell-e polcrendszer?
+  - Ki dönt: a cégvezető egyedül, vagy a könyvelő is?
+  - [...]
+
+  **Ajánlatszerkezet**
+  1. Vezetői összefoglaló: egy bekezdés arról, mit javaslunk és miért, a cég saját szempontjai szerint.
+  2. Javasolt konfiguráció autónként.
+  3. Költségek havi bontásban.
+  4. Szolgáltatások: szerviz, csereautó.
+  5. Következő lépések, dátummal.
+
+  **TCO-tábla váza**
+  | Sor | Dízel kisáruszállító | Elektromos kisáruszállító | Kompakt személyautó |
+  |---|---|---|---|
+  | Havi díj vagy törlesztő | | | |
+  | Üzemanyag vagy áram (havi km alapján) | | | |
+  | Szerviz és karbantartás | | | |
+  | Biztosítás | | | |
+  | Adók és díjak *(könyvelővel egyeztetni)* | | | |
+  | Töltő kiépítése (egyszeri) | | | |
+  | Összesen, futamidőre | | | |
+
+  **Valószínű kérdések**
+  1. *„Megéri az elektromos?”* Válasz: a cég napi km-étől és a töltési lehetőségtől függ, ezért kérdeztem rá. A táblázat számokkal fogja megmutatni. [...]
+why: |
+  Az igényfelmérő kérdések adják az ajánlat gerincét: egy szerelő cégnél a töltés helye és a rakomány fontosabb, mint a felszereltség. A TCO-tábla miatt a döntés nem a havi díjon múlik, hanem a teljes költségen.
+
+  Az árak és az adózás tiltása azért kell, mert ezek gyakran változnak, és a cég helyzetétől függenek. Egy rossz adat itt bizalomvesztéssel jár.
+pitfalls:
+- Az adózási és elszámolási kérdésekben mindig a cég könyvelője dönt. Ne ígérj adóelőnyt.
+- Az elektromos hatótávot téli, rakott állapotra is számold, ne csak a katalógusértékre.
+follow_ups:
+- Írj kísérő e-mailt az ajánlathoz.
+- Hogyan mutassam be a TCO-táblát egy 10 perces találkozón?

@@ -1,0 +1,63 @@
+title: Felzárkóztató összefoglaló új évad előtt
+summary: Rég láttad az előző évadot, és jön a folytatás? Kérj összefoglalót a fontos szálakról, és te döntöd el, mennyi spoilert kapsz.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- sorozat
+- anime
+- összefoglaló
+- spoiler
+- új évad
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Hamarosan jön a(z) [SOROZAT] új évada, de az előzőt régen láttam. Segíts felzárkózni.
+
+  Meddig láttam: [MEDDIG]
+  Amire még emlékszem: [AMIRE EMLÉKSZEM]
+
+  Írj összefoglalót legfeljebb 250 szóban:
+  1. A főbb szereplők, és hol tartanak az előző évad végén.
+  2. A nyitott kérdések, amelyekre az új évad valószínűleg választ ad.
+  3. Három apróság, amelyet érdemes észben tartani, mert később fontos lehet.
+
+  Csak addig mesélj, ameddig láttam, a folytatásról semmit ne árulj el. Ha egy részletben nem vagy biztos, jelöld bizonytalanként, és ne egészítsd ki kitalált jelenettel.
+example_input:
+- field: SOROZAT
+  value: Arcane
+- field: MEDDIG
+  value: Az első évad végéig.
+- field: AMIRE EMLÉKSZEM
+  value: Két testvérről szól, Vi és Powder, akikből később ellenség lesz. Van egy fent lakó gazdag város és egy lenti szegény negyed.
+example_tool: Claude
+example_output: |
+  **Hol tartanak a szereplők az 1. évad végén?**
+  - **Vi** kiszabadult a börtönből, és Caitlynnel, a piltoveri rendfenntartóval összefogva kereste a húgát.
+  - **Jinx** (egykor Powder) Silco mellett nőtt fel Zaunban. Az évad végén végleg szakít Vi-jal, és egy rakétát lő ki a piltoveri tanács ülésterme felé.
+  - **Jayce és Viktor** együtt fejlesztették a hextech-technológiát, de egyre inkább eltávolodnak egymástól: Viktort a betegsége hajtja, Jayce pedig a politikába sodródik.
+  - **Silco** meghal, Jinx kezétől.
+
+  **Nyitott kérdések**
+  - Kit talált el a rakéta, és mi lesz a város vezetésével?
+  - Lehet-e még kapcsolat Vi és Jinx között?
+  - Merre viszi Viktort a hextech kísérletezés?
+
+  **Amit érdemes észben tartani**
+  1. Piltover és Zaun feszültsége az egész sorozat háttere.
+  2. A „Jinx” név Silco hatására lett Powder új identitása.
+  3. [...]
+why: |
+  A „meddig láttam” mező szabja meg a spoilerhatárt, a saját emlékeid pedig segítenek a modellnek, hogy ne a nulláról magyarázzon. A szereplőnkénti szerkezet gyorsan áttekinthető.
+
+  A bizonytalanság jelölése kulcsfontosságú: a modell részletekben tévedhet, és egy kitalált jelenet rosszabb, mint egy kihagyott.
+pitfalls:
+- 'A modell néha összekeveri az évadokat. Ha valami ismeretlennek tűnik, kérdezz rá: „ez melyik részben volt?”.'
+- Nagyon friss sorozatoknál az előző évadot sem biztos, hogy ismeri. Ilyenkor a hivatalos összefoglaló biztosabb.
+follow_ups:
+- Foglald össze ugyanezt három mondatban.
+- Melyik két részt érdemes újranéznem a folytatás előtt?

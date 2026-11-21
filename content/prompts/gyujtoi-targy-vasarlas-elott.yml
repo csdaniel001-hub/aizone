@@ -1,0 +1,67 @@
+title: 'Gyűjtői tárgy vásárlása előtt: eredeti-e, és megéri-e?'
+seo_title: 'Gyűjtői tárgy vásárlása: eredeti-e? AI prompt'
+summary: Figurát, kártyát vagy limitált kiadást vennél használtan? Kapsz ellenőrzőlistát a hamisítványok jeleiről, és kérdéseket az eladónak.
+category: geek-kultura
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- gyűjtés
+- figura
+- hamisítvány
+- vásárlás
+- használt
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Gyűjtői tárgyat szeretnék vásárolni, segíts felmérni, mire figyeljek.
+
+  A tárgy: [TÁRGY]
+  Az ajánlat: [AJÁNLAT]
+  Amit az eladóról tudok: [ELADÓ]
+
+  Készíts:
+  1. Ellenőrzőlistát arról, milyen jelek utalhatnak hamisítványra ennél a tárgytípusnál (csomagolás, minőség, jelölések, ár).
+  2. Öt kérdést, amit az eladónak érdemes feltenni, és hogy milyen válasz gyanús.
+  3. Milyen fotókat kérjek tőle.
+  4. Hogyan ellenőrizhetem az árat (milyen forrásokat nézzek), anélkül, hogy konkrét árat mondanál.
+
+  Ne állítsd, hogy a tárgy eredeti vagy hamis, mert ezt fotók és szakértő nélkül nem lehet eldönteni. Ha egy jelölés vagy részlet a gyártónál eltérhet, jelezd.
+example_input:
+- field: TÁRGY
+  value: Egy japán gyártó 1/7-es méretarányú animefigurája, eredeti dobozban.
+- field: AJÁNLAT
+  value: Online piactéren, 35 000 forintért, „bontatlan” megjelöléssel. Új áron ennél jóval drágább volt.
+- field: ELADÓ
+  value: Magánszemély, két hete regisztrált, nincs értékelése.
+example_tool: Claude
+example_output: |
+  **Hamisítványra utaló jelek**
+  - **Ár:** ha jóval az új ár és a használt piaci ár alatt van, az önmagában figyelmeztető jel.
+  - **Doboz:** elmosódott nyomtatás, eltérő színárnyalat, hiányzó gyártói matrica vagy hologram, ha a gyártó használ ilyet.
+  - **Festés:** kifutó színek, foltos arc, durva varratvonalak a figurán.
+  - **Talapzat és illesztés:** laza vagy ferde illesztés, hiányzó gyártói jelölés a talapzat alján.
+
+  **Kérdések az eladónak**
+  1. Honnan vásárolta eredetileg? Gyanús: ha nem emlékszik, és nincs számla.
+  2. Tudna fotót küldeni a doboz aljáról és oldaláról? Gyanús: ha csak hivatalos promóciós képet küld.
+  3. [...]
+
+  **Kérj fotót**
+  A doboz mind a hat oldaláról, a matricáról közelről, és ha nyitott, a talapzat aljáról.
+
+  **Az ár ellenőrzése**
+  Nézd meg a lezárt (eladott) hirdetéseket ugyanarra a tárgyra, és a gyűjtői közösségek adatbázisait. A figyelt ár nem azonos az eladott árral.
+why: |
+  A tárgytípusra szabott ellenőrzőlista és a kérdések együtt adnak képet: a hamisítvány gyakran nem egy jelből, hanem több apró eltérésből derül ki. A „mi a gyanús válasz” rész segít értelmezni az eladó reakcióit.
+
+  A tiltás, hogy a modell eredetinek vagy hamisnak nyilvánítsa a tárgyat, védi meg a téves magabiztosságtól.
+pitfalls:
+- Az AI nem lát a fotók mögé. Értékes tárgynál kérd ki a gyűjtői közösség vagy egy szakértő véleményét.
+- Magánszemélytől vásárolva a jogaid szűkebbek, mint boltban. Előre fizetés helyett válassz védett fizetési módot vagy személyes átvételt.
+follow_ups:
+- 'Megküldöm az eladó fotóit leírásban: mit látsz rajtuk gyanúsnak?'
+- Írj udvarias üzenetet, amiben további fotókat kérek.

@@ -1,0 +1,69 @@
+title: Rajongói kvíz egy fandom témájában
+summary: Kvízestet tartanál a barátaidnak egy sorozatból, játékból vagy könyvből? Kapsz körökre bontott kérdéssort, nehézségi szintekkel és válaszkulccsal.
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- kvíz
+- társasjáték
+- fandom
+- buli
+- barátok
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Kvízestet szervezek a barátaimnak, a téma: [TÉMA].
+
+  Hányan leszünk, és mennyire értenek hozzá: [RÉSZTVEVŐK]
+  Mennyi idő: [IDŐ]
+
+  Készíts kvízt:
+  - 4 kör, körönként 5 kérdés, egy könnyű, egy közepes és egy nehezebb körrel, valamint egy képes vagy idézetes körrel, amihez leírod, mit kell előkészítenem.
+  - A kérdések legyenek változatosak: szereplők, helyszínek, tárgyak, idézetek, kulisszatitkok.
+  - A végén válaszkulcs, minden válasz mellett egy mondat, honnan ismert.
+
+  Csak olyan kérdést írj, amelynek a válaszában biztos vagy. Ha egy kérdésnél bizonytalan vagy, inkább hagyd ki, és írj helyette másikat.
+example_input:
+- field: TÉMA
+  value: 'The Witcher 3: Wild Hunt videojáték'
+- field: RÉSZTVEVŐK
+  value: 6 fő, mindenki végigjátszotta legalább egyszer, kettő a kiegészítőket is.
+- field: IDŐ
+  value: Nagyjából egy óra.
+example_tool: Claude
+example_output: |
+  **1. kör: Bemelegítés (könnyű)**
+  1. Mi a főszereplő vajákos neve?
+  2. Hogy hívják Geralt fogadott lányát, akit a játékban keres?
+  3. Mi Geralt lovának a neve?
+  4. Melyik kártyajátékot lehet játszani a játékban?
+  5. Melyik varázslónő Geralt nagy szerelme, aki Cirit is tanította?
+
+  **2. kör: Helyszínek (közepes)**
+  1. Melyik nagy szabad városban rejtőzik Triss a történet egy részében?
+  2. [...]
+
+  **4. kör: Idézetes kör**
+  Előkészítés: nyomtass ki öt rövid, közismert mondatot a játékból szereplőnév nélkül, és a csapatoknak ki kell találniuk, ki mondja. [...]
+
+  **Válaszkulcs**
+  1/1. Ríviai Geralt. A sorozat főszereplője.
+  1/2. Ciri (Cirilla). A fő történetszál az ő keresése.
+  1/3. Roach (a magyar könyvfordításokban Keszeg). Geralt minden lovát így nevezi.
+  1/4. Gwent. A játékba épített kártyajáték.
+  1/5. Vengerbergi Yennefer. A könyvekben és a játékban is Ciri mentora.
+  2/1. Novigrád. [...]
+why: |
+  A körökre bontás és a nehézségi szintek miatt mindenki sikerélményhez jut, a válaszkulcs pedig a játékvezetőnek ad biztos alapot. A képes vagy idézetes kör előkészítési leírással kerül bele, így nem a buli előtt kell kitalálnod.
+
+  A bizonytalan kérdések kihagyása fontos: egy rossz válaszkulcs egy kvízesten azonnali vitát szül.
+pitfalls:
+- A válaszkulcsot buli előtt fusd át, és ami vitatható, azt húzd ki.
+- A fordításoknál a magyar és az angol név eltérhet. Döntsd el előre, melyiket fogadod el.
+follow_ups:
+- Készíts egy villámkört 10 igaz-hamis kérdéssel.
+- Csinálj pontozólapot, amit kinyomtathatok.

@@ -1,0 +1,68 @@
+title: Elektromos autó elmagyarázása első vásárlónak
+seo_title: 'Elektromos autó: magyarázat első vásárlónak'
+summary: A vevő először gondolkodik villanyautóban, és tele van kérdéssel. Kapsz egy egyszerű, a saját életére szabott magyarázatot, túlzó ígéretek nélkül.
+category: autokereskedes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- elektromos autó
+- vásárlási tanácsadás
+- töltés
+- hatótáv
+- vevő
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Egy vevő először gondolkodik elektromos autóban. Segíts közérthetően elmagyarázni neki, mire számíthat.
+
+  A vevő élethelyzete (napi út, lakás vagy ház, hosszabb utak, ki vezeti): [ÉLETHELYZET]
+  A kérdései és aggodalmai: [KÉRDÉSEK]
+  A modell, amit nézett: [MODELL]
+
+  Kérem:
+  1. Válaszolj a kérdéseire egyszerűen, a saját élethelyzetére vetítve, szakkifejezések nélkül (vagy magyarázd el őket).
+  2. Mondd el őszintén, mikor nem ideális neki az elektromos autó.
+  3. Adj neki 3-4 kérdést, amit a döntés előtt érdemes végiggondolnia.
+
+  Hatótávot, töltési időt vagy árat csak úgy írj, hogy jelzed: a pontos értéket a gyártó adatai és a körülmények (hideg, autópálya) határozzák meg. Ne ígérj megtakarítást.
+example_input:
+- field: ÉLETHELYZET
+  value: Társasházban lakik, nincs saját beállója. Napi 30 km a munkába. Évente kétszer elmennek a Balatonra, egyszer Horvátországba.
+- field: KÉRDÉSEK
+  value: Hol fogom tölteni? Mi van télen? Elbírja a horvát utat?
+- field: MODELL
+  value: Egy kompakt elektromos crossover.
+example_tool: Claude
+example_output: |
+  **Hol fogod tölteni?**
+  Ez nálad a legfontosabb kérdés, mert nincs saját beállód. A legtöbb elektromosautós otthon tölt éjszaka, ez a legkényelmesebb és általában a legolcsóbb. Neked három lehetőséged van:
+  - munkahelyi töltő, ha van,
+  - nyilvános töltők a lakóhelyed közelében (érdemes egy töltőtérképen megnézni, mennyi van és mennyire foglaltak),
+  - bevásárlóközpontok töltői, amíg vásárolsz.
+  Napi 30 km-rel hetente egyszer-kétszer kell tölteni, de ezt a rutint előre meg kell tervezni.
+
+  **Mi van télen?**
+  Hidegben a hatótáv érezhetően kisebb, mert az akkumulátor és a fűtés is energiát kér. Hogy mennyivel, az a modelltől és a hőmérséklettől függ. Napi 30 km-nél ez nem okoz gondot, hosszabb utaknál viszont számolni kell vele.
+
+  **Elbírja a horvát utat?**
+  Igen, de másképp kell tervezni, mint benzinessel. Autópályán gyorsabban fogy az energia, ezért útközben gyorstöltőn kell megállni. [...]
+
+  **Mikor nem ideális?**
+  Ha a környékeden kevés vagy mindig foglalt a nyilvános töltő, és a munkahelyeden sincs, a mindennapi töltés macerás lehet.
+
+  **Kérdések a döntés előtt**
+  1. Hány nyilvános töltő van 5 percre gyalog a lakásomtól? [...]
+why: |
+  Az élethelyzet megadása miatt a válasz nem általános villanyautós előadás, hanem a vevő valós kérdésére felel: neki a töltés a kulcs, nem a hatótáv. Az őszinte „mikor nem ideális” rész bizalmat épít, és csökkenti a később elégedetlen vevők számát.
+
+  A megtakarítás és a pontos számok tiltása azért kell, mert ezek az áramártól, a töltési szokásoktól és az időjárástól függenek.
+pitfalls:
+- A konkrét modell hatótávját és töltési teljesítményét mindig a gyártó hivatalos adatlapjáról mondd.
+- Ne becsüld alá a nyilvános töltésre utalt vevők gondját. Ha lehet, ajánlj fel egy hosszabb próbautat töltéssel.
+follow_ups:
+- Készíts egyszerű összehasonlítást ugyanennek a modellnek a benzines változatával, számok nélkül.
+- Hogyan tervezzem meg a horvát utat töltőmegállókkal?

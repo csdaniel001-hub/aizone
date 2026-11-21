@@ -1,0 +1,68 @@
+title: 'Lassú oldal vagy végpont: teljesítmény-nyomozás lépésről lépésre'
+seo_title: 'Lassú alkalmazás: teljesítményhiba keresése AI-jal'
+summary: Valami lassú, de nem tudod, hol? Kapsz egy mérésre épülő nyomozási tervet hipotézisekkel, és megtudod, melyik mérés mit zár ki.
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- teljesítmény
+- profilozás
+- hibakeresés
+- backend
+- frontend
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Lassú lett egy része az alkalmazásomnak, segíts módszeresen megtalálni az okát.
+
+  Mi lassú, és mennyire (mért számok, ha vannak): [TÜNET]
+  Technológia: [TECHNOLÓGIA]
+  Mi változott mostanában: [VÁLTOZÁS]
+  Amit már megnéztem: [AMIT MEGNÉZTEM]
+
+  Kérem:
+  1. A legvalószínűbb okok listáját, valószínűség szerint sorba rendezve, mindegyiknél egy mondatos indoklással.
+  2. Mindegyikhez egy konkrét mérést vagy eszközt, amivel igazolom vagy kizárom.
+  3. Milyen sorrendben mérjek, hogy a legkevesebb munkával szűkítsek.
+
+  Ne javasolj javítást, amíg nincs mérés, ami alátámasztja. Ha egy eszköz neve vagy kapcsolója verziótól függ, jelezd.
+example_input:
+- field: TÜNET
+  value: A termékoldal betöltése 0,8 másodpercről 4-5 másodpercre nőtt. Csak a sok variánsú termékeknél.
+- field: TECHNOLÓGIA
+  value: Laravel 10, MySQL 8, Blade sablonok.
+- field: VÁLTOZÁS
+  value: Két hete bekerült egy új „Hasonló termékek” blokk és variánsonkénti készletkijelzés.
+- field: AMIT MEGNÉZTEM
+  value: A szerver CPU-ja nincs kiakadva.
+example_tool: Claude
+example_output: |
+  **Valószínű okok**
+  1. **N+1 lekérdezés a variánsoknál.** A variánsonkénti készlet nagy eséllyel külön lekérdezés variánsonként. Ezt erősíti, hogy csak a sok variánsú termékeknél lassú.
+  2. **Lassú lekérdezés a „Hasonló termékek” blokkban.** Hiányzó index vagy nagy rendezés.
+  3. **Lassú sablonrenderelés.** Kisebb esély, de beágyazott ciklusoknál előfordul.
+
+  **Mérések**
+  1. Laravel Debugbar vagy Telescope: hány lekérdezés fut egy oldalbetöltéskor? Ha a variánsszámmal együtt nő, az N+1 igazolva.
+  2. A leglassabb lekérdezésre `EXPLAIN`: van-e teljes táblabejárás (`type: ALL`)?
+  3. Időmérés a vezérlőben a lekérdezések és a renderelés körül.
+
+  **Sorrend**
+  Az 1. mérés 5 perc, és egyből kizárja vagy igazolja a legvalószínűbb okot. Ha a lekérdezések száma rendben van, jön az `EXPLAIN`, és csak utána a renderelés.
+
+  **Ha az N+1 igazolódik**
+  A variánsok és a készlet előtöltése (`with()`) a jellemző megoldás, de előbb nézzük meg a mérést.
+why: |
+  A „mi változott” és a „csak bizonyos esetekben” információ a legerősebb nyom, ezért kéri ezeket a prompt. A valószínűség szerinti sorrend és a mérésenkénti kizárás miatt nem találgatsz, hanem szűkítesz.
+
+  A javítás tiltása mérés nélkül megvéd attól, hogy hetekig optimalizálj olyasmit, ami nem is a szűk keresztmetszet.
+pitfalls:
+- 'Mérj éleshez hasonló adatokon: egy kis fejlesztői adatbázison az N+1 nem látszik.'
+- A profilozó eszközöket ne hagyd bekapcsolva éles környezetben, mert lassítanak és adatot szivárogtathatnak.
+follow_ups:
+- 'Itt a Debugbar kimenete: mit látsz benne?'
+- Írd át ezt a vezérlőt előtöltéssel, és mutasd meg a különbséget.

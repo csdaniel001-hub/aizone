@@ -1,0 +1,71 @@
+title: Függőségek frissítésének terve nagy verzióugrásnál
+seo_title: Függőségfrissítés terve nagy verzióugrásnál
+summary: Régi keretrendszer- vagy csomagverzión ragadt a projekted? Kapsz frissítési sorrendet, ellenőrzőlistát és visszaállási pontokat.
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- függőségek
+- frissítés
+- npm
+- keretrendszer
+- karbantartás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Frissíteni szeretném a projekt függőségeit, segíts megtervezni.
+
+  Projekt és jelenlegi verziók (a csomagfájl releváns része): [VERZIÓK]
+  Cél: [CÉL]
+  Tesztlefedettség és CI: [TESZTEK]
+
+  Készíts tervet:
+  1. Frissítési sorrend kis lépésekben, hogy minden lépés után működő állapot legyen.
+  2. Minden lépésnél: mit érdemes elolvasni (például a csomag hivatalos frissítési útmutatóját vagy kiadási jegyzetét), és milyen jellemző kompatibilitási törések várhatók.
+  3. Ellenőrzőlistát minden lépés utánra.
+  4. Mi az, amit érdemes inkább lecserélni, mint frissíteni.
+
+  A konkrét törő változásokat csak akkor írd le, ha biztos vagy bennük, egyébként írd, hogy a kiadási jegyzetben kell ellenőrizni. Kitalált verziószámot vagy függvénynevet ne írj.
+example_input:
+- field: VERZIÓK
+  value: '"react": "16.14", "react-dom": "16.14", "react-router-dom": "5.2", "webpack": "4", "enzyme": "3"'
+- field: CÉL
+  value: Friss React és React Router, hogy új csomagokat használhassunk.
+- field: TESZTEK
+  value: Kb. 40% lefedettség Enzyme-mal, GitHub Actions CI.
+example_tool: Claude
+example_output: |
+  **1. lépés: tesztek előkészítése**
+  Az Enzyme nem támogatja hivatalosan a React újabb verzióit, ezért előbb a teszteket kell React Testing Libraryre átírni, legalább a kritikus útvonalakon. Enélkül a frissítés után vakon dolgoznál.
+
+  **2. lépés: React 16 → 17**
+  Kis lépés, kevés törő változással. Olvasd el a React 17 kiadási bejegyzését, főleg az eseménykezelés változásairól.
+  Ellenőrzés: CI zöld, kézi kattintás a fő folyamatokon.
+
+  **3. lépés: React 17 → 18**
+  Új gyökér-API (`createRoot`), automatikus kötegelés. Olvasd el a hivatalos frissítési útmutatót. A Strict Mode fejlesztői módban kétszer futtathat bizonyos effekteket, ez rejtett hibákat hozhat felszínre.
+
+  **4. lépés: React Router 5 → 6**
+  Ez a legnagyobb munka: az útvonal-definíciók szerkezete jelentősen megváltozott. Van hivatalos átállási útmutató, azt kövesd.
+
+  **5. lépés: build eszköz**
+  Webpack 4 helyett érdemes megfontolni a cserét, mert [...]
+
+  **Minden lépés után**
+  - Tesztek, build, kézi füstteszt
+  - Konzol figyelmeztetései
+  - Külön commit, hogy vissza lehessen állni
+why: |
+  A kis lépések miatt mindig tudod, melyik frissítés tört el valamit, és vissza tudsz lépni. A tesztlefedettség megadása dönti el, kell-e előbb a teszteken dolgozni, ami gyakran a legfontosabb első lépés.
+
+  A törő változások óvatos kezelése azért kell, mert a modell könnyen összekeveri a verziókat, a hivatalos útmutató viszont mindig pontos.
+pitfalls:
+- Ne frissíts mindent egyszerre egy ágon. Ha valami eltörik, nem fogod tudni, mi okozta.
+- A tranzitív függőségek is változnak. A lockfájl változásait nézd át a PR-ben.
+follow_ups:
+- Írd át ezt az Enzyme-tesztet React Testing Libraryre.
+- Mutasd meg ezt az útvonal-definíciót React Router 6 formában.

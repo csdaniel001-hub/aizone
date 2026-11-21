@@ -1,0 +1,63 @@
+title: Rajongói elmélet ellenőrzése a kánon alapján
+summary: Van egy elméleted egy sorozatról vagy könyvről? Ez a prompt szétválasztja, mi kánon, mi következtetés, és mi szól ellene.
+category: geek-kultura
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- rajongói elmélet
+- kánon
+- sorozat
+- könyv
+- elemzés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Van egy rajongói elméletem a(z) [MŰ] kapcsán. Segíts kritikusan megvizsgálni.
+
+  Az elmélet: [ELMÉLET]
+  Meddig ismerem a művet: [MEDDIG]
+
+  Válaszolj így:
+  1. Mely tények támasztják alá? Mindegyiknél írd le, melyik részből vagy fejezetből származik.
+  2. Mi szól ellene?
+  3. Mi az, ami csak következtetés vagy értelmezés, és nem kimondott tény?
+  4. Összességében mennyire valószínű, egy indoklással.
+
+  Csak arról a részről beszélj, ameddig ismerem a művet. Ha egy hivatkozásban nem vagy biztos, írd oda, hogy ellenőrizni kell, és ne találj ki jelenetet vagy idézetet.
+example_input:
+- field: MŰ
+  value: Harry Potter könyvsorozat
+- field: ELMÉLET
+  value: Piton végig Dumbledore oldalán állt, és Harry anyja miatt védte Harryt.
+- field: MEDDIG
+  value: A hatodik könyv végéig, a hetediket még nem olvastam.
+example_tool: Claude
+example_output: |
+  **Ami alátámasztja**
+  - Dumbledore több könyvön át kiáll Piton mellett, és kijelenti, hogy megbízik benne, de az okát soha nem árulja el (több kötetben is).
+  - Az első könyvben Piton ellenvarázslattal próbálja megvédeni Harryt a kviddicsmeccsen, miközben Harry őt gyanúsítja (Bölcsek köve).
+  - Az ötödik kötetben az „Okklumencia” fejezetekben kiderül, hogy Piton és Harry szülei között régi, személyes múlt van (Főnix rendje).
+
+  **Ami ellene szól**
+  - A hatodik könyv végén Piton megöli Dumbledore-t, Draco Malfoy jelenlétében (Félvér herceg).
+  - Piton következetesen megalázza Harryt az órákon.
+
+  **Ami csak következtetés**
+  - Hogy Harry anyja a kulcs, azt a hatodik kötet végéig a szöveg nem mondja ki, ez értelmezés.
+
+  **Összességében**
+  Közepesen valószínű. A hatodik kötet vége erős ellenérv, de Dumbledore bizalma túl következetes ahhoz, hogy véletlen legyen. A hetedik kötet előtt ez nyitott kérdés.
+why: |
+  A tény és értelmezés szétválasztása a jó elméletvita alapja. A forrásmegjelölés (melyik rész, fejezet) miatt minden állítást vissza tudsz keresni.
+
+  A „meddig ismerem” korlát megakadályozza, hogy a modell a választ a későbbi részekből árulja el, a tiltás pedig azt, hogy hihető, de nem létező jelenetre hivatkozzon.
+pitfalls:
+- A modell hajlamos „emlékezni” olyan idézetre, ami nincs a műben. A pontos idézeteket mindig ellenőrizd a könyvben vagy a részben.
+- Ha a mű hivatalosan már megválaszolta a kérdést, és nem akarod tudni, ezt külön írd bele a promptba.
+follow_ups:
+- Mi lenne az erősebb ellenelmélet?
+- Milyen jelekre figyeljek az újraolvasásnál, amelyek eldöntik a kérdést?

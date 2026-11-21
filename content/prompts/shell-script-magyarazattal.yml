@@ -1,0 +1,83 @@
+title: Shell script írása soronkénti magyarázattal
+seo_title: Bash script írása magyarázattal AI-jal
+summary: Ismétlődő parancssori feladatot automatizálnál? Biztonságos, kommentezett scriptet kapsz, próbafuttatási móddal és magyarázattal.
+category: fejlesztes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- bash
+- shell
+- automatizálás
+- parancssor
+- linux
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj egy shell scriptet ehhez a feladathoz: [FELADAT]
+
+  Rendszer és shell: [RENDSZER]
+  Mennyire értek hozzá: [TUDÁS]
+
+  A script:
+  - legyen kommentezett, minden fontosabb lépésnél egy rövid magyarázattal,
+  - álljon meg hiba esetén, és kezelje a szóközt tartalmazó fájlneveket,
+  - legyen benne próbafuttatási mód (például `--dry-run`), amely csak kiírja, mit csinálna,
+  - semmit ne töröljön vagy írjon felül megerősítés nélkül.
+
+  A script után magyarázd el röviden, hogyan futtassam, és mi történik, ha valami nem úgy megy.
+example_input:
+- field: FELADAT
+  value: A Letöltések mappában lévő képeket (jpg, png) évszám és hónap szerinti mappákba szeretném rendezni a fájl módosítási dátuma alapján.
+- field: RENDSZER
+  value: Ubuntu 24.04, bash.
+- field: TUDÁS
+  value: Alapokat tudok, a cd-t és az ls-t ismerem.
+example_tool: Claude
+example_output: |
+  ```bash
+  #!/usr/bin/env bash
+  # Képek rendezése év/hónap mappákba a módosítás dátuma alapján.
+  set -euo pipefail   # hibánál álljon meg, ne használjon nem létező változót
+
+  SRC="$HOME/Letöltések"
+  DRY_RUN=false
+  [[ "${1:-}" == "--dry-run" ]] && DRY_RUN=true
+
+  # find: csak jpg és png, kis- és nagybetűtől függetlenül
+  # -print0 és read -d '': a szóközös fájlnevek is jók maradnak
+  find "$SRC" -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.png' \) -print0 |
+  while IFS= read -r -d '' file; do
+    dir="$SRC/$(date -r "$file" +%Y/%m)"   # pl. .../2026/11
+    target="$dir/$(basename "$file")"
+    if [[ -e "$target" ]]; then
+      echo "Kihagyva, már létezik: $target"; continue
+    fi
+    if $DRY_RUN; then
+      echo "Áthelyezném: $file -> $dir/"
+    else
+      mkdir -p "$dir" && mv -n "$file" "$dir/"
+    fi
+  done
+  ```
+
+  **Futtatás**
+  1. Mentsd el `kepek-rendezese.sh` néven, és tedd futtathatóvá: `chmod +x kepek-rendezese.sh`
+  2. Először próbaként: `./kepek-rendezese.sh --dry-run`
+  3. Ha a lista jó, futtasd kapcsoló nélkül.
+
+  **Ha valami nem úgy megy**
+  Ha egy fájl már létezik a célmappában, a script kihagyja, és kiírja. A `mv -n` semmit nem ír felül. [...]
+why: |
+  A próbafuttatás és a felülírás tiltása a két legfontosabb biztonsági háló: így előbb látod, mi történne, és nem veszítesz fájlt. A tudásszint megadása miatt a magyarázat a te szintedhez igazodik.
+
+  A szóközös fájlnevek külön kérése azért kell, mert ez a leggyakoribb rejtett hiba a gyorsan írt scriptekben.
+pitfalls:
+- Ismeretlen scriptet soha ne futtass rendszergazdaként (sudo), ha a feladat nem igényli.
+- Ha a mappád neve nem „Letöltések” (például angol rendszeren „Downloads”), írd át a script elején.
+follow_ups:
+- Írd át úgy, hogy a videókat is rendezze, külön mappába.
+- Hogyan futtathatom ezt automatikusan minden este?

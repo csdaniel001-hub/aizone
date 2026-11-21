@@ -1,0 +1,70 @@
+title: Előadás vagy panel rajongói találkozóra
+summary: Előadást tartanál egy cosplay-, anime- vagy képregényes rendezvényen? Kapsz beadható összefoglalót, időbeosztást és közönségbevonó ötleteket.
+category: geek-kultura
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- rendezvény
+- előadás
+- panel
+- con
+- rajongói közösség
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Előadást vagy panelbeszélgetést szeretnék tartani egy rajongói rendezvényen. Segíts összerakni.
+
+  A rendezvény és a közönség: [RENDEZVÉNY]
+  A téma, amiről beszélnék: [TÉMA]
+  Időkeret: [IDŐ]
+  Formátum (egyedül, panel több vendéggel, workshop): [FORMÁTUM]
+
+  Készíts:
+  1. Egy legfeljebb 80 szavas beadható összefoglalót a szervezőknek, figyelemfelkeltő címmel.
+  2. Időbeosztást percre bontva.
+  3. Két-három ötletet, hogyan vonjam be a közönséget.
+  4. Öt valószínű közönségkérdést.
+
+  Ne használj olyan képet vagy videót javaslatként, amelyhez nincs jogom. Jelöld, hol kell engedélyt kérnem.
+example_input:
+- field: RENDEZVÉNY
+  value: Kétnapos anime- és cosplayfesztivál, 15-30 éves közönség, kisterem 60 férőhellyel.
+- field: TÉMA
+  value: Hogyan készíts első cosplayt kis költségvetésből.
+- field: IDŐ
+  value: 45 perc
+- field: FORMÁTUM
+  value: Egyedül, kivetítővel, a végén kérdésekkel.
+example_tool: Claude
+example_output: |
+  **Beadható összefoglaló**
+  *Első cosplay 30 ezer forintból: tervtől a fotóig*
+  Nem kell drága anyag és varrógép ahhoz, hogy jól nézzen ki az első jelmezed. Megmutatom, hogyan válassz karaktert a tudásodhoz, mire költs és mire ne, és milyen olcsó trükkökkel lesz fotózható a végeredmény. A végén kérdezhettek, és hozhattok saját terveket is.
+
+  **Időbeosztás**
+  - 0-5 perc: bemutatkozás, kézfelemeléses kérdés: ki készített már cosplayt?
+  - 5-15 perc: karakterválasztás a tudásszinthez
+  - 15-27 perc: költségvetés, anyagok, beszerzési helyek
+  - 27-37 perc: gyors trükkök (EVA-hab, festés, paróka formázása)
+  - 37-45 perc: kérdések
+
+  **Közönségbevonás**
+  1. A legelején mindenki írja fel egy cetlire, milyen karaktert készítene.
+  2. [...]
+
+  **Valószínű kérdések**
+  - Hol vegyek olcsó parókát? [...]
+why: |
+  A beadható összefoglaló az, amivel a szervezők döntenek, ezért kapott szigorú szóhatárt. A percre bontott időbeosztás megakadályozza, hogy a bevezetés elvigye az időt.
+
+  A jogokra vonatkozó figyelmeztetés azért kell, mert rajongói előadásoknál könnyű engedély nélkül vetíteni mások fotóit vagy videóit.
+pitfalls:
+- A közönségkérdésekre készülj fel saját tapasztalatból, ne csak az AI válaszaiból.
+- Mások cosplayfotóit csak engedéllyel mutasd be, és tüntesd fel a fotóst és a cosplayert.
+follow_ups:
+- Írj ugyanebből 30 perces változatot.
+- Készíts egyoldalas kézikönyvet, amit a végén kioszthatok.

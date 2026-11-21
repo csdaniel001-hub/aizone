@@ -1,0 +1,86 @@
+title: Üzemzavar utáni elemzés hibáztatás nélkül
+seo_title: Üzemzavar-elemzés (postmortem) írása AI-jal
+summary: Leállás vagy hiba volt élesben? A jegyzeteidből idővonalas, hibáztatás nélküli elemzés lesz, kiváltó okokkal és felelőshöz rendelt teendőkkel.
+category: fejlesztes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- postmortem
+- üzemzavar
+- DevOps
+- incidens
+- csapat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj üzemzavar utáni elemzést (postmortem) a jegyzeteim alapján.
+
+  Mi történt, nyers jegyzetek, chatüzenetek, időpontok: [JEGYZETEK]
+  Hatás (kiket érintett, mennyi ideig): [HATÁS]
+  Kinek szól: [OLVASÓ]
+
+  Szerkezet:
+  1. Összefoglaló 3-4 mondatban.
+  2. Idővonal időpontokkal: észlelés, reakció, enyhítés, helyreállás.
+  3. Kiváltó okok: a közvetlen ok, és a mögöttes okok (miért nem fogta meg korábban semmi).
+  4. Ami jól ment.
+  5. Teendők táblázatban: teendő, típus (megelőzés, észlelés, enyhítés), felelős szerepkör, határidő-javaslat.
+
+  A hangnem legyen hibáztatás nélküli: rendszerekről és folyamatokról szóljon, ne személyekről. Időpontot vagy számot csak a jegyzetekből vegyél, és jelöld, ahol hiányzik adat.
+example_input:
+- field: JEGYZETEK
+  value: '14:02 riasztás: checkout 500-as hibák
+
+    14:10 Peti nézi, a fizetési szolgáltató felé időtúllépés
+
+    14:25 kiderül: reggeli kiadásban a timeout 30 s-ről 3 s-re ment (konfig elírás)
+
+    14:31 visszaállítás az előző kiadásra
+
+    14:38 hibaarány normális'
+- field: HATÁS
+  value: A webshop fizetése kb. 36 percig a legtöbb vásárlónál hibát adott. A pontos elveszett rendelésszám még nincs meg.
+- field: OLVASÓ
+  value: A fejlesztőcsapat és a termékvezető.
+example_tool: Claude
+example_output: |
+  **Összefoglaló**
+  Az üzemzavar napján 14:02 és 14:38 között a webshop fizetési folyamata a vásárlók többségénél hibát adott. Az ok egy reggeli kiadás konfigurációs hibája volt: a fizetési szolgáltató felé a várakozási idő 30 másodpercről 3 másodpercre csökkent. Az előző kiadás visszaállítása megoldotta a hibát.
+
+  **Idővonal**
+  - 14:02 riasztás a checkout 500-as hibáira (észlelés)
+  - 14:10 az ügyeletes megkezdi a vizsgálatot, időtúllépést lát a fizetési szolgáltató felé
+  - 14:25 az ok azonosítva: a timeout értéke a reggeli kiadásban
+  - 14:31 visszaállítás az előző kiadásra (enyhítés)
+  - 14:38 a hibaarány normális (helyreállás)
+  - A reggeli kiadás pontos időpontja: *hiányzik a jegyzetekből.*
+
+  **Kiváltó okok**
+  - Közvetlen ok: elírás a timeout értékében.
+  - Mögöttes okok: a konfigurációs értékekre nincs ellenőrzés vagy tartományvizsgálat, és a kiadás utáni füstteszt nem fut végig valós fizetésen. A hiba így órákig rejtve maradhatott, amíg forgalom nem jött.
+
+  **Ami jól ment**
+  A riasztás azonnal jelzett, a visszaállítás 6 perc alatt lement.
+
+  **Teendők**
+  | Teendő | Típus | Felelős | Határidő |
+  |---|---|---|---|
+  | Tartományellenőrzés a timeout-konfigurációkra | megelőzés | backend | 2 hét |
+  | Kiadás utáni tesztfizetés a sandboxban | észlelés | DevOps | 1 hónap |
+  | [...] | | | |
+
+  **Hiányzó adat:** az elveszett rendelések száma.
+why: |
+  A közvetlen és a mögöttes okok szétválasztása az elemzés lényege: a „valaki elírta” helyett az a kérdés, miért nem fogta meg semmi. A hibáztatás nélküli hangnem miatt az emberek őszintén elmondják, mi történt, legközelebb is.
+
+  A hiányzó adatok jelölése és a jegyzetekre korlátozás azért fontos, mert egy kitalált időpont vagy szám hamis képet ad, és rossz teendőkhöz vezet.
+pitfalls:
+- A jegyzetekből vedd ki a neveket, vagy cseréld szerepkörre, mielőtt bemásolod, különösen külső eszközbe.
+- A teendők felelőseit és határidejét a csapat döntse el, a modell javaslata csak kiindulópont.
+follow_ups:
+- Írj ebből egy rövid, nem technikai összefoglalót az ügyfélszolgálatnak.
+- Milyen riasztás jelzett volna már a reggeli kiadás után?

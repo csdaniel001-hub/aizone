@@ -1,0 +1,76 @@
+title: Adatbázis-migráció biztonságos terve
+seo_title: Adatbázis-migráció terve leállás nélkül
+summary: Oszlopot neveznél át, táblát bontanál vagy adatot alakítanál át éles rendszeren? Lépésenkénti tervet kapsz visszaállítással és ellenőrzéssel.
+category: fejlesztes
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- adatbázis
+- migráció
+- SQL
+- éles rendszer
+- visszaállítás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megtervezni egy adatbázis-migrációt éles rendszeren.
+
+  Adatbázis és eszközök (például PostgreSQL, ORM, migrációs eszköz): [KÖRNYEZET]
+  A jelenlegi séma érintett része: [SÉMA]
+  Mit szeretnék elérni: [CÉL]
+  Adatmennyiség és forgalom: [MÉRET]
+
+  Készíts tervet:
+  1. Lépések sorrendben, úgy, hogy a régi és az új alkalmazásverzió is működjön közben (bővítés, adatmásolás, átállás, takarítás).
+  2. Minden lépésnél: mi a kockázat, mennyi ideig zárolhat táblát, és hogyan lehet visszaállni.
+  3. Ellenőrző lekérdezések, amelyekkel látom, hogy az adat rendben átment.
+  4. Mit teszteljek előtte egy éles adatok másolatán.
+
+  Ha egy művelet zárolási viselkedése adatbázis-verziótól függ, jelezd, és ne állíts biztosat.
+example_input:
+- field: KÖRNYEZET
+  value: PostgreSQL 15, Django ORM és Django migrációk.
+- field: SÉMA
+  value: users tábla, benne egy full_name varchar oszlop.
+- field: CÉL
+  value: A full_name helyett külön first_name és last_name oszlop kell.
+- field: MÉRET
+  value: Kb. 2 millió sor, napközben folyamatos írás.
+example_tool: Claude
+example_output: |
+  **1. Bővítés (0. kiadás)**
+  Új, NULL-ozható `first_name` és `last_name` oszlop. PostgreSQL-ben az alapérték nélküli, NULL-ozható oszlop hozzáadása gyors, csak rövid zárolással jár.
+  Visszaállás: az oszlopok törlése.
+
+  **2. Kettős írás (1. kiadás)**
+  Az alkalmazás mostantól mindkét helyre ír: a `full_name`-be és az új oszlopokba is. Olvasni még a régiből olvas.
+
+  **3. Adatmásolás kötegekben**
+  A meglévő sorok kitöltése 5-10 ezres kötegekben, külön tranzakciókban, hogy ne legyen hosszú zárolás. A névszétbontás szabályát (például kettős vezetéknév, egytagú név) előre döntsétek el.
+  ```sql
+  SELECT count(*) FROM users WHERE first_name IS NULL AND full_name IS NOT NULL;
+  ```
+  Ez akkor jó, ha a végén 0.
+
+  **4. Átállás olvasásra (2. kiadás)**
+  Az alkalmazás az új oszlopokból olvas. A `full_name` írása marad egy kiadásig, a visszaállás miatt.
+
+  **5. Takarítás (3. kiadás)**
+  A `full_name` írásának megszüntetése, majd az oszlop törlése. [...]
+
+  **Teszt előtte**
+  A 3. lépést futtasd le egy friss éles másolaton, és mérd az időt kötegenként.
+why: |
+  A „bővítés, másolás, átállás, takarítás” sorrend teszi lehetővé, hogy a migráció alatt ne kelljen leállás, és bármikor vissza lehessen lépni. A méret és a forgalom megadása miatt a terv számol a zárolással és a kötegeléssel.
+
+  A verziófüggő zárolásra vonatkozó óvatosság fontos, mert ezen múlik, hogy egy lépés másodpercekig vagy percekig blokkolja a táblát.
+pitfalls:
+- Az AI tervét ne futtasd egyből éles rendszeren. Előbb mindig egy másolaton próbáld ki, és legyen friss mentésed.
+- A névszétbontás üzleti kérdés is. A szélső eseteket (két keresztnév, kötőjeles név) egyeztesd a csapattal.
+follow_ups:
+- Írd meg a Django migrációs fájlokat a 1. és 3. lépéshez.
+- Írj kötegelt adatmásoló parancsot folytatható módon.

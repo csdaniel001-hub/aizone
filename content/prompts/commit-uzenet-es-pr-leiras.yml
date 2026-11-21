@@ -1,0 +1,78 @@
+title: Commit üzenet és PR-leírás a változtatásaidból
+seo_title: Commit üzenet és PR-leírás írása AI-jal
+summary: Bemásolod a git diffet, és kapsz egy tömör commit üzenetet meg egy áttekinthető pull request leírást, tesztelési lépésekkel együtt.
+category: fejlesztes
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- git
+- commit
+- pull request
+- kódáttekintés
+- dokumentáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj commit üzenetet és pull request leírást ehhez a változtatáshoz.
+
+  A projekt és a commitkonvenció (például Conventional Commits, vagy nincs): [KONVENCIÓ]
+  Miért készült a változtatás: [CÉL]
+  A diff:
+  [DIFF]
+
+  Kérem:
+  1. Commit üzenet: egy legfeljebb 72 karakteres első sor, üres sor, majd 2-4 sor arról, mit és miért változtattam.
+  2. PR-leírás: összefoglaló, a változások listája, hogyan teszteltem (ezt a diffből és a célból következtesd ki, és jelöld, ha csak javaslat), kockázatok vagy visszafelé nem kompatibilis részek.
+
+  Csak arról írj, ami a diffben ténylegesen szerepel. Ha valami a diffből nem derül ki, kérdezz rá, ne találd ki.
+example_input:
+- field: KONVENCIÓ
+  value: Conventional Commits, angol nyelvű üzenetek.
+- field: CÉL
+  value: A felhasználók panaszkodtak, hogy a jelszó-visszaállító link 10 perc után lejár, ami túl rövid.
+- field: DIFF
+  value: '- RESET_TOKEN_TTL_MINUTES = 10
+
+    + RESET_TOKEN_TTL_MINUTES = int(os.getenv("RESET_TOKEN_TTL_MINUTES", 60))
+
+    ...
+
+    + def test_token_expires_after_configured_ttl(): ...'
+example_tool: Claude
+example_output: |
+  **Commit üzenet**
+  ```
+  fix(auth): extend password reset token lifetime to 60 minutes
+
+  The reset link expired after 10 minutes, which users reported as too short.
+  The lifetime is now configurable via RESET_TOKEN_TTL_MINUTES (default 60).
+  Adds a test for the configured expiry.
+  ```
+
+  **PR-leírás**
+  **Összefoglaló:** a jelszó-visszaállító token élettartama 10 percről 60 percre nő, és környezeti változóval állítható.
+
+  **Változások**
+  - `RESET_TOKEN_TTL_MINUTES` most a környezetből jön, alapértéke 60.
+  - Új teszt: a token a beállított idő után lejár.
+
+  **Tesztelés (javaslat)**
+  - A meglévő és az új tesztek futtatása.
+  - Kézzel: visszaállító e-mail kérése, a link megnyitása 15 perc után.
+
+  **Kockázat**
+  A hosszabb élettartam kicsit nagyobb időablakot ad egy kiszivárgott linknek. Érdemes ellenőrizni, hogy a token egyszer használatos-e. Ez a diffből nem derül ki.
+why: |
+  A cél mező adja meg a „miért”-et, amit a diff önmagában nem mutat meg, pedig a jó commit üzenet ettől hasznos. A konvenció megadásával a formátum illeszkedik a csapat szokásaihoz.
+
+  A tesztelési rész „javaslat” jelölése és a rákérdezés tiltja, hogy a modell olyan tesztet írjon le, amit le sem futtattál.
+pitfalls:
+- Ne másolj be titkot tartalmazó diffet (jelszó, API-kulcs, .env). Előtte nézd át, mit küldesz el.
+- Nagy diffnél a modell kihagyhat részleteket. Bontsd több commitra, vagy add meg fájlonként.
+follow_ups:
+- Írd meg a commit üzenetet magyarul is.
+- Milyen kérdéseket tenne fel egy kódáttekintő erre a PR-re?

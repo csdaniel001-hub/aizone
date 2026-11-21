@@ -1,0 +1,64 @@
+title: Nézési sorrend egy bonyolult franchise-hoz
+summary: 'Filmek, sorozatok, különkiadások: melyikkel kezdd? Ez a prompt megjelenési és belső időrendi sorrendet is ad, és megmondja, mi hagyható ki.'
+category: geek-kultura
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- film
+- sorozat
+- anime
+- nézési sorrend
+- franchise
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts eldönteni, milyen sorrendben nézzem meg ezt a franchise-t: [FRANCHISE].
+
+  Amit eddig láttam belőle: [AMIT LÁTTAM]
+  Mennyi időm van rá, és mi a célom (például csak a lényeg, vagy minden): [CÉL]
+
+  Készíts két listát:
+  1. Megjelenési sorrend: ahogy a nézők eredetileg látták.
+  2. Belső időrend: ahogy a történet eseményei követik egymást.
+
+  Ezután javasolj egy sorrendet nekem, és jelöld minden tételnél: kötelező, ajánlott vagy kihagyható, egy rövid indoklással.
+  Ne árulj el cselekményrészletet. Ha egy cím megjelenési évében vagy a sorrendjében nem vagy biztos, írd oda, hogy ellenőrizni kell, és ne találj ki címet.
+example_input:
+- field: FRANCHISE
+  value: A Gyűrűk Ura és A hobbit filmek
+- field: AMIT LÁTTAM
+  value: Semmit, csak a könyv elejét olvastam régen.
+- field: CÉL
+  value: Karácsonyi szünetben nézném meg, nagyjából 6-8 estém van. A teljes élmény érdekel, de nem akarok elakadni.
+example_tool: Claude
+example_output: |
+  **1. Megjelenési sorrend**
+  1. A Gyűrű Szövetsége (2001)
+  2. A két torony (2002)
+  3. A király visszatér (2003)
+  4. A hobbit: Váratlan utazás (2012)
+  5. A hobbit: Smaug pusztasága (2013)
+  6. A hobbit: Az öt sereg csatája (2014)
+
+  **2. Belső időrend**
+  A hobbit-trilógia játszódik előbb, utána következik A Gyűrűk Ura-trilógia.
+
+  **Javaslatom neked: megjelenési sorrend**
+  - A Gyűrű Szövetsége, A két torony, A király visszatér: **kötelező.** Ez a történet magja, és így ismered meg a világot úgy, ahogy a készítők tervezték.
+  - A hobbit-filmek: **ajánlott, utólag.** Előzménytörténetek, könnyedebb hangvétellel. Ha előbb nézed őket, néhány későbbi feszültség veszít az erejéből.
+
+  Hat estére ez pont kijön, egy film egy este. Ha a bővített változatokat választod, számolj filmenként nagyjából plusz fél-egy órával.
+why: |
+  A két külön lista miatt látod, miért vitatkoznak a rajongók a sorrendről, a javaslat pedig a te idődhöz és célodhoz igazodik. A „kötelező, ajánlott, kihagyható” jelölés segít, ha kevés az időd.
+
+  A spoilertilalom és a bizonytalanság jelzése fontos: a nagy franchise-oknál sok a különkiadás, rövidfilm és átnevezés, és a modell ezeknél könnyen téved.
+pitfalls:
+- A nagyon friss vagy kevésbé ismert részekről a modell lehet, hogy nem tud. Az új megjelenéseket ellenőrizd a hivatalos oldalon vagy a streamingszolgáltatónál.
+- Animéknél a filmek és OVA-k helye vitatott lehet. Ha a válasz bizonytalannak jelöl valamit, nézz utána egy rajongói adatbázisban.
+follow_ups:
+- Mely részeket lehet kihagyni, ha csak a fő történet érdekel?
+- Hol érhetők el ezek a részek legálisan Magyarországon?

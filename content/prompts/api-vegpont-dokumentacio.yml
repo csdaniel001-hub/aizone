@@ -1,0 +1,83 @@
+title: API-végpont dokumentálása kódból
+seo_title: API-dokumentáció írása végpontból AI-jal
+summary: 'Egy végpont kódjából kapsz fejlesztőbarát dokumentációt: paraméterek, kérés- és válaszpélda, hibakódok, és a nyitott kérdések listája.'
+category: fejlesztes
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- API
+- dokumentáció
+- REST
+- backend
+- OpenAPI
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts dokumentációt ehhez az API-végponthoz.
+
+  A kód (útvonal, kezelőfüggvény, validáció, modell): [KÓD]
+  Kinek szól a dokumentáció: [OLVASÓ]
+  Formátum: [FORMÁTUM]
+
+  A dokumentáció tartalmazza:
+  - a végpont célját egy mondatban,
+  - metódust és útvonalat, hitelesítést,
+  - paramétereket táblázatban (név, hely, típus, kötelező-e, leírás),
+  - egy kérés- és egy válaszpéldát,
+  - a lehetséges hibakódokat és jelentésüket.
+
+  Csak a kódból kiolvasható viselkedést írd le. Ami nem egyértelmű (például a jogosultság vagy a lapozás), azt gyűjtsd ki a végén „Nyitott kérdések” címmel.
+example_input:
+- field: KÓD
+  value: "@router.get(\"/orders/{order_id}\")\ndef get_order(order_id: int, include_items: bool = False, user=Depends(current_user)):\n    order = db.get(Order, order_id)\n    if not order: raise HTTPException(404, \"Order not found\")\n    if order.user_id != user.id: raise HTTPException(403)\n    return OrderOut.from_orm(order, include_items)"
+- field: OLVASÓ
+  value: Frontendfejlesztők a cégen belül.
+- field: FORMÁTUM
+  value: Markdown, a belső wikire.
+example_tool: Claude
+example_output: |
+  ## Rendelés lekérése
+
+  Egy rendelés adatait adja vissza a bejelentkezett felhasználónak.
+
+  **`GET /orders/{order_id}`**
+  Hitelesítés: bejelentkezett felhasználó szükséges.
+
+  | Név | Hely | Típus | Kötelező | Leírás |
+  |---|---|---|---|---|
+  | order_id | útvonal | egész szám | igen | A rendelés azonosítója |
+  | include_items | lekérdezés | logikai | nem | Ha `true`, a tételeket is visszaadja. Alapérték: `false` |
+
+  **Kérés**
+  ```
+  GET /orders/1042?include_items=true
+  ```
+
+  **Válasz (200)**
+  ```json
+  { "id": 1042, "status": "...", "items": [ ... ] }
+  ```
+  A mezők pontos listáját az `OrderOut` modell határozza meg.
+
+  **Hibakódok**
+  - `404`: nincs ilyen rendelés.
+  - `403`: a rendelés másik felhasználóé.
+  - `401`: valószínűleg a hitelesítés hiányakor, ez a `current_user` függőségtől függ.
+
+  **Nyitott kérdések**
+  - Milyen mezőket ad vissza pontosan az `OrderOut`?
+  - Adminisztrátor lekérheti más rendelését?
+why: |
+  A táblázatos paraméterlista és a példák miatt a dokumentációt gyorsan lehet használni, az olvasó megadása pedig eldönti, mennyi háttér kell. A „Nyitott kérdések” rész a legfontosabb: itt derül ki, hol hiányos a kód vagy a tudásod.
+
+  A kódra korlátozás megakadályozza, hogy a modell szokásos API-viselkedést (lapozás, rate limit) írjon le, ami nálatok talán nincs is.
+pitfalls:
+- A válaszpélda mezőit a valós modellből ellenőrizd, a modell gyakran kitalálja őket.
+- Ha van OpenAPI-sémátok, abból generált dokumentáció pontosabb. Ezt a promptot inkább a magyarázó szövegekhez használd.
+follow_ups:
+- Írd át OpenAPI 3 YAML formátumba.
+- Írj egy curl- és egy JavaScript fetch-példát.
