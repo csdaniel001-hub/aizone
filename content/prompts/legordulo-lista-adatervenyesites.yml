@@ -1,0 +1,73 @@
+title: Legördülő lista és adatérvényesítés, hogy ne lehessen rosszat beírni
+seo_title: 'Legördülő lista Excelben: adatérvényesítés'
+summary: Mindenki máshogy írja be ugyanazt, és nem lehet szűrni? Kapsz lépésenkénti útmutatót legördülő listához, függő listához és hibaüzenethez a saját táblázatodra.
+category: excel
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Excel
+- legördülő lista
+- adatérvényesítés
+- Google Táblázatok
+- adatminőség
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék legördülő listát és érvényesítést a táblázatomba, hogy mindenki egységesen töltse ki.
+
+  A táblázat felépítése (oszlopok, ki tölti ki): [TÁBLÁZAT]
+  Melyik oszlopban milyen értékek lehetnek: [ÉRTÉKEK]
+  Program és nyelv (például magyar Excel 365, Google Táblázatok): [PROGRAM]
+
+  Kérem:
+  1. Lépésenként, a menük nevével, hogyan hozzam létre a legördülő listát egy külön lapon tárolt listából.
+  2. Ha az egyik lista a másiktól függ (például kategória, alkategória), annak a megoldását is.
+  3. Érvényesítést a többi oszlopra (például dátum, szám tartományban), és egy érthető hibaüzenet szövegét.
+  4. Hogyan tudom később bővíteni a listát úgy, hogy ne kelljen mindent újra beállítani.
+
+  Ha egy menü vagy függvény neve eltérhet a programom verziójában, jelezd, és add meg az angol nevét is.
+example_input:
+- field: TÁBLÁZAT
+  value: 'Közös beszerzési igénylőlap egy irodában: dátum, igénylő neve, kategória, tétel, darabszám, sürgősség. Tíz kolléga tölti ki.'
+- field: ÉRTÉKEK
+  value: 'Kategória: Irodaszer, Konyha, Informatika. Tétel a kategória szerint (például Irodaszer: toll, papír, mappa). Sürgősség: Normál, Sürgős. Darabszám: 1 és 50 között.'
+- field: PROGRAM
+  value: Magyar nyelvű Excel 365.
+example_tool: Claude
+example_output: |
+  **1. Listák egy külön lapon**
+  Hozz létre egy „Listák” nevű lapot. Az A oszlopba írd a kategóriákat (Irodaszer, Konyha, Informatika), mellé oszloponként a tételeket, az oszlop tetején a kategória nevével.
+
+  Jelöld ki a kategóriákat, és a **Beszúrás > Táblázat** menüvel alakítsd táblázattá. Így ha új sort írsz alá, a lista automatikusan bővül.
+
+  **2. Legördülő lista a kategóriára**
+  1. Az igénylőlapon jelöld ki a Kategória oszlopot (a fejléc alatt).
+  2. **Adatok > Adatérvényesítés** (angolul: Data Validation).
+  3. A **Megengedve** mezőben (angolul: Allow): **Lista**. Forrás: a Listák lap kategóriái, például `=Listák!$A$2:$A$4`, vagy egy névvel ellátott tartomány.
+
+  **3. Függő lista a tételre**
+  1. Nevezd el a tételek oszlopait pontosan a kategória nevével: jelöld ki az Irodaszer alatti tételeket, és a **Képletek > Név megadása** menüben add meg az „Irodaszer” nevet. Ugyanígy a többit.
+  2. A Tétel oszlop érvényesítésénél a forrás: `=INDIREKT(C2)`, ahol C2 a kategória cellája. (Angolul: INDIRECT.)
+  Figyelem: a névben nem lehet szóköz. Ha egy kategória két szó, használj aláhúzást.
+
+  **4. Érvényesítés a többi oszlopra**
+  - Darabszám: Megengedve **Egész szám**, **között**, 1 és 50.
+  - Dátum: **Dátum**, például nagyobb vagy egyenlő, mint `=MA()`.
+  - A **Hibaüzenet** fülön: „A darabszám 1 és 50 között lehet. Ha többre van szükség, írj a beszerzésnek.”
+
+  **5. Bővítés később**
+  A kategórialistát a táblázattá alakítás miatt elég alá írni. A tételeknél a névvel ellátott tartományt bővítsd, vagy szintén alakítsd táblázattá.
+why: |
+  A külön lapon tárolt lista és a táblázattá alakítás miatt a legördülő lista később is karbantartható, nem kell minden cellánál újra beállítani. A függő lista a leggyakoribb igény, és a legtöbb útmutató ezt hagyja ki.
+
+  Az angol nevek megadása azért kell, mert a magyar menük és függvénynevek verziónként eltérhetnek, és angol nyelvű leírásokban is utána tudsz nézni.
+pitfalls:
+- 'Az érvényesítés nem véd a bemásolt értékek ellen: ha valaki máshonnan illeszt be, a hibás érték bekerülhet.'
+- Az INDIREKT függvény más munkafüzetre hivatkozva csak akkor működik, ha az a munkafüzet is nyitva van.
+follow_ups:
+- Hogyan oldjam meg ugyanezt Google Táblázatokban?
+- Hogyan színezzem automatikusan a sürgős sorokat?

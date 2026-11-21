@@ -1,0 +1,81 @@
+title: Szöveg szétválasztása és összefűzése képlettel
+seo_title: Szöveg szétválasztása és összefűzése Excelben
+summary: Egy cellában a teljes név és cím, vagy fordítva, külön cellákból kellene egy szöveg? Képleteket kapsz a saját adataidra, a szélső esetekkel együtt.
+category: excel
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Excel
+- szövegfüggvények
+- adattisztítás
+- képlet
+- Google Táblázatok
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szöveget kellene szétválasztanom vagy összefűznöm a táblázatomban. Segíts képlettel.
+
+  Mi van most a cellákban (néhány valós példa, személyes adat nélkül vagy kitalálva): [PÉLDÁK]
+  Mit szeretnék kapni: [CÉL]
+  Program és nyelv: [PROGRAM]
+
+  Kérem:
+  1. A legegyszerűbb képletet, a programom nyelvén, és mellé az angol függvénynevet.
+  2. Ha a programomban nincs meg az újabb függvény, egy régebbi verzióban is működő megoldást.
+  3. A szélső eseteket a példáim alapján (például hiányzó rész, dupla szóköz), és hogyan kezeljem őket.
+  4. Ha képlet nélkül egyszerűbb (például Szövegből oszlopok, Villámkitöltés), azt is mondd el.
+
+  Ha egy függvény magyar neve nem biztos, írd oda, hogy ellenőrizni kell, és add meg az angol nevet.
+example_input:
+- field: PÉLDÁK
+  value: 'A oszlop: „Budapest, Fő utca 12.”, „Szeged,Kossuth tér 3”, „Pécs, ”
+
+    B oszlop: vezetéknév, C oszlop: keresztnév'
+- field: CÉL
+  value: Az A oszlopból külön a várost és a címet. A B és C oszlopból egy „Vezetéknév Keresztnév” formájú teljes nevet.
+- field: PROGRAM
+  value: Magyar Excel 365.
+example_tool: Claude
+example_output: |
+  **1. Város és cím szétválasztása**
+  Excel 365-ben a legegyszerűbb:
+  ```
+  Város: =KIMETSZ(SZÖVEGELŐTTE(A2; ","))
+  Cím:   =KIMETSZ(SZÖVEGUTÁNA(A2; ","))
+  ```
+  Angolul: `TEXTBEFORE`, `TEXTAFTER`, `TRIM`. A magyar nevet ellenőrizd a saját Exceledben a Függvény beszúrása ablakban.
+
+  A KIMETSZ (TRIM) levágja a vessző utáni szóközt, így a „Szeged,Kossuth tér 3” és a „Budapest, Fő utca 12.” is egyformán jó lesz.
+
+  **Régebbi Excelben:**
+  ```
+  Város: =KIMETSZ(BAL(A2; SZÖVEG.KERES(","; A2) - 1))
+  Cím:   =KIMETSZ(KÖZÉP(A2; SZÖVEG.KERES(","; A2) + 1; 200))
+  ```
+  Angolul: `LEFT`, `MID`, `FIND`.
+
+  **Szélső eset:** a „Pécs, ” sorban a cím üres lesz. Ez rendben van, de ha jelezni szeretnéd, és a cím például a D oszlopba kerül: `=HA(D2=""; "hiányzó cím"; D2)` (angolul `IF`). Ha egy cellában nincs vessző, a képlet hibát ad. Ezt a `HAHIBA` (angolul `IFERROR`) függvénnyel kezelheted.
+
+  **2. Teljes név összefűzése**
+  ```
+  =KIMETSZ(B2 & " " & C2)
+  ```
+  Ha valakinek nincs keresztneve a táblázatban, a KIMETSZ eltávolítja a felesleges szóközt.
+
+  **3. Képlet nélkül**
+  - **Adatok > Szövegből oszlopok:** a vessző mentén egyszerre szétválasztja az egész oszlopot. Gyors, de ha az adat változik, nem frissül.
+  - **Villámkitöltés (Ctrl+E):** írd be kézzel az első két sor eredményét, és az Excel kitalálja a mintát. Mindig ellenőrizd az eredményt.
+why: |
+  A saját példák miatt a modell a valódi szélső esetekre is megoldást ad (hiányzó szóköz, üres cím), ami a legtöbb általános képletnél kimarad. A régebbi verziós megoldás azért kell, mert sok helyen még nem Excel 365 fut, és az újabb függvények ott nem működnek.
+
+  A függvénynevek óvatos kezelése azért fontos, mert a magyar Excel függvénynevei sokszor nem tükörfordítások, és a modell ezekben könnyen téved.
+pitfalls:
+- Személyes adatokat ne másolj be. Kitalált, de hasonló szerkezetű példák is elegendőek.
+- A Szövegből oszlopok felülírhatja a szomszédos oszlopokat. Előtte szúrj be üres oszlopokat.
+follow_ups:
+- Hogyan válasszam szét a címet irányítószámra, városra és utcára?
+- Írd meg ugyanezt Google Táblázatokra.

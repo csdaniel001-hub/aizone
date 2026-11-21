@@ -1,0 +1,74 @@
+title: 'Viselkedési interjúkérdések: STAR-válaszok a saját példáidból'
+seo_title: 'STAR-módszer: interjúválaszok saját példából'
+summary: „Mesélj egy helyzetről, amikor...” Az ilyen kérdésekre a saját élményeidből építünk szerkezetes válaszokat, kitalált eredmények és betanult frázisok nélkül.
+category: allaskereses
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- állásinterjú
+- STAR
+- viselkedési kérdések
+- felkészülés
+- kompetencia
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Állásinterjúra készülök. Segíts a viselkedési kérdésekre („Mesélj egy helyzetről, amikor...”) felkészülni.
+
+  A pozíció és a fontos elvárások a hirdetésből: [POZÍCIÓ]
+  Néhány helyzet a munkámból, nyersen, ahogy eszembe jut: [HELYZETEK]
+
+  Kérem:
+  1. Válassz ki 5 valószínű viselkedési kérdést a hirdetés elvárásai alapján.
+  2. Mindegyikhez párosíts egy helyzetet a listámból, és építs belőle STAR-választ: helyzet, feladat, amit én csináltam, eredmény. Legfeljebb 150 szó válaszonként.
+  3. Ha egy helyzetből hiányzik az eredmény vagy a saját szerepem, írj ide egy kérdést nekem, ne találd ki.
+  4. Mindegyik válasznál egy lehetséges továbbkérdezést, amire készüljek.
+
+  A válasz az én szavaimmal, egyes szám első személyben szóljon, ne legyen benne üres frázis („csapatjátékos vagyok”).
+example_input:
+- field: POZÍCIÓ
+  value: 'Projektkoordinátor egy rendezvényszervező cégnél. Elvárások: határidők kezelése, ügyfélkommunikáció, problémamegoldás nyomás alatt.'
+- field: HELYZETEK
+  value: '- Egy céges konferencia előtt két nappal lemondta a technikus, kerestem helyette másikat.
+
+    - Egy ügyfél folyton változtatta a programot, készítettem neki egy jóváhagyási táblázatot.
+
+    - Egyszer elrontottam a szállásfoglalást 20 főre, rossz dátumra.
+
+    - Átvettem egy kolléga projektjét, amikor beteg lett.'
+example_tool: Claude
+example_output: |
+  **1. „Mesélj egy helyzetről, amikor nyomás alatt kellett megoldanod egy váratlan problémát.”**
+  *Helyzet:* egy 200 fős céges konferencia előtt két nappal lemondta a technikusunk.
+  *Feladat:* nekem kellett pótolnom, hogy a hang és a kivetítés működjön.
+  *Amit csináltam:* felhívtam a korábbi beszállítóinkat, és [hányat?] [...]. Közben egyeztettem a helyszínnel, hogy a saját technikájukat is igénybe vehetjük-e tartaléknak.
+  *Eredmény:* [ez hiányzik].
+  **Kérdés neked:** hányadik hívásra találtál technikust, és hogyan ment végül a konferencia? Volt-e utólag visszajelzés az ügyféltől?
+  *Továbbkérdezés:* „Mit csinálnál másképp, hogy ilyen ne forduljon elő?”
+
+  **2. „Hogyan kezeltél egy nehéz ügyfelet?”**
+  *Helyzet:* egy ügyfél a rendezvény előtti hetekben többször is módosította a programot.
+  *Feladat:* úgy kellett követnem a változásokat, hogy a beszállítók is mindig a jó verziót kapják.
+  *Amit csináltam:* készítettem egy jóváhagyási táblázatot, amelyben minden változtatást dátummal rögzítettünk, és az ügyfél jóváhagyta, mielőtt továbbküldtem.
+  *Eredmény:* [Csökkent a változtatások száma? Kevesebb lett a félreértés?]
+  *Továbbkérdezés:* „Hogyan reagált az ügyfél a táblázatra?”
+
+  **3. „Mesélj egy hibádról.”**
+  A szállásfoglalás esete jó választás, mert őszinte. [...]
+  **Kérdés neked:** hogyan vetted észre a hibát, és mit csináltál, hogy helyrehozd?
+
+  [...]
+why: |
+  A STAR-szerkezet a viselkedési kérdésekre adott válaszok bevált formája: a kérdező így pontosan látja, mit csináltál te, és mi lett az eredménye. A hiányzó eredmények rákérdezése a legfontosabb rész, mert a kitalált szám vagy siker az interjún könnyen kiderül.
+
+  Az első személy és a frázisok tilalma miatt a válasz a tiéd lesz, és nem úgy hangzik, mintha bemagoltad volna.
+pitfalls:
+- Ne tanuld be szó szerint a válaszokat. A szerkezetet és a kulcspontokat jegyezd meg, és mondd el a saját szavaiddal.
+- A hibás helyzetnél ne hibáztass másokat. Az számít, mit tanultál belőle.
+follow_ups:
+- Kérdezz ki a válaszaimról, mint egy interjúztató.
+- Rövidítsd le mindegyiket 60 másodpercben elmondhatóra.

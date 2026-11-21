@@ -1,0 +1,76 @@
+title: Visszajelzés kérése elutasítás után
+seo_title: 'Visszajelzés kérése elutasítás után: levél'
+summary: Nem téged választottak, de szeretnéd tudni, miért. Kapsz egy rövid, kulturált levelet, amely visszajelzést kér, és nyitva hagyja a kaput a jövőre.
+category: allaskereses
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- elutasítás
+- visszajelzés
+- állásinterjú
+- e-mail
+- kapcsolattartás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Elutasítottak egy állásra. Írj rövid levelet, amelyben visszajelzést kérek.
+
+  A pozíció és a cég: [POZÍCIÓ]
+  Meddig jutottam a folyamatban, és kivel beszéltem: [FOLYAMAT]
+  Mit szeretnék megtudni: [KÉRDÉS]
+  Szeretném-e, hogy később is gondoljanak rám: [JÖVŐ]
+
+  A levél:
+  - legyen rövid, legfeljebb 120 szó,
+  - köszönje meg az időt,
+  - egy-két konkrét kérdést tegyen fel, amire könnyű válaszolni,
+  - ne vitassa a döntést, és ne legyen benne csalódottság vagy könyörgés.
+
+  Adj két változatot: egy tegeződőt és egy magázódót.
+example_input:
+- field: POZÍCIÓ
+  value: Junior adatelemző egy pénzügyi cégnél.
+- field: FOLYAMAT
+  value: Két forduló volt, a második egy otthoni feladat és annak bemutatása. A HR-es kolléga és a csapatvezető volt jelen.
+- field: KÉRDÉS
+  value: Az otthoni feladatban mi volt a gyenge pont, és mit kellene fejlesztenem.
+- field: JÖVŐ
+  value: Igen, szívesen jelentkeznék később más pozícióra náluk.
+example_tool: Claude
+example_output: |
+  **Tegeződő változat**
+  Tárgy: Köszönöm a lehetőséget, és egy kérdés
+
+  Szia [Név]!
+
+  Köszönöm, hogy értesítettél, és hogy időt szántatok rám a két forduló alatt. Sokat tanultam az otthoni feladatból.
+
+  Ha van rá lehetőséged, egy-két mondatban elmondanád, mi volt a feladatom leggyengébb pontja, és min érdemes dolgoznom? Ez sokat segítene a fejlődésemben.
+
+  Ha a jövőben nyílik olyan pozíció, ahol hasznos lehetek, szívesen jelentkeznék újra.
+
+  Köszönöm még egyszer,
+  [Név]
+
+  **Magázódó változat**
+  Tárgy: Köszönöm a lehetőséget, és egy kérdés
+
+  Kedves [Név]!
+
+  Köszönöm az értesítést és a két forduló alatt rám fordított időt. Az otthoni feladat sokat tanított.
+
+  Ha módja van rá, egy-két mondatban elmondaná, mi volt a feladatom leggyengébb pontja, és min érdemes dolgoznom? [...]
+why: |
+  A rövid, könnyen megválaszolható kérdés azért fontos, mert a toborzók sokszor nem adnak visszajelzést, főleg ha hosszú vagy általános kérdést kapnak. Az otthoni feladatra vonatkozó konkrét kérdésre sokkal nagyobb eséllyel válaszolnak.
+
+  A vita és a csalódottság tilalma miatt a levél jó benyomást hagy, ami a jövőbeli jelentkezésnél számíthat.
+pitfalls:
+- Ha nem válaszolnak, ne írj újra. Sok cég belső szabály miatt nem ad részletes visszajelzést.
+- A visszajelzésre, ha jön, köszönd meg, és ne vitatkozz vele.
+follow_ups:
+- Ha megkaptam a visszajelzést, hogyan dolgozzam fel?
+- Írj egy rövid köszönő választ a visszajelzésre.

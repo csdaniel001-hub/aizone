@@ -1,0 +1,74 @@
+title: Két állásajánlat összevetése
+seo_title: 'Két állásajánlat összevetése: szempontok'
+summary: Két ajánlat, és nem tudsz dönteni? A saját szempontjaid súlyozásával áttekinthető összevetést kapsz, és azt is, milyen kérdések maradtak még nyitva.
+category: allaskereses
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- állásajánlat
+- döntés
+- összehasonlítás
+- karrier
+- munkahelyváltás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Két állásajánlat között választok. Segíts átláthatóan összevetni.
+
+  Az A ajánlat: [A AJÁNLAT]
+  A B ajánlat: [B AJÁNLAT]
+  Mi fontos nekem most, és mennyire (fontossági sorrendben): [SZEMPONTOK]
+  Az élethelyzetem röviden: [ÉLETHELYZET]
+
+  Kérem:
+  1. Táblázatot a szempontjaim szerint, mindkét ajánlatra, egy rövid értékeléssel, súlyozva a fontossági sorrenddel.
+  2. Mi az, ami a táblázatban nem látszik, de számíthat (például fejlődés, csapat, bizonytalanság).
+  3. Nyitott kérdéseket, amelyeket döntés előtt érdemes feltenni a cégeknek.
+  4. A végén mondd el, melyik felé hajlana a súlyozás, de a döntést hagyd rám.
+
+  A bérrel kapcsolatos összeget csak a megadottakból számold, és ne adj adózási vagy pénzügyi tanácsot.
+example_input:
+- field: A AJÁNLAT
+  value: Nagyvállalat, ügyfélszolgálati csoportvezető. Bruttó 720 000 Ft, cafeteria, irodából dolgozás heti 4 nap, 50 perc utazás egy irányba.
+- field: B AJÁNLAT
+  value: Startup, ügyfélélmény-vezető, új pozíció. Bruttó 680 000 Ft, teljesen távmunka, a cég fél éve kapott befektetést.
+- field: SZEMPONTOK
+  value: 1. kevesebb utazás, 2. szakmai fejlődés, 3. stabilitás, 4. bér
+- field: ÉLETHELYZET
+  value: Két kisgyerekem van, a párom is dolgozik.
+example_tool: Claude
+example_output: |
+  **Összevetés (súly: 1. szempont = 4, 2. = 3, 3. = 2, 4. = 1)**
+  | Szempont | Súly | A: nagyvállalat | B: startup |
+  |---|---|---|---|
+  | Kevesebb utazás | 4 | Heti 4 nap × 100 perc ≈ 6,7 óra utazás hetente. **Gyengébb** | Nincs utazás. **Erősebb** |
+  | Szakmai fejlődés | 3 | Kiforrott folyamatok, megtanulod, hogyan működik nagyban | Új pozíció, te építed fel. Gyorsabb tanulás, kevesebb támogatás |
+  | Stabilitás | 2 | **Erősebb**: nagyvállalat | Befektetés fél éve. Kérdés, mennyi időre elég |
+  | Bér | 1 | Bruttó 40 000 Ft-tal több, plusz cafeteria | Kevesebb |
+
+  **Ami nem látszik a táblázatban**
+  - A startupban az „új pozíció” jelentheti, hogy sok a bizonytalanság a feladatokban is.
+  - A heti közel 7 óra utazás két kisgyerek mellett komoly időtényező.
+  - A nagyvállalatnál a csoportvezetői rang a következő álláskeresésnél is jól mutathat.
+
+  **Nyitott kérdések**
+  - *B:* Mennyi időre elég a befektetés? Kinek jelent a pozíció, és mi lesz az első félév célja?
+  - *A:* Mennyire rugalmas a heti 4 iroda, lehet-e később kevesebb?
+  - *Mindkettő:* próbaidő hossza, felmondási idő.
+
+  **Merre hajlik a súlyozás?**
+  A te sorrended szerint a B felé, mert az utazás az első szempontod, és ott a legnagyobb a különbség. A stabilitás viszont a B gyengébb pontja, ezért a befektetéssel kapcsolatos kérdésre adott válasz sokat számíthat. A döntés a tiéd.
+why: |
+  A súlyozás azért fontos, mert két ajánlat ritkán különbözik minden szempontban egyformán. Ami neked az első, annak nagyobb súllyal kell számítania. A „mi nem látszik” rész védi meg a döntést attól, hogy csak a mérhető dolgok számítsanak.
+
+  A végső döntés rád hagyása és a pénzügyi tanács tilalma azért kell, mert a döntés az élethelyzetedtől függ, amit a modell csak részben lát.
+pitfalls:
+- A bruttó bér összehasonlításánál a cafeteria és más juttatások értéke cégenként eltérhet. Kérj róla pontos tájékoztatást.
+- Ne hagyd, hogy egy szempont eltakarja a többit. Aludj rá egyet, mielőtt döntesz.
+follow_ups:
+- Írj e-mailt a B cégnek a nyitott kérdéseimmel.
+- Hogyan mondjam le udvariasan azt az ajánlatot, amit nem választok?

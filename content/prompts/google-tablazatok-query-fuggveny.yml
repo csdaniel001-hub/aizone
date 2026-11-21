@@ -1,0 +1,81 @@
+title: QUERY függvény Google Táblázatokban, egyszerű nyelvből
+seo_title: QUERY függvény Google Táblázatokban AI-jal
+summary: Szűrnél, csoportosítanál és összegeznél egyetlen képlettel? Elmondod, mit szeretnél látni, és kapsz egy működő QUERY-képletet soronkénti magyarázattal.
+category: excel
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Google Táblázatok
+- QUERY
+- képlet
+- adatszűrés
+- riport
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Google Táblázatokban szeretnék egy QUERY-képletet. Segíts megírni.
+
+  Az adatok helye és oszlopai (lap neve, tartomány, oszlopfejlécek és betűjelük): [ADATOK]
+  Mit szeretnék látni, egyszerű szavakkal: [CÉL]
+  A táblázat nyelvi beállítása (például magyar, ahol a képletben pontosvessző kell): [BEÁLLÍTÁS]
+
+  Kérem:
+  1. A kész képletet.
+  2. Soronként vagy részenként a magyarázatát: mit csinál a select, where, group by, order by, label rész.
+  3. A gyakori hibákat ennél a képletnél (például vegyes adattípus egy oszlopban, dátumok formátuma).
+  4. Hogyan módosítsam, ha később más szűrést szeretnék.
+
+  Ha a képlet egy része a nyelvi beállítástól függ (elválasztó, dátumformátum), jelezd.
+example_input:
+- field: ADATOK
+  value: 'Lap neve: Eladások. A1:E500. Oszlopok: A: Dátum, B: Üzlet, C: Termék, D: Darab, E: Bevétel (Ft).'
+- field: CÉL
+  value: Üzletenként a 2026. évi teljes bevétel, a legnagyobbal kezdve, csak azokra a sorokra, ahol a darab nagyobb, mint 0.
+- field: BEÁLLÍTÁS
+  value: Magyar területi beállítás.
+example_tool: Claude
+example_output: |
+  **A képlet**
+  ```
+  =QUERY(Eladások!A1:E500;
+   "select B, sum(E)
+    where D > 0 and A >= date '2026-01-01' and A < date '2027-01-01'
+    group by B
+    order by sum(E) desc
+    label B 'Üzlet', sum(E) 'Bevétel 2026'";
+   1)
+  ```
+
+  **Magyarázat**
+  - `Eladások!A1:E500`: az adatok helye, fejléccel együtt.
+  - `select B, sum(E)`: az üzlet neve és a bevétel összege.
+  - `where D > 0`: csak ahol a darab nagyobb, mint 0.
+  - `A >= date '2026-01-01' and A < date '2027-01-01'`: csak a 2026-os dátumok. A dátumot a QUERY-n belül mindig ebben a formában kell megadni, `éééé-hh-nn`, a területi beállítástól függetlenül.
+  - `group by B`: üzletenként csoportosít.
+  - `order by sum(E) desc`: a legnagyobb bevétel elöl.
+  - `label`: az oszlopok fejlécét adja meg az eredményben.
+  - Az utolsó `1`: az első sor fejléc.
+
+  **Magyar beállítás**
+  A QUERY argumentumai között pontosvessző kell (`;`), a szöveges lekérdezésen belül viszont az oszlopokat vessző választja el, ez nem változik.
+
+  **Gyakori hibák**
+  - Ha az A oszlopban van szövegként beírt dátum, azt a QUERY figyelmen kívül hagyhatja. Ellenőrizd, hogy minden dátum valódi dátum-e.
+  - Ha egy oszlopban vegyesen van szám és szöveg, a QUERY a többségi típust használja, a többit üresnek veszi.
+
+  **Módosítás**
+  Ha csak egy üzlet kell: `where B = 'Szeged' and ...`. Ha havonkénti bontás: `select B, month(A)+1, sum(E) ... group by B, month(A)+1`. A `month()` a QUERY-ben 0-tól számol, ezért kell a +1.
+why: |
+  A QUERY-képlet ereje az, hogy egy képletben szűr, csoportosít és rendez, de a szintaxisa szokatlan. A részenkénti magyarázat miatt később magad is tudod módosítani. A nyelvi beállítás külön kezelése azért fontos, mert magyar beállításnál a pontosvessző és a vessző keveredése a leggyakoribb hiba.
+
+  A vegyes adattípusra vonatkozó figyelmeztetés a QUERY egyik legkevésbé ismert, de leggyakoribb hibaforrása.
+pitfalls:
+- 'Ha az adattartomány nő, a fix A1:E500 helyett használj nyitott tartományt (A1:E), de akkor a fejléc utáni üres sorok is bekerülnek. Szűrd ki őket: `where B is not null`.'
+- A QUERY eredménye nem szerkeszthető, mert képlet. Ha kézzel módosítanál, másold be értékként egy másik lapra.
+follow_ups:
+- Írd át úgy, hogy havonkénti bontás legyen oszlopokban (pivot).
+- Hogyan készítsek diagramot ebből az eredményből?

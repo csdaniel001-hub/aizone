@@ -1,0 +1,76 @@
+title: Munkanapok és határidők számolása képletekkel
+seo_title: Munkanapok és határidő számolása Excelben
+summary: Mikor jár le a 15 munkanapos határidő, ünnepnapokkal együtt? Kapsz képleteket a magyar Excel függvénynevekkel, ünnepnaplistával és ellenőrzési tippel.
+category: excel
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Excel
+- munkanap
+- határidő
+- dátumfüggvények
+- ünnepnap
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Munkanapokkal és határidőkkel kell számolnom a táblázatomban. Segíts a képletekben.
+
+  Mit szeretnék kiszámolni: [FELADAT]
+  Az adatok helye (oszlopok, formátum): [ADATOK]
+  Program és nyelv: [PROGRAM]
+  Milyen napok nem számítanak munkanapnak (hétvége, ünnepek, más): [SZABADNAPOK]
+
+  Kérem:
+  1. A képleteket a programom nyelvén, és mellé az angol függvénynevet.
+  2. Hogyan adjam meg az ünnepnapokat egy külön listában, és hogyan hivatkozzam rá.
+  3. Mire figyeljek (például a kezdőnap beleszámít-e, áthelyezett munkanapok).
+  4. Egy ellenőrzési módszert, hogy tudjam, jó-e az eredmény.
+
+  Az ünnepnapok dátumát ne generáld le konkrét évre, mert ezek évente változhatnak, és az áthelyezett munkanapokat a hivatalos rendelet határozza meg. Csak a lista szerkezetét add meg.
+example_input:
+- field: FELADAT
+  value: 'Egy ügyintézési határidő-figyelőt szeretnék: a beérkezés dátumából számolja ki, mikor jár le a 15 munkanapos határidő, és hány munkanap van még hátra.'
+- field: ADATOK
+  value: 'A oszlop: beérkezés dátuma. B oszlop: határidő munkanapban (általában 15). Egy-egy sor egy ügy.'
+- field: PROGRAM
+  value: Magyar nyelvű Excel 365.
+- field: SZABADNAPOK
+  value: Szombat, vasárnap, a magyar munkaszüneti napok. Van, hogy egy szombat áthelyezett munkanap.
+example_tool: Claude
+example_output: |
+  **1. Ünnepnaplista**
+  Hozz létre egy „Ünnepek” lapot, és az A oszlopba írd az adott év munkaszüneti napjait és pihenőnapjait dátumként. A forrás a hivatalos munkaszüneti napokról szóló rendelet. Alakítsd táblázattá (**Beszúrás > Táblázat**), és nevezd el „Unnepek”-nek.
+
+  **2. A határidő dátuma (C oszlop)**
+  ```
+  =KALK.MUNKANAP(A2; B2; Unnepek[Dátum])
+  ```
+  Angolul: `WORKDAY`. A függvény a kezdőnapot nem számítja bele, vagyis a beérkezés másnapjától számol. Ha nálatok a beérkezés napja is számít, ezt a szabályt ellenőrizd.
+
+  **3. Hátralévő munkanapok (D oszlop)**
+  ```
+  =ÖSSZ.MUNKANAP(MA(); C2; Unnepek[Dátum]) - 1
+  ```
+  Angolul: `NETWORKDAYS`, `TODAY`. Az ÖSSZ.MUNKANAP a kezdő- és a záró napot is beleszámolja, ezért a -1. Döntsd el, hogy a mai napot hátralévőnek tekinted-e.
+
+  **4. Áthelyezett szombati munkanap**
+  A KALK.MUNKANAP és az ÖSSZ.MUNKANAP nem tudja, hogy egy szombat munkanap. Két megoldás:
+  - Ha ritkán fordul elő, kézzel korrigálsz.
+  - Pontosabban: egy segédoszlopos naptár, ahol minden naphoz megadod, munkanap-e (1 vagy 0), és azzal számolsz. [...]
+
+  **5. Ellenőrzés**
+  Válassz ki három ügyet, köztük egyet, amelyik ünnepet érint, és számold ki a határidőt naptárban kézzel. Ha egyezik, jók a képletek.
+why: |
+  A külön ünnepnaplista miatt a képletek évről évre használhatók maradnak, csak a listát kell frissíteni. A kezdőnapra és a -1-re vonatkozó magyarázat azért fontos, mert a határidő-számításnál ezen múlik egy nap eltérés.
+
+  Az ünnepnapok legenerálásának tilalma védi meg a táblázatot a hibás dátumoktól: az áthelyezett munkanapokat minden évben rendelet szabja meg.
+pitfalls:
+- 'Jogi határidőnél ne csak a táblázatra hagyatkozz: a határidő számításának szabályát (például mikor kezdődik) a vonatkozó jogszabály határozza meg. Ez nem jogi tanácsadás.'
+- A dátumoknak valódi dátumként kell szerepelniük, nem szövegként, különben a képlet hibát ad.
+follow_ups:
+- Színezze a táblázat pirosra azokat az ügyeket, ahol 3 munkanap alatt van a hátralévő idő.
+- Hogyan készítsek segédoszlopos munkanapnaptárat?

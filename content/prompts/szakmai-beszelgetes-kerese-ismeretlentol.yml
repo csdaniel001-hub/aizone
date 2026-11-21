@@ -1,0 +1,73 @@
+title: Szakmai beszélgetés kérése valakitől, akit nem ismersz
+seo_title: 'Szakmai beszélgetés kérése LinkedInen: üzenet'
+summary: Kérdeznél valakitől egy szakmáról, de nem ismered? Kapsz egy rövid, konkrét üzenetet, amire szívesen válaszolnak, és kérdéseket a beszélgetéshez.
+category: allaskereses
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- networking
+- LinkedIn
+- kapcsolatépítés
+- karrierváltás
+- üzenet
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék egy rövid szakmai beszélgetést kérni valakitől, akit nem ismerek.
+
+  Ki ő, és honnan tudok róla: [KI]
+  Miért éppen őt keresem: [MIÉRT]
+  Mit szeretnék megtudni: [CÉL]
+  Ki vagyok, egy-két mondatban: [ÉN]
+
+  Kérem:
+  1. Egy rövid üzenetet (legfeljebb 80 szó) LinkedInre vagy e-mailre, amely megmondja, miért őt keresem, mennyi időt kérek, és könnyen nemet is lehet rá mondani.
+  2. Egy rövidebb, kapcsolódási kérelemhez való változatot (legfeljebb 300 karakter).
+  3. 6-8 kérdést a beszélgetésre, amelyek nem kérnek tőle állást vagy szívességet.
+  4. Egy köszönőüzenetet a beszélgetés utánra.
+
+  Ne kérj benne állást vagy ajánlást, és ne hízelegj.
+example_input:
+- field: KI
+  value: Egy UX-tervező egy hazai banknál, a cikke alapján találtam rá, amit a bank alkalmazásának újratervezéséről írt.
+- field: MIÉRT
+  value: Grafikusként szeretnék UX-tervezésre váltani, és érdekel, hogyan működik ez egy nagy cégnél.
+- field: CÉL
+  value: Milyen készségek kellenek, hogyan érdemes portfóliót építeni, és hogyan néz ki egy napja.
+- field: ÉN
+  value: Hét éve vagyok grafikus, főleg nyomdai és arculati munkákat csinálok.
+example_tool: Claude
+example_output: |
+  **Üzenet (57 szó)**
+  Szia [Név]!
+
+  Olvastam a cikkedet a banki alkalmazás újratervezéséről, és főleg az tetszett, ahogy a felhasználói teszteket leírtad. Hét éve vagyok grafikus, és UX-tervezésre szeretnék váltani. Lenne kedved egy 20 perces online beszélgetéshez a következő hetekben? Arra lennék kíváncsi, hogyan néz ki ez a munka egy nagy cégnél. Ha most nem fér bele, teljesen megértem.
+
+  Köszönöm: [Név]
+
+  **Kapcsolódási kérelem (221 karakter)**
+  Szia [Név]! Olvastam a cikkedet a banki alkalmazás újratervezéséről. Grafikusként UX-re váltanék, és szívesen kérdeznék tőled 20 percben arról, hogyan néz ki ez a munka egy nagy cégnél. Ha nem fér bele, teljesen megértem.
+
+  **Kérdések**
+  1. Hogyan kerültél a UX-tervezéshez?
+  2. Hogyan néz ki egy átlagos heted?
+  3. Mi az, amit egy grafikusnak a legnehezebb megtanulnia ebben a szakmában?
+  4. Mit nézel meg elsőként egy portfólióban?
+  5. [...]
+
+  **Köszönőüzenet**
+  Szia [Név]! Köszönöm a beszélgetést, sokat segített. Főleg a portfólióval kapcsolatos tanácsodat fogom megfogadni. [...]
+why: |
+  A konkrét hivatkozás (a cikk) azért fontos, mert megmutatja, hogy nem tömegüzenetet küldesz, és ezért sokkal nagyobb eséllyel kapsz választ. Az idő megadása és a „könnyen nemet mondhat” mondat csökkenti a kérés súlyát.
+
+  Az állás- és ajánláskérés tilalma azért kell, mert az első beszélgetés célja a tanulás és a kapcsolat. Aki kérdez és figyel, arra később gyakran maguktól gondolnak.
+pitfalls:
+- A karakterszámot a küldés előtt ellenőrizd, mert a LinkedIn korlátai változhatnak, és a kapcsolódási kérelemnél szigorúbbak.
+- Ha nem válaszol, legfeljebb egyszer emlékeztesd egy-két hét múlva.
+follow_ups:
+- Hogyan készüljek fel a 20 perces beszélgetésre?
+- Írj egy rövid emlékeztetőt, ha két hétig nem válaszol.

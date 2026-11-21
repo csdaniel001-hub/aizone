@@ -1,0 +1,59 @@
+title: 'Esetfeladat (case study) az interjún: felkészülés'
+seo_title: 'Esetfeladat állásinterjún: felkészülés AI-jal'
+summary: Esetfeladatot kapsz az interjún? Gyakorló esetet, gondolkodási keretet, kérdezési sablont és utólagos visszajelzést kapsz, mint egy próbainterjún.
+category: allaskereses
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- esetfeladat
+- case study
+- állásinterjú
+- gyakorlás
+- problémamegoldás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Esetfeladatos interjúra készülök. Segíts gyakorolni.
+
+  A pozíció és a cég területe: [POZÍCIÓ]
+  Amit a cég az esetfeladatról mondott: [TÁJÉKOZTATÁS]
+
+  Lépések:
+  1. Adj egy gyakorló esetet, ami valószínűleg hasonló lesz (a pozícióhoz és a területhez illik). A megoldást még ne mondd el.
+  2. Adj egy egyszerű gondolkodási keretet: tisztázó kérdések, feltételezések kimondása, elemzés, javaslat, kockázatok.
+  3. Várj, amíg megírom a válaszomat.
+  4. Utána adj visszajelzést: mi volt erős, mi hiányzott, és mit kérdezett volna meg egy jó jelölt az elején.
+
+  Ne a „helyes” választ keresd, hanem a gondolkodásom szerkezetét értékeld. Ha valamit nem tudhatok az esetből, az legyen tisztázó kérdés, ne számonkérés.
+example_input:
+- field: POZÍCIÓ
+  value: Termékmenedzser egy ételkiszállító alkalmazásnál.
+- field: TÁJÉKOZTATÁS
+  value: 45 perces esetfeladat lesz, egy termékprobléma megoldása, a végén 10 perc bemutatás.
+example_tool: Claude
+example_output: |
+  **Gyakorló eset**
+  Az alkalmazásban az elmúlt két hónapban 15%-kal csökkent a második rendelést leadó új felhasználók aránya. A vezetőség azt kéri, hogy javasolj egy tervet ennek javítására. 30 perced van a gondolkodásra, 10 a bemutatásra.
+
+  **Gondolkodási keret**
+  1. **Tisztázó kérdések** (az első 5 percben): Mit jelent pontosan a „második rendelés”? Melyik városokban? Változott-e valami két hónapja (ár, kínálat, alkalmazásverzió)?
+  2. **Feltételezések kimondása:** „Feltételezem, hogy a regisztrációs folyamat nem változott. Ha igen, ez megváltoztatná az elemzést.”
+  3. **Elemzés:** lehetséges okok csoportosítva (termék, ár, kiszállítás, verseny), és hogyan ellenőriznéd őket.
+  4. **Javaslat:** 1-2 kísérlet, mérhető céllal.
+  5. **Kockázatok:** mi mehet rosszul, és hogyan veszed észre.
+
+  **Most te jössz.** Írd meg a válaszodat, és utána adok visszajelzést.
+why: |
+  A gyakorló eset és a keret együtt adja meg a biztonságot az interjú előtt: a keret segít, hogy ne ess bele egyből a megoldásba, ami a leggyakoribb hiba. A válasz utáni visszajelzés a valódi gyakorlás, mert így kiderül, mit hagysz ki rendszeresen.
+
+  A „ne a helyes választ keresd” szabály azért fontos, mert az esetfeladatoknál a kérdező a gondolkodást figyeli, nem egy előre ismert eredményt.
+pitfalls:
+- Az esetfeladatok cégenként nagyon eltérők lehetnek. Ha a cég ad mintát vagy leírást, azt vedd alapul.
+- Gyakorold hangosan is, időre. A bemutatás legalább annyira számít, mint a tartalom.
+follow_ups:
+- Adj egy nehezebb esetet ugyanebben a témában.
+- Hogyan építsem fel a 10 perces bemutatást?
