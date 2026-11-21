@@ -10,6 +10,7 @@ title: "AI promptok magyarul: ChatGPT, Claude és Gemini"
 {% if not featuredList.length %}{% set featuredList = [library.prompts[0]] %}{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ site.name }}","url":"{{ site.url }}/","inLanguage":"hu","description":{{ site.description | jsonScript | safe }},"publisher":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/logo.svg"{% if site.facebook %},"sameAs":["{{ site.facebook }}"]{% endif %}},"potentialAction":{"@type":"SearchAction","target":"{{ site.url }}/promptok/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 
+{% include "hot-slider.njk" %}
 <section class="pitch">
   <div class="pitch-top">
     <div class="pitch-text">

@@ -34,6 +34,40 @@ document.documentElement.setAttribute('data-theme', 'light');
   });
 
   /* ---------- hero: several featured prompts take turns; the blanks of the visible one fill themselves in ---------- */
+  // „Most felkapott” slider: automatikus lapozás 7 mp-enként, egér fölötte vagy fókusz esetén megáll, csökkentett mozgásnál nem indul.
+  $$('[data-hot]').forEach((box) => {
+    const slides = $$('[data-hot-slide]', box), gos = $$('[data-hot-go]', box), MS = 7000;
+    if (slides.length < 2) return;
+    let cur = 0, timer = null, paused = false;
+    const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    box.style.setProperty('--hot-ms', MS + 'ms');
+    const show = (i) => {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach((s, k) => { const on = k === cur; s.classList.toggle('is-on', on); s.inert = !on; if (on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true'); });
+      const n = $('[data-hot-n]', box); if (n) n.textContent = String(cur + 1).padStart(2, '0');
+      gos.forEach((b) => { const on = +b.dataset.hotGo === cur; b.classList.toggle('is-on', on); if (b.getAttribute('role') === 'tab') b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      const th = $('.hot-thumbs .is-on', box); if (th && th.parentElement.scrollWidth > th.parentElement.clientWidth) th.parentElement.scrollTo({ left: th.offsetLeft - 8, behavior: reduce ? 'auto' : 'smooth' });
+      restart();
+    };
+    const restart = () => {
+      clearTimeout(timer); box.removeAttribute('data-playing');
+      if (reduce || paused) return;
+      void box.offsetWidth; box.setAttribute('data-playing', '');
+      timer = setTimeout(() => show(cur + 1), MS);
+    };
+    gos.forEach((b) => b.addEventListener('click', () => show(+b.dataset.hotGo)));
+    $('[data-hot-prev]', box).addEventListener('click', () => show(cur - 1));
+    $('[data-hot-next]', box).addEventListener('click', () => show(cur + 1));
+    const pause = (v) => { paused = v; restart(); };
+    box.addEventListener('mouseenter', () => pause(true)); box.addEventListener('mouseleave', () => pause(false));
+    box.addEventListener('focusin', () => pause(true)); box.addEventListener('focusout', (e) => { if (!box.contains(e.relatedTarget)) pause(false); });
+    document.addEventListener('visibilitychange', () => pause(document.hidden));
+    let x0 = null;
+    box.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+    restart();
+  });
+
   $$('[data-feature]').forEach((featureBox) => {
     const slides = $$('[data-slide]', featureBox), nav = $('[data-feature-nav]', featureBox), dots = $$('[data-feature-dot]', featureBox);
     let cur = 0, timers = [], auto = null, hold = false;

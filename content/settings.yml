@@ -3,6 +3,41 @@ url: https://aizone.hu
 tagline: Magyar AI promptok, kitölthető mezőkkel
 description: "Magyar AI promptok ChatGPT-hez, Claude-hoz és Geminihez, képgaléria, AI-hírek és ingyenes eszközök: háttérgenerátor, karakterépítő, színpaletta."
 featured_prompt: kenyes-email-megirasa
+# Főoldali „Most felkapott” slider. url: belső oldal; title és summary elhagyható (az oldal saját címe és leírása lesz),
+# image: kép az oldalon belül, ha nincs, tipográfiai panel jelenik meg (panel: a panel felirata, tone: accent | dark | light).
+hot_topics:
+  - url: /utmutatok/gta-stilusu-kepek-ai-val/
+    kicker: Útmutató · GTA VI
+    short: GTA VI stílusú képek
+    title: Megjelent a GTA VI. Így készíts ilyen képet magadról vagy az autódról
+    image: /assets/utmutatok/gta-hero.webp
+    image_alt: Illusztráció GTA VI stílusban, lila sziluettháttér előtt álló nővel
+  - url: /ai-ujdonsagok/chatgpt-space-plus/
+    kicker: Hír · OpenAI
+    short: ChatGPT Space Plusban
+    panel: ChatGPT Space
+    panel_label: Plus-előfizetéssel
+    tone: accent
+  - url: /utmutatok/#szakmak-halado
+    kicker: Útmutatók · Haladó
+    short: Szakmák haladó szinten
+    title: Haladó útmutatók kódoláshoz, marketinghez és értékesítéshez
+    summary: "Nyolc profi munkafolyamat másolható promptokkal: PPC, SaaS, logisztika, vásárlói út és fotózás is."
+    panel: Profiknak
+    panel_label: 8 új útmutató
+    tone: dark
+  - url: /ai-ujdonsagok/gemini-mac-szamitogep-hasznalat/
+    kicker: Hír · Google
+    short: Gemini a Macen
+    panel: Gemini a Macen
+    panel_label: Kattint és gépel helyetted
+    tone: light
+  - url: /utmutatok/diktalas-chatgpt-ben/
+    kicker: Útmutató · ChatGPT
+    short: Diktálás ChatGPT-ben
+    panel: Mondd, ne gépeld
+    panel_label: Élő diktálás, korlát nélkül
+    tone: accent
 featured_prompts: [kenyes-email-megirasa, oneletrajz-allashirdetesre-szabva, heti-menu-es-bevasarlolista, excel-keplet-magyar-excelre, filmes-jelenet, szemelyes-dal-ajandekba, jatekajanlo-az-izlesed-alapjan]
 # Sütisáv: kapcsold be, ha hozzájárulást igénylő hirdetést vagy mérőkódot használsz.
 consent_banner: true

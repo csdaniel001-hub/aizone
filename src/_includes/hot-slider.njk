@@ -1,0 +1,26 @@
+{# „Most felkapott” slider: a tartalom a content/settings.yml hot_topics listájából jön. #}
+{% if site.hot_topics and site.hot_topics.length %}
+{% set hotItems = [] %}
+{% for h in site.hot_topics %}{% set src = null %}{% for x in library.guides.concat(library.updates) %}{% if x.url == h.url %}{% set src = x %}{% endif %}{% endfor %}{% set hotItems = (hotItems.push({ h: h, title: h.title or (src.title if src else ''), summary: h.summary or (src.summary if src else ''), date: (src.updated or src.date) if src else '' }), hotItems) %}{% endfor %}
+<section class="hot" data-hot aria-roledescription="körhinta" aria-label="Most felkapott">
+  <div class="hot-head">
+    <span class="hot-tab" aria-hidden="true"><b data-hot-n>01</b> / {{ "0" + hotItems.length if hotItems.length < 10 else hotItems.length }}</span>
+    <div class="hot-bars" role="tablist" aria-label="Témák">{% for it in hotItems %}<button type="button" role="tab" data-hot-go="{{ loop.index0 }}" aria-label="{{ loop.index }}. téma: {{ it.h.short }}"{% if loop.first %} aria-selected="true" class="is-on"{% else %} aria-selected="false"{% endif %}><i></i></button>{% endfor %}</div>
+    <div class="hot-arrows"><button type="button" data-hot-prev aria-label="Előző téma">‹</button><button type="button" data-hot-next aria-label="Következő téma">›</button></div>
+  </div>
+  <div class="hot-stage">
+  {% for it in hotItems %}
+  <div class="hot-slide{% if loop.first %} is-on{% endif %}" data-hot-slide role="tabpanel" aria-label="{{ loop.index }} / {{ hotItems.length }}"{% if not loop.first %} inert aria-hidden="true"{% endif %}>
+    <div class="hot-text">
+      <p class="hot-kick">{{ it.h.kicker }}</p>
+      <p class="hot-title"><a href="{{ it.h.url }}">{{ it.title }}</a></p>
+      <p class="hot-sum">{{ it.summary }}</p>
+      <a class="btn btn--primary hot-go" href="{{ it.h.url }}" tabindex="-1" aria-hidden="true">Elolvasom</a>
+    </div>
+    <a class="hot-media" href="{{ it.h.url }}" tabindex="-1" aria-hidden="true">{% if it.h.image %}<img src="{{ it.h.image }}" alt="{{ it.h.image_alt or '' }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async">{% else %}<span class="hot-type hot-type--{{ it.h.tone or 'dark' }}"><small>{{ it.h.panel_label }}</small><b>{{ it.h.panel }}</b></span>{% endif %}</a>
+  </div>
+  {% endfor %}
+  </div>
+  <div class="hot-thumbs">{% for it in hotItems %}<button type="button" data-hot-go="{{ loop.index0 }}"{% if loop.first %} class="is-on"{% endif %} tabindex="-1" aria-hidden="true"><span class="hot-th-media">{% if it.h.image %}<img src="{{ it.h.image }}" alt="" loading="lazy" decoding="async">{% else %}<span class="hot-type hot-type--{{ it.h.tone or 'dark' }}"><b>{{ it.h.panel }}</b></span>{% endif %}</span><span class="hot-th-txt"><em>0{{ loop.index }}</em>{{ it.h.short }}</span></button>{% endfor %}</div>
+</section>
+{% endif %}
