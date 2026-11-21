@@ -1,0 +1,76 @@
+title: Ügyfélhívás összefoglalása a CRM-be vagy a jegyrendszerbe
+seo_title: Ügyfélhívás összefoglalása CRM-be AI-jal
+summary: A hívás után kapkodva írod a jegyzetet, és két hét múlva senki nem érti. A gyors jegyzetedből egységes, kereshető összefoglaló lesz, teendőkkel és határidővel.
+category: ugyfelszolgalat
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- CRM
+- jegykezelés
+- hívásjegyzet
+- ügyfélszolgálat
+- dokumentáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj egységes összefoglalót egy ügyfélhívásról a CRM-be vagy a jegyrendszerbe.
+
+  A gyors jegyzetem a hívásról (rövidítésekkel is lehet): [JEGYZET]
+  Milyen mezők vannak nálunk, vagy milyen formában szoktuk rögzíteni: [FORMÁTUM]
+
+  Kérem ebben a szerkezetben:
+  - Ok: miért hívott az ügyfél, egy mondatban.
+  - Mit beszéltünk meg: 2-4 pont.
+  - Teendők: ki, mit, meddig.
+  - Állapot: megoldva, folyamatban, továbbadva.
+  - Hangulat, ha fontos (például elégedetlen, sürgeti).
+
+  Csak a jegyzetben szereplő információt írd le, ne egészítsd ki. Ha valami nem egyértelmű (például a határidő), jelöld. Személyes adatot (például teljes kártyaszám, jelszó) ne írj bele, és ha a jegyzetben van ilyen, jelezd, hogy töröljem.
+example_input:
+- field: JEGYZET
+  value: 'hívott Kovácsné, a nov-i számlán 2x van a havidíj, kéri vissza
+
+    megnéztem, tényleg dupla, rendszerhiba?
+
+    mondtam, jóváírjuk, pénteken jelzek
+
+    kicsit ideges, már másodszor fordul elő
+
+    szólni a pénzügynek + IT-nak, hogy nézzék meg miért'
+- field: FORMÁTUM
+  value: Jegyrendszer, szabad szöveges mező, de egységesen szeretnénk.
+example_tool: Claude
+example_output: |
+  **Ok:** Az ügyfél novemberi számláján kétszer szerepel a havidíj, a különbözet jóváírását kéri.
+
+  **Megbeszéltük**
+  - Ellenőriztem: a havidíj valóban kétszer szerepel.
+  - Jeleztem, hogy a különbözetet jóváírjuk.
+  - Pénteken visszajelzek neki.
+
+  **Teendők**
+  | Ki | Mit | Meddig |
+  |---|---|---|
+  | én | visszajelzés az ügyfélnek | péntek |
+  | pénzügy | a jóváírás elkészítése | *péntek előtt, tisztázandó* |
+  | IT | annak kivizsgálása, miért szerepel kétszer a havidíj | *nincs megadva* |
+
+  **Állapot:** folyamatban
+
+  **Hangulat:** az ügyfél ideges, mert ez már a második eset. Érdemes a visszajelzésnél ezt elismerni.
+
+  **Megjegyzés:** a jegyzetben az okot „rendszerhiba?”-ként írtad. Ezt nem rögzítettem tényként, amíg az IT meg nem erősíti.
+why: |
+  Az egységes szerkezet miatt bármelyik kolléga gyorsan megérti az ügyet, ha az ügyfél újra hív, vagy ha az ügy továbbkerül. A teendők felelőssel és határidővel azért kellenek, mert a hívásjegyzetekből leggyakrabban pont a „ki csinálja” vész el.
+
+  A kiegészítés tilalma és a bizonytalan pontok jelölése azért fontos, mert egy feltételezés („rendszerhiba”) tényként rögzítve félrevezetheti a többi kollégát.
+pitfalls:
+- A teljes nevet, címet és egyéb személyes adatot csak akkor írd be AI-eszközbe, ha a cég szabályai ezt engedik. Egyébként használj ügyfélazonosítót.
+- A „hangulat” mezőbe csak tényszerű, tisztelettudó leírás kerüljön, mert az ügyfél kérésére a jegyzetet is ki kell adni.
+follow_ups:
+- Írd meg a pénteki visszajelzést az ügyfélnek.
+- Írj belső üzenetet az IT-nak a dupla számlázásról.

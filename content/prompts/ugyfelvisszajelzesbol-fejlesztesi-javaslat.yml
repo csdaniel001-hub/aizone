@@ -1,0 +1,84 @@
+title: Ügyfél-visszajelzésekből fejlesztési javaslat a termékcsapatnak
+seo_title: Ügyfél-visszajelzésből fejlesztési javaslat
+summary: Az ügyfélszolgálat hallja először, mi nem működik, de ez ritkán jut el a termékcsapathoz. A visszajelzésekből egyoldalas, adatokkal alátámasztott javaslat lesz.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- termékfejlesztés
+- ügyfélvisszajelzés
+- javaslat
+- belső kommunikáció
+- prioritás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Az ügyfélszolgálaton gyűjtött visszajelzésekből szeretnék fejlesztési javaslatot írni a termékcsapatnak.
+
+  A visszajelzések (összefoglalva vagy idézve, személyes adat nélkül): [VISSZAJELZÉSEK]
+  Hány esetről van szó, milyen időszakban: [MENNYISÉG]
+  Mi a hatás (például ügyfélszolgálati idő, lemondás, panasz): [HATÁS]
+
+  Kérem egy egyoldalas javaslatot:
+  1. A probléma egy mondatban, a felhasználó szemszögéből.
+  2. A bizonyíték: hány eset, milyen időszakban, 2-3 rövid, jellemző idézet.
+  3. A hatás: mibe kerül most ez (idő, ügyfél, pénz), a megadott adatokból.
+  4. Amit az ügyfelek kérnek, és ami mögötte valószínűleg van (nem mindig ugyanaz).
+  5. Egy-két lehetséges megoldási irányt, nem kész specifikációt.
+  6. Mit tud az ügyfélszolgálat addig tenni.
+
+  Csak a megadott adatokat használd. A megoldásokat javaslatként fogalmazd meg, mert a termékcsapat dönt róluk.
+example_input:
+- field: VISSZAJELZÉSEK
+  value: '„Nem találom, hol lehet letölteni a számlát.”
+
+    „Miért kell minden hónapban újra megkeresnem a számlát?”
+
+    „Elküldenétek e-mailben a számlát?”
+
+    „A könyvelőm kéri a számlákat, de nem tudom, hol vannak.”'
+- field: MENNYISÉG
+  value: Az elmúlt két hónapban kb. 90 megkeresés, ez az összes megkeresés kb. 15%-a.
+- field: HATÁS
+  value: Egy ilyen megkeresés átlagosan 5 perc. Néhány ügyfél ingerült.
+example_tool: Claude
+example_output: |
+  **Probléma**
+  Az ügyfelek nem találják a számláikat az alkalmazásban, ezért az ügyfélszolgálattól kérik.
+
+  **Bizonyíték**
+  - Az elmúlt két hónapban kb. 90 megkeresés, ez az összes megkeresés kb. 15%-a.
+  - Jellemző idézetek:
+    - „Nem találom, hol lehet letölteni a számlát.”
+    - „Miért kell minden hónapban újra megkeresnem a számlát?”
+    - „A könyvelőm kéri a számlákat, de nem tudom, hol vannak.”
+
+  **Hatás**
+  90 megkeresés × 5 perc = 450 perc, vagyis 7,5 óra ügyfélszolgálati idő két hónap alatt. Ezen felül néhány ügyfél ingerült, ami rontja a megítélést.
+
+  **Amit kérnek, és ami mögötte van**
+  - *Kérik:* küldjük el e-mailben.
+  - *Valószínűleg mögötte:* a számla nem ott van, ahol keresik, és havonta ismétlődő teendő, amit nem akarnak minden alkalommal kézzel intézni. Többen a könyvelőjüknek gyűjtik.
+
+  **Lehetséges megoldási irányok**
+  1. Automatikus számlaküldés e-mailben, bekapcsolható beállításként.
+  2. A számlák jól látható helye a főmenüben vagy a fiókoldalon.
+  *A végső megoldásról a termékcsapat dönt.*
+
+  **Amit az ügyfélszolgálat addig tehet**
+  - Egy rövid súgócikk képernyőképekkel arról, hol találják a számlákat.
+  - Egy sablonválasz a link megadásával.
+why: |
+  Az egyoldalas formátum és a számokkal alátámasztott hatás azért fontos, mert a termékcsapat sok kéréssel találkozik, és az adatok segítenek prioritást adni. Az idézetek a felhasználó hangját hozzák be, ami gyakran meggyőzőbb, mint egy táblázat.
+
+  A „mit kérnek és mi van mögötte” szétválasztás segít, hogy ne egy konkrét megoldást kérj, hanem a valódi problémát mutasd meg.
+pitfalls:
+- Az idézeteket anonimizáld, és ne tegyél bele ügyfélneveket.
+- Ha a számok becsültek (például az átlagos idő), ezt írd bele a javaslatba.
+follow_ups:
+- Írj súgócikket arról, hol találják az ügyfelek a számlákat.
+- Írj sablonválaszt a számlával kapcsolatos megkeresésekre.

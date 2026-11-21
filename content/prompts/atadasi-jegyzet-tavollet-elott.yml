@@ -1,0 +1,94 @@
+title: Átadási jegyzet szabadság vagy távollét előtt
+seo_title: 'Átadási jegyzet szabadság előtt: sablon'
+summary: 'Elmész két hétre, és nem akarod, hogy minden apróság miatt hívjanak. A teendőidből átadási jegyzet lesz: mi folyik, ki dönt, hol van minden, és mikor szóljanak.'
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- átadás
+- szabadság
+- helyettesítés
+- dokumentáció
+- csapat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Átadási jegyzetet szeretnék írni a távollétem előtt.
+
+  Meddig leszek távol, és elérhető vagyok-e vészhelyzetben: [TÁVOLLÉT]
+  Ki helyettesít, és miben: [HELYETTES]
+  A folyamatban lévő ügyeim (mi, állapot, határidő, kapcsolattartó): [ÜGYEK]
+  Hol vannak a fájlok, hozzáférések, fontos információk (jelszavak nélkül): [HELYEK]
+
+  Kérem:
+  1. Egy rövid összefoglalót az elejére: mi a legfontosabb, ami a távollétem alatt történik.
+  2. Ügyenként: állapot, következő lépés, határidő, kivel kell egyeztetni, és mi a teendő, ha elakad.
+  3. Egy listát arról, miben dönthet a helyettes, és miben várjon meg engem.
+  4. Mikor és hogyan szóljanak nekem, ha tényleg muszáj.
+  5. Egy rövid e-mailt, amivel átküldöm a jegyzetet.
+
+  Jelszót, hozzáférési adatot ne írj a jegyzetbe. Csak azt jelöld, hol érhető el, vagy kitől kérhető.
+example_input:
+- field: TÁVOLLÉT
+  value: December 22-től január 6-ig. Csak nagyon sürgős esetben telefonon.
+- field: HELYETTES
+  value: Kata, a beszállítói ügyekben. A számlázást Bence viszi.
+- field: ÜGYEK
+  value: '1. Új beszállítói szerződés: a beszállító december 28-ig küldi a végleges változatot, aláírás január első hetében.
+
+    2. Januári rendelés: a rendelést január 3-ig le kell adni, a mennyiségek a megosztott táblázatban.
+
+    3. Egy reklamáció egy hibás szállítás miatt: a beszállító válaszát várjuk.'
+- field: HELYEK
+  value: Minden a közös meghajtón, a „Beszerzés 2026” mappában. A beszállítói portál hozzáférését a rendszergazda adja.
+example_tool: Claude
+example_output: |
+  **Átadási jegyzet: [Név], december 22-től január 6-ig**
+
+  **A legfontosabb**
+  A januári rendelést január 3-ig le kell adni. Ez az egyetlen határidő a távollétem alatt, amit nem lehet halasztani.
+
+  **Ügyek**
+  | Ügy | Állapot | Következő lépés | Határidő | Kivel |
+  |---|---|---|---|---|
+  | Beszállítói szerződés | a végleges változatra várunk | Kata átveszi és a mappába menti | dec. 28. (beszállító) | beszállító kapcsolattartója |
+  | Januári rendelés | a mennyiségek a táblázatban | Kata ellenőrzi és leadja | **jan. 3.** | beszállítói portál |
+  | Reklamáció | a beszállító válaszát várjuk | ha válaszol, Kata menti, és ha cserét ajánlanak, elfogadhatja | nincs | beszállító |
+
+  **Ha elakad**
+  - *Szerződés:* ha a beszállító változtatást kér, ne fogadjátok el, várjátok meg, amíg visszajövök.
+  - *Rendelés:* ha egy tétel nem elérhető, Kata választhat helyettesítőt a táblázat „alternatívák” oszlopából.
+
+  **Miben dönthet Kata**
+  - A rendelés leadása a táblázat szerint, és kisebb eltérések.
+  - A reklamációra ajánlott csere elfogadása.
+
+  **Miben várjon meg engem**
+  - Bármilyen szerződésmódosítás.
+  - Új beszállító.
+
+  **Ha muszáj szólni**
+  Ha a januári rendelés nem adható le, vagy egy beszállító szerződést bont. Ilyenkor telefonon, [telefonszám].
+
+  **Hol van minden**
+  - Közös meghajtó: „Beszerzés 2026”.
+  - Beszállítói portál: a hozzáférést a rendszergazdától kell kérni, még a távozásom előtt.
+
+  ---
+
+  **Kísérő e-mail**
+  Szia Kata és Bence! Itt az átadási jegyzetem a december 22. és január 6. közötti időszakra. A legfontosabb a január 3-i rendelési határidő. Ha kérdés van, a héten még szívesen átbeszéljük. Köszönöm!
+why: |
+  Az összefoglaló az elején azért fontos, mert a helyettes így azonnal látja, mi az, ami nem csúszhat. A „miben dönthet, miben várjon” rész a legtöbb felesleges telefont előzi meg, mert a helyettes tudja, hol a határ.
+
+  A jelszavak tiltása biztonsági okból kötelező: egy átadási jegyzet gyakran több emberhez eljut, és sokáig megmarad.
+pitfalls:
+- A jegyzetet még a távozás előtt beszéld át a helyettessel, ne csak küldd el.
+- A hozzáféréseket a rendszergazdán keresztül add át, ne a saját fiókodat oszd meg.
+follow_ups:
+- 'Írj egy rövid visszatérési listát: mit nézzek meg január 6-án elsőként.'
+- Írd át ugyanezt egy hosszabb, szülési szabadság előtti átadásra.

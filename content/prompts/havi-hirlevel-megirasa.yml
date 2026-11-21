@@ -1,0 +1,95 @@
+title: Havi hírlevél megírása, amit meg is nyitnak
+seo_title: Havi hírlevél megírása kisvállalkozásnak
+summary: Minden hónapban hírlevelet küldenél, de nem tudod, mit írj bele? A hónap eseményeiből rövid, olvasható hírlevél lesz egy fő témával és egy cselekvésre hívással.
+category: marketing
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- hírlevél
+- e-mail marketing
+- tartalom
+- kisvállalkozás
+- ügyfélkapcsolat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj havi hírlevelet a vállalkozásomnak.
+
+  A vállalkozás és a feliratkozók: [VÁLLALKOZÁS]
+  A hónap eseményei, újdonságai, amiről írhatok: [ESEMÉNYEK]
+  Mit szeretnék, hogy az olvasó megtegyen: [CÉL]
+  A hangnem: [HANGNEM]
+
+  Kérem:
+  1. Három tárgysort és egy előnézeti szöveget.
+  2. A hírlevelet legfeljebb 300 szóban: egy fő téma az elején, utána 2-3 rövid hír, a végén egy cselekvésre hívás.
+  3. Egy javaslatot, mit hagyjak ki a megadott események közül, hogy ne legyen túl hosszú.
+
+  Csak a megadott eseményekről írj, ne találj ki akciót vagy újdonságot. Minden ár és dátum egyezzen azzal, amit megadtam. A végén maradjon hely a leiratkozási linknek.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Egy kerámiaműhely, ahol tanfolyamok is vannak. Kb. 800 feliratkozó, többségük volt tanfolyami résztvevő.
+- field: ESEMÉNYEK
+  value: '- Januári tanfolyamok jelentkezése megnyílt (kezdő korongozás, 6 alkalom).
+
+    - Új bögresorozat a webshopban.
+
+    - Karácsony előtti nyitott műhelynap december 14-én.
+
+    - A műhely december 23-tól január 5-ig zárva.
+
+    - Egy résztvevő munkája bekerült egy helyi kiállításra.'
+- field: CÉL
+  value: Jelentkezzenek a januári kezdő tanfolyamra.
+- field: HANGNEM
+  value: Meleg, személyes, tegező.
+example_tool: Claude
+example_output: |
+  **Tárgysorok**
+  1. Januártól újra korongozunk
+  2. Kezdő korongozás januárban: már lehet jelentkezni
+  3. Decemberi hírek a műhelyből (és egy januári tanfolyam)
+
+  **Előnézet:** Hat alkalom, agyag, korong és egy bögre a végén, ami a tiéd.
+
+  ---
+
+  Szia!
+
+  **Januártól újra korongozunk**
+  Megnyílt a jelentkezés a januári kezdő korongozás tanfolyamra. Hat alkalom alatt megtanulod a korongozás alapjait, és a végére hazaviheted a saját bögrédet vagy tálkádat. Kezdőknek szól, nem kell hozzá semmilyen előismeret.
+
+  [Jelentkezem a januári tanfolyamra]
+
+  **December 14.: nyitott műhelynap**
+  Gyere be karácsony előtt egy kávéra, nézd meg a műhelyt, és válassz ajándékot a polcokról.
+
+  **Új bögresorozat**
+  Megjelent az új bögresorozatunk a webshopban. [Megnézem]
+
+  **Ünnepi zárva tartás**
+  December 23-tól január 5-ig zárva vagyunk, januárban frissen várunk.
+
+  Boldog ünnepeket!
+  [Név]
+
+  [Leiratkozás]
+
+  ---
+
+  **Amit kihagytam**
+  A kiállításra került résztvevői munkát. Ez nagyon jó hír, de a januári hírlevélben, a tanfolyam indulásakor jobban működne, mint motiváló történet. *Ha megemlíted, kérd a résztvevő engedélyét.*
+why: |
+  Az egy fő téma azért fontos, mert egy hírlevélben az olvasó általában csak az elejét nézi meg, és ott kell lennie annak, amit a cél szerint tenni szeretnél vele. A rövid hírek utána jöhetnek, és a cselekvésre hívás egyértelmű.
+
+  A „mit hagyj ki” javaslat azért kell, mert a hírlevelek leggyakoribb hibája, hogy mindent beleírnak, és így semmi nem emelkedik ki.
+pitfalls:
+- Csak azoknak küldd, akik feliratkoztak, és minden levélben legyen leiratkozási lehetőség.
+- Résztvevők munkáját, nevét vagy fotóját csak az engedélyükkel tedd a hírlevélbe.
+follow_ups:
+- Írd meg a januári hírlevelet a kiállítás történetével.
+- Írj egy emlékeztetőt azoknak, akik megnyitották, de nem jelentkeztek.

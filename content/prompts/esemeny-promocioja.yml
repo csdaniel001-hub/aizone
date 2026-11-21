@@ -1,0 +1,82 @@
+title: 'Esemény promóciója: meetup, workshop vagy nyílt nap'
+seo_title: 'Esemény promóciója: meetup, workshop, nyílt nap'
+summary: Szervezel egy eseményt, és szeretnéd, hogy eljöjjenek rá? Kapsz visszaszámláló promóciós tervet csatornánként, kész szövegekkel és emlékeztetőkkel.
+category: marketing
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- eseménymarketing
+- promóció
+- meetup
+- workshop
+- közösségi média
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts egy esemény promóciójában.
+
+  Az esemény (mi, mikor, hol, kinek, ingyenes vagy fizetős, létszám): [ESEMÉNY]
+  Milyen csatornáim vannak (közösségi média, hírlevél, partnerek, plakát): [CSATORNÁK]
+  Mikor kezdem a promóciót, és mennyi időm van rá hetente: [IDŐ]
+
+  Kérem:
+  1. Egy visszaszámláló tervet az esemény napjától visszafelé: mikor, melyik csatornán, milyen üzenet.
+  2. Kész szövegeket: bejelentés, emlékeztető, „utolsó helyek”, a nap reggele.
+  3. Egy rövid üzenetet partnereknek, akik megoszthatják.
+  4. Emlékeztetőket a jelentkezőknek (egy héttel, egy nappal előtte).
+  5. Egy rövid poszt az esemény utánra.
+
+  Ne írd, hogy „utolsó helyek”, ha nem adtam meg, hogy betelőben van. Csak a megadott adatokat használd.
+example_input:
+- field: ESEMÉNY
+  value: Ingyenes esti meetup kezdő webfejlesztőknek, január 22., 18:30, egy budapesti közösségi irodában, 40 hely, előzetes regisztrációval. Két rövid előadás és beszélgetés.
+- field: CSATORNÁK
+  value: Facebook-csoport (kb. 2000 tag), LinkedIn, két partner kódolóiskola.
+- field: IDŐ
+  value: Három héttel előtte kezdem, hetente kb. 2 órám van rá.
+example_tool: Claude
+example_output: |
+  **Visszaszámláló terv**
+  | Mikor | Csatorna | Üzenet |
+  |---|---|---|
+  | 3 héttel előtte | Facebook-csoport, LinkedIn | Bejelentés, regisztráció megnyitása |
+  | 3 héttel előtte | partnerek | Üzenet a megosztáshoz |
+  | 2 héttel előtte | Facebook-csoport | Az előadók bemutatása |
+  | 1 héttel előtte | jelentkezők | Emlékeztető e-mail |
+  | 1 héttel előtte | Facebook-csoport, LinkedIn | Emlékeztető, a helyek állása szerint |
+  | előző nap | jelentkezők | Rövid emlékeztető, helyszín és időpont |
+  | az esemény után | Facebook-csoport, LinkedIn | Köszönő poszt, fotók |
+
+  **Bejelentés**
+  Új kezdő webfejlesztő meetup január 22-én! 💻
+  Két rövid előadás és utána beszélgetés kezdőknek, akik szeretnének másokkal is találkozni. Ingyenes, de csak 40 hely van, ezért regisztrálj: [link]
+  📍 [Helyszín], 18:30
+
+  **Emlékeztető (1 héttel előtte)**
+  Jövő szerdán meetup! Ha még nem regisztráltál, itt teheted meg: [link]. *Ha a helyek nagy része elfogyott, írd hozzá: „Már csak X hely maradt.”*
+
+  **A nap reggele**
+  Ma este találkozunk! 18:30, [helyszín]. Ha mégsem tudsz jönni, kérlek, jelezd, hogy más jöhessen a helyedre.
+
+  **Üzenet a partnereknek**
+  Szia! Január 22-én ingyenes meetupot szervezünk kezdő webfejlesztőknek. Úgy gondoltuk, a hallgatóitokat is érdekelheti. Megosztanátok? Itt egy rövid szöveg és egy kép hozzá: [...]
+
+  **Emlékeztető e-mail a jelentkezőknek**
+  *1 héttel előtte:* Szia! Jövő szerdán, január 22-én 18:30-kor találkozunk [helyszín]. A program: [...]. Ha mégsem tudsz jönni, kérlek, jelezd, mert várólistán is vannak. *(Csak akkor írd, ha tényleg van várólista.)*
+
+  **Az esemény után**
+  Köszönjük mindenkinek, aki eljött a tegnapi meetupra! [fotók, a résztvevők engedélyével] A következő alkalomról itt értesülhetsz: [link]
+why: |
+  A visszaszámláló terv azért fontos, mert egy eseményről az emberek többször is hallani akarnak, mielőtt elhatározzák magukat, és a jelentkezők nagy része az utolsó héten dönt. A lemondásra kérő mondat ingyenes eseménynél különösen hasznos, mert sok a regisztrált, de meg nem jelenő résztvevő.
+
+  A hamis szűkösség tilalma azért kell, mert a „már csak pár hely” üzenet, ha nem igaz, rontja a szervező hitelét a következő eseménynél.
+pitfalls:
+- A résztvevőkről készült fotókat csak az engedélyükkel tedd közzé, és ezt már a regisztrációnál jelezd.
+- A regisztrációs adatokat csak az eseménnyel kapcsolatos célra használd, és tájékoztasd erről a jelentkezőket.
+follow_ups:
+- Írj bemutatkozó posztot a két előadóról.
+- Készíts egy rövid visszajelző kérdőívet az esemény utánra.

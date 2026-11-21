@@ -1,0 +1,87 @@
+title: E-mail-postafiók rendszerezése mappákkal és szabályokkal
+seo_title: 'E-mail-postafiók rendszerezése: mappák, szabályok'
+summary: Több ezer olvasatlan levél, és a fontosak elvesznek? Kapsz egy egyszerű mappaszerkezetet, szűrőszabályokat a leggyakoribb levelekre és egy napi rutint.
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- e-mail
+- Outlook
+- Gmail
+- szervezés
+- produktivitás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts rendbe tenni az e-mail-postafiókomat.
+
+  Milyen leveleket kapok leggyakrabban (típusok, feladók, nagyjából mennyit): [LEVELEK]
+  Milyen programot használok: [PROGRAM]
+  Mi a legnagyobb gond: [GOND]
+
+  Kérem:
+  1. Egy egyszerű mappa- vagy címkeszerkezetet, legfeljebb 6-8 elemmel.
+  2. Szűrőszabályokat a leggyakoribb levéltípusokra: mi alapján (feladó, tárgy, címzett), és mi történjen velük.
+  3. Egy tervet a mostani, felgyűlt levelek gyors rendbetételére.
+  4. Egy napi és egy heti rutint, ami 10-15 percnél nem több.
+
+  A menük és beállítások nevét csak akkor írd le pontosan, ha biztos vagy benne. Ha a programom verziójától függ, jelezd, és írd le általánosan, mit keressek.
+example_input:
+- field: LEVELEK
+  value: '- automatikus értesítések a projektkezelőből (napi 30-40)
+
+    - hírlevelek, amikre valaha feliratkoztam (napi 10-15)
+
+    - belső körlevelek (napi 5)
+
+    - ügyfelek levelei (napi 10-20, ezek a fontosak)
+
+    - számlák és visszaigazolások'
+- field: PROGRAM
+  value: Outlook, céges fiók.
+- field: GOND
+  value: Az ügyfelek levelei elvesznek az értesítések között, 4000 olvasatlan levelem van.
+example_tool: Claude
+example_output: |
+  **Mappák**
+  1. Beérkezett (csak ami figyelmet kér)
+  2. Ügyfelek
+  3. Értesítések (projektkezelő)
+  4. Hírlevelek
+  5. Belső körlevelek
+  6. Számlák és visszaigazolások
+  7. Archív
+
+  **Szűrőszabályok**
+  | Levéltípus | Szabály alapja | Mi történjen |
+  |---|---|---|
+  | Projektkezelő értesítései | feladó címe | áthelyezés az „Értesítések” mappába |
+  | Hírlevelek | a levélben lévő „leiratkozás” szó, vagy feladó | áthelyezés a „Hírlevelek” mappába |
+  | Belső körlevelek | a körlevél-címzett listája | áthelyezés a „Belső körlevelek” mappába |
+  | Számlák | tárgyban „számla” vagy feladó | áthelyezés a „Számlák” mappába |
+  | Ügyfelek | marad a Beérkezettben | |
+
+  Outlookban ezt a „Szabályok” funkcióval tudod beállítani. Hogy pontosan hol van, az a verziótól függ (asztali, webes, új Outlook), ezért keress rá a beállításokban a „szabály” szóra.
+
+  **A 4000 olvasatlan levél**
+  1. Állítsd be előbb a szabályokat, és futtasd le őket a meglévő levelekre is, ha a program engedi.
+  2. Ami ezután a Beérkezettben marad, és két hétnél régebbi: jelöld meg mindet olvasottként, és tedd az Archívba. Ha valami fontos volt, azóta már valószínűleg újra írtak.
+  3. Az elmúlt két hét leveleit nézd át, és csak az ügyfélleveleket hagyd a Beérkezettben.
+
+  **Rutin**
+  - *Naponta (2×5 perc):* a Beérkezett átnézése reggel és délután. Amit 2 perc alatt meg tudsz válaszolni, válaszold meg. A többit jelöld meg, vagy tedd a naptárba.
+  - *Hetente (10 perc):* a Hírlevelek mappa gyors átfutása, és leiratkozás azokról, amiket egy hónapja nem nyitottál meg.
+why: |
+  A szabályok azért adják a legnagyobb segítséget, mert a levelek nagy része automatikus, és egyszer beállítva magától a helyére kerül. Így a Beérkezettben csak az marad, ami valóban figyelmet kér, és az ügyfelek levelei nem vesznek el.
+
+  A menünevekre vonatkozó óvatosság azért kell, mert az Outlooknak több változata is van, és ezekben máshol vannak a beállítások.
+pitfalls:
+- A céges fiókban lehet, hogy a rendszergazda korlátozza a szabályokat. Ha valami nem működik, kérdezd meg őt.
+- A régi levelek tömeges archiválása előtt nézd meg, nincs-e megőrzési szabály a cégnél.
+follow_ups:
+- Írj sablonválaszokat a leggyakoribb ügyfélkérdésekre.
+- Hogyan kezeljem a „mindenkinek válasz” láncokat?

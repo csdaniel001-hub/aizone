@@ -1,0 +1,82 @@
+title: Új kolléga bemutatása e-mailben a csapatnak és a partnereknek
+seo_title: Új kolléga bemutatása e-mailben
+summary: Új kolléga érkezik, és szeretnéd, hogy mindenki tudja, ki ő és miben fordulhatnak hozzá? Kapsz belső és külső bemutató levelet, jóváhagyással.
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- bemutatkozás
+- új kolléga
+- e-mail
+- onboarding
+- belső kommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj bemutató e-mailt egy új kollégáról.
+
+  Ki ő, milyen pozícióban kezd, és mikor: [KOLLÉGA]
+  Mit fog csinálni, és miben fordulhatnak hozzá: [FELADAT]
+  Amit magáról elmondhatunk (szakmai háttér, és ha ő szeretné, egy-két személyes dolog): [HÁTTÉR]
+  Kiknek megy a levél: [CÍMZETTEK]
+
+  Kérem:
+  1. Egy belső bemutató levelet a csapatnak, barátságos hangon, legfeljebb 120 szóban.
+  2. Egy külső bemutató levelet a partnereknek vagy ügyfeleknek, ha átvesz tőlem kapcsolattartást, legfeljebb 120 szóban.
+  3. Egy rövid kérdést, amit a kollégának küldök, hogy jóváhagyja, mi kerülhet a levélbe.
+
+  Személyes adatot (életkor, családi állapot, lakhely) csak akkor írj, ha megadtam, és ő hozzájárult. Ne túlozd el a tapasztalatát.
+example_input:
+- field: KOLLÉGA
+  value: Nagy Eszter, ügyfélkapcsolati munkatárs, december 1-től.
+- field: FELADAT
+  value: Átveszi tőlem a kisebb ügyfeleket, én a nagyobbakkal foglalkozom tovább. A számlázási kérdésekben is ő lesz az első kapcsolattartó.
+- field: HÁTTÉR
+  value: Négy évig dolgozott egy biztosítónál ügyfélszolgálaton. Azt mondta, szívesen elmondjuk, hogy szeret túrázni.
+- field: CÍMZETTEK
+  value: A belső csapat, és az a kb. 20 kisebb ügyfél, akiket átvesz.
+example_tool: Claude
+example_output: |
+  **Belső levél**
+  Tárgy: Bemutatkozik Eszter, az új kollégánk
+
+  Sziasztok!
+
+  December 1-től új kolléga erősíti a csapatunkat: Nagy Eszter ügyfélkapcsolati munkatársként csatlakozik hozzánk.
+
+  Eszter átveszi tőlem a kisebb ügyfeleinket, és a számlázási kérdésekben is ő lesz az első kapcsolattartó. Négy évig dolgozott egy biztosítónál ügyfélszolgálaton, így az ügyfélkapcsolat nem új neki.
+
+  Ha hétvégén a hegyekben jártok, lehet, hogy összefuttok: Eszter szeret túrázni.
+
+  Kérlek, fogadjátok szeretettel, és ha teheti, mindenki mutatkozzon be neki az első héten!
+
+  [Név]
+
+  **Külső levél**
+  Tárgy: Új kapcsolattartó december 1-től
+
+  Kedves [Név]!
+
+  Szeretném bemutatni új kollégánkat, Nagy Esztert, aki december 1-től az Önök kapcsolattartója lesz. Eszter négy év ügyfélszolgálati tapasztalattal érkezik, és a számlázással kapcsolatos kérdésekben is ő segít.
+
+  Az átállás zökkenőmentes lesz: az első hetekben én is figyelemmel kísérem az ügyeket. Eszter elérhetősége: [e-mail], [telefon].
+
+  Köszönöm az eddigi együttműködést!
+  [Név]
+
+  **Kérdés Eszternek**
+  Szia Eszter! Írtam egy bemutató levelet a csapatnak és az ügyfeleknek. Átnéznéd, hogy minden rendben van-e benne, és szívesen szerepel-e a túrázás? Köszi!
+why: |
+  A két külön levél azért kell, mert a csapatnak a személyesebb, az ügyfeleknek a gyakorlati információ a fontos: ki az új kapcsolattartó, és mi változik nekik. A „miben fordulhatnak hozzá” rész segít, hogy az új kolléga az első naptól megkapja a neki szóló kérdéseket.
+
+  A jóváhagyás és a személyes adatok óvatos kezelése azért fontos, mert egy bemutató levél sok emberhez eljut, és a kollégának joga van eldönteni, mit mond el magáról.
+pitfalls:
+- A külső levélben jelezd, ha az ügyfél ügyeit továbbra is te is látod, hogy ne érezze magát magára hagyva.
+- Ne küldd el a levelet, amíg a kolléga nem hagyta jóvá.
+follow_ups:
+- Írj egy első heti programtervet Eszternek.
+- Írj egy rövid üzenetet a legfontosabb kisebb ügyfeleknek telefonos bemutatkozáshoz.
