@@ -59,7 +59,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'szakmak-halado',
     title: 'Szakmák haladó szinten',
     short: 'Profi munkafolyamatok kódoláshoz, marketinghez, PPC-hez, értékesítéshez, SaaS-hez, logisztikához és fotósoknak.',
-    guides: ['halado-kodolas-ai-val', 'marketingkampany-ai-val-profiknak', 'online-ertekesites-ai-val-halado', 'logisztika-ai-val', 'fotosoknak-ai-munkafolyamat', 'saas-termek-ai-val', 'ppc-kampany-ai-val', 'customer-journey-ai-val'],
+    guides: ['halado-kodolas-ai-val', 'marketingkampany-ai-val-profiknak', 'online-ertekesites-ai-val-halado', 'logisztika-ai-val', 'fotosoknak-ai-munkafolyamat', 'saas-termek-ai-val', 'ppc-kampany-ai-val', 'customer-journey-ai-val', 'marketingcsapat-ai-ugynokokbol'],
   },
   {
     slug: 'csalad-es-mindennapok',

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" font-family="Inter, Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141417"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#666A77"/></marker></defs>
+<rect width="640" height="760" fill="#F4F4F5"/>
+<rect x="60" y="40" width="240" height="84" fill="#EC5800"/>
+<text x="180.0" y="77" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">Feladatlap</text>
+<text x="180.0" y="103" text-anchor="middle" font-size="15" fill="#FFFFFF">Te: cél, célcsoport, határidő</text>
+<rect x="341" y="41" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="460.0" y="77" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Kutató</text>
+<text x="460.0" y="103" text-anchor="middle" font-size="15" fill="#666A77">vélemények, versenytársak</text>
+<rect x="341" y="191" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="460.0" y="227" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Stratéga</text>
+<text x="460.0" y="253" text-anchor="middle" font-size="15" fill="#666A77">2-3 üzenetirány</text>
+<rect x="61" y="191" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="180.0" y="227" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Szövegíró</text>
+<text x="180.0" y="253" text-anchor="middle" font-size="15" fill="#666A77">szövegek csatornánként</text>
+<rect x="61" y="341" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="180.0" y="377" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Lektor</text>
+<text x="180.0" y="403" text-anchor="middle" font-size="15" fill="#666A77">hibalista, nem ír át</text>
+<rect x="340" y="340" width="240" height="84" fill="#EC5800"/>
+<text x="460.0" y="377" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">Jóváhagyás</text>
+<text x="460.0" y="403" text-anchor="middle" font-size="15" fill="#FFFFFF">Te döntöd el, mi megy ki</text>
+<rect x="341" y="491" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="460.0" y="527" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Hirdetéskezelő</text>
+<text x="460.0" y="553" text-anchor="middle" font-size="15" fill="#666A77">változatok, tesztterv</text>
+<rect x="61" y="491" width="238" height="82" fill="#FFFFFF" stroke="#141417" stroke-width="2"/>
+<text x="180.0" y="527" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Elemző</text>
+<text x="180.0" y="553" text-anchor="middle" font-size="15" fill="#666A77">heti riport a számokból</text>
+<line x1="300" y1="82" x2="338" y2="82" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="124" x2="460" y2="188" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="340" y1="232" x2="302" y2="232" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="180" y1="274" x2="180" y2="338" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="300" y1="382" x2="338" y2="382" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="424" x2="460" y2="488" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<line x1="340" y1="532" x2="302" y2="532" stroke="#141417" stroke-width="2" marker-end="url(#a)"/>
+<path d="M60 532H30V82H58" fill="none" stroke="#666A77" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<text x="22" y="307" transform="rotate(-90 22 307)" text-anchor="middle" font-size="14" fill="#666A77">tanulságok a következő feladatlapba</text>
+<text x="320" y="622" text-anchor="middle" font-size="15" fill="#666A77">Minden ügynök ebből dolgozik</text>
+<rect x="60" y="640" width="520" height="90" fill="#FFFFFF" stroke="#141417" stroke-width="2"/><rect x="60" y="640" width="8" height="90" fill="#EC5800"/>
+<text x="320" y="676" text-anchor="middle" font-size="22" font-weight="700" fill="#141417">Márkakönyv</text>
+<text x="320" y="704" text-anchor="middle" font-size="15" fill="#666A77">hangnem, termékek, bizonyítható állítások, tiltások</text>
+</svg>
