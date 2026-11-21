@@ -1,0 +1,67 @@
+title: Véleménycikk érveinek próbája megjelenés előtt
+seo_title: Véleménycikk érveinek ellenőrzése AI-jal
+summary: Kész a publicisztikád, de elbírja-e a vitát? Megkapod a leggyengébb pontokat, a legerősebb ellenérveket és azokat az állításokat, amelyekhez forrás kell.
+category: ujsagiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- publicisztika
+- vélemény
+- érvelés
+- tényellenőrzés
+- szerkesztés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Véleménycikket írtam. Vizsgáld meg kritikusan az érvelését megjelenés előtt.
+
+  A cikk: [CIKK]
+  Hol jelenik meg, kik olvassák: [MEGJELENÉS]
+
+  Kérem:
+  1. A cikk fő állítása egy mondatban, ahogy egy olvasó értené. Ha ez eltér attól, amit valószínűleg mondani akartam, jelezd.
+  2. A három leggyengébb pontot az érvelésben (például általánosítás, hiányzó lépés, ellentmondás), idézettel és rövid magyarázattal.
+  3. A két-három legerősebb ellenérvet, amellyel egy jóhiszemű kritikus válaszolna.
+  4. Minden ténybeli állítást, amelyhez forrás kell, egy listában. Ne mondd meg, igaz-e, csak jelezd, hogy ellenőrizni kell.
+
+  Ne írd át a cikket, és ne változtass a véleményemen. A cél az, hogy erősebb legyen, nem az, hogy más legyen.
+example_input:
+- field: CIKK
+  value: 'Cím: A négynapos munkahét nem luxus, hanem józan ész.
+
+    Kivonat: Mindenki tudja, hogy pénteken már senki nem dolgozik rendesen. Ahol bevezették a négynapos hetet, ott a termelékenység nőtt, és senki nem akar visszatérni. Ha egy cég nem lép, elveszíti a legjobb embereit. Magyarországon is ideje lenne törvényt hozni róla.'
+- field: MEGJELENÉS
+  value: Gazdasági hírportál véleményrovata, vállalkozók és alkalmazottak is olvassák.
+example_tool: Claude
+example_output: |
+  **Fő állítás, ahogy az olvasó érti**
+  A négynapos munkahetet mindenhol be kellene vezetni, akár törvénnyel is. Ez erősebb, mint a cím (a „józan ész” inkább céges döntést sugall). Döntsd el, a cikk a cégeknek vagy a törvényhozásnak szól.
+
+  **Leggyengébb pontok**
+  1. *„Mindenki tudja, hogy pénteken már senki nem dolgozik rendesen.”* Általánosítás, forrás nélkül. Egy kritikus azonnal ezt fogja idézni.
+  2. *„ott a termelékenység nőtt, és senki nem akar visszatérni.”* Abszolút állítás. Ha egyetlen ellenpélda van, megdől. Az eredmények kísérletenként eltérhetnek.
+  3. *„törvényt hozni róla.”* Hiányzik a lépés: miért kell törvény, ha a cégeknek is megéri? Ez a két érv gyengíti egymást.
+
+  **Erős ellenérvek**
+  - Nem minden munkakörben lehet a munkát négy napba sűríteni (egészségügy, kereskedelem, folyamatos gyártás).
+  - A kísérletekben részt vevő cégek önként jelentkeztek, ezért nem biztos, hogy az eredmény minden cégre igaz.
+  - [...]
+
+  **Forrást igénylő állítások**
+  - Hol vezették be, és milyen mérés szerint nőtt a termelékenység?
+  - Mi alapján „nem akarnak visszatérni”, és mekkora arányban?
+  - A „legjobb emberek elvesztése”: van-e erre felmérés?
+why: |
+  A „fő állítás az olvasó szemével” rész gyakran már magában megéri a promptot: kiderül, ha a cikk mást mond, mint amit szántál. A gyenge pontok idézettel azért hasznosak, mert pontosan látod, melyik mondatot kell erősíteni vagy finomítani.
+
+  Az átírás tilalma miatt a vélemény a tiéd marad, a modell csak a próbát végzi el, mint egy szigorú szerkesztő.
+pitfalls:
+- A modell nem tud mindent ellenőrizni. A forrásigényes állításokat neked kell utánanézned, lehetőleg az eredeti kutatásban vagy jelentésben.
+- Az ellenérvekre nem kell mindre válaszolnod a cikkben. Elég, ha a legerősebbet elismered vagy megválaszolod.
+follow_ups:
+- Hogyan válaszoljak a legerősebb ellenérvre egy bekezdésben?
+- Javasolj pontosabb, de nem gyengébb megfogalmazást a 2. pontra.

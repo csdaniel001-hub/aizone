@@ -1,0 +1,71 @@
+title: Konferencia-előadás beadási összefoglalója (absztrakt)
+seo_title: Konferencia-előadás absztrakt írása AI-jal
+summary: Szakmai konferenciára jelentkeznél előadással? Kapsz egy figyelemfelkeltő címet, egy kiválasztásra optimalizált összefoglalót és a tanulságok listáját.
+category: prezentaciok
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- konferencia
+- absztrakt
+- előadás
+- call for papers
+- szakmai
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Előadással jelentkeznék egy konferenciára. Segíts megírni a beadandó összefoglalót.
+
+  A konferencia, a közönség és a beadási szabályok (terjedelem, szekciók): [KONFERENCIA]
+  Az előadás témája és a fő mondanivalója: [TÉMA]
+  Mire alapozom (saját projekt, kutatás, tapasztalat): [ALAP]
+  Ki vagyok: [ELŐADÓ]
+
+  Kérem:
+  1. Három címjavaslatot: egy leíró, egy kérdésre épülő, egy eredményre utaló.
+  2. Az összefoglalót a megadott terjedelemben: probléma, mit mutatok be, mit visz haza a közönség.
+  3. 3 konkrét tanulságot pontokba szedve (sok konferencia ezt külön kéri).
+  4. Egy rövid előadói bemutatkozást harmadik személyben.
+
+  Ne ígérj olyan eredményt vagy adatot, ami nincs a megadottakban. Kerüld az általános felvezetéseket („Napjainkban egyre fontosabb...”).
+example_input:
+- field: KONFERENCIA
+  value: 'Hazai UX-konferencia, gyakorló tervezőknek és termékmenedzsereknek. Összefoglaló: legfeljebb 150 szó.'
+- field: TÉMA
+  value: Hogyan teszteltük egy banki alkalmazás regisztrációját idősebb felhasználókkal, és mit tanultunk belőle.
+- field: ALAP
+  value: 'Saját projekt: 12 felhasználói teszt 65 év felettiekkel. A regisztráció befejezési aránya a teszteken 5-ből 2-ről 5-ből 4-re javult a módosítások után.'
+- field: ELŐADÓ
+  value: Szabó Nóra, UX-kutató, 8 év tapasztalat, pénzügyi szolgáltatók.
+example_tool: Claude
+example_output: |
+  **Címjavaslatok**
+  1. Regisztráció 65 felett: mit tanultunk 12 felhasználói tesztből
+  2. Miért adják fel az idősebb felhasználók a regisztrációt?
+  3. Ötből kettőből ötből négy: egy banki regisztráció átalakítása
+
+  **Összefoglaló (legfeljebb 150 szó)**
+  A banki alkalmazások regisztrációját ritkán tesztelik idősebb felhasználókkal, pedig ők is egyre többen jelentkeznek online. Egy saját projektünkben 12 felhasználói tesztet tartottunk 65 év feletti résztvevőkkel. Az első körben ötből csak ketten jutottak el a regisztráció végéig.
+
+  Az előadásban bemutatom, hol akadtak el a résztvevők, és milyen módosításokat vezettünk be: [...] A módosítások után ötből négyen fejezték be a folyamatot.
+
+  Megmutatom a tesztelés módszerét is, hogy a résztvevők saját projektjeikben is alkalmazni tudják. [...]
+
+  **Tanulságok**
+  1. [...]
+
+  **Előadói bemutatkozás**
+  Szabó Nóra UX-kutató, nyolc éve dolgozik pénzügyi szolgáltatók digitális termékein. [...]
+why: |
+  A három különböző cím azért hasznos, mert a kiválasztó bizottság gyakran a cím alapján dönt, hogy elolvassa-e az összefoglalót. A „mit visz haza” rész a legfontosabb kiválasztási szempont a gyakorlati konferenciákon.
+
+  A felvezetések tilalma és a számok pontos használata miatt az összefoglaló konkrét és hiteles, ami sok általános beadvány között kiemeli.
+pitfalls:
+- A beadási szabályokat a konferencia oldalán ellenőrizd, és tartsd be pontosan a terjedelmet.
+- Ha a projekt bizalmas, egyeztesd a munkáltatóval vagy az ügyféllel, mit mutathatsz be.
+follow_ups:
+- Írj ebből egy 40 perces előadásvázlatot.
+- Rövidítsd le 50 szóra a konferencia programfüzetéhez.

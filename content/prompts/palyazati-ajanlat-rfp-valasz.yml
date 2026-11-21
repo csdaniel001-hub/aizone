@@ -1,0 +1,86 @@
+title: Válasz ajánlatkérésre (RFP) áttekinthető szerkezetben
+seo_title: 'Válasz ajánlatkérésre (RFP): szerkezet AI-jal'
+summary: Hosszú ajánlatkérés, sok kérdés, szoros határidő. Kapsz követelménytáblát, válaszvázat és egy listát arról, hol hiányos még az anyagod.
+category: ertekesites
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- RFP
+- ajánlatkérés
+- tender
+- B2B
+- ajánlatírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Ajánlatkérésre (RFP) válaszolunk. Segíts felépíteni a választ.
+
+  Az ajánlatkérés szövege vagy a lényeges részei: [AJÁNLATKÉRÉS]
+  Mit kínálunk, és miben vagyunk erősek: [MI]
+  Határidő és formai előírások: [FORMA]
+
+  Kérem:
+  1. Követelménytáblát: minden kérés vagy kérdés az ajánlatkérésből egy sorban, azonosítóval, és hogy kötelező vagy értékelési szempont.
+  2. Minden sorhoz: teljesítjük, részben, nem, vagy tisztázni kell. A „nem” és a „tisztázni kell” sorokat emeld ki.
+  3. A válasz szerkezetét az ajánlatkérés sorrendjében, vezetői összefoglalóval az elején.
+  4. Kérdéseket, amelyeket a kérdezési határidőn belül érdemes feltenni az ajánlatkérőnek.
+
+  Csak arra mondd, hogy teljesítjük, amit az általam megadott információ alátámaszt. Ha nem tudod, jelöld tisztázandónak.
+example_input:
+- field: AJÁNLATKÉRÉS
+  value: 'Önkormányzati intézmény webhelyének újratervezése.
+
+    1. Akadálymentes megfelelés (WCAG 2.1 AA).
+
+    2. Tartalomkezelő rendszer, amelyet a munkatársak maguk szerkesztenek.
+
+    3. Magyar és angol nyelv.
+
+    4. Két év támogatás.
+
+    5. Referencia: legalább két hasonló közintézményi projekt.
+
+    Értékelés: ár 50%, szakmai tartalom 30%, határidő 20%.'
+- field: MI
+  value: Webügynökség, 12 fő. Volt egy múzeumi és egy kórházi webprojektünk. Akadálymentességben van tapasztalatunk, de tanúsítványunk nincs. Támogatást egy évre szoktunk vállalni.
+- field: FORMA
+  value: Beadás PDF-ben, 30 oldal max, 3 hét múlva.
+example_tool: Claude
+example_output: |
+  **Követelménytábla**
+  | ID | Követelmény | Típus | Állapot |
+  |---|---|---|---|
+  | K1 | WCAG 2.1 AA megfelelés | kötelező | **tisztázni kell**: van tapasztalat, de az ajánlatkérés nem írja, kell-e tanúsítvány vagy független ellenőrzés |
+  | K2 | Saját szerkesztésű tartalomkezelő | kötelező | teljesítjük |
+  | K3 | Magyar és angol nyelv | kötelező | teljesítjük |
+  | K4 | Két év támogatás | kötelező | **részben**: a szokásos egy év, belső döntés kell, vállaljátok-e a kettőt |
+  | K5 | Két hasonló közintézményi referencia | kötelező | **tisztázni kell**: a múzeum és a kórház közintézménynek számít-e, ezt kérdezzétek meg |
+  | É1 | Ár (50%) | értékelés | |
+  | É2 | Szakmai tartalom (30%) | értékelés | |
+  | É3 | Határidő (20%) | értékelés | |
+
+  **A válasz szerkezete**
+  1. Vezetői összefoglaló (1 oldal): mit kínáltok, miért ti, a fő számok.
+  2. A követelmények teljesítése K1-K5 sorrendben, mindegyiknél bizonyítékkal.
+  3. Szakmai koncepció [...]
+
+  **Kérdések az ajánlatkérőnek**
+  1. A WCAG-megfelelést hogyan kell igazolni: önnyilatkozattal, vagy független auditor által?
+  2. A közintézményi referencia körébe beletartozik-e egy közfinanszírozott múzeum és kórház?
+  3. [...]
+
+  **Fontos:** a kötelező feltételek közül kettő tisztázandó, egy részben teljesül. Ezek döntik el, érdemes-e beadni az ajánlatot.
+why: |
+  A követelménytábla a legfontosabb munkaeszköz: így egy kötelező pont sem marad ki, és rögtön látszik, hol bukhat el az ajánlat. Az értékelési súlyok megadása segít eldönteni, mire fordítsátok a legtöbb energiát.
+
+  Az óvatos „teljesítjük” azért kell, mert egy nem teljesíthető kötelező pont vállalása kizárást vagy szerződésszegést jelenthet.
+pitfalls:
+- Közbeszerzésnél a formai előírások szigorúak. A beadás előtt egy szakértővel vagy jogásszal nézesd át az anyagot.
+- Bizalmas ajánlatkérési dokumentumot csak olyan AI-eszközbe másolj, amely a cég szabályai szerint erre engedélyezett.
+follow_ups:
+- Írd meg a vezetői összefoglaló első változatát.
+- Hogyan mutassuk be erősebben a két referenciát?

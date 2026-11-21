@@ -1,0 +1,78 @@
+title: Portrécikk felépítése interjúból és háttéranyagból
+seo_title: Portrécikk felépítése interjúból AI-jal
+summary: Megvan az interjú és a háttér, de nem áll össze a portré. Kapsz három lehetséges nyitójelenetet, egy ívet és egy listát a még hiányzó információkról.
+category: ujsagiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- portré
+- interjú
+- feature
+- cikkszerkezet
+- újságírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Portrécikket írok. Segíts felépíteni, de a szöveget én írom meg.
+
+  Kiről szól, és miért most: [ALANY]
+  Az interjú legfontosabb részei és saját megfigyeléseim: [ANYAG]
+  Terjedelem és a megjelenés helye: [MEGJELENÉS]
+
+  Kérem:
+  1. Három lehetséges nyitójelenetet vagy nyitóképet az anyagból, mindegyikhez egy mondatban, miért erős.
+  2. A cikk ívét 5-7 részben: mi kerül az egyes részekbe, melyik idézet hova illik.
+  3. A cikk fő gondolatát egy mondatban: mit tud meg az olvasó az alanyról, amit eddig nem tudott.
+  4. Mi hiányzik még: milyen kérdést kellene még feltenni, vagy kit érdemes még megkérdezni.
+
+  Csak az anyagban szereplő tényeket és idézeteket használd. Ne fogalmazd át az idézeteket, és ne találj ki jelenetet vagy részletet.
+example_input:
+- field: ALANY
+  value: Egy 68 éves falusi postás, aki 40 év után nyugdíjba megy. A falu búcsúztatót szervez neki.
+- field: ANYAG
+  value: 'Interjúrészlet: „Negyven év alatt háromszor cseréltem biciklit, a táskát egyszer.”
+
+    „Régen leveleket hordtam, most csomagokat. A nénik ugyanúgy várnak.”
+
+    Megfigyelés: minden kapunál köszön név szerint, egy idős asszonynak felolvassa a levelet, mert rosszul lát.
+
+    A polgármester szerint ő az, aki mindenkiről tud, de soha nem beszél.'
+- field: MEGJELENÉS
+  value: Regionális lap hétvégi melléklete, kb. 6000 karakter.
+example_tool: Claude
+example_output: |
+  **Nyitójelenetek**
+  1. **A felolvasás.** Ahogy az idős asszony kapujában felolvassa a levelet. Ez egyetlen képben megmutatja, hogy a munkája sosem csak kézbesítés volt.
+  2. **A táska.** A negyvenéves táska, amit egyszer cserélt. Tárgyon keresztül mutatja az időt.
+  3. **Köszönések.** Egy utca, ahol minden kapunál név szerint köszön. Gyors, ritmusos nyitás.
+
+  **Az ív**
+  1. Nyitójelenet (a felolvasás).
+  2. A tény: negyven év után nyugdíjba megy, a falu búcsúztatót szervez.
+  3. A munka változása: „Régen leveleket hordtam, most csomagokat.” Az idézet második fele („A nénik ugyanúgy várnak.”) zárhatja ezt a részt.
+  4. Amit a falu lát benne: a polgármester mondata a hallgatásról.
+  5. A bicikli és a táska: az idő múlása, egy kis humorral.
+  6. A búcsúztató.
+  7. Zárás: [itt hiányzik egy mondat tőle arról, mit fog csinálni ezután].
+
+  **Fő gondolat**
+  A postás nem leveleket hordott negyven évig, hanem figyelmet.
+
+  **Ami hiányzik**
+  - Mit fog csinálni nyugdíjasként? Ez a zárás kulcsa.
+  - Kiről vagy miről nem beszél soha? (Erre ő maga is felelhet, nevek nélkül.)
+  - Egy idős lakos vagy az asszony szava, akinek felolvas, az ő engedélyével.
+why: |
+  A nyitójelenet dönti el egy portrénál, hogy az olvasó marad-e, ezért kap a prompt három választási lehetőséget. A „fő gondolat” megfogalmazása segít, hogy a cikk ne életrajzi felsorolás legyen, hanem egy irányt kövessen.
+
+  Az idézetek változatlanul hagyása és a kitalált jelenetek tilalma az újságírói hitelesség alapja: a modell szívesen „szépít”, egy portréban viszont minden részletnek igaznak kell lennie.
+pitfalls:
+- Ha valaki harmadik személyről beszél az interjúban, annak szerepeltetéséhez kérj engedélyt, különösen idős vagy kiszolgáltatott emberek esetében.
+- Az ív csak javaslat. Ha az anyag más irányba visz, kövesd az anyagot.
+follow_ups:
+- Írj öt címjavaslatot a cikkhez.
+- Milyen fotókat kérjek a fotóstól?

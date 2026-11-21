@@ -1,0 +1,79 @@
+title: Bővítési ajánlat meglévő ügyfélnek
+seo_title: Bővítési ajánlat meglévő ügyfélnek AI-jal
+summary: Az ügyfél elégedett, és lenne még mit kínálni neki. Kapsz egy beszélgetésindítót és egy ajánlatvázat, ami az eddigi eredményekre épül, nem nyomulásra.
+category: ertekesites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- upsell
+- bővítés
+- ügyfélkapcsolat
+- account management
+- B2B
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék bővítést ajánlani egy meglévő ügyfelünknek. Segíts felépíteni.
+
+  Az ügyfél, és mit használ most: [ÜGYFÉL]
+  Eddigi eredmények vagy visszajelzések: [EREDMÉNYEK]
+  Mit ajánlanék, és miért lenne hasznos neki: [AJÁNLAT]
+  Ki dönt nála, és mi a fontos neki: [DÖNTÉSHOZÓ]
+
+  Kérem:
+  1. Egy beszélgetésindító e-mailt vagy üzenetet, amely az eredményekből indul, és egy rövid megbeszélést kér, nem azonnali döntést.
+  2. Kérdéseket a megbeszélésre, hogy kiderüljön, valóban szüksége van-e a bővítésre.
+  3. Egy egyoldalas ajánlatvázat: jelenlegi helyzet, javaslat, várható haszon, költség helye, következő lépés.
+  4. Mi a jele annak, hogy most nem a jó idő, és ilyenkor hogyan lépjek vissza.
+
+  A várható hasznot csak a megadott eredményekből vezesd le, számot ne találj ki.
+example_input:
+- field: ÜGYFÉL
+  value: Egy 40 fős könyvelőiroda, fél éve használja a dokumentumkezelő rendszerünket 15 felhasználóval.
+- field: EREDMÉNYEK
+  value: A negyedéves felmérésen a felhasználók 4,6-ot adtak az 5-ből. Az irodavezető említette, hogy a többi kolléga is szeretné, de „a keret most ennyi volt”.
+- field: AJÁNLAT
+  value: Licenc a maradék 25 kollégának, és az ügyfélportál modul, amellyel az ügyfeleik maguk tölthetik fel a bizonylatokat.
+- field: DÖNTÉSHOZÓ
+  value: Az irodavezető, akinek a határidők és a kollégák terhelése a fontos.
+example_tool: Claude
+example_output: |
+  **Beszélgetésindító e-mail**
+  Tárgy: A félév után: egy ötlet a többi kollégának
+
+  Kedves [Név]!
+
+  Fél éve dolgoztok a rendszerrel, és a legutóbbi felmérésen a kollégák 4,6-ra értékelték, aminek nagyon örülünk. Emlékszem, említetted, hogy a többi kolléga is szívesen használná.
+
+  Lenne egy 20 perces beszélgetésed jövő héten? Megmutatnám, hogyan nézne ki ez az egész irodára, és egy modult, ami a bizonylatgyűjtésben segíthet. Döntést nem kérek, csak szeretném megérteni, hol tartotok.
+
+  Üdv: [Név]
+
+  **Kérdések a megbeszélésre**
+  - Most hogyan dolgozik az a 25 kolléga, aki nem használja? Hol akad meg köztük és a többiek között a munka?
+  - Mennyi időt visz el most a bizonylatok bekérése az ügyfelektől, különösen a határidők előtt?
+  - Mikor tervezitek a jövő évi keretet?
+
+  **Ajánlatváz**
+  1. **Jelenlegi helyzet:** 15 felhasználó, 4,6-os elégedettség, két különböző munkamódszer az irodában.
+  2. **Javaslat:** licenc 25 további kollégának, ügyfélportál modul.
+  3. **Várható haszon:** egységes munkamód az egész irodában, kevesebb bizonylatbekérés. *(A bizonylatbekérésre fordított időt a megbeszélésen kérdezd meg, abból lehet számolni.)*
+  4. **Költség:** [ide]
+  5. **Következő lépés:** [...]
+
+  **Ha most nem jó az idő**
+  Ha a keret még a jövő évre is zárva van, ne erőltesd. Kérdezd meg, mikor tervezik a következő költségvetést, és jelentkezz akkor egy rövid összefoglalóval.
+why: |
+  Az eredményekből és az ügyfél saját mondatából induló üzenet azért működik, mert nem eladni akar, hanem egy már kimondott igényre reagál. A kérdések segítenek eldönteni, valóban szükség van-e a bővítésre, és az ügyfél szavaiból számolható haszonhoz adnak alapot.
+
+  A „mikor lépj vissza” rész megvédi a kapcsolatot: egy elégedett ügyfél sokkal többet ér, mint egy erőltetett bővítés.
+pitfalls:
+- Ne ígérj megtérülési számot, amíg az ügyfél saját adatai nincsenek meg.
+- Ha az ügyfélnek nyitott panasza van, előbb azt oldd meg, és csak utána beszélj bővítésről.
+follow_ups:
+- Írj ROI-számítási vázat az ügyfél adataival kitöltendő mezőkkel.
+- Hogyan válaszoljak, ha az irodavezető azt mondja, drága?

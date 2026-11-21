@@ -1,0 +1,76 @@
+title: Élő tudósítás előkészítése egy eseményről
+seo_title: Élő tudósítás előkészítése eseményről
+summary: Választás, sportesemény vagy konferencia élőben? Kapsz előre megírható hátteret, ellenőrzött tényeket, sablonbejegyzéseket és egy szerepkiosztást.
+category: ujsagiras
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- élő tudósítás
+- percről percre
+- szerkesztőség
+- előkészítés
+- hírszerkesztés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Élő tudósítást (percről percre) készítünk elő. Segíts felkészülni.
+
+  Az esemény, időpont, helyszín: [ESEMÉNY]
+  Mi várható, milyen fordulópontok lehetnek: [VÁRHATÓ]
+  A csapat (ki van a helyszínen, ki a szerkesztőségben): [CSAPAT]
+
+  Kérem:
+  1. Előre megírható háttéranyagok listáját: mit lehet már most összeállítani, ellenőrizni.
+  2. Sablonbejegyzéseket a várható helyzetekre, kitöltendő mezőkkel.
+  3. Szerepkiosztást és jóváhagyási rendet: ki ír, ki ellenőriz, ki dönt a nagy bejelentésekről.
+  4. Szabályokat a meg nem erősített információkra: mikor írunk, és hogyan jelöljük.
+  5. Ellenőrzőlistát a kezdés előtti órára.
+
+  Tényt, eredményt vagy idézetet ne írj előre a sablonokba, csak üres mezőt.
+example_input:
+- field: ESEMÉNY
+  value: Egy megyei jogú város költségvetési közgyűlése, csütörtök 9 órától, várhatóan délutánig.
+- field: VÁRHATÓ
+  value: Vita a tömegközlekedési díjemelésről, lakossági felszólalások, szavazás a költségvetésről.
+- field: CSAPAT
+  value: Egy riporter a teremben, egy szerkesztő és egy fotós. A közgyűlést élőben is közvetítik.
+example_tool: Claude
+example_output: |
+  **Előre megírható háttér**
+  - A tervezett díjemelés részletei a nyilvános előterjesztésből.
+  - A tavalyi költségvetés fő számai, összehasonlításhoz.
+  - A közgyűlés összetétele, frakciók, a szavazáshoz szükséges többség (*az SZMSZ-ben ellenőrizni*).
+  - Rövid magyarázó: mit jelent a költségvetés elfogadása vagy elutasítása a városnak.
+
+  **Sablonbejegyzések**
+  - *Kezdés:* „[időpont] Megkezdődött a közgyűlés. A napirenden [pontok]. A tudósításunkban percről percre követjük az eseményeket.”
+  - *Felszólalás:* „[időpont] [Név, szerep] szólalt fel: »[idézet]«”
+  - *Szavazás:* „[időpont] A közgyűlés [igen/nem/tartózkodás] arányban [elfogadta/elutasította] a [javaslat] javaslatot.”
+
+  **Szerepek**
+  - Riporter: idézetek és hangulat a teremből, fotók a fotóssal.
+  - Szerkesztő: az élő közvetítés figyelése, bejegyzések élesítése, háttér beillesztése.
+  - A szavazás eredményét a szerkesztő csak a hivatalos bejelentés vagy két független megerősítés után teszi ki.
+
+  **Meg nem erősített információ**
+  Csak jelölve: „A teremben elhangzottak szerint...”, „Ezt hivatalosan még nem erősítették meg.” Ha később kiderül, hogy téves, a bejegyzést javítjuk, és jelezzük a javítást.
+
+  **Ellenőrzőlista (kezdés előtt)**
+  - [ ] Belépés, sajtóhely
+  - [ ] Közvetítés linkje működik
+  - [ ] Háttéranyagok betöltve a szerkesztőfelületre
+  - [ ] [...]
+why: |
+  A háttéranyagok előre elkészítése adja az élő tudósítás minőségét: közben nincs idő utánanézni, de a kontextus az, ami a puszta eseménylistát hasznossá teszi. A sablonok gyorsítanak, és egységes formát adnak a bejegyzéseknek.
+
+  A meg nem erősített információk szabálya és a jóváhagyási rend azért fontos, mert élőben a legkönnyebb hibázni, és egy téves eredmény gyorsan terjed.
+pitfalls:
+- A felszólaló magánszemélyek nevét csak akkor írd ki, ha ez a helyi gyakorlat és a szerkesztőségi szabály szerint rendben van.
+- Az élő tudósítás végén írj egy rövid összefoglalót, mert sokan csak azt olvassák el.
+follow_ups:
+- Írj ebből egy záró összefoglaló cikk vázlatát.
+- Milyen kérdéseket tegyen fel a riporter a szünetben?

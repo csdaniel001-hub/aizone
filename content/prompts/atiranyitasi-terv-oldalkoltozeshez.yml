@@ -1,0 +1,86 @@
+title: Átirányítási terv weboldal-költözéshez vagy URL-váltáshoz
+seo_title: Átirányítási terv oldalköltözéshez (301)
+summary: Új domain, új szerkezet vagy új webshopmotor? Kapsz egy 301-es átirányítási táblát, egy költözési ellenőrzőlistát és egy figyelési tervet az átállás utánra.
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- átirányítás
+- '301'
+- migráció
+- technikai SEO
+- domainváltás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Weboldalt költöztetünk. Segíts megtervezni az átirányításokat.
+
+  Mi változik (domain, URL-szerkezet, platform): [VÁLTOZÁS]
+  A régi URL-ek listája (vagy a jellemző mintái): [RÉGI URL-EK]
+  Az új szerkezet: [ÚJ SZERKEZET]
+  A szerver vagy platform: [PLATFORM]
+
+  Kérem:
+  1. Átirányítási táblát: régi URL, új URL, típus (301), megjegyzés. Ahol mintával lehet, mutasd a szabályt is.
+  2. Azokat a régi oldalakat, amelyeknek nincs egyértelmű új párja, és mit javasolsz velük (legközelebbi tartalom, vagy 410, ha valóban megszűnik).
+  3. Költözési ellenőrzőlistát: előtte, a nap, utána.
+  4. Mit figyeljek az első hetekben, és milyen eszközzel.
+
+  Ne irányíts mindent a kezdőlapra, mert az a legrosszabb megoldás. A szerverszabályok szintaxisát a platform dokumentációjában ellenőriztesd velem, ha nem vagy biztos benne.
+example_input:
+- field: VÁLTOZÁS
+  value: Régi WordPress blog a domain alkönyvtárában költözik saját aldomainre, és a cikkek URL-jéből kikerül a dátum.
+- field: RÉGI URL-EK
+  value: 'pelda.hu/blog/2023/05/kovaszos-kenyer-alapok/
+
+    pelda.hu/blog/2024/02/teljes-kiorlesu-liszt/
+
+    pelda.hu/blog/category/receptek/
+
+    pelda.hu/blog/2022/11/akcio-black-friday/ (lejárt akció)'
+- field: ÚJ SZERKEZET
+  value: 'blog.pelda.hu/kovaszos-kenyer-alapok/ (dátum nélkül), kategóriák: blog.pelda.hu/kategoria/receptek/'
+- field: PLATFORM
+  value: A régi domain Apache szerveren fut, .htaccess elérhető.
+example_tool: Claude
+example_output: |
+  **Átirányítási tábla**
+  | Régi URL | Új URL | Típus | Megjegyzés |
+  |---|---|---|---|
+  | /blog/2023/05/kovaszos-kenyer-alapok/ | blog.pelda.hu/kovaszos-kenyer-alapok/ | 301 | mintával kezelhető |
+  | /blog/2024/02/teljes-kiorlesu-liszt/ | blog.pelda.hu/teljes-kiorlesu-liszt/ | 301 | mintával kezelhető |
+  | /blog/category/receptek/ | blog.pelda.hu/kategoria/receptek/ | 301 | külön szabály |
+  | /blog/2022/11/akcio-black-friday/ | lásd lent | | nincs egyértelmű pár |
+
+  **Mintaszabály (.htaccess, a régi domain gyökerében)**
+  ```apache
+  RewriteEngine On
+  RewriteRule ^blog/category/(.+)$ https://blog.pelda.hu/kategoria/$1 [R=301,L]
+  RewriteRule ^blog/[0-9]{4}/[0-9]{2}/(.+)$ https://blog.pelda.hu/$1 [R=301,L]
+  ```
+  A szabályok sorrendje számít, ezért a kategóriaszabály van elöl. Ha a WordPress saját átirányítási bővítményt vagy más szabályokat is használ, ezek ütközhetnek. A pontos szintaxist érdemes egy tesztkörnyezetben kipróbálni.
+
+  **Nincs egyértelmű pár**
+  A lejárt Black Friday-akció: ha van rá külső hivatkozás vagy forgalom, irányítsd a mostani akciós oldalra vagy a blog kezdőlapjára. Ha nincs, a 410 (véglegesen megszűnt) őszintébb, mint egy nem kapcsolódó oldalra való átirányítás.
+
+  **Ellenőrzőlista**
+  - *Előtte:* teljes URL-lista exportja (sitemap, feltérképező eszköz, Search Console), a legtöbb forgalmat hozó oldalak listája.
+  - *A nap:* szabályok élesítése, 20-30 fontos URL kézi ellenőrzése, új sitemap beküldése.
+  - *Utána:* [...]
+
+  **Figyelés az első hetekben**
+  Search Console: indexelési jelentés és 404-es hibák az új aldomainen (külön tulajdonságként vedd fel). [...]
+why: |
+  A tábla és a mintaszabály együtt kell: a tábla a tervezéshez és az ellenőrzéshez, a szabály a megvalósításhoz. A pár nélküli oldalak külön kezelése akadályozza meg a leggyakoribb hibát, hogy minden a kezdőlapra mutat.
+
+  A szintaxis óvatossága azért fontos, mert egy hibás szerverszabály az egész oldalt elérhetetlenné teheti.
+pitfalls:
+- Az átirányításokat legalább egy évig hagyd meg, a fontosakat akár véglegesen.
+- Ellenőrizd, hogy ne legyenek átirányítási láncok (A-ból B-be, B-ből C-be). Mindig közvetlenül a végső címre mutass.
+follow_ups:
+- Írd meg ugyanezt Nginx-konfigurációként.
+- Hogyan ellenőrizzem tömegesen, hogy minden átirányítás működik?

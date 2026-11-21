@@ -1,0 +1,78 @@
+title: Portfólióoldal szabadúszónak, ami megrendelést hoz
+seo_title: Portfólióoldal szövege szabadúszóknak
+summary: 'Nem elég megmutatni a munkáidat: azt is el kell mondani, mit oldottál meg velük. Kapsz oldalszerkezetet, munkánkénti rövid esetleírást és bemutatkozást.'
+category: honlapkeszites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- portfólió
+- szabadúszó
+- freelancer
+- bemutatkozás
+- esetleírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megírni a portfólióoldalamat szabadúszóként.
+
+  Mit csinálok, és kiknek: [SZAKMA]
+  3-5 munkám röviden (mi volt a feladat, mit csináltam, mi lett az eredmény): [MUNKÁK]
+  Milyen megrendelőket szeretnék: [CÉLCSOPORT]
+
+  Kérem:
+  1. Az oldal szerkezetét: mi legyen az első képernyőn, milyen sorrendben jönnek a munkák, hol a kapcsolatfelvétel.
+  2. Egy főcímet és egy alcímet, amely megmondja, mit csinálok és kinek.
+  3. Minden munkához egy rövid esetleírást (3-4 mondat): a megrendelő gondja, amit csináltam, az eredmény.
+  4. Egy rövid bemutatkozást első személyben.
+  5. Egy cselekvésre hívást a végére.
+
+  Csak a megadott eredményeket használd, ne nagyíts. Ha egy munkánál nincs eredmény, írd úgy, hogy a feladatra és a megoldásra fókuszáljon. Jelezd, hol kell a megrendelő engedélye a bemutatáshoz.
+example_input:
+- field: SZAKMA
+  value: Grafikus vagyok, csomagolást és címkét tervezek kisebb élelmiszer-előállítóknak.
+- field: MUNKÁK
+  value: '1. Kézműves lekvárgyártó címkéi: a régi címke nem látszott a polcon. Új, egységes címkecsalád 8 ízre. A tulajdonos szerint egy helyi boltlánc ezután vette fel őket.
+
+    2. Méhészet mézes üvegei: egyszerű, letisztult címke. Eredményről nincs adat.
+
+    3. Sajtműhely dobozai: ajándékdoboz karácsonyra.'
+- field: CÉLCSOPORT
+  value: Kistermelők és kézműves élelmiszer-előállítók, akik boltba szeretnének kerülni.
+example_tool: Claude
+example_output: |
+  **Szerkezet**
+  1. Első képernyő: főcím, alcím, és a legerősebb munka egy nagy képpel.
+  2. Munkák: a lekvárcímkék elöl (ennél van eredmény), utána a méz és a sajt.
+  3. Rólam, röviden.
+  4. Hogyan dolgozom (3 lépés).
+  5. Kapcsolat: egy egyszerű űrlap vagy e-mail-cím.
+
+  **Főcím:** Címkék és csomagolások, amelyek a boltok polcán is észrevehetők
+  **Alcím:** Kistermelőknek és kézműves élelmiszer-előállítóknak tervezek, akik szeretnének boltba kerülni.
+
+  **Esetleírások**
+  *Kézműves lekvárok*
+  A régi címkék elvesztek a polcon a nagy márkák között. Egységes címkecsaládot terveztem nyolc ízre, ugyanazzal a szerkezettel és egyértelmű ízjelöléssel. A tulajdonos elmondása szerint az új címkékkel egy helyi boltlánc is felvette a termékeiket. *(Az engedélyét kérd a bemutatáshoz és az eredmény idézéséhez.)*
+
+  *Méhészet*
+  Egyszerű, letisztult címke a mézes üvegekre, amely a termék természetességét helyezi előtérbe. [...]
+
+  **Rólam**
+  [...]
+
+  **Cselekvésre hívás**
+  Boltba szeretnéd vinni a termékeidet? Írj, és megnézzük, mit árul el most rólad a csomagolásod.
+why: |
+  A „gond, megoldás, eredmény” esetleírás miatt a megrendelő azt látja, mit tudsz megoldani, nem csak azt, hogy szép munkáid vannak. A legerősebb, eredménnyel rendelkező munka elöl azért kell, mert a látogatók általában csak az első egy-két munkát nézik meg.
+
+  Az eredmények nagyításának tilalma és az engedélyek jelölése védi a hitelességet és a megrendelői kapcsolatot.
+pitfalls:
+- Ügyfélmunkát csak engedéllyel mutass be, különösen, ha a szerződésben titoktartás van.
+- A portfólióba ne tegyél be minden munkát. Csak azokat, amelyek olyan megrendelőt vonzanak, akivel dolgozni szeretnél.
+follow_ups:
+- Írj ebből egy rövid LinkedIn-bemutatkozást.
+- Hogyan kérjek engedélyt a megrendelőktől a bemutatáshoz?

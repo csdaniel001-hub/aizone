@@ -1,0 +1,74 @@
+title: Személyes történet beépítése egy előadásba
+seo_title: Személyes történet beépítése előadásba
+summary: Egy jó történet többet ér tíz diánál. Segít kiválasztani és felépíteni azt a személyes élményt, amely alátámasztja a mondanivalódat, és nem nyúlik el.
+category: prezentaciok
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- storytelling
+- előadás
+- retorika
+- személyes történet
+- beszéd
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék egy személyes történetet beépíteni az előadásomba. Segíts kiválasztani és felépíteni.
+
+  Az előadás témája és fő üzenete: [ÜZENET]
+  Néhány élmény, ami eszembe jutott, röviden: [ÉLMÉNYEK]
+  Mennyi időt szánhatok a történetre: [IDŐ]
+
+  Kérem:
+  1. Mondd meg, melyik élmény támasztja alá legjobban az üzenetet, és miért.
+  2. Építsd fel a történetet: helyzet, a pillanat, amikor valami megváltozott, és amit tanultam belőle.
+  3. Javasolj egy első mondatot, ami azonnal a helyzetbe visz, és egy átkötést a történetből az előadás tartalmához.
+  4. Mi az, amit érdemes kihagyni, hogy ne nyúljon el.
+
+  A történetet az én élményeimből építsd, ne tegyél hozzá kitalált részletet vagy párbeszédet. Ha egy részlet hiányzik, kérdezz rá.
+example_input:
+- field: ÜZENET
+  value: 'Előadás csapatvezetőknek: a hibákról nyíltan kell beszélni, mert csak így tanul a csapat.'
+- field: ÉLMÉNYEK
+  value: '1. Első vezetői évemben eltitkoltam egy hibás szállítást, és két hónap múlva derült ki, sokkal nagyobb bajjal.
+
+    2. Egy kolléga egyszer bevallotta egy meetingen, hogy elrontott egy ajánlatot, és mindenki megkönnyebbült.
+
+    3. Gyerekkoromban eltörtem a nagymamám vázáját.'
+- field: IDŐ
+  value: Két perc.
+example_tool: Claude
+example_output: |
+  **Melyik élmény?**
+  Az első. Ebben te vagy a hibázó, ezért hiteles. A közönség, csapatvezetők, magukra ismernek benne. A második jó, de ott más a főszereplő. Egy mondatban később visszautalhatsz rá. A harmadik kedves, de túl messze van a munkahelyi helyzettől.
+
+  **Felépítés**
+  - **Helyzet:** első vezetői év, egy hibás szállítás, amiről csak te tudtál.
+  - **A döntés:** úgy döntöttél, nem szólsz, mert féltél, hogy rossz vezetőnek tartanak.
+  - **A változás:** két hónap múlva kiderült, és addigra [mi lett nagyobb baj? ez hiányzik].
+  - **A tanulság:** a hiba nem a vezetőt minősíti, hanem az, hogyan kezeli.
+
+  **Első mondat**
+  „Az első vezetői évemben elkövettem egy hibát, és utána egy sokkal nagyobbat: eltitkoltam.”
+
+  **Átkötés**
+  „Azóta tudom, hogy a csapatom csak annyira lesz nyílt a hibáival, amennyire én vagyok. Nézzük meg, hogyan lehet ezt elérni.”
+
+  **Kihagyandó**
+  A szállítás technikai részletei, a cég neve, és az, hogy pontosan ki fedezte fel. A közönségnek az érzés és a döntés a fontos.
+
+  **Kérdés neked:** mi volt az a „sokkal nagyobb baj”? Egy konkrét következmény sokkal erősebbé teszi a történetet.
+why: |
+  A választás indoklása megmutatja, miért erősebb az a történet, amelyben te vagy a főszereplő és te hibázol: ez hitelességet ad, és a közönség magára ismer. A helyzet, változás, tanulság szerkezet két percbe is belefér.
+
+  A kitalált részletek tilalma különösen fontos egy személyes történetnél: a közönség megérzi, ha valami nem igaz, és az az egész előadás hitelét rontja.
+pitfalls:
+- Ne nevezz meg olyan embert a történetben, aki nem egyezett bele, vagy akit kínos helyzetbe hozna.
+- Gyakorold el hangosan. A személyes történetek élőben gyakran hosszabbak, mint papíron.
+follow_ups:
+- Rövidítsd le egyperces változatra.
+- Hogyan tudnék a második élményre visszautalni az előadás végén?

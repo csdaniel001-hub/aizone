@@ -1,0 +1,81 @@
+title: Webinár forgatókönyve a bejelentkezéstől a zárásig
+seo_title: 'Webinár forgatókönyve: menet, szöveg, kérdések'
+summary: Online előadást tartasz, ahol nem látod a közönséget. Kapsz menetrendet, beszédtémákat, bevonó pontokat, technikai ellenőrzőlistát és követő e-mailt.
+category: prezentaciok
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- webinár
+- online előadás
+- forgatókönyv
+- marketing
+- képzés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Webinárt tartok, segíts megírni a forgatókönyvet.
+
+  Téma és cél: [TÉMA]
+  Közönség és várható létszám: [KÖZÖNSÉG]
+  Időtartam és platform: [KERETEK]
+  Kik szerepelnek (előadó, moderátor, vendég): [SZEREPLŐK]
+
+  Kérem:
+  1. Menetrendet percre bontva: várakozás a kezdésre, nyitás, tartalmi blokkok, kérdések, zárás.
+  2. Minden blokkhoz a fő beszédtémákat, és hogy ki beszél.
+  3. 10 percenként egy bevonó pontot (szavazás, chatkérdés, rövid feladat).
+  4. Technikai ellenőrzőlistát a kezdés előtti 30 percre.
+  5. Egy rövid követő e-mailt a felvétel linkjével.
+
+  A szövegek legyenek kimondhatóak, rövid mondatokkal. Ne ígérj a nevükben bónuszt vagy ajándékot, ha nem adtam meg.
+example_input:
+- field: TÉMA
+  value: Hogyan készítsd fel a kisvállalkozásod a karácsonyi webshopszezonra.
+- field: KÖZÖNSÉG
+  value: Kisvállalkozók, webshoptulajdonosok, kb. 80 fő.
+- field: KERETEK
+  value: 45 perc, Zoom webinár.
+- field: SZEREPLŐK
+  value: Előadó és egy moderátor, aki a chatet figyeli.
+example_tool: Claude
+example_output: |
+  **Menetrend (45 perc)**
+  - **Kezdés előtt 5 perc:** várakozás, dia: „Hamarosan kezdünk. Írd meg a chatbe, milyen webshopod van!” A moderátor köszönti az érkezőket név szerint.
+  - **0-3:** nyitás (moderátor): üdvözlés, a webinár menete, a kérdések helye.
+  - **3-13:** 1. blokk (előadó): készlet és szállítási határidők.
+  - **13-14:** szavazás: „Mikor van nálad az utolsó rendelési nap karácsony előtt?”
+  - **14-25:** 2. blokk: kampánynaptár.
+  - **25-26:** chatkérdés: „Mi volt a legnagyobb gondod tavaly decemberben?”
+  - **26-36:** 3. blokk: ügyfélszolgálat a csúcsidőszakban.
+  - **36-43:** kérdések. A moderátor csoportosítja a chatkérdéseket, és felolvassa őket.
+  - **43-45:** zárás: összefoglaló, a felvétel ideje.
+
+  **1. blokk beszédtémái**
+  - Az utolsó rendelési napot visszafelé számold: a futárszolgálat határideje, mínusz a csomagolás ideje.
+  - Írd ki jól láthatóan az oldalon. [...]
+
+  **Technikai lista (30 perccel előtte)**
+  - [ ] internet vezetékes, ha lehet
+  - [ ] mikrofon és kamera teszt a moderátorral
+  - [ ] diák megnyitva, értesítések kikapcsolva
+  - [ ] felvétel bekapcsolva
+  - [ ] a szavazások előre beállítva
+
+  **Követő e-mail**
+  Tárgy: A webinár felvétele: karácsonyi szezon kisvállalkozásoknak
+
+  Szia! Köszönjük, hogy ott voltál (vagy hogy jelentkeztél). Itt a felvétel: [link]. [...]
+why: |
+  A 10 percenkénti bevonó pont azért fontos, mert online a figyelem gyorsabban lankad, és a résztvevők másik ablakba váltanak. A moderátor szerepének megírása miatt az előadó a tartalomra tud figyelni, és a kérdések nem vesznek el.
+
+  A technikai lista a webinárok leggyakoribb hibáit előzi meg: a bekapcsolatlan felvételt és a be nem állított szavazást.
+pitfalls:
+- A felvétel készítéséről és megosztásáról tájékoztasd a résztvevőket már a jelentkezéskor.
+- A nevekkel köszöntést csak akkor csináld, ha a résztvevők tudják, hogy a nevük látszik.
+follow_ups:
+- Írj meghívó e-mailt a webinárra.
+- Készíts 5 szavazási kérdést a témához.

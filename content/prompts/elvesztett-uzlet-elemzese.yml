@@ -1,0 +1,82 @@
+title: Elvesztett üzlet elemzése és tanulságai
+seo_title: Elvesztett üzlet elemzése (loss review)
+summary: 'Nem mi nyertük meg az üzletet. Kapsz egy önkritikus, de nem önostorozó elemzést: hol dőlt el, mi volt a mi hibánk, és mit csinálunk másképp.'
+category: ertekesites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- loss review
+- értékesítés
+- tanulság
+- pipeline
+- csapat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts kielemezni egy elvesztett üzletet, hogy tanuljunk belőle.
+
+  Az üzlet röviden (ügyfél típusa, érték, időtartam): [ÜZLET]
+  Az idővonal, főbb lépések és találkozók: [IDŐVONAL]
+  Amit a vevő mondott a döntésről (ha mondott valamit): [VEVŐ VISSZAJELZÉSE]
+  A saját véleményem: [VÉLEMÉNY]
+
+  Kérem:
+  1. Hol dőlhetett el valószínűleg az üzlet? Jelöld a pontot az idővonalon, és indokold.
+  2. Mi az, ami rajtunk múlt, mi az, ami nem? Válaszd szét.
+  3. Milyen jelek voltak, amelyeket korábban észre lehetett volna venni?
+  4. Három konkrét változtatás a következő hasonló üzletnél.
+  5. Egy rövid, udvarias üzenetet a vevőnek, amelyben visszajelzést kérek, és nyitva hagyom a kapcsolatot.
+
+  A vevő szándékairól ne állíts biztosat, ha nem mondta ki. Jelöld, ami csak feltételezés.
+example_input:
+- field: ÜZLET
+  value: Közepes gyártócég, karbantartás-tervező szoftver, éves szerződés, 4 hónapos folyamat.
+- field: IDŐVONAL
+  value: '1. hónap: első találkozó a karbantartási vezetővel, nagyon lelkes.
+
+    2. hónap: demó, jó fogadtatás. Ajánlatot küldtünk.
+
+    3. hónap: belépett a pénzügyi igazgató, aki kérte a megtérülési számítást. Két hét múlva küldtük el.
+
+    4. hónap: a versenytárs mellett döntöttek.'
+- field: VEVŐ VISSZAJELZÉSE
+  value: „A másik ajánlat jobban illeszkedett a meglévő rendszereinkhez, és a pénzügyi oldalról is egyszerűbb volt.”
+- field: VÉLEMÉNY
+  value: Szerintem az ár miatt vesztettünk.
+example_tool: Claude
+example_output: |
+  **Hol dőlt el valószínűleg?**
+  A 3. hónapban, amikor a pénzügyi igazgató belépett. Addig egy lelkes szakmai támogatónk volt, de a döntés a pénzügyi oldalra került. A megtérülési számítás két hét késéssel ment ki. *Feltételezés:* ez idő alatt a versenytárs talán már megadta, amit kért.
+
+  **Rajtunk múlt vagy nem?**
+  - *Rajtunk múlt:* a pénzügyi döntéshozó késői bevonása, a megtérülési számítás lassúsága, és az, hogy nem kérdeztünk rá korán a meglévő rendszereikre.
+  - *Nem rajtunk múlt:* ha a versenytárs rendszere valóban jobban illeszkedik a meglévőkhöz, az valós termékkülönbség lehet.
+
+  **Az ár kérdése**
+  A vevő nem az árat említette, hanem az illeszkedést és a pénzügyi egyszerűséget. Az utóbbi jelenthet árat is, de jelenthet egyszerűbb fizetési konstrukciót. *Ezt érdemes rákérdezni, mielőtt az ár mellett döntünk.*
+
+  **Korábbi jelek**
+  - Az első találkozón csak a karbantartási vezető volt jelen.
+  - Nem tudtuk, milyen rendszerekkel kell illeszkedni.
+
+  **Változtatások**
+  1. A második találkozóra mindig kérjük be a pénzügyi döntéshozót.
+  2. Legyen kész megtérülési számítási sablonunk, 2-3 nap alatt kitölthető.
+  3. Az első beszélgetésen kérdezzük meg a meglévő rendszereket.
+
+  **Üzenet a vevőnek**
+  Kedves [Név]! Köszönöm, hogy elmondtad, miért döntöttetek a másik ajánlat mellett. Hogy legközelebb jobbak legyünk: mi volt az, ami a pénzügyi oldalon egyszerűbb volt nálunk? Ha a jövőben változik az igényetek, szívesen beszélek veletek újra.
+why: |
+  A „rajtunk múlt, nem rajtunk múlt” szétválasztás miatt az elemzés hasznos lesz: nem mentegetőzés, és nem is önostorozás. Az idővonalra helyezett döntési pont megmutatja, hol kell másképp csinálni legközelebb.
+
+  A feltételezések jelölése azért fontos, mert a saját véleményed (itt az ár) könnyen eltérhet attól, amit a vevő valójában mondott.
+pitfalls:
+- Az elemzést ne használd egy kolléga hibáztatására. A cél a folyamat javítása.
+- Ha a vevő nem válaszol a visszajelzéskérésre, ne kérdezd meg újra.
+follow_ups:
+- Készíts egy rövid sablont a csapatnak, hogy minden elvesztett üzletnél így elemezzünk.
+- Hogyan építsünk megtérülési számítási sablont?

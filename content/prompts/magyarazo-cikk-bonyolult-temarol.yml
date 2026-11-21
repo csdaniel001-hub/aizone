@@ -1,0 +1,76 @@
+title: Magyarázó cikk egy bonyolult témáról
+seo_title: Magyarázó cikk írása bonyolult témáról
+summary: Mindenki beszél róla, de kevesen értik. Kapsz egy kérdésekre épülő magyarázó szerkezetet, hasonlatokat és egy listát arról, amit pontosan ellenőrizni kell.
+category: ujsagiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- magyarázó cikk
+- explainer
+- közérthetőség
+- tudományos újságírás
+- szerkezet
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Magyarázó cikket írok egy bonyolult témáról. Segíts felépíteni.
+
+  A téma, és miért aktuális: [TÉMA]
+  Mit tudok róla, és milyen forrásokból: [FORRÁSOK]
+  Kik az olvasók, és mennyire értenek hozzá: [OLVASÓK]
+
+  Kérem:
+  1. 6-8 kérdést, amelyeket egy olvasó valószínűleg feltenne, logikus sorrendben, a legegyszerűbbtől a bonyolultabb felé. Ezek lehetnek a cikk alcímei.
+  2. Minden kérdéshez 2-3 mondatos vázlatválaszt, a megadott források alapján.
+  3. Két-három hasonlatot, amely segít megérteni a nehezebb részeket. Jelöld, hol sántít a hasonlat.
+  4. Azokat a pontokat, ahol a téma vitatott, vagy a szakértők nem értenek egyet.
+  5. Egy listát az állításokról, amelyeket a megjelenés előtt egy szakértővel vagy az eredeti forrásban ellenőrizni kell.
+
+  Ha a forrásaimból valami nem derül ki, ne töltsd ki saját tudásból, hanem jelezd, hogy utána kell nézni.
+example_input:
+- field: TÉMA
+  value: Mi az a hőszivattyú, és miért beszél róla most mindenki?
+- field: FORRÁSOK
+  value: Egy gyártói tájékoztató, egy energetikai szakértővel készült interjúm és egy uniós összefoglaló a fűtési rendszerekről.
+- field: OLVASÓK
+  value: Családi házban élők, akik a fűtés korszerűsítésén gondolkodnak. Nincs műszaki előismeretük.
+example_tool: Claude
+example_output: |
+  **Kérdések (alcímek)**
+  1. Mi az a hőszivattyú, egy mondatban?
+  2. Hogyan lehet hideg levegőből meleget csinálni?
+  3. Milyen fajtái vannak?
+  4. Mire van szüksége a háznak, hogy jól működjön?
+  5. Mennyibe kerül, és mikor térül meg?
+  6. Mi a helyzet a nagyon hideg napokkal?
+  7. Miért beszél róla most mindenki?
+
+  **Vázlatválaszok**
+  1. A hőszivattyú a környezetből (levegőből, talajból vagy vízből) vesz fel hőt, és azt juttatja be a házba. Áramot használ, de nem fűtőszálként, hanem a hő „átszivattyúzására”. *(Forrás: gyártói tájékoztató, szakértői interjú.)*
+  5. *Ezt a forrásaid alapján nem tudom megválaszolni: a költség és a megtérülés a háztól, az energiaáraktól és a támogatásoktól függ. Kérdezd meg a szakértőt, vagy keress friss, független forrást.*
+  [...]
+
+  **Hasonlatok**
+  - **A hűtőszekrény fordítva.** A hűtő a belsejéből viszi ki a hőt, a hőszivattyú kívülről hozza be. *Hol sántít:* a hőszivattyú fordítva is működhet, nyáron hűteni is tud.
+  - [...]
+
+  **Vitatott pontok**
+  - Mennyire jó régebbi, gyengén szigetelt házakban. Ezt érdemes a szakértői interjúból idézni.
+
+  **Ellenőrizendő**
+  - Minden szám (hatásfok, költség, megtérülés).
+  - A támogatási programok aktuális feltételei.
+why: |
+  A kérdésekre épülő szerkezet azért működik, mert az olvasó a saját kérdéseit látja viszont, sorrendben, a legegyszerűbbtől. A hasonlatok „hol sántít” jelölése megóvja a cikket attól, hogy a könnyebb érthetőség pontatlanságba csússzon.
+
+  A forrásokra korlátozás különösen fontos: a modell tudása elavult vagy pontatlan lehet, egy magyarázó cikket viszont az olvasók döntéshez használnak.
+pitfalls:
+- A gyártói tájékoztató nem független forrás. A számokat és az előnyöket független forrásból is ellenőrizd.
+- Ha a téma pénzügyi döntést érint (beruházás, támogatás), jelezd az olvasónak, hogy a cikk nem tanácsadás.
+follow_ups:
+- Írj egy 300 szavas rövid változatot közösségi médiára.
+- Készíts egy egyszerű ábratervet a működésről.

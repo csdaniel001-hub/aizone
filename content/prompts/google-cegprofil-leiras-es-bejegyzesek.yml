@@ -1,0 +1,63 @@
+title: Google Cégprofil leírás és bejegyzések helyi vállalkozásnak
+seo_title: Google Cégprofil leírás és bejegyzések AI-jal
+summary: A helyi keresésben a Google Cégprofil gyakran előbb látszik, mint a honlapod. Kapsz egy pontos cégleírást és négy havi bejegyzést, túlzások nélkül.
+category: seo
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Google Cégprofil
+- helyi SEO
+- Google Térkép
+- kisvállalkozás
+- bejegyzés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj Google Cégprofil-szöveget a vállalkozásomnak.
+
+  A vállalkozás (mit csinál, hol, kinek): [VÁLLALKOZÁS]
+  Ami megkülönböztet a többiektől (valós dolgok): [KÜLÖNBSÉG]
+  Aktuális hírek, ajánlatok, események a következő hónapra: [HÍREK]
+
+  Kérem:
+  1. Cégleírást legfeljebb 750 karakterben. Az első mondat mondja meg, mit csinálsz és hol, mert ez látszik először. Természetesen szerepeljen benne a település és a fő szolgáltatás, kulcsszóhalmozás nélkül.
+  2. Négy rövid bejegyzést a következő hónapra (egy hetente), mindegyik 2-4 mondat, egy cselekvésre hívással.
+  3. Öt kérdést, amit a profil Kérdések és válaszok részébe érdemes válasszal együtt feltenni.
+
+  Ne írj bele árat, nyitvatartást vagy akciót, amit nem adtam meg. Ne használj túlzó jelzőket („a legjobb”, „első számú”), és ne írj elérhetőséget a leírásba.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Kerékpárszerviz Szegeden, a belvárosban. Javítás, éves átvizsgálás, használt kerékpárok adás-vétele.
+- field: KÜLÖNBSÉG
+  value: Egy napon belüli defektjavítás, előre egyeztetett időpontra. Elektromos kerékpárokat is javítunk.
+- field: HÍREK
+  value: Tavaszi átvizsgálás előjegyzése februártól. Téli tárolás ősztől.
+example_tool: Claude
+example_output: |
+  **Cégleírás (517 karakter)**
+  Kerékpárszerviz Szeged belvárosában: javítunk, átvizsgálunk, és használt kerékpárokat is adunk-veszünk. A defektet előre egyeztetett időpontra egy napon belül megjavítjuk, így nem kell napokig bicikli nélkül maradnod. Hagyományos és elektromos kerékpárok javításával is foglalkozunk, a fékbeállítástól a kerékcserén át az éves átvizsgálásig. Ha használt kerékpárt keresel, átvizsgált darabok közül választhatsz, és a régit is beszámíthatjuk. Tavasszal érdemes előre foglalnod átvizsgálásra, mert ilyenkor sok a munka.
+
+  **Bejegyzések**
+  1. *Defekt? Egy napon belül kész.* Kérj időpontot, hozd be reggel, és este már tekerhetsz is haza. [Időpontfoglalás]
+  2. *Elektromos kerékpárt is javítunk.* [...]
+  3. *Használt kerékpárt keresel?* [...]
+  4. *Tavaszi átvizsgálás: foglalj most.* Februártól előjegyzést veszünk fel a tavaszi átvizsgálásra. [Foglalás]
+
+  **Kérdések és válaszok**
+  1. *Javítotok elektromos kerékpárt?* Igen, elektromos kerékpárok javításával is foglalkozunk.
+  2. *Mennyi idő alatt van kész a defektjavítás?* Előre egyeztetett időpontra egy napon belül.
+  3. [...]
+why: |
+  A cégleírás első mondata a legfontosabb, mert a keresésben és a térképen gyakran csak az látszik. A település és a szolgáltatás természetes szerepeltetése segít a helyi keresésben, a kulcsszóhalmozás viszont rontja az olvashatóságot, és ellentmond a Google irányelveinek.
+
+  A kitalált ár és akció tiltása azért fontos, mert a profil adatai közvetlenül a vásárlói döntést befolyásolják, egy téves ár pedig panaszt szül.
+pitfalls:
+- A Google Cégprofil szabályai változhatnak (karakterkorlát, tiltott tartalom). Feltöltés előtt nézd meg a Google súgóját.
+- 'A leírásba ne írj URL-t vagy telefonszámot: ezeknek külön mezőjük van.'
+follow_ups:
+- Írj választ egy negatív értékelésre a profilon.
+- Milyen fotókat töltsek fel a profilra?

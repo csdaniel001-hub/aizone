@@ -1,0 +1,94 @@
+title: Strukturált adat (JSON-LD) javaslat egy oldalhoz
+seo_title: JSON-LD strukturált adat írása oldalhoz AI-jal
+summary: Szeretnéd, hogy a keresők pontosan értsék az oldalad tartalmát? Kapsz egy illő schema.org típust, kész JSON-LD kódot és egy ellenőrzési listát.
+category: seo
+level: profi
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- strukturált adat
+- JSON-LD
+- schema.org
+- technikai SEO
+- kiemelt találat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Javasolj strukturált adatot (JSON-LD) ehhez az oldalhoz.
+
+  Az oldal típusa és tartalma (vagy a szövege): [OLDAL]
+  Az oldalon látható adatok (név, cím, ár, értékelés, dátum stb.): [ADATOK]
+  A webhely és a szervezet adatai: [WEBHELY]
+
+  Kérem:
+  1. Melyik schema.org típus vagy típusok illenek az oldalhoz, és miért.
+  2. Kész JSON-LD kódot, amely csak az oldalon ténylegesen látható adatokat tartalmazza.
+  3. Melyik tulajdonság kötelező vagy ajánlott a Google kiemelt találataihoz, és melyik csak kiegészítő. Ha nem vagy biztos, írd, hogy a Google dokumentációjában kell ellenőrizni.
+  4. Ellenőrzési lépéseket.
+
+  Ne tegyél bele olyan adatot (értékelés, ár, FAQ), ami nincs az oldalon. Kiemelt találatot ne ígérj, mert azt a Google dönti el.
+example_input:
+- field: OLDAL
+  value: 'Egy főzőiskola tanfolyamoldala: „Kezdő kenyérsütés”, szombati egynapos tanfolyam.'
+- field: ADATOK
+  value: 'Ár: 24 900 Ft. Időpont: 2027. január 16., 10:00-15:00. Helyszín: Budapest, Példa utca 12. Max. 8 fő. Az oktató neve az oldalon: Tóth Bálint.'
+- field: WEBHELY
+  value: peldafozoiskola.hu, Példa Főzőiskola.
+example_tool: Claude
+example_output: |
+  **Típus**
+  `Event`, mert konkrét időpontú, helyszínhez kötött alkalom. Ha ugyanez a tanfolyam több időponttal fut, a `Course` és a `CourseInstance` páros is szóba jöhet, de egy időpontra az `Event` egyszerűbb.
+
+  **JSON-LD**
+  ```json
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kezdő kenyérsütés",
+    "startDate": "2027-01-16T10:00:00+01:00",
+    "endDate": "2027-01-16T15:00:00+01:00",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Példa Főzőiskola",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Példa utca 12.",
+        "addressLocality": "Budapest",
+        "addressCountry": "HU"
+      }
+    },
+    "maximumAttendeeCapacity": 8,
+    "performer": { "@type": "Person", "name": "Tóth Bálint" },
+    "organizer": { "@type": "Organization", "name": "Példa Főzőiskola", "url": "https://peldafozoiskola.hu" },
+    "offers": {
+      "@type": "Offer",
+      "price": "24900",
+      "priceCurrency": "HUF",
+      "url": "https://peldafozoiskola.hu/kezdo-kenyersutes"
+    }
+  }
+  ```
+
+  **Kötelező és ajánlott**
+  A Google eseményekre vonatkozó leírása szerint a `name`, a `startDate` és a `location` a legfontosabb. A többi ajánlott. A pontos és aktuális listát a Google Search Central eseményekről szóló oldalán ellenőrizd. A `maximumAttendeeCapacity` a schema.org-ban létezik, de nem biztos, hogy a Google használja.
+
+  **Ellenőrzés**
+  1. A Google Kiemelt találatok tesztjével (Rich Results Test) ellenőrizd az oldal URL-jét.
+  2. A schema.org validátorral nézd meg, nincs-e szintaktikai hiba.
+  3. Nézd meg, hogy minden érték egyezik-e azzal, ami az oldalon látszik. Ha változik az ár vagy az időpont, a kódot is frissíteni kell.
+  4. Az `url`-t cseréld a tanfolyamoldal valós címére.
+why: |
+  A típusválasztás indoklása azért fontos, mert a rossz típus nem hoz semmit, a túl sok típus pedig összezavarja a keresőt. A csak látható adatokra vonatkozó szabály a Google irányelveiből következik: az oldalon nem látható tartalom jelölése kézi intézkedést is vonhat maga után.
+
+  A „kötelező vagy ajánlott” rész óvatossága azért kell, mert a Google követelményei típusonként eltérnek és időnként változnak.
+pitfalls:
+- Az értékelés-jelölést (AggregateRating) csak akkor használd, ha az értékelések valóban az oldalon vannak, és nem saját magadról írtad őket.
+- A kód beillesztése után legalább pár napig figyeld a Search Console jelentéseit.
+follow_ups:
+- Írd át ugyanezt Course és CourseInstance típusra.
+- Hogyan generáljam ezt automatikusan a CMS-ből minden tanfolyamhoz?

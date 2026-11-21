@@ -1,0 +1,73 @@
+title: Termékbemutató (demó) forgatókönyve egy konkrét ügyfélnek
+seo_title: Szoftverdemó forgatókönyve ügyféligényre
+summary: Egy jó demó nem funkciók felsorolása. Kapsz egy forgatókönyvet, amely az ügyfél saját problémájára épül, kérdésekkel, átvezetésekkel és zárással.
+category: ertekesites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- demó
+- termékbemutató
+- szoftver
+- B2B
+- értékesítés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts forgatókönyvet egy termékbemutatóhoz (demóhoz).
+
+  A termékünk: [TERMÉK]
+  Az ügyfél és amit az első beszélgetésen elmondott a problémájáról: [ÜGYFÉL]
+  Kik lesznek ott, és mennyi idő van: [RÉSZTVEVŐK]
+
+  Kérem:
+  1. A demó menetét percre bontva, a nyitással, az ügyfél problémájának visszamondásával, a bemutatással és a zárással.
+  2. A bemutatásban csak azt a 2-3 funkciót, ami az ügyfél problémáját megoldja, mindegyiket egy „előtte és utána” történetként.
+  3. Kérdéseket, amelyeket közben felteszek, hogy bevonjam a résztvevőket.
+  4. Mit csinálok, ha a demó közben elakad valami.
+  5. Zárás egy konkrét következő lépéssel.
+
+  Csak a megadott funkciókat mutasd be, ne ígérj olyat, ami nem szerepel a termékleírásban.
+example_input:
+- field: TERMÉK
+  value: 'Webes beosztáskészítő szoftver: műszakbeosztás, szabadságkérés appon, automatikus ütközésjelzés, munkaidő-kimutatás exportja Excelbe.'
+- field: ÜGYFÉL
+  value: Három kávézóból álló lánc. A vezető vasárnap esténként két órát tölt a beosztással Excelben, és a cserék WhatsAppban mennek, ezért gyakran kimarad valaki.
+- field: RÉSZTVEVŐK
+  value: A tulajdonos és két üzletvezető, 30 perc online.
+example_tool: Claude
+example_output: |
+  **Menetrend (30 perc)**
+  - **0-3 perc:** bemutatkozás, cél: „Ma azt nézzük meg, hogyan lesz a vasárnap esti két órából negyedóra, és hogyan nem marad ki senki egy csere miatt.”
+  - **3-6 perc:** a probléma visszamondása, ellenőrző kérdéssel: „Jól értem, hogy a cserék most WhatsAppban mennek, és onnan kell kézzel átvezetni?”
+  - **6-22 perc:** bemutatás, három történetben.
+  - **22-28 perc:** kérdések.
+  - **28-30 perc:** következő lépés.
+
+  **Bemutatás**
+  1. **Beosztás készítése.** Előtte: két óra Excel vasárnap este. Utána: a múlt heti beosztás másolása és módosítása, élőben, egy szalon heti beosztása.
+  2. **Szabadságkérés és csere az appban.** Előtte: WhatsApp-üzenetek, amelyek elsikkadnak. Utána: a munkatárs kérése, a vezető egy kattintással jóváhagyja, és a beosztás frissül.
+  3. **Ütközésjelzés.** Előtte: kiderül, hogy valaki két helyen van beosztva. Utána: a rendszer azonnal jelzi.
+
+  **Kérdések közben**
+  - „Ez hogyan menne nálatok, ki szokott cserélni a legtöbbet?”
+  - „Melyik szalonban a legnehezebb a beosztás?”
+
+  **Ha elakad valami**
+  Legyen előre felvett rövid videó minden funkcióról. Ha az élő demó nem tölt be, mondd ki nyugodtan, és mutasd a videót.
+
+  **Zárás**
+  „Javaslom, hogy az egyik szalon két hétig próbálja ki ingyenes próbaidőszakban. Melyik legyen, és ki lesz a felelős?” *(A próbaidőszak feltételeit a saját ajánlatotok szerint írd be.)*
+why: |
+  A probléma visszamondása az elején megmutatja, hogy figyeltél, és megadja a keretet: a demó a vevőről szól, nem a termékről. Az „előtte és utána” történetek miatt a résztvevők a saját helyzetükben látják a funkciókat.
+
+  A funkciók korlátozása és a tartalék videó azért fontos, mert a demók a túl sok funkción és a technikai hibán szoktak elcsúszni.
+pitfalls:
+- Ne mutass meg mindent, amit a termék tud. A felesleges funkciók elterelik a figyelmet.
+- A demóadatok legyenek az ügyfél világából (kávézói pozíciók, nevek kitalálva), ne „Teszt Elek 1, 2, 3”.
+follow_ups:
+- Írj utánkövető e-mailt a demó utánra.
+- Milyen kifogásokra számítsak a tulajdonos részéről?

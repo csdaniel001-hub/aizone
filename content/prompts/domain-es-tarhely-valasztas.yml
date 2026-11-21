@@ -1,0 +1,79 @@
+title: Domainnév és tárhely választása első honlaphoz
+seo_title: Domainnév és tárhely választása első honlaphoz
+summary: Melyik domain legyen, .hu vagy .com, és milyen tárhely kell? Kapsz névjavaslatokat ellenőrzési szempontokkal és egy tárhelyválasztási kérdéslistát.
+category: honlapkeszites
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- domain
+- tárhely
+- honlap
+- kisvállalkozás
+- kezdőknek
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Első honlapot készítek, segíts a domainnévben és a tárhelyben.
+
+  A vállalkozás vagy a projekt, és a neve: [VÁLLALKOZÁS]
+  Kinek szól, és hol (csak Magyarország, vagy külföld is): [CÉLKÖZÖNSÉG]
+  Milyen oldal lesz (bemutatkozó, blog, webshop), és ki fogja kezelni: [OLDAL]
+
+  Kérem:
+  1. 8-10 domainnév-javaslatot, és szempontokat, amelyek alapján választhatok (rövidség, kiejthetőség, ékezetek kerülése, összetéveszthetőség).
+  2. Melyik végződés (.hu, .com, más) mikor jó választás.
+  3. Mit nézzek meg, mielőtt lefoglalok egy nevet (szabad-e, nem sért-e más védjegyet, közösségi médiában elérhető-e).
+  4. Egy kérdéslistát a tárhely kiválasztásához (milyen oldal, kell-e e-mail, mentés, SSL, ügyfélszolgálat).
+
+  Ne állítsd, hogy egy név szabad, mert ezt nem tudod ellenőrizni. Konkrét szolgáltatót és árat ne javasolj.
+example_input:
+- field: VÁLLALKOZÁS
+  value: Kutyakozmetika Debrecenben, a neve Bundás Szalon (kitalált példa).
+- field: CÉLKÖZÖNSÉG
+  value: Debreceni és környékbeli kutyatulajdonosok.
+- field: OLDAL
+  value: Egyszerű bemutatkozó oldal árakkal és időpontkéréssel. Én kezelném, nem értek a technikához.
+example_tool: Claude
+example_output: |
+  **Névjavaslatok**
+  1. bundasszalon.hu
+  2. bundas-szalon.hu
+  3. bundasdebrecen.hu
+  4. bundaskutyakozmetika.hu
+  5. kutyakozmetika-debrecen.hu
+  6. bundasszalondebrecen.hu
+  7. [...]
+
+  **Szempontok**
+  - **Kiejthetőség:** a „bundasszalon” telefonon is könnyen elmondható. A kötőjelet nehezebb elmondani („bundás kötőjel szalon”).
+  - **Ékezet:** az ékezetes domain (bundásszalon.hu) technikailag létezhet, de sok helyen gondot okoz (e-mail, gépelés). Ékezet nélküli név ajánlott, legfeljebb az ékezetest mellé is lefoglalhatod.
+  - **Hely a névben:** ha csak Debrecenben dolgozol, a város a névben segíthet, de ha később bővítesz, kötöttséget jelent.
+
+  **Végződés**
+  Helyi vállalkozásnál a .hu a természetes választás, a magyar ügyfelek ezt várják. A .com akkor érdekes, ha külföldi ügyfeleket is keresel.
+
+  **Lefoglalás előtt**
+  - Szabad-e a név: nézd meg a domainregisztrálónál vagy a .hu domainek nyilvántartásában.
+  - Nem sért-e más nevet vagy védjegyet: nézz rá a védjegy-adatbázisban, és keress rá a névre.
+  - Közösségi média: elérhető-e ugyanez a név Facebookon és Instagramon.
+
+  **Tárhely: kérdések a szolgáltatónak**
+  1. Van-e egyszerű honlapépítő vagy WordPress-telepítés, ha nem értek a technikához?
+  2. Benne van-e az SSL-tanúsítvány (https)?
+  3. Kapok-e céges e-mail-címet (pl. info@bundasszalon.hu)?
+  4. Van-e automatikus mentés, és hogyan lehet visszaállítani?
+  5. [...]
+why: |
+  A kiejthetőségi és ékezetes szempontok a magyar domainnevek leggyakoribb buktatói, ezért kapnak külön figyelmet. A tárhelyhez kérdéslista készül, nem szolgáltatói ajánlás, mert a jó választás attól függ, ki és hogyan kezeli az oldalt.
+
+  A „szabad-e a név” tiltás azért fontos, mert a modell nem lát bele a domainnyilvántartásba, és egy téves „szabad” állítás hamis biztonságot ad.
+pitfalls:
+- Védjegyjogi kérdésben, ha bizonytalan vagy, kérdezz szakértőt. Ez a lista nem jogi tanács.
+- A domaint a saját nevedre vagy a vállalkozásod nevére regisztráld, ne a honlapkészítőére.
+follow_ups:
+- Írj kezdőlapszöveget a Bundás Szalonnak.
+- Milyen aloldalak kellenek egy kutyakozmetikának?

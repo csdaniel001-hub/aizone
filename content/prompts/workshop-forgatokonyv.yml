@@ -1,0 +1,78 @@
+title: Workshop forgatókönyve feladatokkal és időbeosztással
+seo_title: 'Workshop forgatókönyve: menetrend és feladatok'
+summary: Nem előadást tartasz, hanem a résztvevőknek kell dolgozniuk. Kapsz percre bontott menetrendet, csoportfeladatokat, eszközlistát és tartalék tervet.
+category: prezentaciok
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- workshop
+- facilitálás
+- csoportmunka
+- képzés
+- forgatókönyv
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Workshopot tartok, segíts megírni a forgatókönyvet.
+
+  Téma és cél (mit tudjanak vagy csináljanak a résztvevők a végére): [CÉL]
+  Résztvevők (létszám, előismeret, egymást ismerik-e): [RÉSZTVEVŐK]
+  Időtartam, helyszín, eszközök: [KERETEK]
+
+  Kérem:
+  1. Percre bontott menetrendet: nyitás, ráhangoló feladat, 2-3 fő munkaszakasz, összegzés, zárás.
+  2. Minden feladatnál: pontos instrukció, ahogy kimondom, csoportméret, idő, és mi a kimenet.
+  3. Eszköz- és előkészítési listát.
+  4. Tartalék tervet, ha csúszunk az idővel (mi hagyható el), és ha egy csoport elakad.
+
+  A szöveges magyarázatok legyenek rövidek. A cél az, hogy a résztvevők az idő nagyobbik részében dolgozzanak.
+example_input:
+- field: CÉL
+  value: Egy kisvállalkozás csapata a végére megfogalmazza a három legfontosabb ügyfélpanaszt, és mindegyikhez egy kipróbálható javítást.
+- field: RÉSZTVEVŐK
+  value: 12 fő, ügyfélszolgálat, értékesítés, raktár. Ismerik egymást, de ritkán dolgoznak együtt.
+- field: KERETEK
+  value: 3 óra, tárgyaló, flipchart, cetlik, filcek.
+example_tool: Claude
+example_output: |
+  **Menetrend (180 perc)**
+  - **0-10:** nyitás. Cél kimondása, a nap menete a flipcharton.
+  - **10-25:** ráhangolás: „Írj fel egy cetlire egy ügyfélmondatot, ami az elmúlt hónapban rosszul esett. Két perc, egyedül.” Felragasztás a falra.
+  - **25-65:** 1. szakasz: panaszok csoportosítása.
+  - **65-75:** szünet.
+  - **75-120:** 2. szakasz: a három legfontosabb kiválasztása.
+  - **120-165:** 3. szakasz: javítási ötletek.
+  - **165-180:** összegzés, felelősök, zárás.
+
+  **1. szakasz: csoportosítás**
+  *Instrukció:* „Négy háromfős csoportban dolgoztok, vegyesen: mindegyikben legyen ügyfélszolgálatos, értékesítő és raktáros. Rendezzétek a falon lévő cetliket csoportokba, és adjatok minden csoportnak egy nevet. 20 percetek van.”
+  *Kimenet:* panaszcsoportok névvel.
+
+  **2. szakasz: kiválasztás**
+  *Instrukció:* „Mindenkinek három matricája van. Tegyétek oda, amelyik panasz szerintetek a legtöbb ügyfelet érinti, vagy a legtöbbe kerül.” [...]
+
+  **3. szakasz: javítás**
+  *Instrukció:* „Mindegyik csoport egy panaszt kap. Találjatok ki egy javítást, amit két héten belül ki lehet próbálni, pénz nélkül vagy kevés pénzből.” [...]
+
+  **Eszközök**
+  Cetlik két színben, pontozó matricák (fejenként 3), 4 flipchartlap, filcek, időmérő.
+
+  **Ha csúszunk**
+  A ráhangolás 10 percre rövidíthető. A 3. szakaszban egy panasz a teljes csoportnak, közösen.
+
+  **Ha egy csoport elakad**
+  Kérdezd meg: „Ha holnap reggel csak egy dolgot változtathatnátok, mi lenne az?”
+why: |
+  A szó szerinti instrukciók miatt a workshop közben nem kell improvizálnod, és a résztvevők pontosan tudják, mi a dolguk. A vegyes csoportok azért fontosak itt, mert az ügyfélpanaszok jellemzően több részleg határán keletkeznek.
+
+  A tartalék terv azért kell, mert a workshopok szinte mindig csúsznak, és jobb előre eldönteni, mi maradjon ki.
+pitfalls:
+- Az időbecslés nagyon függ a csoporttól. Az első alkalommal hagyj több tartalékot.
+- A workshop eredményét még aznap írd le és küldd ki, különben elfelejtődik.
+follow_ups:
+- Írj egy rövid összefoglaló e-mail-sablont a workshop utánra.
+- Hogyan alakítsam át ezt online workshoppá?

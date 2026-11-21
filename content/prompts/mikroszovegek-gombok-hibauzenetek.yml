@@ -1,0 +1,80 @@
+title: 'Mikroszövegek: gombok, hibaüzenetek, üres állapotok'
+seo_title: 'Mikroszövegek: gombok és hibaüzenetek AI-jal'
+summary: A gombfeliratok és hibaüzenetek döntik el, hogy a látogató eligazodik-e. Egységes, érthető mikroszövegeket kapsz egy teljes folyamatra, magyarul.
+category: honlapkeszites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- mikroszöveg
+- UX writing
+- hibaüzenet
+- űrlap
+- felhasználói élmény
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj mikroszövegeket a weboldalam egy folyamatához.
+
+  A folyamat és a lépései: [FOLYAMAT]
+  A mostani szövegek, ha vannak: [MOSTANI SZÖVEGEK]
+  A hangnem (tegezés vagy magázás, stílus): [HANGNEM]
+
+  Kérem táblázatban:
+  1. Gombfeliratok: igével kezdődjenek, és mondják meg, mi történik.
+  2. Mezőcímkék és segítő szövegek az űrlapmezőkhöz.
+  3. Hibaüzenetek: mi a gond, és mit tegyen a felhasználó. Ne hibáztassa, ne legyen homályos.
+  4. Üres állapotok (amikor még nincs adat) és visszaigazolások.
+
+  Ugyanaz a művelet mindenhol ugyanazt a szót kapja (ha a gomb „Mentés”, a visszaigazolás „Mentve”). Ne használj angol szót, ha van jó magyar megfelelője.
+example_input:
+- field: FOLYAMAT
+  value: 'Egy jógastúdió órafoglaló oldala: órarend, hely foglalása, fiók létrehozása, foglalás lemondása.'
+- field: MOSTANI SZÖVEGEK
+  value: 'Gomb: „Submit”. Hiba: „Invalid input”. Üres lista: „No data”.'
+- field: HANGNEM
+  value: Tegező, barátságos, nyugodt.
+example_tool: Claude
+example_output: |
+  **Gombok**
+  | Hely | Mostani | Javasolt |
+  |---|---|---|
+  | Órarend, egy órán | Submit | Helyet foglalok |
+  | Fiók létrehozása | Submit | Fiók létrehozása |
+  | Foglalásaim, egy órán | | Foglalás lemondása |
+  | Lemondás megerősítése | | Igen, lemondom |
+
+  **Mezők**
+  | Mező | Címke | Segítő szöveg |
+  |---|---|---|
+  | E-mail | E-mail-cím | Ide küldjük a foglalások visszaigazolását. |
+  | Jelszó | Jelszó | Legalább 8 karakter. |
+  | Telefon | Telefonszám (nem kötelező) | Csak akkor hívunk, ha elmarad egy óra. |
+
+  **Hibaüzenetek**
+  | Helyzet | Javasolt |
+  |---|---|
+  | Hibás e-mail-formátum | Ez nem tűnik e-mail-címnek. Nézd meg, nem maradt-e ki a @. |
+  | Túl rövid jelszó | A jelszónak legalább 8 karakter hosszúnak kell lennie. |
+  | Betelt óra | Erre az órára már nincs szabad hely. Nézd meg a következő időpontot. |
+  | Hálózati hiba | Nem sikerült elküldeni a foglalást. Ellenőrizd az internetkapcsolatot, és próbáld újra. |
+
+  **Üres állapotok és visszaigazolások**
+  | Helyzet | Javasolt |
+  |---|---|
+  | Nincs foglalásod | Még nincs foglalásod. Válassz egy órát az órarendből. |
+  | Sikeres foglalás | Lefoglaltad a helyed: kedd 18:00, kezdő jóga. A részleteket elküldtük e-mailben. |
+  | Lemondás után | Lemondtad a foglalást. A helyed felszabadult. |
+why: |
+  A „mi történik” elvű gombfeliratok miatt a felhasználó kattintás előtt tudja, mi lesz az eredmény. A hibaüzenetek kéttagú szerkezete (mi a gond, mit tegyen) csökkenti a feladott foglalásokat és az ügyfélszolgálati kérdéseket.
+
+  Az egységes szóhasználat szabálya azért fontos, mert ha a gomb mást mond, mint a visszaigazolás, a felhasználó bizonytalan lesz, hogy megtörtént-e, amit akart.
+pitfalls:
+- A hibaüzeneteknek egyezniük kell azzal, amit a rendszer valóban ellenőriz. Egyeztesd a fejlesztővel.
+- A „Helyet foglalok” típusú első személyű gomb nem mindenhol illik. Döntsd el, egységesen első személyt vagy felszólító módot használsz.
+follow_ups:
+- Írd meg a foglalási visszaigazoló e-mailt ugyanebben a hangnemben.
+- Nézd át az oldal többi szövegét, egyezik-e ezzel a szóhasználattal.

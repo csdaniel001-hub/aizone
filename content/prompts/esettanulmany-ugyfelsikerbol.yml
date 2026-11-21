@@ -1,0 +1,82 @@
+title: Esettanulmány egy ügyfél sikertörténetéből
+seo_title: Esettanulmány írása ügyfélsikerből AI-jal
+summary: Elégedett ügyfél, jó eredmények, de nincs belőle anyag? A jegyzeteidből esettanulmány lesz kihívással, megoldással, eredménnyel és ügyfélidézettel.
+category: ertekesites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- esettanulmány
+- referencia
+- B2B
+- tartalommarketing
+- értékesítés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj esettanulmányt egy ügyfelünk sikertörténetéből.
+
+  Az ügyfél (iparág, méret, és hogy szerepelhet-e névvel): [ÜGYFÉL]
+  Mi volt a gond, mielőtt hozzánk jött: [KIHÍVÁS]
+  Mit csináltunk: [MEGOLDÁS]
+  Eredmények, számokkal, ahogy az ügyfél jóváhagyta: [EREDMÉNYEK]
+  Az ügyfél saját szavai, ha vannak: [IDÉZET]
+
+  Szerkezet:
+  - figyelemfelkeltő cím az eredménnyel,
+  - rövid összefoglaló doboz (ügyfél, kihívás, megoldás, eredmény egy-egy sorban),
+  - kihívás, megoldás, eredmények,
+  - idézet, és mi a tanulság más hasonló cégeknek.
+
+  Csak a megadott számokat és idézeteket használd. Ne kerekíts, ne nagyíts, és ne írj olyat, amit az ügyfél nem mondott. Jelöld a végén, mit kell az ügyféllel jóváhagyatni.
+example_input:
+- field: ÜGYFÉL
+  value: 'Egy 30 fős logisztikai cég Győrben. Névvel szerepelhet: Példa Fuvar Kft. (kitalált név)'
+- field: KIHÍVÁS
+  value: A fuvarszervezők napi 2-3 órát töltöttek telefonálással, hogy a sofőröktől megtudják, hol tart a szállítás.
+- field: MEGOLDÁS
+  value: Bevezettük a mobilos státuszjelentő alkalmazásunkat. Két hét betanítás a sofőröknek.
+- field: EREDMÉNYEK
+  value: Három hónap után a státuszhívások száma 70%-kal csökkent az ügyfél saját mérése szerint.
+- field: IDÉZET
+  value: „Végre nem a telefon mellett ülünk, hanem fuvart szervezünk.” (operatív vezető)
+example_tool: Claude
+example_output: |
+  # 70%-kal kevesebb státuszhívás: így szervez fuvart telefonálás helyett a Példa Fuvar
+
+  | | |
+  |---|---|
+  | **Ügyfél** | Példa Fuvar Kft., 30 fős logisztikai cég, Győr |
+  | **Kihívás** | Napi 2-3 óra telefonálás a szállítások állapotáért |
+  | **Megoldás** | Mobilos státuszjelentő alkalmazás, kéthetes betanítással |
+  | **Eredmény** | 70%-kal kevesebb státuszhívás három hónap alatt |
+
+  ## A kihívás
+  A Példa Fuvar fuvarszervezői naponta két-három órát töltöttek azzal, hogy telefonon érdeklődtek a sofőröknél: hol jár a szállítmány, mikor ér oda. Ez az idő hiányzott a fuvarok szervezéséből.
+
+  ## A megoldás
+  [...] A sofőrök két hét alatt tanulták meg az alkalmazás használatát.
+
+  ## Az eredmény
+  A cég saját mérése szerint három hónap után 70%-kal csökkent a státuszhívások száma.
+
+  > „Végre nem a telefon mellett ülünk, hanem fuvart szervezünk.”
+  > *Operatív vezető, Példa Fuvar Kft.*
+
+  ## Tanulság hasonló cégeknek
+  [...]
+
+  **Jóváhagyatni az ügyféllel:** a cégnév és a város megjelenése, a 70%-os adat és a mérés módja, az idézet és a beosztás.
+why: |
+  Az összefoglaló doboz azért kell, mert a legtöbb olvasó csak azt nézi meg, és abból dönt, hogy továbbolvas-e. A kihívás, megoldás, eredmény szerkezet megmutatja, hogy a változás miattatok történt.
+
+  A számok és idézetek pontos megtartása és a jóváhagyási lista a bizalom alapja: egy felnagyított eredményt az ügyfél is látni fogja, és az a kapcsolatnak árt.
+pitfalls:
+- Az esettanulmányt soha ne tedd közzé az ügyfél írásos jóváhagyása nélkül.
+- Ha az eredményt az ügyfél mérte, ezt jelezd a szövegben, ne a sajátodként tüntesd fel.
+follow_ups:
+- Írj ebből egy rövid LinkedIn-posztot.
+- Készíts egyoldalas PDF-változatot az értékesítőknek.

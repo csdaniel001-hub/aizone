@@ -1,0 +1,70 @@
+title: Webshop kategóriaoldal szövege, ami a vásárlónak is segít
+seo_title: Webshop kategóriaoldal szövege AI-jal
+summary: A kategóriaoldalak sokszor csak terméklisták. Kapsz egy rövid bevezetőt a lista fölé és egy választási segítséget alá, valódi vásárlói kérdésekre építve.
+category: seo
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- webshop
+- kategóriaoldal
+- e-kereskedelem
+- SEO-szöveg
+- vásárlási útmutató
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj szöveget egy webshop kategóriaoldalára.
+
+  A kategória és a benne lévő termékek (típusok, árkategóriák, márkák, szűrők): [KATEGÓRIA]
+  Kik vásárolnak itt, és mit kérdeznek gyakran: [VÁSÁRLÓK]
+  A fő keresési kifejezés, ha van: [KULCSSZÓ]
+
+  Kérem:
+  1. Egy rövid bevezetőt a terméklista fölé (legfeljebb 2-3 mondat), amely megmondja, mit talál itt a vásárló, és mi szerint tud szűrni.
+  2. Egy választási segítséget a lista alá (300-500 szó), alcímekkel, a vásárlók valós kérdéseire: mire figyeljek, melyik típus kinek való.
+  3. 3-4 rövid GYIK-kérdést válasszal.
+  4. Egy title és egy meta description javaslatot.
+
+  A kulcsszó természetesen szerepeljen, ne ismételgesd. Ne állíts semmit konkrét termékekről (ár, tulajdonság), ami nincs a megadottakban, és ne írj „a legjobb” típusú ígéreteket.
+example_input:
+- field: KATEGÓRIA
+  value: 'Túrabakancsok: rövid szárú túracipők, középmagas és magas szárú bakancsok, vízálló membrános és anélküli változatok. 25 000 és 85 000 Ft között. Szűrők: méret, nem, vízállóság, szár magassága.'
+- field: VÁSÁRLÓK
+  value: 'Hétvégi túrázók, kezdők és haladók. Gyakori kérdés: kell-e vízálló, mekkora méretet vegyenek, mennyi bejáratás kell.'
+- field: KULCSSZÓ
+  value: túrabakancs
+example_tool: Claude
+example_output: |
+  **Bevezető (lista fölé)**
+  Itt rövid szárú túracipőket és középmagas, illetve magas szárú túrabakancsokat találsz, vízálló membránnal és anélkül. Szűrhetsz méret, szármagasság és vízállóság szerint.
+
+  **Választási segítség (lista alá)**
+
+  ### Milyen magas szár kell?
+  A rövid szárú túracipő könnyebb, jól jön kiépített ösvényeken és rövidebb túrákon. A középmagas és magas szár jobban tartja a bokát egyenetlen, köves terepen és nehezebb hátizsákkal. [...]
+
+  ### Kell-e vízálló túrabakancs?
+  Ha gyakran túrázol esőben, sárban vagy hóban, a membrános változat szárazon tartja a lábad. Nyáron, száraz időben viszont melegebb lehet. [...]
+
+  ### Hogyan válassz méretet?
+  Délután próbáld fel, amikor a lábad kicsit megduzzad, és abban a zokniban, amiben túrázni fogsz. [...]
+
+  **GYIK**
+  - *Mennyi bejáratás kell egy új túrabakancsnak?* Először rövidebb sétákon hordd, mielőtt hosszú túrára indulsz vele. [...]
+
+  **Title:** Túrabakancs és túracipő vízállóan is | [Webshop neve]
+  **Meta description:** Rövid szárú túracipők és magas szárú túrabakancsok vízálló membránnal és anélkül. Szűrj méret és vízállóság szerint, és válaszd ki a terepedhez illőt.
+why: |
+  A rövid bevezető a lista fölött azért kell, mert a vásárló a termékeket akarja látni, nem hosszú szöveget. A választási segítség a lista alatt viszont valódi kérdésekre felel, ami a keresőknek és a bizonytalan vásárlóknak is érték.
+
+  A termékadatokra vonatkozó tiltás azért fontos, mert a kategóriaoldal szövege sokáig marad, a termékek és árak viszont változnak.
+pitfalls:
+- Ha minden kategóriaoldalra ugyanazt a sablonszöveget írod más szóval, az többet árt, mint használ. Minden kategóriához saját kérdéseket gyűjts.
+- A méretválasztási tanácsot egyeztesd a gyártók mérettáblázatával, mert márkánként eltérhet.
+follow_ups:
+- Írj szöveget a „vízálló túrabakancs” alkategóriára, ami nem ismétli ezt.
+- Milyen szűrőket érdemes még hozzáadni a vásárlói kérdések alapján?

@@ -1,0 +1,101 @@
+title: Gyors akadálymentességi ellenőrzés egy oldalhoz
+seo_title: Akadálymentesség gyors ellenőrzése weboldalon
+summary: Nem kell szakértőnek lenned, hogy megtaláld a legnagyobb akadályokat. A HTML-ből vagy a leírásból rangsorolt hibalistát és javítási javaslatot kapsz.
+category: honlapkeszites
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- akadálymentesség
+- WCAG
+- HTML
+- felhasználói élmény
+- ellenőrzés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Nézd át ezt az oldalt akadálymentesség szempontjából.
+
+  Az oldal HTML-kódja vagy részletes leírása: [OLDAL]
+  Kik használják: [FELHASZNÁLÓK]
+
+  Ellenőrizd legalább ezeket:
+  - címsorok sorrendje és logikája,
+  - képek helyettesítő szövege,
+  - űrlapmezők címkéi,
+  - linkek és gombok szövege (érthető-e önmagában),
+  - billentyűzettel elérhető-e minden,
+  - színkontraszt (ha a színek megvannak),
+  - nyelv megadása.
+
+  Kérem: rangsorolt listát a legsúlyosabbal kezdve, minden hibánál: hol van, miért gond (kinek okoz nehézséget), és hogyan javítsam, kódpéldával.
+
+  Ha egy szempontot a megadottakból nem lehet megítélni (például a kontrasztot színkódok nélkül), írd le, hogyan ellenőrizzem eszközzel. Ne állítsd, hogy az oldal megfelel egy szabványnak.
+example_input:
+- field: OLDAL
+  value: '<html>
+
+    <body>
+
+    <div class="title">Időpontfoglalás</div>
+
+    <h3>Válassz napot</h3>
+
+    <img src="naptar.png">
+
+    <input type="text" placeholder="Neved">
+
+    <div class="btn" onclick="foglal()">Kattints ide</div>
+
+    <a href="/gyik">Itt</a> megtalálod a gyakori kérdéseket.
+
+    </body>
+
+    </html>'
+- field: FELHASZNÁLÓK
+  value: Egy háziorvosi rendelő páciensei, sok idősebb felhasználóval.
+example_tool: Claude
+example_output: |
+  **1. A foglalás gombja nem gomb** (legsúlyosabb)
+  *Hol:* `<div class="btn" onclick="foglal()">Kattints ide</div>`
+  *Miért gond:* billentyűzettel nem érhető el, és a képernyőolvasó nem jelzi gombként. Aki nem egeret használ, nem tud időpontot foglalni.
+  *Javítás:*
+  ```html
+  <button type="button" onclick="foglal()">Időpont foglalása</button>
+  ```
+
+  **2. A névmezőnek nincs címkéje**
+  *Hol:* `<input type="text" placeholder="Neved">`
+  *Miért gond:* a placeholder eltűnik gépelés közben, és a képernyőolvasó nem mindig olvassa fel. Idősebb felhasználóknak is nehéz, ha nem látják, mit kell beírni.
+  *Javítás:*
+  ```html
+  <label for="nev">Név</label>
+  <input type="text" id="nev" name="nev" autocomplete="name">
+  ```
+
+  **3. Hiányzó nyelv és hibás címsorok**
+  *Hol:* `<html>` nyelv nélkül, a cím `div`, és `h3`-mal indul az oldal.
+  *Javítás:* `<html lang="hu">`, a fő cím legyen `<h1>Időpontfoglalás</h1>`, alatta `<h2>`.
+
+  **4. A kép helyettesítő szövege hiányzik**
+  *Hol:* `<img src="naptar.png">`
+  *Javítás:* ha információt hordoz, írd le, mit mutat. Ha díszítő, `alt=""`.
+
+  **5. Az „Itt” link**
+  *Javítás:* `<a href="/gyik">Gyakori kérdések</a>`. A link szövege önmagában is értelmes legyen.
+
+  **Amit nem lehet megítélni**
+  A színkontrasztot színkódok nélkül nem tudom ellenőrizni. Használj kontrasztellenőrző eszközt, vagy a böngésző fejlesztői eszközeinek akadálymentességi panelét.
+why: |
+  A súlyosság szerinti sorrend azért fontos, mert az első helyen álló hiba miatt egyes felhasználók egyáltalán nem tudják használni az oldalt, a többi csak nehezíti. A „kinek okoz nehézséget” rész segít megérteni, miért nem csak formai kérdés.
+
+  A szabványmegfelelés kimondásának tilalma azért kell, mert ezt csak teljes körű, szakértői vizsgálat állapíthatja meg, nem egy gyors ellenőrzés.
+pitfalls:
+- Ez gyors ellenőrzés, nem teljes audit. Közintézményi vagy jogilag kötelezett oldalnál szakértői vizsgálat kell.
+- A javítás után próbáld ki az oldalt csak billentyűzettel (Tab, Enter, Szóköz), és egy képernyőolvasóval is.
+follow_ups:
+- Írd át az egész kódrészletet javítva.
+- Milyen ingyenes eszközzel ellenőrizzem a teljes oldalt?

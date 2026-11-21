@@ -1,0 +1,64 @@
+title: Képek helyettesítő szövege (alt) sok képhez egyszerre
+seo_title: Alt szöveg írása sok képhez egyszerre AI-jal
+summary: Sok kép, egyik sem kapott helyettesítő szöveget? A képleírásaidból hasznos alt szövegek lesznek, akadálymentesen és kulcsszóhalmozás nélkül.
+category: seo
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- alt szöveg
+- akadálymentesség
+- képkeresés
+- technikai SEO
+- webshop
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj helyettesítő szöveget (alt) ezekhez a képekhez.
+
+  Az oldal, ahol a képek vannak, és a témája: [OLDAL]
+  A képek (fájlnév és rövid leírás, mi látható rajtuk): [KÉPEK]
+
+  Szabályok:
+  - Az alt szöveg azt írja le, ami a képen látható, és ami a kép szerepe az oldalon. Legyen tömör, általában egy mondat.
+  - Ne kezdődjön úgy, hogy „kép arról, hogy” vagy „fotó:”.
+  - A kulcsszó csak akkor szerepeljen, ha természetesen illik a leíráshoz.
+  - Ha egy kép csak díszítő (nem ad információt), jelöld, hogy az alt maradjon üres (alt="").
+  - Ha egy képen szöveg van, ami fontos, az kerüljön bele.
+
+  Táblázatban add vissza: fájlnév, javasolt alt szöveg, megjegyzés. Ha a leírásból nem derül ki elég, ne találj ki részletet, hanem jelezd a megjegyzésben.
+example_input:
+- field: OLDAL
+  value: Kézműves kerámiabögrék webshop termékoldala, a „Tavi” sorozat.
+- field: KÉPEK
+  value: 'tavi-bogre-1.jpg: kékeszöld, fényes mázas bögre fehér háttéren, szemből
+
+    tavi-bogre-2.jpg: ugyanez a bögre kézben, kávéval
+
+    tavi-bogre-3.jpg: a bögre alja, rajta a műhely bélyegzője
+
+    hullam-dekor.svg: hullámos díszvonal a szöveg alatt
+
+    meret-tabla.png: táblázat: magasság 9 cm, átmérő 8 cm, űrtartalom 3 dl'
+example_tool: Claude
+example_output: |
+  | Fájlnév | Javasolt alt szöveg | Megjegyzés |
+  |---|---|---|
+  | tavi-bogre-1.jpg | Kékeszöld, fényes mázas kerámiabögre a Tavi sorozatból | Fő termékkép |
+  | tavi-bogre-2.jpg | Kávéval teli kékeszöld Tavi kerámiabögre kézben tartva | Mutatja a méretet kézhez képest |
+  | tavi-bogre-3.jpg | A Tavi bögre alja a műhely bélyegzőjével | Ha a bélyegzőn olvasható név vagy szöveg van, írd bele |
+  | hullam-dekor.svg | *(üres, alt="")* | Díszítő elem, nem ad információt |
+  | meret-tabla.png | Méretek: magasság 9 cm, átmérő 8 cm, űrtartalom 3 dl | A szöveges információ jobb, ha HTML-táblázatként is szerepel az oldalon, nem csak képként |
+why: |
+  A szabályok a képernyőolvasót használó felhasználókat szolgálják elsősorban: nekik az alt szöveg maga a kép. A keresők is ebből értik meg a képet, ezért a jó alt szöveg az akadálymentességet és a képkeresést is segíti.
+
+  A díszítő képek üres alt szövege azért fontos, mert a felesleges leírás csak lassítja a képernyőolvasós böngészést.
+pitfalls:
+- A modell csak a leírásod alapján dolgozik. Ha a leírás pontatlan, az alt szöveg is az lesz.
+- A szöveget tartalmazó képeket (táblázat, infografika) érdemes HTML-szövegként is közölni, mert az alt szöveg nem helyettesíti teljesen.
+follow_ups:
+- Írj fájlnév-javaslatokat is ezekhez a képekhez.
+- Ellenőrizd, a termékoldal többi képe akadálymentes-e ezek alapján.

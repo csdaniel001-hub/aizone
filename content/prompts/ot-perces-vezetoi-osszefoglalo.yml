@@ -1,0 +1,78 @@
+title: Ötperces szóbeli összefoglaló a vezetőségnek
+seo_title: Ötperces vezetői összefoglaló felépítése
+summary: Öt perced van a vezetőség előtt, és egy döntést kell kérned. Kapsz egy szóban elmondható szerkezetet, a döntéskéréssel az elején és válaszokkal a kérdésekre.
+category: prezentaciok
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- vezetői összefoglaló
+- döntéskérés
+- prezentáció
+- meeting
+- kommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Öt percem van a vezetőség előtt. Segíts felépíteni, amit mondok.
+
+  Miről van szó: [TÉMA]
+  Milyen döntést kérek: [DÖNTÉS]
+  A legfontosabb számok és tények: [TÉNYEK]
+  Kik ülnek ott, és mi fontos nekik: [KÖZÖNSÉG]
+
+  Kérem:
+  1. Egy szóban elmondható szöveget, legfeljebb 600 szóban, ebben a sorrendben: a döntéskérés egy mondatban, miért most, három érv számokkal, kockázat és hogyan kezeljük, ismét a döntéskérés.
+  2. Egy diát vagy egy oldalt, amit kivetítek vagy kiosztok, a fő számokkal.
+  3. Öt valószínű kérdést, és egy-két mondatos választ mindegyikre.
+
+  Csak a megadott számokat használd. Ha egy érvhez nincs szám, jelöld, hogy ott pótolni kellene.
+example_input:
+- field: TÉMA
+  value: Egy második ügyfélszolgálati munkatárs felvétele.
+- field: DÖNTÉS
+  value: Jóváhagyás egy új, teljes munkaidős pozícióra januártól.
+- field: TÉNYEK
+  value: A megkeresések száma egy év alatt 40%-kal nőtt. Az átlagos első válaszidő 4 óráról 11 órára nőtt. Az elmúlt negyedévben 6 ügyfél mondta le az előfizetését, és közülük 4 a lassú ügyfélszolgálatot nevezte meg.
+- field: KÖZÖNSÉG
+  value: Ügyvezető és pénzügyi vezető. Nekik a költség és a bevétel a fontos.
+example_tool: Claude
+example_output: |
+  **A szöveg**
+  „Egy döntést kérek: egy új, teljes munkaidős ügyfélszolgálati pozíciót januártól.
+
+  Azért most, mert a jelenlegi kapacitás elfogyott, és ez már a bevételen is látszik.
+
+  Három szám:
+  Egy: egy év alatt 40%-kal több megkeresés jön.
+  Kettő: az első válaszidő 4 óráról 11 órára nőtt. Egy ügyfél tehát most csaknem egy munkanapot vár.
+  Három: az elmúlt negyedévben hat ügyfél mondott le, és közülük négy a lassú ügyfélszolgálatot nevezte meg okként.
+
+  A kockázat a költség. [Az éves bérköltséget ide kell beírni.] Ezt össze lehet vetni a négy elvesztett ügyfél éves előfizetési díjával. [Ez a szám hiányzik, pótolni kell.]
+
+  Ezért kérem a jóváhagyást a januári kezdéshez.”
+
+  **Egy dia**
+  | | |
+  |---|---|
+  | Megkeresések | +40% egy év alatt |
+  | Első válaszidő | 4 óra → 11 óra |
+  | Lemondások a lassúság miatt | 4 az elmúlt negyedévben |
+  | Kérés | 1 fő, januártól |
+
+  **Valószínű kérdések**
+  1. *„Nem lehet megoldani automatizálással?”* Részben igen, de [...]
+  2. *„Mennyibe kerül?”* [bérköltség], és ezzel szemben [elvesztett bevétel]. [...]
+why: |
+  A döntéskérés az elején és a végén azért kell, mert a vezetők először azt akarják tudni, mit kérsz tőlük, és csak utána, miért. Három számmal alátámasztott érv öt percbe pont belefér, és könnyen megjegyezhető.
+
+  A hiányzó számok jelölése a legfontosabb rész: a pénzügyi vezető biztosan rákérdez a költség és a haszon arányára.
+pitfalls:
+- Ne olvasd fel a szöveget. Gyakorold be hangosan, és tartsd az időt.
+- A számok forrását vidd magaddal, mert visszakérdezhetnek.
+follow_ups:
+- Mi a válaszom, ha azt mondják, inkább részmunkaidő legyen?
+- Írj belőle egy rövid e-mailt a megbeszélés előttre.
