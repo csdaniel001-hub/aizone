@@ -1,7 +1,7 @@
 ---
 title: "Profi képgenerálás: a teljes munkafolyamat a megbízástól a kész képig"
 seo_title: "Profi AI képgenerálás: a teljes munkafolyamat"
-summary: "Hogyan dolgoznak azok, akik AI-jal ügyfélnek, webshopnak vagy kampányhoz gyártanak képet? Megbízás, képarány, eszközválasztás, prompt, javítás, minőségellenőrzés és utómunka egy helyen."
+summary: "Hogyan dolgoznak, akik AI-jal ügyfélnek vagy webshopnak gyártanak képet? Megbízás, eszközválasztás, prompt, javítás és minőségellenőrzés egy helyen."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 8

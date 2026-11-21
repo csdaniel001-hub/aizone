@@ -1,10 +1,10 @@
 ---
 title: "Kétszázezer kutatónak ad ingyen ChatGPT-t az OpenAI"
-seo_title: 'Ingyen ChatGPT kutatóknak: 200 ezer hely, új jelentkezés'
+seo_title: 'Ingyenes ChatGPT kutatóknak: 200 ezer hely, új kör'
 date: '2026-11-16'
 vendor: OpenAI
 tool: chatgpt
-summary: Az OpenAI november 16-án bejelentette, hogy a kutatóknak szóló ingyenes ChatGPT-programját 200 ezer főre bővíti. A beszámolók szerint a következő jelentkezési kör november 23-án nyílik, 50 ezer hellyel.
+summary: "Az OpenAI 200 ezer főre bővíti a kutatóknak szóló ingyenes ChatGPT-programját. A beszámolók szerint a következő, 50 ezer helyes kör november 23-án nyílik."
 availability: Egyetemi kutatóknak szól, kiválasztott, kutatásintenzív intézményekben. A jelentkezéshez intézményi igazolás kell. Hogy egy adott magyar egyetem jogosult-e, azt az OpenAI jelentkezési oldalán lehet ellenőrizni.
 related:
 - hosszu-dokumentum-osszefoglalasa

@@ -3,7 +3,7 @@ title: "A ChatGPT vezet, a Claude nőtt a legtöbbet az AI-chatbotok októberi f
 seo_title: 'AI-chatbotok piaci részesedése: 2026. októberi adatok'
 date: '2026-11-05'
 vendor: Piac
-summary: Egy webes látogatottsági összesítés szerint októberben a ChatGPT adta a hét legnagyobb AI-chat forgalmának 56,6 százalékát. A Gemini 24,7, a Claude 11,7 százalékon áll, utóbbi egy hónap alatt közel két százalékpontot erősödött.
+summary: "Egy webes összesítés szerint októberben a ChatGPT adta a legnagyobb AI-chatbotok forgalmának 56,6 százalékát, a Gemini 24,7, a Claude 11,7 százalékot."
 availability: Becsült, weboldal-látogatásokon alapuló világszintű adatok. A mobilalkalmazások, a beépített funkciók és az API-használat nincs bennük.
 related:
 - tablazat-elso-elemzese

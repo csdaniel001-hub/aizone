@@ -1,5 +1,5 @@
 title: "Hibakeresés módszeresen, feltevésekkel"
-summary: 'Megállítja a találgatós javítgatást: a tünetekből rangsorolt feltevéseket állít fel, mindegyikhez egy ellenőrző lépést ad, és csak a bizonyított ok után javít. A javítás a lehető legkisebb marad.'
+summary: "Megállítja a találgatós javítgatást: rangsorolt feltevéseket állít fel, mindegyikhez ellenőrző lépést ad, és csak a bizonyított ok után javít."
 category: vibe-coding
 level: profi
 tools:

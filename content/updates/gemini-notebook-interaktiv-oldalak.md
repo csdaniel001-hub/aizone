@@ -4,7 +4,7 @@ seo_title: 'Gemini Notebook interaktív oldalak: mit tud, kinek jár?'
 date: '2026-11-16'
 vendor: Google
 tool: gemini
-summary: A Google november 16-tól engedi, hogy a Gemini Notebook a feltöltött forrásaidból megosztható, interaktív oldalt építsen. Tanuláshoz idővonalat, munkához kimutatást vagy feladatkövetőt.
+summary: "November 16-tól a Gemini Notebook a feltöltött forrásaidból megosztható, interaktív oldalt épít: tanuláshoz idővonalat, munkához kimutatást vagy feladatkövetőt."
 availability: A Google közlése szerint világszerte indul a webes felületen, 18 éven felülieknek, a Workspace-előfizetőknek is. A mobilalkalmazásba később érkezik. Az előfizetési szintekről és a nyelvekről a bejelentés nem ír.
 related:
 - gyakorlokerdesek-sajat-jegyzetbol

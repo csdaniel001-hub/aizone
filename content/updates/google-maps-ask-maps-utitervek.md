@@ -3,7 +3,7 @@ title: "Napokra bontott útitervet készít a Google Térkép, harminc új euró
 seo_title: 'Ask Maps útitervek a Google Térképben: mit tud?'
 date: '2026-11-16'
 vendor: Google
-summary: A Google november 16-án kibővítette a Térkép beszélgetős keresőjét. Az Ask Maps egy kérésből napokra bontott, térképre tett útitervet állít össze, és 30 további európai országban válik elérhetővé.
+summary: "Bővült a Google Térkép beszélgetős keresője: az Ask Maps egy kérésből napokra bontott útitervet rak a térképre, és 30 további európai országban indul el."
 availability: A bevezetés november 16-án indult Androidon és iOS-en, fokozatosan. A beszámolók 30 európai országot említenek, köztük Spanyolországot, Németországot és az Egyesült Királyságot. A teljes országlistát a források nem közlik, így Magyarország szereplése nincs megerősítve. Az időpontkeresés és az útvonaltippek egyelőre csak az Egyesült Államokban működnek.
 related:
 - utazasi-terv-napokra-bontva

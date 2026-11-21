@@ -3,7 +3,7 @@ title: "Lemondott Jensen Huang, ideiglenes vezető áll az Nvidia élén"
 seo_title: 'Nvidia vezérváltás: mit jelent az AI-piacnak?'
 date: '2026-11-12'
 vendor: Piac
-summary: Az Nvidia igazgatótanácsa november 12-én bejelentette, hogy Jensen Huang azonnali hatállyal lemondott az elnök-vezérigazgatói posztról. A céget ideiglenesen Colette Kress pénzügyi igazgató vezeti.
+summary: "Jensen Huang azonnali hatállyal lemondott az Nvidia elnök-vezérigazgatói posztjáról, jelentette be az igazgatótanács. A céget ideiglenesen Colette Kress vezeti."
 availability: Vállalati hír, a felhasználók számára közvetlen változással nem jár. Az AI-szolgáltatások nagy része Nvidia-chipeken fut, ezért a cég helyzete az egész iparágat érinti.
 related:
 - dontesi-memo

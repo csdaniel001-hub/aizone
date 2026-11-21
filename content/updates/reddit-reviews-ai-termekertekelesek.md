@@ -3,7 +3,7 @@ title: "Mesterséges intelligencia foglalja össze a Redditen, mit mondanak a v�
 seo_title: 'Reddit Reviews: AI-összefoglalók termékvéleményekből'
 date: '2026-11-10'
 vendor: Reddit
-summary: A Reddit termékoldalakat indított, amelyeken mesterséges intelligencia rendezi össze a közösségi beszélgetésekből, mit szeretnek és mit kifogásolnak a vásárlók. Induláskor nagyjából tízezer terméket fed le, csak az Egyesült Államokban.
+summary: "A Reddit termékoldalain AI foglalja össze a közösségi beszélgetésekből, mit szeretnek és mit kifogásolnak a vásárlók. Egyelőre csak az USA-ban."
 availability: A beszámolók szerint az Egyesült Államokban, iOS-en, Androidon és weben. Magyarországról egyelőre nem érhető el.
 related:
 - vevoi-velemenyek-elemzese

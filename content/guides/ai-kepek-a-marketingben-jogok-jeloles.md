@@ -1,7 +1,7 @@
 ---
 title: "AI-képek a marketingben: felhasználási jog, jelölés és platformszabályok"
 seo_title: "AI-képek reklámban: jogok, jelölés, AI Act, platformok"
-summary: "Kié az AI-jal készült kép, mikor kell jelölni, és mit mondanak a Facebook, az Instagram, a TikTok és a Google hirdetési szabályai? Gyakorlati összefoglaló vállalkozóknak, 2026 novemberi állapot szerint."
+summary: "Kié az AI-jal készült kép, mikor kell jelölni, és mit engednek a Facebook, a TikTok és a Google hirdetési szabályai? Összefoglaló vállalkozóknak."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 6

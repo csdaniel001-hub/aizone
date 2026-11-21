@@ -1,5 +1,5 @@
 title: "Zsúfolt dia rendbetétele"
-summary: "Túl sok szöveg egy dián? A prompt kiválasztja az egyetlen állítást, amit a diának mondania kell, a többit előadói jegyzetbe teszi, és megmondja, mi kerüljön a szöveg helyére."
+summary: "Túl sok szöveg egy dián? A prompt kiválasztja az egyetlen állítást, amit a diának mondania kell, a többit előadói jegyzetbe teszi."
 category: prezentaciok
 level: kezdo
 tools: [chatgpt, claude, gemini, copilot]

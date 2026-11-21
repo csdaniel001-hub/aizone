@@ -4,7 +4,7 @@ seo_title: 'Claude szöveges vízjel: mit jelent, kit érint?'
 date: '2026-11-03'
 vendor: Anthropic
 tool: claude
-summary: Az Anthropic november 3-tól három korábbi Claude-modell szövegére is kiterjesztette a láthatatlan vízjelet. A jelölés az uniós AI-rendelet miatt készül, és a cég szerint senkihez nem köthető.
+summary: "Az Anthropic november 3-tól három korábbi Claude-modell szövegére is kiterjesztette a láthatatlan vízjelet. A jelölés a cég szerint senkihez nem köthető."
 availability: Az Anthropic kiadási jegyzete szerint a Claude Mythos 5, az Opus 4.7 és a Sonnet 4.6 szövegére vonatkozik, az újabb modellek mellett. Kikapcsolni nem lehet.
 related:
 - sajat-szoveg-javitasa

@@ -4,7 +4,7 @@ seo_title: "Claude Personal Finance: mit lát a bankszámládból?"
 date: "2026-11-05"
 vendor: Anthropic
 tool: claude
-summary: "A Claude amerikai előfizetői összeköthetik a bank- és kártyaszámlájukat az asszisztenssel, és saját szavaikkal kérdezhetnek a költéseikről. A hozzáférés csak olvasásra szól."
+summary: "A Claude amerikai előfizetői összeköthetik bank- és kártyaszámlájukat az asszisztenssel, és saját szavaikkal kérdezhetnek a költéseikről, csak olvasási joggal."
 availability: "Csak az Egyesült Államokban, fizetős előfizetőknek. Magyar bankszámlával nem használható."
 related: [havi-koltsegvetes-atnezese, dontes-ket-lehetoseg-kozott, tablazat-elso-elemzese]
 features:

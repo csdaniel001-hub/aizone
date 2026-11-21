@@ -3,7 +3,7 @@ title: "Telefonál a felhasználó helyett a Meta AI agentje, de csak Amerikába
 seo_title: 'Meta Muse telefonhívás: mit tud, kinek érhető el?'
 date: '2026-11-12'
 vendor: Meta
-summary: 'A Meta fogyasztói AI agentje november 12-től telefonon is felhív üzleteket a felhasználó nevében: időpontot kér, asztalt foglal, kivárja a várakoztatást. A funkció az Egyesült Államokban, fizető előfizetőknek érhető el.'
+summary: "A Meta AI agentje telefonon is felhív üzleteket helyetted: időpontot kér, asztalt foglal, kivárja a várakoztatást. Egyelőre csak amerikai előfizetőknek."
 availability: A beszámolók szerint csak az Egyesült Államokban, fizető Muse-előfizetőknek, és csak amerikai vállalkozások hívhatók. Magyarországról nem használható.
 related:
 - panaszlevel-szolgaltatonak

@@ -4,7 +4,7 @@ seo_title: 'Google Vids: ingyenes AI-videó, havi három klip'
 date: '2026-11-05'
 vendor: Google
 tool: gemini
-summary: A Google Vids mostantól az Omni 1.2 Flash videómodellt használja, és a Google szerint bárki készíthet vele havonta három, egyenként 15 másodperces videót ingyen.
+summary: "A Google Vids az Omni 1.2 Flash modellre váltott, és a cég szerint bárki készíthet vele havonta három, egyenként 15 másodperces videót ingyen."
 availability: A Google közlése szerint bárkinek, akinek Google-fiókja vagy Google Workspace-előfizetése van. Országlistát és nyelvi megkötést a bejelentés nem közöl, ezért a magyarországi elérhetőséget a vids.new címen érdemes kipróbálni.
 related:
 - rovid-video-forgatokonyve

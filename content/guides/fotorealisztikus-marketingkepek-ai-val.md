@@ -1,7 +1,7 @@
 ---
 title: "Fotorealisztikus marketingképek AI-jal: termékfotó, lifestyle és kampányképek"
 seo_title: "Fotorealisztikus marketingképek AI-jal: profi útmutató"
-summary: "Termékfotó, hangulatkép, hirdetés: hogyan készíts AI-jal valódi fotónak ható marketinganyagot úgy, hogy a termék hű maradjon, és ne vezesd félre a vevőt? Fénybeállítások, mintapromptok, ellenőrző lista."
+summary: "Hogyan készíts AI-jal valódi fotónak ható termék- és hirdetésképet úgy, hogy a termék hű maradjon? Fénybeállítások, mintapromptok, ellenőrző lista."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 8

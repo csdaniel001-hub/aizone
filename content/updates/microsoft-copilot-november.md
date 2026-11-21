@@ -3,7 +3,7 @@ title: "Rendet tesz a táblázatokban és új kezdőképernyőt kap a Copilot"
 seo_title: "Microsoft Copilot újdonságok: 2026. november"
 date: "2026-11-04"
 vendor: Microsoft
-summary: "A Copilot novemberi frissítése az Excelben rendbe teszi a rendetlen táblázatot, a chatben újrahasználható készségeket hoz, a Teams pedig leirat mentése nélkül is összefoglal."
+summary: "A Copilot novemberi frissítése rendbe teszi a rendetlen Excel-táblát, újrahasználható készségeket hoz a chatbe, a Teams pedig leirat nélkül is összefoglal."
 availability: "Microsoft 365 Copilot előfizetéssel, fokozatos bevezetésben. A Microsoft szerint a dátumok tájékoztató jellegűek; az Autopilot csak a korai hozzáférésű Frontier programban érhető el."
 related: [adattisztitasi-terv, excel-keplet-magyar-excelre, prezentacio-vazlata]
 features:

@@ -4,7 +4,7 @@ seo_title: "Gemini Intelligence: új funkciók Pixelen és CarPlayen"
 date: "2026-11-10"
 vendor: Google
 tool: gemini
-summary: "A Google több telefonra vitte el a Gemini Intelligence funkcióit: a Gemini más alkalmazásokban is elvégez feladatokat, diktálásból rendezett szöveget ír, és megjelent az Apple CarPlayen."
+summary: "Több telefonra jutott el a Gemini Intelligence: más alkalmazásokban is elvégez feladatokat, diktálásból rendezett szöveget ír, és megjelent a CarPlayen."
 availability: "Pixel 10 család és motorola signature 27; a funkciók országonként és nyelvenként eltérnek. A feladatautomatizálás béta, új országai: Egyesült Királyság, India, Japán."
 related: [utazasi-terv-napokra-bontva, jegyzet-rendszerezese, heti-menu-es-bevasarlolista]
 features:

@@ -1,5 +1,5 @@
 title: "Tényellenőrzési terv egy cikkhez"
-summary: "A kész szövegből kigyűjti az összes ellenőrizhető állítást, kockázat szerint sorba rakja őket, és megmondja, mit hol érdemes megerősíteni. Az ellenőrzést te végzed, nem az AI."
+summary: "Kigyűjti a szövegből az ellenőrizhető állításokat, kockázat szerint sorba rakja őket, és megmondja, mit hol erősíts meg. Az ellenőrzést te végzed, nem az AI."
 category: ujsagiras
 level: halado
 tools: [chatgpt, claude, gemini, copilot]

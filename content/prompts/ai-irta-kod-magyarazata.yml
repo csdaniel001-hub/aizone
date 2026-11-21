@@ -1,5 +1,5 @@
 title: "Az AI által írt kód elmagyarázása"
-summary: "Az AI megírta, működik, de nem érted. Ez a prompt programozói tudás nélkül is követhető magyarázatot ad: mi történik, hol vannak az adatok, és melyik rész kényes."
+summary: "Az AI megírta, működik, de nem érted? Ez a prompt programozói tudás nélkül is követhető magyarázatot ad: mi történik, hol vannak az adatok, mi kényes."
 category: vibe-coding
 level: kezdo
 tools: [chatgpt, claude, gemini]

@@ -4,7 +4,7 @@ seo_title: "Gemini Gemek helyett készségek: mi változik?"
 date: "2026-11-15"
 vendor: Google
 tool: gemini
-summary: "A Google értesítése szerint november 17-én elkezdődik a Gemek átköltöztetése: a saját, egyedi utasításokkal beállított Gemini-változatok készségekké alakulnak. Mentsd el előtte az utasításaidat."
+summary: "A Google november 17-én elkezdi a Gemek átköltöztetését: az egyedi utasításokkal beállított Gemini-változatok készségekké alakulnak. Mentsd el az utasításaidat."
 availability: "Minden Gemini-felhasználót érint, akinek van saját Gemje. Új készséget a beszámoló szerint a Google AI Pro és Ultra előfizetők hozhatnak létre."
 related: [sajat-szoveg-javitasa, hivatalos-level-kozertheten, forditas-termeszetes-magyarra]
 features:

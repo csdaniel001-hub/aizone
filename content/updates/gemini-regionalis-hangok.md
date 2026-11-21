@@ -4,7 +4,7 @@ seo_title: 'Gemini regionális hangok: 66 új hang, magyar nélkül'
 date: '2026-11-16'
 vendor: Google
 tool: gemini
-summary: A Google november 16-án 66 új, tájnyelvi és regionális hangot kezdett kiadni a Gemini androidos és iPhone-os alkalmazásában. Hét nyelvi csoport kapott ilyet, a magyar nincs a listán.
+summary: "A Google 66 új tájnyelvi és regionális hangot kezdett kiadni a Gemini mobilalkalmazásában. Hét nyelvi csoport kapott ilyet, a magyar nincs a listán."
 availability: Android és iOS, a Gemini alkalmazásban, fokozatos bevezetéssel. A beszámolók szerint amerikai, brit és indiai angol, hindi, brazíliai portugál, indonéz és koreai hangok érkeztek.
 related:
 - eloadoi-jegyzet-es-idozites

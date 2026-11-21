@@ -4,7 +4,7 @@ seo_title: "Claude Meetings, Whiteboards és Sheets: mit tudnak?"
 date: "2026-11-10"
 vendor: Anthropic
 tool: claude
-summary: "Munkahelyi csomagot kapott a Claude: résztvevőként csatlakozik a Google Meet hívásokhoz, közös táblát és táblázatot épít. A Meetings egyelőre bétában, csapatoknak érhető el."
+summary: "Munkahelyi csomagot kapott a Claude: résztvevőként csatlakozik a Google Meet hívásokhoz, közös táblát és táblázatot épít. A Meetings bétában, csapatoknak."
 availability: "Meetings: béta a Team és Enterprise csomagban, egyelőre Google Meettel. Whiteboards és Sheets: béta a fizetős csomagokban. Claude Data: általánosan elérhető."
 related: [meeting-jegyzetbol-teendok, heti-statuszjelentes, retrospektiv-megbeszeles]
 features:

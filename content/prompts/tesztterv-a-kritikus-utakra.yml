@@ -1,5 +1,5 @@
 title: "Tesztterv a fontos felhasználói utakra"
-summary: Kockázat szerint rangsorolja, mit kell tesztelni az alkalmazásodban, majd megírja a legfontosabb teszteket. Kézzel elvégezhető ellenőrzőlistát is ad azoknak, akik nem írnak automata tesztet.
+summary: "Kockázat szerint rangsorolja, mit tesztelj az alkalmazásodban, megírja a legfontosabb teszteket, és kézi ellenőrzőlistát is ad, ha nem írsz automata tesztet."
 category: vibe-coding
 level: profi
 tools:

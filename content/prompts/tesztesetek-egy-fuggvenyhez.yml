@@ -1,5 +1,5 @@
 title: "Tesztesetek egy függvényhez"
-summary: "Előbb listát kapsz arról, mit érdemes tesztelni (normál, szélső és hibás esetek), és csak a jóváhagyásod után készül el a tesztkód a projekted keretrendszerében."
+summary: "Előbb listát kapsz arról, mit érdemes tesztelni (normál, szélső és hibás esetek), és csak a jóváhagyásod után készül el a tesztkód a projektedhez."
 category: fejlesztes
 level: kezdo
 tools: [chatgpt, claude, gemini]

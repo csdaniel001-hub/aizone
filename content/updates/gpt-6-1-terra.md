@@ -4,7 +4,7 @@ seo_title: 'GPT-6.1 Terra: mit tud, kinek érhető el?'
 date: '2026-10-26'
 vendor: OpenAI
 tool: chatgpt
-summary: Az OpenAI október 26-án kiadta a GPT-6.1 Terrát. A középkategóriás modell a képernyőn látottak értelmezésében és az alkalmazások kezelésében erősebb, a fejlesztőknek pedig fele annyiba kerül, mint az elődje.
+summary: "Megjelent a GPT-6.1 Terra: az OpenAI középkategóriás modellje jobban értelmezi a képernyőt és kezeli az alkalmazásokat, és fele annyiba kerül a fejlesztőknek."
 availability: A ChatGPT Work és a Codex felületén a Plus, Pro, Business, Enterprise és Edu előfizetőknek, fejlesztőknek API-n keresztül. Az ingyenes csomagot a kiadási jegyzet nem említi.
 related:
 - excel-makro-ismetlodo-feladatra

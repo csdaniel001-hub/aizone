@@ -3,7 +3,7 @@ title: "Napi keretet tesztel az Apple a felhős Siri- és AI-funkciókra"
 seo_title: 'Siri AI napi limit: mit tesztel az Apple iOS 27.3-ban?'
 date: '2026-11-16'
 vendor: Apple
-summary: A MacRumors november 16-i beszámolója szerint az Apple az iOS 27.3 bétájában napi használati keretet tesztel a felhőben futó Siri- és Apple Intelligence-funkciókra. A nagyobb keret a meglévő iCloud+ csomagokkal jár.
+summary: "A MacRumors beszámolója szerint az Apple az iOS 27.3 bétájában napi keretet tesztel a felhőben futó Siri- és Apple Intelligence-funkciókra."
 availability: Egyelőre béta, az iOS 27.3, az iPadOS 27.3 és a macOS 27.3 tesztverziójában. Végleges indulási dátum és pontos keretszám nincs. Az Apple hivatalos közleményt nem adott ki, a részletek a bétából származnak. Európai vagy magyar sajátosságokról a források nem írnak.
 related:
 - havi-koltsegvetes-atnezese

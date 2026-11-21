@@ -1,7 +1,7 @@
 ---
 title: "AI gyorstalpaló kezdőknek és időseknek: az első beszélgetéstől a hasznos válaszig"
 seo_title: "AI gyorstalpaló kezdőknek és időseknek"
-summary: "Soha nem használtál még ChatGPT-t vagy más AI-chatet? Lépésről lépésre megmutatjuk, mi ez, hogyan kezdd el, mit kérdezz tőle, és mire vigyázz. Előismeret nem kell."
+summary: "Soha nem használtál még ChatGPT-t vagy más AI-chatet? Lépésről lépésre megmutatjuk, hogyan kezdd el, mit kérdezz, és mire vigyázz."
 date: "2026-11-15"
 updated: "2026-11-18"
 minutes: 6

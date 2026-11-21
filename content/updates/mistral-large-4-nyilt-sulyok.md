@@ -3,7 +3,7 @@ title: "Letölthetővé tette legnagyobb modelljét a Mistral"
 seo_title: 'Mistral Large 4: nyílt súlyú európai AI-modell'
 date: '2026-10-29'
 vendor: Mistral
-summary: A francia Mistral október 29-én letölthetővé tette eddigi legnagyobb modelljét. A Large 4 saját gépeken is futtatható, ami azoknak a szervezeteknek fontos, amelyek nem akarják az adataikat külső szolgáltatóra bízni.
+summary: "A francia Mistral letölthetővé tette legnagyobb modelljét. A Large 4 saját gépen is fut, ami azoknak fontos, akik nem bíznák adataikat külső szolgáltatóra."
 availability: 'Fejlesztőknek és szervezeteknek: API-n keresztül, illetve letölthető súlyokkal saját infrastruktúrán. Azt, hogy a Mistral fogyasztói chatfelületén ez a modell válaszol-e, a források nem erősítik meg.'
 related:
 - biztonsagi-audit-fenyegetesmodellel

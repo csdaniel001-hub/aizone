@@ -1,5 +1,5 @@
 title: "Adatdia egyetlen üzenettel"
-summary: "Táblázatból nem lesz dia. A prompt megkeresi, mit mondanak a számaid, ad három lehetséges üzenetet, és megmondja, milyen diagram és cím viszi át a kiválasztottat."
+summary: "Táblázatból nem lesz dia. A prompt megkeresi, mit mondanak a számaid, ad három lehetséges üzenetet, és megmondja, milyen diagram viszi át a választottat."
 category: prezentaciok
 level: halado
 tools: [chatgpt, claude, gemini, copilot]

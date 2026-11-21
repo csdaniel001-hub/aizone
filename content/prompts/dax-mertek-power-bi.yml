@@ -1,5 +1,5 @@
 title: "DAX-képlet Power BI-hoz"
-summary: 'Leírod, mit szeretnél számolni, és megkapod a DAX-mértéket magyarázattal, tesztelési móddal és azokkal a csapdákkal, amelyek miatt a szám szűrés közben váratlanul megváltozik.'
+summary: "Leírod, mit szeretnél számolni, és megkapod a DAX-mértéket magyarázattal, tesztelési móddal és a csapdákkal, amelyek miatt szűréskor elcsúszik a szám."
 category: excel
 level: profi
 tools:

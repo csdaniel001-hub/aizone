@@ -4,7 +4,7 @@ seo_title: 'Google Classroom Guided Learning: mit tud a tanár?'
 date: '2026-11-04'
 vendor: Google
 tool: gemini
-summary: A Google Classroomban a tanárok bármelyik feladathoz hozzáadhatják a Gemini vezetett tanulás módját, amely nem megoldást ad, hanem lépésenként rávezet. A tanár látja a beszélgetések összefoglalóját.
+summary: "A Google Classroomban a tanárok bármelyik feladathoz bekapcsolhatják a Gemini vezetett tanulás módját, amely megoldás helyett lépésenként rávezeti a diákot."
 availability: A Google szerint világszerte, minden Gemini által támogatott nyelven érkezik, az Education Fundamentals, Standard és Plus csomagokban. A bevezetés november 3-án indult, és több mint 15 napig tarthat. Csak ott érhető el, ahol a rendszergazda bekapcsolta a Geminit.
 related:
 - osztalytermi-csapatkviz-sajat-tananyagbol

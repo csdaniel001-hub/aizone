@@ -1,5 +1,5 @@
 title: "Automatizálás megtervezése kódolás nélkül"
-summary: "Ismétlődő kézi munka helyett folyamat a Make-ben, a Zapierben vagy az n8n-ben: a prompt lépésekre bontja, megmondja, mi indítja el, mi romolhat el, és mit tesztelj."
+summary: "Ismétlődő kézi munka helyett folyamat a Make-ben, a Zapierben vagy az n8n-ben: lépésekre bontja, megmondja, mi indítja, mi romolhat el, és mit tesztelj."
 category: vibe-coding
 level: halado
 tools: [chatgpt, claude, gemini, copilot]

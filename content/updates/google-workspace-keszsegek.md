@@ -4,7 +4,7 @@ seo_title: 'Google Workspace készségek: mi ez, kinek érhető el?'
 date: '2026-11-09'
 vendor: Google
 tool: gemini
-summary: November 9-én elindult a készségek bevezetése a Gmailben, a Dokumentumokban, a Diákban, a Drive-ban és a Chatben. Egyelőre csak angolul működik, és a Gemini appban készített készségek ide nem szinkronizálódnak.
+summary: "Elindult a készségek bevezetése a Gmailben, a Dokumentumokban, a Diákban és a Drive-ban. Egyelőre csak angolul, és a Gemini app készségei nem kerülnek át."
 availability: Munkahelyi Workspace-fiókoknál, 18 év felett, a Google szerint induláskor csak angol nyelven. A gyors kiadású domainek november 9-től, az ütemezett kiadásúak november 30-tól kapják, a bevezetés egyenként akár 15 napig tarthat.
 related:
 - valaszsablonok-gyakori-kerdesekre

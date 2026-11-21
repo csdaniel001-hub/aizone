@@ -1,7 +1,7 @@
 ---
 title: "Ünnepi vásárlás AI-jal: ajándékötlet, akcióellenőrzés, csalások kiszűrése"
 seo_title: "Vásárlás AI-jal: ajándék, Black Friday, csalások"
-summary: "Mire jó az AI a karácsonyi és a Black Friday-vásárlásnál, és mire nem? Ajándékötletek keretből, az akciók ellenőrzése, gyanús webshopok és üzenetek kiszűrése, lépésről lépésre."
+summary: "Mire jó az AI a karácsonyi és a Black Friday-vásárlásnál? Ajándékötletek keretből, akciók ellenőrzése, gyanús webshopok kiszűrése lépésről lépésre."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 6

@@ -3,7 +3,7 @@ title: "Napi korlátot vezetett be ingyenes chatfelületén a DeepSeek"
 seo_title: 'DeepSeek napi limit: mi változott az ingyenes chatben?'
 date: '2026-11-16'
 vendor: DeepSeek
-summary: Felhasználói beszámolók szerint a DeepSeek november 16-tól napi keretet alkalmaz az ingyenes chatfelületén, rövidebb bemenetet enged, és a hét napnál régebben pihenő hosszú beszélgetések nem folytathatók. A cég a számítási kapacitás hiányára hivatkozik.
+summary: "Felhasználói beszámolók szerint a DeepSeek napi keretet vezetett be ingyenes chatfelületén, rövidebb bemenetet enged, és a régi beszélgetések nem folytathatók."
 availability: Az ingyenes alkalmazást és a webes felületet érinti, mindenhol. A pontos számokat a DeepSeek nem tette közzé, és azt sem közölte, meddig maradnak a korlátok. Fizetős lakossági csomag, amellyel a keret bővíthető lenne, nincs.
 related:
 - hosszu-dokumentum-osszefoglalasa

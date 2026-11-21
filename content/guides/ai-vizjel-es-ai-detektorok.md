@@ -1,7 +1,7 @@
 ---
 title: "Látszik-e, hogy AI írta? Vízjelek és AI-detektorok érthetően"
 seo_title: "Felismerhető-e az AI-szöveg? Vízjel és AI-detektor"
-summary: "Mit lát a tanár, a szerkesztő vagy a főnök egy AI-jal írt szövegen? Hogyan működik a láthatatlan vízjel, mennyire megbízhatók az AI-detektorok, és mit tegyél, ha tévesen gyanúsítanak."
+summary: "Mit lát a tanár vagy a főnök egy AI-jal írt szövegen? Hogyan működik a vízjel, mennyire megbízhatók a detektorok, és mit tegyél, ha tévesen gyanúsítanak."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 6

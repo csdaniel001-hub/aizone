@@ -3,7 +3,7 @@ title: "AI-asszisztens kerül a Photoshopba és a Premiere-be, kész munkafolyam
 seo_title: 'Adobe MAX 2026: Firefly Quick Actions és Creative Agent'
 date: '2026-11-10'
 vendor: Adobe
-summary: Az Adobe a MAX konferencián AI-asszisztenst jelentett be a Creative Cloud asztali programjaiba, a Fireflyba pedig előre összerakott munkafolyamatokat, köztük egy termékhirdetés-készítőt. Árakat és országokat a közlemény nem tartalmaz.
+summary: "Az Adobe a MAX konferencián AI-asszisztenst jelentett be a Creative Cloud programjaiba, a Fireflyba pedig kész munkafolyamatokat, köztük egy hirdetéskészítőt."
 availability: A funkciók nagy része béta vagy előzetes állapotú. Az Adobe közleménye nem közöl árat, csomagot, valamint ország- és nyelvlistát.
 related:
 - termekfoto-webshopba

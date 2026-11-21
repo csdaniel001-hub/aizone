@@ -1,5 +1,5 @@
 title: "Ha az AI körbe-körbe javít"
-summary: "Ötödször javítja ugyanazt a hibát, és egyre rosszabb? Ez a prompt megállítja a kapkodást: összefoglalja, mit próbáltatok, új hipotézist kér, és tiszta lappal indít."
+summary: "Ötödször javítja ugyanazt a hibát, és egyre rosszabb? Ez a prompt megállítja: összefoglalja, mit próbáltatok, új hipotézist kér, és tiszta lappal indít."
 category: vibe-coding
 level: halado
 tools: [chatgpt, claude, gemini]

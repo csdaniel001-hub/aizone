@@ -4,7 +4,7 @@ seo_title: 'Gemini a Gmailben: összefoglaló és levélíró mindenkinek'
 date: '2026-11-10'
 vendor: Google
 tool: gemini
-summary: A Google november 10-től minden 18 éven felüli Workspace-felhasználóra kiterjeszti a hosszú levélváltások AI-összefoglalóját és a „Segíts megírni” levélírót. Alapból be van kapcsolva, de kikapcsolható.
+summary: "A Google november 10-től minden felnőtt Workspace-felhasználónak bekapcsolja a hosszú levélváltások AI-összefoglalóját és a „Segíts megírni” funkciót."
 availability: Fokozatos bevezetés november 10-től, legfeljebb 15 nap alatt. A Workspace Individual előfizetőknél és azoknál a 18 éven felüli személyes Google-fiókoknál is megjelenik, ahol a Gmail intelligens funkciói be vannak kapcsolva. A támogatott nyelveket a bejelentés nem részletezi.
 related:
 - email-lanc-osszefoglalasa

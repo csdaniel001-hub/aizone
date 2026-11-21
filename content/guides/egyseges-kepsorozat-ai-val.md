@@ -1,7 +1,7 @@
 ---
 title: "Egységes képsorozat AI-jal: ugyanaz a termék, szereplő és stílus minden képen"
 seo_title: "Egységes AI képsorozat: konzisztens stílus és szereplő"
-summary: "Egy kép könnyű, tíz egyforma stílusú már nehéz. Stíluslap, referenciakép, karakterlap és közös utómunka: így lesz a kampány, a webshop vagy a közösségi oldal képanyaga egységes."
+summary: "Egy kép könnyű, tíz egyforma stílusú már nehéz. Stíluslappal, referenciaképpel és karakterlappal egységes lesz a kampány vagy a webshop képanyaga."
 date: "2026-11-16"
 updated: "2026-11-16"
 minutes: 5

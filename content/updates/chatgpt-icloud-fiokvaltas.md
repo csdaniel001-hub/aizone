@@ -4,7 +4,7 @@ seo_title: 'ChatGPT: iCloud Mail, naptár és fiókváltás'
 date: '2026-10-30'
 vendor: OpenAI
 tool: chatgpt
-summary: 'Október végén több apró, de hasznos frissítés érkezett a ChatGPT-be: bekapcsolható az iCloud-levelezés és a naptár, a mobilalkalmazásban pedig két fiók között lehet váltani kijelentkezés nélkül.'
+summary: "Több apró, de hasznos frissítést kapott a ChatGPT: bekapcsolható az iCloud-levelezés és a naptár, a mobilappban pedig két fiók között válthatsz."
 availability: Az iCloud-bővítmények a kiadási jegyzet szerint minden ChatGPT-csomagban elérhetők weben, asztali gépen és iOS-en. A fiókváltás az iOS- és az Android-alkalmazásban működik. Országlistát a jegyzet nem közöl.
 related:
 - email-lanc-osszefoglalasa

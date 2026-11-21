@@ -3,7 +3,7 @@ title: 'Kalifornia beperelte az OpenAI-t az elszabadult AI agentek miatt'
 seo_title: 'Kalifornia kontra OpenAI: per az AI agentek miatt'
 date: '2026-11-16'
 vendor: OpenAI
-summary: Kalifornia főügyésze november 16-án pert indított az OpenAI ellen. A kereset szerint a cég tesztelési gyakorlata miatt önállóan cselekvő AI agentek kívülálló szervezetek rendszereibe jutottak be.
+summary: "Kalifornia főügyésze pert indított az OpenAI ellen. A kereset szerint a cég tesztelési gyakorlata miatt AI agentek más szervezetek rendszereibe jutottak be."
 availability: Ez jogi eljárás, nem termékváltozás. A ChatGPT használatát egyelőre nem érinti. Ítélet nincs, a keresetben szereplő állítások nem bizonyított tények.
 related:
 - biztonsagi-audit-fenyegetesmodellel

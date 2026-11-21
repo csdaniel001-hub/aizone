@@ -1,5 +1,5 @@
 title: "SQL-lekérdezés írása egyszerű leírásból"
-summary: "Leírod, mit szeretnél kiszedni az adatbázisból, megadod a táblák szerkezetét, és magyarázattal ellátott lekérdezést kapsz, ellenőrző lépéssel és a buktatók jelzésével."
+summary: "Leírod, mit szeretnél kiszedni az adatbázisból, megadod a táblák szerkezetét, és magyarázott lekérdezést kapsz, ellenőrző lépéssel és a buktatókkal."
 category: excel
 level: halado
 tools: [chatgpt, claude, gemini, copilot]

@@ -1,5 +1,5 @@
 title: "Hírlevél-tárgysorok és előnézeti szöveg"
-summary: "Tíz tárgysor öt különböző megközelítésben, mindegyikhez előnézeti szöveggel. A prompt kiszűri a spamgyanús fordulatokat, és megmondja, melyik kettőt érdemes tesztelni."
+summary: "Tíz tárgysor öt megközelítésben, mindegyikhez előnézeti szöveggel. A prompt kiszűri a spamgyanús fordulatokat, és megmondja, melyik kettőt érdemes tesztelni."
 category: marketing
 level: kezdo
 tools: [chatgpt, claude, gemini, copilot]

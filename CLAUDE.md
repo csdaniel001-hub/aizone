@@ -70,7 +70,7 @@ A szakkifejezésnél azt a szót használd, amit a magyar felhasználók tényle
 - **system prompt**, **few-shot prompting**, **chain of thought**, **RAG**, **knowledge cutoff**, **temperature**: angolul, első említésnél egy rövid magyar magyarázattal
 - Maradhat magyarul, mert így használják: prompt, token, hallucináció, kontextusablak, finomhangolás, képgenerátor, képarány, negatív prompt
 
-A `lib/szohasznalat.js` a tiltott szavakat és az ismert gépies fordulatokat kiszűri; hiba esetén semmi nem mehet ki.
+A `lib/szohasznalat.js` kiszűri a tiltott szavakat, az ismert gépies fordulatokat, valamint a túl hosszú vagy rövid summary-t és seo_title-t; hiba esetén semmi nem mehet ki.
 
 ### Íráskor szem előtt tartani (nem merev szabályok)
 

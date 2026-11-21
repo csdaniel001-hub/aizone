@@ -1,5 +1,5 @@
 title: "Szabályfájl a kódoló AI-nak"
-summary: "Projektszabályok egy fájlban (AGENTS.md, CLAUDE.md vagy Cursor-szabályok), hogy az AI minden alkalommal ugyanúgy dolgozzon: mit használhat, mihez ne nyúljon, és mikor kérdezzen."
+summary: "Projektszabályok egy fájlban (AGENTS.md, CLAUDE.md, Cursor-szabályok), hogy az AI mindig ugyanúgy dolgozzon: mit használhat, mihez ne nyúljon."
 category: vibe-coding
 level: halado
 tools: [chatgpt, claude, gemini]

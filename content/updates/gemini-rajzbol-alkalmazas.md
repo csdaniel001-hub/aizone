@@ -4,7 +4,7 @@ seo_title: 'Gemini Canvas: rajzból alkalmazás, lépésről lépésre'
 date: '2026-11-05'
 vendor: Google
 tool: gemini
-summary: A Google megmutatta, hogyan lesz egy papírra rajzolt vázlat fotójából kipróbálható alkalmazás a Gemini Canvas eszközében. Programozni nem kell hozzá, de a kész kódot érdemes fenntartással kezelni.
+summary: "A Google megmutatta, hogyan lesz egy papírra rajzolt vázlatból kipróbálható alkalmazás a Gemini Canvasban. Programozni nem kell, de a kódot ellenőrizd."
 availability: A Google bejegyzése nem közli, mely csomagokban és országokban érhető el. Ha a Canvas eszköz nálad nem jelenik meg, az fokozatos bevezetés vagy csomagkülönbség lehet.
 related:
 - elso-prompt-uj-alkalmazashoz

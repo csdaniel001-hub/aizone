@@ -4,7 +4,7 @@ seo_title: "Gemini 4 Carbon: kinek érhető el, mire jó?"
 date: "2026-11-10"
 vendor: Google
 tool: gemini
-summary: "A Google november 10-én szélesebb körben is elérhetővé tette a Gemini 4 Carbont. A nehéz, többlépéses feladatokra szánt modellt egyelőre az Ultra előfizetők és a fizető fejlesztők kapják meg."
+summary: "A Google szélesebb körnek nyitotta meg a Gemini 4 Carbont. A nehéz, többlépéses feladatokra szánt modellt az Ultra előfizetők és a fejlesztők kapják."
 availability: "A beszámolók szerint a Gemini alkalmazásban a Google AI Ultra előfizetőknek, fejlesztőknek fizetős API-n keresztül. Országlistát a források nem közölnek, ezért a magyarországi elérhetőséget az alkalmazásban érdemes ellenőrizni."
 related: [hosszu-dokumentum-osszefoglalasa, hibakereses-hibauzenetbol, tenyellenorzesi-terv-cikkhez]
 updated: "2026-11-16"
