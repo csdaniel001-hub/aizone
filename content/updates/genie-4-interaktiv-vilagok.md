@@ -43,4 +43,4 @@ Egyelőre csak a Google legdrágább előfizetésének, a Google AI Ultrának az
 
 - **Kutatási prototípus.** A Google maga is jelzi, hogy a kamera késése, a bonyolultabb fizikai mozgások és a jelenetek hosszú távú következetessége még javításra szorul.
 - **Minden kimenet vízjelet kap.** A Project Genie-ben készült kép és hang SynthID vízjelet tartalmaz, tehát később felismerhető, hogy AI készítette.
-- **A saját ötleted maradjon a tiéd.** Ha egy játék- vagy történetvilágot dolgozol ki, előbb írd le a szabályait. A [világépítés szabályokkal és következményekkel](/promptok/vilagepites-szabalyokkal-es-kovetkezmenyekkel/) prompt ebben segít, bármelyik csevegő AI-jal.
+- **A saját ötleted maradjon a tiéd.** Ha egy játék- vagy történetvilágot dolgozol ki, előbb írd le a szabályait. A [világépítés szabályokkal és következményekkel](/promptok/vilagepites-szabalyokkal-es-kovetkezmenyekkel/) prompt ebben segít, bármelyik chat AI-jal.

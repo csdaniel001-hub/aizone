@@ -8,7 +8,7 @@ minutes: 3
 order: 11
 related: [profilkep-sajat-fotobol, rajzfilmes-avatar, kisallat-portre]
 ---
-A képgenerálás egyik legnépszerűbb felhasználása ma már nem az, hogy a semmiből kérünk képet, hanem hogy egy meglévő fotót alakíttatunk át: jobb háttér, rendezettebb öltözet, más stílus. A csevegőkbe épített képgenerátorok ezt tudják: feltöltöd a képet, és leírod, mi változzon.
+A képgenerálás egyik legnépszerűbb felhasználása ma már nem az, hogy a semmiből kérünk képet, hanem hogy egy meglévő fotót alakíttatunk át: jobb háttér, rendezettebb öltözet, más stílus. A chatbotokba épített képgenerátorok ezt tudják: feltöltöd a képet, és leírod, mi változzon.
 
 A nehézség az, hogy a modell szívesen változtat azon is, amin nem kellene. A végeredmény szép, csak éppen már nem te vagy rajta.
 
@@ -50,7 +50,7 @@ A legegyszerűbb művelet: „A személy és a ruhája maradjon változatlan, cs
 
 ## Mi történik a feltöltött képpel?
 
-A fotó a szolgáltató szerverére kerül, és a beállításaidtól függően megőrizhetik. Érdemes megnézni a fiókod adatvédelmi beállításait, mielőtt arcképet töltesz fel. Erről bővebben a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól.
+A fotó a szolgáltató szerverére kerül, és a beállításaidtól függően megőrizhetik. Érdemes megnézni a fiókod adatvédelmi beállításait, mielőtt arcképet töltesz fel. Erről bővebben a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól.
 
 ## Ha nem sikerül elsőre
 

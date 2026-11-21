@@ -42,7 +42,7 @@ Ha egy asszisztens cselekszik is, a pontatlan kérés többe kerül, mint egy ro
 - **Kérj visszaolvasást.** Mielőtt jóváhagyod, mondja el, mit fog megrendelni és mennyiért.
 - **Egy kérés, egy feladat.** A több lépésből álló kéréseknél nő a félreértés esélye.
 
-Ugyanez a fegyelem a csevegőben is jobb eredményt hoz, erről szól a [Hogyan írj jó promptot?](/utmutatok/jo-prompt-irasa/) útmutató.
+Ugyanez a fegyelem a chatben is jobb eredményt hoz, erről szól a [Hogyan írj jó promptot?](/utmutatok/jo-prompt-irasa/) útmutató.
 
 ## A Rambler ötlete bármelyik AI-jal működik
 

@@ -1,5 +1,5 @@
 title: "Játék ellenőrzése a gyerek életkorához"
-summary: "Szülőknek: a modell nem dönt helyetted, hanem megmondja, mit nézz meg a korhatáron túl (csevegés, vásárlás, játékidő), és segít szabályokat megbeszélni a gyerekkel."
+summary: "Szülőknek: a modell nem dönt helyetted, hanem megmondja, mit nézz meg a korhatáron túl (chat, vásárlás, játékidő), és segít szabályokat megbeszélni a gyerekkel."
 category: gaming
 level: kezdo
 tools: [chatgpt, claude, gemini, copilot]
@@ -16,10 +16,10 @@ prompt: |
   Ami nálunk szabály a képernyő körül: [SZABÁLYAINK]
 
   Kérem:
-  1. Mondd el, amit a játékról biztosan tudsz: műfaj, tartalom, van-e benne online csevegés, vásárlás, idegenekkel közös játék. Amit nem tudsz biztosan, azt jelöld, és mondd meg, hol nézzek utána (korhatár-besorolás, a bolt adatlapja, szülői beállítások).
+  1. Mondd el, amit a játékról biztosan tudsz: műfaj, tartalom, van-e benne online chat, vásárlás, idegenekkel közös játék. Amit nem tudsz biztosan, azt jelöld, és mondd meg, hol nézzek utána (korhatár-besorolás, a bolt adatlapja, szülői beállítások).
   2. Adj ellenőrzőlistát öt-hat ponttal: mit nézzek meg magam, mielőtt döntök. Köztük legyen az is, hogy üljek le mellé húsz percre.
-  3. Sorold fel a kockázatokat a tartalmon túl: játékon belüli vásárlás, ismeretlenekkel csevegés, időhúzó mechanikák.
-  4. Milyen szülői beállításokat keressek a platformon (költési korlát, csevegés, játékidő), általánosságban.
+  3. Sorold fel a kockázatokat a tartalmon túl: játékon belüli vásárlás, ismeretlenekkel chat, időhúzó mechanikák.
+  4. Milyen szülői beállításokat keressek a platformon (költési korlát, chat, játékidő), általánosságban.
   5. Adj három-négy közös szabályt, amelyet a gyerekkel együtt megbeszélhetünk, az ő korának megfelelő megfogalmazásban.
   6. Ha nemet mondok: hogyan mondjam el úgy, hogy megértse az okát, és mit ajánlhatok helyette.
 
@@ -37,7 +37,7 @@ example_input:
     value: "Hétköznap napi egy óra képernyő, este nyolc után semmi"
 example_tool: Claude
 example_output: |
-  **Amit erről a típusról tudni lehet:** az online lövöldözős játékokban jellemzően más játékosok ellen kell küzdeni, van hangos és szöveges csevegés, és vásárolni lehet kinézeteket. A konkrét játék korhatárát és beállításait nem tudom biztosan: nézd meg a dobozon vagy a bolt adatlapján a korhatár-besorolást és a tartalomleírást.
+  **Amit erről a típusról tudni lehet:** az online lövöldözős játékokban jellemzően más játékosok ellen kell küzdeni, van hangos és szöveges chat, és vásárolni lehet kinézeteket. A konkrét játék korhatárát és beállításait nem tudom biztosan: nézd meg a dobozon vagy a bolt adatlapján a korhatár-besorolást és a tartalomleírást.
 
   **Mielőtt döntesz**
   1. Nézd meg a korhatár-besorolást és azt, miért kapta.
@@ -47,7 +47,7 @@ example_output: |
   5. Kérdezd meg két osztálytárs szülőjét, náluk mi a szabály.
 
   **Kockázatok a tartalmon túl**
-  - **Csevegés idegenekkel:** ez általában kikapcsolható, vagy csak barátokra szűkíthető.
+  - **Chatelés idegenekkel:** ez általában kikapcsolható, vagy csak barátokra szűkíthető.
   - **Vásárlás:** kártyaadat ne legyen elmentve; állíts be költési korlátot.
   - **„Még egy kör”:** a menetek rövidek, ezért nehéz abbahagyni. Nála, aki nehezen viseli a vereséget, ez a legfontosabb pont.
 
@@ -59,7 +59,7 @@ example_output: |
 
   **Ha nemet mondasz:** „Tudom, hogy mindenki játszik vele, és rossz kimaradni. Most még nem, mert ez nagyobbaknak készült. Tizenkét évesen újra megbeszéljük.” Helyette: közös játék a barátokkal nálatok, a korának való címmel.
 why: |
-  A korhatár csak a tartalmat nézi; a szülők valódi aggodalma legtöbbször a csevegés, a költés és az, hogy a gyerek nem tudja letenni. A prompt ezeket külön végigveszi, és nem ítéletet ad, hanem ellenőrzőlistát és megbeszélhető szabályokat.
+  A korhatár csak a tartalmat nézi; a szülők valódi aggodalma legtöbbször a chat, a költés és az, hogy a gyerek nem tudja letenni. A prompt ezeket külön végigveszi, és nem ítéletet ad, hanem ellenőrzőlistát és megbeszélhető szabályokat.
 
   A „mondd meg, ha nem ismered” kérés azért kell, mert a modell a játékok beállításairól könnyen elavult vagy pontatlan adatot mond.
 pitfalls:

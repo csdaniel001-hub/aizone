@@ -36,7 +36,7 @@ Beszéljetek meg egy **családi jelszót**: egy szót vagy kérdést, amit csak 
 
 - **Tedd le, és hívd vissza a már ismert számon.** Ne azon a számon, amelyet az üzenet vagy a hívó ad meg.
 - **Ne kattints, hanem írd be magad a címet.** Ha a bank ír, a bank alkalmazásában vagy a saját keresésed alapján nézd meg az üzenetet.
-- **Kérdezz meg valakit.** Egy második vélemény a legtöbb csalást megállítja. Egy AI-csevegőnek is megmutathatod az üzenet szövegét; a [gyanús üzenet ellenőrzése](/promptok/gyanus-uzenet-ellenorzese/) prompt végigmegy a figyelmeztető jeleken. Előbb töröld belőle a saját adataidat.
+- **Kérdezz meg valakit.** Egy második vélemény a legtöbb csalást megállítja. Egy AI-chatnek is megmutathatod az üzenet szövegét; a [gyanús üzenet ellenőrzése](/promptok/gyanus-uzenet-ellenorzese/) prompt végigmegy a figyelmeztető jeleken. Előbb töröld belőle a saját adataidat.
 - **Ha megtörtént a baj, gyorsan lépj.** Hívd azonnal a bankodat, a kártyát tiltasd le, és tegyél bejelentést a rendőrségen. Minél hamarabb szólsz, annál nagyobb az esély, hogy a pénz megállítható.
 
 ## Mire figyelj?

@@ -8,7 +8,7 @@ minutes: 4
 order: 12
 related: [kenyes-email-megirasa, panaszlevel-szolgaltatonak, hosszu-dokumentum-osszefoglalasa]
 ---
-A legtöbben úgy használják az AI-csevegőt, mint a keresőt: beírnak egy kérdést, elolvassák a választ, és ha nem jó, feladják, vagy újrakezdik. Pedig a csevegő attól csevegő, hogy emlékszik arra, amit az imént írt. A második és a harmadik üzenet többnyire többet ér, mint az első.
+A legtöbben úgy használják az AI-chatet, mint a keresőt: beírnak egy kérdést, elolvassák a választ, és ha nem jó, feladják, vagy újrakezdik. Pedig a chat attól chat, hogy emlékszik arra, amit az imént írt. A második és a harmadik üzenet többnyire többet ér, mint az első.
 
 Ebben az útmutatóban hét rövid visszakérdezést találsz. Egyikhez sem kell új beszélgetést nyitnod.
 
@@ -30,7 +30,7 @@ Ez az egyik leghasznosabb mondat: „Mielőtt válaszolsz, tegyél fel három k�
 
 ## 5. Adj példát arra, amit szeretnél
 
-Ha van egy korábbi leveled, posztod vagy szöveged, amely tetszik, másold be: „Ilyen stílusban írd meg.” Egy példa többet mond, mint tíz jelző. Csak olyat másolj be, amelyben nincs személyes vagy bizalmas adat; erről a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól részletesen.
+Ha van egy korábbi leveled, posztod vagy szöveged, amely tetszik, másold be: „Ilyen stílusban írd meg.” Egy példa többet mond, mint tíz jelző. Csak olyat másolj be, amelyben nincs személyes vagy bizalmas adat; erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól részletesen.
 
 ## 6. Kérd, hogy ellenőrizze saját magát
 

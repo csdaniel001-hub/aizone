@@ -8,7 +8,7 @@ minutes: 6
 order: 27
 related: [hosszu-dokumentum-osszefoglalasa, megeri-e-az-akcio, gyanus-uzenet-ellenorzese]
 ---
-A legtöbb AI-csevegővel úgy dolgozol, hogy bemásolsz valamit, és visszakapsz egy szöveget. A **Claude in Chrome** bővítmény ennél tovább megy: a Claude a böngésződ oldalsávjában ül, látja az éppen megnyitott oldalt, és ha kéred, **kattint, gépel, navigál és űrlapot tölt ki** helyetted. Te közben nézed, és bármikor közbeléphetsz.
+A legtöbb AI-chattel úgy dolgozol, hogy bemásolsz valamit, és visszakapsz egy szöveget. A **Claude in Chrome** bővítmény ennél tovább megy: a Claude a böngésződ oldalsávjában ül, látja az éppen megnyitott oldalt, és ha kéred, **kattint, gépel, navigál és űrlapot tölt ki** helyetted. Te közben nézed, és bármikor közbeléphetsz.
 
 Az AIZone-on is így dolgozunk vele: a Claude a böngészőben generál mintaképeket a képgeneráló eszközökben, és ellenőrzi az oldalunk egyes részeit. Ebből az útmutatóból kiderül, mire jó, hogyan állítsd be, és mire figyelj.
 
@@ -61,7 +61,7 @@ A böngészőben dolgozó AI-nak van egy sajátos kockázata. Egy weboldalba, e-
 - **Külön Chrome-profil.** A legbiztonságosabb, ha a Claude egy olyan böngészőprofilban dolgozik, ahol nem vagy belépve a bankodba, az ügyfélkapuba vagy az orvosi fiókjaidba.
 - **Érzékeny oldalakon ne használd.** Banki és befektetési felületen, jogi vagy egészségügyi adatoknál, céges bizalmas rendszerekben és mások személyes adatainál a súgó is azt javasolja, hogy maradj távol.
 - **Minden látható adat bekerülhet.** A Claude képernyőképet készít a fülekről, amelyeken dolgozik. Bizalmas dokumentum mellett ne nyisd meg az oldalsávot.
-- **Figyeld, mit csinál.** Ha váratlan oldalra megy, nem a feladathoz tartozó dolgokról kezd beszélni, vagy jelszót, kártyaadatot kér, állítsd le, és jelezd a csevegőben a visszajelzés gombbal.
+- **Figyeld, mit csinál.** Ha váratlan oldalra megy, nem a feladathoz tartozó dolgokról kezd beszélni, vagy jelszót, kártyaadatot kér, állítsd le, és jelezd a chatben a visszajelzés gombbal.
 - **A felelősség a tiéd.** Amit a Claude a nevedben elküld, megvásárol vagy módosít, azért te felelsz. Fizetés, küldés és törlés előtt mindig nézd át.
 
 Vannak dolgok, amiket a Claude a böngészőben eleve nem csinál: nem kereskedik tőzsdén, nem oldja meg helyetted a robotellenőrző (CAPTCHA) feladványokat, és pénzügyi oldalak megnyitása előtt engedélyt kér.
@@ -69,7 +69,7 @@ Vannak dolgok, amiket a Claude a böngészőben eleve nem csinál: nem kereskedi
 ## Hasznos tippek
 
 - **Legyél konkrét.** „Keresd meg” helyett: „Az első öt találatból válaszd ki a 20 ezer forint alattiakat, és írd ki a nevüket, az árukat és a linket.”
-- **Mentsd el, amit gyakran kérsz.** Egy gyakran használt utasítás elmenthető, és a csevegőben perjellel („/”) indítható.
+- **Mentsd el, amit gyakran kérsz.** Egy gyakran használt utasítás elmenthető, és a chatben perjellel („/”) indítható.
 - **Folytasd máshol.** Az oldalsávban indított munka a Claude előzményei közé kerül, és a weben, az asztali alkalmazásban vagy a telefonon is folytathatod.
 - **Hagyd dolgozni.** Ha átváltasz egy másik fülre, a Claude a háttérben folytatja, amíg a Chrome nyitva van.
 
@@ -77,4 +77,4 @@ Vannak dolgok, amiket a Claude a böngészőben eleve nem csinál: nem kereskedi
 
 - **A bővítmény béta.** A funkciók és a menüpontok neve sűrűn változik. Ha valami másképp néz ki, mint itt, a [Claude súgójában](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) a friss leírást találod.
 - **Nem helyettesíti az ellenőrzést.** A Claude által összegyűjtött árakat, adatokat döntés előtt nézd meg az eredeti oldalon is. Erről szól az [AI válaszának ellenőrzése](/utmutatok/ai-valasz-ellenorzese/) útmutató.
-- **Személyes adatot ne adj meg feleslegesen.** Ami nem kell a feladathoz, azt ne írd be. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Személyes adatot ne adj meg feleslegesen.** Ami nem kell a feladathoz, azt ne írd be. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)

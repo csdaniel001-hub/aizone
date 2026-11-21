@@ -12,7 +12,7 @@ November végétől karácsonyig költjük el az év egyik legnagyobb összegét
 
 ## Amit az AI nem tud: a mai ár
 
-Egy csevegő AI nem lát rá megbízhatóan arra, mi mennyibe kerül ma, és mi van készleten. Ha árat mond, az becslés vagy régi adat, még akkor is, ha magabiztosan közli. A keresni is tudó AI-k jobbak ebben, de ott is nézd meg a forrást és a dátumot. **Az árat mindig a boltban ellenőrizd.**
+Egy chat AI nem lát rá megbízhatóan arra, mi mennyibe kerül ma, és mi van készleten. Ha árat mond, az becslés vagy régi adat, még akkor is, ha magabiztosan közli. A keresni is tudó AI-k jobbak ebben, de ott is nézd meg a forrást és a dátumot. **Az árat mindig a boltban ellenőrizd.**
 
 ## 1. Ajándékötlet: írd le az embert, ne a kategóriát
 

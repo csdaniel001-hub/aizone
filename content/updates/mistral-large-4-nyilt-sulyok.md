@@ -4,7 +4,7 @@ seo_title: 'Mistral Large 4: nyílt súlyú európai AI-modell'
 date: '2026-10-29'
 vendor: Mistral
 summary: A francia Mistral október 29-én letölthetővé tette eddigi legnagyobb modelljét. A Large 4 saját gépeken is futtatható, ami azoknak a szervezeteknek fontos, amelyek nem akarják az adataikat külső szolgáltatóra bízni.
-availability: 'Fejlesztőknek és szervezeteknek: API-n keresztül, illetve letölthető súlyokkal saját infrastruktúrán. Azt, hogy a Mistral fogyasztói csevegőjében ez a modell válaszol-e, a források nem erősítik meg.'
+availability: 'Fejlesztőknek és szervezeteknek: API-n keresztül, illetve letölthető súlyokkal saját infrastruktúrán. Azt, hogy a Mistral fogyasztói chatfelületén ez a modell válaszol-e, a források nem erősítik meg.'
 related:
 - biztonsagi-audit-fenyegetesmodellel
 - elesites-elotti-biztonsagi-atnezes
@@ -47,6 +47,6 @@ Azt, hogy a betanított modell letölthető és futtatható. Nem jelenti automat
 
 ## Ha csak kipróbálnád
 
-A Mistralnak van saját csevegőfelülete is, de a források nem erősítik meg, hogy ott a Large 4 válaszol. Ha azt szeretnéd eldönteni, melyik eszköz való neked, a [Melyik AI-t válasszam?](/utmutatok/melyik-ai-t-valasszam/) útmutató a feladat felől közelít, nem a modellnevek felől.
+A Mistralnak van saját chatfelülete is, de a források nem erősítik meg, hogy ott a Large 4 válaszol. Ha azt szeretnéd eldönteni, melyik eszköz való neked, a [Melyik AI-t válasszam?](/utmutatok/melyik-ai-t-valasszam/) útmutató a feladat felől közelít, nem a modellnevek felől.
 
 Fejlesztőként a biztonsági átnézéshez bármelyik modellel használható a [biztonsági audit fenyegetésmodellel](/promptok/biztonsagi-audit-fenyegetesmodellel/) és az [élesítés előtti biztonsági átnézés](/promptok/elesites-elotti-biztonsagi-atnezes/) prompt.

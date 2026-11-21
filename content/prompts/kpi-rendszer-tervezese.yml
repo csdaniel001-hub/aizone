@@ -37,7 +37,7 @@ prompt: |
   Egyéni teljesítményt csak olyan mutatóval mérj, amelyre az egyénnek valódi ráhatása van. Ha egy célhoz nincs jó mérőszám, mondd ki, és javasolj minőségi értékelést.
 example_input:
 - field: CSAPAT
-  value: Hatfős ügyfélszolgálat egy szoftvercégnél, e-mail és csevegés
+  value: Hatfős ügyfélszolgálat egy szoftvercégnél, e-mail és chat
 - field: CÉLOK
   value: Az előfizetők megtartása; kevesebb ismétlődő megkeresés
 - field: JELENLEGI MUTATÓK

@@ -85,7 +85,7 @@ pitfalls:
 - 'Próbáld ki tízszer-hússzor: ha mindig ugyanaz a két tétel jön ki, kérd meg az AI-t, hogy ellenőrizze a megállási szög számítását.'
 - A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
 - 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
-- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+- Ha a chat megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
 follow_ups:
 - Add hozzá, hogy a kisorsolt tétel kikerüljön a kerékről, amíg el nem fogy mind.
 - 'Készíts belőle névsorsolót az osztályomnak: 28 keresztnév, és legyen „Újra” gomb.'

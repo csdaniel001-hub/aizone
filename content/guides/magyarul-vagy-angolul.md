@@ -8,12 +8,12 @@ minutes: 2
 order: 3
 related: [forditas-termeszetes-magyarra, angol-gyakorlas-sajat-hibakbol, filmes-jelenet]
 ---
-Gyakori tanács, hogy az AI-nak angolul kell írni, mert úgy „okosabb”. Ez pár éve még sokszor igaz volt. A mai nagy csevegőmodellek esetében a kép árnyaltabb, és a legtöbb hétköznapi feladatnál nyugodtan maradhatsz a magyarnál.
+Gyakori tanács, hogy az AI-nak angolul kell írni, mert úgy „okosabb”. Ez pár éve még sokszor igaz volt. A mai nagy chatmodellek esetében a kép árnyaltabb, és a legtöbb hétköznapi feladatnál nyugodtan maradhatsz a magyarnál.
 
 ## Rövid válasz
 
 - **Szöveges feladathoz, magyar eredményhez:** írj magyarul.
-- **Képgeneráláshoz:** a csevegőbe épített képgenerálóknál a magyar is működik; a kifejezetten képgenerálásra készült eszközöknél az angol megbízhatóbb.
+- **Képgeneráláshoz:** a chatbe épített képgenerálóknál a magyar is működik; a kifejezetten képgenerálásra készült eszközöknél az angol megbízhatóbb.
 - **Ha az eredmény angol lesz:** írhatsz magyarul, csak mondd meg, hogy angol választ kérsz.
 
 ## Miért érdemes magyarul írni?

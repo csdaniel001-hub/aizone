@@ -131,7 +131,7 @@ Ha többen válaszoltok az ügyfeleknek, vagy te magad egyszer tegezel, egyszer 
 
 ## Mire figyelj?
 
-- **Ügyféladat ne kerüljön a csevegőbe.** Nevet, telefonszámot, lakcímet, számlaszámot hagyj ki, elég helyette annyi, hogy „az ügyfél”. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Ügyféladat ne kerüljön a chatbe.** Nevet, telefonszámot, lakcímet, számlaszámot hagyj ki, elég helyette annyi, hogy „az ügyfél”. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **Árat, határidőt, ígéretet te írj.** Az AI szívesen ígér olyat, amit nem tudsz teljesíteni, vagy kitalál egy kedvezményt. Kérd meg, hogy a hiányzó adatot jelölje, ne töltse ki.
 - **Jogi és adózási kérdésben a könyvelőd dönt.** Az AI-tól kérhetsz általános magyarázatot, de az ajánlat formai és adózási részét vele egyeztesd. Ez az útmutató nem jogi vagy pénzügyi tanácsadás.
 - **Egy feladattal kezdd.** Válaszd ki azt, ami most a legtöbb idődet viszi el, használd két hétig, és ha bevált, jöhet a következő.

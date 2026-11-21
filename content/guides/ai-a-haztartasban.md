@@ -122,5 +122,5 @@ A háztartás harmadik nagy témája a pénz. Ehhez külön promptok vannak, mer
 
 - **Allergia és diéta:** ha valakinek ételallergiája vagy orvosi diétája van, minden receptet magad ellenőrizz. Az AI hibázhat az összetevőkben, és nem tud mindent, ami egy késztermékben van.
 - **Pénzügy:** a megtakarítási ötletek általánosak. Szerződésmódosítás vagy hitel előtt kérdezz meg szakembert. Ez az útmutató nem pénzügyi tanácsadás.
-- **Adatok:** számlaszámot, ügyfélazonosítót, lakcímet ne írj be. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Adatok:** számlaszámot, ügyfélazonosítót, lakcímet ne írj be. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **A terv nem szentírás.** Ha szerdán mégsem főzöl, a menü attól még nem dőlt össze. Írd meg az AI-nak, és kérj módosítást a hét hátralevő részére.

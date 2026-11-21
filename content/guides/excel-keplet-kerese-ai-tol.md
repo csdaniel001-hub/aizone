@@ -8,7 +8,7 @@ minutes: 3
 order: 10
 related: [excel-keplet-magyar-excelre, excel-hibauzenet-megfejtese, kimutatas-pivot-terv]
 ---
-Az Excel-képletek írása az egyik leghálásabb feladat egy AI-csevegőnek: pontosan le tudod írni, mit szeretnél, és azonnal kiderül, működik-e. Mégis sokan csalódnak, mert a kapott képletre az Excel hibát jelez. Az ok többnyire nem a logika, hanem három apróság, amely a magyar Excel sajátossága.
+Az Excel-képletek írása az egyik leghálásabb feladat egy AI-chatnek: pontosan le tudod írni, mit szeretnél, és azonnal kiderül, működik-e. Mégis sokan csalódnak, mert a kapott képletre az Excel hibát jelez. Az ok többnyire nem a logika, hanem három apróság, amely a magyar Excel sajátossága.
 
 ## Miért nem működik a kapott képlet?
 

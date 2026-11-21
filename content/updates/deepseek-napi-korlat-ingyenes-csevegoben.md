@@ -1,9 +1,9 @@
 ---
-title: "Napi korlátot vezetett be ingyenes csevegőjében a DeepSeek"
+title: "Napi korlátot vezetett be ingyenes chatfelületén a DeepSeek"
 seo_title: 'DeepSeek napi limit: mi változott az ingyenes chatben?'
 date: '2026-11-16'
 vendor: DeepSeek
-summary: Felhasználói beszámolók szerint a DeepSeek november 16-tól napi keretet alkalmaz az ingyenes csevegőjében, rövidebb bemenetet enged, és a hét napnál régebben pihenő hosszú beszélgetések nem folytathatók. A cég a számítási kapacitás hiányára hivatkozik.
+summary: Felhasználói beszámolók szerint a DeepSeek november 16-tól napi keretet alkalmaz az ingyenes chatfelületén, rövidebb bemenetet enged, és a hét napnál régebben pihenő hosszú beszélgetések nem folytathatók. A cég a számítási kapacitás hiányára hivatkozik.
 availability: Az ingyenes alkalmazást és a webes felületet érinti, mindenhol. A pontos számokat a DeepSeek nem tette közzé, és azt sem közölte, meddig maradnak a korlátok. Fizetős lakossági csomag, amellyel a keret bővíthető lenne, nincs.
 related:
 - hosszu-dokumentum-osszefoglalasa
@@ -29,11 +29,11 @@ sources:
 - title: 'DeepSeek Daily Usage Limit: Free Chat Caps Explained (explainx.ai)'
   url: https://explainx.ai/blog/deepseek-free-chat-daily-usage-limits-compute-shortage-november-2026
 ---
-Napi keretet szab ingyenes csevegőjében a DeepSeek. Felhasználói beszámolók szerint november 16. óta rövidebb bemenet is engedélyezett, a hét napnál régebben pihenő hosszú beszélgetések pedig nem folytathatók. A cég a számítási kapacitás hiányára hivatkozik.
+Napi keretet szab ingyenes chatfelületén a DeepSeek. Felhasználói beszámolók szerint november 16. óta rövidebb bemenet is engedélyezett, a hét napnál régebben pihenő hosszú beszélgetések pedig nem folytathatók. A cég a számítási kapacitás hiányára hivatkozik.
 
 ## Kit érint ez?
 
-Azt, aki a DeepSeek ingyenes csevegőjét hosszabb munkára használja: nagy dokumentumokat illeszt be, vagy hetekig ugyanabban a beszélgetésben dolgozik. Aki naponta néhány kérdést tesz fel, annak a korlát valószínűleg fel sem tűnik.
+Azt, aki a DeepSeek ingyenes chatfelületét hosszabb munkára használja: nagy dokumentumokat illeszt be, vagy hetekig ugyanabban a beszélgetésben dolgozik. Aki naponta néhány kérdést tesz fel, annak a korlát valószínűleg fel sem tűnik.
 
 ## Mit érdemes most megtenni?
 

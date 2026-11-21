@@ -23,7 +23,7 @@ Ideiglenes beszélgetést is indíthatsz mostantól a Google keresőjének AI m�
 
 Az AI módban folytatott beszélgetések eddig a fiókodhoz kötődtek: bekerültek az előzményekbe, és a Google ezekből is tanulta, mi érdekel. Az ideiglenes beszélgetés olyan, mint a böngésző inkognitó ablaka, csak az AI módon belül. Akkor hasznos, ha egy kérdés csak egyszer érdekel, és nem szeretnéd, hogy hetekig ehhez igazodjanak a találataid.
 
-Hasonló funkció a nagy csevegőkben, például a ChatGPT-ben már régóta van, a keresőben viszont most jelent meg először.
+Hasonló funkció a nagy chatbotokban, például a ChatGPT-ben már régóta van, a keresőben viszont most jelent meg először.
 
 ## Magyarországon is megjelenhet
 
@@ -37,4 +37,4 @@ A Google globális bevezetést ígér minden olyan nyelven, amelyen az AI mód e
 
 ## Ajándékötletekhez
 
-Ha épp a Google saját példáját csinálnád, az [ajándékötletek személyre szabva](/promptok/ajandekotletek-szemelyre-szabva/) és a [karácsonyi ajándéklista keretből](/promptok/karacsonyi-ajandeklista-keretbol/) prompt bármelyik csevegőben jó listát ad, és az ideiglenes csevegés ott is működik.
+Ha épp a Google saját példáját csinálnád, az [ajándékötletek személyre szabva](/promptok/ajandekotletek-szemelyre-szabva/) és a [karácsonyi ajándéklista keretből](/promptok/karacsonyi-ajandeklista-keretbol/) prompt bármelyik chatben jó listát ad, és az ideiglenes chat ott is működik.

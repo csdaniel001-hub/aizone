@@ -9,7 +9,7 @@ order: 42
 toc: true
 related: [hirdetesszoveg-harom-szogbol, landing-oldal-szovegvazlat, ab-teszt-terve-es-kiertekelese, cim-es-lead-valtozatok]
 ---
-A kattintásalapú (PPC) hirdetések kezelése nagyrészt adatfeldolgozás: kulcsszólisták, keresésikifejezés-jelentések, hirdetésváltozatok, havi jelentések. A hirdetési platformok maguk is egyre több automatizmust és beépített AI-t kínálnak, de a stratégiai döntések, a minőség ellenőrzése és a fiók felépítése továbbra is a szakember dolga. Ebben az általános AI-csevegők gyors és fáradhatatlan segítők.
+A kattintásalapú (PPC) hirdetések kezelése nagyrészt adatfeldolgozás: kulcsszólisták, keresésikifejezés-jelentések, hirdetésváltozatok, havi jelentések. A hirdetési platformok maguk is egyre több automatizmust és beépített AI-t kínálnak, de a stratégiai döntések, a minőség ellenőrzése és a fiók felépítése továbbra is a szakember dolga. Ebben az általános AI-chatbotok gyors és fáradhatatlan segítők.
 
 Ez az útmutató keresőhirdetésekre épül (Google Ads, Microsoft Advertising), de a legtöbb lépés közösségi médiás hirdetésekre is átvihető. A platformok felülete és szabályai gyakran változnak, ezért konkrét beállításoknál mindig a platform saját súgóját nézd meg.
 

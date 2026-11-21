@@ -1,11 +1,11 @@
 ---
-title: "Két új modellt adott ki az OpenAI, a sima ChatGPT-csevegésbe egyik sem kerül"
+title: "Két új modellt adott ki az OpenAI, a sima ChatGPT-chatbe egyik sem kerül"
 seo_title: "GPT-6.2 Astra és Sol: mit tudnak, kinek érhetők el?"
 date: "2026-11-17"
 vendor: OpenAI
 tool: chatgpt
-summary: "Az OpenAI kiadta a GPT-6.2 Astrát a nehéz munkákra és az olcsóbb Solt a mindennapiakra. A ChatGPT Work és a Codex felületén érhetők el, a csevegésben nem."
-availability: "A ChatGPT Work és a Codex felületén a Plus, Pro, Enterprise és Edu előfizetőknek, fokozatosan; az Enterprise és Edu csomagban a rendszergazda kapcsolja be. A sima csevegésbe nem kerülnek. Fejlesztőknek API-n is elérhetők. Arról, hogy a Work felület mennyire jól kezeli a magyar nyelvet, a kiadás nem szól."
+summary: "Az OpenAI kiadta a GPT-6.2 Astrát a nehéz munkákra és az olcsóbb Solt a mindennapiakra. A ChatGPT Work és a Codex felületén érhetők el, a chatben nem."
+availability: "A ChatGPT Work és a Codex felületén a Plus, Pro, Enterprise és Edu előfizetőknek, fokozatosan; az Enterprise és Edu csomagban a rendszergazda kapcsolja be. A sima chatbe nem kerülnek. Fejlesztőknek API-n is elérhetők. Arról, hogy a Work felület mennyire jól kezeli a magyar nyelvet, a kiadás nem szól."
 related: [dokumentumbol-prezentacio, automatizalas-megtervezese, hibakereses-hibauzenetbol]
 features:
   - name: Astra a nehéz munkákra
@@ -24,7 +24,7 @@ sources:
   - title: "ChatGPT release notes (OpenAI Help Center)"
     url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
 ---
-Két új modellel bővítette kínálatát az OpenAI. A GPT-6.2 Astra a nehéz, összetett munkákra készült, a gyorsabb és olcsóbb Sol a mindennapi feladatokra. Mindkettő a ChatGPT Work és a Codex felületén érhető el a fizetős előfizetőknek, a legtöbbek által használt sima csevegésbe azonban egyik sem kerül.
+Két új modellel bővítette kínálatát az OpenAI. A GPT-6.2 Astra a nehéz, összetett munkákra készült, a gyorsabb és olcsóbb Sol a mindennapi feladatokra. Mindkettő a ChatGPT Work és a Codex felületén érhető el a fizetős előfizetőknek, a legtöbbek által használt sima chatbe azonban egyik sem kerül.
 
 ## Mikor melyiket érdemes választani?
 

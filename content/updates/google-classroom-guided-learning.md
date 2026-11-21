@@ -15,7 +15,7 @@ features:
 - name: Mit tehet a tanár
   text: Bármely feladathoz hozzáadhatja a vezetett tanulást, és kiválaszthatja, mely Classroom-anyagok adják a hátteret, így a Gemini ahhoz igazodik, amit az órán tanultak.
 - name: Mit lát a diák
-  text: A feladatból megnyitva csak a vezetett tanulás érhető el. Az oldalsó Gemini-panel el van rejtve, és azon a lapon nem lehet új csevegést indítani. A diák rávezető kérdéseket és fokozatos segítséget kap, kész megoldást nem.
+  text: A feladatból megnyitva csak a vezetett tanulás érhető el. Az oldalsó Gemini-panel el van rejtve, és azon a lapon nem lehet új chatet indítani. A diák rávezető kérdéseket és fokozatos segítséget kap, kész megoldást nem.
 - name: Mit lát a tanár utána
   text: AI-jal készített összefoglalót a beszélgetésekről osztály- és diákszinten, és elolvashatja az egyes diákok teljes beszélgetését is.
 - name: ChromeOS
@@ -42,4 +42,4 @@ A Google szerint elakadásnál matematikai és természettudományos feladatokba
 - **Rendszergazdai beállítás kell hozzá.** Ha az iskolában nincs bekapcsolva a Gemini a tanároknak és a diákoknak, a funkció nem jelenik meg.
 - **Az összefoglaló nem osztályzat.** Az AI által írt áttekintés jó kiindulópont, de a diák tudását te ítéled meg.
 
-Ha az iskolátok nem használ Classroomot, hasonló rávezető beszélgetést bármelyik csevegő AI-jal el lehet érni: a [házi feladat megértése](/promptok/hazi-feladat-megertese/) prompt kifejezetten azt kéri, hogy az AI ne oldja meg a feladatot a diák helyett.
+Ha az iskolátok nem használ Classroomot, hasonló rávezető beszélgetést bármelyik chat AI-jal el lehet érni: a [házi feladat megértése](/promptok/hazi-feladat-megertese/) prompt kifejezetten azt kéri, hogy az AI ne oldja meg a feladatot a diák helyett.

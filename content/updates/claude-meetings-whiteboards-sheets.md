@@ -42,4 +42,4 @@ Az igazi újdonság az időzítés. Eddig a megbeszélés után kezdődött a mu
 
 ## Meetings nélkül is megy
 
-A lényeg nem a hívásba beülő résztvevő, hanem az, hogy a megbeszélésből azonnal teendő legyen. Ezt bármelyik csevegővel eléred: másold be a nyers jegyzetet vagy az átiratot, és futtasd rajta a [meeting jegyzetből teendők](/promptok/meeting-jegyzetbol-teendok/) promptot. A heti összefoglalóhoz a [heti státuszjelentés](/promptok/heti-statuszjelentes/) ad kész szerkezetet.
+A lényeg nem a hívásba beülő résztvevő, hanem az, hogy a megbeszélésből azonnal teendő legyen. Ezt bármelyik chattel eléred: másold be a nyers jegyzetet vagy az átiratot, és futtasd rajta a [meeting jegyzetből teendők](/promptok/meeting-jegyzetbol-teendok/) promptot. A heti összefoglalóhoz a [heti státuszjelentés](/promptok/heti-statuszjelentes/) ad kész szerkezetet.

@@ -63,6 +63,6 @@ pitfalls:
   - "Képernyőfotón és naplóban maradhat személyes adat, jelszó vagy kártyaszám. Csatolás előtt takard ki."
   - "A modell nem látja a rendszert: amit nem írtál le, azt ne hagyd, hogy kitöltse helyetted."
 follow_ups:
-  - "Rövidítsd le három sorra, csevegőüzenetnek."
+  - "Rövidítsd le három sorra, chatüzenetnek."
   - "Írd át úgy, hogy egy ügyfélszolgálatos is megértse."
 core_fields: ["TAPASZTALAT", "LÉPÉSEK"]

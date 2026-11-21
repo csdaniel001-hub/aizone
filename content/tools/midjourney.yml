@@ -6,6 +6,6 @@ order: 4
 site: https://www.midjourney.com/
 open_url: "https://www.midjourney.com/"
 intro: |
-  A Midjourney angol nyelvű leírásból adja a legjobb eredményt. A promptoldalon ezért válts az **English** változatra a prompt fölötti kapcsolóval, és a mezőket is angolul töltsd ki; ha bizonytalan vagy egy kifejezésben, fordíttasd le egy csevegő AI-jal.
+  A Midjourney angol nyelvű leírásból adja a legjobb eredményt. A promptoldalon ezért válts az **English** változatra a prompt fölötti kapcsolóval, és a mezőket is angolul töltsd ki; ha bizonytalan vagy egy kifejezésben, fordíttasd le egy chat AI-jal.
 
   A **Megnyitás: Midjourney** gomb a vágólapra másolja a kész promptot, és megnyitja az oldalt. A képarányt a prompt végére írt `--ar` kapcsolóval adhatod meg, például `--ar 4:5` álló poszthoz vagy `--ar 16:9` borítóképhez. A verziók gyakran változnak; az aktuális lehetőségekről az [AI hírek](/ai-ujdonsagok/) között írunk.

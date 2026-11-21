@@ -1,5 +1,5 @@
 ---
-title: "Mit ne írj be egy AI-csevegőbe? Adatvédelem a gyakorlatban"
+title: "Mit ne írj be egy AI-chatbe? Adatvédelem a gyakorlatban"
 seo_title: "Mit ne írj be az AI-ba? Adatvédelmi útmutató"
 summary: "Jelszó, ügyféladat, lelet, szerződés: mi az, amit jobb kihagyni az AI-nak írt kérésből, és hogyan kérhetsz segítséget érzékeny adatok nélkül?"
 date: "2026-11-15"
@@ -8,7 +8,7 @@ minutes: 3
 order: 6
 related: [hivatalos-level-kozertheten, sajat-szoveg-javitasa, havi-koltsegvetes-atnezese]
 ---
-Az AI-csevegőbe beírt szöveg nem marad a gépeden: a szolgáltató szerverére kerül, ott feldolgozzák, és a beállításoktól függően tárolhatják vagy a modellek fejlesztéséhez is felhasználhatják. Ez nem ok a pánikra, de arra igen, hogy tudatosan dönts arról, mit írsz be.
+Az AI-chatbe beírt szöveg nem marad a gépeden: a szolgáltató szerverére kerül, ott feldolgozzák, és a beállításoktól függően tárolhatják vagy a modellek fejlesztéséhez is felhasználhatják. Ez nem ok a pánikra, de arra igen, hogy tudatosan dönts arról, mit írsz be.
 
 Jó ökölszabály: **csak azt írd be, amit egy külső tanácsadónak is elküldenél e-mailben.**
 
@@ -42,7 +42,7 @@ A nagy szolgáltatóknál többnyire te döntheted el néhány dologról:
 
 - felhasználhatják-e a beszélgetéseidet a modellek fejlesztéséhez;
 - megőrzik-e az előzményeket;
-- emlékezzen-e a csevegő rád a beszélgetések között.
+- emlékezzen-e a chat rád a beszélgetések között.
 
 Ezek a lehetőségek szolgáltatónként és előfizetésenként eltérnek, és időről időre változnak, ezért érdemes a saját fiókod adatvédelmi beállításaiban megnézni, mi az alapértelmezés. Az üzleti előfizetések jellemzően szigorúbb adatkezelést ígérnek, mint az ingyenes változatok; ezt a szerződésben vagy a szolgáltató leírásában ellenőrizd.
 

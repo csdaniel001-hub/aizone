@@ -64,7 +64,7 @@ why: |
   Az SQL-nél a lekérdezés gyakran lefut, csak rossz számot ad. Ezért kéri a prompt előre a feltételezéseket, a tipikus hibákat és egy ellenőrző lekérdezést. A csak olvasó megkötés biztonsági háló: egy elgépelt törlés éles adatbázison nem visszavonható.
 pitfalls:
   - "Éles adatbázison csak olvasási joggal futtasd, és ha lehet, előbb egy másolaton."
-  - "Valódi ügyféladatot ne másolj be a csevegőbe; a táblák és oszlopok neve elég."
+  - "Valódi ügyféladatot ne másolj be a chatbe; a táblák és oszlopok neve elég."
 follow_ups:
   - "Bontsd ugyanezt havi szintre."
   - "Írd át úgy, hogy csak az 5 legnagyobb város jelenjen meg."

@@ -9,7 +9,7 @@ availability: "Wallet-kapcsolat: csak az Egyesült Államokban, weben, Androidon
 related: [havi-koltsegvetes-atnezese, heti-menu-es-bevasarlolista, tablazat-elso-elemzese]
 features:
   - name: Kérdés a saját tranzakcióidból
-    text: "A csevegésben a @Google Wallet címkével hívod be. A Gemini a valódi költéseidből válaszol, például arra, mire ment el a pénz egy időszakban."
+    text: "A chatben a @Google Wallet címkével hívod be. A Gemini a valódi költéseidből válaszol, például arra, mire ment el a pénz egy időszakban."
   - name: Diagramok a beszélgetésben
     text: "A beszámolók szerint pénzmozgásról, havi keretről és az ismétlődő terhelésekről ábra is készül, külön költségkövető alkalmazás nélkül."
   - name: Bankszámla is beköthető, de nem kötelező

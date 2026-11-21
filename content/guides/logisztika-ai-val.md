@@ -15,7 +15,7 @@ Ez az útmutató egy kis- vagy közepes webshop, nagykereskedés vagy raktár ti
 
 ## Mielőtt elkezded: hogyan adj adatot az AI-nak?
 
-- **Táblázatot tölts fel, ne másolj be szöveget.** A nagy csevegők (ChatGPT, Claude, Gemini) a feltöltött Excel- vagy CSV-fájlt kódot futtatva elemzik. Ez sokkal megbízhatóbb, mintha fejben számolnának.
+- **Táblázatot tölts fel, ne másolj be szöveget.** A nagy chatbotok (ChatGPT, Claude, Gemini) a feltöltött Excel- vagy CSV-fájlt kódot futtatva elemzik. Ez sokkal megbízhatóbb, mintha fejben számolnának.
 - **Kérd, hogy számoljon, ne becsüljön.** Írd bele: „számolj kóddal, és mutasd meg a képletet”. Így ellenőrizni tudod.
 - **Vedd ki a személyes adatokat.** A vevők nevére, címére, telefonszámára egy készletelemzéshez nincs szükség.
 - **Egy mondatban írd le az oszlopokat.** Mit jelent a „menny.”, milyen mértékegységben, melyik időszakra.
@@ -124,7 +124,7 @@ Nehezebb, elmérgesedett esetekben a [nehéz ügyfélhelyzet kommunikációja](/
 
 ## 7. Útvonaltervezés: mire jó, mire nem?
 
-A csevegő AI-k néhány címre tudnak észszerű kiszállítási sorrendet javasolni, de a valódi túratervezéshez (időablakok, járműkapacitás, a sofőrök munkaideje, valós forgalom) erre szakosodott szoftver kell. Az AI-t itt ne magára a tervezésre használd, hanem arra, hogy összehasonlítsd az ilyen szoftvereket, megírd a követelménylistát, vagy elemezd a kiszállítási adatokat (átlagos kézbesítési idő körzetenként, a sikertelen kézbesítések aránya).
+Az AI-chatbotok néhány címre tudnak észszerű kiszállítási sorrendet javasolni, de a valódi túratervezéshez (időablakok, járműkapacitás, a sofőrök munkaideje, valós forgalom) erre szakosodott szoftver kell. Az AI-t itt ne magára a tervezésre használd, hanem arra, hogy összehasonlítsd az ilyen szoftvereket, megírd a követelménylistát, vagy elemezd a kiszállítási adatokat (átlagos kézbesítési idő körzetenként, a sikertelen kézbesítések aránya).
 
 ## 8. Ellenőrizd, mielőtt döntesz
 

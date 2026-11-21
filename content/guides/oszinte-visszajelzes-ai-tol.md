@@ -1,14 +1,14 @@
 ---
 title: "Őszinte visszajelzés az AI-tól: így kérd, hogy ne csak dicsérjen"
 seo_title: "Őszinte visszajelzés AI-tól: így ne csak dicsérjen"
-summary: "Az AI-csevegők hajlamosak megdicsérni, amit mutatsz nekik. Öt módszer, amellyel valódi kritikát kapsz a szövegedre, tervedre vagy ötletedre."
+summary: "Az AI-chatbotok hajlamosak megdicsérni, amit mutatsz nekik. Öt módszer, amellyel valódi kritikát kapsz a szövegedre, tervedre vagy ötletedre."
 date: "2026-11-21"
 updated: "2026-11-21"
 minutes: 5
 order: 46
 related: [sajat-szoveg-javitasa, velemenycikk-ervei-stresszteszt, visszajelzes-sajat-esszere]
 ---
-Ha megmutatsz egy szöveget egy AI-csevegőnek, és megkérdezed, jó-e, gyakran ezt hallod: „Ez egy nagyon erős, jól felépített szöveg!” Utána jön néhány apró javaslat. Ez kellemes, de keveset ér. A modellek hajlamosak egyetérteni a felhasználóval és dicsérni a munkáját. A fejlesztők dolgoznak ennek csökkentésén, de a jelenség nem tűnt el.
+Ha megmutatsz egy szöveget egy AI-chatnek, és megkérdezed, jó-e, gyakran ezt hallod: „Ez egy nagyon erős, jól felépített szöveg!” Utána jön néhány apró javaslat. Ez kellemes, de keveset ér. A modellek hajlamosak egyetérteni a felhasználóval és dicsérni a munkáját. A fejlesztők dolgoznak ennek csökkentésén, de a jelenség nem tűnt el.
 
 A jó hír, hogy a kérdés megfogalmazásán sok múlik. Az alábbi öt módszerrel a dicséret helyett használható, konkrét kritikát kaphatsz.
 

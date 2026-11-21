@@ -11,7 +11,7 @@ related: [nehez-ugyfelhelyzet-kommunikacioja, velemenykeres-elegedett-ugyfeltol,
 ---
 A fotósok jó része két okból tart az AI-tól: elveszi-e a munkát, és meghamisítja-e a képet. Ez az útmutató egyikről sem szól. Arról szól, hogyan veheti le az AI a fotózás körüli munka nagy részét, a megrendelés értelmezésétől az ügyfélkommunikáción és a kulcsszavakon át az árazásig, hogy több időd maradjon fotózni.
 
-A képszerkesztő programok saját AI-funkciói (zajszűrés, maszkolás, válogatás) gyorsan változnak, ezért itt nem egy-egy program gombjairól lesz szó, hanem olyan munkafolyamatról, amely bármelyik csevegő AI-jal (ChatGPT, Claude, Gemini) működik.
+A képszerkesztő programok saját AI-funkciói (zajszűrés, maszkolás, válogatás) gyorsan változnak, ezért itt nem egy-egy program gombjairól lesz szó, hanem olyan munkafolyamatról, amely bármelyik chat AI-jal (ChatGPT, Claude, Gemini) működik.
 
 ## 1. A megrendelésből képlista
 
@@ -31,7 +31,7 @@ A felhasználás helye nemcsak technikai kérdés: a felhasználási díj is fü
 
 ## 2. Képkritika: második vélemény a válogatáshoz
 
-A képeket is értelmező csevegők meg tudnak nézni egy feltöltött fotót, és érdemi visszajelzést adnak a kompozícióról, a fényről, az élességről és a színekről. Egy tapasztalt fotós szemét nem helyettesítik, de két helyzetben különösen hasznosak: ha egyedül dolgozol, és nincs kitől véleményt kérni, és ha egy sorozatból kell kiválasztani a legerősebb képeket.
+A képeket is értelmező chatbotok meg tudnak nézni egy feltöltött fotót, és érdemi visszajelzést adnak a kompozícióról, a fényről, az élességről és a színekről. Egy tapasztalt fotós szemét nem helyettesítik, de két helyzetben különösen hasznosak: ha egyedül dolgozol, és nincs kitől véleményt kérni, és ha egy sorozatból kell kiválasztani a legerősebb képeket.
 
 ```prompt
 Fotós vagyok, ezt a képet [CÉL, PÉLDÁUL PORTFÓLIÓBA VAGY ÜGYFÉLNEK] szánom. Adj őszinte, szakmai kritikát, felesleges dicséret nélkül.

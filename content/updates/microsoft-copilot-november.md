@@ -3,7 +3,7 @@ title: "Rendet tesz a táblázatokban és új kezdőképernyőt kap a Copilot"
 seo_title: "Microsoft Copilot újdonságok: 2026. november"
 date: "2026-11-04"
 vendor: Microsoft
-summary: "A Copilot novemberi frissítése az Excelben rendbe teszi a rendetlen táblázatot, a csevegésben újrahasználható készségeket hoz, a Teams pedig leirat mentése nélkül is összefoglal."
+summary: "A Copilot novemberi frissítése az Excelben rendbe teszi a rendetlen táblázatot, a chatben újrahasználható készségeket hoz, a Teams pedig leirat mentése nélkül is összefoglal."
 availability: "Microsoft 365 Copilot előfizetéssel, fokozatos bevezetésben. A Microsoft szerint a dátumok tájékoztató jellegűek; az Autopilot csak a korai hozzáférésű Frontier programban érhető el."
 related: [adattisztitasi-terv, excel-keplet-magyar-excelre, prezentacio-vazlata]
 features:
@@ -11,8 +11,8 @@ features:
     text: "Megkeresi az ismétlődő sorokat, a következetlen formázást és a rossz adattípusokat, majd javítást javasol. A módosításokat te hagyod jóvá, egyesével átnézve."
   - name: Élő kimutatás és könyvelési készségek
     text: "Az Excel új interaktív felülete élő diagramokat és kulcsszámokat mutat. A pénzügyi csapatok egyeztetéshez és naplótételekhez kapnak készségeket, minden változás látható és visszavonható."
-  - name: Új kezdőképernyő, készségek a csevegésben
-    text: "A Copilot kezdőlapján egymás mellé kerül a csevegés és a Cowork, a hosszabb feladatokat végző munkamód. Az ismétlődő feladat készségként elmenthető és újra meghívható."
+  - name: Új kezdőképernyő, készségek a chatben
+    text: "A Copilot kezdőlapján egymás mellé kerül a chat és a Cowork, a hosszabb feladatokat végző munkamód. Az ismétlődő feladat készségként elmenthető és újra meghívható."
   - name: Teams-összefoglaló leirat nélkül
     text: "A szervező Copilot-licenccel akkor is kap AI-összefoglalót a megbeszélésről, ha a leiratot nem mentik el."
   - name: Szebb diák, márkakészlet
@@ -27,7 +27,7 @@ sources:
   - title: "What's new in Copilot Cowork (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
 ---
-Rendbe teszi a rendetlen táblázatot az Excelben a Microsoft Copilot novemberi frissítése. A csevegés újrahasználható készségeket kap, a Teams pedig a leirat mentése nélkül is összefoglalja a megbeszélést.
+Rendbe teszi a rendetlen táblázatot az Excelben a Microsoft Copilot novemberi frissítése. A chat újrahasználható készségeket kap, a Teams pedig a leirat mentése nélkül is összefoglalja a megbeszélést.
 
 ## Mi változik a munkában?
 
@@ -41,7 +41,7 @@ A lista hosszú, a hétköznapokban kettő számít igazán.
 
 ## Copilot nélkül is megoldható
 
-Az adattisztítás logikája bármelyik csevegővel követhető. Az [adattisztítási terv](/promptok/adattisztitasi-terv/) prompt lépésekre bontja a munkát, a képletekhez pedig az [Excel-képlet magyar Excelre](/promptok/excel-keplet-magyar-excelre/) ad magyar függvényneveket. Arról, hogyan kérj jó képletet, külön útmutatónk van: [Excel-képlet kérése AI-tól](/utmutatok/excel-keplet-kerese-ai-tol/).
+Az adattisztítás logikája bármelyik chattel követhető. Az [adattisztítási terv](/promptok/adattisztitasi-terv/) prompt lépésekre bontja a munkát, a képletekhez pedig az [Excel-képlet magyar Excelre](/promptok/excel-keplet-magyar-excelre/) ad magyar függvényneveket. Arról, hogyan kérj jó képletet, külön útmutatónk van: [Excel-képlet kérése AI-tól](/utmutatok/excel-keplet-kerese-ai-tol/).
 
 ## Érdemes követni: Autopilot
 

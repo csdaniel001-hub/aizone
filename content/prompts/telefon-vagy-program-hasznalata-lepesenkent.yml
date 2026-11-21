@@ -72,7 +72,7 @@ why: |
   A gombok leírása (szín, hely, rajz) azért fontos, mert a kezdő nem ismeri az ikonok nevét; a „megosztás ikon” semmit nem mond, a „három pötty vonallal összekötve” igen.
 pitfalls:
   - "A modell nem látja a képernyődet, és a készülékek különböznek. Ha valami máshol van, írd le, mit látsz."
-  - "Jelszót, PIN-kódot, bankkártyaszámot soha ne írj be a csevegésbe, akkor se, ha úgy tűnik, kell a segítséghez."
+  - "Jelszót, PIN-kódot, bankkártyaszámot soha ne írj be a chatbe, akkor se, ha úgy tűnik, kell a segítséghez."
   - "Fizetéssel, banki alkalmazással kapcsolatos lépéseknél kérj segítséget olyantól, akiben megbízol."
 tool_tips:
   - tool: ChatGPT és Gemini hangmóddal

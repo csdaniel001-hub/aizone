@@ -52,13 +52,13 @@ const FAQ = {
     ['Google Táblázatokkal is működik?', 'Igen, és minden olyan táblázattal, amelyből sorokat lehet másolni, illetve pontosvesszővel vagy vesszővel elválasztott CSV-szöveggel is.'],
   ],
   'magyarosito': [
-    ['Mit csinál a Magyarosító?', 'Megkeresi az AI-jal írt magyar szövegben a gépies és fordításízű fordulatokat, például a „fontos megjegyezni, hogy” vagy a „lehetővé teszi, hogy” szerkezetet, mindegyikhez javaslatot ad, és a biztonságosan javítható hibákat (sablonos bevezetők, csevegős zárások, írásjelek, dátum- és számformátum) automatikusan ki is javítja.'],
+    ['Mit csinál a Magyarosító?', 'Megkeresi az AI-jal írt magyar szövegben a gépies és fordításízű fordulatokat, például a „fontos megjegyezni, hogy” vagy a „lehetővé teszi, hogy” szerkezetet, mindegyikhez javaslatot ad, és a biztonságosan javítható hibákat (sablonos bevezetők, chatbotos zárások, írásjelek, dátum- és számformátum) automatikusan ki is javítja.'],
     ['Megmondja, hogy egy szöveget AI írt-e?', 'Nem. Ez stílusjavító, nem AI-detektor. Ember is ír ilyen fordulatokat, és jól utasított AI is ír természetes szöveget, ezért az eszköz eredménye nem bizonyíték semmire.'],
     ['Elküldi valahova a szövegemet?', 'Nem. Az ellenőrzés a böngésződben fut, a szöveg nem megy fel szerverre.'],
     ['Mit jelent a természetességi mutató?', 'A talált fordulatok súlyát méri a szöveg hosszához. 100 azt jelenti, hogy nem talált jellemző gépies fordulatot. A tartalmat, a tényeket és a helyesírást nem ellenőrzi.'],
   ],
   'szoveg-tisztito': [
-    ['Miért van tele csillaggal a ChatGPT-ből kimásolt szöveg?', 'Az AI-k a választ markdown jelöléssel írják: a csillag félkövért, a kettőskereszt címsort jelent. A csevegőablak ezt formázva mutatja, de bemásoláskor sokszor a jelek maradnak meg.'],
+    ['Miért van tele csillaggal a ChatGPT-ből kimásolt szöveg?', 'Az AI-k a választ markdown jelöléssel írják: a csillag félkövért, a kettőskereszt címsort jelent. A chatablak ezt formázva mutatja, de bemásoláskor sokszor a jelek maradnak meg.'],
     ['Hogyan másoljam a ChatGPT válaszát Wordbe formázva?', 'Illeszd be a szöveget a tisztítóba, válaszd a formázott módot, és másold ki. Wordbe és e-mailbe így valódi félkövér, címsor, lista és táblázat kerül.'],
     ['Claude- és Gemini-szöveggel is működik?', 'Igen, minden olyan szöveggel, amely markdown jelölést használ, akár a Claude, a Gemini, a Copilot vagy más AI válaszából másoltad.'],
     ['Elküldi valahova a szövegemet?', 'Nem. A tisztítás a böngésződben történik, a szöveg nem megy fel szerverre.'],
@@ -70,7 +70,7 @@ const FAQ = {
   ],
   'logo-prompt': [
     ['Kész logót kapok az eszközzel?', 'Nem, kész képgeneráló promptot kapsz, amelyből a ChatGPT, a Gemini vagy a Midjourney logóötleteket rajzol. A végleges logót érdemes vektorosan újrarajzoltatni egy grafikussal vagy szerkesztőben.'],
-    ['Melyik AI-jal készítsek logót?', 'Ötleteléshez bármelyik képgenerátor jó. Ha szöveg is van a logóban, a csevegőbe épített generátorok (ChatGPT, Gemini) általában pontosabban írják ki a betűket.'],
+    ['Melyik AI-jal készítsek logót?', 'Ötleteléshez bármelyik képgenerátor jó. Ha szöveg is van a logóban, a chatbe épített generátorok (ChatGPT, Gemini) általában pontosabban írják ki a betűket.'],
     ['Levédethetem az AI-jal készült logót?', 'A pusztán AI-jal generált kép szerzői jogi védelme bizonytalan, és véletlenül hasonlíthat létező logóra. Védjegybejelentés előtt kérj szakértői tanácsot. Ez nem jogi tanács.'],
   ],
   'szinpaletta': [
@@ -88,7 +88,7 @@ const FAQ = {
   ],
   'prompt-epito': [
     ['Mitől lesz jó egy ChatGPT prompt?', 'Attól, hogy benne van a feladat, a háttér (kinek, mire kell), a kért forma és a hangnem. A prompt építő ezeket kérdezi végig, és kész szöveget rak össze belőlük.'],
-    ['Claude-hoz és Geminihez is jó a prompt?', 'Igen, a felépítés minden nagy csevegő AI-nál működik.'],
+    ['Claude-hoz és Geminihez is jó a prompt?', 'Igen, a felépítés minden nagy AI-chatnél működik.'],
     ['Ingyenes?', 'Igen, regisztráció nélkül használhatod, és semmit nem tárolunk abból, amit beírsz.'],
   ],
   'prompt-ellenorzo': [

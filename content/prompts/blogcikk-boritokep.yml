@@ -67,7 +67,7 @@ why: |
   A bal oldali üres terület a cím helye, amit utólag, szerkesztőben teszel rá.
 pitfalls:
 - Ne kérj feliratot a képre. A képgenerálók magyar ékezetes szöveggel különösen gyengék.
-- "Ha nincs vizuális ötleted, előbb kérj ötöt egy csevegő AI-tól a cikk címe alapján, és válaszd ki a legkevésbé magától értetődőt."
+- "Ha nincs vizuális ötleted, előbb kérj ötöt egy chat AI-tól a cikk címe alapján, és válaszd ki a legkevésbé magától értetődőt."
 tool_tips:
 - tool: Midjourney
   tip: "Midjourney-hez válts az angol változatra a prompt fölötti kapcsolóval, és a mezőket angolul töltsd ki. A képarány kapcsolója (--ar) a Képbeállításokban választott értékkel magától a prompt végére kerül."

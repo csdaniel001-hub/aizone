@@ -24,7 +24,7 @@ permalink: "{{ w.url }}"
   <nav class="flow-rail" aria-label="A lépések áttekintése">
     {% for s in w.steps %}<a href="#lepes-{{ loop.index }}" data-wf-rail="{{ loop.index }}"><b>{{ loop.index }}</b>{{ s.phase }}</a>{% endfor %}
   </nav>
-  <div class="prose"><p>Nyiss egy új beszélgetést a kedvenc AI-csevegődben. Az első lépésnél másold be a promptot, és írd utána a saját helyzetedet. A további lépéseket ugyanabban a beszélgetésben küldd el, a válasz után, így a modell az előzőekre épít. A jegyzeteidet és a pipákat csak ez a böngésző tárolja.</p></div>
+  <div class="prose"><p>Nyiss egy új beszélgetést a kedvenc AI-chatedben. Az első lépésnél másold be a promptot, és írd utána a saját helyzetedet. A további lépéseket ugyanabban a beszélgetésben küldd el, a válasz után, így a modell az előzőekre épít. A jegyzeteidet és a pipákat csak ez a böngésző tárolja.</p></div>
   <ol class="steps">
     {% for s in w.steps %}
     <li id="lepes-{{ loop.index }}" data-wf-step="{{ loop.index }}">

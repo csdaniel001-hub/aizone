@@ -39,7 +39,7 @@ Az Ask Maps a Google Térképbe épített, Gemini-alapú kérdezős kereső. Edd
 
 ## Mire képes az útitervező?
 
-Egy mondatnyi kérésből teljes programot rak össze: melyik nap hová menj, milyen sorrendben, és mire figyelj az egyes megállóknál. A terv a csevegési előzményekben megmarad, később újra megnyitható, és indulás után is átírható. Ez a karácsonyi vásárlós napoktól a többnapos autós kirándulásokig sok mindenre jó lehet.
+Egy mondatnyi kérésből teljes programot rak össze: melyik nap hová menj, milyen sorrendben, és mire figyelj az egyes megállóknál. A terv a chatelőzményekben megmarad, később újra megnyitható, és indulás után is átírható. Ez a karácsonyi vásárlós napoktól a többnapos autós kirándulásokig sok mindenre jó lehet.
 
 ## Mire figyelj?
 

@@ -16,7 +16,7 @@ features:
 - name: Mit csinál
   text: Leírod a feladatot, a Gemini pedig maga kattint, gépel, menükben navigál és űrlapokat tölt ki a Mac programjaiban, a helyi fájljaidban és weboldalakon.
 - name: Háttérablakban dolgozik
-  text: A munka egy elkülönített háttérablakban fut, amelyet a csevegésben élő előnézetként követhetsz. A saját képernyőd és egered közben szabad marad.
+  text: A munka egy elkülönített háttérablakban fut, amelyet a chatben élő előnézetként követhetsz. A saját képernyőd és egered közben szabad marad.
 - name: Te döntesz
   text: Te választod ki, mely programokhoz férhet hozzá, bármikor megállíthatod, a fontos lépések előtt pedig jóváhagyást kér.
 - name: Feltételek
@@ -37,7 +37,7 @@ A beszámolók szerint a funkciót a promptba írt „@Computer use” paranccsa
 
 ## Hogyan dolgozik?
 
-Sok hasonló eszköz átveszi az egeret, így amíg dolgozik, a gépet nem tudod használni. A Gemini ehelyett egy elkülönített háttérablakban fut, amelyet a csevegésben előnézetként követhetsz, közben pedig a saját munkádat végezheted. A cég szerint te választod ki, mely programokhoz nyúlhat, bármikor megállíthatod, és a fontos lépések előtt rákérdez.
+Sok hasonló eszköz átveszi az egeret, így amíg dolgozik, a gépet nem tudod használni. A Gemini ehelyett egy elkülönített háttérablakban fut, amelyet a chatben előnézetként követhetsz, közben pedig a saját munkádat végezheted. A cég szerint te választod ki, mely programokhoz nyúlhat, bármikor megállíthatod, és a fontos lépések előtt rákérdez.
 
 ## Magyarországon még nem érhető el
 

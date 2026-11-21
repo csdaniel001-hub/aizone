@@ -45,4 +45,4 @@ Az AI-tól ne kérj étrendet. Ha viszont már kaptál egyet dietetikustól vagy
 
 - Ez nem egészségügyi tanácsadás. Fájdalom, szokatlan tünet vagy sérülés esetén állj meg, és fordulj orvoshoz.
 - Az AI által javasolt súlyok, távok és tempók kiindulópontok. A saját érzeted mindig felülírja őket.
-- Egészségügyi adatot (betegséget, gyógyszert, leletet) ne írj be egy AI-csevegőbe edzéstervezéshez; nincs rá szükség.
+- Egészségügyi adatot (betegséget, gyógyszert, leletet) ne írj be egy AI-chatbe edzéstervezéshez; nincs rá szükség.

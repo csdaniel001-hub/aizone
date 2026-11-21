@@ -8,7 +8,7 @@ minutes: 3
 order: 1
 related: [kenyes-email-megirasa, heti-statuszjelentes, dontes-ket-lehetoseg-kozott]
 ---
-A prompt az az utasítás, amelyet egy AI-csevegőnek adsz. A minősége nagyrészt eldönti, mit kapsz vissza. Ha valaha kaptál már semmitmondó, bárkire ráillő választ, az szinte mindig azért történt, mert a kérésből hiányzott valami, amit egy embernek is elmondtál volna.
+A prompt az az utasítás, amelyet egy AI-chatnek adsz. A minősége nagyrészt eldönti, mit kapsz vissza. Ha valaha kaptál már semmitmondó, bárkire ráillő választ, az szinte mindig azért történt, mert a kérésből hiányzott valami, amit egy embernek is elmondtál volna.
 
 Érdemes úgy gondolni a modellre, mint egy nagyon felkészült új kollégára, aki ma kezdett: sokat tud a világról, de semmit rólad, a cégedről vagy a helyzetről. Amit nem mondasz el neki, azt kitalálja, méghozzá a legátlagosabb módon.
 

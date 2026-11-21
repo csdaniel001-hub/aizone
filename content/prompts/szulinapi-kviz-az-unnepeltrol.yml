@@ -79,7 +79,7 @@ pitfalls:
 - 'A rossz válaszokat a modell találja ki: olvasd át, nincs-e köztük olyan, ami igaz, vagy ami az ünnepeltnek rosszul esne.'
 - A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
 - 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
-- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+- Ha a chat megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
 follow_ups:
 - Adj hozzá egy „ki tudta a legtöbbet” ranglistát, ahová a játékosok beírhatják a nevüket és a pontjukat.
 - Készíts belőle búcsúztató változatot egy kollégának, munkahelyi kérdésekkel.

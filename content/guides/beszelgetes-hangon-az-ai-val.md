@@ -8,7 +8,7 @@ minutes: 8
 order: 20
 related: [fizetesemeles-kerese, nehez-beszelgetes-elokeszitese, targyalas-elokeszitese, nehez-visszajelzes-elokeszitese]
 ---
-Egy nehéz beszélgetést leírva mindenki jól megold. Hangosan kimondva derül ki, hol akadsz el, hol kezdesz magyarázkodni, és melyik kérdésnél fagysz le. A nagy AI-csevegők mobilalkalmazásában hangon is lehet beszélgetni, mint egy telefonhívásban, és erre a feladatra ez sokkal többet ér, mint a gépelés: az AI eljátssza a másik felet, annyiszor, ahányszor kell.
+Egy nehéz beszélgetést leírva mindenki jól megold. Hangosan kimondva derül ki, hol akadsz el, hol kezdesz magyarázkodni, és melyik kérdésnél fagysz le. A nagy AI-chatbotok mobilalkalmazásában hangon is lehet beszélgetni, mint egy telefonhívásban, és erre a feladatra ez sokkal többet ér, mint a gépelés: az AI eljátssza a másik felet, annyiszor, ahányszor kell.
 
 Az alábbiakban egy fizetésemelési beszélgetésen megyünk végig, de ugyanígy működik egy kényes visszajelzés, egy szolgáltatóval folytatott vita vagy egy kellemetlen családi beszélgetés is.
 
@@ -111,7 +111,7 @@ Három kör általában elég. Utána már nem a beszélgetést tanulod, hanem a
 
 ## Mire figyelj?
 
-- **A hangodat is feldolgozzák.** Nézd meg az alkalmazás adatvédelmi beállításaiban, mentik-e a hangfelvételeket, és kikapcsolható-e. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **A hangodat is feldolgozzák.** Nézd meg az alkalmazás adatvédelmi beállításaiban, mentik-e a hangfelvételeket, és kikapcsolható-e. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **Kollégák nevét, céges számokat ne mondd be.** A gyakorláshoz elég annyi, hogy „a vezetőm” vagy „egy kolléga”.
 - **Kérd ki az őszinte visszajelzést.** Alapból a legtöbb modell kedves és dicsérő. Ha fejlődni szeretnél, kérd, hogy a gyenge pontokat mondja meg, idézetekkel.
 - **Vezetés közben ne gyakorolj.** Egy nehéz beszélgetés begyakorlása több figyelmet köt le, mint egy telefonhívás.

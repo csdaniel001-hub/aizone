@@ -29,32 +29,32 @@ prompt: |
   Számot ne kerekíts félrevezetően, és ne számolj olyat, ami nincs az adatban. A százalékos változásnál mindig add meg az alapot is.
 example_input:
   - field: ADATOK
-    value: "Ügyfélszolgálati megkeresések száma havonta, csatornánként, 2026. január-szeptember (telefon, e-mail, csevegés): a telefon 1 900-ról 1 150-re csökkent, az e-mail 2 100 körül maradt, a csevegés 400-ról 1 700-ra nőtt"
+    value: "Ügyfélszolgálati megkeresések száma havonta, csatornánként, 2026. január-szeptember (telefon, e-mail, chat): a telefon 1 900-ról 1 150-re csökkent, az e-mail 2 100 körül maradt, a chat 400-ról 1 700-ra nőtt"
   - field: FORRÁS
     value: "A jegykezelő rendszer exportja"
   - field: KÖZÖNSÉG ÉS DÖNTÉS
-    value: "Cégvezetés; arról döntenek, bővítsük-e a csevegős csapatot"
+    value: "Cégvezetés; arról döntenek, bővítsük-e a chates csapatot"
   - field: SAJÁT ÉRTELMEZÉSEM
-    value: "A csevegés átveszi a telefon helyét"
+    value: "A chat átveszi a telefon helyét"
 example_tool: Claude
 example_output: |
-  **Ellenőrzés:** az összes megkeresés januárban 4 400, szeptemberben 4 950, vagyis nem csak átrendeződés történt, hanem 12,5%-os növekedés is. Kérdés: a csevegést mikor vezettétek be vagy tettétek ki a főoldalra? Ha év közben, az magyarázza az ugrást.
+  **Ellenőrzés:** az összes megkeresés januárban 4 400, szeptemberben 4 950, vagyis nem csak átrendeződés történt, hanem 12,5%-os növekedés is. Kérdés: a chatet mikor vezettétek be vagy tettétek ki a főoldalra? Ha év közben, az magyarázza az ugrást.
 
   **Három állítás**
-  1. **„A csevegés kilenc hónap alatt négyszeresére nőtt, 400-ról 1 700-ra.”** *Egyértelmű.*
-  2. **„Szeptemberben már több megkeresés jött csevegésen, mint telefonon (1 700 a 1 150 ellen).”** *Egyértelmű,* és a döntéshez ez a leghasznosabb.
-  3. **„A csevegés a telefont váltja ki, nem az e-mailt.”** *Valószínű:* a telefon 750-nel csökkent, a csevegés 1 300-zal nőtt, az e-mail nem változott. A különbség (550) új megkeresés.
+  1. **„A chat kilenc hónap alatt négyszeresére nőtt, 400-ról 1 700-ra.”** *Egyértelmű.*
+  2. **„Szeptemberben már több megkeresés jött chaten, mint telefonon (1 700 a 1 150 ellen).”** *Egyértelmű,* és a döntéshez ez a leghasznosabb.
+  3. **„A chat a telefont váltja ki, nem az e-mailt.”** *Valószínű:* a telefon 750-nel csökkent, a chat 1 300-zal nőtt, az e-mail nem változott. A különbség (550) új megkeresés.
 
-  **Amit nem állíthatsz:** hogy az ügyfelek *elégedettebbek* a csevegéssel, vagy hogy a csevegés *olcsóbb*. Erről ebben az adatban nincs semmi.
+  **Amit nem állíthatsz:** hogy az ügyfelek *elégedettebbek* a chattel, vagy hogy a chat *olcsóbb*. Erről ebben az adatban nincs semmi.
 
   **A 2. állítás diája**
-  - **Cím:** Szeptemberben a csevegés megelőzte a telefont: 1 700 megkeresés a 1 150 ellen
+  - **Cím:** Szeptemberben a chat megelőzte a telefont: 1 700 megkeresés a 1 150 ellen
   - **Diagram:** vonaldiagram három vonallal, kilenc hónapra. A lényeg a két vonal kereszteződése, ezt oszlopdiagram nem mutatná meg.
-  - **Kiemelés:** a csevegés a céges színnel, a telefon sötétszürkével, az e-mail halványszürkével. A kereszteződésnél kis felirat a hónappal.
+  - **Kiemelés:** a chat a céges színnel, a telefon sötétszürkével, az e-mail halványszürkével. A kereszteződésnél kis felirat a hónappal.
   - **Lábjegyzet:** Forrás: jegykezelő rendszer, 2026. január-szeptember.
-  - **Amit mondasz:** „Nyáron megfordult az arány: ma többen írnak nekünk csevegésben, mint ahányan telefonálnak, a csapat beosztása viszont még a januári állapotot követi.”
+  - **Amit mondasz:** „Nyáron megfordult az arány: ma többen írnak nekünk chatben, mint ahányan telefonálnak, a csapat beosztása viszont még a januári állapotot követi.”
 
-  **Az első kérdés, amit kapsz:** „Mennyi idő egy csevegés a telefonhoz képest?” Ezt hozd magaddal.
+  **Az első kérdés, amit kapsz:** „Mennyi idő egy chat a telefonhoz képest?” Ezt hozd magaddal.
 why: |
   Az adatdia leggyakoribb hibája, hogy a táblázatot mutatja meg, és a közönségre bízza a következtetést. A prompt megfordítja: előbb az állítás, aztán a diagram, amely azt az egy állítást láthatóvá teszi.
 

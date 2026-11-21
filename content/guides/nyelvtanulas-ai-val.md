@@ -8,7 +8,7 @@ minutes: 6
 order: 45
 related: [nyelvgyakorlas-beszelgetopartnerrel, angol-gyakorlas-sajat-hibakbol, nyelvtani-szabaly-sajat-peldakkal]
 ---
-A nyelvtanulásban két dolog hiányzik a legtöbbeknek: elég beszédgyakorlás, és valaki, aki türelmesen kijavítja a hibáikat. Az AI-csevegők pont ebben erősek. Bármikor elérhetők, nem unják meg, ha ugyanazt harmadszor kérdezed, és nem érzed magad kínosan, ha hibázol előttük.
+A nyelvtanulásban két dolog hiányzik a legtöbbeknek: elég beszédgyakorlás, és valaki, aki türelmesen kijavítja a hibáikat. Az AI-chatbotok pont ebben erősek. Bármikor elérhetők, nem unják meg, ha ugyanazt harmadszor kérdezed, és nem érzed magad kínosan, ha hibázol előttük.
 
 Van egy csapda is. Ha az AI-t fordítónak használod, nem tanulsz, csak gyorsabban kapod meg a kész szöveget. Az alábbi öt módszer arra épül, hogy te dolgozz, az AI pedig gyakorlótárs és javító legyen.
 
@@ -81,4 +81,4 @@ Kérdezz így: „Mi a különbség a *borrow* és a *lend* között? Adj két-k
 
 ## Napi tizenöt perc
 
-A nyelvtanulásban a rendszeresség többet ér, mint a hosszú, ritka alkalmak. Egy egyszerű napi rutin: öt perc beszélgetés egy helyzetről, öt perc a javítások átnézése, öt perc a hibalista gyakorlása. Ehhez nem kell tankönyv, csak egy csevegő és egy jegyzet, ahová a hibáidat gyűjtöd.
+A nyelvtanulásban a rendszeresség többet ér, mint a hosszú, ritka alkalmak. Egy egyszerű napi rutin: öt perc beszélgetés egy helyzetről, öt perc a javítások átnézése, öt perc a hibalista gyakorlása. Ehhez nem kell tankönyv, csak egy chat és egy jegyzet, ahová a hibáidat gyűjtöd.

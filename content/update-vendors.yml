@@ -6,7 +6,7 @@ vendors:
     description: "Mi változott a ChatGPT-ben? Új modellek, képgenerálás, vásárlás és üzleti funkciók röviden, magyarul, forrásokkal és gyakorlati tanácsokkal."
     tool: chatgpt
     intro: |
-      Az OpenAI a ChatGPT fejlesztője, és jellemzően hetente több kisebb-nagyobb változást ad ki. Ezek közül azokat gyűjtjük ide, amelyek a mindennapi használatot érintik: mit tud az új képgeneráló, hol jelenik meg a vásárlás a csevegésben, és mit kezdhet ezzel egy magyar vállalkozás.
+      Az OpenAI a ChatGPT fejlesztője, és jellemzően hetente több kisebb-nagyobb változást ad ki. Ezek közül azokat gyűjtjük ide, amelyek a mindennapi használatot érintik: mit tud az új képgeneráló, hol jelenik meg a vásárlás a chatben, és mit kezdhet ezzel egy magyar vállalkozás.
 
       Sok funkció először az Egyesült Államokban indul. Minden bejegyzésnél külön jelezzük, kinek érhető el, és azt is, ha Magyarországról még nem próbálható ki.
   - slug: google

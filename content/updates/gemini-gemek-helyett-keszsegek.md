@@ -37,6 +37,6 @@ A hír forrása a 9to5Google szeptemberi beszámolója a Gemini felületén megj
 
 ## Miért jó irány?
 
-A Gem egy külön „szereplő” volt, amihez át kellett váltani. A készség inkább szerszám: az adott beszélgetésbe hívod be, akár többet egymás mellé. Ugyanebbe az irányba ment a Microsoft is, a [Copilot novemberi frissítése](/ai-ujdonsagok/microsoft-copilot-november/) szintén újrahasználható készségeket hozott a csevegésbe.
+A Gem egy külön „szereplő” volt, amihez át kellett váltani. A készség inkább szerszám: az adott beszélgetésbe hívod be, akár többet egymás mellé. Ugyanebbe az irányba ment a Microsoft is, a [Copilot novemberi frissítése](/ai-ujdonsagok/microsoft-copilot-november/) szintén újrahasználható készségeket hozott a chatbe.
 
 A készség valójában egy elmentett, jól megírt prompt. Ha még nincs sajátod, a [promptkönyvtár](/promptok/) bármelyik darabja jó alap: töltsd ki a mezőket a saját helyzetedre, és a kész szöveget mentsd el készségként. Hogy mitől működik egy ilyen utasítás, azt a [Hogyan írj jó promptot?](/utmutatok/jo-prompt-irasa/) útmutató mutatja meg.

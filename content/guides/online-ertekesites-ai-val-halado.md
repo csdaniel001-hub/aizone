@@ -128,7 +128,7 @@ Itt az értékesítési pipeline-unk exportja: [TÁBLÁZAT].
 Ha valamilyen következtetéshez kevés az adat, mondd ki.
 ```
 
-A számításokat lehetőleg úgy kérd, hogy az AI kódot futtatva számoljon, ne fejben. A nagy csevegők többsége erre képes, ha táblázatot töltesz fel. Részletesebb sablont az [értékesítési csővezeték elemzése CRM-exportból](/promptok/ertekesitesi-csovezetek-elemzese/) prompt ad.
+A számításokat lehetőleg úgy kérd, hogy az AI kódot futtatva számoljon, ne fejben. A nagy chatbotok többsége erre képes, ha táblázatot töltesz fel. Részletesebb sablont az [értékesítési csővezeték elemzése CRM-exportból](/promptok/ertekesitesi-csovezetek-elemzese/) prompt ad.
 
 ## 8. Adatvédelem: ami nem való promptba
 

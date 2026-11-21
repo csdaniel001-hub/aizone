@@ -8,13 +8,13 @@ minutes: 4
 order: 14
 related: [esti-mese-a-gyerekednek, hazi-feladat-megertese, gyerekdal-mondoka-nevre]
 ---
-A gyerekek előbb-utóbb találkoznak az AI-csevegőkkel: az iskolában, a barátoknál vagy a szülő telefonján. A tiltás ritkán működik, a magára hagyás pedig kockázatos. A legtöbbet az segít, ha együtt használjátok, és közben megbeszéltek néhány egyszerű szabályt.
+A gyerekek előbb-utóbb találkoznak az AI-chatbotokkal: az iskolában, a barátoknál vagy a szülő telefonján. A tiltás ritkán működik, a magára hagyás pedig kockázatos. A legtöbbet az segít, ha együtt használjátok, és közben megbeszéltek néhány egyszerű szabályt.
 
 Ez az útmutató szülőknek és nagyszülőknek szól. Nem kell hozzá technikai tudás.
 
 ## Előbb nézd meg a korhatárt
 
-A csevegők felhasználási feltételei korhatárt szabnak; a legtöbb szolgáltatás 13 év alatt nem használható, 18 év alatt pedig szülői beleegyezést kér. A pontos szabály szolgáltatónként eltér, és változhat is, ezért az adott alkalmazás saját feltételeiben nézd meg. Kisgyereknél a legegyszerűbb megoldás, hogy a te fiókodból, melletted ülve használjátok.
+A chatbotok felhasználási feltételei korhatárt szabnak; a legtöbb szolgáltatás 13 év alatt nem használható, 18 év alatt pedig szülői beleegyezést kér. A pontos szabály szolgáltatónként eltér, és változhat is, ezért az adott alkalmazás saját feltételeiben nézd meg. Kisgyereknél a legegyszerűbb megoldás, hogy a te fiókodból, melletted ülve használjátok.
 
 ## Mire jó otthon?
 
@@ -30,13 +30,13 @@ A csevegők felhasználási feltételei korhatárt szabnak; a legtöbb szolgált
 
 **2. Az AI tévedhet.** Magabiztosan mond olyat is, ami nem igaz. Játsszatok vele: kérdezzetek olyat, amire tudjátok a választ, és nézzétek meg, eltalálja-e.
 
-**3. Titkokat és adatokat nem írunk be.** Teljes név, lakcím, iskola, telefonszám, fénykép és jelszó nem kerül a csevegőbe. Ez a szabály a felnőttekre is igaz.
+**3. Titkokat és adatokat nem írunk be.** Teljes név, lakcím, iskola, telefonszám, fénykép és jelszó nem kerül a chatbe. Ez a szabály a felnőttekre is igaz.
 
 **4. Ha valami furcsa vagy ijesztő, szólj.** A gyerek tudja, hogy nem kap büntetést, ha megmutatja, mit látott. Ez a legfontosabb szabály mind közül.
 
 ## Mire figyelj szülőként?
 
-- **Ne a csevegő vigasztaljon.** Ha a gyerek a gondjait kezdi megbeszélni az AI-jal, az jelzés: beszélgetni szeretne. Erre egy ember kell.
+- **Ne a chat vigasztaljon.** Ha a gyerek a gondjait kezdi megbeszélni az AI-jal, az jelzés: beszélgetni szeretne. Erre egy ember kell.
 - **A házi feladat az övé legyen.** Ha a kész fogalmazást az AI írja, a gyerek pont azt nem gyakorolja, amiért a feladatot kapta.
 - **Nézd meg a beállításokat.** Több szolgáltatás kínál szülői felügyeletet vagy kiskorúaknak szánt módot. Érdemes megnézni, mit tud az, amelyet használtok.
 - **A képernyőidő itt is képernyőidő.** Az AI-jal töltött idő sem helyettesíti a játékot és a mozgást.

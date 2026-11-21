@@ -86,7 +86,7 @@ Előfordul, hogy egy fogalmat ötször is elolvasol, és mégsem érted. Az AI e
 
 Az utolsó mondat a lényeg. Ha minden választ azonnal megkapsz, könnyen azt hiszed, hogy egyedül is tudnád. A [fogalom magyarázata három szinten](/promptok/fogalom-magyarazat-harom-szinten/) prompt ennek kidolgozott változata, a [Feynman-módszer](/promptok/feynman-modszer/) pedig megfordítja a szerepeket: te magyarázol, az AI kérdez.
 
-A ChatGPT-ben van erre külön tanulási mód is (Study mode), amely kérdésekkel és fokozatos rávezetéssel dolgozik. A fenti prompt bármelyik csevegőben hasonló hatást ad.
+A ChatGPT-ben van erre külön tanulási mód is (Study mode), amely kérdésekkel és fokozatos rávezetéssel dolgozik. A fenti prompt bármelyik chatben hasonló hatást ad.
 
 ## 5. Készíts tanulókártyákat
 

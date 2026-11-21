@@ -8,7 +8,7 @@ minutes: 3
 order: 9
 related: [oneletrajz-nullarol, oneletrajz-allashirdetesre-szabva, allashirdetes-elemzese]
 ---
-Az önéletrajz megírása azért nehéz, mert magadról kell eredményekben gondolkodnod, és a legtöbben ezt nem szoktuk meg. Egy AI-csevegő ebben jó társ: kérdez, rendszerez, megfogalmaz. Egy dolgot viszont nem tud: nem ismeri az életedet. Ha ezt nem veszed figyelembe, szép, de üres vagy éppen valótlan szöveget kapsz.
+Az önéletrajz megírása azért nehéz, mert magadról kell eredményekben gondolkodnod, és a legtöbben ezt nem szoktuk meg. Egy AI-chat ebben jó társ: kérdez, rendszerez, megfogalmaz. Egy dolgot viszont nem tud: nem ismeri az életedet. Ha ezt nem veszed figyelembe, szép, de üres vagy éppen valótlan szöveget kapsz.
 
 ## 1. lépés: gyűjtsd össze a nyersanyagot
 
@@ -54,4 +54,4 @@ A modellek szeretnek szépíteni. Egy „részt vettem a projektben” könnyen 
 
 ## És a formázás?
 
-A csevegő szöveget ad, nem kész dokumentumot. A szöveget másold be egy egyszerű, egyhasábos sablonba. A díszes, többoszlopos elrendezéseket a nagyobb cégek jelentkezéskezelő rendszerei nehezebben olvassák be, ezért a letisztult forma a biztosabb választás.
+A chat szöveget ad, nem kész dokumentumot. A szöveget másold be egy egyszerű, egyhasábos sablonba. A díszes, többoszlopos elrendezéseket a nagyobb cégek jelentkezéskezelő rendszerei nehezebben olvassák be, ezért a letisztult forma a biztosabb választás.

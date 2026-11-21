@@ -100,7 +100,7 @@ Ha ugyanannak a címzettnek a korábbi leveleiből kiderül, hogyan írtok egym�
 
 ## Tanítsd meg a saját hangodra
 
-Ha sokat levelezel AI-jal, egyszer érdemes leíratni vele a saját stílusodat. Ezt utána minden kérés mellé bemásolhatod, vagy beírhatod a csevegőd állandó utasításai közé.
+Ha sokat levelezel AI-jal, egyszer érdemes leíratni vele a saját stílusodat. Ezt utána minden kérés mellé bemásolhatod, vagy beírhatod a chat állandó utasításai közé.
 
 ```prompt
 Itt van három e-mail, amit én írtam, és elégedett vagyok velük:
@@ -139,7 +139,7 @@ Fél perc, és megóv a kínos helyzetektől:
 
 ## Mire figyelj?
 
-- **Bizalmas adat maradjon a céges eszközben.** Ügyféladatot, belső számokat csak olyan AI-ba írj, amelyet a munkahelyed engedélyez. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Bizalmas adat maradjon a céges eszközben.** Ügyféladatot, belső számokat csak olyan AI-ba írj, amelyet a munkahelyed engedélyez. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **Ne küldd el olvasatlanul.** A levél a te neveddel megy ki, akkor is, ha az AI írta.
 - **A tények tőled jönnek.** Ha valamit nem adtál meg, az AI kitalálja. A jó kérés legfontosabb része a pontos tényanyag.
 - **Ismétlődő válaszokra készíts sablont.** Ha naponta ugyanazt a tíz kérdést kapod, a [válaszsablonok gyakori kérdésekre](/promptok/valaszsablonok-gyakori-kerdesekre/) prompttal egyszer elkészítheted őket.

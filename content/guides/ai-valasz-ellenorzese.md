@@ -8,7 +8,7 @@ minutes: 3
 order: 5
 related: [hosszu-dokumentum-osszefoglalasa, hivatalos-level-kozertheten, szakdolgozat-vazlat]
 ---
-Az AI-csevegők egyik legfurcsább tulajdonsága, hogy a téves állítást ugyanolyan gördülékenyen és magabiztosan írják le, mint a helyeset. Ezt nevezik hallucinációnak: a modell olyan adatot, idézetet vagy forrást közöl, amely hihetően hangzik, de nem létezik vagy nem igaz.
+Az AI-chatbotok egyik legfurcsább tulajdonsága, hogy a téves állítást ugyanolyan gördülékenyen és magabiztosan írják le, mint a helyeset. Ezt nevezik hallucinációnak: a modell olyan adatot, idézetet vagy forrást közöl, amely hihetően hangzik, de nem létezik vagy nem igaz.
 
 Ez nem ritka üzemzavar, hanem a működésből következik. A modell nem adatbázisból keres, hanem a legvalószínűbb folytatást írja meg. Ha nincs meg a tudása valamiről, a „valószínűnek hangzó” szöveg akkor is megszületik.
 

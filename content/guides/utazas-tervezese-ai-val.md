@@ -119,7 +119,7 @@ Mivel a terv a beszélgetés elején ott van, a lista már tudni fogja, hogy kel
 
 ## A helyszínen
 
-Utazás közben is hasznos, ha a telefonodon kéznél van a csevegő:
+Utazás közben is hasznos, ha a telefonodon kéznél van a chat:
 
 - **Étlap, tábla, felirat:** fotózd le, és kérd, hogy fordítsa le, és mondja meg, mi az az étel, amit nem ismersz. Ételallergiánál viszont ne erre hagyatkozz, hanem kérdezd meg a pincért.
 - **Néhány mondat helyi nyelven:** „Hogyan kérek udvariasan asztalt négy főre németül? Írd le kiejtéssel is, magyar betűkkel.”
@@ -127,7 +127,7 @@ Utazás közben is hasznos, ha a telefonodon kéznél van a csevegő:
 
 ## Mire figyelj?
 
-- **Ne add meg az útleveled számát és a foglalási kódokat.** Az útitervhez nincs rájuk szükség. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Ne add meg az útleveled számát és a foglalási kódokat.** Az útitervhez nincs rájuk szükség. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **Számot ne fogadj el ellenőrzés nélkül.** Jegyár, nyitvatartás, menetrend: ezeket mindig a hivatalos oldalon nézd meg. Az ellenőrzésről az [AI válaszának ellenőrzése](/utmutatok/ai-valasz-ellenorzese/) útmutató szól bővebben.
 - **A hét napja számít.** Vasárnapi boltzár, hétfői múzeumi szünnap, ünnepnap: írd bele a kérésbe, melyik napra tervezel, és kérd, hogy erre figyeljen.
 - **Hagyj levegőt a tervben.** Egy túlzsúfolt útiterv a gyerekekkel töltött hétvége ellensége. Inkább egy programmal kevesebb, mint egy hisztivel több.

@@ -44,7 +44,7 @@ Az oldal kényelmi funkciói a böngésződ helyi tárolóját használják. Eze
 
 Ezek nem sütik: a böngésző egyetlen kérésnél sem küldi el őket a szervernek. Bármikor törölheted őket a böngésződ beállításaiban a webhelyadatok törlésével. Közös vagy nyilvános gépen ne hagyj a mezőkben személyes adatot.
 
-**Megosztás.** A prompt oldalán a megosztás alapból olyan linket ad, amelyben a beírt szöveged nincs benne, csak a beállítások (például a nyelv vagy a képarány). Ha kifejezetten a kitöltött változatot osztod meg, a beírt szöveg a link # jel utáni részébe kerül. Ezt a részt a böngésző nem küldi el a szervernek, így a tárhelyszolgáltató naplójába sem kerül be. A link viszont maga tartalmazza a szöveget: bárki elolvashatja, akihez eljut, és megmarad ott, ahová beilleszted (csevegés, e-mail). Bizalmas adatot, ügyfélnevet vagy jelszót ezért ne ossz meg így.
+**Megosztás.** A prompt oldalán a megosztás alapból olyan linket ad, amelyben a beírt szöveged nincs benne, csak a beállítások (például a nyelv vagy a képarány). Ha kifejezetten a kitöltött változatot osztod meg, a beírt szöveg a link # jel utáni részébe kerül. Ezt a részt a böngésző nem küldi el a szervernek, így a tárhelyszolgáltató naplójába sem kerül be. A link viszont maga tartalmazza a szöveget: bárki elolvashatja, akihez eljut, és megmarad ott, ahová beilleszted (chat, e-mail). Bizalmas adatot, ügyfélnevet vagy jelszót ezért ne ossz meg így.
 
 ### 3. Levelezés
 
@@ -105,7 +105,7 @@ Az átadástól kezdve az adott szolgáltató saját adatkezelési szabályai é
 - [OpenAI (ChatGPT)](https://openai.com/policies/privacy-policy/)
 - [Anthropic (Claude)](https://www.anthropic.com/legal/privacy)
 - [Google (Gemini)](https://policies.google.com/privacy?hl=hu)
- Ezért azt javasoljuk, hogy a mezőkbe ne írj jelszót, azonosítót, egészségügyi adatot vagy mások személyes adatait. Erről bővebben a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutatóban olvashatsz.
+ Ezért azt javasoljuk, hogy a mezőkbe ne írj jelszót, azonosítót, egészségügyi adatot vagy mások személyes adatait. Erről bővebben a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutatóban olvashatsz.
 
 ## Amit nem teszünk
 

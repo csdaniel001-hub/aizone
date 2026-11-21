@@ -86,7 +86,7 @@ Nagyon hosszú vagy rossz minőségű dokumentumnál előfordul, hogy a modell c
 
 ## Kié a dokumentum?
 
-Mielőtt bármit feltöltesz, gondold végig, szabad-e. A saját bérleti szerződésed a tiéd. Egy ügyfél szerződése, egy belső céges anyag vagy mások személyes adatait tartalmazó irat viszont nem. Ha kétséges, töröld belőle a neveket, címeket és azonosítókat, vagy kérdezd meg, megoszthatod-e. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+Mielőtt bármit feltöltesz, gondold végig, szabad-e. A saját bérleti szerződésed a tiéd. Egy ügyfél szerződése, egy belső céges anyag vagy mások személyes adatait tartalmazó irat viszont nem. Ha kétséges, töröld belőle a neveket, címeket és azonosítókat, vagy kérdezd meg, megoszthatod-e. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 
 Kész kérések: a [hosszú dokumentum összefoglalása](/promptok/hosszu-dokumentum-osszefoglalasa/) és a [szerződés vagy ÁSZF közérthetően](/promptok/szerzodes-ertelmezese-kozerthetoen/) prompt már idézetet és hiánylistát is kér, lakáskeresésnél pedig az [albérlet megtekintésére](/promptok/alberlet-megtekintese-kerdesek/) írt kérdéslista jön jól.
 

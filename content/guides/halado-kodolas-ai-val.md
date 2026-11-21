@@ -11,7 +11,7 @@ related: [funkcio-specifikacio-kodolas-elott, szabalyfajl-a-kodolo-ai-nak, kodat
 ---
 Egy egyszerű függvényt ma bármelyik AI megír. A gond akkor kezdődik, amikor egy régóta fejlesztett kódbázisban kell dolgozni, ahol van kialakult szerkezet, vannak szokások, régi döntések és rejtett mellékhatások. Ilyenkor a kódoló agent (Claude Code, Codex, Cursor vagy egy hasonló eszköz) hajlamos magabiztosan átírni valamit, amit nem értett meg, és a módosítás, amely elsőre jónak tűnt, elbukik a kódátnézésen.
 
-Ez az útmutató annak szól, aki már használ AI-t kódoláshoz, és azt szeretné, hogy az eredmény elsőre elfogadható legyen. A módszer nem függ az eszköztől: ugyanúgy működik terminálban futó agenttel, fejlesztőkörnyezetbe épített asszisztenssel vagy egy egyszerű csevegőablakkal.
+Ez az útmutató annak szól, aki már használ AI-t kódoláshoz, és azt szeretné, hogy az eredmény elsőre elfogadható legyen. A módszer nem függ az eszköztől: ugyanúgy működik terminálban futó agenttel, fejlesztőkörnyezetbe épített asszisztenssel vagy egy egyszerű chatablakkal.
 
 ## 1. Az alapelv: kis lépések, ellenőrizhető eredmény
 

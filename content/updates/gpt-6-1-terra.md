@@ -34,7 +34,7 @@ Kiadta a GPT-6.1 Terrát október 26-án az OpenAI. A középkategóriás modell
 
 Az OpenAI modelljei három méretben jönnek, a Terra a középső. A legtöbb hétköznapi és irodai feladatra ez a kategória való: elég okos, és közben gyors. Az újdonság lényege, hogy a modell jobban „lát”: képernyőképet, űrlapot, rajzot pontosabban értelmez, és agentként megbízhatóbban kattint végig egy folyamatot.
 
-Fizető ChatGPT-felhasználóként a Work felületen találkozhatsz vele. Ha csak csevegsz és nem bízol rá többlépéses feladatot, a különbséget alig fogod érezni.
+Fizető ChatGPT-felhasználóként a Work felületen találkozhatsz vele. Ha csak chatelsz és nem bízol rá többlépéses feladatot, a különbséget alig fogod érezni.
 
 ## Miért számít az ár, ha nem vagy fejlesztő?
 

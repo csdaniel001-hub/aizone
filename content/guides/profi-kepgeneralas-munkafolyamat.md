@@ -56,12 +56,12 @@ Az eszközök gyorsan változnak, ezért itt nem verziószámokat, hanem erőss�
 
 | Eszköztípus | Példák | Mire a legjobb? |
 |---|---|---|
-| Csevegőbe épített képgenerátor | ChatGPT, Gemini | beszélgetős finomítás, meglévő kép átszerkesztése lépésenként, szövegértés |
+| Chatbe épített képgenerátor | ChatGPT, Gemini | beszélgetős finomítás, meglévő kép átszerkesztése lépésenként, szövegértés |
 | Esztétikára hangolt generátor | Midjourney | hangulatos, stílusos képek, sok változat gyorsan |
 | Szerkesztőprogramba épített AI | Adobe Firefly, Photoshop, Canva | meglévő fotó kiegészítése, háttércsere, retus, kész sablonba illesztés |
 | Nyílt, helyben futtatható modellek | különféle nyílt modellek | teljes kontroll, nagy mennyiség, de technikai tudást igényel |
 
-A gyakorlatban a profik ritkán használnak egyetlen eszközt. Tipikus út: az alapképet egy generátor adja, a javításokat a csevegőben kérik lépésenként, a végső simítás (szöveg, színkorrekció, méretre vágás) pedig szerkesztőprogramban történik.
+A gyakorlatban a profik ritkán használnak egyetlen eszközt. Tipikus út: az alapképet egy generátor adja, a javításokat a chatben kérik lépésenként, a végső simítás (szöveg, színkorrekció, méretre vágás) pedig szerkesztőprogramban történik.
 
 ## 5. A prompt profi sorrendben
 

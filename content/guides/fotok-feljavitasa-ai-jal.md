@@ -20,7 +20,7 @@ Kétféle eszközt fogsz találni, és mást csinálnak.
 | | **Klasszikus javítás** | **Generatív újrarajzolás** |
 |---|---|---|
 | Mit csinál | Fényt, színt, zajt, élességet állít a meglévő pixeleken | Egy új képet készít, amely hasonlít az eredetire |
-| Hol találod | Telefon galériaalkalmazása, fotószerkesztő programok „automatikus javítás”, „zajcsökkentés” funkciói | Képet szerkesztő csevegők (például ChatGPT, Gemini), „felskálázó” és „restauráló” oldalak |
+| Hol találod | Telefon galériaalkalmazása, fotószerkesztő programok „automatikus javítás”, „zajcsökkentés” funkciói | Képet szerkesztő chatbotok (például ChatGPT, Gemini), „felskálázó” és „restauráló” oldalak |
 | Erőssége | Hű marad az eredetihez | Nagyon látványos, a hiányzó részt is pótolja |
 | Kockázata | Kisebb a hatás | Megváltozhat az arc, a kéz, a felirat, a háttér apró részlete |
 
@@ -48,7 +48,7 @@ Egyszerre egy-két hibára koncentrálj. Ha mindent egyszerre kérsz, az eredmé
 
 ## 3. Kérd meg úgy, hogy hű maradjon
 
-Ha képet szerkesztő csevegőt használsz, a kérés elejére írd le, mi nem változhat. Ez a mondat a legfontosabb az egész kérésben:
+Ha képet szerkesztő chatet használsz, a kérés elejére írd le, mi nem változhat. Ez a mondat a legfontosabb az egész kérésben:
 
 > Javítsd fel ezt a fotót, de hűen az eredetihez. Ne változtass az arcokon, az arckifejezéseken, a testtartáson, a ruhákon és a háttér tárgyain. Ne adj hozzá semmit, ami nincs a képen, és ne vegyél el semmit.
 >

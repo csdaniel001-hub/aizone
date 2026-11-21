@@ -46,4 +46,4 @@ A hangos beszélgetés ott erős, ahol a gépelés lassít: nyelvgyakorlásnál,
 
 ## Mire figyelj?
 
-A hangos válasz meggyőzőbbnek hat, mint az írott, pedig ugyanúgy tévedhet. Számot, dátumot, nevet ne fogadj el hallás után; kérd el írásban is, és ellenőrizd. A beszélgetésbe se mondj be olyat, amit le sem írnál: jelszót, bankkártyaadatot, mások személyes adatait. Erről a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató ad listát.
+A hangos válasz meggyőzőbbnek hat, mint az írott, pedig ugyanúgy tévedhet. Számot, dátumot, nevet ne fogadj el hallás után; kérd el írásban is, és ellenőrizd. A beszélgetésbe se mondj be olyat, amit le sem írnál: jelszót, bankkártyaadatot, mások személyes adatait. Erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató ad listát.

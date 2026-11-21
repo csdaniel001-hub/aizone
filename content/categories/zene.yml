@@ -7,7 +7,7 @@ image: /assets/topics/zene.png
 order: 0.6
 group: kreativ
 intro: |
-  A Suno két dologból csinál dalt: egy rövid stílusleírásból és egy dalszövegből. Ha a stílus homályos, sablonos zene lesz belőle; ha a szöveg sorai túl hosszúak, az énekes hadarni fog. Az itt található promptokat nem a Sunóba kell beírni, hanem egy csevegőbe (ChatGPT, Claude, Gemini): az megírja neked a stílusleírást és a szöveget, amit aztán bemásolsz a Suno megfelelő mezőjébe.
+  A Suno két dologból csinál dalt: egy rövid stílusleírásból és egy dalszövegből. Ha a stílus homályos, sablonos zene lesz belőle; ha a szöveg sorai túl hosszúak, az énekes hadarni fog. Az itt található promptokat nem a Sunóba kell beírni, hanem egy chatbe (ChatGPT, Claude, Gemini): az megírja neked a stílusleírást és a szöveget, amit aztán bemásolsz a Suno megfelelő mezőjébe.
 
   Ha csak egy kész stílus kell, amit azonnal beilleszthetsz a Sunóba, a [Kész Suno-promptok](/suno-promptok/) oldalon másolható stílusokat találsz, kitöltés nélkül.
 

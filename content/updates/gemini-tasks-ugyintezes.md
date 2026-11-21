@@ -8,7 +8,7 @@ summary: "A Gemini appban ingyen elérhető lett a Tasks mód: a Gemini 4 Hydrog
 availability: "Ingyenes az Egyesült Államokban, Japánban, Koreában, Kanadában, Ausztráliában és Indiában. Magyarországot és Európát a bejelentés nem említi, a nyelvi támogatásról sem ír. Egyes funkciók, például az SMS-ben küldött feladat, csak amerikai telefonszámmal működnek."
 related: [panaszlevel-szolgaltatonak, rezsi-csokkentesi-terv-telre, havi-koltsegvetes-atnezese]
 features:
-  - name: Csevegés helyett feladat
+  - name: Chat helyett feladat
     text: "A Gemini kezdőképernyőjén egy kapcsolóval lehet váltani a Chat és a Task mód között. Task módban a Gemini nem válaszol, hanem végigviszi a kérést: oldalakat nyit meg, űrlapot tölt ki, alkalmazásokat használ."
   - name: Telefonhívás
     text: "A Google példájában a Gemini egyszerre két szervizt hívott fel időpontért, majd a szabad időpontot beírta a Google Naptárba. A hívás elején közli, hogy mesterséges intelligencia telefonál, a vállalkozások pedig kérhetik, hogy ne keresse őket."
@@ -40,4 +40,4 @@ A Google hat országot nevezett meg az ingyenes bevezetéshez, a fejlettebb funk
 
 ## Addig is megoldható
 
-A számlaelemzést ma is elvégezheted bármelyik csevegővel, ha bemásolod az adatokat. A [havi költségvetés átnézése](/promptok/havi-koltsegvetes-atnezese/) és a [téli rezsicsökkentési terv](/promptok/rezsi-csokkentesi-terv-telre/) prompt ehhez kész kiindulást ad. Ha a szolgáltatónál kell reklamálnod, a [panaszlevél](/promptok/panaszlevel-szolgaltatonak/) prompttal megírhatod a levelet, az elküldésről pedig te döntesz.
+A számlaelemzést ma is elvégezheted bármelyik chattel, ha bemásolod az adatokat. A [havi költségvetés átnézése](/promptok/havi-koltsegvetes-atnezese/) és a [téli rezsicsökkentési terv](/promptok/rezsi-csokkentesi-terv-telre/) prompt ehhez kész kiindulást ad. Ha a szolgáltatónál kell reklamálnod, a [panaszlevél](/promptok/panaszlevel-szolgaltatonak/) prompttal megírhatod a levelet, az elküldésről pedig te döntesz.

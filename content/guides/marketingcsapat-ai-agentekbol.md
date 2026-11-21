@@ -18,9 +18,9 @@ Ha ezt elfogadod, a nyereség óriási. Egy kis cégnél vagy egyszemélyes vál
 
 Az „agent” szót sokféle dologra használják, ezért érdemes három szintet megkülönböztetni:
 
-1. **Szerepre szabott asszisztens.** Egy csevegő állandó utasításokkal és háttéranyaggal, amely mindig ugyanazt a szerepet tölti be. Ilyen a ChatGPT-ben egy projekt vagy egy egyedi GPT, a Claude-ban egy projekt vagy egy skill, a Geminiben egy Gem. Ez a legegyszerűbb, és a haszon nagy része már itt megvan.
+1. **Szerepre szabott asszisztens.** Egy chat állandó utasításokkal és háttéranyaggal, amely mindig ugyanazt a szerepet tölti be. Ilyen a ChatGPT-ben egy projekt vagy egy egyedi GPT, a Claude-ban egy projekt vagy egy skill, a Geminiben egy Gem. Ez a legegyszerűbb, és a haszon nagy része már itt megvan.
 2. **Eszközt használó agent.** Böngészik, fájlokat olvas, dokumentumot készít, és összeköthető más alkalmazásokkal. Ilyen a ChatGPT agent módja, a Claude a csatlakoztatott alkalmazásokkal, vagy a Gemini kísérleti agentje.
-3. **Ütemezett folyamat.** Egy feladat, amely magától lefut megadott időben, például hétfő reggel. Mindhárom nagy csevegőben van ilyen a fizetős csomagokban: a ChatGPT-ben és a Claude-ban ütemezett feladatnak, a Geminiben ütemezett műveletnek hívják.
+3. **Ütemezett folyamat.** Egy feladat, amely magától lefut megadott időben, például hétfő reggel. Mindhárom nagy chatben van ilyen a fizetős csomagokban: a ChatGPT-ben és a Claude-ban ütemezett feladatnak, a Geminiben ütemezett műveletnek hívják.
 
 A nevek és a pontos funkciók gyorsan változnak, és csomagonként eltérnek. Indulj az első szinttel: ha az működik, jöhet a többi.
 
@@ -76,7 +76,7 @@ Nem kell mind a hét szerep. Egy kis cégnél a szövegíró és a lektor már �
 
 ### Miért nem elég egyetlen beszélgetés?
 
-Mert egy beszélgetésben minden összekeveredik. Ha ugyanabban a csevegésben kutatsz, stratégiát gyártasz, szöveget íratsz és ellenőriztetsz, a modell egy idő után elfelejti a korábbi utasításokat, és a saját munkáját fogja jónak találni. A külön szerep külön utasítást és tiszta lapot jelent.
+Mert egy beszélgetésben minden összekeveredik. Ha ugyanabban a chatben kutatsz, stratégiát gyártasz, szöveget íratsz és ellenőriztetsz, a modell egy idő után elfelejti a korábbi utasításokat, és a saját munkáját fogja jónak találni. A külön szerep külön utasítást és tiszta lapot jelent.
 
 Ez a lektornál a legfontosabb. A lektor ne lássa, hogyan született a szöveg, csak a kész anyagot és a márkakönyvet. Így nem a szövegíró gondolatmenetét követi, hanem úgy olvas, mint a vevőd.
 
@@ -207,9 +207,9 @@ A szerepek utasításait tartsd rendben egy helyen, verzióval, hogy lásd, mi v
 
 ## Mire figyelj?
 
-- **Vásárlói adat ne kerüljön a csevegőbe név szerint.** Értékelést, levelet, CRM-exportot csak név, e-mail-cím és telefonszám nélkül másolj be, és nézd meg a céges fiók adatkezelési beállításait. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Vásárlói adat ne kerüljön a chatbe név szerint.** Értékelést, levelet, CRM-exportot csak név, e-mail-cím és telefonszám nélkül másolj be, és nézd meg a céges fiók adatkezelési beállításait. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **A reklámállításokért te felelsz, nem az AI.** Ha egy hirdetés valótlant vagy félrevezetőt állít, azért a cég felel. Ezért kell a bizonyítható állítások listája és a lektor.
-- **Az AI-tartalom jelölése.** Az EU AI-rendeletének átláthatósági szabályai 2026. augusztus 2. óta alkalmazandók: ha valósághűnek tűnő képet vagy videót készítesz AI-jal, vagy egy AI-csevegő beszél az ügyfeleiddel, azt jelezni kell. A hirdetési platformoknak is vannak saját jelölési szabályaik. A képekről az [AI-képek a marketingben](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/) útmutató szól. Ez nem jogi tanácsadás, konkrét esetben kérdezz meg szakembert.
+- **Az AI-tartalom jelölése.** Az EU AI-rendeletének átláthatósági szabályai 2026. augusztus 2. óta alkalmazandók: ha valósághűnek tűnő képet vagy videót készítesz AI-jal, vagy egy AI-chat beszél az ügyfeleiddel, azt jelezni kell. A hirdetési platformoknak is vannak saját jelölési szabályaik. A képekről az [AI-képek a marketingben](/utmutatok/ai-kepek-a-marketingben-jogok-jeloles/) útmutató szól. Ez nem jogi tanácsadás, konkrét esetben kérdezz meg szakembert.
 - **Hirdetési fiókhoz és jelszóhoz ne adj hozzáférést.** Az agent ne tudjon pénzt költeni. A beállítást te végezd el a kész terv alapján.
 - **A márkakönyv élő dokumentum.** Ha változik egy ár vagy egy szabály, egy helyen írd át, és minden agent azt fogja használni.
 - **Kicsiben kezdd.** Szövegíró és lektor, egy kampányon. Ha működik, jöhet a kutató, aztán a többi.

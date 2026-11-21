@@ -10,9 +10,9 @@ related: [kenyes-email-megirasa, tablazat-elso-elemzese, filmes-jelenet]
 ---
 Hetente jelenik meg új rangsor arról, melyik AI a legokosabb. Ezek a listák gyorsan elavulnak: a nagy szolgáltatók néhány havonta új modellt adnak ki, és a sorrend minden alkalommal változik. Az [AI hírek](/ai-ujdonsagok/) rovatban követjük a változásokat, de a választáshoz nem a legfrissebb hír kell, hanem egy módszer, amely fél év múlva is működik.
 
-## Amiben a nagy csevegők ma hasonlítanak
+## Amiben a nagy chatbotok ma hasonlítanak
 
-A három legismertebb általános csevegő, a ChatGPT, a Claude és a Gemini, a hétköznapi feladatok nagy részében közel azonos szinten teljesít. Mindegyik ír, összefoglal, fordít, elemez, kódot magyaráz, és mindegyik ért magyarul. Ha e-mailt javíttatsz vagy receptet kérsz, bármelyikkel jól jársz.
+A három legismertebb általános chat, a ChatGPT, a Claude és a Gemini, a hétköznapi feladatok nagy részében közel azonos szinten teljesít. Mindegyik ír, összefoglal, fordít, elemez, kódot magyaráz, és mindegyik ért magyarul. Ha e-mailt javíttatsz vagy receptet kérsz, bármelyikkel jól jársz.
 
 A különbségek a részletekben vannak, és ezek a részletek az, amelyek neked számítanak.
 
@@ -24,7 +24,7 @@ A különbségek a részletekben vannak, és ezek a részletek az, amelyek neked
 - **Hosszú anyagok kezelése.** Nagy dokumentumoknál és hosszú beszélgetéseknél eltér, mennyire tartják fejben az elejét.
 - **Ár és korlátok.** Az ingyenes használat keretei és az előfizetések tartalma változik, ezt mindig a szolgáltató oldalán nézd meg.
 
-A képgenerálás külön kategória: a kifejezetten erre készült eszközök, például a Midjourney, másképp működnek, mint a csevegőkbe épített képgenerátorok.
+A képgenerálás külön kategória: a kifejezetten erre készült eszközök, például a Midjourney, másképp működnek, mint a chatbotokba épített képgenerátorok.
 
 ## A húszperces próba
 
@@ -42,4 +42,4 @@ Húsz perc után nem azt fogod tudni, melyik a „legjobb AI”, hanem azt, mely
 
 Nem feltétlenül. Sokan egy eszközt használnak a mindennapi munkára, és egy másikat ellenőrzésre: ha egy fontos válaszban bizonytalanok, felteszik ugyanazt a kérdést a másiknak is. Ha a két válasz megegyezik, az megnyugtató; ha eltér, ott érdemes utánanézni.
 
-Az oldal promptjai eszközfüggetlenek. Mindegyiknél jelezzük, melyik csevegővel működik, és egy kattintással megnyithatod bármelyikben, így a próbát akár a könyvtár mintáival is elvégezheted.
+Az oldal promptjai eszközfüggetlenek. Mindegyiknél jelezzük, melyik chattel működik, és egy kattintással megnyithatod bármelyikben, így a próbát akár a könyvtár mintáival is elvégezheted.

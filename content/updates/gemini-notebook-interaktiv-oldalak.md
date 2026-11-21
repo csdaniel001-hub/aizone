@@ -15,7 +15,7 @@ features:
 - name: Mit csinál
   text: A jegyzetfüzetben összegyűjtött forrásokból (dokumentumok, jegyzetek, kutatási anyagok) egyetlen kérésre interaktív oldalt épít. A tartalom a forrásaidból jön, a kérésed azt mondja meg, mire való az oldal.
 - name: Hogyan indul
-  text: A Notebook csevegőjébe kell beírni, hogy készítsen oldalt, majd leírni, mit szeretnél. Az elkészült oldal új lapon is megnyitható.
+  text: A Notebook chatablakába kell beírni, hogy készítsen oldalt, majd leírni, mit szeretnél. Az elkészült oldal új lapon is megnyitható.
 - name: Mire jó
   text: A Google példái között interaktív periódusos rendszer és történelmi idővonal szerepel vizsgafelkészüléshez, negyedéves értékesítési kimutatás üzleti adatokhoz, valamint feladat- és határidőkövető projektekhez.
 - name: Megosztás

@@ -41,4 +41,4 @@ Rövid távon nem. A már megrendelt és üzembe állított gépek működnek to
 
 Azt, hogy ki lesz a végleges vezérigazgató, és mit állapít meg az igazgatótanács vizsgálata. A távozás körülményeiről sok a meg nem erősített értesülés; mi csak azt közöljük, ami hivatalos közleményből vagy megnevezett hírügynökségi forrásból származik.
 
-Ha gyorsan változó hírt követsz AI-jal, kérd el tőle a forrásokat és a dátumokat: a csevegők tudása mindig késésben van az eseményekhez képest. Erről szól az [AI-válasz ellenőrzése](/utmutatok/ai-valasz-ellenorzese/) útmutató.
+Ha gyorsan változó hírt követsz AI-jal, kérd el tőle a forrásokat és a dátumokat: a chatbotok tudása mindig késésben van az eseményekhez képest. Erről szól az [AI-válasz ellenőrzése](/utmutatok/ai-valasz-ellenorzese/) útmutató.

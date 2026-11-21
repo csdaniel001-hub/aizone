@@ -42,7 +42,7 @@ A kényelemnek ára van: a ChatGPT hozzáfér a leveleidhez, és a naptárat mó
 - **A módosítást ellenőrizd.** Egy áthelyezett megbeszélésről a többi résztvevő is értesítést kap.
 - **A leveleidben mások adatai is vannak.** Munkahelyi levelezést csak akkor köss be, ha a céged szabályai engedik.
 
-Részletesen a [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató foglalkozik ezzel.
+Részletesen a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató foglalkozik ezzel.
 
 ## Bekötés nélkül is megy
 

@@ -28,7 +28,7 @@ prompt: |
 
   Készíts két változatot:
   1. Hosszabb szöveg Discordra vagy fórumra, legfeljebb 120 szó. Legyen benne: kik vagyunk egy mondatban, mit kap az, aki csatlakozik, mit kérünk cserébe, és egy „Nem nálunk a helyed, ha..." sor.
-  2. Rövid szöveg a játékon belüli csevegőbe, legfeljebb 200 karakter.
+  2. Rövid szöveg a játékon belüli chatbe, legfeljebb 200 karakter.
 
   A hangnem olyan legyen, amilyennek a hangulatot leírtam. Ne ígérj olyat, amit nem adtam meg (jutalmak, rang, garantált hely). Kerüld a nagybetűs kiabálást és a felkiáltójelek halmozását.
 core_fields:
@@ -68,9 +68,9 @@ example_output: |
 why: |
   A legtöbb toborzószöveg mindenkit hív, ezért olyanok is jönnek, akik két hét múlva távoznak. A „Nem nálunk a helyed, ha..." sor előre kiszűri őket, és közben megmutatja, milyen a közösség.
 
-  A két hosszúság azért kell, mert a játékon belüli csevegőben pár sor fér el, Discordon viszont el is olvassák a részleteket.
+  A két hosszúság azért kell, mert a játékon belüli chatben pár sor fér el, Discordon viszont el is olvassák a részleteket.
 pitfalls:
-- A játékon belüli csevegők karakterkorlátja játékonként más. Ha a rövid változat nem fér bele, kérd újra a pontos korláttal.
+- A játékon belüli chatek karakterkorlátja játékonként más. Ha a rövid változat nem fér bele, kérd újra a pontos korláttal.
 - Személyes adatot, teljes nevet ne írj a hirdetésbe, elég a játékbeli név.
 follow_ups:
 - Írj három kérdést, amit a jelentkezőknek felteszünk, mielőtt behívjuk őket próbára.

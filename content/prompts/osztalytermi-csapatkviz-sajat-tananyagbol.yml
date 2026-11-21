@@ -78,11 +78,11 @@ why: |-
 
   A kérdések a tieid, ezért a prompt megtiltja, hogy a modell átírja őket, de megkéri, hogy jelezze, ha hibát lát. Így kapsz egy második szemet anélkül, hogy a tananyag észrevétlenül megváltozna.
 pitfalls:
-- A diákok nevét, osztályzatait ne írd be a csevegőbe. A csapatnevek elegendők.
+- A diákok nevét, osztályzatait ne írd be a chatbe. A csapatnevek elegendők.
 - 'A szakmai ellenőrzés a te feladatod marad: a modell hibajelzése segítség, nem garancia.'
 - A játékba csak annyi személyes adat kerüljön, amennyit a címzettek amúgy is tudnak. Teljes nevet, címet, telefonszámot ne írj bele.
 - 'Az elkészült fájlt nyisd meg és játszd végig, mielőtt továbbküldöd: az AI néha kihagy egy gombot vagy elront egy feliratot.'
-- Ha a csevegő megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
+- Ha a chat megosztási linkjével küldöd el a játékot, azt bárki megnyithatja, aki megkapja a linket. Családi tartalomnál a fájl elküldése a biztosabb.
 follow_ups:
 - 'Adj hozzá visszaszámláló órát: 20 másodperc kérdésenként, hangjelzés nélkül.'
 - Készíts ugyanebből egyéni gyakorló változatot három válaszlehetőséggel, otthoni ismétléshez.

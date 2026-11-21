@@ -55,7 +55,7 @@ Nem kell külön program hozzá. Egy jegyzetalkalmazás, egy szöveges dokumentu
 
 ## 4. Tedd állandóvá, amit mindig megadsz
 
-Ha vannak dolgok, amelyeket minden promptba beírsz (például hogy tegezve, magyarul, rövid mondatokban írjon), azokat nem kell minden sablonban megismételni. A legtöbb csevegőben van lehetőség állandó utasításokra, vagy arra, hogy egy projekthez vagy egy saját asszisztenshez rögzített utasításokat adj meg. A ChatGPT-ben ilyenek a projektek és az egyéni GPT-k, a Claude-ban a projektek, a Geminiben a Gemek.
+Ha vannak dolgok, amelyeket minden promptba beírsz (például hogy tegezve, magyarul, rövid mondatokban írjon), azokat nem kell minden sablonban megismételni. A legtöbb chatben van lehetőség állandó utasításokra, vagy arra, hogy egy projekthez vagy egy saját asszisztenshez rögzített utasításokat adj meg. A ChatGPT-ben ilyenek a projektek és az egyéni GPT-k, a Claude-ban a projektek, a Geminiben a Gemek.
 
 Ide azt tedd, ami minden feladatra igaz: a hangnemet, a nyelvet, a formai elvárásokat. A feladatonként változó részek maradjanak a sablonokban.
 

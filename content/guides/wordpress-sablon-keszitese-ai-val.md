@@ -20,7 +20,7 @@ Ez az útmutató végigvezet a teljes folyamaton, a tervtől az élesítésig. K
 
 Ha bizonytalan vagy, kezdd az A úttal. Később bármikor átválthatsz, mert a Create Block Theme által mentett téma ugyanolyan fájlokból áll, mint amit kézzel írnál.
 
-**Amire szükséged lesz:** egy WordPress-oldal, amin kísérletezhetsz (lásd az 1. lépést), az arculatod (logó, színek, ha vannak betűtípusok), egy vázlat arról, milyen oldalak lesznek a honlapon, és egy AI-csevegő (ChatGPT, Claude, Gemini vagy Copilot).
+**Amire szükséged lesz:** egy WordPress-oldal, amin kísérletezhetsz (lásd az 1. lépést), az arculatod (logó, színek, ha vannak betűtípusok), egy vázlat arról, milyen oldalak lesznek a honlapon, és egy AI-chat (ChatGPT, Claude, Gemini vagy Copilot).
 
 ## 1. Készíts tesztoldalt, mielőtt bármihez nyúlsz
 

@@ -9,7 +9,7 @@ updated: "2026-11-15"
 
 Minden prompt négy dolgot mond meg a modellnek: mi a feladat, milyen háttérből dolgozzon, milyen formában kérjük a választ, és mit ne csináljon. A szögletes zárójeles, sárgával jelölt részek helyére a saját adataid kerülnek. Minél pontosabban töltöd ki őket, annál jobb lesz a válasz.
 
-A promptok általános célú csevegőmodellekhez készültek. Ahol egy eszközben érdemes máshogy használni őket, azt a promptoldalon külön jelezzük.
+A promptok általános célú chatmodellekhez készültek. Ahol egy eszközben érdemes máshogy használni őket, azt a promptoldalon külön jelezzük.
 
 ## Honnan vannak a példák?
 

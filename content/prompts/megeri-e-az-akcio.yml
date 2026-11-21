@@ -82,7 +82,7 @@ why: |-
 pitfalls:
 - Az AI nem tudja, mennyibe került a termék tegnap. Az árelőzményt ár-összehasonlító oldalon vagy a bolt saját feltüntetésében nézd meg.
 - A jogi részletek (elállás, garancia) általános tájékoztatásként szerepelnek. Vitás esetben a fogyasztóvédelem vagy a bolt ÁSZF-je a mérvadó.
-- Kártyaadatot, rendelésszámot ne írj be a csevegőbe.
+- Kártyaadatot, rendelésszámot ne írj be a chatbe.
 follow_ups:
 - 'Hasonlítsd össze ezzel a másik típussal: [típus és ár]. Melyik illik jobban ahhoz, amit leírtam?'
 - Írj egy rövid üzenetet az ügyfélszolgálatnak, amelyben rákérdezek a garanciára és a visszaküldés költségére.

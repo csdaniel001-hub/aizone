@@ -8,7 +8,7 @@ minutes: 3
 order: 8
 related: [hazi-feladat-megertese, feynman-modszer, gyakorlokerdesek-sajat-jegyzetbol]
 ---
-Az AI-csevegők egyik leggyakoribb felhasználási területe a tanulás. Ez érthető: türelmes, éjjel kettőkor is elérhető, és tizedszer is elmagyarázza ugyanazt. Van azonban egy csapda. Ha a modell megoldja a feladatot, a házi feladat kész lesz, a tudás viszont nem kerül a fejedbe.
+Az AI-chatbotok egyik leggyakoribb felhasználási területe a tanulás. Ez érthető: türelmes, éjjel kettőkor is elérhető, és tizedszer is elmagyarázza ugyanazt. Van azonban egy csapda. Ha a modell megoldja a feladatot, a házi feladat kész lesz, a tudás viszont nem kerül a fejedbe.
 
 A tanulás ugyanis erőfeszítésből áll: abból, hogy felidézel, megpróbálod, hibázol, és kijavítod. Ha ezt az AI végzi el helyetted, a legfontosabb rész marad ki. A jó hír, hogy ugyanaz az eszköz kiváló edzőtárs is lehet, ha másképp kéred.
 

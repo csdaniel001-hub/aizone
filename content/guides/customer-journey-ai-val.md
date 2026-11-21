@@ -25,7 +25,7 @@ Minél több forrásból dolgozol, annál pontosabb lesz a kép. A szokásos for
 
 - **Interjúk:** ezek a legértékesebbek. Öt-nyolc ügyfélinterjú már sokat elárul. A kérdéseket a [célcsoport-kutatás: interjúterv és kérdéssor](/promptok/celcsoport-kutatas-interjukkal/) prompttal készítheted elő.
 - **Értékelések:** a saját és a versenytársak termékeiről.
-- **Ügyfélszolgálati jegyek és csevegések:** a vásárlás előtti kérdések és a vásárlás utáni gondok.
+- **Ügyfélszolgálati jegyek és chatek:** a vásárlás előtti kérdések és a vásárlás utáni gondok.
 - **Értékesítési jegyzetek:** kifogások, döntési szempontok.
 - **Kérdőívek szöveges válaszai.**
 - **Webanalitika:** hol morzsolódnak le a látogatók, milyen kifejezésekre keresnek.

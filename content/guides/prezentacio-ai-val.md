@@ -10,7 +10,7 @@ related: [prezentacio-vazlata, mit-mutasson-a-dia, zsufolt-dia-rendbetetele]
 ---
 Egy prezentáció ritkán a diákon bukik el. Sokkal gyakoribb, hogy nincs egy világos üzenete, túl sok minden kerül egy diára, vagy az előadó a vásznat olvassa fel. Az AI mindhárom gondon tud segíteni, ha nem azzal kezded, hogy „csinálj nekem egy prezentációt”.
 
-Az alábbi hat lépés bármelyik csevegővel működik (ChatGPT, Claude, Gemini, Copilot). A diákat a végén abban a programban rakod össze, amelyet amúgy is használsz.
+Az alábbi hat lépés bármelyik chattel működik (ChatGPT, Claude, Gemini, Copilot). A diákat a végén abban a programban rakod össze, amelyet amúgy is használsz.
 
 ## 1. Egy mondatban: mit vigyen haza a közönség?
 
@@ -39,5 +39,5 @@ Az utolsó lépés a legtöbbet érő: „Te vagy a közönségem. Tegyél fel �
 ## Mire figyelj?
 
 - **Ellenőrizd a számokat.** Az AI szívesen kerekít, vagy kitalál egy jól hangzó adatot. Minden számot a saját forrásodból vegyél.
-- **Ne tölts fel bizalmas anyagot.** Belső céges számokat, ügyféladatokat csak akkor adj meg, ha a munkahelyed engedi az adott eszközt. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Ne tölts fel bizalmas anyagot.** Belső céges számokat, ügyféladatokat csak akkor adj meg, ha a munkahelyed engedi az adott eszközt. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **A zsúfolt dián az AI is segít.** Ha egy dia túl sok, másold be a szövegét, és kérd: „Bontsd két diára, vagy húzd ki, ami nem kell.” Erre készült a [zsúfolt dia rendbetétele](/promptok/zsufolt-dia-rendbetetele/) prompt.

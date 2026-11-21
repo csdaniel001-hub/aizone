@@ -33,7 +33,7 @@ Telefonon is felhív üzleteket a felhasználó nevében november 12-től a Meta
 
 ## Itthon egyelőre nem elérhető
 
-Magyarországon egyelőre semmit, a funkció csak az Egyesült Államokban működik. Az irány viszont világos: az AI agentek a csevegésből kilépve valódi ügyeket kezdenek intézni. Ugyanezen a héten jelent meg a [ChatGPT Wallet](/ai-ujdonsagok/chatgpt-wallet/) is, amellyel az agent fizetni tud.
+Magyarországon egyelőre semmit, a funkció csak az Egyesült Államokban működik. Az irány viszont világos: az AI agentek a chatből kilépve valódi ügyeket kezdenek intézni. Ugyanezen a héten jelent meg a [ChatGPT Wallet](/ai-ujdonsagok/chatgpt-wallet/) is, amellyel az agent fizetni tud.
 
 Ez a hír sajtóbeszámolókon alapul; a Meta saját, részletes közleményét nem láttuk, a bejelentés a cég AI-vezetőjének közösségimédia-bejegyzésében történt.
 

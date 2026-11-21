@@ -60,7 +60,7 @@ Ezeket a legegyszerűbb a szövegmezőben kijavítani, mielőtt elküldöd.
 
 ## 5. Mi történik a hangfelvétellel?
 
-Az OpenAI diktálásról szóló súgóoldala szerint a felvétel a modellhez kerül átírásra, a szöveget pedig elküldés előtt szerkesztheted. A hangfelvételt a cég addig őrzi, amíg a beszélgetés a csevegési előzményeid között van. Ha törlöd a beszélgetést, a hozzá tartozó hangot 30 napon belül törlik, kivéve, ha biztonsági vagy jogi okból meg kell tartaniuk, illetve ha korábban hozzájárultál, hogy a hangod a modellek fejlesztésére kerüljön.
+Az OpenAI diktálásról szóló súgóoldala szerint a felvétel a modellhez kerül átírásra, a szöveget pedig elküldés előtt szerkesztheted. A hangfelvételt a cég addig őrzi, amíg a beszélgetés a chatelőzményeid között van. Ha törlöd a beszélgetést, a hozzá tartozó hangot 30 napon belül törlik, kivéve, ha biztonsági vagy jogi okból meg kell tartaniuk, illetve ha korábban hozzájárultál, hogy a hangod a modellek fejlesztésére kerüljön.
 
 Ha magánszemélyként bekapcsoltad, hogy a hangfelvételeid a modellek fejlesztését szolgálják, a diktált hangon is tanulhatnak a modellek. Ezt a Beállítások adatkezelési részében (angolul Data controls) kapcsolhatod ki: az „Include your audio recordings” (hangfelvételeid megosztása) kapcsolóval, vagy teljesen az „Improve the model for everyone” (modell fejlesztése mindenki számára) kikapcsolásával. A súgó szerint ez a diktálásra és a hangos beszélgetésre egyaránt vonatkozik.
 

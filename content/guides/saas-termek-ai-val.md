@@ -104,7 +104,7 @@ A meglévő ügyfeleknek árat emelni kényes. Ha emelsz, az AI segít megírni 
 
 Az ügyfélszolgálati jegyek jelentős része ismétlődő kérdés, amelyre a súgóban nincs válasz, vagy nehéz megtalálni. Havonta egyszer nézd át az AI-val a jegyeket: melyik kérdés jött elő legalább ötször, és van-e róla súgócikk. Ahol nincs, ott a jegyekre adott jó válaszokból az AI megírja a súgócikk vázlatát, egy kolléga pedig ellenőrzi.
 
-Ha AI-alapú ügyfélszolgálati csevegőt vezetsz be, az csak abból tud jól válaszolni, ami a súgóban le van írva. Rossz súgóból rossz csevegő lesz.
+Ha AI-alapú ügyfélszolgálati chatet vezetsz be, az csak abból tud jól válaszolni, ami a súgóban le van írva. Rossz súgóból rossz chat lesz.
 
 ## 8. Adatkezelés SaaS-csapatoknak
 

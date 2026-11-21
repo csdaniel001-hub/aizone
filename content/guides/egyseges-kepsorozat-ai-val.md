@@ -28,7 +28,7 @@ A prompt többi része változik (a termék, a kiegészítő tárgy), a stílusl
 
 A szöveges leírás sosem lesz olyan pontos, mint egy kép. Ezért a sorozat **első jól sikerült képe** legyen a referencia a többihez:
 
-- **Csevegőbe épített generátornál** (ChatGPT, Gemini) töltsd fel az első képet, és kérd: „Pontosan ebben a stílusban, ugyanezzel a háttérrel és fénnyel készíts egy képet erről a termékről.” Egyes eszközökben a referenciaképet el is mentheted névvel, így nem kell minden alkalommal újra feltölteni.
+- **Chatbe épített generátornál** (ChatGPT, Gemini) töltsd fel az első képet, és kérd: „Pontosan ebben a stílusban, ugyanezzel a háttérrel és fénnyel készíts egy képet erről a termékről.” Egyes eszközökben a referenciaképet el is mentheted névvel, így nem kell minden alkalommal újra feltölteni.
 - **Midjourney-nél** és más hasonló eszközöknél külön stílusreferencia funkció van: a megadott kép stílusát veszi át, a tartalmát nem. Nézd meg az aktuális súgóban, hogyan kell megadni.
 - **Szerkesztőprogramokban** (Firefly, Photoshop) a stílusreferencia mellett a legbiztosabb, ha egy kész alapképen csak a terméket cseréled.
 

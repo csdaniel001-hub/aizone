@@ -29,7 +29,7 @@ Az olcsóbb, kevés memóriás Android-telefonokon is elérhető lett a Gemini a
 
 ## Miért fontos?
 
-Az AI-csevegők eddig jellemzően a drágább telefonokat részesítették előnyben. Aki belépő szintű készüléket használ, vagy idősebb családtagjának vett egy egyszerűbb telefont, az most ugyanazokat az alapfunkciókat kaphatja meg, mint a drágább gépeken.
+Az AI-chatbotok eddig jellemzően a drágább telefonokat részesítették előnyben. Aki belépő szintű készüléket használ, vagy idősebb családtagjának vett egy egyszerűbb telefont, az most ugyanazokat az alapfunkciókat kaphatja meg, mint a drágább gépeken.
 
 ## Mit tud a gyengébb telefonon?
 

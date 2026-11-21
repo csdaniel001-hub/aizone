@@ -8,7 +8,7 @@ minutes: 8
 order: 22
 related: [tablazat-elso-elemzese, adattisztitasi-terv, kimutatas-pivot-terv]
 ---
-A legtöbb irodában van egy táblázat, amiből többet lehetne kiolvasni, csak senkinek nincs ideje kimutatást építeni. Az AI-csevegők ma már feldolgoznak egy feltöltött Excel- vagy CSV-fájlt, összegeket és átlagokat számolnak, diagramot rajzolnak. A gond az, hogy a válasz akkor is meggyőzően hangzik, ha rossz.
+A legtöbb irodában van egy táblázat, amiből többet lehetne kiolvasni, csak senkinek nincs ideje kimutatást építeni. Az AI-chatbotok ma már feldolgoznak egy feltöltött Excel- vagy CSV-fájlt, összegeket és átlagokat számolnak, diagramot rajzolnak. A gond az, hogy a válasz akkor is meggyőzően hangzik, ha rossz.
 
 Ebben az útmutatóban egy kis eladási táblázaton megyünk végig. Megnézzük, mit érdemes kérdezni, és hogyan ellenőrizd az eredményt. Megmutatjuk azt a három hibát is, amelyet az AI (és sokszor az ember is) a leggyakrabban elkövet.
 
@@ -93,7 +93,7 @@ Ha egy elemzést havonta meg kell csinálni, ne kérdezd meg minden hónapban az
 
 ## Mire figyelj?
 
-- **Előbb a személyes adatok.** Nevek, e-mail-címek, telefonszámok helyett elég egy sorszám vagy kód. Céges adatot csak olyan AI-ba tölts fel, amelyet a munkahelyed engedélyez. Részletek: [Mit ne írj be egy AI-csevegőbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
+- **Előbb a személyes adatok.** Nevek, e-mail-címek, telefonszámok helyett elég egy sorszám vagy kód. Céges adatot csak olyan AI-ba tölts fel, amelyet a munkahelyed engedélyez. Részletek: [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/)
 - **Rendetlen táblázat, rossz eredmény.** Összevont cellák, díszítő sorok, részösszegek, több fejlécsor: ezeket az AI félreolvashatja. Az [adattisztítási terv](/promptok/adattisztitasi-terv/) prompt megmondja, mit kell rendbe tenni.
 - **Nagy fájlnál kérdezz rá a sorok számára.** Ha a táblázat nagyon nagy, a modell néha csak egy részét dolgozza fel. Kérdezd meg, hány sort vett figyelembe.
 - **Az együttmozgás nem ok.** Ha két szám együtt nő, az nem jelenti, hogy az egyik okozza a másikat. Döntés előtt gondold végig, mi állhat még mögötte.

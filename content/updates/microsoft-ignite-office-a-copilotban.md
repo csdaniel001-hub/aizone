@@ -9,8 +9,8 @@ related: [copilot-word-vazlat-meglevo-fajlokbol, copilot-excel-kerdezz-a-tablaza
 features:
   - name: Office a Copilotban
     text: "A Word, az Excel és a PowerPoint a Copilot alkalmazáson belül is megnyílik, így egy beszélgetésből indulva készíthetsz és szerkeszthetsz közösen fájlokat. A fájlok a OneDrive-ra kerülnek, és öröklik a cég jogosultsági és megfelelőségi beállításait."
-  - name: Közös kezdőlap a csevegésnek és a Coworknek
-    text: "A szeptemberben bejelentett Home most jut el mindenkihez. Ha egy kérés túl összetett a csevegéshez, a Copilot felajánlja, hogy a hosszabb feladatokra való Cowork módban folytassa, és az addigi előzményt magával viszi."
+  - name: Közös kezdőlap a chatnek és a Coworknek
+    text: "A szeptemberben bejelentett Home most jut el mindenkihez. Ha egy kérés túl összetett a chathez, a Copilot felajánlja, hogy a hosszabb feladatokra való Cowork módban folytassa, és az addigi előzményt magával viszi."
   - name: Copilot Code
     text: "Szöveges leírásból irányítópultot, nyilvántartót vagy kisebb alkalmazást épít. A kész alkalmazás a cég saját, védett környezetében fut, és az informatikusok a Microsoft 365 felügyeleti központból kezelik. A Microsoft decemberre ígéri az általános elérhetőséget."
   - name: Workspaces és Autopilot
@@ -44,4 +44,4 @@ A Microsoft a Home-ról azt írja, hogy világszerte terjeszti, a többi újdons
 
 ## Copilot nélkül is megoldható
 
-A beszélgetésből induló dokumentum bármelyik csevegővel elkészíthető, csak a fájlt neked kell elmentened. A [Word-vázlat meglévő fájlokból](/promptok/copilot-word-vazlat-meglevo-fajlokbol/) és a [dokumentumból prezentáció](/promptok/dokumentumbol-prezentacio/) prompt ehhez ad kész kiindulást. Ha pedig csak rendbe kell tenned egy rendetlen táblázatot, a [Táblázattisztító](/tablazat-tisztito/) AI nélkül, a böngésződben megcsinálja.
+A beszélgetésből induló dokumentum bármelyik chattel elkészíthető, csak a fájlt neked kell elmentened. A [Word-vázlat meglévő fájlokból](/promptok/copilot-word-vazlat-meglevo-fajlokbol/) és a [dokumentumból prezentáció](/promptok/dokumentumbol-prezentacio/) prompt ehhez ad kész kiindulást. Ha pedig csak rendbe kell tenned egy rendetlen táblázatot, a [Táblázattisztító](/tablazat-tisztito/) AI nélkül, a böngésződben megcsinálja.

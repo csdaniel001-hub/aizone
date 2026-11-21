@@ -6,9 +6,9 @@ order: 0
 updated: "2026-11-15"
 prompts: [telefon-vagy-program-hasznalata-lepesenkent, gyanus-uzenet-ellenorzese, hivatalos-level-kozertheten, recept-abbol-ami-otthon-van, koszonto-es-poharkoszonto, utazasi-terv-napokra-bontva, ajandekotletek-szemelyre-szabva, panaszlevel-szolgaltatonak, fogalom-magyarazat-harom-szinten, esti-mese-a-gyerekednek]
 intro: |
-  Ha most ismerkedsz a mesterséges intelligenciával, nem kell bonyolult dolgokkal kezdened. Ebben a válogatásban olyan mintákat találsz, amelyekhez nem kell előismeret: kitöltöd a bal oldali mezőket a saját szavaiddal, megnyomod a másolás gombot, és beilleszted a csevegőbe.
+  Ha most ismerkedsz a mesterséges intelligenciával, nem kell bonyolult dolgokkal kezdened. Ebben a válogatásban olyan mintákat találsz, amelyekhez nem kell előismeret: kitöltöd a bal oldali mezőket a saját szavaiddal, megnyomod a másolás gombot, és beilleszted a chatbe.
 
-  Ha még soha nem használtál AI-csevegőt, előbb olvasd el az [AI gyorstalpalót](/utmutatok/ai-gyorstalpalo-kezdoknek/): lépésről lépésre megmutatja, hogyan kezdd el.
+  Ha még soha nem használtál AI-chatet, előbb olvasd el az [AI gyorstalpalót](/utmutatok/ai-gyorstalpalo-kezdoknek/): lépésről lépésre megmutatja, hogyan kezdd el.
 
   ## Mivel érdemes kezdeni?
 
@@ -22,4 +22,4 @@ outro: |
 
   Jelszót, PIN-kódot és bankkártyaszámot soha ne írj be, semmilyen programnak nincs rá szüksége a segítséghez. És amit az AI mond, az jó kiindulópont, de ami fontos (gyógyszer, pénz, határidő), azt mindig ellenőrizd az orvosodnál, a bankodnál vagy a hivatalnál.
 
-  Ha idős hozzátartozódnak segítesz elindulni, az első belépést csináljátok meg együtt, és tegyétek ki a csevegőt a telefon kezdőképernyőjére. A legtöbben a hangos beszélgetést szeretik meg a leghamarabb: a mikrofon gombbal gépelni sem kell.
+  Ha idős hozzátartozódnak segítesz elindulni, az első belépést csináljátok meg együtt, és tegyétek ki a chatet a telefon kezdőképernyőjére. A legtöbben a hangos beszélgetést szeretik meg a leghamarabb: a mikrofon gombbal gépelni sem kell.

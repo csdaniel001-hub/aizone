@@ -6,7 +6,7 @@ order: 1
 updated: "2026-11-15"
 prompts: [gyakorlokerdesek-sajat-jegyzetbol, fogalom-magyarazat-harom-szinten, visszajelzes-sajat-esszere, erettsegi-tetel-vazlat, tanulasi-terv-vizsgaig, hazi-feladat-megertese, prezentacio-vazlata, kenyes-email-megirasa, sajat-szoveg-javitasa, szinezo-gyerekeknek, karakter-illusztracio, izometrikus-illusztracio]
 intro: |
-  A tanári munka nagy része nem az órán történik: feladatlapot kell összeállítani, differenciálni, dolgozatot javítani, a szülőknek írni. Ezek éppen azok a feladatok, amelyekben egy AI-csevegő sok időt megspórol, ha jól kérsz tőle.
+  A tanári munka nagy része nem az órán történik: feladatlapot kell összeállítani, differenciálni, dolgozatot javítani, a szülőknek írni. Ezek éppen azok a feladatok, amelyekben egy AI-chat sok időt megspórol, ha jól kérsz tőle.
 
   ## Mire jó a tanári munkában?
 
