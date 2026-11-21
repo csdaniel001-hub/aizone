@@ -1,0 +1,76 @@
+title: Nagy építkezés terve sandbox játékban
+seo_title: 'Sandbox építkezés terve: Minecraft-projekt'
+summary: Várat vagy várost építenél Minecraftban vagy más sandbox játékban? Kapsz szakaszokra bontott tervet, anyaglistát és stílustippeket a hangulathoz.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- Minecraft
+- sandbox
+- építés
+- tervezés
+- kreatív
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Nagy építkezést tervezek egy sandbox játékban. Segíts megtervezni.
+
+  A játék és mód (túlélő vagy kreatív, szerver vagy egyedül): [JÁTÉK]
+  Mit szeretnék építeni, és milyen stílusban: [ÉPÍTMÉNY]
+  Mekkora területen, és milyen terepen: [TEREP]
+  Mennyi idő vagy segítség van: [IDŐ]
+
+  Kérem:
+  1. Szakaszokra bontott tervet: alapok, fő épületek, részletek, díszítés.
+  2. Egy becsült anyaglistát, amit a játékban könnyen beszerezhetek, és hogy melyik a szűk keresztmetszet túlélő módban.
+  3. Stílustippeket: színpaletta (blokkok), formák, hogyan ne legyen „doboz”.
+  4. Ha szerveren többen építünk, egy egyszerű munkamegosztást.
+
+  A blokkok és mechanikák nevét az általam megadott játékverzióhoz igazítsd. Ha egy blokk nem biztos, hogy létezik az én verziómban, jelezd.
+example_input:
+- field: JÁTÉK
+  value: Minecraft Java, túlélő mód, egy baráti szerveren, 1.21-es verzió.
+- field: ÉPÍTMÉNY
+  value: Egy hegyoldalba épített középkori kolostor, kertekkel és egy toronnyal.
+- field: TEREP
+  value: Erdős hegyoldal, kb. 60x60 blokkos terület.
+- field: IDŐ
+  value: Hetente pár este, egy barátom segít.
+example_tool: Claude
+example_output: |
+  **Szakaszok**
+  1. **Terep előkészítése:** teraszok kialakítása a hegyoldalba, három szinten. Ne tüntesd el a hegyet, építs bele.
+  2. **Alapok és fal:** a kolostor alaprajza a középső teraszon, a fal kövekből.
+  3. **Fő épületek:** templom a legfelső teraszon, a torony mellette. A középső teraszon a lakóépület.
+  4. **Kertek:** az alsó teraszon kolostorkert, szabályos ágyásokkal.
+  5. **Részletek:** ablakok, tetők, lámpák, utak.
+
+  **Anyagok**
+  - Kő és kőtégla nagy mennyiségben. Ez a szűk keresztmetszet: érdemes egy kőfejtő-területet kijelölni, és kemencében kőtéglát készíteni.
+  - Sötét tölgy vagy luc a tetőkhöz és gerendákhoz.
+  - Mohás kőtégla a régi hatáshoz.
+  - [...]
+
+  **Stílustippek**
+  - Ne legyenek egyenes, sima falak: a sarkokon használj oszlopokat vagy gerendákat, és a fal legyen egy blokkal mélyebben az oszlopoknál.
+  - Keverd a kőtéglát mohás és repedt változattal, így öregnek tűnik.
+  - A torony ne négyzetes, hanem nyolcszögletű legyen.
+
+  **Munkamegosztás**
+  - Te: épületek.
+  - A barátod: kőfejtés, kertek és utak.
+  Jelöljétek ki a területeket egy közös térképen vagy táblákkal.
+why: |
+  A szakaszokra bontás miatt a nagy projekt nem tűnik végtelennek, és mindig van egy következő, elvégezhető lépés. A szűk keresztmetszet jelölése túlélő módban a legfontosabb, mert ott az anyag beszerzése a valódi munka.
+
+  A verzióhoz igazítás azért kell, mert a sandbox játékok blokkjai és mechanikái verziónként változnak.
+pitfalls:
+- Mentsd el a világot, vagy kérd meg a szerver üzemeltetőjét egy mentésre, mielőtt nagyobb tereprendezésbe kezdesz.
+- Ha szerveren játszol, nézd meg a szerver szabályait az építés helyéről és méretéről.
+follow_ups:
+- Rajzolj egy egyszerű szöveges alaprajzot a középső teraszra.
+- Milyen redstone-megoldással nyíljon a kolostor kapuja?

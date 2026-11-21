@@ -1,0 +1,74 @@
+title: Házon kívül automatikus válasz, ami tényleg segít
+seo_title: 'Házon kívül üzenet: automatikus válasz írása'
+summary: Szabadságra mész, és nem akarod, hogy elakadjanak az ügyek. Kapsz rövid automatikus választ belső és külső címzetteknek, helyettessel és sürgős esetre.
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- automatikus válasz
+- szabadság
+- e-mail
+- Outlook
+- helyettesítés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj házon kívül automatikus választ az e-mailemre.
+
+  Meddig vagyok távol, és elérhető vagyok-e közben: [TÁVOLLÉT]
+  Ki helyettesít, és miben: [HELYETTES]
+  Kik írnak nekem általában (kollégák, ügyfelek, beszállítók): [CÍMZETTEK]
+  A hangnem: [HANGNEM]
+
+  Kérem két változatot:
+  1. Belső címzetteknek: rövidebb, közvetlenebb.
+  2. Külső címzetteknek: udvarias, a helyettes elérhetőségével.
+
+  Mindkettőben szerepeljen: mikortól vagyok újra elérhető, kihez fordulhatnak, mi történik az e-mailjükkel. Ne írj bele, hová utazom vagy miért vagyok távol. Ne ígérj olyan válaszidőt, amit nem adtam meg.
+example_input:
+- field: TÁVOLLÉT
+  value: December 22-től január 5-ig. Nem nézem az e-mailt.
+- field: HELYETTES
+  value: Kovács Péter, a számlázási kérdésekben. Szerződéses ügyekben senki, azok várnak.
+- field: CÍMZETTEK
+  value: Ügyfelek, beszállítók és kollégák.
+- field: HANGNEM
+  value: Barátságos, de professzionális, ügyfeleknek magázó.
+example_tool: Claude
+example_output: |
+  **Belső változat**
+  Szia!
+
+  December 22. és január 5. között szabadságon vagyok, és nem olvasom az e-mailjeimet. Január 6-tól válaszolok.
+
+  Számlázási ügyben Kovács Péter segít: [e-mail-cím]. A szerződéses ügyek megvárnak, ezekkel január 6. után foglalkozom.
+
+  Boldog ünnepeket!
+  [Név]
+
+  **Külső változat**
+  Tisztelt Partnerünk!
+
+  Köszönöm az üzenetét. December 22. és január 5. között szabadságon vagyok, és ebben az időszakban nem tudom olvasni az e-mailjeimet. Január 6-tól újra elérhető vagyok, és válaszolok.
+
+  Számlázással kapcsolatos kérdésben kollégám, Kovács Péter szívesen segít: [e-mail-cím], [telefonszám].
+
+  Szerződéses ügyekben kérem, szíveskedjen január 6. után újra jelezni, vagy várja meg a válaszomat.
+
+  Üdvözlettel:
+  [Név]
+  [Beosztás, cég]
+why: |
+  A belső és a külső változat azért kell, mert a kollégák rövid, gyakorlati információt várnak, az ügyfelek pedig udvariasabb, teljes elérhetőséggel ellátott üzenetet. A „mi történik az e-mailjükkel” rész megelőzi a felesleges utánküldéseket.
+
+  Az úti cél és az ok elhagyása biztonsági és adatvédelmi szempontból fontos: az automatikus válasz bárkinek elmegy, aki ír, akár egy idegennek is.
+pitfalls:
+- A helyettes elérhetőségét csak az ő beleegyezésével add meg, és szólj neki előre.
+- Ellenőrizd, hogy a külső válasz tényleg csak a külső címzetteknek menjen ki, ha az e-mail-program ezt külön kezeli.
+follow_ups:
+- Írj egy rövid átadási listát Péternek.
+- Írj egy változatot arra az esetre, ha naponta egyszer ránézek az e-mailre.

@@ -1,0 +1,82 @@
+title: Megbeszélés napirendje és előzetes anyag e-mailben
+seo_title: Meeting napirend és előzetes anyag e-mailben
+summary: A jó megbeszélés előtte dől el. Kapsz időre bontott napirendet döntési pontokkal, és egy rövid e-mailt, ami elmondja, mire készüljenek a résztvevők.
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- meeting
+- napirend
+- megbeszélés
+- e-mail
+- hatékonyság
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Megbeszélést szervezek. Segíts megírni a napirendet és az előzetes e-mailt.
+
+  A megbeszélés célja (mit kell eldönteni vagy elérni): [CÉL]
+  Résztvevők és szerepük: [RÉSZTVEVŐK]
+  Időtartam: [IDŐ]
+  A témák, amelyek szóba jönnek: [TÉMÁK]
+
+  Kérem:
+  1. Napirendet időre bontva. Minden pontnál jelöld, hogy tájékoztatás, megbeszélés vagy döntés, és ki viszi a pontot.
+  2. Egy rövid e-mailt (legfeljebb 150 szó) a résztvevőknek: a cél egy mondatban, a napirend, mit olvassanak el vagy hozzanak előtte.
+  3. Javaslatot, mi az, ami e-mailben is elintézhető, és kivehető a megbeszélésből.
+
+  Ha a cél és az időtartam nem fér össze, mondd meg, és javasolj megoldást.
+example_input:
+- field: CÉL
+  value: Döntés arról, melyik CRM-rendszert vezessük be a három kiválasztott közül.
+- field: RÉSZTVEVŐK
+  value: Értékesítési vezető, két értékesítő, az informatikus, a pénzügyes kolléga és én (projektvezető).
+- field: IDŐ
+  value: 45 perc.
+- field: TÉMÁK
+  value: A három rendszer bemutatása, árak, az értékesítők visszajelzése a próbaidőszakról, informatikai kérdések, döntés, következő lépések, és a csapat karácsonyi bulija.
+example_tool: Claude
+example_output: |
+  **Napirend (45 perc)**
+  | Idő | Pont | Típus | Ki viszi |
+  |---|---|---|---|
+  | 0-5 | A döntés kerete: mi alapján választunk | tájékoztatás | projektvezető |
+  | 5-15 | Az értékesítők tapasztalatai a próbaidőszakból | megbeszélés | értékesítők |
+  | 15-22 | Informatikai szempontok: integráció, adatbiztonság | megbeszélés | informatikus |
+  | 22-27 | Költségek összevetése | tájékoztatás | pénzügy |
+  | 27-40 | Döntés | döntés | értékesítési vezető |
+  | 40-45 | Következő lépések és felelősök | döntés | projektvezető |
+
+  **E-mail**
+  Tárgy: Csütörtök: döntés a CRM-ről. Kérlek, olvasd el előtte
+
+  Sziasztok!
+
+  A csütörtöki 45 perces megbeszélésen eldöntjük, melyik CRM-et vezetjük be a három közül.
+
+  Hogy a döntésre jusson idő, a rendszerek bemutatóját nem ismételjük meg. Kérlek, előtte nézzétek át a mellékelt egyoldalas összehasonlítást.
+
+  Az értékesítők: hozzatok 2-3 konkrét tapasztalatot a próbaidőszakból. Informatika: a fő integrációs kockázatokat röviden.
+
+  Napirend: [a fenti táblázat röviden]
+
+  Köszönöm!
+  [Név]
+
+  **Ami kivehető a megbeszélésből**
+  - A rendszerek bemutatása: mehet előre, írásban.
+  - A karácsonyi buli: ez nem ide tartozik, intézd e-mailben vagy a csapatchatben.
+why: |
+  A tájékoztatás, megbeszélés, döntés jelölés miatt minden résztvevő tudja, mikor mit várnak tőle, és a megbeszélés nem csúszik el a végtelen vitában. Az előre kiküldött anyag az, ami időt szabadít fel a döntésre.
+
+  A „mi vehető ki” rész azért fontos, mert a legtöbb megbeszélés azért lesz hosszú, mert olyasmi is bekerül, ami írásban is elintézhető lenne.
+pitfalls:
+- 'A döntési pontnál előre tisztázd, ki dönt: egy ember, vagy a csapat szavaz.'
+- Ha a résztvevők nem olvassák el az előzetes anyagot, a megbeszélés elején egy két perces összefoglaló segíthet, de ne legyen belőle bemutató.
+follow_ups:
+- Írj egyoldalas összehasonlítást a három rendszerről a jegyzeteim alapján.
+- Írj emlékeztetőt a megbeszélés utánra a döntéssel.

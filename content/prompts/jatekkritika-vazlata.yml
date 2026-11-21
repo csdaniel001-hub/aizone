@@ -1,0 +1,81 @@
+title: Játékkritika vázlata a saját élményedből
+seo_title: 'Játékkritika írása: vázlat saját élményből'
+summary: Végigjátszottál valamit, és írnál róla blogra, fórumra vagy videóba? A jegyzeteidből szerkezetes kritikavázlat lesz, a te véleményeddel, spoilerkezeléssel.
+category: gaming
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- játékkritika
+- review
+- blog
+- videó
+- vélemény
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Kritikát szeretnék írni egy játékról. Segíts felépíteni a saját jegyzeteimből.
+
+  A játék, a platform, és mennyit játszottam vele: [JÁTÉK]
+  A jegyzeteim, benyomásaim, kedvenc és legrosszabb pillanataim: [JEGYZETEK]
+  Hol jelenik meg, kik olvassák: [MEGJELENÉS]
+
+  Kérem:
+  1. A kritika szerkezetét: nyitás, miről szól a játék röviden, a fő erősségek és gyengeségek, kinek ajánlom, összegzés.
+  2. A jegyzeteimből kiemelve, mi a legerősebb érvem és a legerősebb kritikám.
+  3. Hol érdemes konkrét példát hozni (egy jelenet, egy mechanika), spoiler nélkül.
+  4. Egy-két hiányzó szempontot, amire az olvasók kíváncsiak lehetnek (például teljesítmény, ár-érték, hossz), és kérdezz rá, ha nem írtam róla.
+
+  A véleményemet ne változtasd meg, és ne írj olyat, amit nem tapasztaltam. Ha a játékról tényt állítasz (fejlesztő, megjelenés), jelezd, hogy ellenőrizni kell.
+example_input:
+- field: JÁTÉK
+  value: Egy indie metroidvania PC-n, kb. 25 óra végigjátszás.
+- field: JEGYZETEK
+  value: '- A rajzolt világ gyönyörű, minden terület más hangulatú.
+
+    - A harc eleinte nehéz, később nagyon jó lesz.
+
+    - A térkép zavaros, sokszor eltévedtem.
+
+    - A zene felejthető.
+
+    - A második harmadban van egy főellenség, amit hússzor próbáltam.
+
+    - Kb. 25 óra.'
+- field: MEGJELENÉS
+  value: Saját gamer blog, főleg haladó játékosok olvassák.
+example_tool: Claude
+example_output: |
+  **Szerkezet**
+  1. **Nyitás:** a hússzor próbált főellenség (név nélkül). Egy ilyen pillanat jól megmutatja a játék nehézségét és a te viszonyodat hozzá.
+  2. **Miről szól:** két-három mondat a világról és a játékmenetről, cselekmény nélkül.
+  3. **Erősségek:** a rajzolt világ és a területek hangulata, a harc, ami később kinyílik.
+  4. **Gyengeségek:** a térkép, a zene.
+  5. **Kinek ajánlom:** haladó játékosoknak, akik szeretik a kihívást és a felfedezést.
+  6. **Összegzés:** egy mondat, amit egy olvasó megjegyez.
+
+  **A legerősebb érv és kritika**
+  - *Érv:* a harc, ami eleinte nehéz, később nagyon jó lesz. Ez fontos, mert az olvasó az első órákban feladhatja.
+  - *Kritika:* a térkép. Egy metroidvaniában ez komoly gond, mert a műfaj a felfedezésről szól.
+
+  **Konkrét példa helye**
+  - A térkép: írj le egy helyzetet, amikor eltévedtél, és mennyi időt vitt el.
+  - A harc: mi az a pont vagy képesség, amitől „kinyílt”?
+
+  **Hiányzó szempontok, kérdések neked**
+  - Hogyan futott a gépeden? Voltak hibák?
+  - Mennyibe került, és szerinted megéri-e ennyiért?
+  - A 25 óra fő történet, vagy minden mellékes is benne van?
+why: |
+  A saját jegyzetekből épített szerkezet miatt a kritika a te hangod marad, csak rendezettebb lesz. A „legerősebb érv és kritika” kiemelése segít, hogy a kritika ne egy felsorolás legyen, hanem legyen egy fő állítása.
+
+  A hiányzó szempontokra vonatkozó kérdések azért fontosak, mert a haladó olvasók gyakran a teljesítményre és az ár-értékre kíváncsiak, és ezek a jegyzetekből kimaradhatnak.
+pitfalls:
+- Ha a játékot ajándékba vagy a kiadótól kaptad, ezt jelezd a kritikában.
+- Ne használj a játékról mások által készített képernyőképet engedély nélkül, inkább a sajátodat.
+follow_ups:
+- Írj öt címjavaslatot a kritikához.
+- Írd át a szerkezetet egy 8 perces videó forgatókönyvévé.

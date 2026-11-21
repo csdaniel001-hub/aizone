@@ -1,0 +1,81 @@
+title: Túlzsúfolt hét priorizálása
+seo_title: 'Túlzsúfolt hét: feladatok priorizálása AI-jal'
+summary: Több a feladat, mint az idő. A listádból és a naptáradból kiderül, mit csinálj most, mit adj át, mit tolj el, és kinek kell szólnod erről.
+category: irodai-munka
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- priorizálás
+- időbeosztás
+- teendőlista
+- Eisenhower
+- stressz
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Túl sok a dolgom ezen a héten. Segíts priorizálni.
+
+  A feladataim (mi, kinek, határidő, mennyi idő kb.): [FELADATOK]
+  A naptáram: fix megbeszélések és egyéb kötöttségek: [NAPTÁR]
+  Mennyi időm van valójában dolgozni a héten: [IDŐ]
+
+  Kérem:
+  1. Számold össze, mennyi idő kellene a feladatokra, és mennyi van. Mondd meg őszintén, ha nem fér bele.
+  2. Sorold a feladatokat négy csoportba: most csinálom, átadom vagy segítséget kérek, eltolom (kinek kell szólni), elhagyom.
+  3. Egy napokra bontott tervet a „most csinálom” csoportra, a naptáram köré.
+  4. Rövid üzeneteket azoknak, akiknek szólnom kell egy csúszásról.
+
+  A csoportba sorolásnál a határidőt és a következményt nézd, ne csak azt, mi tűnik sürgősnek. Ha valaminek a fontosságát nem tudod megítélni, kérdezz rá.
+example_input:
+- field: FELADATOK
+  value: '1. Negyedéves riport a vezetőnek, péntek 12:00, kb. 5 óra
+
+    2. Ajánlat egy új ügyfélnek, csütörtök, kb. 3 óra
+
+    3. Új kolléga betanítása, a héten, kb. 3 óra
+
+    4. Belső wiki frissítése, nincs határidő, kb. 2 óra
+
+    5. Konferencia-előadás diái, jövő kedd, kb. 4 óra
+
+    6. Költségelszámolás, hónap vége, kb. 1 óra'
+- field: NAPTÁR
+  value: Hétfőn és szerdán délelőtt megbeszélések (kb. 6 óra összesen), kedden fél nap szabadság.
+- field: IDŐ
+  value: Kb. 40 órás hét, ebből 4 szabadság, 6 megbeszélés, marad kb. 30, de a levelezés is elvisz napi 1 órát.
+example_tool: Claude
+example_output: |
+  **Összesítés**
+  Feladatok: 5 + 3 + 3 + 2 + 4 + 1 = 18 óra.
+  Rendelkezésre álló idő: 30 óra mínusz 5 óra levelezés (napi 1 óra × 5 nap) = kb. 25 óra.
+  Elvileg belefér, de a tartalék csak 7 óra, ami egy váratlan ügynél gyorsan elfogy.
+
+  **Csoportok**
+  - **Most csinálom:** ajánlat (csütörtök, új ügyfél), riport (péntek, vezető), betanítás (az új kolléga nem tud dolgozni nélküle).
+  - **Átadom vagy segítséget kérek:** a betanítás egy része, például az eszközök bemutatása, egy tapasztalt kollégára bízható.
+  - **Eltolom:** belső wiki (nincs határidő). Konferenciadiák: hétvégére vagy jövő hétfőre csúsztathatók, de ez szoros. *Kérdés:* lehet-e a diákat hétfőn befejezni, vagy kedden reggel már le kell adni?
+  - **Elhagyom:** semmit, a költségelszámolás hónap végéig ráér, de egy óra, ezért ha marad idő, péntek délután.
+
+  **Napokra bontva**
+  - Hétfő: délelőtt megbeszélések, délután ajánlat (3 óra)
+  - Kedd: fél nap szabadság, délután betanítás (1,5 óra), riport kezdése
+  - Szerda: délelőtt megbeszélések, délután riport (3 óra)
+  - Csütörtök: ajánlat leadása reggel, betanítás (1,5 óra), riport befejezése
+  - Péntek: riport ellenőrzése és leadása délig, délután diák elkezdése
+
+  **Üzenet**
+  *A wikiről a csapatnak:* „A wikifrissítés jövő hétre csúszik, mert ezen a héten két határidős anyagom van. Ha valami sürgősen kellene belőle, szóljatok.”
+why: |
+  Az idő és a feladatok összevetése az első lépés, mert gyakran már ez megmutatja, hogy a hét valójában nem fér bele, és nem a te hatékonyságoddal van a gond. A négy csoport segít, hogy ne csak sorrendet állíts, hanem valamit le is tegyél vagy átadj.
+
+  A következmény szerinti besorolás azért fontos, mert ami sürgősnek tűnik (például egy e-mail), az gyakran kevésbé fontos, mint egy csendben közeledő határidő.
+pitfalls:
+- A becsült időket gyakran alábecsüljük. Hagyj tartalékot, és ha egy feladat tovább tart, igazítsd a tervet.
+- Ha a hét rendszeresen nem fér bele, az nem priorizálási kérdés. Beszélj róla a vezetőddel.
+follow_ups:
+- Írj e-mailt a vezetőmnek, ha a riport és a diák nem férnek bele.
+- Mit delegálhatok a betanításból, és kinek?

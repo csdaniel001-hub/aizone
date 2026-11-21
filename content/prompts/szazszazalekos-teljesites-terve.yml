@@ -1,0 +1,69 @@
+title: 100%-os teljesítés terve spoiler nélkül
+seo_title: 100%-os teljesítés terve játékhoz, spoiler nélkül
+summary: Minden trófeát, gyűjtögetnivalót és mellékküldetést meg akarsz szerezni? Kapsz egy sorrendet, a kihagyható dolgok jelölését és figyelmeztetést, mi zárul le.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- trófeák
+- achievement
+- 100%
+- gyűjtögetés
+- játéktippek
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretném 100%-ra teljesíteni ezt a játékot: [JÁTÉK]
+
+  Platform és verzió (kiegészítőkkel?): [PLATFORM]
+  Hol tartok most: [HOL TARTOK]
+  Mennyire bánom a spoilereket: [SPOILER]
+
+  Kérem:
+  1. Egy sorrendet nagy vonalakban: mit érdemes a fő történet közben, mit utána csinálni.
+  2. A kihagyható dolgok listáját: amit csak egy bizonyos pontig lehet megszerezni, vagy amit egy döntés lezár. Jelöld ezeket külön, figyelmeztetésként.
+  3. Mi az, ami sok időt visz el, és érdemes-e a végére hagyni.
+  4. Tippeket a gyűjtögetéshez, amelyek nem árulnak el cselekményt.
+
+  A cselekményt ne mondd el, a kihagyható dolgoknál csak annyit, hogy „egy adott fejezet után”, ha a spoilerbeállításom ezt kéri. Ha egy részletben nem vagy biztos (például verziófüggő trófea), jelezd, és javasold, hogy ellenőrizzem egy trófeaútmutatóban.
+example_input:
+- field: JÁTÉK
+  value: Hollow Knight
+- field: PLATFORM
+  value: PC, a teljes játék az ingyenes kiegészítőkkel.
+- field: HOL TARTOK
+  value: Most kezdtem, a második területnél vagyok.
+- field: SPOILER
+  value: Nagyon kerülném. Csak annyit mondj, amennyi a lezáruló dolgok miatt muszáj.
+example_tool: Claude
+example_output: |
+  **Sorrend nagy vonalakban**
+  1. Fedezd fel a világot szabadon, és vegyél térképet minden új területen. A térképész szinte minden területen megtalálható: figyelj a földön heverő papírlapokra, ezek vezetnek hozzá.
+  2. A fő történet közben gyűjtsd a talizmánokat és a maszkdarabokat, amikor útba esnek. A legtöbbet később is meg lehet szerezni.
+  3. A fő befejezés előtt menj végig a mellékterületeken, mert a 100%-hoz a kiegészítők tartalma is kell.
+  4. A legnehezebb kihívásokat hagyd a végére.
+
+  **Figyelem: ami lezárulhat**
+  - Egyes szereplők küldetései egy bizonyos ponton túl vagy egy választás után nem folytathatók. Ha egy szereplő megkér valamire, érdemes hamar foglalkozni vele. *(Részletekért egy spoilermentes útmutatót nézz meg, ezt nem árulom el.)*
+  - [Ha valamelyikben nem vagyok biztos, a trófeaútmutatóban ellenőrizd.]
+
+  **Időigényes részek**
+  A legnehezebb harci kihívások sok gyakorlást kérnek. Ezeket a végére hagyd, amikor már minden képességed és talizmánod megvan.
+
+  **Tippek**
+  - Jelöld a térképen a nem elérhető helyeket a térkép-jelölőkkel, hogy később visszataláld.
+  - [...]
+why: |
+  A „mi zárul le” figyelmeztetés a legfontosabb része egy 100%-os tervnek: ezek miatt kell sokszor elölről kezdeni egy játékot. A spoilerszint megadása miatt a terv csak annyit árul el, amennyi a lezáruló dolgok elkerüléséhez muszáj.
+
+  A verziófüggő részletek jelölése azért kell, mert a frissítések és kiegészítők megváltoztathatják a teljesítés feltételeit.
+pitfalls:
+- A modell nem mindig tudja a pontos trófealistát, különösen újabb játékoknál. A pontos listát a platform trófeaoldalán nézd meg.
+- A „100%” a játékban és a trófeáknál nem mindig ugyanaz. Döntsd el, melyikre mész.
+follow_ups:
+- Készíts egy egyszerű ellenőrzőlistát, amit kipipálhatok.
+- Milyen talizmán-összeállítás segít a gyűjtögetésben?

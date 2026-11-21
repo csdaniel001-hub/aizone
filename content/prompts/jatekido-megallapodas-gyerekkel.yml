@@ -1,0 +1,76 @@
+title: Játékidő-megállapodás a gyerekkel, közösen kitalálva
+seo_title: 'Játékidő-megállapodás gyerekkel: szabályok'
+summary: Veszekedés helyett közös megállapodás a játékidőről. Kapsz egy beszélgetési tervet, egy életkorhoz illő megállapodásmintát és ötleteket a kivételes helyzetekre.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szülőknek
+- játékidő
+- képernyőidő
+- család
+- megállapodás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretnék a gyerekemmel közösen kitalálni egy megállapodást a videojátékozásról.
+
+  A gyerek életkora, mit játszik, és most mennyit: [GYEREK]
+  Mi a gond most (veszekedés, alvás, tanulás): [GOND]
+  Mi fontos nekem, és mi lehet fontos neki: [SZEMPONTOK]
+
+  Kérem:
+  1. Egy beszélgetési tervet: hogyan kezdjem, mit kérdezzek, hogyan hallgassam meg az ő szempontjait.
+  2. Egy megállapodásmintát, amit együtt tölthetünk ki: mennyi, mikor, mi az előfeltétel, mi a jutalom vagy következmény, mikor nézzük át.
+  3. Ötleteket a nehéz helyzetekre (egy meccs közepén kell abbahagyni, barátok online várnak).
+  4. Hogyan nézzük át a megállapodást egy hónap után.
+
+  Ne mondj konkrét óraszámot ajánlásként, mert az a családtól és a gyerektől függ. Ne adj egészségügyi tanácsot. Ha a gondok súlyosak, javasold, hogy kérjek szakember segítségét.
+example_input:
+- field: GYEREK
+  value: 11 éves fiú, Fortnite-ot és Minecraftot játszik a barátaival online. Hétköznap is 2-3 órát.
+- field: GOND
+  value: Minden este veszekedés van, amikor abba kell hagyni, és később fekszik le, mint kellene.
+- field: SZEMPONTOK
+  value: Nekem a lefekvés és a házi feladat a fontos. Neki valószínűleg a barátai, akikkel együtt játszik.
+example_tool: Claude
+example_output: |
+  **A beszélgetés**
+  - **Kezdés:** egy nyugodt pillanatban, ne közvetlenül egy veszekedés után. „Szeretnék veled megbeszélni a játékot. Nem azért, mert büntetni akarlak, hanem mert elegem van az esti vitákból, és szerintem neked is.”
+  - **Kérdezd meg:** mit szeret a legjobban a játékban? Kivel szokott játszani, és mikor vannak online a barátai? Mi a legrosszabb neki abban, amikor abba kell hagyni?
+  - **Mondd el a te szempontjaidat:** a lefekvés és a házi. Mondd meg, hogy ezekben nem engedsz, de abban, hogy hogyan érjétek el, közösen döntötök.
+
+  **Megállapodásminta**
+  | Kérdés | A mi döntésünk |
+  |---|---|
+  | Hétköznap mennyit játszhatsz? | |
+  | Mikor (például házi után, vacsora előtt)? | |
+  | Meddig este legkésőbb? | |
+  | Mi az előfeltétel (házi kész, táska bepakolva)? | |
+  | Hétvégén mennyi? | |
+  | Mi a figyelmeztetés módja (például 10 perccel előtte)? | |
+  | Mi történik, ha nem tartod be? | |
+  | Mikor nézzük át? | |
+
+  **Nehéz helyzetek**
+  - **Egy meccs közepén:** a figyelmeztetés legyen 10-15 perccel előtte, hogy ne kezdjen új meccsbe. Beszéljétek meg, hogy egy elkezdett meccset befejezhet-e.
+  - **A barátok várják:** egyeztessétek az időpontot a barátaival is. Ha a többiek később játszanak, keressetek egy közös idősávot.
+
+  **Átnézés egy hónap után**
+  Üljetek le újra: mi működött, mi nem? A megállapodás változhat, de csak közös döntéssel.
+
+  **Ha a gondok súlyosak** (például a gyerek nem tudja abbahagyni, és ez a tanulását, alvását vagy a kapcsolatait is tartósan rontja), érdemes gyerekpszichológushoz vagy a háziorvoshoz fordulni.
+why: |
+  A közös kitöltés azért működik, mert a gyerek magáénak érzi a megállapodást, és nem kívülről rákényszerített szabálynak. A barátok szempontjának beemelése fontos, mert egy tízéves számára az online játék gyakran közösségi élmény.
+
+  A konkrét óraszám és az egészségügyi tanács tilalma azért kell, mert ez a gyerektől, a családtól és a helyzettől függ, és szakember tudja megítélni, ha komoly a gond.
+pitfalls:
+- A megállapodást mindkettőtöknek be kell tartania. Ha te nem tartod be a figyelmeztetést, ő sem fogja a szabályokat.
+- Nézd meg a játékok szülői felügyeleti beállításait, de ezek csak kiegészítik a megállapodást, nem helyettesítik.
+follow_ups:
+- Hogyan állítsam be a szülői felügyeletet a konzolon?
+- Mit csináljak, ha a megállapodás első héten nem működik?

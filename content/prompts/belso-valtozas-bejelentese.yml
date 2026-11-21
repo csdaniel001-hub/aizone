@@ -1,0 +1,81 @@
+title: Belső változás bejelentése a kollégáknak
+seo_title: 'Belső változás bejelentése: e-mail kollégáknak'
+summary: Új rendszer, új folyamat vagy átszervezés jön. Kapsz egy világos bejelentést arról, mi változik, miért, kit érint és mikortól, valamint a valószínű kérdéseket.
+category: irodai-munka
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- változáskezelés
+- belső kommunikáció
+- bejelentés
+- e-mail
+- csapat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Belső változást kell bejelentenem a kollégáknak. Segíts megírni.
+
+  Mi változik: [VÁLTOZÁS]
+  Miért: [OK]
+  Kiket érint, és hogyan: [ÉRINTETTEK]
+  Mikortól, és milyen lépésekben: [IDŐZÍTÉS]
+  Hol kérdezhetnek, és milyen segítség lesz: [SEGÍTSÉG]
+
+  Kérem:
+  1. Egy bejelentést (e-mail vagy belső poszt), legfeljebb 250 szóban, ebben a sorrendben: mi változik, kit érint, mikortól, miért, mit kell tenni, hol kérdezhetnek.
+  2. 5-6 valószínű kérdést válasszal, amit GYIK-ként csatolhatok.
+  3. Egy rövid változatot a csapatchatbe.
+
+  Ne szépítsd a változást, és ne ígérj olyat, ami nincs a megadottakban. Ha valamire még nincs válasz, azt őszintén írd le.
+example_input:
+- field: VÁLTOZÁS
+  value: Az eddigi papíralapú szabadságkérés helyett egy online rendszerben kell kérni a szabadságot.
+- field: OK
+  value: A papírok elvesztek, és a nyilvántartás sok hibát tartalmazott.
+- field: ÉRINTETTEK
+  value: Mind a 60 munkatárs. A vezetők jóváhagynak az új rendszerben.
+- field: IDŐZÍTÉS
+  value: Január 15-től. Január 1-15. között még a papírt is elfogadjuk.
+- field: SEGÍTSÉG
+  value: Két rövid online bemutató január 8-án és 10-én, a HR-es kolléga segít. A mobilalkalmazásról még nem döntöttünk.
+example_tool: Claude
+example_output: |
+  **Bejelentés**
+  Tárgy: Január 15-től online kérjük a szabadságot
+
+  Kedves Kollégák!
+
+  Január 15-től a szabadságot online, egy új rendszerben kell kérni, a papíralapú kérőlap helyett. Ez mindenkit érint: a kéréseket a munkatársak adják be, a vezetők pedig ugyanitt hagyják jóvá.
+
+  Január 1. és 15. között még papíron is beadhatjátok a kérést, utána csak online.
+
+  Miért? Az utóbbi időben több papír elveszett, és a nyilvántartásban is sok hiba volt. Az online rendszerben minden kérés és jóváhagyás nyomon követhető lesz.
+
+  Mit kell tenned? Gyere el az egyik rövid online bemutatóra január 8-án vagy 10-én. A belépési adatokat előtte e-mailben küldjük.
+
+  Kérdés esetén a HR-es kollégánk segít: [név, elérhetőség].
+
+  [Aláírás]
+
+  **GYIK**
+  1. *Kell-e újra beadnom a már jóváhagyott szabadságomat?* [Ezt nem adtad meg, döntsd el, mielőtt kiküldöd.]
+  2. *Mobilról is működik?* A mobilalkalmazásról még nem döntöttünk. Amint tudjuk, jelezzük.
+  3. *Mi van, ha nem tudok elmenni a bemutatóra?* [Lesz-e felvétel vagy leírás? Ezt érdemes eldönteni.]
+  4. [...]
+
+  **Csapatchat**
+  Január 15-től online kérjük a szabadságot. Január 8-án és 10-én rövid bemutató lesz, a részleteket e-mailben küldtük.
+why: |
+  A „mi, kit, mikor” sorrend az elején azért fontos, mert a legtöbben csak az első bekezdést olvassák el, és abból akarják tudni, mi a teendőjük. A „miért” utána jön, röviden, hogy értsék, de ne kelljen végigolvasni a teendőkért.
+
+  A szépítés tilalma és a nyitott kérdések őszinte jelzése építi a bizalmat: ha a kollégák később rájönnek, hogy valamit elhallgattak, a következő változást nehezebben fogadják el.
+pitfalls:
+- A GYIK nyitott kérdéseire (például a már jóváhagyott szabadságok) a kiküldés előtt legyen válasz.
+- Ha a változás munkajogi kérdést érint, egyeztesd a HR-rel vagy jogásszal.
+follow_ups:
+- Írj egy rövid útmutatót a rendszer használatához a bemutató után.
+- Írj emlékeztetőt január 14-re.

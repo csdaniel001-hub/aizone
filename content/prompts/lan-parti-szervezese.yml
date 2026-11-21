@@ -1,0 +1,79 @@
+title: LAN-parti szervezése otthon vagy közösségi térben
+seo_title: 'LAN-parti szervezése: lista, játékok, program'
+summary: Barátokkal egy helyen, gépekkel, egész éjszaka? Kapsz eszköz- és hálózati listát, játékválasztást, programot és egy egyszerű költségmegosztást.
+category: gaming
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- LAN-parti
+- multiplayer
+- barátok
+- szervezés
+- hálózat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  LAN-partit szervezek. Segíts megtervezni.
+
+  Hányan leszünk, mivel jönnek (asztali gép, laptop, konzol): [RÉSZTVEVŐK]
+  Helyszín (lakás, közösségi tér), mennyi idő: [HELYSZÍN]
+  Milyen játékokat szeretünk: [JÁTÉKOK]
+  Keret, és ki mit hoz: [KERET]
+
+  Kérem:
+  1. Eszköz- és hálózati listát: áram, hosszabbítók, kapcsoló (switch), kábelek, internet.
+  2. Mire figyeljek az áramellátásnál (hány gép egy körön), és mi az, amit egy villanyszerelő tud megmondani. Ne adj konkrét terhelési számot.
+  3. 6-8 játékot, ami illik a létszámhoz és az ízlésünkhöz, megjelölve, melyik működik helyi hálózaton, és melyikhez kell mindenkinek saját példány.
+  4. Programot óráról órára, szünetekkel és evéssel.
+  5. Költségmegosztást a megadott adatok alapján.
+
+  Ha egy játék helyi hálózati támogatásában nem vagy biztos, jelezd, hogy ellenőrizni kell.
+example_input:
+- field: RÉSZTVEVŐK
+  value: 8 fő, 6 asztali gép monitorral, 2 laptop.
+- field: HELYSZÍN
+  value: Egy barát családi házának nappalija, szombat délutántól vasárnap délelőttig.
+- field: JÁTÉKOK
+  value: Kooperatív és csapatjátékok, régebbi klasszikusok is jöhetnek.
+- field: KERET
+  value: Fejenként 5000 Ft a kajára. A házigazda adja az internetet és a helyet.
+example_tool: Claude
+example_output: |
+  **Eszközök és hálózat**
+  - Hálózati kapcsoló (switch) legalább 8 porttal, plusz egy port a routernek. Ha van, 16 portos, hogy maradjon tartalék.
+  - UTP-kábel mindenkinek, hosszabbak is, mert a nappali nem lesz kicsi.
+  - Hosszabbítók és elosztók, túlfeszültségvédelemmel.
+  - Fejhallgató mindenkinek, hogy ne legyen nyolc gép hangja egy szobában.
+
+  **Áramellátás**
+  Nyolc gép és monitor együtt jelentős terhelés. Ne tedd mindet egy aljzatra vagy egy körre. A ház biztosítéktábláján nézd meg, melyik aljzat melyik körön van, és oszd szét a gépeket. Ha bizonytalan vagy, kérdezz meg egy villanyszerelőt, mennyit bírnak a körök. Ezt én nem tudom megmondani.
+
+  **Játékok**
+  | Játék | Létszám | Helyi hálózat? | Kell saját példány? |
+  |---|---|---|---|
+  | Age of Empires II: Definitive Edition | 8 | *ellenőrizni* | igen |
+  | Left 4 Dead 2 | 4+4 | *ellenőrizni* | igen |
+  | [...] | | | |
+
+  **Program**
+  - 15:00 érkezés, gépek felállítása, hálózat tesztelése (ez mindig tovább tart, mint gondolnád)
+  - 16:30 első játék, kooperatív bemelegítés
+  - 19:00 vacsora, képernyő nélkül
+  - 20:00 csapatverseny [...]
+
+  **Költség**
+  8 fő × 5000 Ft = 40 000 Ft a kajára. Egy ember vásárol, és a többiek átutalják neki, előre. A házigazdát érdemes kihagyni a befizetésből, vagy közösen venni neki valamit köszönetként.
+why: |
+  A hálózati és áramellátási lista azért kerül előre, mert egy LAN-parti leggyakrabban itt csúszik el: egy hiányzó kábel vagy egy leoldó biztosíték órákat visz el. Az áramellátásnál a konkrét számok tiltása biztonsági okból fontos, mert ezt csak a ház ismeretében lehet megítélni.
+
+  A helyi hálózati támogatás ellenőrzése azért kell, mert sok régebbi játéknál ez megváltozott a felújított kiadásokban, és a modell ebben gyakran pontatlan.
+pitfalls:
+- Ha a biztosíték leold, ne kapcsold vissza azonnal ugyanazzal a terheléssel. Oszd szét a gépeket, mielőtt újra próbálod.
+- Előtte egy héttel kérd meg mindenkit, hogy frissítse a játékokat otthon, mert a helyszínen a letöltés elviheti az egész délutánt.
+follow_ups:
+- Írj meghívót a csapatchatbe.
+- Készíts egy egyszerű versenyrendszert a csapatjátékokra.

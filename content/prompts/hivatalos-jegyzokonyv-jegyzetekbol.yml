@@ -1,0 +1,97 @@
+title: Hivatalos jegyzőkönyv a megbeszélés jegyzeteiből
+seo_title: Jegyzőkönyv írása jegyzetekből AI-jal
+summary: 'Közgyűlés, társasházi gyűlés vagy céges ülés: a jegyzeteidből rendezett jegyzőkönyv lesz határozatokkal, szavazati arányokkal és hiánylistával.'
+category: irodai-munka
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- jegyzőkönyv
+- közgyűlés
+- határozat
+- társasház
+- egyesület
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj jegyzőkönyvet a jegyzeteim alapján.
+
+  Az ülés (szervezet, típus, dátum, helyszín): [ÜLÉS]
+  Jelenlévők, határozatképesség: [JELENLÉVŐK]
+  A jegyzeteim (napirendi pontok, felszólalások, szavazások): [JEGYZETEK]
+  A szervezet jegyzőkönyvi előírásai, ha ismertek: [ELŐÍRÁSOK]
+
+  Kérem a jegyzőkönyvet ebben a szerkezetben:
+  - fejléc (szervezet, ülés típusa, időpont, helyszín),
+  - jelenlévők, határozatképesség megállapítása,
+  - levezető elnök, jegyzőkönyvvezető, hitelesítők,
+  - napirendi pontonként: rövid összefoglaló, határozat számmal, szavazati arány (igen, nem, tartózkodás),
+  - záró rész, aláírások helye.
+
+  Csak a jegyzetekben szereplő adatokat használd. Ahol hiányzik egy adat (például szavazati arány), hagyj kitöltendő helyet, és gyűjtsd ki a végén. A felszólalásokat semlegesen foglald össze, véleményezés nélkül. A jogi megfelelőséget nem tudod megítélni, ezt jelezd.
+example_input:
+- field: ÜLÉS
+  value: Társasházi közgyűlés, 2026. november 18., 18:00, a ház közös helyisége.
+- field: JELENLÉVŐK
+  value: A tulajdoni hányadok 62%-át képviselő tulajdonosok jelen voltak.
+- field: JEGYZETEK
+  value: 'Levezető: a közös képviselő. Jegyzőkönyv: Szabó Anna. Hitelesítők: két tulajdonos, nevük nincs meg.
+
+    1. Tetőjavítás: árajánlat 4,2 millió Ft. Kiss úr szerint drága, kérne másik ajánlatot. Szavazás: elfogadva, igen többség.
+
+    2. Közös költség emelése januártól 10%-kal: elfogadva, 55% igen, 5% nem, 2% tartózkodás.
+
+    3. Egyebek: a kerékpártároló zárjának cseréje, nem szavaztak.'
+- field: ELŐÍRÁSOK
+  value: Nem ismerem pontosan, a ház szervezeti és működési szabályzata nincs nálam.
+example_tool: Claude
+example_output: |
+  **JEGYZŐKÖNYV**
+  Készült: [társasház neve, címe] közgyűlésén
+  Időpont: 2026. november 18., 18:00
+  Helyszín: a ház közös helyisége
+
+  **Jelenlévők, határozatképesség**
+  A jelenléti ív szerint a tulajdoni hányadok 62%-át képviselő tulajdonosok jelentek meg. A közgyűlés [határozatképes / a határozatképesség feltételeit a szabályzat szerint ellenőrizni].
+
+  **Tisztségviselők**
+  Levezető elnök: a közös képviselő, [név]
+  Jegyzőkönyvvezető: Szabó Anna
+  Hitelesítők: [név], [név]
+
+  **1. napirendi pont: tetőjavítás**
+  A közgyűlés megtárgyalta a tetőjavításra beérkezett 4,2 millió Ft-os árajánlatot. Egy tulajdonos az ajánlatot drágának tartotta, és újabb ajánlat bekérését javasolta.
+  **1/2026. (XI. 18.) határozat:** a közgyűlés a tetőjavításra vonatkozó 4,2 millió Ft-os árajánlatot elfogadja.
+  Szavazás: igen: [ ]%, nem: [ ]%, tartózkodás: [ ]%
+
+  **2. napirendi pont: közös költség emelése**
+  **2/2026. (XI. 18.) határozat:** a közgyűlés a közös költséget 2027. januártól 10%-kal emeli.
+  Szavazás: igen: 55%, nem: 5%, tartózkodás: 2%
+
+  **3. napirendi pont: egyebek**
+  Felmerült a kerékpártároló zárjának cseréje. Ebben a kérdésben szavazás nem volt.
+
+  [Az ülés vége: időpont]
+
+  Aláírások: levezető elnök, jegyzőkönyvvezető, hitelesítők
+
+  **Hiányzó adatok**
+  - A hitelesítők neve
+  - Az 1. pont szavazati aránya („igen többség” nem elég)
+  - Az ülés vége
+  - A határozatok számozása a ház saját rendje szerint
+
+  **Fontos:** a jegyzőkönyv tartalmi és formai követelményeit a társasházi törvény és a ház szabályzata határozza meg. Ezt nem tudom megítélni, és ez nem jogi tanácsadás. Kiküldés előtt nézesd át a közös képviselővel.
+why: |
+  A napirendi pontonkénti szerkezet és a határozatok számozása teszi a jegyzőkönyvet később visszakereshetővé. A szavazati arányok pontos rögzítése a legfontosabb, mert ezen múlhat, hogy egy határozat érvényes-e.
+
+  A hiányzó adatok kigyűjtése és a semleges összefoglalás azért kell, mert egy jegyzőkönyv hivatalos dokumentum: a kitalált arány vagy a véleményező megfogalmazás vitához vezethet.
+pitfalls:
+- A felszólalók nevét csak akkor írd ki, ha ez nálatok szokás és a szabályzat szerint rendben van. Az összefoglalóban elég a „tulajdonos” megnevezés is.
+- A határozatképességet és a szükséges szavazati arányt a vonatkozó jogszabály és a szabályzat szerint ellenőrizd. Bizonyos döntésekhez minősített többség kellhet.
+follow_ups:
+- Írj egy rövid tájékoztatót a ház lakóinak a határozatokról.
+- Írj e-mailt, amelyben a hiányzó adatokat bekérem.
