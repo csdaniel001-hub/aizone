@@ -1,0 +1,72 @@
+title: Levél a szülőknek utánpótlásedzőként
+seo_title: Levél a szülőknek utánpótlásedzőként
+summary: Új szezon, új szabályok, vagy egy kényes helyzet a pálya szélén? Világos, barátságos szülői levelet kapsz, amely elmondja, mit kérsz és miért.
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- utánpótlás
+- edző
+- szülők
+- kommunikáció
+- gyereksport
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Utánpótlásedző vagyok, és levelet szeretnék írni a szülőknek.
+
+  A csapat (sport, korosztály, létszám): [CSAPAT]
+  Miről szól a levél: [TÉMA]
+  Amit mindenképp el kell mondanom (időpontok, kérések, változások): [TARTALOM]
+  A hangnem: [HANGNEM]
+
+  Kérem:
+  - Rövid, áttekinthető levelet, a legfontosabb információval az elején.
+  - A kéréseknél egy mondat indoklást, hogy a szülők értsék, miért fontos.
+  - A végén, hol és mikor tudnak kérdezni.
+
+  Gyerekeket név szerint ne említs, és ne írj semmit, ami egy-egy gyereket vagy családot kiemelne. Ne adj egészségügyi vagy étkezési tanácsot.
+example_input:
+- field: CSAPAT
+  value: U11-es kosárlabdacsapat, 16 gyerek.
+- field: TÉMA
+  value: Az utóbbi meccseken néhány szülő hangosan instruálta a gyerekeket és kritizálta a játékvezetőt.
+- field: TARTALOM
+  value: Kérem, hogy meccsen csak biztassanak, ne adjanak taktikai utasítást. A játékvezetőt ne kritizálják. Szezon közbeni szülői megbeszélés december 6-án 17 órakor a tornateremben.
+- field: HANGNEM
+  value: Barátságos, de egyértelmű. Nem akarok senkit megbántani.
+example_tool: Claude
+example_output: |
+  **Tárgy: Kérés a meccsekre és szülői megbeszélés december 6-án**
+
+  Kedves Szülők!
+
+  Köszönöm, hogy ilyen sokan kijártok a meccsekre, a gyerekek érzik és élvezik a támogatást. Két kérésem lenne, és egy időpont.
+
+  **1. A pálya széléről csak biztatás**
+  Kérlek, a meccseken csak biztassátok a gyerekeket, taktikai utasítást ne adjatok. Ha a pálya széléről más utasítás jön, mint tőlem, a gyerekek összezavarodnak, és nem tudják, kire figyeljenek. Ilyenkor általában egyikre sem.
+
+  **2. A játékvezetők tisztelete**
+  A játékvezetők sokszor fiatalok, maguk is tanulnak. Ha valami nem tetszik, szóljatok nekem a meccs után, és megbeszéljük. A gyerekek tőlünk tanulják, hogyan kezeljük a vitás helyzeteket.
+
+  **Szülői megbeszélés**
+  December 6., 17:00, tornaterem. Átbeszéljük a szezon első felét és a tavaszi terveket. Ha nem tudsz jönni, írj, és utána összefoglalom.
+
+  Kérdés esetén edzés előtt és után megtaláltok, vagy írjatok ide.
+
+  Köszönöm, hogy segítetek ebben!
+  [Név]
+why: |
+  A legfontosabb információ elöl, rövid indoklással: így a szülők akkor is megértik a kérést, ha csak belenéznek a levélbe. Az indoklás miatt nem tiltásként, hanem közös célként hat.
+
+  A nevek és a kiemelés tiltása azért kell, mert egy csoportos levélben egy célzott megjegyzés megszégyenítheti a családot, és rontja a csapat légkörét.
+pitfalls:
+- Ha egy szülővel konkrét gond van, azt négyszemközt beszéld meg, ne csoportos levélben.
+- Az egyesület szabályzatát vagy etikai kódexét érdemes csatolni vagy linkelni, ha van.
+follow_ups:
+- Írj ebből egy rövid változatot a szülői csoportchatbe.
+- Hogyan beszéljek négyszemközt egy szülővel, aki a játékvezetőt kritizálta?

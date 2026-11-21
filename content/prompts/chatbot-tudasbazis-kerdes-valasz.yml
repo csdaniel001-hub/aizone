@@ -1,0 +1,79 @@
+title: Kérdés-válasz párok chatbot-tudásbázishoz
+seo_title: 'Chatbot tudásbázis: kérdés-válasz párok AI-jal'
+summary: Ügyfélszolgálati chatbotot töltenél fel tudással? A dokumentumaidból egyértelmű kérdés-válasz párok készülnek változatos kérdésformákkal és forrással.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- chatbot
+- tudásbázis
+- GYIK
+- automatizálás
+- ügyfélszolgálat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts kérdés-válasz párokat egy ügyfélszolgálati chatbot tudásbázisához.
+
+  A forrásszöveg (szabályzat, GYIK, termékleírás): [FORRÁS]
+  Kik kérdeznek, és hogyan: [ÜGYFELEK]
+  Mikor kell a chatbotnak emberhez irányítani: [ÁTADÁS]
+
+  Kérem:
+  1. Minden fontos információhoz egy kérdés-válasz párt. A válasz legyen rövid (1-3 mondat), és álljon meg önmagában.
+  2. Minden kérdéshez 2-3 másik megfogalmazást, ahogy egy ügyfél tényleg kérdezné (hétköznapi szavakkal, akár elgépelve).
+  3. Minden válasz mellé, melyik forrásrészből származik.
+  4. Egy listát azokról a kérdésekről, amelyekre a forrás nem ad választ, de az ügyfelek valószínűleg kérdeznék.
+
+  Csak a forrásban szereplő információt használd. Amit a forrás nem mond ki egyértelműen, azt ne válaszold meg, hanem tedd a hiánylistára.
+example_input:
+- field: FORRÁS
+  value: 'Szállítás: belföldön 2-4 munkanap. 20 000 Ft felett ingyenes, alatta 1 490 Ft.
+
+    Elállás: a kézhezvételtől számított 14 napon belül, indoklás nélkül. A visszaküldés költsége a vásárlót terheli.
+
+    Fizetés: bankkártya, utánvét (+390 Ft).'
+- field: ÜGYFELEK
+  value: Webshopvásárlók, sokan mobilról, röviden kérdeznek.
+- field: ÁTADÁS
+  value: Reklamáció, sérült termék, rendelés módosítása.
+example_tool: Claude
+example_output: |
+  **1. Mennyi idő alatt érkezik meg a rendelés?**
+  Válasz: Belföldön 2-4 munkanap alatt érkezik meg a csomagod.
+  Változatok: „mikor jön a csomag” / „hány nap a szállítás” / „mikor kapom meg”
+  Forrás: Szállítás
+
+  **2. Mennyibe kerül a szállítás?**
+  Válasz: 20 000 Ft feletti rendelésnél ingyenes, alatta 1 490 Ft.
+  Változatok: „szallitasi dij” / „ingyenes a szállítás?” / „mennyi a posta”
+  Forrás: Szállítás
+
+  **3. Visszaküldhetem a terméket?**
+  Válasz: Igen, a kézhezvételtől számított 14 napon belül indoklás nélkül elállhatsz a vásárlástól. A visszaküldés költsége téged terhel.
+  Változatok: „vissza lehet küldeni?” / „nem tetszik, mit csináljak” / „elállás”
+  Forrás: Elállás
+
+  **4. Hogyan fizethetek?** [...]
+
+  **Emberhez irányítás**
+  Ha a kérdés reklamációról, sérült termékről vagy rendelésmódosításról szól: „Ebben egy kollégám tud segíteni, átirányítalak.”
+
+  **Hiánylista (a forrás nem válaszol rá)**
+  - Külföldre szállítotok?
+  - Hogyan kapom vissza a pénzt elállás után, és mennyi idő alatt?
+  - Lehet-e személyesen átvenni?
+why: |
+  A rövid, önálló válaszok azért fontosak, mert a chatbot egy-egy párt emel ki, kontextus nélkül. A változatos kérdésformák javítják a találati pontosságot, mert az ügyfelek ritkán a GYIK szavaival kérdeznek.
+
+  A forrásmegjelölés és a hiánylista a két biztonsági háló: az egyik ellenőrizhetővé teszi a válaszokat, a másik megmutatja, hol hallgatna a chatbot, vagy rosszabb esetben hol találna ki valamit.
+pitfalls:
+- A jogi tartalmú válaszokat (elállás, garancia) mindig a hatályos szabályzat és a jogszabályok szerint ellenőriztesd.
+- A tudásbázist frissítsd, amikor a szabályzat változik, különben a chatbot régi információt ad.
+follow_ups:
+- Válaszold meg a hiánylista kérdéseit, ha megadom a hiányzó információt.
+- Írj 10 tesztkérdést, amivel ellenőrizhetem a chatbotot.

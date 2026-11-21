@@ -1,0 +1,68 @@
+title: Szinopszis és kísérőlevél kiadónak
+seo_title: Szinopszis és kísérőlevél kiadónak AI-jal
+summary: Kész a kéziratod, és beküldenéd egy kiadónak? Kapsz egy egyoldalas szinopszist a teljes cselekménnyel, és egy rövid, személyes kísérőlevelet.
+category: regenyiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- szinopszis
+- kiadó
+- kézirat
+- kísérőlevél
+- regényírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megírni a szinopszist és a kísérőlevelet a regényemhez, amit kiadónak küldök be.
+
+  Cím, műfaj, terjedelem: [ALAPADATOK]
+  A teljes cselekmény a befejezéssel együtt, vázlatosan: [CSELEKMÉNY]
+  A főszereplő és a fő konfliktus: [FŐSZEREPLŐ]
+  Kinek küldöm, és mit kér a kiadó: [KIADÓ]
+
+  Kérem:
+  1. Szinopszist legfeljebb 500 szóban, jelen időben, harmadik személyben, a befejezéssel együtt. A kiadó a teljes történetet akarja látni, ezért ne hagyj függőben semmit.
+  2. Kísérőlevelet legfeljebb 250 szóban: egy mondatos pitch, rövid bemutatás, miért ennél a kiadónál, rólam két mondat.
+
+  A szöveg az én történetemet mondja el, ne tegyél bele új fordulatot vagy szereplőt. Ha a cselekményben ellentmondást vagy hiányt látsz, jelezd külön, ne töltsd ki magadtól.
+example_input:
+- field: ALAPADATOK
+  value: Hamvak alatt, lélektani krimi, kb. 320 oldal.
+- field: CSELEKMÉNY
+  value: Egy fiatal tűzvizsgáló nő egy vidéki faluban gyújtogatásokat vizsgál. Rájön, hogy a tüzek a húsz évvel korábbi, saját gyerekkori házukat elpusztító tűz mintáját követik. Kiderül, hogy a gyújtogató az öccse, aki azt hiszi, a nővére akkor szándékosan hagyta őt bent. A végén a nővér egy újabb tűzből menti ki az öccsét, aki feladja magát.
+- field: FŐSZEREPLŐ
+  value: 'Kovács Réka, 31 éves tűzvizsgáló. A belső konfliktusa: nem emlékszik pontosan a gyerekkori tűz éjszakájára.'
+- field: KIADÓ
+  value: Hazai közepes kiadó, krimisorozattal. Szinopszist, kísérőlevelet és az első három fejezetet kéri.
+example_tool: Claude
+example_output: |
+  **Szinopszis**
+  Kovács Réka harmincegy éves tűzvizsgáló, akit egy vidéki faluba küldenek, ahol hetek óta égnek a pajták. A helyiek egy idegenre gyanakszanak, Réka viszont egy furcsa mintát vesz észre: a gyújtogató mindig ugyanabban a sorrendben, ugyanolyan gyújtóanyaggal dolgozik.
+
+  Ahogy a tüzek közelebb érnek a falu közepéhez, Réka rájön, hogy a minta ismerős. Pontosan így égett le húsz évvel korábban a saját gyerekkori házuk is, egy szomszéd faluban. Arra az éjszakára nem emlékszik tisztán. [...]
+
+  A nyomozás során kiderül, hogy a gyújtogató az öccse, Dani, aki évek óta abban a hitben él, hogy Réka szándékosan hagyta bent a lángoló házban. [...]
+
+  A tetőponton Dani egy újabb tüzet gyújt, és bent marad. Réka utánamegy, és kimenti. Dani a kórházban feladja magát. Réka pedig a nyomozás végén először meri visszaidézni azt az éjszakát.
+
+  **Kísérőlevél**
+  Tisztelt [Szerkesztő neve]!
+
+  A *Hamvak alatt* egy 320 oldalas lélektani krimi egy tűzvizsgálóról, aki egy gyújtogatássorozat nyomában a saját elfojtott múltjával találkozik. [...]
+
+  **Amit jeleznék**
+  A cselekményből nem derül ki, mi történt valójában a gyerekkori tűz éjszakáján. Ha ezt a regény megválaszolja, érdemes egy mondatban a szinopszisba is beleírni.
+why: |
+  A befejezés kötelező szerepeltetése a legfontosabb: a kezdők gyakran fülszövegként írják a szinopszist, a szerkesztő viszont a teljes ívet akarja látni. A szóhatárok a kiadók szokásos elvárásait követik, de a pontos kérést mindig a kiadó oldalán nézd meg.
+
+  Az új fordulatok tiltása és a hiányok jelzése azért fontos, mert a modell szívesen „javít” a történeten, ez pedig a szinopszisban hamis képet ad a kéziratról.
+pitfalls:
+- Minden kiadónak saját beküldési szabálya van (terjedelem, formátum, fájltípus). Ezeket a kiadó honlapján ellenőrizd.
+- A kísérőlevelet mindig személyre szabd. A „miért ennél a kiadónál” részbe olyan konkrétumot írj, ami tényleg igaz.
+follow_ups:
+- Írd meg a szinopszist 150 szavas rövid változatban is.
+- Milyen kérdést tehet fel a szerkesztő a szinopszis alapján?

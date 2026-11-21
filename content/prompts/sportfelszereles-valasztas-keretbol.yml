@@ -1,0 +1,71 @@
+title: Sportfelszerelés választása szűk keretből
+seo_title: Sportfelszerelés választása szűk keretből
+summary: Elkezdenél egy sportot, de nem akarsz vagyonokat költeni rá? Megtudod, mire érdemes költeni, mi ráér, és mit vehetsz használtan nyugodtan.
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- sportfelszerelés
+- vásárlás
+- kezdőknek
+- költségvetés
+- használt
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Elkezdenék egy sportot, segíts okosan beszerezni a felszerelést.
+
+  A sport, és milyen szinten, milyen gyakran: [SPORT]
+  A keretem: [KERET]
+  Ami már megvan: [AMI MEGVAN]
+
+  Kérem:
+  1. Sorold három csoportba a felszerelést: kezdéshez kell, később ráér, és nem kell kezdőnek.
+  2. Mindegyiknél: mire figyeljek vásárláskor, és mit érdemes kipróbálni vásárlás előtt.
+  3. Mit vehetek nyugodtan használtan, és mit inkább újonnan (biztonsági vagy higiéniai okból).
+  4. Hogyan osszam be a keretet.
+
+  Konkrét árat és márkát ne javasolj, mert ezek változnak. Ha egy eszköz biztonsági szempontból fontos (például bukósisak), azt hangsúlyozd.
+example_input:
+- field: SPORT
+  value: Kerékpározás, hétvégi túrázás 30-60 km-en, aszfalton és jó minőségű földutakon.
+- field: KERET
+  value: 200 000 Ft mindenre.
+- field: AMI MEGVAN
+  value: Sportos ruha, egy régi hátizsák.
+example_tool: Claude
+example_output: |
+  **Kezdéshez kell**
+  - **Kerékpár.** Ez viszi el a keret nagy részét. Aszfaltra és jó földútra egy gravel vagy trekking kerékpár illik. A legfontosabb a jó méret: próbáld ki vásárlás előtt, és kérd meg az eladót, hogy állítsa be a nyereg magasságát.
+  - **Bukósisak.** Biztonsági okból ez kötelező tétel a listán. Újonnan vedd, mert egy esést elszenvedett sisak már nem véd megfelelően, és a használtnál ezt nem látod.
+  - **Lámpa elöl és hátul, csengő.** A közúti közlekedéshez ezek kötelező tartozékok lehetnek, nézd meg a KRESZ aktuális előírásait.
+  - **Pótbelső, pumpa, gumileszedő.** Egy defekt 30 km-re otthontól nagyon hosszú gyaloglás.
+  - **Kulacs és kulacstartó.**
+
+  **Később ráér**
+  - Kerékpáros nadrág, kesztyű: néhány túra után derül ki, kell-e.
+  - Kerékpáros cipő és patentpedál: kezdőként nem szükséges.
+
+  **Nem kell kezdőnek**
+  - Kerékpáros számítógép, teljesítménymérő.
+
+  **Használtan nyugodtan**
+  - Maga a kerékpár, ha megnézeted egy szerviznél vagy hozzáértő ismerőssel (váz, fékek, lánc, kerekek).
+  - **Inkább újonnan:** bukósisak, nadrág.
+
+  **A keret beosztása**
+  A kerékpárra menjen a nagy része, de hagyj ki egy részt a sisakra, a lámpákra és a szerelőkészletre. Ha a kerékpár után nem marad elég, inkább olcsóbb biciklit vegyél, mint hogy a sisakon spórolj.
+why: |
+  A három csoport megakadályozza a leggyakoribb kezdő hibát: hogy az első lelkesedésben olyan dolgokra menjen el a pénz, amiről később kiderül, hogy nem is kell. A használt-új szétválasztás pénzt spórol, ott, ahol biztonságos.
+
+  A márkák és árak tilalma azért kell, mert ezek gyorsan változnak, a vásárlási szempontok viszont maradnak.
+pitfalls:
+- A közlekedési előírásokat (lámpa, láthatósági mellény) a KRESZ aktuális szövegében ellenőrizd.
+- Használt kerékpárnál kérj papírt vagy bizonyítékot a származásáról, hogy ne lopott holmit vegyél.
+follow_ups:
+- Mit nézzek meg egy használt kerékpáron, mielőtt megveszem?
+- Milyen alap karbantartást csináljak magam?

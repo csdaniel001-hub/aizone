@@ -1,0 +1,74 @@
+title: Írási terv a kézirat befejezéséhez
+seo_title: 'Írási terv: hogyan fejezd be a regényed'
+summary: Félbehagyott regény, kevés idő? A hátralévő részekből és a heti időkeretedből reális írási tervet kapsz, mérföldkövekkel és elakadás esetére is.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- írási terv
+- határidő
+- motiváció
+- kézirat
+- időbeosztás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szeretném befejezni a regényemet, segíts reális tervet készíteni.
+
+  Hol tartok (szavak vagy oldalak, fejezetek): [HOL TARTOK]
+  Mennyi van még hátra, vázlatosan, mi történik még: [HÁTRA]
+  Mennyi időm van hetente írni, és mikor: [IDŐ]
+  Mi akasztott meg eddig: [AKADÁLYOK]
+  Határidő, ha van: [HATÁRIDŐ]
+
+  Kérem:
+  1. Becsüld meg, mennyi idő kell a hátralévő részre, ha a heti időmmel számolok. Mondd meg, ha a határidő nem reális.
+  2. Heti mérföldköveket: melyik fejezet vagy jelenet mikor legyen kész.
+  3. Javaslatokat a megadott akadályokra, gyakorlati lépésekkel.
+  4. Mit csináljak, ha egy héten kimarad az írás: hogyan álljak vissza bűntudat nélkül.
+
+  A becslésnél használd az én eddigi tempómat, ha megadom, ne egy átlagos írói tempót.
+example_input:
+- field: HOL TARTOK
+  value: Kb. 48 000 szó, 14 fejezet. Az utolsó fél évben havi 4000 szót írtam.
+- field: HÁTRA
+  value: 'Becslésem szerint még 6-7 fejezet: a fő konfliktus kibontása, a tetőpont, és a befejezés.'
+- field: IDŐ
+  value: Hétköznap esténként fél óra, szombat délelőtt két óra.
+- field: AKADÁLYOK
+  value: Esténként fáradt vagyok, és újraolvasom, amit előző nap írtam, aztán javítgatom.
+- field: HATÁRIDŐ
+  value: Szeretnék március végére egy teljes első változatot.
+example_tool: Claude
+example_output: |
+  **Becslés**
+  Ha a 6-7 fejezet hasonló hosszú, mint az eddigiek (átlag kb. 3400 szó), az nagyjából 20-24 ezer szó. Havi 4000 szóval ez 5-6 hónap, vagyis inkább május, mint március.
+
+  Március végét akkor lehet elérni, ha a havi tempó 5500-6000 szóra nő. Ez nem lehetetlen, főleg ha a javítgatást elhagyod, de nem is biztos.
+
+  **Mérföldkövek (március végi célra)**
+  - December: 15. és 16. fejezet
+  - Január: 17. és 18. fejezet
+  - Február: 19. fejezet és a tetőpont (20.)
+  - Március: befejezés, és tartalék [...]
+
+  **Az akadályokra**
+  - **Újraolvasás és javítgatás:** az első változatban ne nézz vissza. Ha valamin változtatnál, írd egy külön jegyzetbe: „javítani: 12. fejezetben Anna nem tudhatja még a nevet”. A javítás a második körben jön.
+  - **Esti fáradtság:** a hétköznapi fél órát használd jegyzetre és vázlatra, a szombati két óra legyen a valódi írás. [...]
+
+  **Ha kimarad egy hét**
+  Nem kell bepótolni. A következő alkalommal csak egy bekezdést írj, hogy újra elindulj. A terv a folytatásról szól, nem a tökéletes sorozatról.
+why: |
+  A saját tempód alapján végzett becslés őszinte választ ad arra, hogy a határidő reális-e, egy általános szószám helyett. Az akadályokra adott konkrét lépések (például a javítási jegyzet) pont azt a viselkedést célozzák, ami eddig megakasztott.
+
+  A kimaradt hetekre vonatkozó rész azért fontos, mert a legtöbb kézirat nem egy rossz héten, hanem a bűntudat miatti hosszú szüneten akad el.
+pitfalls:
+- Ha a terv túl szoros, inkább a határidőn módosíts, ne az alváson.
+- A fejezetek hossza változhat. Havonta nézd át, hol tartasz, és igazítsd a tervet.
+follow_ups:
+- Készíts egy egyszerű táblázatot a heti szószám követésére.
+- Hogyan használjam a hétköznapi fél órát a legjobban?

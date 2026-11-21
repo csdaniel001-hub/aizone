@@ -1,0 +1,76 @@
+title: Betanítási terv új ügyfélszolgálatos kollégának
+seo_title: Betanítási terv új ügyfélszolgálatosnak
+summary: Új kolléga jön, és nincs idő hetekig mellette ülni. Kapsz egy kéthetes, napokra bontott betanítási tervet gyakorlással, árnyékolással és ellenőrzéssel.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- betanítás
+- onboarding
+- ügyfélszolgálat
+- új kolléga
+- képzés
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts betanítási tervet egy új ügyfélszolgálatos kollégának.
+
+  A cég és a csatornák: [CÉG]
+  A leggyakoribb megkeresések: [MEGKERESÉSEK]
+  Az eszközök, amiket használunk: [ESZKÖZÖK]
+  Mennyi idő van a betanításra, és ki segít: [IDŐ]
+
+  Kérem:
+  1. Napokra bontott tervet: mit tanul, mit néz végig (árnyékolás), mit csinál már egyedül felügyelettel.
+  2. Minden szakasz végére egy rövid ellenőrzést: mit kell tudnia, hogy továbblépjen.
+  3. 5 gyakorló esetet a leggyakoribb megkeresésekből, és hogy mi számít jó megoldásnak.
+  4. Egy egyszerű listát arról, milyen esetben kell kollégának vagy vezetőnek átadnia az ügyet.
+
+  Ha egy belső szabályt nem ismersz (például visszatérítési értékhatár), hagyj neki helyet, ne találd ki.
+example_input:
+- field: CÉG
+  value: Szoftvercég, kisvállalkozásoknak ad könyvelő programot. E-mail és telefon.
+- field: MEGKERESÉSEK
+  value: Elfelejtett jelszó, számlázási kérdés, a program nem nyílik meg, áfabevallás exportja, előfizetés lemondása.
+- field: ESZKÖZÖK
+  value: Jegykezelő rendszer, belső tudásbázis, telefonrendszer.
+- field: IDŐ
+  value: Két hét. Egy tapasztalt kolléga napi két órát tud rá szánni.
+example_tool: Claude
+example_output: |
+  **1. hét**
+  - **1. nap:** a program bemutatása ügyfélként, saját tesztfiókkal. Eszközök: jegykezelő és tudásbázis alapjai.
+  - **2. nap:** árnyékolás: a mentor mellett ül, figyeli a telefonokat és a jegyeket. Délután saját jegyzet a leggyakoribb esetekről.
+  - **3. nap:** az öt leggyakoribb eset végigvétele a tudásbázisban. Gyakorló esetek 1-3.
+  - **4. nap:** jegyek megválaszolása, de a mentor küldi el, átnézés után.
+  - **5. nap:** ellenőrzés: önállóan megold-e egy jelszó- és egy számlázási esetet?
+
+  **2. hét**
+  - **6-7. nap:** jegyek egyedül, a mentor szúrópróbaszerűen átnézi őket. Első telefonok a mentor jelenlétében.
+  - [...]
+  - **10. nap:** záró beszélgetés: miben magabiztos, miben kell még segítség.
+
+  **Gyakorló esetek**
+  1. *„Nem tudok belépni, elfelejtettem a jelszót.”* Jó megoldás: a hivatalos jelszó-visszaállítási folyamat elmagyarázása, a személyazonosság ellenőrzése a belső szabály szerint, jelszó soha nem megy e-mailben.
+  2. *„Nem tudom exportálni az áfabevallást.”* Jó megoldás: a lépések a tudásbázis szerint. Ha szakmai adózási kérdés, nem válaszolunk rá, hanem a könyvelőjükhöz irányítjuk.
+  3. [...]
+
+  **Mikor kell átadni**
+  - Ha az ügyfél adózási vagy jogi tanácsot kér.
+  - Visszatérítés [értékhatár] felett.
+  - Ha az ügyfél adatvesztést jelez.
+  - [...]
+why: |
+  Az árnyékolás, a felügyelt munka és az önálló munka sorrendje biztonságos fejlődést ad, és a mentor ideje is beosztható. A szakaszonkénti ellenőrzés miatt nem csak az idő telik, hanem látszik, mikor kész a kolléga a következő lépésre.
+
+  A belső szabályok helyének üresen hagyása azért kell, mert egy kitalált értékhatár egy betanítási anyagban komoly hibát okozhat.
+pitfalls:
+- A gyakorló esetekhez használj valós, de anonimizált jegyeket, ne ügyfeladatokat.
+- A terv csak keret. Ha a kolléga gyorsabban vagy lassabban halad, igazítsd hozzá.
+follow_ups:
+- Írj egy rövid kvízt a második hét végére.
+- Készíts egyoldalas puskát a leggyakoribb esetekhez.

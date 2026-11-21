@@ -1,0 +1,63 @@
+title: Nézőpont és igeidő ellenőrzése egy fejezetben
+seo_title: Nézőponthiba és igeidőváltás keresése szövegben
+summary: Becsúszott egy fejugrás vagy egy véletlen igeidőváltás? A fejezeted soronkénti hibalistát kap javítási javaslattal, a stílusod átírása nélkül.
+category: regenyiras
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- nézőpont
+- igeidő
+- szerkesztés
+- kézirat
+- regényírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Ellenőrizd a nézőpontot és az igeidőt ebben a fejezetben.
+
+  A választott nézőpont és igeidő (például egyes szám harmadik személy, korlátozott, Anna szemszögéből, múlt idő): [SZABÁLY]
+  A fejezet szövege: [SZÖVEG]
+
+  Kérem:
+  1. Listázd az összes helyet, ahol a szöveg kilép a választott nézőpontból (például a nézőpontszereplő olyat tud vagy lát, amit nem tudhat, vagy egy másik szereplő gondolata jelenik meg).
+  2. Listázd az indokolatlan igeidőváltásokat.
+  3. Mindegyiknél idézd a mondatot, írd le a gondot egy mondatban, és adj egy javítási javaslatot, amely a lehető legkevesebbet változtat.
+
+  A szöveg többi részéhez ne nyúlj, ne stilizálj. Ha egy hely szándékos lehet (például visszaemlékezés), jelöld bizonytalanként.
+example_input:
+- field: SZABÁLY
+  value: Egyes szám harmadik személy, korlátozott, végig Bence szemszögéből, múlt idő.
+- field: SZÖVEG
+  value: Bence lassan kinyitotta az ajtót. A szobában sötét volt. Lilla az ablaknál állt, és arra gondolt, hogy Bence megint késett. „Szia” mondja Bence, és leül. Lilla megfordult. Bence nem látta, hogy a lány keze remeg az asztal alatt.
+example_tool: Claude
+example_output: |
+  **Nézőponthibák**
+  1. *„és arra gondolt, hogy Bence megint késett.”*
+  Gond: Lilla gondolata, amit Bence nem tudhat.
+  Javaslat: „Bence látta rajta, hogy megint a késést fogja szóvá tenni.” Vagy egyszerűen törlöd, és a következő jelenetben Lilla mondja ki.
+
+  2. *„Bence nem látta, hogy a lány keze remeg az asztal alatt.”*
+  Gond: ha Bence nem látta, a narrátor sem mondhatja el korlátozott nézőpontban. Ez kívülálló narrátorra utal.
+  Javaslat: törlés, vagy: „Lilla keze az asztal alatt volt. Bence nem tudta, miért rejti el.”
+
+  **Igeidőváltás**
+  3. *„»Szia« mondja Bence, és leül.”*
+  Gond: jelen idő múlt idejű szövegben.
+  Javaslat: „»Szia« mondta Bence, és leült.”
+
+  **Megjegyzés**
+  A magyar helyesírás szerint az idézet és a „mondta” közé gondolatjel kell. Ez nem nézőpontkérdés, csak jelzem.
+why: |
+  A szabály előzetes megadása nélkül a modell nem tudja, mi számít hibának: egy mindentudó narrátornál a fenti mondatok rendben lennének. Az idézés és a minimális javítás miatt gyorsan megtalálod a helyeket, és a saját hangod megmarad.
+
+  A szándékos helyek bizonytalanként jelölése azért fontos, mert a visszaemlékezés vagy egy tudatos igeidőváltás írói eszköz is lehet.
+pitfalls:
+- A modell néha hibának jelöl olyat, ami a nézőpontszereplő következtetése. Ezeket a saját ízlésed szerint döntsd el.
+- Hosszú fejezetnél darabold a szöveget, mert a modell a végén figyelmetlenebb lehet.
+follow_ups:
+- 'Most nézd át ugyanezt mindentudó narrátorral: mi változna?'
+- Keress olyan helyeket, ahol a nézőpontszereplő érzéseit csak megnevezem, és nem mutatom meg.

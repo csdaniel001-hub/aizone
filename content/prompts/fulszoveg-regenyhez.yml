@@ -1,0 +1,63 @@
+title: Fülszöveg a regényed hátoldalára
+seo_title: Fülszöveg írása regényhez AI-jal
+summary: A fülszöveg dönti el, kézbe veszik-e a könyvet. Három változatot kapsz különböző hangsúlyokkal, a befejezés elárulása nélkül.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- fülszöveg
+- könyvborító
+- marketing
+- regény
+- önkiadás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Írj fülszöveget a regényemhez.
+
+  Cím, műfaj, célközönség: [ALAPADATOK]
+  Miről szól (a befejezést is leírhatod, de az ne kerüljön bele): [TÖRTÉNET]
+  Hasonló könyvek, amelyek mellé a polcon kerülne: [HASONLÓ]
+
+  Kérem három változatot, egyenként 120-170 szóban:
+  1. Szereplőközpontú: a főszereplő és a tét áll előtérben.
+  2. Hangulatközpontú: a világ és az atmoszféra.
+  3. Kérdésre épülő: egy nyitott kérdéssel zárul, amire a könyv válaszol.
+
+  Ne áruld el a befejezést vagy a nagy fordulatot. Ne használj elcsépelt kifejezéseket („letehetetlen”, „lélegzetelállító”), és ne hasonlítsd a könyvet ismert szerzőkhöz a szövegben.
+example_input:
+- field: ALAPADATOK
+  value: A tó alatti város, fiatal felnőtt fantasy, 14-18 éveseknek.
+- field: TÖRTÉNET
+  value: Egy tizenhat éves lány a nagyapja halála után megtudja, hogy a falujuk melletti tó alatt egy elsüllyedt város létezik, amelynek lakói lassan feljönnek a felszínre. A végén kiderül, hogy a lány anyja is közülük való.
+- field: HASONLÓ
+  value: Hazai és fordított YA fantasy, folklórelemekkel.
+example_tool: Claude
+example_output: |
+  **1. Szereplőközpontú**
+  Lili tizenhat éves, és csak annyit akar, hogy végre elmehessen a faluból. Aztán meghal a nagyapja, és hagy rá egy kulcsot, egy térképet és egy kérést: soha ne menj le éjszaka a tóhoz.
+
+  Lili persze lemegy.
+
+  A víz alatt fények égnek. Egy város fényei, amelyről senki nem beszél, pedig a faluban mindenki tud róla. És a város lakói már nem maradnak a mélyben. [...]
+
+  **2. Hangulatközpontú**
+  A tó mindig is csendes volt. Túl csendes. Nyáron nem fürdött benne senki, télen nem fagyott be soha. [...]
+
+  **3. Kérdésre épülő**
+  Mit tennél, ha kiderülne, hogy a falud egy titokra épült? [...]
+  *Ki az, aki feljön a mélyből, és miért ismeri Lili nevét?*
+why: |
+  A három változat három különböző olvasói motivációt szólít meg: van, aki a szereplőért, van, aki a hangulatért, és van, aki a rejtélyért olvas. Így választhatsz, vagy kipróbálhatod őket hirdetésben vagy olvasóknál.
+
+  Az elcsépelt jelzők és a szerzői összehasonlítások tiltása miatt a szöveg a saját könyvedről szól, nem egy sablonról.
+pitfalls:
+- Mutasd meg a változatokat néhány olvasónak a célközönségből, és kérdezd meg, melyik után vennék kézbe a könyvet.
+- Ha a kiadód ír fülszöveget, ezt csak javaslatként küldd el nekik.
+follow_ups:
+- Rövidítsd le a kedvencemet 60 szavas webshopos leírásra.
+- Írj belőle három rövid mondatot közösségi médiára.

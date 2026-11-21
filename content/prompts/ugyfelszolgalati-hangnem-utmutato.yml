@@ -1,0 +1,81 @@
+title: Ügyfélszolgálati hangnem-útmutató a csapatnak
+seo_title: Ügyfélszolgálati hangnem-útmutató készítése
+summary: Mindenki máshogy válaszol, és az ügyfelek ezt érzik. A mostani válaszaitokból egységes, rövid hangnem-útmutató készül, jó és rossz példákkal.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- hangnem
+- tone of voice
+- ügyfélkommunikáció
+- csapat
+- útmutató
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Készíts hangnem-útmutatót az ügyfélszolgálatunknak.
+
+  A cég és az ügyfelek: [CÉG]
+  Néhány mostani válaszunk, amelyekkel elégedettek vagyunk, és néhány, amelyekkel nem: [PÉLDÁK]
+  Milyennek szeretnénk hangzani: [CÉL]
+  Csatornák (e-mail, chat, telefon, közösségi média): [CSATORNÁK]
+
+  Kérem:
+  1. 3-4 alapelvet, mindegyiket egy mondatban, és egy „így igen, így nem” példapárral.
+  2. Tegezés vagy magázás szabályát, és hogy mikor válthatunk.
+  3. Kifejezéseket, amelyeket kerülünk, és amit helyettük mondunk.
+  4. Csatornánként egy-két eltérést (például chatben rövidebb).
+  5. Hogyan írjunk bocsánatkérést, és mikor.
+
+  Az útmutató legyen rövid, legfeljebb egy oldal, hogy tényleg használják.
+example_input:
+- field: CÉG
+  value: Online társasjáték-bolt, főleg 25-45 éves játékosok vásárolnak.
+- field: PÉLDÁK
+  value: 'Jó: „Szia! Nagyon sajnálom, hogy sérülten érkezett a doboz. Küldenél róla egy fotót? Még ma elindítjuk a cserét.”
+
+    Rossz: „Tisztelt Ügyfelünk! Panaszát rögzítettük. Ügyintézőnk a jogszabályi határidőn belül felveszi Önnel a kapcsolatot.”'
+- field: CÉL
+  value: Közvetlen, segítőkész, egy kis humorral, de nem bohóckodó.
+- field: CSATORNÁK
+  value: E-mail, webes chat, Facebook-üzenet.
+example_tool: Claude
+example_output: |
+  **Alapelvek**
+  1. **Emberként írunk, nem hivatalként.**
+  Így igen: „Szia! Utánanézek, és még ma írok.” Így nem: „Megkeresését rögzítettük.”
+  2. **Előbb megoldunk, aztán magyarázunk.**
+  Így igen: „Elindítottuk a cserét. Ami történt: [...]” Így nem: hosszú magyarázat, a megoldás a végén.
+  3. **Konkrét időt mondunk.**
+  Így igen: „Holnap délig.” Így nem: „Hamarosan.”
+  4. **A humor csak akkor, ha az ügyfél is így ír, és nem panaszról van szó.**
+
+  **Tegezés**
+  Alapból tegezünk. Ha az ügyfél magáz, a válaszban mi is magázunk, és a beszélgetés végéig maradunk ennél.
+
+  **Kerülendő → helyette**
+  - „Sajnálattal értesítjük” → „Sajnos”
+  - „Türelmét kérjük” → „Köszönjük, hogy vársz, holnapig megoldjuk.”
+  - „A rendszer nem engedi” → mondjuk meg, mi a gond, és mit tudunk tenni.
+
+  **Csatornánként**
+  - Chat: rövid üzenetek, egy gondolat egy üzenetben.
+  - Facebook: nyilvános kommentre röviden, a részleteket privát üzenetben.
+  - E-mail: tárgysor, ami megmondja a lényeget.
+
+  **Bocsánatkérés**
+  Egyszer, konkrétan, és amit teszünk ellene: „Bocsánat, hogy rossz játékot küldtünk. Ma elindítjuk a jót, a hibásat ráér visszaküldeni.” Nem kérünk bocsánatot olyanért, ami nem a mi hibánk, de megértést mutatunk.
+why: |
+  A saját jó és rossz példáitok miatt az útmutató a ti hangotokra épül, nem egy általános sablonra. Az „így igen, így nem” párok a leggyorsabban tanulható formát adják az új kollégáknak.
+
+  Az egyoldalas korlát fontos: a hosszú stílusútmutatót senki nem olvassa el, a rövidet viszont kiteszik a monitor mellé.
+pitfalls:
+- Az útmutatót a csapattal együtt véglegesítsétek, mert ők tudják, milyen helyzetekben akadnak el.
+- A jogi tartalmú válaszoknál (garancia, elállás) a hangnem lehet közvetlen, de a tartalmat jogász vagy a cég szabályzata határozza meg.
+follow_ups:
+- Írd át a fenti rossz példát az útmutató szerint.
+- Készíts öt gyakorlófeladatot az új kollégáknak.

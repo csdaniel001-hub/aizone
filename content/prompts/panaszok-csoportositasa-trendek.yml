@@ -1,0 +1,84 @@
+title: Panaszok csoportosítása és visszatérő gondok feltárása
+seo_title: Ügyfélpanaszok csoportosítása és elemzése AI-jal
+summary: Sok panasz, kevés idő átnézni? Az exportált jegyekből témacsoportokat, gyakoriságot és a javításra váró folyamatokat kapsz, idézetekkel alátámasztva.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- panaszkezelés
+- elemzés
+- ügyfélvisszajelzés
+- jegykezelés
+- riport
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Elemezd ezeket az ügyfélpanaszokat, és segíts megtalálni a visszatérő gondokat.
+
+  A panaszok (exportált jegyek vagy összefoglalók, személyes adatok nélkül): [PANASZOK]
+  Időszak és a jegyek száma: [IDŐSZAK]
+  Mire használom az elemzést: [CÉL]
+
+  Kérem:
+  1. Csoportosítsd a panaszokat 5-8 témába. Mindegyiknél: hány panasz tartozik ide, egy-két rövid, szó szerinti idézet példának, és mi lehet a mögöttes ok.
+  2. Rangsorold a témákat gyakoriság és súlyosság szerint.
+  3. Mindegyik fő témához javasolj egy folyamatjavítást és egy rövid távú enyhítést (például jobb válaszsablon).
+  4. Mi az, ami az adatokból nem derül ki, és mit kellene még megnézni.
+
+  Csak azt állítsd, ami a panaszokból kiolvasható. A darabszámokat számold meg, ne becsüld.
+example_input:
+- field: PANASZOK
+  value: '1. Három napja várok a visszatérítésre, senki nem válaszol.
+
+    2. A futár nem csengetett, csak cetlit hagyott.
+
+    3. A visszaküldési címke nem nyomtatható ki a mobilos oldalon.
+
+    4. Rossz méretet kaptam.
+
+    5. A visszatérítés két hete nem érkezett meg.
+
+    6. A csomag a csomagautomatában maradt, mert nem kaptam kódot.
+
+    7. Nem tudom kinyomtatni a címkét telefonról.
+
+    8. Visszatérítés: mikor jön a pénz?'
+- field: IDŐSZAK
+  value: Egy hét mintája, 8 jegy (valójában 340 jegy volt, ez egy kiragadott minta).
+- field: CÉL
+  value: Vezetői beszámoló, hogy mire költsünk fejlesztést.
+example_tool: Claude
+example_output: |
+  **Témák**
+  | Téma | Darab | Példa | Lehetséges ok |
+  |---|---|---|---|
+  | Visszatérítés késése vagy bizonytalansága | 3 (1, 5, 8) | „mikor jön a pénz?” | Nincs státuszértesítés, vagy lassú a jóváírás |
+  | Visszaküldési címke mobilon | 2 (3, 7) | „Nem tudom kinyomtatni a címkét telefonról.” | A folyamat nyomtatót feltételez |
+  | Kézbesítési hiba | 2 (2, 6) | „nem kaptam kódot” | Futárszolgálati vagy értesítési gond |
+  | Rossz termék | 1 (4) | „Rossz méretet kaptam.” | Komissiózási hiba |
+
+  **Rangsor**
+  1. Visszatérítés: a leggyakoribb, és pénzről szól, ez a legnagyobb bizalomrombolás.
+  2. Mobilos címke: könnyen javítható, és a visszaküldést lassítja, ami a visszatérítést is késlelteti.
+  3. Kézbesítés.
+
+  **Javaslatok**
+  - **Visszatérítés:** folyamatjavítás: automatikus e-mail minden státuszváltásnál. Rövid távon: válaszsablon a várható átfutási idővel.
+  - **Mobilos címke:** folyamatjavítás: QR-kódos visszaküldés vagy nyomtatás nélküli opció. Rövid távon: [...]
+
+  **Amit az adat nem mutat meg**
+  Ez 8 jegy a 340-ből, ezért az arányokat nem lehet általánosítani. A vezetői beszámolóhoz a teljes heti adatot kellene csoportosítani. Azt sem tudjuk, a visszatérítési panaszok átlagosan hány nap után jönnek.
+why: |
+  A szó szerinti idézetek és a megszámolt darabszámok miatt az elemzés ellenőrizhető, és egy vezetői beszámolóban is megáll. A „mögöttes ok” és a kétféle javaslat segít, hogy ne csak tűzoltás legyen, hanem folyamatjavítás is.
+
+  Az „amit nem mutat meg” rész védi meg a beszámolót attól, hogy egy kis mintából túl nagy következtetést vonj le.
+pitfalls:
+- Bemásolás előtt távolíts el minden nevet, e-mail-címet, rendelésszámot és telefonszámot.
+- Nagy mennyiségnél ne másold be egyben. Csoportosíts kisebb adagokban, vagy használj táblázatkezelőt és a modellt csak az összefoglalásra.
+follow_ups:
+- Írj ebből egyoldalas vezetői összefoglalót.
+- Írj válaszsablont a visszatérítési panaszokra.

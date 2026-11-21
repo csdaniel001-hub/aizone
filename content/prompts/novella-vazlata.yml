@@ -1,0 +1,66 @@
+title: Novella vázlata egy ötletből
+seo_title: 'Novella vázlata ötletből: szerkezet AI-jal'
+summary: Van egy képed, egy mondatod vagy egy helyzeted, és novellát írnál belőle? Kapsz három szerkezeti változatot, jelenetbontással és a fordulóponttal.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- novella
+- rövid próza
+- vázlat
+- szerkezet
+- pályázat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Novellát szeretnék írni ebből az ötletből: [ÖTLET]
+
+  Terjedelem és cél (pályázat, antológia, saját): [TERJEDELEM]
+  Hangulat és műfaj, amit szeretnék: [HANGULAT]
+
+  Kérem három különböző szerkezeti változatot. Mindegyiknél:
+  - kinek a szemszögéből és milyen időben,
+  - 3-5 jelenet vagy rész, mindegyik egy mondatban,
+  - hol van a fordulópont, és mi változik a végére,
+  - mi a novella egy mondatban megfogalmazott magja.
+
+  Ne írd meg a novellát, és ne adj kész mondatokat. Ha pályázatra készül, emlékeztess, hogy a kiírás szabályait (terjedelem, téma, formátum) ellenőrizzem.
+example_input:
+- field: ÖTLET
+  value: Egy idős férfi minden reggel felhívja a feleségét, aki már három éve meghalt, és a hangpostájára beszél.
+- field: TERJEDELEM
+  value: Legfeljebb 15 000 karakter, novellapályázatra.
+- field: HANGULAT
+  value: Csendes, realista, nem szentimentális, egy kis humorral.
+example_tool: Claude
+example_output: |
+  **1. változat: a férfi szemszögéből, jelen időben**
+  - Reggel: a hívás, ugyanaz a köszönés, a napi hírek a hangpostára.
+  - Napközben: apró, hétköznapi dolgok, amelyeket „el kell mondania”.
+  - Fordulópont: a szolgáltató levelet küld, hogy a számot megszüntetik.
+  - Utolsó reggel: az utolsó üzenet.
+  - **Mag:** a gyász néha egy rutin, amit nem akarunk elengedni, mert az ad keretet a napnak.
+
+  **2. változat: a lánya szemszögéből, múlt időben**
+  - A lány megtudja, hogy az apja fizeti az anyja telefonszámlát.
+  - [...]
+  - **Mag:** azt hisszük, a szüleinket ismerjük, aztán egy szokás többet mond róluk, mint bármi.
+
+  **3. változat: maga a hangposta beszél**
+  [...]
+
+  **Pályázat:** a 15 000 karakteres határba beletartoznak-e a szóközök? Ezt és a többi szabályt a kiírásban ellenőrizd.
+why: |
+  A három szerkezet azért hasznos, mert ugyanabból az ötletből teljesen más novella lesz a nézőponttól függően. A „mag” megfogalmazása segít, hogy írás közben tudd, mi a lényeg, és mi hagyható ki.
+
+  A kész mondatok tilalma miatt a vázlat a te írásod alapja marad, nem a modell szövege.
+pitfalls:
+- Pályázatnál fontos, hogy a mű saját legyen. Ellenőrizd, mit mond a kiírás az AI-eszközök használatáról.
+- 'A rövid prózában kevés hely van: ha a vázlatban öt jelenet van, gondold végig, melyik hagyható el.'
+follow_ups:
+- A 2. változathoz írj jelenetenkénti terjedelemtervet.
+- Milyen címek illenének az első változathoz?

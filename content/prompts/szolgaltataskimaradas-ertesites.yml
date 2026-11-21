@@ -1,0 +1,60 @@
+title: Értesítés szolgáltatáskiesésről vagy hibáról
+seo_title: Értesítés szolgáltatáskiesésről ügyfeleknek
+summary: Leállt valami, és az ügyfelek kérdeznek. Kapsz első értesítést, frissítést és lezáró üzenetet, csatornánként, ígéretek és találgatás nélkül.
+category: ugyfelszolgalat
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- üzemzavar
+- értesítés
+- kríziskommunikáció
+- státuszoldal
+- ügyfélkommunikáció
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Szolgáltatáskiesésünk van, írj értesítéseket az ügyfeleknek.
+
+  Mi nem működik, kiket érint: [MI NEM MŰKÖDIK]
+  Amit tudunk az okáról és a javításról: [AMIT TUDUNK]
+  Csatornák: [CSATORNÁK]
+
+  Kérem három üzenetet:
+  1. Első értesítés: azonnal, rövid. Mi nem működik, tudunk róla, dolgozunk rajta, mikor jön frissítés.
+  2. Frissítés: ha van új információ, vagy ha nincs, akkor is.
+  3. Lezáró üzenet: helyreállt, mi történt röviden, mit teszünk, hogy ne ismétlődjön, és mi a teendő az ügyfélnek, ha van.
+
+  Csak azt írd le, amit tudunk. Javítási határidőt ne ígérj, csak a következő frissítés idejét. Ne hibáztass beszállítót vagy partnert nyilvánosan.
+example_input:
+- field: MI NEM MŰKÖDIK
+  value: Az online időpontfoglaló rendszerünk (fodrászszalon-lánc, 4 szalon) reggel 8 óta nem enged foglalni. A meglévő foglalások érvényesek.
+- field: AMIT TUDUNK
+  value: A foglalórendszer szolgáltatójánál van hiba. Ők dolgoznak rajta, határidőt nem adtak. Telefonon lehet foglalni.
+- field: CSATORNÁK
+  value: Weboldal-sáv, Facebook-poszt, SMS a mai napra foglalt vendégeknek nem kell.
+example_tool: Claude
+example_output: |
+  **1. Első értesítés (8:30)**
+  *Weboldal-sáv:* Az online foglalás jelenleg nem működik. Dolgozunk a megoldáson. Telefonon addig is tudsz foglalni: [szalonok telefonszámai]. A meglévő foglalásaid érvényesek.
+
+  *Facebook:* Az online időpontfoglalásunk ma reggel óta nem működik. Tudunk róla, és dolgozunk rajta. Addig telefonon szívesen foglalunk időpontot neked, a számokat lent találod. A már lefoglalt időpontok érvényesek, azokkal nincs teendőd. 11 órakor jelentkezünk újra.
+
+  **2. Frissítés (11:00)**
+  *Facebook:* Még mindig nem működik az online foglalás, a hibán továbbra is dolgoznak. Telefonon minden szalonunk elérhető. 14 órakor újra írunk.
+
+  **3. Lezáró üzenet**
+  *Facebook:* Újra működik az online időpontfoglalás. Köszönjük a türelmet és mindenkinek, aki ma telefonon foglalt. A hiba a foglalórendszerben volt, és a rendszer üzemeltetőjével közösen dolgozunk azon, hogy ez ne ismétlődjön. Ha ma délelőtt próbáltál foglalni, és nem sikerült, most már nyugodtan megteheted.
+why: |
+  A három üzenet ritmusa (értesítés, frissítés, lezárás) adja a bizalmat: az ügyfél nem a hibán, hanem a csenden bosszankodik a legjobban. A következő frissítés idejének megadása határidő-ígéret nélkül pont azt a kiszámíthatóságot adja, amit tényleg be tudsz tartani.
+
+  A partner nyilvános hibáztatásának tilalma azért fontos, mert az ügyfélnek te vagy a felelős, és a hibáztatás kifogásnak hat.
+pitfalls:
+- Ha megígérted a következő frissítés idejét, akkor is írj, ha nincs újdonság.
+- A lezáró üzenetben ne bagatellizáld a hibát. Ha valakinek kára lett belőle, egyedileg keresd meg.
+follow_ups:
+- Írj ugyanebből egy változatot, ha a meglévő foglalások is elvesztek.
+- Írj belső összefoglalót a szalonoknak, mit mondjanak telefonon.

@@ -1,0 +1,70 @@
+title: Elakadtál a regényben? Ötletek a következő jelenethez
+seo_title: 'Írói elakadás: ötletek a következő jelenethez'
+summary: Tudod, hova akarsz eljutni, de nem tudod, hogyan. Öt lehetséges következő jelenetet kapsz, a szereplőid motivációjából levezetve, nem kész szövegként.
+category: regenyiras
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- írói elakadás
+- jelenet
+- cselekmény
+- ötletelés
+- regényírás
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Elakadtam a regényemben. Segíts kitalálni, mi jöhet a következő jelenetben, de ne írd meg helyettem.
+
+  Hol tartok, mi történt az utolsó jelenetben: [UTOLSÓ JELENET]
+  Hova akarok eljutni a következő pár fejezetben: [CÉL]
+  A szereplők, akik most jelen vannak, és mit akarnak: [SZEREPLŐK]
+  Miért akadtam el, szerintem: [ELAKADÁS]
+
+  Kérem:
+  1. Öt különböző lehetséges következő jelenetet, mindegyiket 2-3 mondatban: mi történik, kinek a szemszögéből, és mi változik a jelenet végére.
+  2. Mindegyiknél egy mondat arról, melyik szereplő vágyából vagy félelméből következik.
+  3. Egy kérdést, amin érdemes elgondolkodnom, mert lehet, hogy az okozza az elakadást.
+
+  Ne írj ki párbeszédet vagy prózát, csak vázlatot. Ne vezess be új fő szereplőt.
+example_input:
+- field: UTOLSÓ JELENET
+  value: Márta, a falusi orvos megtalálja a férje titkos leveleit egy másik nőtől. Nem szól neki semmit, lefekszik aludni.
+- field: CÉL
+  value: Két fejezet múlva Márta elhagyja a falut. A férj nem tudhatja meg, miért.
+- field: SZEREPLŐK
+  value: 'Márta: biztonságra vágyik, utálja a botrányt. Férje, Gábor: kedves, konfliktuskerülő. Márta felnőtt lánya, Eszter: hétvégére hazajön.'
+- field: ELAKADÁS
+  value: Nem tudom, hogyan jusson el Márta a döntésig úgy, hogy hihető legyen.
+example_tool: Claude
+example_output: |
+  **1. A reggeli, ami túl normális**
+  Márta szemszögéből. Gábor a szokásos módon készít kávét, és Márta észreveszi, hogy minden mozdulatát másképp látja. A jelenet végére eldönti, hogy nem kérdez rá, hanem figyelni kezd.
+  *Forrás: Márta irtózik a botránytól, ezért csendben gyűjt bizonyosságot.*
+
+  **2. Egy beteg, aki túl sokat tud**
+  Egy idős páciens a rendelőben célozgat valamire. Márta rájön, hogy a faluban talán mindenki tudja. A jelenet végére a szégyen erősebb lesz, mint a harag.
+  *Forrás: a biztonság iránti vágya megrendül: a falu, amely eddig védte, most csapda.*
+
+  **3. Eszter hazajön**
+  A lánya szemszögéből. Eszter észreveszi, hogy az anyja más, de félreérti az okát. [...]
+
+  **4. Márta elmegy a levelek írójához** [...]
+
+  **5. Egy kis, gyakorlati lépés** [...]
+
+  **Kérdés neked**
+  Mi az, amit Márta jobban fél elveszíteni: a házasságát, vagy azt a képet, amit a falu lát róla? Ha erre megvan a válasz, a döntése hihetőbb lesz, mert abból fog következni.
+why: |
+  A szereplők vágyainak megadása miatt a javaslatok belülről fakadnak, nem külső véletlenekből, és ettől lesz hihető egy döntés. Az öt különböző irány segít kimozdulni abból az egy elképzelésből, amelybe beleragadtál.
+
+  A prózatilalom azért fontos, mert a cél az, hogy te írd meg a jelenetet a saját hangodon. Az AI itt ötletpartner, nem szerző.
+pitfalls:
+- 'Ha egyik ötlet sem tetszik, az is információ: írd le, miért nem, és kérj újakat ennek alapján.'
+- Ne tedd egymás után mind az ötöt a regénybe. Válassz egyet vagy kettőt, ami a legjobban illik az íveidhez.
+follow_ups:
+- A 2. és a 4. ötletet hogyan lehetne egy jelenetté összevonni?
+- Milyen apró jel utalhatna már korábban Márta döntésére?

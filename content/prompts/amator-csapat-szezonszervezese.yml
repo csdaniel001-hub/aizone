@@ -1,0 +1,70 @@
+title: Amatőr csapat szezonjának megszervezése
+seo_title: Amatőr sportcsapat szezonjának szervezése
+summary: 'Hobbifoci, kosár vagy röplabda: ki hozza a labdát, ki fizeti a pályát, és ki jön csütörtökön? Kapsz egy szezontervet, szabályokat és üzenetsablont.'
+category: sport
+level: kezdo
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- amatőr sport
+- csapatszervezés
+- szezon
+- pályabérlés
+- csapatchat
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Segíts megszervezni az amatőr csapatunk szezonját.
+
+  A sport és a csapat (létszám, szint, korosztály): [CSAPAT]
+  Pálya, időpont, költségek: [KERETEK]
+  Ami eddig rosszul ment: [GONDOK]
+
+  Kérem:
+  1. Szezontervet: edzések vagy meccsek ütemezése, szünetek (ünnepek, nyár), egy-két közösségi alkalom.
+  2. Egyszerű csapatszabályokat: jelentkezés, lemondás, fizetés, felszerelés. Legyen rövid és barátságos.
+  3. Költségmegosztási javaslatot, egy példaszámítással a megadott adatokból.
+  4. Üzenetsablonokat a csapatchatbe: heti jelentkezés, emlékeztető fizetésre, kevés jelentkező esetén.
+
+  Számot csak a megadott adatokból számolj, és mutasd meg a számítást.
+example_input:
+- field: CSAPAT
+  value: Kispályás foci, 14 tag, 30-45 évesek, hobbiszint. Egyszerre 10-12 ember kell.
+- field: KERETEK
+  value: Műfüves pálya csütörtök 19-20 óra, szeptembertől májusig, alkalmanként 24 000 Ft. Labdát mindig valaki elfelejti hozni.
+- field: GONDOK
+  value: Az utolsó pillanatban mondják le, néha csak 7-en vagyunk. A pályadíjat mindig ugyanaz a két ember előlegezi meg.
+example_tool: Claude
+example_output: |
+  **Szezonterv**
+  - Szeptember-december: heti csütörtök, december második felében két hét szünet.
+  - Január-május: heti csütörtök, húsvéti héten szünet.
+  - Október vége és május vége: közös vacsora vagy meccs egy másik csapat ellen.
+
+  **Csapatszabályok**
+  1. Jelentkezés a csapatchatben keddig. Csütörtök délig lehet lemondani.
+  2. Aki délután mond le vagy nem jön, annak a része ugyanúgy jár a pályadíjhoz.
+  3. Havi díj, előre, a hónap első hetében.
+  4. Labdafelelős: havonta más, a beosztás a chatben fixálva.
+
+  **Költségmegosztás**
+  Egy alkalom 24 000 Ft. Ha átlagosan 11-en jöttök: 24 000 / 11 ≈ 2 200 Ft fejenként.
+  Havidíjjal (4 alkalom = 96 000 Ft) és 14 taggal: 96 000 / 14 ≈ 6 900 Ft fejenként. Ez a kiszámíthatóbb, és senkinek nem kell előlegezni. Aki nem tud minden héten jönni, fizethet alkalmanként 2 500 Ft-ot, ha ebben megegyeztek.
+
+  **Üzenetsablonok**
+  *Heti jelentkezés (hétfő):* „Csütörtök 19:00, szokásos pálya. Ki jön? Kedd estig írjatok egy ⚽-t. Labdafelelős: [név].”
+  *Ha kevés a jelentkező (szerda):* „Még csak 7-en vagyunk. Ha valaki tud hozni egy ismerőst, most jól jönne.”
+  *Fizetés:* [...]
+why: |
+  A lemondási határidő és a „lemondott, de fizet” szabály pont azt a két gondot kezeli, ami a legtöbb amatőr csapatot szétveri. A havidíj előre azért jó, mert megszűnik az előlegezés és a hónap végi kergetőzés.
+
+  A számítás kiírása miatt a csapat látja, honnan jön az összeg, és könnyebb elfogadni.
+pitfalls:
+- A szabályokat a csapattal együtt fogadjátok el, ne egy ember döntse el. Így könnyebb betartatni.
+- 'A közös pénz kezelését tegyétek átláthatóvá: egy egyszerű táblázat, amit mindenki lát.'
+follow_ups:
+- Készíts egy egyszerű táblázatot a jelenlétre és a befizetésekre.
+- Írj üzenetet a csapatnak, amiben bemutatom az új szabályokat.

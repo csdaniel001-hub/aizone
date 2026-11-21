@@ -1,0 +1,77 @@
+title: Helyi sportesemény szervezése a semmiből
+seo_title: 'Helyi sportesemény szervezése: terv és lista'
+summary: Futóverseny, utcai kosártorna vagy jótékonysági meccs a környéken? Kapsz feladatlistát, idővonalat, felelősöket és a kockázatos pontok listáját.
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- rendezvényszervezés
+- sportesemény
+- önkéntesek
+- jótékonyság
+- közösség
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Helyi sporteseményt szervezek, segíts egy tervet összerakni.
+
+  Az esemény (sport, formátum, várható létszám): [ESEMÉNY]
+  Helyszín és időpont: [HELYSZÍN]
+  Ki segít, és mennyi pénz van rá: [ERŐFORRÁSOK]
+  A cél (közösség, jótékonyság, hagyományteremtés): [CÉL]
+
+  Kérem:
+  1. Idővonalat visszafelé az esemény napjától: mit mikor kell elintézni.
+  2. Feladatlistát felelősökkel (szerepkörök, nem nevek), és hogy mi ennek a minimum változata.
+  3. A nap menetrendjét óráról órára.
+  4. A kockázatos pontokat: időjárás, sérülés, túl kevés vagy túl sok jelentkező, és mit tegyünk.
+
+  Engedélyekre, biztosításra és egészségügyi ügyeletre vonatkozó szabályt ne találj ki. Jelöld, hol kell az önkormányzatnál vagy a helyszínnél utánanézni.
+example_input:
+- field: ESEMÉNY
+  value: 3x3-as utcai kosártorna, 16 csapat, 14 év felettieknek, nézőkkel.
+- field: HELYSZÍN
+  value: A lakótelepi szabadtéri kosárpálya, május végén egy szombaton.
+- field: ERŐFORRÁSOK
+  value: Öt önkéntes barát, 150 000 Ft, egy helyi pékség felajánlott szendvicseket.
+- field: CÉL
+  value: Hagyományt szeretnénk, a nevezési díjat egy helyi ifjúsági egyesület kapja.
+example_tool: Claude
+example_output: |
+  **Idővonal**
+  - **8-10 héttel előtte:** engedély a pálya és a közterület használatára *(önkormányzatnál utánanézni)*. Biztosítás és elsősegély megoldása *(helyszínnel és önkormányzattal egyeztetni, mi kötelező)*.
+  - **6 héttel előtte:** nevezés megnyitása, szabályok közzététele.
+  - **3 héttel előtte:** játékvezetők megkeresése, eszközlista.
+  - **1 héttel előtte:** sorsolás, menetrend kiküldése a csapatoknak.
+  - **Előző nap:** eszközök összekészítése, időjárás ellenőrzése.
+
+  **Feladatok**
+  | Szerepkör | Feladat | Minimum változat |
+  |---|---|---|
+  | Főszervező | Engedélyek, kapcsolattartás | |
+  | Versenyiroda | Nevezés, sorsolás, eredmények | Egy táblázat és egy tábla a helyszínen |
+  | Játékvezetés | Játékvezetők, szabályok | Csapatok egymásnak bíráskodnak |
+  | Ellátás | Víz, szendvics, szemét | Víz és szemeteszsák |
+  | Kommunikáció | Plakát, közösségi média | Egy poszt és egy plakát a lépcsőházakban |
+
+  **A nap menetrendje**
+  - 8:00 építés, 9:00 regisztráció, 9:30 megnyitó, 9:45-14:00 csoportkör, [...]
+
+  **Kockázatok**
+  - **Eső:** van-e fedett tartalékhely, vagy esőnap? Döntsétek el előre, és írjátok bele a kiírásba.
+  - **Sérülés:** elsősegélydoboz és egy elsősegélyben jártas ember mindig legyen ott. Hogy ennél több kell-e, azt az engedélynél tisztázni kell.
+  - **Kevés csapat:** 8 csapattal is működő formátum előre. [...]
+why: |
+  A visszafelé épített idővonal miatt a lassú ügyek (engedély, biztosítás) kerülnek előre, amelyek miatt a legtöbb helyi esemény elcsúszik. A „minimum változat” oszlop segít, ha kevesebb az önkéntes vagy a pénz, mint tervezted.
+
+  Az engedélyekre vonatkozó óvatosság azért fontos, mert ezek településenként eltérnek, és csak a helyi önkormányzattól lehet biztos választ kapni.
+pitfalls:
+- Kiskorú résztvevőknél tisztázd, kell-e szülői hozzájárulás, és ezt a nevezésnél kérd be.
+- 'A jótékonysági célt és a pénz útját tedd átláthatóvá: írd ki előre, kinek és hogyan adjátok át.'
+follow_ups:
+- Írd meg a versenykiírást a csapatoknak.
+- Készíts egy egyszerű sorsolási és eredménykövető táblázatot.

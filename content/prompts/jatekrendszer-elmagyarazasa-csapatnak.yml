@@ -1,0 +1,76 @@
+title: Játékrendszer elmagyarázása a csapatnak
+seo_title: Játékrendszer elmagyarázása a csapatnak
+summary: Új felállást vagy taktikát vezetnél be? Kapsz egy egyszerű magyarázatot posztonkénti feladatokkal, gyakorlatokkal és a jellemző hibákkal.
+category: sport
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- taktika
+- edző
+- játékrendszer
+- csapatsport
+- edzésterv
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Új játékrendszert vezetek be a csapatomnál. Segíts érthetően elmagyarázni.
+
+  Sport, csapat, szint: [CSAPAT]
+  A rendszer, amit bevezetnék: [RENDSZER]
+  Miért váltunk, mi nem működött eddig: [OK]
+
+  Kérem:
+  1. Egy rövid magyarázatot a csapatnak, egyszerű nyelven: mi a rendszer lényege, és miért jó nekünk.
+  2. Posztonként vagy szerepkörönként a feladatokat támadásban és védekezésben, felsorolásban.
+  3. Három fokozatosan nehezedő edzésgyakorlatot, amivel be lehet gyakorolni.
+  4. A jellemző hibákat az első hetekben, és hogyan javítsam őket.
+
+  Ne adj erőnléti, egészségügyi vagy étkezési tanácsot. Ha a rendszer egy része vitatott vagy többféleképpen játszható, jelezd, hogy ez a csapat döntése.
+example_input:
+- field: CSAPAT
+  value: Felnőtt amatőr kézilabdacsapat, megyei bajnokság, 14 játékos.
+- field: RENDSZER
+  value: 5-1-es védekezés, egy kiugró védővel.
+- field: OK
+  value: A 6-0-s védekezésnél az ellenfél átlövői túl könnyen lőnek kilencről.
+example_tool: Claude
+example_output: |
+  **A lényeg, a csapatnak**
+  Eddig hatan álltunk a hatos vonalon, és az ellenfél átlövői szabadon lőhettek távolról. Az 5-1-ben egy játékosunk kilép elénk, és zavarja az irányítót és az átlövőket. Így nehezebb távolról lőni, és több labdát szerezhetünk.
+
+  **Feladatok**
+  *Kiugró védő (a „csúcs”)*
+  - Zavarja az irányítót, ne engedje nyugodtan passzolni.
+  - Ne rohanjon ki túl messzire, mert mögötte nyílik a rés.
+
+  *Középső védők*
+  - Szorosabban zárnak, mert a kiugró miatt eggyel kevesebben vannak a vonalon.
+  - Folyamatosan beszélnek: ki kit vesz át.
+
+  *Szélső védők*
+  - [...]
+
+  **Gyakorlatok**
+  1. Kiugró és két átlövő, csak passz, lövés nélkül. A kiugró a passzsávokat zárja.
+  2. Teljes védekezés passzolgatás ellen, lassú tempóban, a beszédre figyelve.
+  3. Valós támadás, az edző által megszabott lövési helyekről.
+
+  **Jellemző hibák**
+  - A kiugró túl messze áll, és a beálló mögötte könnyen kap labdát. Javítás: jelölj a padlóra egy határt az edzéseken.
+  - A sor nem csúszik együtt. Javítás: [...]
+
+  **Vitatható rész:** a kiugró pozíciója (magasan vagy közelebb a sorhoz) a csapat döntése, kísérletezzétek ki.
+why: |
+  A „miért váltunk” rész miatt a csapat a saját problémáján keresztül érti meg az új rendszert, és könnyebben elfogadja. A posztonkénti felsorolás azt adja meg, amire a játékosoknak a pályán szükségük van: mi az én dolgom.
+
+  A fokozatosan nehezedő gyakorlatok segítenek, hogy a rendszer először lassan, hibákon tanulva épüljön be.
+pitfalls:
+- Ne vezess be egyszerre több új dolgot. Az első hetekben csak a védekezésen dolgozzatok.
+- A modell taktikai leírása általános. A saját csapatod erősségeihez mindig igazítsd.
+follow_ups:
+- Rajzolj szöveges ábrát a felállásról.
+- Mit csináljunk, ha az ellenfél a kiugró mögé játszik?

@@ -1,0 +1,71 @@
+title: Lemondott ügyfél visszahívása vagy visszaszerzése
+seo_title: 'Lemondott előfizető visszaszerzése: üzenet'
+summary: Valaki lemondta az előfizetését. Kapsz egy tiszteletteljes visszajelzéskérő üzenetet és egy visszahívó ajánlatot, tolakodás és bűntudatkeltés nélkül.
+category: ugyfelszolgalat
+level: halado
+tools:
+- chatgpt
+- claude
+- gemini
+- copilot
+tags:
+- ügyfélmegtartás
+- lemondás
+- előfizetés
+- visszajelzés
+- e-mail
+published: '2026-11-21'
+updated: '2026-11-21'
+prompt: |
+  Egy ügyfél lemondta az előfizetését. Segíts megírni a vele való kapcsolatfelvételt.
+
+  A szolgáltatás: [SZOLGÁLTATÁS]
+  Amit a lemondásról tudunk (ok, ha megadta, mióta volt ügyfél): [LEMONDÁS]
+  Mit tudunk ajánlani (csak valós lehetőségek): [AJÁNLAT]
+
+  Kérem két üzenetet:
+  1. Rövid visszajelzéskérő e-mail a lemondás után: köszönet, egy-két kérdés, könnyű válaszlehetőség. Ne próbálja visszatartani.
+  2. Visszahívó üzenet 3-4 héttel később, ha a lemondás oka olyan volt, amin változtattunk vagy változtatni tudunk.
+
+  Ne használj bűntudatkeltő vagy nyomást gyakorló kifejezést („Sajnáljuk, hogy cserben hagysz”, „csak ma”). Csak a megadott ajánlatot említsd. A leiratkozás lehetőségét mindkét üzenetben tartsd meg.
+example_input:
+- field: SZOLGÁLTATÁS
+  value: Heti zöldség- és gyümölcsdoboz-előfizetés házhoz szállítással.
+- field: LEMONDÁS
+  value: 'Fél éve ügyfél. A lemondásnál ezt írta: túl sok volt a cukkini és a padlizsán, a fele megromlott.'
+- field: AJÁNLAT
+  value: Január óta választható, mit nem kér a dobozba, és kéthetente is lehet rendelni.
+example_tool: Claude
+example_output: |
+  **1. Visszajelzéskérő e-mail (a lemondás után)**
+  Tárgy: Köszönjük a fél évet
+
+  Szia [Név]!
+
+  Köszönjük, hogy fél évig velünk voltál. Azt írtad, hogy túl sok volt a cukkini és a padlizsán, és emiatt sok minden megromlott. Ezt sajnáljuk, és köszönjük, hogy megírtad.
+
+  Egy kérdésünk lenne, ha van egy perced: mi segített volna, hogy maradj? Elég egy szóban válaszolnod erre az e-mailre.
+
+  Ha nem szeretnél tőlünk több levelet, [itt] leiratkozhatsz.
+  Üdv: [Név], [cég]
+
+  **2. Visszahívó üzenet (3-4 hét múlva)**
+  Tárgy: Most már te döntöd el, mi kerül a dobozba
+
+  Szia [Név]!
+
+  Amikor lemondtál, azt írtad, hogy túl sok volt a cukkini és a padlizsán. Januártól ezt ki tudod kapcsolni: megadhatod, mit ne tegyünk a dobozodba. És ha egy héten nem fogy el a doboz, kéthetente is rendelhetsz.
+
+  Ha szeretnéd újra kipróbálni, [itt] tudod beállítani. Ha nem, az is teljesen rendben van.
+
+  [Leiratkozás]
+why: |
+  A két üzenet szétválasztása tisztelettudó: az első csak meghallgat, a második csak akkor jön, ha valóban változott valami, ami a lemondás oka volt. Így az ügyfél nem érzi, hogy marketinggépezetbe került.
+
+  A bűntudatkeltés és a nyomás tilalma azért fontos, mert egy lemondó ügyfelet ezek távolítanak el végleg, és a cégről szóló véleményét is rontják.
+pitfalls:
+- A visszahívó üzenetet csak akkor küldd el, ha a megadott változás valóban megtörtént és elérhető.
+- A marketing célú e-mailekhez kell az ügyfél hozzájárulása. Ellenőrizd, hogy a lemondás után is küldhetsz-e neki.
+follow_ups:
+- Írd át a második üzenetet arra az esetre, ha az ok az ár volt.
+- Hogyan dolgozzam fel a visszajelzéseket, ha sok lemondás jön?
