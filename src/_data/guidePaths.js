@@ -56,6 +56,12 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     guides: ['weblap-epitese-claude-dal', 'wordpress-sablon-keszitese-ai-val', 'geo-ai-indexeles-webfejlesztoknek', 'mesekonyv-irasa-claude-dal'],
   },
   {
+    slug: 'szakmak-halado',
+    title: 'Szakmák haladó szinten',
+    short: 'Profi munkafolyamatok kódoláshoz, marketinghez, értékesítéshez, logisztikához és fotósoknak.',
+    guides: ['halado-kodolas-ai-val', 'marketingkampany-ai-val-profiknak', 'online-ertekesites-ai-val-halado', 'logisztika-ai-val', 'fotosoknak-ai-munkafolyamat'],
+  },
+  {
     slug: 'csalad-es-mindennapok',
     title: 'Család és mindennapok',
     short: 'Az AI otthon: gyerekekkel, vásárláskor és a közös alkotásban.',
