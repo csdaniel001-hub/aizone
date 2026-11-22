@@ -164,7 +164,7 @@ export default [
     text: 'Öt egymáshoz illő szín egy kattintással, színkódokkal és olvashatósági jelzéssel, és belőlük rögtön háttér is készülhet.',
     hint: 'Ha nincs még színed, a színpaletta-generátor ad öt egymáshoz illőt, színkódokkal.',
     prompts: ['logootletek-vazlat', 'ikonkeszlet-egyseges-stilusban', 'kozossegi-poszt-hatterkep', 'plakat-hatter-szoveghellyel'] },
-  { slug: 'szinpalettak', line: 'Kész színkombinációk kontraszttal', short: 'Paletta ötletek', title: 'Színpaletta ötletek', icon: 'palette', isNew: true,
+  { slug: 'szinpalettak', side: true, line: 'Kész színkombinációk kontraszttal', short: 'Paletta ötletek', title: 'Színpaletta ötletek', icon: 'palette', isNew: true,
     text: 'Kész színkombinációk felhasználás szerint: gaming, tech, magazin, fantasy, földszínek és világos paletták, kontrasztértékkel és egy kattintásos másolással.',
     hint: 'Ha kész, kipróbált színkombináció kell, nézd meg a színpaletta ötleteket.',
     prompts: ['logootletek-vazlat', 'kozossegi-poszt-hatterkep'] },
