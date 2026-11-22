@@ -460,28 +460,69 @@ document.documentElement.setAttribute('data-theme', 'light');
   /* ---------- before/after comparison slider in guides ---------- */
   document.addEventListener('input', (e) => { if (e.target.matches('[data-cmp]')) e.target.closest('.g-cmp').style.setProperty('--p', e.target.value + '%'); });
 
-  /* ---------- library filters ---------- */
+  /* ---------- library filters, topic strip, sorting, "load more" ---------- */
   const form = $('[data-filters]');
   if (form) {
-    const cards = $$('[data-cards] [data-card]'), count = $('[data-count]'), empty = $('[data-empty]');
+    const grid = $('[data-cards]'), cards = $$('[data-cards] [data-card]'), count = $('[data-count]'), empty = $('[data-empty]');
+    const page = +(grid.dataset.page || 0), moreWrap = $('[data-more-wrap]'), moreBtn = $('[data-more]'), moreTxt = $('[data-more-txt]'), moreFill = $('[data-more-fill]');
+    const chips = $$('[data-pk-cat]');
+    const original = cards.slice();
+    let limit = page || Infinity;
     const params = new URLSearchParams(location.search);
     if (params.get('q')) form.q.value = params.get('q');
     if (params.get('tema')) form.cat.value = params.get('tema');
     if (params.get('mentett')) form.fav.checked = true;
-    const apply = () => {
+    const sortCards = () => {
+      if (!form.sort) return;
+      const list = form.sort.value === 'abc'
+        ? original.slice().sort((a, b) => a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent, 'hu'))
+        : original;
+      list.forEach((c) => grid.appendChild(c));
+    };
+    const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const enter = (list) => { if (!motion) return; list.forEach((c, i) => { c.classList.remove('pk-in'); c.style.setProperty('--d', Math.min(i, 11) * 45 + 'ms'); void c.offsetWidth; c.classList.add('pk-in'); }); };
+    grid.addEventListener('animationend', (e) => { if (e.target.matches('[data-card]')) e.target.classList.remove('pk-in'); });
+    const apply = (anim) => {
+      const before = anim === 'new' ? new Set(grid.querySelectorAll('[data-card]:not([hidden])')) : null;
       const q = qWords(form.q.value), f = favs();
-      let n = 0;
-      cards.forEach((c) => {
+      let n = 0, shown = 0;
+      grid.querySelectorAll('[data-card]').forEach((c) => {
         const ok = (!form.cat.value || c.dataset.cat === form.cat.value)
           && (!form.level.value || c.dataset.level === form.level.value)
           && (!form.tool.value || c.dataset.tools.split(' ').includes(form.tool.value))
           && (!form.fav.checked || f.includes(c.dataset.id))
           && q.every((w) => c.dataset.text.includes(w));
-        c.hidden = !ok; if (ok) n++;
+        if (ok) n++;
+        const vis = ok && n <= limit; c.hidden = !vis; if (vis) shown++;
       });
       count.textContent = n + ' prompt'; empty.hidden = n > 0;
+      chips.forEach((ch) => { const on = ch.dataset.pkCat === form.cat.value; ch.classList.toggle('is-on', on); ch.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      if (moreWrap) {
+        moreWrap.hidden = shown >= n;
+        if (moreTxt) moreTxt.textContent = shown + ' / ' + n + ' prompt látszik';
+        if (moreFill) moreFill.style.width = (n ? Math.round(shown / n * 100) : 100) + '%';
+        if (moreBtn) moreBtn.textContent = 'Továbbiak betöltése (még ' + Math.min(page, n - shown) + ')';
+      }
+      if (anim) { const vis = [...grid.querySelectorAll('[data-card]:not([hidden])')]; enter(before ? vis.filter((c) => !before.has(c)) : vis.slice(0, 12)); }
     };
-    form.addEventListener('input', apply); document.addEventListener('aik:favs', apply); apply();
+    const reset = () => { limit = page || Infinity; apply('all'); };
+    form.addEventListener('input', (e) => { if (e.target.name === 'sort') sortCards(); reset(); });
+    chips.forEach((ch) => ch.addEventListener('click', () => { form.cat.value = ch.dataset.pkCat; reset(); if (motion) { ch.classList.remove('pk-pop'); void ch.offsetWidth; ch.classList.add('pk-pop'); } }));
+    const pkWrap = $('[data-pk-wrap]'), pkRow = pkWrap && $('.pk-topics', pkWrap);
+    if (pkRow) {
+      const edges = () => { const max = pkRow.scrollWidth - pkRow.clientWidth - 2; pkWrap.classList.toggle('can-l', pkRow.scrollLeft > 2); pkWrap.classList.toggle('can-r', pkRow.scrollLeft < max); };
+      pkRow.addEventListener('scroll', edges, { passive: true }); window.addEventListener('resize', edges); edges();
+      $$('[data-pk-arrow]', pkWrap).forEach((b) => b.addEventListener('click', () => pkRow.scrollBy({ left: +b.dataset.pkArrow * pkRow.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })));
+    }
+    if (moreBtn) moreBtn.addEventListener('click', () => {
+      const first = grid.querySelectorAll('[data-card]:not([hidden])').length;
+      limit += page; apply('new');
+      const next = grid.querySelectorAll('[data-card]:not([hidden])')[first];
+      if (next) { const a = next.querySelector('h3 a'); if (a) a.focus({ preventScroll: true }); }
+    });
+    document.addEventListener('aik:favs', apply);
+    // A search query or an active filter shows every match at once; paging is for browsing.
+    if (form.q.value || form.cat.value || form.fav.checked) apply(); else apply();
   }
 
   /* ---------- workflow notes (this browser only) ---------- */

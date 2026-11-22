@@ -12,19 +12,32 @@ description: "Az összes magyar AI prompt egy helyen. Keress feladatra, szűrj t
 
 {{ ui.adslot('list_top', library.ads, site.url, 'library', '') }}
 
+<div class="pk-topics-wrap" data-pk-wrap><button type="button" class="pk-arrow pk-arrow--l" data-pk-arrow="-1" aria-label="Előző témák" tabindex="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" class="pk-arrow pk-arrow--r" data-pk-arrow="1" aria-label="További témák" tabindex="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><nav class="pk-topics" aria-label="Témák">
+  <button type="button" class="pk-topic is-on" style="--i:0" data-pk-cat="" aria-pressed="true"><span class="pk-topic-top"><span class="pk-topic-ico">{{ ui.icon('grid') }}</span><span class="pk-topic-n">{{ library.prompts.length }}</span></span><span class="pk-topic-t">Minden téma</span></button>
+  {% for c in library.categories %}<button type="button" class="pk-topic" style="--i:{{ loop.index if loop.index < 10 else 10 }}" data-pk-cat="{{ c.slug }}" aria-pressed="false"><span class="pk-topic-top"><span class="pk-topic-ico">{{ ui.icon(c.icon) }}</span><span class="pk-topic-n">{{ c.prompts.length }}</span></span><span class="pk-topic-t">{{ c.title }}</span></button>{% endfor %}
+</nav></div>
+
 <form class="filters" data-filters role="search" onsubmit="return false">
   <label class="f-search"><span>Keresés</span><input type="search" name="q" placeholder="pl. e-mail, képlet, vizsga" autocomplete="off"></label>
   <label><span>Téma</span><select name="cat"><option value="">Minden téma</option>{% for c in library.categories %}<option value="{{ c.slug }}">{{ c.title }}</option>{% endfor %}</select></label>
   <label><span>Szint</span><select name="level"><option value="">Minden szint</option>{% for k, v in site.levels %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>
   <label><span>AI eszköz</span><select name="tool"><option value="">Minden eszköz</option>{% for t in library.tools %}<option value="{{ t.slug }}">{{ t.name }}</option>{% endfor %}</select></label>
-  <label class="f-check"><input type="checkbox" name="fav"> <span>Csak a mentettek</span></label>
+  <div class="f-bar">
+    <p class="muted pk-count" data-count aria-live="polite">{{ library.prompts.length }} prompt</p>
+    <label class="f-check"><input type="checkbox" name="fav"> <span>Csak a mentettek</span></label>
+    <label class="f-sort"><span>Sorrend</span><select name="sort"><option value="new">Legújabb elöl</option><option value="abc">Betűrendben</option></select></label>
+  </div>
 </form>
-<p class="muted" data-count aria-live="polite">{{ library.prompts.length }} prompt</p>
 
 <h2 class="sr-only">Találatok</h2>
-<div class="cards" data-cards>
+<div class="cards" data-cards data-page="24">
 {% for p in library.prompts %}{{ ui.card(p) }}{% if loop.index == 6 %}{{ ui.adslot('list_inline', library.ads, site.url, 'library', '') }}{% endif %}{% endfor %}
 </div>
 <p class="empty" data-empty hidden>Erre nincs találat. Próbálj rövidebb keresőszót, vagy vedd ki az egyik szűrőt.</p>
+<div class="pk-more" data-more-wrap hidden>
+  <div class="pk-more-bar" aria-hidden="true"><i data-more-fill></i></div>
+  <p class="pk-more-txt" data-more-txt></p>
+  <button type="button" class="btn btn--primary pk-more-btn" data-more>Továbbiak betöltése</button>
+</div>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Promptkönyvtár","url":"{{ site.url }}/promptok/","inLanguage":"hu","mainEntity":{"@type":"ItemList","numberOfItems":{{ library.prompts.length }},"itemListElement":[{% for p in library.prompts %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonScript | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>
