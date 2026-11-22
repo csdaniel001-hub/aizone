@@ -1,0 +1,66 @@
+title: "Meccs utáni értékelés amatőr csapatnak"
+summary: "Edzőknek és csapatkapitányoknak: a meccs jegyzeteiből rövid, őszinte értékelés a csapatnak, egy dicsérettel, két javítandóval és a következő edzés fókuszával."
+category: sport
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [csapatsport, edzői munka, visszajelzés]
+published: "2026-11-22"
+published_at: '2026-11-22T20:58:00'
+updated: "2026-11-22"
+tested: []
+prompt: |
+  Amatőr csapat edzője vagy kapitánya vagyok. Segíts összeállítani a meccs utáni értékelést, amit a csapatnak elmondok vagy elküldök.
+
+  Sportág és csapat (szint, korosztály, létszám): [CSAPAT]
+  Eredmény és ellenfél: [EREDMÉNY]
+  Amit a meccsen láttam, ahogy eszembe jut (jó és rossz is): [JEGYZETEK]
+  Hol mondom el (öltözőben szóban, csapatcsetben írásban): [FORMA]
+
+  Az értékelés szerkezete:
+  1. Egy mondat a meccsről, eredménytől függetlenül igazságosan.
+  2. Egy konkrét dicséret, ami a csapat egészére igaz, egy jelenettel alátámasztva.
+  3. Legfeljebb két javítandó dolog. Mindegyiknél: mi történt, miért számít, és mit csinálunk másképp.
+  4. A következő edzés fókusza egy mondatban, és egy gyakorlat, amivel ezt gyakoroljuk.
+  5. Zárómondat, ami után van kedvük jönni a következő edzésre.
+
+  Szabályok:
+  - Egyéni hibát név szerint ne említs a csapat előtt. Ha a jegyzeteimben ilyen van, külön javasold, hogy azt négyszemközt beszéljem meg.
+  - A bírót és az ellenfelet ne hibáztasd.
+  - Szóbeli formánál legfeljebb 90 másodperc felolvasva, írásbelinél legfeljebb 120 szó.
+  - Csak abból dolgozz, amit leírtam. Ha egy jelenethez kevés az információ, kérdezz rá a végén.
+example_input:
+  - field: CSAPAT
+    value: "Kispályás foci, öregfiúk bajnokság, 11 fő a keretben, heti egy edzés."
+  - field: EREDMÉNY
+    value: "2–4-es vereség a tabellán második csapat ellen."
+  - field: JEGYZETEK
+    value: "Az első félidőben jól presszingeltünk, Peti góljánál szép volt a kombináció. A második félidőben elfogyott az erő, 10 perc alatt kaptunk hármat. A szögleteknél senki nem fogta embert. Zoli kétszer is lekiabálta a többieket. Cserék későn mentek be."
+  - field: FORMA
+    value: "Csapatcsetben írásban, ma este."
+example_tool: Claude
+example_output: |
+  Srácok, a második csapat ellen egy félidőn át egyenrangúak voltunk, ezt ne felejtsük el a 2–4 mellett.
+
+  **Ami jól ment:** az első félidőben együtt presszingeltünk, és nem tudták nyugodtan felhozni a labdát. A gólunk előtti passzsor pont olyan volt, amit edzésen gyakorlunk.
+
+  **Amin javítunk:**
+  1. **Szögletek:** mindkét pontrúgásnál szabad ember fejelt. Mostantól szögletnél mindenkinek megvan a saját embere, ezt edzés elején kiosztjuk.
+  2. **Erőbeosztás:** a második félidőben 10 perc alatt kaptunk hármat, amikor elfáradtunk. Legközelebb korábban és rendszeresen cserélünk, nem csak akkor, amikor már baj van.
+
+  **Csütörtöki edzés fókusza:** pontrúgás-védekezés. Lesz rá egy 15 perces szögletgyakorlás, élesben.
+
+  Jól játszottunk egy erős csapat ellen, ebből lehet építkezni. Csütörtökön találkozunk!
+
+  ---
+  **Négyszemközt érdemes megbeszélni:** a lekiabálást. Ezt ne a csapatcsetben, hanem személyesen hozd szóba, nyugodt pillanatban.
+
+  **Kérdés hozzád:** a cserék a te döntésed voltak, vagy a játékosok nem akartak lejönni? Ettől függ, hogyan érdemes a második pontot megfogalmazni.
+why: |
+  Vereség után könnyű vagy mindent felsorolni, vagy semmit nem mondani. A fix szerkezet (egy dicséret, legfeljebb két javítandó, egy fókusz) azt tartja meg, amit a csapat tényleg megjegyez. A névtelenítés szabálya azért kell, mert a csapat előtti egyéni kritika amatőr szinten gyorsan rontja a hangulatot és a részvételt.
+pitfalls:
+  - "Ha a jegyzeteid csak a hibákról szólnak, a dicséret erőltetett lesz. Írd fel azt is, ami jól ment, még ha apróság is."
+  - "Az AI nem látta a meccset. Ha egy jelenetet rosszul ír le, javítsd ki, mielőtt elküldöd."
+follow_ups:
+  - "Írd át 60 másodperces öltözői beszéddé, szóban mondható mondatokkal."
+  - "Készíts a csütörtöki edzéshez egy 15 perces szögletvédekezés-gyakorlatot."
+core_fields: ["EREDMÉNY", "JEGYZETEK"]

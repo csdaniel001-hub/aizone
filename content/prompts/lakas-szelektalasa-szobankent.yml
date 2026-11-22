@@ -1,0 +1,78 @@
+title: "Lakás szelektálása szobánként, hétvégékre bontva"
+summary: "Ha nem tudod, hol kezdd a lomtalanítást: szobánkénti terv apró, egy-két órás körökkel, döntési szabályokkal, és hogy hová vidd, amit nem tartasz meg."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [rendrakás, lomtalanítás, otthon]
+published: "2026-11-22"
+published_at: '2026-11-22T21:10:00'
+updated: "2026-11-22"
+tested: []
+prompt: |
+  Szeretném kiszelektálni a lakásomat, de nem tudom, hol kezdjem. Készíts tervet, amit tényleg végig tudok csinálni.
+
+  A lakás és a szobák, és mi zsúfolt bennük: [LAKÁS]
+  Kik laknak velem, és kinek a holmijához nem nyúlhatok: [KÖZÖS]
+  Mennyi időm van rá, mikor: [IDŐ]
+  Amitől nehezen válok meg: [NEHÉZ]
+
+  A terv:
+  1. Sorrend: a könnyű, gyors sikert hozó helyekkel kezdj, az érzelmileg nehéz holmikkal (emlékek, fotók, ajándékok) a végén.
+  2. Körök legfeljebb két órára, a megadott időbeosztásban, mindegyiknél egy konkrét célhely (például: „a fürdőszobaszekrény két polca”, nem „a fürdőszoba”).
+  3. Négy doboz szabálya minden körre: marad, elajándékozom vagy eladom, szelektív hulladék, döntés később. A „később” dobozhoz adj határidőt.
+  4. Gyors döntési kérdések a nehéz holmikra, amelyek nem bűntudatot keltenek.
+  5. Hová vigyem: elajándékozás, eladás, adomány, veszélyes hulladék (elem, festék, elektronika) általános kategóriák szerint. Konkrét helyet vagy céget ne nevezz meg, azt én nézem meg a városomban.
+  6. Egy lista, mit ne dobjak ki elsőre: hivatalos iratok, garancialevelek, más tulajdona.
+
+  Ne adj általános motivációs tanácsokat. Ha a megadott idő kevés a lakáshoz, mondd meg, és rövidítsd a tervet a legzsúfoltabb helyekre.
+example_input:
+  - field: LAKÁS
+    value: "Kétszobás panel. A gardrób tele ruhákkal, amiket nem hordok. Az előszobában cipők és táskák halomban. A kisszobában dobozok a költözés óta, 3 éve. A konyhában túl sok bögre és műanyag doboz."
+  - field: KÖZÖS
+    value: "A párommal lakom. Az ő ruháihoz és a horgászfelszereléséhez nem nyúlok."
+  - field: IDŐ
+    value: "Hétvégente szombat délelőtt 2 óra, kb. egy hónapig."
+  - field: NEHÉZ
+    value: "Ajándékba kapott dolgok, és a ruhák, amiket „egyszer még felveszek”."
+example_tool: Claude
+example_output: |
+  **Egy hónap, négy szombat délelőtt elég, ha a kisszoba dobozait két részletben csinálod.**
+
+  **Sorrend és körök**
+  - **1. szombat: konyha és előszoba (2 óra)**
+    - 45 perc: bögrék és műanyag dobozok. Tartsd meg, amennyi egy mosogatógép-ciklusra kell, a többi mehet. Fedő nélküli dobozok azonnal szelektívbe.
+    - 75 perc: előszoba cipők és táskák. Ami ebben a szezonban nem volt rajtad, és nem javítható, nem marad.
+  - **2. szombat: gardrób, saját ruhák (2 óra)**
+    - Csak a te oldalad. Akasztós ruhák, aztán polcok, aztán fiókok.
+  - **3. szombat: kisszoba, első fele a dobozoknak (2 óra)**
+  - **4. szombat: kisszoba, második fele + a „később” doboz lezárása (2 óra)**
+
+  **Négy doboz minden körhöz**
+  1. Marad
+  2. Elajándékozom vagy eladom
+  3. Szelektív hulladék
+  4. Döntés később: ide kerül, amin 10 másodpercnél tovább gondolkodsz. **Határidő: a 4. szombat.** Ami addig nem került elő, mehet.
+
+  **Gyors kérdések a nehéz holmikra**
+  - Ajándékok: „Azért tartom, mert szeretem, vagy mert kínos lenne kidobni?” Az ajándék már betöltötte a szerepét, amikor megkaptad.
+  - „Egyszer még felveszem” ruhák: tarts meg egy kis dobozzal, amit tényleg szeretsz. Ami egy éve nem volt rajtad, valószínűleg jövőre sem lesz.
+  - Dobozok a költözésből: ha három évig nem nyitottad ki, nézd meg, mi van benne, de ne pakolj ki mindent. Az egész dobozról dönts.
+
+  **Hová vidd**
+  - Jó állapotú ruha, cipő: adományt gyűjtő helyre vagy barátoknak.
+  - Eladható holmi: használtcikk-hirdetés (fotózd le a kör végén, egyszerre).
+  - Elem, izzó, festék, elektronika: veszélyes hulladék gyűjtőpont, ne a kukába.
+  - A városi lehetőségeket egy keresés megmutatja.
+
+  **Ezeket ne dobd ki elsőre**
+  - Hivatalos iratok, szerződések, garancialevelek, számlák: külön kupacba, és nézd át őket nyugodtan.
+  - Bármi, ami a párodé, vagy amiről nem tudod biztosan, kié.
+why: |
+  A szelektálás attól fullad kudarcba, hogy az ember az egész lakásnak egyszerre esik neki, és a legnehezebb holmikon akad el. A kicsi, konkrét célhely és a könnyűvel kezdés gyors sikert ad, a határidős „később” doboz pedig megakadályozza, hogy a döntések örökre elhalasztódjanak. A konkrét helyek tilalma azért kell, mert a modell könnyen kitalál gyűjtőpontot vagy céget.
+pitfalls:
+  - "Mások holmijáról ne dönts helyettük, közös tárgynál előbb egyeztess."
+  - "Iratoknál nézd meg, mit kötelező megőrizni, mielőtt bármit kidobsz. Ez a terv nem jogi tanács."
+follow_ups:
+  - "Írj hirdetésszöveget az eladásra szánt holmikhoz a lista alapján."
+  - "Készíts nyomtatható ellenőrzőlistát a négy szombathoz."
+core_fields: ["LAKÁS", "IDŐ"]

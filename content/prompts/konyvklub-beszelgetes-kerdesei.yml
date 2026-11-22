@@ -1,0 +1,75 @@
+title: "Kérdések a könyvklub estéjére"
+summary: "Könyvklub szervezőinek: beszélgetésindító kérdések egy elolvasott könyvhöz, a csoporthoz igazítva, spoileres és spoilermentes részre bontva."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [könyvklub, olvasás, beszélgetés]
+published: "2026-11-22"
+published_at: '2026-11-22T21:06:00'
+updated: "2026-11-22"
+tested: []
+prompt: |
+  Könyvklubot szervezek, és kérdések kellenek a következő estére.
+
+  A könyv címe és szerzője: [KÖNYV]
+  Ki jön (hányan, mennyire olvasnak sokat, ismerik-e egymást): [CSOPORT]
+  Ami nekem megmaradt a könyvből, és amiről szívesen beszélgetnék: [BENYOMÁSOK]
+  Mennyi időnk van: [IDŐ]
+
+  Készíts:
+  1. Két nyitókérdést, amelyre az is tud válaszolni, aki nem fejezte be a könyvet.
+  2. Hat-nyolc fő kérdést, csoportosítva: szereplők, döntések és következmények, a könyv kérdései a mai életünkre. Mindegyik nyitott kérdés legyen, ne igen-nem.
+  3. Egy vitakérdést, amelyben jó eséllyel nem fog mindenki egyetérteni.
+  4. Egy zárókérdést, amely után könnyű kiválasztani a következő könyvet.
+  5. Egy javasolt sorrendet és időbeosztást a megadott időre.
+
+  Jelöld a spoileres kérdéseket. Csak olyan cselekményrészletre hivatkozz, amelyet én írtam le, vagy amelyben biztos vagy. Ha a könyvet nem ismered elég jól, mondd meg, és a kérdéseket az én benyomásaimra építsd, ne találj ki jeleneteket.
+example_input:
+  - field: KÖNYV
+    value: "Szabó Magda: Az ajtó"
+  - field: CSOPORT
+    value: "Hat barátnő, 35–50 évesek. Ketten sokat olvasnak, a többiek ritkábban. Jól ismerjük egymást."
+  - field: BENYOMÁSOK
+    value: "Emerenc alakja nagyon megosztó volt nekem: egyszerre csodáltam és dühített. Az írónő bűntudata is sokáig bennem maradt. Az foglalkoztat, hogy segíteni akarni valakin mikor válik tolakodássá."
+  - field: IDŐ
+    value: "Kb. másfél óra beszélgetés, közben vacsora."
+example_tool: Claude
+example_output: |
+  **Nyitókérdések (spoiler nélkül)**
+  1. Kinek volt ismerős Emerenc? Van az életedben valaki, aki mindenkinek segít, de magához senkit nem enged közel?
+  2. Melyik jelenetnél tetted le a könyvet egy kicsit, mert sok volt?
+
+  **Szereplők**
+  3. Emerenc egyszerre csodálatos és nehezen elviselhető. Melyik oldala maradt meg erősebben benned, és miért?
+  4. Mennyire hiszel az írónőnek mint elbeszélőnek? Mit hagy ki szerinted a saját szerepéből?
+
+  **Döntések és következmények** *(spoiler)*
+  5. Az írónő a végén olyan döntést hoz, amelyet egész életében bán. Te mit tettél volna a helyében, ugyanabban a percben?
+  6. Mi a jobb: valakinek a kérése szerint cselekedni, vagy aszerint, amit jónak gondolunk neki?
+
+  **A könyv és a mi életünk**
+  7. Hol a határ a segítség és a tolakodás között? Mondj egy példát a saját életedből.
+  8. Kit szoktál „megmenteni” úgy, hogy ő nem kérte?
+
+  **Vitakérdés** *(spoiler)*
+  9. Árulás volt, amit az írónő tett, vagy az egyetlen helyes döntés?
+
+  **Zárókérdés**
+  10. Ha ennek a könyvnek lenne párja, milyen témájú könyvet olvasnánk el utána?
+
+  **Sorrend másfél órára**
+  - Vacsora közben (20 perc): 1–2.
+  - Fő rész (50 perc): 3–8, a szereplőkkel kezdve.
+  - Vita (15 perc): 9. Érdemes hagyni, hogy elhúzódjon.
+  - Zárás (5 perc): 10, és a következő könyv kiválasztása.
+
+  *Megjegyzés: a spoileres kérdéseknél csak általánosan utaltam a könyv végére. Ha konkrét jelenetre kérdeznél rá, írd le, és arra építem a kérdést.*
+why: |
+  A könyvklubok ott szoktak elakadni, hogy a kérdések vagy túl iskolásak („mi a mű üzenete?”), vagy olyan részletre vonatkoznak, amire senki nem emlékszik. A saját benyomásokra épülő, nyitott kérdések beszélgetést indítanak, nem feleltetést. A kitalált jelenetek tilalma azért fontos, mert a modell kevésbé ismert könyveknél magabiztosan téved.
+pitfalls:
+  - "Kevésbé ismert vagy friss könyvnél az AI cselekményrészletei pontatlanok lehetnek. Minden konkrét utalást ellenőrizz a könyvben."
+  - "Ha valaki nem fejezte be a könyvet, a spoileres kérdéseket hagyd a végére."
+follow_ups:
+  - "Javasolj három könyvet a következő alkalomra, amely ehhez hasonló kérdéseket vet fel, és írd mellé, miért."
+  - "Írj egy rövid meghívó üzenetet a csoportnak a dátummal és a könyvvel."
+core_fields: ["KÖNYV", "BENYOMÁSOK"]

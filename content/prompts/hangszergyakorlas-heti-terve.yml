@@ -1,0 +1,75 @@
+title: "Heti gyakorlási terv hangszerhez"
+summary: "Gitárhoz, zongorához vagy bármilyen hangszerhez: a szabadidődhöz és a célodhoz igazított heti gyakorlási terv, napi bontásban, mérhető kis lépésekkel."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hangszer, gyakorlás, zenetanulás]
+published: "2026-11-22"
+published_at: '2026-11-22T21:02:00'
+updated: "2026-11-22"
+tested: []
+prompt: |
+  Hangszeren tanulok, és szeretnék rendszeresen gyakorolni. Készíts nekem heti gyakorlási tervet.
+
+  Hangszer és a jelenlegi szintem (mit tudok már eljátszani): [SZINT]
+  Mit szeretnék elérni 4-6 hét alatt: [CÉL]
+  Mennyi időm van, melyik napokon: [IDŐ]
+  Amiben elakadok vagy ami unalmas: [NEHÉZSÉG]
+
+  A terv felépítése:
+  1. A cél lebontva heti mérföldkövekre, amelyekről a hét végén eldönthető, hogy sikerült-e (például: „a refrén akkordváltásai megállás nélkül, 70-es tempón”).
+  2. Napi bontás erre a hétre. Minden gyakorlásnál: bemelegítés, technika, darab vagy dal, és egy rövid, szabad játék a végén. Percre megadva, a megadott időkeretben.
+  3. A nehéz rész külön kezelve: hogyan bontsam kisebbre, és milyen tempóval kezdjem.
+  4. Egy egyszerű napló sablon: mit gyakoroltam, milyen tempón ment, mi volt nehéz.
+  5. Mit csináljak, ha kimarad egy nap: ne duplázd a következőt, mondd meg, mit hagyjak el.
+
+  Ne javasolj olyan darabot vagy dalt név szerint, amelyet nem én adtam meg. Gyakorlatokat általánosan írj le. Ha a szintem alapján a cél 4-6 hét alatt nem reális, mondd meg őszintén, és javasolj kisebb célt.
+example_input:
+  - field: SZINT
+    value: "Akusztikus gitár, fél éve tanulok magamtól. A nyitott akkordokat tudom (G, C, D, Em, Am), de a váltások lassúak. Barréakkordot még nem."
+  - field: CÉL
+    value: "Egy egyszerű popdalt el akarok kísérni a barátaim szülinapján, 4 akkordos, pengetve."
+  - field: IDŐ
+    value: "Hétköznap este 20 perc, hétvégén egy-egy 40 perces alkalom."
+  - field: NEHÉZSÉG
+    value: "A G és a C közötti váltásnál mindig megállok, és a pengetési ritmus szétesik, amikor váltani kell."
+example_tool: Claude
+example_output: |
+  **A cél reális:** négy nyitott akkordos dalhoz négy hét elég, ha a váltásokra koncentrálsz, nem a dalra.
+
+  **Heti mérföldkövek**
+  - **1. hét:** G–C váltás megállás nélkül, egy percig, egy leütéssel ütemenként.
+  - **2. hét:** mind a négy akkord a dal sorrendjében, ütemenként két leütéssel, lassan.
+  - **3. hét:** egyszerű pengetési ritmus (le, le, fel, fel, le) váltás közben is, metronómmal 70-en.
+  - **4. hét:** a teljes dal végig, kétszer egymás után, a szülinapi tempón.
+
+  **Ez a hét (1. hét)**
+
+  | Nap | Bemelegítés | Technika | Dal | Szabad |
+  |---|---|---|---|---|
+  | Hétfő, 20 perc | 3 perc ujjgyakorlat | 10 perc G–C váltás | 5 perc a dal akkordjai lassan | 2 perc |
+  | Kedd, 20 perc | 3 perc | 10 perc G–C, utána C–G | 5 perc | 2 perc |
+  | Szerda | pihenő | | | |
+  | Csütörtök, 20 perc | 3 perc | 8 perc G–C, 2 perc D–Em | 5 perc | 2 perc |
+  | Péntek, 20 perc | 3 perc | 10 perc váltás metronómmal 50-en | 5 perc | 2 perc |
+  | Szombat, 40 perc | 5 perc | 15 perc mind a négy akkord körben | 15 perc a dal szakaszokban | 5 perc |
+  | Vasárnap, 40 perc | 5 perc | 10 perc gyenge váltások | 20 perc ritmus nélkül végig | 5 perc |
+
+  **A G–C váltás kisebbre bontva**
+  1. Csak a bal kéz: fogd le a G-t, emeld fel az ujjaid, fogd le a C-t, pengetés nélkül. 10-szer.
+  2. Keresd meg a „vezető ujjat”: amelyik ujj közel marad a húrhoz a két akkord között, azt csúsztasd, ne emeld.
+  3. Csak ezután pengess, egyet ütemenként, metronóm 50-en. Ha háromszor megy hibátlanul, emeld 5-tel.
+
+  **Napló sablon**
+  `Dátum | mit gyakoroltam | tempó | ami nehéz volt | holnap ezzel kezdek`
+
+  **Ha kimarad egy nap:** a következő alkalmat ne nyújtsd meg. Hagyd el a dalt, és csak a bemelegítést meg a váltásokat csináld. A rövid, rendszeres gyakorlás többet ér, mint a pótlás.
+why: |
+  A legtöbben a dalt játsszák elejétől a végéig, és mindig ugyanott akadnak el. A heti mérföldkő ellenőrizhetővé teszi a haladást, a nehéz rész külön bontása pedig ott javít, ahol a dal valójában szétesik. A „ne javasolj darabot” szabály azért kell, mert a modell könnyen kitalál vagy rossz nehézségű dalt ajánl.
+pitfalls:
+  - "Fájdalomnál, zsibbadásnál állj meg. Ez a terv nem helyettesíti egy tanár vagy szakember tanácsát."
+  - "Ha a terv túl sűrű, inkább a perceken vágj, ne a pihenőnapon."
+follow_ups:
+  - "Készíts a 2. hétre is napi bontást a naplóm alapján."
+  - "Írj három bemelegítő gyakorlatot, amit felállás nélkül, tévé előtt is csinálhatok."
+core_fields: ["SZINT", "CÉL", "IDŐ"]

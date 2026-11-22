@@ -1,0 +1,63 @@
+title: "Állásajánlat udvarias elutasítása"
+summary: "Kaptál ajánlatot, de nem fogadod el? Rövid, udvarias levél, amely nyitva hagyja az ajtót, nem magyarázkodik túl, és nem éget fel kapcsolatot."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [állásajánlat, e-mail, karrier]
+published: "2026-11-22"
+published_at: '2026-11-22T21:14:00'
+updated: "2026-11-22"
+tested: []
+prompt: |
+  Kaptam egy állásajánlatot, de nem fogadom el. Segíts megírni az elutasító levelet.
+
+  A cég, a pozíció és akinek írok (HR-es, leendő vezető): [CÍMZETT]
+  Miért nem fogadom el, őszintén (ezt nem feltétlenül írom bele): [OK]
+  Szeretném-e, hogy később újra megkeressenek: [KAPCSOLAT]
+  Hogyan zajlott a folyamat (hány kör, kivel találkoztam, mi tetszett): [FOLYAMAT]
+
+  A levél:
+  - Legfeljebb 120 szó, tárgysorral.
+  - Köszönd meg az ajánlatot és a ráfordított időt, konkrétan, a folyamatból egy valódi részletre utalva.
+  - Az elutasítás legyen egyértelmű az első két mondatban, ne a végére rejtsd.
+  - Az okot csak röviden és tárgyilagosan írd le, vagy hagyd ki, ha a valódi ok kínos (például a cég vagy a vezető megítélése). Ilyenkor javasolj semleges megfogalmazást.
+  - Ha nyitva akarom hagyni a kapcsolatot, egy mondatban jelezd.
+
+  Utána írj két mondatot arról, mit mondjak, ha telefonon hívnak vissza, és jobb ajánlatot tesznek. Ne írj bele olyat, amit nem mondtam (például hogy másik ajánlatot fogadtam el).
+example_input:
+  - field: CÍMZETT
+    value: "Kovács Anna, HR-partner egy logisztikai cégnél, értékesítési vezető pozíció."
+  - field: OK
+    value: "A fizetés rendben lett volna, de napi 1,5 óra ingázás, és a leendő főnököm az interjún többször lekezelően beszélt a csapatáról."
+  - field: KAPCSOLAT
+    value: "Igen, a cég jó hírű, más vezető alatt szívesen dolgoznék ott."
+  - field: FOLYAMAT
+    value: "Három kör volt, a második körben esettanulmányt mutattam be, ott nagyon jó visszajelzést kaptam a sales igazgatótól."
+example_tool: Claude
+example_output: |
+  **Tárgy:** Értékesítési vezető pozíció, köszönöm az ajánlatot
+
+  Kedves Anna!
+
+  Köszönöm az ajánlatot és az egész folyamatot. Alapos megfontolás után úgy döntöttem, hogy nem fogadom el.
+
+  Nagyon jólesett a második körben az esettanulmányra kapott visszajelzés, és azt is értékelem, hogy mindvégig gyorsan és pontosan tájékoztattál. A döntésem fő oka a napi ingázás, amely hosszú távon nem illeszthető össze a jelenlegi életemmel.
+
+  A céget továbbra is nagyra tartom. Ha a jövőben nyílik olyan pozíció, amelyben hasznomat vennétek, örömmel hallanék róla.
+
+  Üdvözlettel:
+  [Neved]
+
+  ---
+  **Ha visszahívnak jobb ajánlattal:** köszönd meg, és mondd el, hogy a döntésed nem a pénzen múlt, ezért nem szeretnéd húzni az idejüket. Ha mégis elgondolkodnál, egyetlen feltételt mondj ki (például részleges otthoni munka), ne alkudj több körön át.
+
+  *A leendő vezetőről szerzett benyomásodat kihagytam. Írásban ez semmin nem segít, és ha más pozícióra jelentkeznél náluk, rossz emléket hagyna.*
+why: |
+  Az elutasító levél két dolgon szokott elcsúszni: vagy túl sokat magyarázkodik, vagy olyan okot ír le, ami utólag kínos. Az egyértelmű elutasítás az elején tiszteli a címzett idejét, a valódi részletre utaló köszönet pedig hitelesebbé teszi a nyitva hagyott ajtót. A kitalált ok tilalma azért kell, mert a modell szívesen ír „másik ajánlatot fogadtam el”-t akkor is, ha nem igaz.
+pitfalls:
+  - "Ne küldd el, mielőtt biztos vagy a döntésben: egy elutasított ajánlatot ritkán lehet visszahozni."
+  - "Ha a felmondási idődről vagy a jelenlegi munkáltatódról is szó volt, azt ne írd bele ebbe a levélbe."
+follow_ups:
+  - "Írd át rövidebbre, LinkedIn-üzenetnek."
+  - "Írj egy változatot arra az esetre, ha mégis tárgyalni szeretnék az otthoni munkáról."
+core_fields: ["CÍMZETT", "KAPCSOLAT"]
