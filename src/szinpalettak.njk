@@ -37,7 +37,7 @@ description: "Színpaletta ötletek weboldalhoz, logóhoz, plakáthoz és AI-ké
     {% for p in pal.palettes %}{% if p.group == g.id %}
       {% set d = p.dark or p.light %}{% set l = p.light %}
       <article class="pp" data-pp-card data-name="{{ p.name | lower }}" data-hex="{{ p.colors | join(' ') | lower }}" data-light="{{ '1' if l else '0' }}" data-dark="{{ '1' if p.dark else '0' }}"
-        style="--db:#{{ d.bg }};--ds:#{{ d.surface }};--dt:#{{ d.text }};--da:#{{ d.accent or d.text }};--dk:{{ '#0C2432' if (d.accent and (d.accent | luminance) > 0.4) else '#fff' }}{% if l %};--lb:#{{ l.bg }};--ls:#{{ l.surface }};--lt:#{{ l.text }};--la:#{{ l.accent or l.text }};--lk:{{ '#0C2432' if (l.accent and (l.accent | luminance) > 0.4) else '#fff' }}{% endif %}">
+        style="--db:#{{ d.bg }};--ds:#{{ d.surface }};--dt:#{{ d.text }};--da:#{{ d.accent or d.text }};--dk:{{ '#0C2432' if ((d.accent or d.text) | luminance) > 0.4 else '#fff' }}{% if l %};--lb:#{{ l.bg }};--ls:#{{ l.surface }};--lt:#{{ l.text }};--la:#{{ l.accent or l.text }};--lk:{{ '#0C2432' if ((l.accent or l.text) | luminance) > 0.4 else '#fff' }}{% endif %}">
         <div class="pp-mock">
           <span class="pp-m-k">Kiemelés</span>
           <strong class="pp-m-h">Cím a háttéren</strong>
