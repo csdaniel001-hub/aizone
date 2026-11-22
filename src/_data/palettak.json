@@ -1,0 +1,1657 @@
+{
+ "groups": [
+  {
+   "id": "gaming",
+   "name": "Játékhoz és streameléshez",
+   "short": "Játék, stream",
+   "desc": "Sötét alap, egy-két izzó kiemeléssel. Overlayhez, Twitch- és YouTube-borítóhoz, e-sport csapatoldalhoz.",
+   "count": 12
+  },
+  {
+   "id": "tech",
+   "name": "Apphoz és weboldalhoz",
+   "short": "App, web",
+   "desc": "Hűvös, rendezett paletták, amelyekben van szövegszín, felület és gombszín is. Webapphoz, landing oldalhoz, admin felülethez.",
+   "count": 7
+  },
+  {
+   "id": "premium",
+   "name": "Magazinhoz és prémium márkához",
+   "short": "Magazin, prémium",
+   "desc": "Visszafogott alap és egy elegáns kiemelés. Magazinhoz, kiadványhoz, szállodához, ügyvédi vagy tanácsadói oldalhoz.",
+   "count": 7
+  },
+  {
+   "id": "fantasy",
+   "name": "Fantasyhez és könyvborítóhoz",
+   "short": "Fantasy, könyv",
+   "desc": "Lila, bordó és éjkék tónusok. Fantasy, horror és krimi borítójához, társasjátékhoz, D&D-kampányhoz.",
+   "count": 9
+  },
+  {
+   "id": "meleg",
+   "name": "Vendéglátáshoz és kézműves márkához",
+   "short": "Kávézó, kézműves",
+   "desc": "Barna, homok, rozsda és borostyán. Kávézóhoz, étteremhez, pékséghez, kézműves és retró márkához.",
+   "count": 11
+  },
+  {
+   "id": "ceges",
+   "name": "Céges anyagokhoz",
+   "short": "Céges",
+   "desc": "Szürke skálák egy határozott kiemeléssel. Céges oldalhoz, prezentációhoz, ajánlathoz.",
+   "count": 5
+  },
+  {
+   "id": "vilagos",
+   "name": "Világos felületekhez",
+   "short": "Világos",
+   "desc": "Világos alapra tervezett paletták. Bloghoz, portfólióhoz, oktatási anyaghoz, esküvői vagy babás témához.",
+   "count": 9
+  }
+ ],
+ "palettes": [
+  {
+   "id": "bordo-narancs-es-cian",
+   "group": "gaming",
+   "name": "Bordó, narancs és cián",
+   "use": "Akciójátékhoz, harcművészeti témához. A narancs és a cián versenyez, egyszerre csak az egyik legyen a fő kiemelés.",
+   "colors": [
+    "D2AAA4",
+    "D36937",
+    "822538",
+    "422E38",
+    "374552",
+    "04D1D6"
+   ],
+   "dark": {
+    "bg": "422E38",
+    "surface": "374552",
+    "text": "D2AAA4",
+    "accent": "04D1D6",
+    "tc": 6.0,
+    "ac": 6.6
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "magenta-es-kek",
+   "group": "gaming",
+   "name": "Magenta és kék",
+   "use": "Ritmusjátékhoz, zenei streamhez, DJ-szetthez. A magenta gombnak jó, a kékek háttérnek.",
+   "colors": [
+    "CA529A",
+    "03213D",
+    "304575",
+    "106A94",
+    "257EA8",
+    "EDF0F2"
+   ],
+   "dark": {
+    "bg": "03213D",
+    "surface": "304575",
+    "text": "EDF0F2",
+    "accent": "257EA8",
+    "tc": 14.2,
+    "ac": 3.6
+   },
+   "light": {
+    "bg": "EDF0F2",
+    "surface": "EDF0F2",
+    "text": "03213D",
+    "accent": "304575",
+    "tc": 14.2,
+    "ac": 8.2
+   },
+   "own": false
+  },
+  {
+   "id": "malyva-cian-es-narancs",
+   "group": "gaming",
+   "name": "Mályva, cián és narancs",
+   "use": "Esti streamhez, overlayhez. Két kiemelés van benne, ezért előre döntsd el, melyik a fő gomb.",
+   "colors": [
+    "3F606F",
+    "2C8092",
+    "00D6D1",
+    "5B363C",
+    "9F6360",
+    "FC9524",
+    "F2EDEE"
+   ],
+   "dark": {
+    "bg": "5B363C",
+    "surface": "3F606F",
+    "text": "F2EDEE",
+    "accent": "FC9524",
+    "tc": 8.9,
+    "ac": 4.6
+   },
+   "light": {
+    "bg": "F2EDEE",
+    "surface": "00D6D1",
+    "text": "5B363C",
+    "accent": "3F606F",
+    "tc": 8.9,
+    "ac": 5.8
+   },
+   "own": false
+  },
+  {
+   "id": "neon-cian-es-pink",
+   "group": "gaming",
+   "name": "Neon cián és pink",
+   "use": "Cyberpunk játékhoz, stream overlayhez. Csak kiemelésre, vonalra, ikonra, nagy felületen fáraszt.",
+   "colors": [
+    "1DE8FC",
+    "FB0691",
+    "A18096",
+    "0F2E4D",
+    "080C15"
+   ],
+   "dark": {
+    "bg": "080C15",
+    "surface": "0F2E4D",
+    "text": "A18096",
+    "accent": "FB0691",
+    "tc": 5.6,
+    "ac": 5.2
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "palakek-es-elenk-voros",
+   "group": "gaming",
+   "name": "Palakék és élénk vörös",
+   "use": "Akciójátékhoz, trailerhez, sötét landing oldalhoz. A vörös skála átmenetnek is szép.",
+   "colors": [
+    "374B56",
+    "293946",
+    "18242E",
+    "091219",
+    "871F20",
+    "C32717",
+    "F1502F",
+    "EDF0F2"
+   ],
+   "dark": {
+    "bg": "091219",
+    "surface": "18242E",
+    "text": "EDF0F2",
+    "accent": "F1502F",
+    "tc": 16.5,
+    "ac": 5.3
+   },
+   "light": {
+    "bg": "EDF0F2",
+    "surface": "EDF0F2",
+    "text": "091219",
+    "accent": "871F20",
+    "tc": 16.5,
+    "ac": 8.2
+   },
+   "own": false
+  },
+  {
+   "id": "petrol-es-lavanarancs",
+   "group": "gaming",
+   "name": "Petrol és lávanarancs",
+   "use": "Autós játékhoz, sportközvetítéshez. A narancs erős gombszín, apró szövegre ne tedd.",
+   "colors": [
+    "E6300C",
+    "C1381A",
+    "640D06",
+    "111C20",
+    "0E1014",
+    "035866",
+    "10727F",
+    "EDEFF2"
+   ],
+   "dark": {
+    "bg": "0E1014",
+    "surface": "640D06",
+    "text": "EDEFF2",
+    "accent": "E6300C",
+    "tc": 16.5,
+    "ac": 4.3
+   },
+   "light": {
+    "bg": "EDEFF2",
+    "surface": "EDEFF2",
+    "text": "0E1014",
+    "accent": "640D06",
+    "tc": 16.5,
+    "ac": 11.4
+   },
+   "own": false
+  },
+  {
+   "id": "piros-es-sotetpetrol",
+   "group": "gaming",
+   "name": "Piros és sötétpetrol",
+   "use": "E-sport csapatlogóhoz, mezhez, csapatoldalhoz. A halvány szövegszínt mi tettük mellé, hogy folyószöveg is elférjen rajta.",
+   "colors": [
+    "ED254E",
+    "002A32",
+    "EDF2F2"
+   ],
+   "dark": {
+    "bg": "002A32",
+    "surface": "002A32",
+    "text": "EDF2F2",
+    "accent": "ED254E",
+    "tc": 13.5,
+    "ac": 3.6
+   },
+   "light": {
+    "bg": "EDF2F2",
+    "surface": "EDF2F2",
+    "text": "002A32",
+    "accent": "ED254E",
+    "tc": 13.5,
+    "ac": 3.7
+   },
+   "own": false
+  },
+  {
+   "id": "rozsaszin-es-menta",
+   "group": "gaming",
+   "name": "Rózsaszín és menta",
+   "use": "Indie játékhoz, aranyos, mégis karakteres márkához. A menta szövegnek, a rózsaszín gombnak való.",
+   "colors": [
+    "EC6C6C",
+    "CB416B",
+    "CF7AA3",
+    "2B3A52",
+    "418D81",
+    "7FD0B3"
+   ],
+   "dark": {
+    "bg": "2B3A52",
+    "surface": "CB416B",
+    "text": "7FD0B3",
+    "accent": "EC6C6C",
+    "tc": 6.3,
+    "ac": 3.8
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "szurkeszold-es-voros",
+   "group": "gaming",
+   "name": "Szürkészöld és vörös",
+   "use": "Túlélő- és zombijátékhoz, katasztrófafilmes hangulathoz. A vörös vészjelzésnek is beillik.",
+   "colors": [
+    "518278",
+    "365251",
+    "0A1621",
+    "B52C21",
+    "E9351E",
+    "939976"
+   ],
+   "dark": {
+    "bg": "0A1621",
+    "surface": "365251",
+    "text": "939976",
+    "accent": "E9351E",
+    "tc": 6.1,
+    "ac": 4.3
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "sarga-narancs-es-voros",
+   "group": "gaming",
+   "name": "Sárga, narancs és vörös",
+   "use": "Játéklogóhoz, lángoló címhez, akciós thumbnailhez. Felületre a háromból csak egyet válassz.",
+   "colors": [
+    "FBC702",
+    "FB5204",
+    "B3190A",
+    "0E150E",
+    "1C3122",
+    "2F4B57",
+    "8AA5AD"
+   ],
+   "dark": {
+    "bg": "0E150E",
+    "surface": "1C3122",
+    "text": "8AA5AD",
+    "accent": "FBC702",
+    "tc": 7.1,
+    "ac": 11.7
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "sotetzold-es-izzo-narancs",
+   "group": "gaming",
+   "name": "Sötétzöld és izzó narancs",
+   "use": "Sci-fi játékhoz, retró filmplakát-hangulathoz. A sárgászöld meglepően jó szövegszín.",
+   "colors": [
+    "C7CF7D",
+    "87B683",
+    "163F43",
+    "3B2A22",
+    "011717",
+    "FC521E"
+   ],
+   "dark": {
+    "bg": "011717",
+    "surface": "3B2A22",
+    "text": "C7CF7D",
+    "accent": "FC521E",
+    "tc": 11.1,
+    "ac": 5.6
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "turkiz-es-narancs",
+   "group": "gaming",
+   "name": "Türkiz és narancs",
+   "use": "Pixeles játékhoz, retró stream overlayhez, a régi játéktermek hangulatával.",
+   "colors": [
+    "34B0B2",
+    "F14C1E",
+    "206E72",
+    "1E4645",
+    "242223",
+    "F0EFF0"
+   ],
+   "dark": {
+    "bg": "242223",
+    "surface": "1E4645",
+    "text": "F0EFF0",
+    "accent": "F14C1E",
+    "tc": 13.8,
+    "ac": 4.4
+   },
+   "light": {
+    "bg": "F0EFF0",
+    "surface": "34B0B2",
+    "text": "242223",
+    "accent": "206E72",
+    "tc": 13.8,
+    "ac": 5.2
+   },
+   "own": false
+  },
+  {
+   "id": "cian-skala",
+   "group": "tech",
+   "name": "Cián skála",
+   "use": "Egészségügyi apphoz, adatvizualizációhoz, hűvös techhez. A világos cián címnek és szövegnek is elég erős.",
+   "colors": [
+    "BDEAEB",
+    "71D5D9",
+    "59ACB7",
+    "11586B",
+    "0A1319",
+    "3F616A",
+    "567B81"
+   ],
+   "dark": {
+    "bg": "0A1319",
+    "surface": "3F616A",
+    "text": "BDEAEB",
+    "accent": "71D5D9",
+    "tc": 14.4,
+    "ac": 10.9
+   },
+   "light": {
+    "bg": "BDEAEB",
+    "surface": "71D5D9",
+    "text": "0A1319",
+    "accent": "11586B",
+    "tc": 14.4,
+    "ac": 6.1
+   },
+   "own": false
+  },
+  {
+   "id": "fekete-es-egkek",
+   "group": "tech",
+   "name": "Fekete és égkék",
+   "use": "Fejlesztői oldalhoz, dokumentációhoz, sötét módhoz. Az égkék csak kis felületre kell.",
+   "colors": [
+    "020008",
+    "2C394C",
+    "1D719D",
+    "63DAFC",
+    "908388",
+    "5B3F3A"
+   ],
+   "dark": {
+    "bg": "020008",
+    "surface": "2C394C",
+    "text": "908388",
+    "accent": "63DAFC",
+    "tc": 5.8,
+    "ac": 12.9
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "korall-voros-es-jegkek",
+   "group": "tech",
+   "name": "Korall, vörös és jégkék",
+   "use": "Dashboardhoz, sokoldalú UI-hoz. Teljes sötét-világos skála van benne, ritkán kell hozzá más szín.",
+   "colors": [
+    "EB6953",
+    "B9271F",
+    "4D2126",
+    "0B0F19",
+    "213747",
+    "214B62",
+    "6CAAC1"
+   ],
+   "dark": {
+    "bg": "0B0F19",
+    "surface": "213747",
+    "text": "6CAAC1",
+    "accent": "B9271F",
+    "tc": 7.4,
+    "ac": 3.1
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "kekesszurke-es-korall",
+   "group": "tech",
+   "name": "Kékesszürke és korall",
+   "use": "SaaS landing oldalhoz, ahol a gombnak kell kiugrania a hűvös alapból.",
+   "colors": [
+    "181A1E",
+    "405C6F",
+    "96A3B4",
+    "9AABBA",
+    "F75E73"
+   ],
+   "dark": {
+    "bg": "181A1E",
+    "surface": "405C6F",
+    "text": "9AABBA",
+    "accent": "F75E73",
+    "tc": 7.4,
+    "ac": 5.6
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "kekesszurke-es-levendula",
+   "group": "tech",
+   "name": "Kékesszürke és levendula",
+   "use": "Nyugodt apphoz, jegyzetelőhöz, meditációs oldalhoz. A levendula szövegnek is elmegy.",
+   "colors": [
+    "20272E",
+    "404C56",
+    "618697",
+    "B8C9D2",
+    "A592D1"
+   ],
+   "dark": {
+    "bg": "20272E",
+    "surface": "404C56",
+    "text": "B8C9D2",
+    "accent": "A592D1",
+    "tc": 8.9,
+    "ac": 5.5
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "sotetkek-es-citromsarga",
+   "group": "tech",
+   "name": "Sötétkék és citromsárga",
+   "use": "Dashboardhoz, statisztikai oldalhoz, figyelmeztető jelzésekhez. A sárga itt üt a legerősebben az egész gyűjteményben.",
+   "colors": [
+    "FED505",
+    "01040A",
+    "151E27",
+    "172E3E",
+    "213F54",
+    "374E63",
+    "2D4758",
+    "EDEFF2"
+   ],
+   "dark": {
+    "bg": "01040A",
+    "surface": "151E27",
+    "text": "EDEFF2",
+    "accent": "FED505",
+    "tc": 17.8,
+    "ac": 14.4
+   },
+   "light": {
+    "bg": "EDEFF2",
+    "surface": "FED505",
+    "text": "01040A",
+    "accent": "213F54",
+    "tc": 17.8,
+    "ac": 9.6
+   },
+   "own": false
+  },
+  {
+   "id": "ejkek-es-vorosnarancs",
+   "group": "tech",
+   "name": "Éjkék és vörösnarancs",
+   "use": "Weboldalhoz, apphoz, bármilyen felülethez: teljes skála a majdnem fehértől az éjkékig. Az AIZone is ezt használja.",
+   "colors": [
+    "EBF7F3",
+    "9AB6C0",
+    "41728B",
+    "20485E",
+    "0C2432",
+    "0B0F15",
+    "F94224"
+   ],
+   "dark": {
+    "bg": "0B0F15",
+    "surface": "0C2432",
+    "text": "EBF7F3",
+    "accent": "F94224",
+    "tc": 17.5,
+    "ac": 5.3
+   },
+   "light": {
+    "bg": "EBF7F3",
+    "surface": "9AB6C0",
+    "text": "0B0F15",
+    "accent": "20485E",
+    "tc": 17.5,
+    "ac": 8.9
+   },
+   "own": false
+  },
+  {
+   "id": "acelkek-es-puderrozsa",
+   "group": "premium",
+   "name": "Acélkék és púderrózsa",
+   "use": "Elegáns, csendes paletta portfólióhoz, ékszermárkához.",
+   "colors": [
+    "13232E",
+    "84A3B6",
+    "A2BCC6",
+    "835B62",
+    "C58586"
+   ],
+   "dark": {
+    "bg": "13232E",
+    "surface": "835B62",
+    "text": "A2BCC6",
+    "accent": "C58586",
+    "tc": 8.1,
+    "ac": 5.4
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "grafit-es-karmin",
+   "group": "premium",
+   "name": "Grafit és karmin",
+   "use": "Ügyvédi irodához, divatmárkához, borászathoz. A karmin csak pontokban jelenjen meg.",
+   "colors": [
+    "C8314F",
+    "531421",
+    "171518",
+    "29282B",
+    "5C5F63",
+    "B3AEA9",
+    "E2DEDB"
+   ],
+   "dark": {
+    "bg": "171518",
+    "surface": "29282B",
+    "text": "E2DEDB",
+    "accent": "C8314F",
+    "tc": 13.6,
+    "ac": 3.5
+   },
+   "light": {
+    "bg": "E2DEDB",
+    "surface": "B3AEA9",
+    "text": "171518",
+    "accent": "531421",
+    "tc": 13.6,
+    "ac": 10.5
+   },
+   "own": false
+  },
+  {
+   "id": "petrol-arany-es-krem",
+   "group": "premium",
+   "name": "Petrol, arany és krém",
+   "use": "Magazinhoz, prémium tech oldalhoz, éttermi étlaphoz. Sötét és világos felületen is működik.",
+   "colors": [
+    "0F2C33",
+    "21616A",
+    "2E9CA0",
+    "EFA00F",
+    "533946",
+    "E6D1B4"
+   ],
+   "dark": {
+    "bg": "0F2C33",
+    "surface": "533946",
+    "text": "E6D1B4",
+    "accent": "EFA00F",
+    "tc": 9.9,
+    "ac": 6.8
+   },
+   "light": {
+    "bg": "E6D1B4",
+    "surface": "EFA00F",
+    "text": "0F2C33",
+    "accent": "21616A",
+    "tc": 9.9,
+    "ac": 4.7
+   },
+   "own": false
+  },
+  {
+   "id": "petrol-turkiz-es-puderrozsa",
+   "group": "premium",
+   "name": "Petrol, türkiz és púderrózsa",
+   "use": "Szállodához, wellnesshez, kozmetikai márkához.",
+   "colors": [
+    "074258",
+    "0BA7B0",
+    "32747D",
+    "E9CCCA",
+    "835860",
+    "4A414D"
+   ],
+   "dark": {
+    "bg": "074258",
+    "surface": "835860",
+    "text": "E9CCCA",
+    "accent": "0BA7B0",
+    "tc": 7.2,
+    "ac": 3.7
+   },
+   "light": {
+    "bg": "E9CCCA",
+    "surface": "0BA7B0",
+    "text": "074258",
+    "accent": "32747D",
+    "tc": 7.2,
+    "ac": 3.6
+   },
+   "own": false
+  },
+  {
+   "id": "szurke-sotetkek-es-voros",
+   "group": "premium",
+   "name": "Szürke, sötétkék és vörös",
+   "use": "Hírportálhoz, online magazinhoz, ahol a friss jelölésnek kell kiugrania.",
+   "colors": [
+    "B7BFBC",
+    "0D1F2D",
+    "3B5861",
+    "7C8482",
+    "DA3837",
+    "5D3734"
+   ],
+   "dark": {
+    "bg": "0D1F2D",
+    "surface": "3B5861",
+    "text": "B7BFBC",
+    "accent": "DA3837",
+    "tc": 8.9,
+    "ac": 3.7
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "sotetkek-lila-es-mustar",
+   "group": "premium",
+   "name": "Sötétkék, lila és mustár",
+   "use": "Kulturális magazinhoz, podcast-borítóhoz. A mustár elegánsabb kiemelés, mint a tiszta sárga.",
+   "colors": [
+    "4A3B59",
+    "D4D8DD",
+    "D99B18",
+    "182638"
+   ],
+   "dark": {
+    "bg": "182638",
+    "surface": "4A3B59",
+    "text": "D4D8DD",
+    "accent": "D99B18",
+    "tc": 10.7,
+    "ac": 6.3
+   },
+   "light": {
+    "bg": "D4D8DD",
+    "surface": "D99B18",
+    "text": "182638",
+    "accent": null,
+    "tc": 10.7,
+    "ac": null
+   },
+   "own": false
+  },
+  {
+   "id": "sotetpetrol-krem-es-taupe",
+   "group": "premium",
+   "name": "Sötétpetrol, krém és taupe",
+   "use": "Kiadóhoz, irodalmi magazinhoz, prémium könyvesbolthoz.",
+   "colors": [
+    "061826",
+    "1A303F",
+    "3D7182",
+    "607D7E",
+    "E6D6C1",
+    "7E695C"
+   ],
+   "dark": {
+    "bg": "061826",
+    "surface": "1A303F",
+    "text": "E6D6C1",
+    "accent": "3D7182",
+    "tc": 12.6,
+    "ac": 3.3
+   },
+   "light": {
+    "bg": "E6D6C1",
+    "surface": "E6D6C1",
+    "text": "061826",
+    "accent": "3D7182",
+    "tc": 12.6,
+    "ac": 3.8
+   },
+   "own": false
+  },
+  {
+   "id": "acelkek-korall-es-szilva",
+   "group": "fantasy",
+   "name": "Acélkék, korall és szilva",
+   "use": "Fantasy könyvborítóhoz, társasjáték dobozához.",
+   "colors": [
+    "477495",
+    "63A3B4",
+    "D0DBDE",
+    "CC6058",
+    "8B4263",
+    "51395B"
+   ],
+   "dark": {
+    "bg": "51395B",
+    "surface": "8B4263",
+    "text": "D0DBDE",
+    "accent": "63A3B4",
+    "tc": 7.1,
+    "ac": 3.6
+   },
+   "light": {
+    "bg": "D0DBDE",
+    "surface": "63A3B4",
+    "text": "51395B",
+    "accent": "8B4263",
+    "tc": 7.1,
+    "ac": 4.9
+   },
+   "own": false
+  },
+  {
+   "id": "bordo-es-lila",
+   "group": "fantasy",
+   "name": "Bordó és lila",
+   "use": "Vámpíros vagy misztikus regény borítójához, sötét fantasyhez.",
+   "colors": [
+    "541533",
+    "A8366A",
+    "221932",
+    "060407",
+    "775E88",
+    "9882B9"
+   ],
+   "dark": {
+    "bg": "060407",
+    "surface": "221932",
+    "text": "9882B9",
+    "accent": "A8366A",
+    "tc": 6.1,
+    "ac": 3.3
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "fekete-lila-es-zoldeskek",
+   "group": "fantasy",
+   "name": "Fekete, lila és zöldeskék",
+   "use": "Horror- és kísértetregény borítójához. A lila itt háttér, a kiemelést a zöldeskék viszi.",
+   "colors": [
+    "080409",
+    "8C3FA0",
+    "1A2527",
+    "355654",
+    "6E9FA0"
+   ],
+   "dark": {
+    "bg": "080409",
+    "surface": "1A2527",
+    "text": "6E9FA0",
+    "accent": "8C3FA0",
+    "tc": 6.9,
+    "ac": 3.2
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "indigo-ibolya-es-piros",
+   "group": "fantasy",
+   "name": "Indigó, ibolya és piros",
+   "use": "Fantasy játékhoz, varázslós témához. A piros gombnak jó, apró szövegnek kevés.",
+   "colors": [
+    "4D58A4",
+    "3B3489",
+    "2F2070",
+    "0A0E25",
+    "431463",
+    "671F70",
+    "C51520",
+    "EDEEF2"
+   ],
+   "dark": {
+    "bg": "0A0E25",
+    "surface": "431463",
+    "text": "EDEEF2",
+    "accent": "C51520",
+    "tc": 16.4,
+    "ac": 3.2
+   },
+   "light": {
+    "bg": "EDEEF2",
+    "surface": "EDEEF2",
+    "text": "0A0E25",
+    "accent": "431463",
+    "tc": 16.4,
+    "ac": 11.9
+   },
+   "own": false
+  },
+  {
+   "id": "jegfeher-lila-es-sotetvoros",
+   "group": "fantasy",
+   "name": "Jégfehér, lila és sötétvörös",
+   "use": "Gótikus regény borítójához. Világos alapon a legerősebb, nézd meg világos előnézetben is.",
+   "colors": [
+    "211828",
+    "49273F",
+    "706F8B",
+    "8097B7",
+    "E1FDFE",
+    "77080E",
+    "570210"
+   ],
+   "dark": {
+    "bg": "211828",
+    "surface": "49273F",
+    "text": "E1FDFE",
+    "accent": "8097B7",
+    "tc": 16.1,
+    "ac": 5.7
+   },
+   "light": {
+    "bg": "E1FDFE",
+    "surface": "E1FDFE",
+    "text": "211828",
+    "accent": "570210",
+    "tc": 16.1,
+    "ac": 13.8
+   },
+   "own": false
+  },
+  {
+   "id": "jegkek-es-homoksarga",
+   "group": "fantasy",
+   "name": "Jégkék és homoksárga",
+   "use": "Krimi és thriller borítójához, sorozatplakáthoz. Csak négy szín, ezért könnyű betartani.",
+   "colors": [
+    "9CBFD6",
+    "2B2E36",
+    "C4A654",
+    "1C4066"
+   ],
+   "dark": {
+    "bg": "2B2E36",
+    "surface": "1C4066",
+    "text": "9CBFD6",
+    "accent": "C4A654",
+    "tc": 7.0,
+    "ac": 5.8
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "krem-babakek-es-rozsabarna",
+   "group": "fantasy",
+   "name": "Krém, babakék és rózsabarna",
+   "use": "Gyerekkönyv borítójához, esti mesés illusztrációhoz.",
+   "colors": [
+    "A16A65",
+    "8DD3E2",
+    "EDE6BE",
+    "5F5967",
+    "272533"
+   ],
+   "dark": {
+    "bg": "272533",
+    "surface": "5F5967",
+    "text": "EDE6BE",
+    "accent": "8DD3E2",
+    "tc": 11.9,
+    "ac": 9.0
+   },
+   "light": {
+    "bg": "EDE6BE",
+    "surface": "8DD3E2",
+    "text": "272533",
+    "accent": "A16A65",
+    "tc": 11.9,
+    "ac": 3.5
+   },
+   "own": false
+  },
+  {
+   "id": "petrol-barna-es-voros",
+   "group": "fantasy",
+   "name": "Petrol, barna és vörös",
+   "use": "Lovagos, középkori fantasyhez, kampánytérképhez.",
+   "colors": [
+    "578F94",
+    "4E6366",
+    "2E3A3F",
+    "0D0F14",
+    "3A201F",
+    "784B41",
+    "CF3E34"
+   ],
+   "dark": {
+    "bg": "0D0F14",
+    "surface": "2E3A3F",
+    "text": "578F94",
+    "accent": "CF3E34",
+    "tc": 5.3,
+    "ac": 4.0
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "pink-zsalya-es-indigo",
+   "group": "fantasy",
+   "name": "Pink, zsálya és indigó",
+   "use": "Tündérmeséhez, fantasy regény borítójához. Világos alapon is működik.",
+   "colors": [
+    "DF2956",
+    "C1D3AC",
+    "1B5676",
+    "343A72",
+    "2F2650",
+    "C93478"
+   ],
+   "dark": {
+    "bg": "2F2650",
+    "surface": "343A72",
+    "text": "C1D3AC",
+    "accent": "DF2956",
+    "tc": 8.7,
+    "ac": 3.0
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "barna-skala-es-barack",
+   "group": "meleg",
+   "name": "Barna skála és barack",
+   "use": "Kávézóhoz, pékséghez, csokoládémárkához.",
+   "colors": [
+    "212024",
+    "413432",
+    "7E5644",
+    "AD8470",
+    "FCC689",
+    "354648"
+   ],
+   "dark": {
+    "bg": "212024",
+    "surface": "413432",
+    "text": "AD8470",
+    "accent": "FCC689",
+    "tc": 4.9,
+    "ac": 10.5
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "barnasszurke-es-khaki",
+   "group": "meleg",
+   "name": "Barnásszürke és khaki",
+   "use": "Bőrdíszműveshez, kézműves outdoor márkához.",
+   "colors": [
+    "1F2929",
+    "0D1111",
+    "312F2A",
+    "4C4339",
+    "908675",
+    "8F7159"
+   ],
+   "dark": {
+    "bg": "0D1111",
+    "surface": "312F2A",
+    "text": "908675",
+    "accent": "8F7159",
+    "tc": 5.3,
+    "ac": 4.2
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "borostyan-narancs-es-petrol",
+   "group": "meleg",
+   "name": "Borostyán, narancs és petrol",
+   "use": "Kézműves mézhez, whiskyhez, őszi kampányhoz. A borostyán sötét alapon szövegnek is elég erős.",
+   "colors": [
+    "282929",
+    "6F5E52",
+    "794724",
+    "CE6D1A",
+    "EF9616",
+    "206A86",
+    "3F5861",
+    "F0F0F0"
+   ],
+   "dark": {
+    "bg": "282929",
+    "surface": "6F5E52",
+    "text": "F0F0F0",
+    "accent": "EF9616",
+    "tc": 12.8,
+    "ac": 6.3
+   },
+   "light": {
+    "bg": "F0F0F0",
+    "surface": "EF9616",
+    "text": "282929",
+    "accent": "794724",
+    "tc": 12.8,
+    "ac": 6.7
+   },
+   "own": false
+  },
+  {
+   "id": "fekete-voros-es-homok",
+   "group": "meleg",
+   "name": "Fekete, vörös és homok",
+   "use": "Steakhouse-hoz, grillbárhoz, burgerezőhöz. A homokszín remek szövegszín.",
+   "colors": [
+    "070607",
+    "0E1A21",
+    "C63426",
+    "F7C791",
+    "A48165",
+    "342322"
+   ],
+   "dark": {
+    "bg": "070607",
+    "surface": "342322",
+    "text": "A48165",
+    "accent": "C63426",
+    "tc": 5.7,
+    "ac": 3.8
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "grafit-homok-es-barack",
+   "group": "meleg",
+   "name": "Grafit, homok és barack",
+   "use": "Kézműves szappanhoz, natúrkozmetikához, homokszínű csomagoláshoz.",
+   "colors": [
+    "535A60",
+    "9F9294",
+    "DDC4A9",
+    "F79E7C",
+    "5C433F",
+    "1F262D",
+    "17191E"
+   ],
+   "dark": {
+    "bg": "17191E",
+    "surface": "535A60",
+    "text": "DDC4A9",
+    "accent": "F79E7C",
+    "tc": 10.5,
+    "ac": 8.5
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "okker-rozsda-es-menta",
+   "group": "meleg",
+   "name": "Okker, rozsda és menta",
+   "use": "Retró kávézóhoz, bakelitbolthoz, hetvenes évekbeli hangulathoz.",
+   "colors": [
+    "564E4B",
+    "E6B457",
+    "784C3A",
+    "28373A",
+    "516771",
+    "9AD9CF"
+   ],
+   "dark": {
+    "bg": "28373A",
+    "surface": "564E4B",
+    "text": "9AD9CF",
+    "accent": "E6B457",
+    "tc": 7.8,
+    "ac": 6.5
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "petrol-menta-es-barack",
+   "group": "meleg",
+   "name": "Petrol, menta és barack",
+   "use": "Fagyizóhoz, limonádés standhoz, nyári kávézóhoz. Sötét és világos felületen is működik.",
+   "colors": [
+    "281823",
+    "3E6867",
+    "7AC8BA",
+    "10262F",
+    "F4D09D",
+    "D8A379"
+   ],
+   "dark": {
+    "bg": "281823",
+    "surface": "3E6867",
+    "text": "F4D09D",
+    "accent": "D8A379",
+    "tc": 11.5,
+    "ac": 7.6
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "rozsda-es-sotetpetrol",
+   "group": "meleg",
+   "name": "Rozsda és sötétpetrol",
+   "use": "Kézműves sörfőzdéhez, asztalosműhelyhez.",
+   "colors": [
+    "B96B46",
+    "863717",
+    "412E2B",
+    "1E1618",
+    "04384E",
+    "AEA19C"
+   ],
+   "dark": {
+    "bg": "1E1618",
+    "surface": "412E2B",
+    "text": "AEA19C",
+    "accent": "B96B46",
+    "tc": 7.1,
+    "ac": 4.4
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "rozsda-kave-es-zsalya",
+   "group": "meleg",
+   "name": "Rozsda, kávé és zsálya",
+   "use": "Kávézóhoz, pékséghez, kézműves márkához. Világos alapon a rozsda gombnak és címnek is elég erős.",
+   "colors": [
+    "FFFFF0",
+    "B7410E",
+    "3B2F2F",
+    "B2B8A3"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "FFFFF0",
+    "surface": "B2B8A3",
+    "text": "3B2F2F",
+    "accent": "B7410E",
+    "tc": 12.7,
+    "ac": 5.5
+   },
+   "own": true
+  },
+  {
+   "id": "sotetpetrol-es-egetett-narancs",
+   "group": "meleg",
+   "name": "Sötétpetrol és égetett narancs",
+   "use": "Kávépörkölőhöz, grillbárhoz, a parázs hangulatával.",
+   "colors": [
+    "2B5867",
+    "12303C",
+    "06090E",
+    "322124",
+    "5A332F",
+    "B55923",
+    "EDEFF2"
+   ],
+   "dark": {
+    "bg": "06090E",
+    "surface": "322124",
+    "text": "EDEFF2",
+    "accent": "B55923",
+    "tc": 17.3,
+    "ac": 4.2
+   },
+   "light": {
+    "bg": "EDEFF2",
+    "surface": "EDEFF2",
+    "text": "06090E",
+    "accent": "2B5867",
+    "tc": 17.3,
+    "ac": 6.8
+   },
+   "own": false
+  },
+  {
+   "id": "terrakotta-meleg-szurke-es-lime",
+   "group": "meleg",
+   "name": "Terrakotta, meleg szürke és lime",
+   "use": "Kézműves márkához, műhely oldalához. A halvány lime címnek és ikonnak is jó.",
+   "colors": [
+    "BF7754",
+    "31302D",
+    "615E58",
+    "626F6F",
+    "7E8988",
+    "E3F5AF"
+   ],
+   "dark": {
+    "bg": "31302D",
+    "surface": "615E58",
+    "text": "E3F5AF",
+    "accent": "BF7754",
+    "tc": 11.3,
+    "ac": 3.8
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "grafit-es-narancs",
+   "group": "ceges",
+   "name": "Grafit és narancs",
+   "use": "Építőipari cégnek, szerszámboltnak, műhelynek.",
+   "colors": [
+    "B43E0C",
+    "EC751C",
+    "2B1610",
+    "414141",
+    "5A5552",
+    "A8A5A4"
+   ],
+   "dark": {
+    "bg": "2B1610",
+    "surface": "414141",
+    "text": "A8A5A4",
+    "accent": "EC751C",
+    "tc": 7.0,
+    "ac": 5.8
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "palaszurke-es-jelzopiros",
+   "group": "ceges",
+   "name": "Palaszürke és jelzőpiros",
+   "use": "Biztonsági, ipari cégnek, hibajelző felülethez.",
+   "colors": [
+    "1A212C",
+    "253A4D",
+    "657E8B",
+    "828C96",
+    "DC291C",
+    "9E2114"
+   ],
+   "dark": {
+    "bg": "1A212C",
+    "surface": "253A4D",
+    "text": "828C96",
+    "accent": "DC291C",
+    "tc": 4.7,
+    "ac": 3.4
+   },
+   "light": null,
+   "own": false
+  },
+  {
+   "id": "szurke-es-kiralykek",
+   "group": "ceges",
+   "name": "Szürke és királykék",
+   "use": "A klasszikus céges paletta, világos alapon a legjobb.",
+   "colors": [
+    "E5E5E5",
+    "8A8B8E",
+    "2F3136",
+    "4479F5",
+    "163C90"
+   ],
+   "dark": {
+    "bg": "2F3136",
+    "surface": "163C90",
+    "text": "E5E5E5",
+    "accent": "4479F5",
+    "tc": 10.3,
+    "ac": 3.3
+   },
+   "light": {
+    "bg": "E5E5E5",
+    "surface": "E5E5E5",
+    "text": "2F3136",
+    "accent": "163C90",
+    "tc": 10.3,
+    "ac": 8.0
+   },
+   "own": false
+  },
+  {
+   "id": "grafit-es-ezust",
+   "group": "ceges",
+   "name": "Grafit és ezüst",
+   "use": "Céges prezentációhoz. Kiemelés nincs benne, ehhez válassz egy saját gombszínt.",
+   "colors": [
+    "CFCFD8",
+    "7B8491",
+    "3E3F4B",
+    "6B6D75",
+    "1A1C29"
+   ],
+   "dark": {
+    "bg": "1A1C29",
+    "surface": "3E3F4B",
+    "text": "CFCFD8",
+    "accent": null,
+    "tc": 10.9,
+    "ac": null
+   },
+   "light": {
+    "bg": "CFCFD8",
+    "surface": "7B8491",
+    "text": "1A1C29",
+    "accent": null,
+    "tc": 10.9,
+    "ac": null
+   },
+   "own": false
+  },
+  {
+   "id": "lilasszurke-skala",
+   "group": "ceges",
+   "name": "Lilásszürke skála",
+   "use": "Tanácsadói oldalhoz. Visszafogott, mégsem unalmas.",
+   "colors": [
+    "F5F9F8",
+    "A1A2AB",
+    "575669",
+    "3B3A4A",
+    "252330",
+    "595168"
+   ],
+   "dark": {
+    "bg": "252330",
+    "surface": "3B3A4A",
+    "text": "F5F9F8",
+    "accent": null,
+    "tc": 14.5,
+    "ac": null
+   },
+   "light": {
+    "bg": "F5F9F8",
+    "surface": "A1A2AB",
+    "text": "252330",
+    "accent": null,
+    "tc": 14.5,
+    "ac": null
+   },
+   "own": false
+  },
+  {
+   "id": "barack-es-korall",
+   "group": "vilagos",
+   "name": "Barack és korall",
+   "use": "Nyári kampányhoz, gyerekprogramhoz, fagyizóhoz.",
+   "colors": [
+    "FFF6F0",
+    "FBE3D6",
+    "C4472B",
+    "F2B8A0",
+    "3A2A2A"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "FFF6F0",
+    "surface": "FBE3D6",
+    "text": "3A2A2A",
+    "accent": "C4472B",
+    "tc": 12.7,
+    "ac": 4.6
+   },
+   "own": true
+  },
+  {
+   "id": "feher-tintakek-es-sarga",
+   "group": "vilagos",
+   "name": "Fehér, tintakék és sárga",
+   "use": "Tananyaghoz, tanulókártyához, diákoknak. A sárga kiemelőfilc-szerepben, szöveg alá.",
+   "colors": [
+    "FBFBF8",
+    "E8ECF4",
+    "3451C7",
+    "F2C94C",
+    "1E2A44"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "FBFBF8",
+    "surface": "E8ECF4",
+    "text": "1E2A44",
+    "accent": "3451C7",
+    "tc": 13.8,
+    "ac": 6.4
+   },
+   "own": true
+  },
+  {
+   "id": "halvany-levendula-es-melylila",
+   "group": "vilagos",
+   "name": "Halvány levendula és mélylila",
+   "use": "Személyes bloghoz, naptárhoz, wellnesshez.",
+   "colors": [
+    "F7F4FA",
+    "E7E0F1",
+    "6B4FA0",
+    "C9B8E4",
+    "2A2340"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "F7F4FA",
+    "surface": "E7E0F1",
+    "text": "2A2340",
+    "accent": "6B4FA0",
+    "tc": 13.6,
+    "ac": 5.9
+   },
+   "own": true
+  },
+  {
+   "id": "halvany-egkek-es-mustar",
+   "group": "vilagos",
+   "name": "Halvány égkék és mustár",
+   "use": "Oktatási anyaghoz, gyerekprogramhoz, napfényes, barátságos felülethez. A mustár itt gombnak és kiemelésnek is elég erős.",
+   "colors": [
+    "F3F7FB",
+    "DCE7F2",
+    "8A6200",
+    "7FA6C9",
+    "1C2B3A"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "F3F7FB",
+    "surface": "DCE7F2",
+    "text": "1C2B3A",
+    "accent": "8A6200",
+    "tc": 13.4,
+    "ac": 5.1
+   },
+   "own": true
+  },
+  {
+   "id": "homokfeher-tengerkek-es-narancs",
+   "group": "vilagos",
+   "name": "Homokfehér, tengerkék és narancs",
+   "use": "Utazási irodához, nyaralós ajánlathoz.",
+   "colors": [
+    "F4F8FA",
+    "D5E8EF",
+    "C25A22",
+    "6FB3C8",
+    "14303B"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "F4F8FA",
+    "surface": "D5E8EF",
+    "text": "14303B",
+    "accent": "C25A22",
+    "tc": 13.0,
+    "ac": 4.1
+   },
+   "own": true
+  },
+  {
+   "id": "puderrozsa-es-malna",
+   "group": "vilagos",
+   "name": "Púderrózsa és málna",
+   "use": "Esküvői meghívóhoz, fotósoldalhoz.",
+   "colors": [
+    "FAF6F4",
+    "EFDDD8",
+    "9A4A5E",
+    "D9B8A8",
+    "3B2E33"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "FAF6F4",
+    "surface": "EFDDD8",
+    "text": "3B2E33",
+    "accent": "9A4A5E",
+    "tc": 12.0,
+    "ac": 5.6
+   },
+   "own": true
+  },
+  {
+   "id": "tortfeher-es-melykek",
+   "group": "vilagos",
+   "name": "Törtfehér és mélykék",
+   "use": "Letisztult céges oldalhoz, oktatási anyaghoz.",
+   "colors": [
+    "F5F6F4",
+    "E1E6E4",
+    "2F6F8F",
+    "A9B8B5",
+    "1F2A2E"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "F5F6F4",
+    "surface": "E1E6E4",
+    "text": "1F2A2E",
+    "accent": "2F6F8F",
+    "tc": 13.6,
+    "ac": 5.1
+   },
+   "own": true
+  },
+  {
+   "id": "zsalyazold-es-agyagbarna",
+   "group": "vilagos",
+   "name": "Zsályazöld és agyagbarna",
+   "use": "Kertészethez, natúrkozmetikához, lakberendezéshez.",
+   "colors": [
+    "F4F3EE",
+    "DDE3D5",
+    "A4553A",
+    "8FA085",
+    "25302A"
+   ],
+   "dark": null,
+   "light": {
+    "bg": "F4F3EE",
+    "surface": "DDE3D5",
+    "text": "25302A",
+    "accent": "A4553A",
+    "tc": 12.3,
+    "ac": 4.8
+   },
+   "own": true
+  },
+  {
+   "id": "kodos-kekesszurke",
+   "group": "vilagos",
+   "name": "Ködös kékesszürke",
+   "use": "Nyugodt, világos felülethez, jegyzetekhez. Kiemelés nincs benne, gombszínt te választasz.",
+   "colors": [
+    "435565",
+    "738A9A",
+    "636D7D",
+    "CCDBE2",
+    "697773"
+   ],
+   "dark": {
+    "bg": "435565",
+    "surface": "697773",
+    "text": "CCDBE2",
+    "accent": null,
+    "tc": 5.4,
+    "ac": null
+   },
+   "light": {
+    "bg": "CCDBE2",
+    "surface": "CCDBE2",
+    "text": "435565",
+    "accent": null,
+    "tc": 5.4,
+    "ac": null
+   },
+   "own": false
+  }
+ ]
+}

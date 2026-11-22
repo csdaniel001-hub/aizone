@@ -2983,3 +2983,49 @@ main:has(.hub-hero){counter-reset:sec 1}main:has(.hub-feature){counter-reset:sec
 /* Másodlagos gomb: körvonalas, hogy gombnak látsszon (a .btn box-shadow tiltása miatt kerettel) */
 .btn.btn--line{border:1.5px solid currentColor;background:transparent}
 .btn.btn--line:hover,.btn.btn--line:focus-visible{background:#0C2432;border-color:#0C2432;color:#fff}
+/* Színpaletta ötletek (/szinpalettak/) */
+.pp-wall{display:flex;height:3.4rem;margin:1.4rem 0 .4rem;overflow:hidden;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.pp-wall i{flex:1 1 0;min-width:1px}
+.pp-bar{padding:.4rem 0 .8rem;border-bottom:1px solid var(--line);margin-bottom:1.4rem;display:grid;gap:.6rem}
+.pp-chips button span,.pp-chips button span{opacity:.6;font-weight:400;margin-left:.15rem}
+.pp-tools{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}
+.pp-search{flex:1 1 14rem;max-width:22rem}
+.pp-search input{width:100%;font:inherit;font-size:.9rem;padding:.45rem .7rem;border:1px solid var(--line-2);background:#fff;color:var(--text)}
+.pp-count{margin:0;font-size:.82rem;color:var(--muted)}
+.pp-group{margin:0 0 2.6rem;scroll-margin-top:9rem}
+.pp-ghead{display:grid;gap:.25rem;margin-bottom:1rem;max-width:46rem}
+.pp-ghead h2{margin:0}
+.pp-ghead p{margin:0;color:var(--muted)}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1rem}
+.pp{--b:var(--db);--s:var(--ds);--t:var(--dt);--a:var(--da);--k:var(--dk);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);min-width:0}
+.pp-root.is-light .pp[data-light="1"]{--b:var(--lb);--s:var(--ls);--t:var(--lt);--a:var(--la);--k:var(--lk)}
+.pp-mock{position:relative;display:grid;gap:.35rem;align-content:start;padding:1rem 1rem 1.05rem;background:var(--b);color:var(--t);min-height:0;overflow:hidden;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+.pp-m-k{font:600 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--a);position:relative;z-index:1}
+.pp-m-h{font:800 1.15rem/1.15 var(--display);position:relative;z-index:1}
+.pp-m-t{font-size:.8rem;line-height:1.35;opacity:.88;position:relative;z-index:1;max-width:13rem}
+.pp-m-row{display:flex;gap:.4rem;align-items:center;margin:.5rem -1rem -1.05rem;padding:.6rem 1rem;background:var(--s);position:relative;z-index:1}
+.pp-m-b{background:var(--a);color:var(--k);font:700 .74rem/1 var(--display);padding:.45rem .7rem}
+.pp-m-s{font:600 .74rem/1 var(--display);padding:.4rem .6rem;border:1.5px solid var(--t);color:var(--t)}
+.pp-sw{display:flex;height:2.3rem}
+.pp-sw button{flex:1 1 0;min-width:0;border:0;padding:0;cursor:pointer;position:relative}
+.pp-sw button span{position:absolute;inset:auto 0 0;font:500 .58rem/1.6 var(--mono);background:rgba(255,255,255,.88);color:#0C2432;opacity:0;transition:opacity .12s}
+.pp-sw button:hover span,.pp-sw button:focus-visible span{opacity:1}
+.pp-sw button:focus-visible{outline:3px solid #F94224;outline-offset:-3px;z-index:1}
+.pp-body{display:grid;gap:.45rem;padding:.85rem .95rem 1rem;flex:1;align-content:start}
+.pp-body h3{margin:0;font-size:1.02rem}
+.pp-body p{margin:0;font-size:.86rem;line-height:1.45;color:var(--muted)}
+.pp-badges{display:flex;flex-wrap:wrap;gap:.3rem;list-style:none;margin:.1rem 0 0;padding:0}
+.pp-badges li{font:500 .72rem/1 var(--display);padding:.3rem .45rem;border:1px solid var(--line-2);font-variant-numeric:tabular-nums}
+.pp-badges .ok{color:#15803D;border-color:rgba(21,128,61,.4)}
+.pp-badges .mid{color:#A34A00;border-color:rgba(163,74,0,.4)}
+.pp-badges .info{color:var(--muted)}
+.pp-badges .pp-b-l{display:none}
+.pp-root.is-light .pp-badges .pp-b-l{display:inline-block}
+.pp-root.is-light .pp-badges .pp-b-d{display:none}
+.pp-acts{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:auto;padding-top:.35rem}
+.pp-acts .mod{font-size:.78rem;padding:.35rem .55rem}
+.pp-empty{padding:2rem 0;color:var(--muted)}
+.pp-note{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);z-index:30;background:#0C2432;color:#fff;padding:.5rem .9rem;font-size:.88rem;pointer-events:none}
+.pp-note:empty{display:none}
+@media (max-width:640px){.pp-grid{grid-template-columns:1fr}.pp-search{max-width:none}}
+@media (prefers-reduced-motion:reduce){.pp-sw button span{transition:none}}

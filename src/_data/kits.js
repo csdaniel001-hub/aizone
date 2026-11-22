@@ -78,6 +78,12 @@ const FAQ = {
     ['Milyen formátumban kapom a színkódokat?', 'HEX színkódként, és egy kattintással másolhatod CSS-változóként, listaként vagy képgeneráló promptba illeszthető szövegként.'],
     ['Mit jelent a kontrasztjelzés?', 'Megmutatja, hogy fehér vagy fekete szöveg olvasható-e az adott színen a WCAG akadálymentességi ajánlás szerint.'],
   ],
+  'szinpalettak': [
+    ['Hogyan válasszak színpalettát a weboldalamhoz?', 'Először azt döntsd el, sötét vagy világos lesz-e az oldal, majd válassz a felhasználás szerinti csoportból. A mintakártyán látod, melyik szín a háttér, a szöveg és a gomb, a számok pedig megmutatják, olvasható-e a párosítás.'],
+    ['Szabadon használhatom ezeket a színeket?', 'Igen. Egy színkombináció nem védett, saját oldalhoz, logóhoz, prezentációhoz és üzleti célra is használhatod.'],
+    ['Mit jelent a 4,5:1 a kártyán?', 'A szöveg és a háttér kontrasztját. Folyószöveghez legalább 4,5:1 ajánlott, gombhoz és nagy címhez a 3:1 is elég.'],
+    ['Hogyan használjam a palettát AI-képhez?', 'Kattints a Promptba gombra, és a kimásolt angol sort tedd a képprompt végére. A képgenerátorok a színkódokat nem mindig követik pontosan, ezért érdemes a színek nevét is leírni.'],
+  ],
   'qr-kod-generator': [
     ['Lejár a QR-kód, amit itt készítek?', 'Nem. A kód közvetlenül a megadott linket vagy szöveget tartalmazza, nincs mögötte átirányító szolgáltatás, ezért addig működik, amíg maga a link él.'],
     ['Ingyenes a QR-kód generátor?', 'Igen, regisztráció, vízjel és darabszámkorlát nélkül. A kódot üzleti célra is szabadon használhatod.'],
@@ -158,6 +164,10 @@ export default [
     text: 'Öt egymáshoz illő szín egy kattintással, színkódokkal és olvashatósági jelzéssel, és belőlük rögtön háttér is készülhet.',
     hint: 'Ha nincs még színed, a színpaletta-generátor ad öt egymáshoz illőt, színkódokkal.',
     prompts: ['logootletek-vazlat', 'ikonkeszlet-egyseges-stilusban', 'kozossegi-poszt-hatterkep', 'plakat-hatter-szoveghellyel'] },
+  { slug: 'szinpalettak', line: 'Kész színkombinációk kontraszttal', short: 'Paletta ötletek', title: 'Színpaletta ötletek', icon: 'palette', isNew: true,
+    text: 'Kész színkombinációk felhasználás szerint: gaming, tech, magazin, fantasy, földszínek és világos paletták, kontrasztértékkel és egy kattintásos másolással.',
+    hint: 'Ha kész, kipróbált színkombináció kell, nézd meg a színpaletta ötleteket.',
+    prompts: ['logootletek-vazlat', 'kozossegi-poszt-hatterkep'] },
   { slug: 'qr-kod-generator', side: true, line: 'Stílusok, ikon, keret, nem jár le', short: 'QR-kód', title: 'QR-kód generátor', icon: 'qr', isNew: true,
     text: 'QR-kód linkhez, Wi-Fihez, névjegyhez, WhatsApphoz: kész stílusok, színátmenet, középső ikon, keret felirattal. PNG és SVG, nem jár le, nincs vízjel.', prompts: [] },
   { slug: 'prompt-epito', line: 'Saját prompt lépésenként', short: 'Prompt építő', title: 'Prompt építő', icon: 'wand',

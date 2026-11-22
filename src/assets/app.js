@@ -1513,7 +1513,45 @@ AIK.flash = (el, msg) => { if (!el) return; el.textContent = msg; clearTimeout(e
   q('[data-pl-css]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy(':root {\n' + hexes().map((h, i) => `  --szin-${i + 1}: ${h};`).join('\n') + '\n}')) ? 'CSS-változók kimásolva.' : 'Nem sikerült másolni.'));
   q('[data-pl-list]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy(hexes().join(', '))) ? 'Színkódok kimásolva.' : 'Nem sikerült másolni.'));
   q('[data-pl-prompt]').addEventListener('click', async () => AIK.flash(note, (await AIK.copy('Use only this colour palette: ' + hexes().join(', ') + '.')) ? 'Promptsor kimásolva, tedd a képprompt végére.' : 'Nem sikerült másolni.'));
-  gen(false);
+  // A színpaletta-ötletek oldaláról érkező paletta (?c=hex,hex): az első öt szín rögzítve indul.
+  let fromLink = null;
+  try { const c = new URLSearchParams(location.search).get('c'); if (c) { const list = c.split(',').filter((x) => /^[0-9a-fA-F]{6}$/.test(x)).slice(0, 5); if (list.length >= 2) fromLink = list; } } catch (e) { /* nincs paletta a linkben */ }
+  if (fromLink) { fromLink.forEach((h, i) => { Object.assign(cols[i], hex2hsl('#' + h), { lock: true }); }); gen(false); AIK.flash(note, 'A paletta színei rögzítve. Oldd fel, amelyiket cserélnéd.'); } else gen(false);
+})();
+
+// Színpaletta-ötletek: szűrés felhasználás és keresés szerint, sötét/világos előnézet, másolás.
+(() => {
+  const root = document.querySelector('[data-pp]'); if (!root) return;
+  const note = root.querySelector('[data-pp-note]'), count = root.querySelector('[data-pp-count]'), empty = root.querySelector('[data-pp-empty]');
+  const cards = [...root.querySelectorAll('[data-pp-card]')], groups = [...root.querySelectorAll('[data-pp-group]')];
+  const st = { cat: '', mode: 'dark', q: '' };
+  const press = (sel, val, key) => root.querySelectorAll(sel).forEach((b) => b.setAttribute('aria-pressed', b.dataset[key] === val ? 'true' : 'false'));
+  const apply = () => {
+    root.classList.toggle('is-light', st.mode === 'light');
+    const q = st.q.toLowerCase().replace(/#/g, '').trim();
+    let n = 0;
+    groups.forEach((g) => {
+      let m = 0;
+      g.querySelectorAll('[data-pp-card]').forEach((c) => {
+        const ok = (!st.cat || g.dataset.ppGroup === st.cat) && (st.mode === 'dark' || c.dataset.light === '1') && (!q || c.dataset.name.includes(q) || c.dataset.hex.includes(q));
+        c.hidden = !ok; if (ok) m++;
+      });
+      g.hidden = !m; n += m;
+    });
+    empty.hidden = n > 0;
+    count.textContent = n + ' paletta' + (st.mode === 'light' ? ', csak a világos alapra is jók' : '');
+  };
+  root.querySelectorAll('[data-pp-cat]').forEach((b) => b.addEventListener('click', () => { st.cat = b.dataset.ppCat; press('[data-pp-cat]', st.cat, 'ppCat'); apply(); }));
+  root.querySelectorAll('[data-pp-mode]').forEach((b) => b.addEventListener('click', () => { st.mode = b.dataset.ppMode; press('[data-pp-mode]', st.mode, 'ppMode'); apply(); }));
+  root.querySelector('[data-pp-q]').addEventListener('input', (e) => { st.q = e.target.value; apply(); });
+  const say = async (text, ok) => AIK.flash(note, (await AIK.copy(text)) ? ok : 'Nem sikerült másolni.');
+  root.addEventListener('click', (e) => {
+    const h = e.target.closest('[data-pp-hex]'); if (h) return say(h.dataset.ppHex, h.dataset.ppHex + ' kimásolva.');
+    const c = e.target.closest('[data-pp-css]'); if (c) return say(':root {\n' + c.dataset.ppCss.split(',').map((x, i) => `  --szin-${i + 1}: #${x};`).join('\n') + '\n}', 'CSS-változók kimásolva.');
+    const p = e.target.closest('[data-pp-prompt]');
+    if (p) { const list = p.dataset.ppPrompt.split(',').map((x) => '#' + x).join(', '); return say(`Use only this colour palette: ${list}. Background #${p.dataset.bg}${p.dataset.acc ? `, accent #${p.dataset.acc}` : ''}.`, 'Promptsor kimásolva, tedd a képprompt végére.'); }
+  });
+  apply();
 })();
 
 // QR code generator: static codes (the payload itself, no redirect). One SVG builder is the single source of the

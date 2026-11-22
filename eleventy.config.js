@@ -33,6 +33,8 @@ export default function (config) {
   config.addFilter('rssDate', (d) => new Date(String(d) + 'T08:00:00Z').toUTCString());
   config.addFilter('clip', (s, n) => { s = String(s || '').replace(/\s*\n\s*/g, ' '); return s.length > n ? s.slice(0, s.lastIndexOf(' ', n)) + ' …' : s; });
   config.addFilter('limit', (arr, n) => (arr || []).slice(0, n));
+  config.addFilter('hunum', (n) => String(n).replace('.', ','));
+  config.addFilter('luminance', (hex) => { const c = [0, 2, 4].map((i) => { const v = parseInt(String(hex).slice(i, i + 2), 16) / 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; });
   // Safe JSON for <script type="application/json"> and JSON-LD blocks.
   config.addFilter('jsonScript', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));
   // Prompt text with the [PLACEHOLDERS] marked up (also works without JavaScript).

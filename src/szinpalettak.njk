@@ -1,0 +1,81 @@
+---
+layout: base.njk
+permalink: /szinpalettak/
+pageType: page
+title: "Színpaletta ötletek: kész színkombinációk HEX kóddal"
+description: "Színpaletta ötletek weboldalhoz, logóhoz, plakáthoz és AI-képhez: kész színkombinációk HEX kóddal, kontrasztértékkel, sötét és világos alapra."
+---
+{% import "ui.njk" as ui %}
+{% set pal = palettak %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Színpaletta ötletek', url: '/szinpalettak/' }], site.url) }}
+<div class="pp-hero">
+  <h1>Színpaletta ötletek</h1>
+  <p class="lead">{{ pal.palettes.length }} kész színkombináció, felhasználás szerint csoportosítva. Mindegyiknél látod, melyik szín lehet háttér, szöveg és gomb, és hogy a párosítás olvasható-e. Egy színre kattintva kimásolod a kódját.</p>
+  <div class="pp-wall" aria-hidden="true">{% for p in pal.palettes %}{% for c in p.colors %}<i style="background:#{{ c }}"></i>{% endfor %}{% endfor %}</div>
+</div>
+
+<div class="pp-root" data-pp>
+  <div class="pp-bar">
+    <div class="ch-chips pp-chips" role="group" aria-label="Felhasználás">
+      <button type="button" aria-pressed="true" data-pp-cat="">Mind <span>{{ pal.palettes.length }}</span></button>
+      {% for g in pal.groups %}<button type="button" aria-pressed="false" data-pp-cat="{{ g.id }}">{{ g.short }} <span>{{ g.count }}</span></button>{% endfor %}
+    </div>
+    <div class="pp-tools">
+      <div class="ch-chips pp-mode" role="group" aria-label="Előnézet">
+        <button type="button" aria-pressed="true" data-pp-mode="dark">Sötét alap</button>
+        <button type="button" aria-pressed="false" data-pp-mode="light">Világos alap</button>
+      </div>
+      <label class="pp-search"><span class="sr-only">Keresés név vagy színkód szerint</span><input type="search" placeholder="Név vagy színkód, pl. F94224" data-pp-q></label>
+    </div>
+    <p class="pp-count" aria-live="polite" data-pp-count></p>
+  </div>
+
+  {% for g in pal.groups %}
+  <section class="pp-group" data-pp-group="{{ g.id }}" id="{{ g.id }}">
+    <div class="pp-ghead"><h2>{{ g.name }}</h2><p>{{ g.desc }}</p></div>
+    <div class="pp-grid">
+    {% for p in pal.palettes %}{% if p.group == g.id %}
+      {% set d = p.dark or p.light %}{% set l = p.light %}
+      <article class="pp" data-pp-card data-name="{{ p.name | lower }}" data-hex="{{ p.colors | join(' ') | lower }}" data-light="{{ '1' if l else '0' }}" data-dark="{{ '1' if p.dark else '0' }}"
+        style="--db:#{{ d.bg }};--ds:#{{ d.surface }};--dt:#{{ d.text }};--da:#{{ d.accent or d.text }};--dk:{{ '#0C2432' if (d.accent and (d.accent | luminance) > 0.4) else '#fff' }}{% if l %};--lb:#{{ l.bg }};--ls:#{{ l.surface }};--lt:#{{ l.text }};--la:#{{ l.accent or l.text }};--lk:{{ '#0C2432' if (l.accent and (l.accent | luminance) > 0.4) else '#fff' }}{% endif %}">
+        <div class="pp-mock">
+          <span class="pp-m-k">Kiemelés</span>
+          <strong class="pp-m-h">Cím a háttéren</strong>
+          <span class="pp-m-t">Így olvasható a folyószöveg ezen a háttéren.</span>
+          <span class="pp-m-row"><span class="pp-m-b">Gomb</span><span class="pp-m-s">Másik</span></span>
+        </div>
+        <div class="pp-sw">{% for c in p.colors %}<button type="button" style="background:#{{ c }}" data-pp-hex="#{{ c }}" aria-label="#{{ c }} másolása"><span>{{ c }}</span></button>{% endfor %}</div>
+        <div class="pp-body">
+          <h3>{{ p.name }}</h3>
+          <p>{{ p.use }}</p>
+          <ul class="pp-badges">
+            {% if p.dark %}<li class="pp-b-d {{ 'ok' if p.dark.tc >= 4.5 else 'mid' }}">Szöveg {{ p.dark.tc | hunum }}:1</li>{% if p.dark.ac %}<li class="pp-b-d {{ 'ok' if p.dark.ac >= 4.5 else 'mid' }}">Gomb {{ p.dark.ac | hunum }}:1</li>{% else %}<li class="pp-b-d info">Gombszínt te választasz</li>{% endif %}{% endif %}
+            {% if l %}{% set lc = 'pp-b-l ' if p.dark else '' %}<li class="{{ lc }}{{ 'ok' if l.tc >= 4.5 else 'mid' }}">Szöveg {{ l.tc | hunum }}:1</li>{% if l.ac %}<li class="{{ lc }}{{ 'ok' if l.ac >= 4.5 else 'mid' }}">Gomb {{ l.ac | hunum }}:1</li>{% endif %}{% if p.dark %}<li class="pp-b-d info">Világos alapra is</li>{% else %}<li class="info">Világos alapra tervezve</li>{% endif %}{% endif %}
+          </ul>
+          <div class="pp-acts">
+            <button type="button" class="mod" data-pp-css="{{ p.colors | join(',') }}">CSS</button>
+            <button type="button" class="mod" data-pp-prompt="{{ p.colors | join(',') }}" data-bg="{{ d.bg }}" data-acc="{{ d.accent or '' }}">Promptba</button>
+            <a class="mod" href="/szinpaletta/?c={{ p.colors | join(',') }}">Generátorban</a>
+            <a class="mod" href="/hatter-generator/?c={{ p.colors | join(',') }}">Háttér</a>
+          </div>
+        </div>
+      </article>
+    {% endif %}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+  <p class="pp-empty" data-pp-empty hidden>Nincs találat. Próbálj másik nevet vagy színkódot, vagy válts a „Mind” csoportra.</p>
+  <p class="ch-note pp-note" aria-live="polite" data-pp-note></p>
+</div>
+
+<section class="section prose">
+  <h2>Hogyan használd a palettákat?</h2>
+  <ul>
+    <li><strong>Háttér, szöveg, gomb:</strong> a mintakártya megmutatja, melyik szín melyik szerepre való. Ha egy paletta tetszik, de más a felhasználás, nézd meg a kontrasztszámokat, mielőtt átrendezed.</li>
+    <li><strong>Kontraszt:</strong> folyószöveghez legalább 4,5:1 kell (zöld jelzés), gombhoz és nagy címhez elég a 3:1 (narancs). Ez a webes akadálymentességi ajánlás (WCAG) szerinti mérés.</li>
+    <li><strong>AI-képhez:</strong> a Promptba gomb angol nyelvű sort másol, amit a képprompt végére teszel, így a ChatGPT, a Gemini vagy a Midjourney ezekkel a színekkel dolgozik.</li>
+    <li><strong>Saját változat:</strong> a Generátorban gombbal a paletta a <a href="/szinpaletta/">színpaletta-generátorba</a> kerül, ahol a színeket rögzítheted vagy cserélheted. A Háttér gombbal mintás hátteret készíthetsz belőle.</li>
+  </ul>
+  <p>A paletták egy részét népszerű designpaletták ihlették. A neveket, a szerepeket és a felhasználási javaslatokat mi adtuk, a gyenge kontrasztú színeken igazítottunk, a világos csoport palettái pedig sajátok.</p>
+</section>
+{{ ui.kitfaq(kits, '/szinpalettak/') }}
