@@ -24,7 +24,7 @@ Ez az útvonal hat útmutatóból áll, és érdemes sorrendben végigmenni rajt
     slug: 'megbizhatosag',
     title: 'Megbízhatóság és adatvédelem',
     short: 'Mikor tévedhet az AI, mit ne írj be neki, és hogyan lehet felismerni a gépi szöveget.',
-    guides: ['ai-valasz-ellenorzese', 'oszinte-visszajelzes-ai-tol', 'mit-ne-irj-be-az-ai-ba', 'ai-vizjel-es-ai-detektorok', 'ai-csalasok-felismerese'],
+    guides: ['ai-valasz-ellenorzese', 'oszinte-visszajelzes-ai-tol', 'mit-ne-irj-be-az-ai-ba', 'ai-vizjel-es-ai-detektorok', 'ai-csalasok-felismerese', 'ai-agent-biztonsagosan'],
   },
   {
     slug: 'kepgeneralas',
@@ -47,7 +47,7 @@ Ez az útvonal hét útmutatóból áll. Az első a képprompt felépítését m
     slug: 'munka-es-tanulas',
     title: 'Munka és tanulás',
     short: 'Dokumentumok, táblázatok, önéletrajz és tanulás: az AI a mindennapi munkában.',
-    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'edzestervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val', 'diktalas-chatgpt-ben', 'allasinterju-felkeszules-ai-val', 'nyelvtanulas-ai-val', 'sajat-promptkonyvtar-epitese', 'megbeszelesek-ai-val'],
+    guides: ['hosszu-dokumentum-feldolgozasa', 'ai-a-tanulasban', 'szakdolgozat-ai-jal-szabalyosan', 'hosszu-tananyag-megtanulasa-ai-jal', 'excel-keplet-kerese-ai-tol', 'tablazat-elemzese-ai-val', 'prezentacio-ai-val', 'e-mailek-ai-val', 'ai-a-kisvallalkozasban', 'claude-in-chrome-bovitmeny', 'dashboard-epitese-ai-val', 'havi-riport-ai-val', 'projekttervezes-ai-val', 'edzestervezes-ai-val', 'oneletrajz-irasa-ai-val', 'beszelgetes-hangon-az-ai-val', 'diktalas-chatgpt-ben', 'allasinterju-felkeszules-ai-val', 'nyelvtanulas-ai-val', 'sajat-promptkonyvtar-epitese', 'megbeszelesek-ai-val'],
   },
   {
     slug: 'epits-ai-jal',
