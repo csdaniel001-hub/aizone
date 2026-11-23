@@ -1,0 +1,74 @@
+title: "Szabadúszó óradíj kiszámítása a saját számaidból"
+summary: "Hány forintos óradíj kell ahhoz, hogy a költségek, az adó és a szabadság után is megmaradjon, amit szeretnél? Kiszámolja, és meg is mutatja a számítást."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szabadúszó, árazás, óradíj]
+published: "2026-11-23"
+published_at: '2026-11-23T21:05:00'
+updated: "2026-11-23"
+tested: []
+prompt: |
+  Szabadúszóként dolgozom (vagy most kezdem), és ki szeretném számolni, mekkora óradíjat kell kérnem. Számolj a megadott adataimmal, és minden lépést mutass meg, hogy ellenőrizni tudjam.
+
+  Mennyit szeretnék havonta kézhez kapni: [NETTÓ CÉL]
+  Havi vállalkozási költségeim tételesen (könyvelő, szoftver, eszközök, iroda, képzés): [KÖLTSÉGEK]
+  Adó és járulék: amit a könyvelőm mondott, vagy amit eddig fizettem: [ADÓ]
+  Hány hét szabadsággal, betegséggel, ünnepnappal számoljak évente: [SZABADSÁG]
+  Egy héten hány órát dolgozom, és ebből nagyjából hányat tudok kiszámlázni: [ÓRÁK]
+
+  Kérem:
+  1. Számold ki, évente és havonta hány kiszámlázható órám van.
+  2. Számold ki, mekkora havi bevétel kell a nettó célhoz, a költségekkel és az adóval együtt.
+  3. Ebből az óradíjat, két változatban: tartalék nélkül, és 15% tartalékkal a gyenge hónapokra.
+  4. Mutasd meg, mennyi lenne ugyanez napidíjként és egy tipikus, általam leírt munkára adott fix áras ajánlatként, ha megadom a munka becsült óraszámát.
+  5. Jelezd, melyik feltevés a leggyengébb, és mi történik az óradíjjal, ha az elcsúszik (például csak a munkaidőm fele számlázható).
+
+  Adókulcsot, adónemet vagy járulékmértéket ne találj ki és ne javasolj: csak azzal számolj, amit megadtam, és ha hiányzik, kérdezd meg. A végén egy mondatban jelezd, hogy a számítás nem helyettesíti a könyvelő tanácsát.
+example_input:
+  - field: NETTÓ CÉL
+    value: "650 000 Ft"
+  - field: KÖLTSÉGEK
+    value: "könyvelő 25 000, szoftverek 18 000, laptop és eszközök (havi részre bontva) 15 000, telefon és net 12 000, képzés 10 000 Ft"
+  - field: ADÓ
+    value: "A könyvelőm szerint a bevételem kb. 25%-a megy el adóra és járulékra."
+  - field: SZABADSÁG
+    value: "5 hét szabadság és 2 hét ünnepnap meg betegség"
+  - field: ÓRÁK
+    value: "Heti 40 óra, ebből kb. 60% kiszámlázható, a többi ügyfélszerzés, adminisztráció, tanulás."
+example_tool: Claude
+example_output: |
+  *A példa kitalált számokkal készült.*
+
+  **1. Kiszámlázható órák**
+  52 hét − 7 hét = 45 munkahét
+  Heti 40 óra × 60% = 24 kiszámlázható óra
+  45 × 24 = **1 080 óra évente**, vagyis **90 óra havonta**
+
+  **2. Szükséges havi bevétel**
+  Költségek összesen: 25 000 + 18 000 + 15 000 + 12 000 + 10 000 = 80 000 Ft
+  Ha a bevétel 25%-a adó és járulék, a maradék 75%-ból kell kijönnie a 650 000 Ft-nak és a 80 000 Ft költségnek:
+  0,75 × bevétel = 730 000 → bevétel = **973 333 Ft havonta**
+
+  **3. Óradíj**
+  - Tartalék nélkül: 973 333 / 90 = 10 815 Ft, kerekítve **11 000 Ft**
+  - 15% tartalékkal: 973 333 × 1,15 / 90 = 12 437 Ft, kerekítve **12 500 Ft**
+
+  **4. Napidíj és fix ár**
+  Napidíj (8 óra, tartalékkal): 8 × 12 500 = **100 000 Ft**
+  Ha megadod egy tipikus munka óraszámát, abból fix árat is számolok. Fix árnál érdemes 20-30% ráhagyással becsülni az órákat, mert a módosítási körök ritkán férnek bele az eredeti becslésbe.
+
+  **5. A leggyengébb feltevés**
+  A 60%-os kiszámlázhatóság. Az első évben ez gyakran 40-50%. Ha csak a munkaidőd fele számlázható (heti 20 óra), havi 75 kiszámlázható órád van, és a tartalékos óradíj **14 900 Ft** lesz.
+
+  *Ez a számítás a megadott adataidra épül, és nem helyettesíti a könyvelőd tanácsát.*
+why: |
+  A kezdő szabadúszók többsége úgy áraz, hogy a kívánt havi fizetést elosztja 160 órával. Ez nem számol azzal, hogy a munkaidő jó része nem számlázható, hogy van szabadság és betegség, és hogy a költség meg az adó a bevételből jön le. A prompt ezeket külön lépésben kéri, és minden számítást kiírat, így a hiba azonnal látszik. Az adókulcs kitalálásának tilalma azért fontos, mert a modellek magabiztosan írnak elavult vagy rossz adószabályt.
+pitfalls:
+  - "Ellenőrizd a számítást: a nyelvi modellek a szorzásban és az osztásban is tévedhetnek."
+  - "Az óradíjat ne csak a saját igényedhez igazítsd: nézd meg azt is, mit kérnek a hasonló tapasztalatú szakemberek."
+  - "Az adózási formát és a pontos terheket a könyvelőddel beszéld meg."
+follow_ups:
+  - "Számold ki fix árként egy 30 órásra becsült weboldal-szövegezési munkára."
+  - "Írj két mondatot, amivel az ügyfélnek elmagyarázom, miért ennyi az óradíjam."
+core_fields: ["NETTÓ CÉL", "KÖLTSÉGEK", "ÓRÁK"]

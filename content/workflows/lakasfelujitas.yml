@@ -1,0 +1,30 @@
+title: "Lakásfelújítás az ötlettől az átvételig"
+topic: "Mindennapok"
+time: "60–90 perc"
+icon: home
+need: "A felújítandó helyiségek leírása vagy fotója, a keretösszeg, és ha már van, a mesterektől kapott árajánlatok."
+result: "Igénylista, látványterv-prompt, ajánlatkérő levél mestereknek, az árajánlatok összevetése, ütemterv és átvételi ellenőrzőlista."
+related: [felujitas-utemterve-es-koltsegvetese, mesterember-arajanlatanak-ertelmezese, enterior-latvanyterv, szerzodes-ertelmezese-kozerthetoen, koltozes-terv-hetekre-bontva]
+summary: "Igényektől az átvételig: látványterv, ajánlatkérés, ajánlatok összevetése, ütemterv és átvételi lista."
+order: 17
+steps:
+  - phase: "Igények"
+    title: "Mit akarunk, és mennyiből?"
+    prompt: |
+      Felújítást tervezünk. Alább leírom a helyiségeket, a mostani állapotot, mit szeretnénk és mennyi a keretünk. Rendezd három csoportba, amit kérünk: ami biztosan kell (például elavult villany, beázás), ami jó lenne, és ami csak álom. Jelöld, melyik munka függ a másiktól (például előbb villany és víz, utána burkolás). A végén kérdezz rá arra, ami a mesterek ajánlatához még hiányzik (méretek, anyagminőség, ki szerzi be az anyagot). Árat ne becsülj.
+  - phase: "Látvány"
+    title: "Látványterv a döntéshez"
+    prompt: |
+      A „biztosan kell” és „jó lenne” lista alapján írj képgeneráló promptot a legfontosabb helyiség látványtervéhez. Legyen benne a helyiség mérete és alakja, az ablak helye, a padló, a falszín, a bútorok és a fény (napszak, irány). Valósághű belsőépítészeti fotó, szemmagasságból, nagy látószögű objektívvel, fekvő képarányban. Adj hozzá két változatot: egy világosabb és egy melegebb színvilágú megoldást. A kép ötletadásra szolgál, a pontos méreteket és a műszaki megoldást a mester vagy a tervező mondja meg.
+  - phase: "Ajánlatkérés"
+    title: "Levél a mestereknek"
+    prompt: |
+      Írj ajánlatkérő levelet mestereknek az igénylistánk alapján, hogy az ajánlatok összehasonlíthatók legyenek. Kérjük tételesen: munkadíj és anyagköltség külön, mi van benne az árban (bontás, sittszállítás, takarítás), mennyi ideig érvényes az ajánlat, mikor tudnak kezdeni, mennyi ideig tart, és milyen fizetési ütemezést kérnek. Kérdezzük meg, vállalnak-e garanciát, és adnak-e számlát. Legyen udvarias és rövid.
+  - phase: "Összevetés"
+    title: "Melyik ajánlat a jó?"
+    prompt: |
+      Bemásolom a kapott ajánlatokat. Tedd őket egy táblázatba azonos szerkezetben: tételek, munkadíj, anyag, ami hiányzik belőle, kezdés, időtartam, fizetési ütemezés, garancia. Jelöld, ahol egy ajánlat olcsóbbnak tűnik, de csak azért, mert valami kimaradt belőle. Írd össze, mit kérdezzünk vissza az egyes mesterektől, mielőtt döntünk. Ne mondd meg helyettünk, kit válasszunk, csak tedd láthatóvá a különbségeket. Ha szerződés is van, emeld ki, mit érdemes vele kapcsolatban szakemberrel átnézetni; ez nem jogi tanácsadás.
+  - phase: "Átvétel"
+    title: "Ütemterv és átvételi lista"
+    prompt: |
+      A kiválasztott ajánlat alapján készíts heti bontású ütemtervet: mi mikor történik, mikor kell nekünk otthon lenni, döntést hozni vagy anyagot beszerezni, és mikor esedékes a következő részlet kifizetése. Utána készíts átvételi ellenőrzőlistát helyiségenként, amivel a munka végén végigmegyünk a mesterrel: burkolás, festés, nyílászárók, villany (minden konnektor és kapcsoló), víz (szivárgás, nyomás), takarítás. A végén legyen helye a hibáknak, a javítás határidejének és az aláírásnak.

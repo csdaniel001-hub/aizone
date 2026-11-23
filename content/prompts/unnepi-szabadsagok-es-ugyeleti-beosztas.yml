@@ -1,0 +1,68 @@
+title: "Ünnepi szabadságok és ügyeleti beosztás a csapatban"
+summary: "Mindenki szabadságot kér két ünnep között, de valakinek dolgoznia kell. Ez a prompt igazságos, indokolt beosztást és egy vitát megelőző bejelentést készít."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [beosztás, szabadság, csapat]
+published: "2026-11-23"
+published_at: '2026-11-23T21:10:00'
+updated: "2026-11-23"
+tested: []
+prompt: |
+  Csapatvezetőként be kell osztanom, ki dolgozik az ünnepek körül, és ki mehet szabadságra. Segíts igazságos beosztást készíteni, és megindokolni.
+
+  Melyik időszakról van szó, és melyik napok munkanapok nálunk: [IDŐSZAK]
+  Hány emberre van szükség naponta legalább, és milyen szerepkörben: [LEFEDETTSÉG]
+  A csapat tagjai és a kéréseik (ki mikor szeretne szabadságot, kinek mi a fontos): [KÉRÉSEK]
+  Mi történt tavaly, ki dolgozott az ünnepek alatt: [TAVALY]
+
+  Kérem:
+  1. Egy beosztást táblázatban, napokra bontva: ki dolgozik, ki van szabadságon.
+  2. Egy ellenőrzést: minden napra megvan-e a minimális létszám, és hány napot dolgozik az ünnepi időszakban egy-egy ember.
+  3. Ahol nem lehet mindenki kérését teljesíteni, írd le, milyen szempont alapján döntöttél (például aki tavaly dolgozott, most elsőbbséget kap), és mivel ellentételezhetjük (például elsőbbség jövőre, szabadnap januárban).
+  4. Egy rövid, barátságos bejelentést a csapatnak a beosztásról, amely előre megmondja, mi alapján döntöttem, és hogyan lehet cserélni egymás közt.
+
+  A munkajogi szabályokat (szabadság kiadása, pihenőidő, ügyeleti díj) ne találd ki: ahol számít, jelezd, hogy HR-rel vagy munkajogásszal kell egyeztetni. Senkiről ne írj olyat, ami a magánéletére utal, ha én sem írtam bele.
+example_input:
+  - field: IDŐSZAK
+    value: "Dec. 22. és dec. 31. között a munkanapok: 22., 23., 28., 29., 30., 31."
+  - field: LEFEDETTSÉG
+    value: "Ügyfélszolgálat, naponta legalább 2 ember kell."
+  - field: KÉRÉSEK
+    value: "Anna 22-23-án utazik. Bálint 28-31 között szeretne szabadságot. Dávid 31-én nem tud dolgozni. Eszter 29-30-án nem tud jönni. Csilla bármikor beosztható."
+  - field: TAVALY
+    value: "Tavaly Bálint és Csilla dolgozott végig az ünnepek alatt."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **1. Beosztás**
+
+  | Nap | Dolgozik | Szabadságon |
+  |---|---|---|
+  | dec. 22. | Bálint, Dávid | Anna, Csilla, Eszter |
+  | dec. 23. | Bálint, Eszter | Anna, Csilla, Dávid |
+  | dec. 28. | Anna, Eszter | Bálint, Csilla, Dávid |
+  | dec. 29. | Anna, Dávid | Bálint, Csilla, Eszter |
+  | dec. 30. | Anna, Csilla | Bálint, Dávid, Eszter |
+  | dec. 31. | Csilla, Eszter | Anna, Bálint, Dávid |
+
+  **2. Ellenőrzés**
+  Minden napon 2 ember dolgozik, a minimum megvan. Munkanapok száma: Anna 3, Bálint 2, Csilla 2, Dávid 2, Eszter 3. Mindenki kérése teljesült.
+
+  **3. Döntési szempontok**
+  - Bálint tavaly végig dolgozott, ezért az ő kérése (28-31. szabadság) elsőbbséget kapott.
+  - Csilla is dolgozott tavaly, ezért ő csak két napot kapott, és nem a hét elején.
+  - Anna és Eszter dolgozik a legtöbbet (3-3 nap). Javaslom, hogy jövőre ők választhassanak elsőként, vagy januárban kapjanak egy-egy szabadon választható napot. Ezt HR-rel egyeztesd.
+
+  **4. Bejelentés a csapatnak**
+  Sziasztok! Elkészült az év végi beosztás, csatolom. Igyekeztem mindenki kérését teljesíteni, és ez most sikerült is. Ahol választanom kellett, elsőbbséget kapott, aki tavaly az ünnepek alatt dolgozott. Aki most többet vállal, jövőre ő választhat elsőként. Ha egymás közt cserélnétek, nyugodtan, csak szóljatok, hogy minden napra meglegyen a két ember. Köszönöm mindenkinek!
+why: |
+  Az ünnepi beosztásnál ritkán maga a beosztás okozza a sértődést, hanem az, hogy senki nem tudja, mi alapján született. A prompt ezért külön kéri a döntési szempontokat és az ellentételezést, és ellenőrizteti, hogy minden napra megvan-e a létszám. A munkajogi kérdések kizárása azért kell, mert a szabadság kiadásának szabályai és az ügyeleti díj munkahelyenként és szerződésenként mások lehetnek.
+pitfalls:
+  - "Ellenőrizd a táblázatot napról napra: a modell néha kétszer oszt be valakit, vagy kihagy egy napot."
+  - "A munkaszüneti napokat és az esetleges áthelyezett munkanapokat a hivatalos naptárból vedd, ne a modelltől."
+follow_ups:
+  - "Készíts belőle Excelbe másolható táblázatot, színkóddal."
+  - "Írj egy változatot arra az esetre, ha Csilla megbetegszik 30-án."
+core_fields: ["IDŐSZAK", "LEFEDETTSÉG", "KÉRÉSEK"]

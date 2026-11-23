@@ -1,0 +1,86 @@
+title: "Idős szülő segítése: feladatok elosztása testvérek között"
+summary: "Ha a szüleidnek egyre több segítség kell, ez a prompt átlátható beosztást készít: ki mit vállal, mi kerül pénzbe, és miről kell közösen dönteni."
+category: mindennapok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [család, idős szülő, szervezés]
+published: "2026-11-23"
+published_at: '2026-11-23T21:00:00'
+updated: "2026-11-23"
+tested: []
+prompt: |
+  Az idős szülőm (szüleim) egyre több segítségre szorul, és a testvéreimmel szeretnénk igazságosan, átláthatóan megosztani a teendőket. Segíts rendet tenni.
+
+  Kiről van szó, és miben kell segíteni (bevásárlás, orvoshoz kísérés, gyógyszerkiváltás, takarítás, ügyintézés, társaság): [HELYZET]
+  Kik vagyunk, ki hol lakik, kinek mennyi ideje és milyen lehetősége van: [TESTVÉREK]
+  Mi okoz most feszültséget vagy mi marad el: [GOND]
+  Mire jut pénz, és hogyan osztanánk meg a költségeket: [PÉNZ]
+
+  Kérem:
+  1. A teendők listáját három csoportban: rendszeres (heti), alkalmi, és vészhelyzeti. Mindegyiknél becsüld meg, nagyjából mennyi időt visz el.
+  2. Egy javasolt beosztást táblázatban: feladat, ki vállalja, milyen gyakran, ki a helyettese. Vedd figyelembe a távolságot: aki messze lakik, kapjon olyat, ami távolról is megy (ügyintézés telefonon, online rendelés, hívások, pénzügyi hozzájárulás).
+  3. Egy rövid javaslatot arra, hogyan számoljuk el egymás közt az időt és a pénzt úgy, hogy senki ne érezze magát kihasználva.
+  4. A közös döntéseket, amelyeket meg kell beszélnünk (például külső segítő, házi gondozás, lakásátalakítás), kérdésként megfogalmazva.
+  5. Egy üzenetet a testvéreimnek, amellyel összehívom a megbeszélést, szemrehányás nélkül.
+
+  Egészségügyi kérdésben (gyógyszerelés, ápolási teendők, diagnózis) ne adj tanácsot, csak jelezd, mit érdemes orvossal vagy gondozási szakemberrel megbeszélni. Ne feltételezd, hogy a szülőnk akarata nem számít: ahol lehet, legyen benne, mit kérdezzünk meg tőle.
+example_input:
+  - field: HELYZET
+    value: "Édesanyánk 81 éves, egyedül él Kecskeméten. Elboldogul a lakásban, de bevásárolni, orvoshoz menni és a hivatalos ügyeket intézni már nem tud egyedül. Hetente kétszer kell gyógyszert kiváltani."
+  - field: TESTVÉREK
+    value: "Én (Zsófi) Kecskeméten lakom, két kisgyerekkel, részmunkaidőben. Bence Budapesten él, teljes munkaidőben, havonta egyszer tud lejönni. Kata Bécsben dolgozik, évente négyszer jön haza."
+  - field: GOND
+    value: "Szinte minden rám marad, és már kimerültem. Bence azt mondja, ő pénzzel segítene, de soha nem beszéltük meg, mennyivel."
+  - field: PÉNZ
+    value: "Anyu nyugdíja fedezi a rezsit és az ételt. A gyógyszerek és egy esetleges takarító költségét hárman osztanánk."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  **1. Teendők**
+
+  | Csoport | Feladat | Becsült idő |
+  |---|---|---|
+  | Rendszeres | heti bevásárlás | 2 óra/hét |
+  | Rendszeres | gyógyszerkiváltás (heti 2×) | 1 óra/hét |
+  | Rendszeres | napi telefonhívás | 15 perc/nap |
+  | Rendszeres | takarítás | 3 óra/hét |
+  | Alkalmi | orvoshoz kísérés | havi 1-2 alkalom, 3 óra |
+  | Alkalmi | hivatalos ügyek, csekkek, nyugdíjjal kapcsolatos levelek | havi 2 óra |
+  | Vészhelyzet | ha rosszul lesz vagy elesik: ki megy oda azonnal | |
+
+  **2. Javasolt beosztás**
+
+  | Feladat | Ki | Milyen gyakran | Helyettes |
+  |---|---|---|---|
+  | Bevásárlás | online rendelés házhoz szállítással, Bence rendeli Budapestről | hetente | Zsófi |
+  | Gyógyszerkiváltás | Zsófi | heti 2× | Bence, amikor lent van |
+  | Napi hívás | Kata hétköznap, Bence hétvégén | naponta | Zsófi |
+  | Hivatalos ügyek | Bence (meghatalmazással, telefonon, ügyfélkapun) | havonta | Kata |
+  | Orvoshoz kísérés | Zsófi, Bence havi egy alkalmat átvállal | havonta | |
+  | Takarítás | fizetett segítő, közös költségből | hetente | |
+  | Vészhelyzet | Zsófi megy, Bence aznap leindul | | szomszéd kulcsa |
+
+  **3. Idő és pénz elszámolása**
+  Zsófi viszi a legtöbb időt, ezért javaslom, hogy a takarító és a gyógyszerek költségét Bence és Kata fizesse fele-fele arányban, Zsófi pedig ne fizessen. Egy közös táblázatban mindenki vezesse, mit költött. Negyedévente nézzétek át, és ha valakinek nő vagy csökken a terhe, igazítsátok.
+
+  **4. Közös döntések**
+  - Mit szeretne anyu? Elfogadna-e idegen segítőt a lakásban?
+  - Kell-e házi segítségnyújtás vagy jelzőrendszer, és ki intézi el?
+  - Mi a terv, ha már a lakásban sem boldogul?
+  - Ki kap meghatalmazást a bankhoz és a hivatalos ügyekhez?
+
+  **5. Üzenet a testvéreknek**
+  Sziasztok! Szeretném, ha leülnénk (vagy videóhívásban beszélnénk) anyu ügyeiről. Az utóbbi hónapokban sok minden rám maradt, és érzem, hogy így nem bírom sokáig. Összeírtam a teendőket és egy beosztási javaslatot, átküldöm előre. Jó nektek vasárnap este 8?
+
+  *Érdemes a háziorvossal megbeszélni, kell-e otthoni szakápolás, és hogy a gyógyszerek adagolását biztonságosan tudja-e egyedül intézni.*
+why: |
+  Az ilyen helyzetekben ritkán a jó szándék hiányzik, inkább az, hogy a teendők soha nincsenek leírva, így aki közel lakik, észrevétlenül mindent átvesz. A prompt láthatóvá teszi a munkát, a távolságot figyelembe véve oszt feladatot, és külön kezeli a pénzt, mert ez okozza a legtöbb kimondatlan sértődést. Az egészségügyi tanács tilalma azért van benne, mert ezt orvosnak kell megítélnie, nem egy chatbotnak.
+pitfalls:
+  - "A beosztás javaslat, nem ítélet. Vidd el a megbeszélésre vázlatként, ne kész tényként."
+  - "Ha a szülőd még dönteni tud magáról, ne nélküle tervezzétek meg az életét."
+  - "Személyes adatot (TAJ-szám, bankszámla, diagnózis részletei) ne írj be a chatbe."
+follow_ups:
+  - "Készíts közös költségtáblázatot, amit Google Táblázatban meg tudunk osztani."
+  - "Írj egy listát a vészhelyzeti teendőkről, amit kitehetünk anyu hűtőjére."
+core_fields: ["HELYZET", "TESTVÉREK"]

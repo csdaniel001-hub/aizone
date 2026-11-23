@@ -1,0 +1,30 @@
+title: "Új munkatárs első hónapja"
+topic: "Vezetés"
+time: "45–70 perc"
+icon: users
+need: "A munkakör leírása, a csapat és a fontosabb folyamatok rövid jegyzete, és hogy mikor érkezik az új kolléga."
+result: "Betanítási terv négy hétre, bemutatkozó levél a csapatnak, kezdőcsomag a folyamatokról, első heti napirend és egy 30 napos visszajelző beszélgetés vázlata."
+related: [uj-kollega-betanitasi-terve, uj-kollega-bemutatasa-emailben, munkautasitas-folyamatleiras, egy-az-egyben-megbeszeles, probaido-elso-90-nap]
+summary: "Az érkezés előtti tervtől a 30 napos beszélgetésig: betanítás, bemutatás, kezdőcsomag és visszajelzés egy chatben."
+order: 15
+steps:
+  - phase: "Terv"
+    title: "Mit kell tudnia egy hónap múlva?"
+    prompt: |
+      Új munkatárs érkezik a csapatomba. A munkakör és a csapat leírását alább bemásolom. Készíts négyhetes betanítási tervet. Először írd le, mit kell önállóan tudnia a negyedik hét végére, legfeljebb öt pontban, mérhetően. Ebből bontsd le hetekre: mit tanul, kitől, milyen anyagból, és mi az a kis, valódi feladat, amit az adott héten már egyedül megcsinál. Ne zsúfold túl az első hetet: a hozzáférések, a bemutatkozások és az eszközök beállítása is időt visz el. Ahol nem tudod, ki tanítja, hagyd üresen, én töltöm ki.
+  - phase: "Bemutatás"
+    title: "Bemutató levél és az első nap"
+    prompt: |
+      Írj rövid levelet a csapatnak, amely bemutatja az új kollégát: ki ő, mit fog csinálni, miben lehet hozzá fordulni, és kit kértem meg, hogy az első hetekben segítse (ő lesz a mentora). Csak azt írd bele, amit megadok róla, magánéletet ne. Utána készíts az első napra óránkénti napirendet: érkezés, hozzáférések, körbevezetés, ebéd valakivel a csapatból, egy rövid beszélgetés velem. A nap végén legyen ideje egyedül körülnézni a rendszerekben.
+  - phase: "Kezdőcsomag"
+    title: "A folyamatok egy helyen"
+    prompt: |
+      A jegyzeteimből készíts kezdőcsomagot az új kollégának: a három-négy legfontosabb folyamat lépésenként, egy-egy mondattal arról, miért így csináljuk. Utána egy szójegyzék a belső rövidítéseinkről és szakszavainkról, és egy lista arról, kit miben kell keresni. Ahol a jegyzetem hiányos vagy ellentmondásos, ne töltsd ki feltételezéssel, hanem gyűjtsd össze a végén kérdésként, hogy pótolhassam. Jelszót, hozzáférési adatot ne írj bele.
+  - phase: "Első hét"
+    title: "Napi rövid egyeztetések"
+    prompt: |
+      Írj öt rövid, napi tízperces egyeztetéshez kérdéseket az első hétre. Legyen köztük, mi volt ma érthetetlen, mire várt túl sokat, és mit csinálna másképp, mert az új ember még látja azt, amit mi már nem. Adj hozzá egy egyszerű táblázatot, amelybe a héten felmerült akadályokat és a megoldásukat írjuk. Kerüld az olyan kérdést, amelyre csak igennel lehet válaszolni.
+  - phase: "30 nap"
+    title: "Visszajelző beszélgetés egy hónap után"
+    prompt: |
+      Készíts vázlatot a 30 napos visszajelző beszélgetésre. Nézzük végig az első lépésben megadott öt célt: mi teljesült, mi nem, és miért. Legyen benne egy rész arról, mit tanultunk mi a betanításból, és mit változtatnánk a következő új kollégánál. A visszajelzés legyen konkrét, példákra épülő, és mindkét irányú. Ha a próbaidő értékelésére is kitérünk, csak azt írd le, amit megbeszéltünk; a munkajogi kérdéseket HR-rel egyeztetem.

@@ -1,0 +1,90 @@
+title: "Esküvőszervezés hónapokra bontva, költségkerettel"
+summary: "Az esküvő minden teendője hónapokra bontva, a keret felosztásával és tartalékkal, hogy ne az utolsó két hétben derüljön ki, mi maradt el, és mire nem jut pénz."
+category: unnepek
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [esküvő, ütemterv, költségvetés]
+published: "2026-11-23"
+published_at: '2026-11-23T21:20:00'
+updated: "2026-11-23"
+tested: []
+prompt: |
+  Esküvőt szervezünk, és szeretnénk egy átlátható tervet hónapokra bontva, a költségkeret felosztásával. Csak azzal számolj, amit megadtam.
+
+  Mikor lesz, és hány hónapunk van addig: [IDŐPONT]
+  Hány vendéggel számolunk, és milyen jellegű lesz (polgári, egyházi, kerti, étterem): [JELLEG]
+  A teljes keretünk, és mi már biztos vagy kifizetve: [KERET]
+  Mi a legfontosabb nekünk, és min spórolnánk szívesen: [PRIORITÁS]
+  Ki segít a szervezésben (család, barátok, ceremóniamester, wedding planner): [SEGÍTSÉG]
+
+  Kérem:
+  1. A keret felosztását tételekre (helyszín és vendéglátás, fotó, zene, ruha, dekoráció, gyűrűk, meghívók, egyéb), százalékban és forintban, legalább 10% tartalékkal. A prioritásainkat tükrözze. Ha valamelyik tételre a megadott keret nyilvánvalóan kevés, szólj.
+  2. Az ütemtervet hónapokra, az utolsó hónapban hetekre bontva. Elöl legyenek azok a foglalások, amelyek a leghamarabb beteltek (helyszín, fotós, zenész).
+  3. Minden fontos teendőhöz egy felelőst a segítők közül.
+  4. Egy listát azokról a döntésekről, amelyeket kettesben kell meghoznunk a következő két hétben.
+
+  Árakat, szolgáltatókat vagy helyszíneket ne javasolj és ne becsülj meg; a forintösszegek csak a mi keretünk felosztása. A hivatalos teendőknél (anyakönyvvezető, dokumentumok, határidők) jelezd, hogy az anyakönyvi hivatalnál kell ellenőrizni.
+example_input:
+  - field: IDŐPONT
+    value: "2027. szeptember közepe, 10 hónapunk van."
+  - field: JELLEG
+    value: "Kb. 80 vendég, polgári szertartás és vacsora egy vidéki helyszínen, ugyanott."
+  - field: KERET
+    value: "6 millió Ft, még semmit nem foglaltunk."
+  - field: PRIORITÁS
+    value: "A fotós és a jó hangulat (zene) a legfontosabb. Dekoráción és ruhán spórolnánk."
+  - field: SEGÍTSÉG
+    value: "A tanú (Gergő) és a menyasszony nővére (Réka) segít, ceremóniamestert keresünk."
+example_tool: Claude
+example_output: |
+  *A példa kitalált párral készült.*
+
+  **1. A keret felosztása (6 000 000 Ft)**
+
+  | Tétel | Arány | Összeg |
+  |---|---|---|
+  | Helyszín és vendéglátás | 50% | 3 000 000 Ft |
+  | Fotós (és ha belefér, videós) | 10% | 600 000 Ft |
+  | Zene, ceremóniamester | 7% | 420 000 Ft |
+  | Ruha, öltöny, kiegészítők | 8% | 480 000 Ft |
+  | Dekoráció, virág | 7% | 420 000 Ft |
+  | Gyűrűk | 5% | 300 000 Ft |
+  | Meghívók, apróságok | 3% | 180 000 Ft |
+  | Tartalék | 10% | 600 000 Ft |
+  | **Összesen** | 100% | **6 000 000 Ft** |
+
+  A helyszín és vendéglátás 80 vendégre fejenként 37 500 Ft-ot jelent, a helyszín díjával együtt. Kérjetek ajánlatokat, és ha ebből nem jön ki, a tartalékot ne erre éljétek fel elsőként, inkább a vendéglistát nézzétek át.
+
+  **2-3. Ütemterv**
+
+  | Mikor | Teendő | Felelős |
+  |---|---|---|
+  | 10-9. hónap | helyszín foglalása, időpont rögzítése | ti ketten |
+  | 9-8. hónap | fotós és zenész/DJ foglalása, ceremóniamester | ti ketten, Gergő segít keresni |
+  | 8. hónap | anyakönyvvezető, időpont egyeztetése a hivatallal | ti ketten |
+  | 7-6. hónap | vendéglista véglegesítése, „mentsd el a dátumot” üzenet | Réka |
+  | 5. hónap | ruha, öltöny | ti ketten, Réka |
+  | 4. hónap | meghívók kiküldése, szállás a vendégeknek | Réka |
+  | 3. hónap | menükóstoló, dekorációs terv, gyűrűk | ti ketten |
+  | 2. hónap | ültetési rend, zenei lista, program a ceremóniamesterrel | Gergő |
+  | utolsó hónap, 4. hét | visszajelzések lezárása, létszám leadása | Réka |
+  | 3. hét | ruhapróba, menetrend a nap minden szereplőjének | ti ketten |
+  | 2. hét | utolsó egyeztetés a helyszínnel, fotóssal, zenésszel | Gergő |
+  | utolsó hét | kifizetések előkészítése, kis csomag a napra | ti ketten |
+
+  **4. Döntések a következő két hétre**
+  - Mennyi a végleges vendéglétszám felső határa?
+  - Lesz-e videós, vagy a teljes 600 000 Ft a fotósé?
+  - Melyik három helyszínt nézitek meg személyesen?
+
+  *A polgári szertartáshoz szükséges dokumentumokat és a bejelentés határidejét az anyakönyvi hivatalnál ellenőrizzétek.*
+why: |
+  Az esküvőszervezés két tipikus hibája, hogy túl későn foglalják le a legkeresettebb szolgáltatókat, és hogy nincs tartalék, így az utolsó hetekben derül ki, mire nem jut pénz. A prompt ezért előre veszi a foglalásokat, a prioritásokhoz igazítja a keretet, és kötelező tartalékot kér. Az árbecslés tilalma azért kell, mert a modell nem ismeri a mostani hazai árakat, és egy kitalált összeg rossz döntéshez vezetne.
+pitfalls:
+  - "A forintösszegek a ti keretetek felosztása, nem piaci árak. Ajánlatok alapján igazítsatok rajta."
+  - "Ellenőrizd, hogy a tételek összege tényleg kiadja a keretet."
+  - "A szolgáltatóktól kért ajánlatokban nézd meg, mi van benne az árban (szerviz díj, utazás, túlóra)."
+follow_ups:
+  - "Készíts belőle közös táblázatot, amelybe a tényleges költéseket is beírhatjuk."
+  - "Írj ajánlatkérő levelet fotósoknak a dátummal és a fő igényeinkkel."
+core_fields: ["IDŐPONT", "JELLEG", "KERET"]

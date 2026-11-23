@@ -1,0 +1,30 @@
+title: "Havi hírlevél a témától a kiértékelésig"
+topic: "Marketing"
+time: "40–60 perc"
+icon: megaphone
+need: "Az elmúlt hónap híreid, ajánlataid, és ha van, az előző hírlevelek megnyitási és kattintási adatai."
+result: "Egy célzott, megírt hírlevél tárgysor-változatokkal és előnézeti szöveggel, egy kiküldés előtti ellenőrzőlista és egy rövid kiértékelés a következő hónapra."
+related: [havi-hirlevel-megirasa, hirlevel-targysorok, udvozlo-e-mail-sorozat, ab-teszt-terve-es-kiertekelese, feliratkozo-doboz-szovege]
+summary: "A hónap anyagából egy célzott hírlevél, tárgysorral, ellenőrzéssel és a következő hónapra szóló tanulsággal."
+order: 16
+steps:
+  - phase: "Válogatás"
+    title: "Mi kerüljön bele?"
+    prompt: |
+      Hírlevelet írok a feliratkozóimnak. Alább bemásolom, mi történt nálunk ebben a hónapban (hírek, új termék, akció, blogcikk, esemény), és hogy kik a feliratkozóim. Válaszd ki a legfeljebb három témát, amely őket a leginkább érdekli, és indokold meg egy-egy mondatban. Mondd meg, melyik legyen a fő téma, és mi az az egy dolog, amit a levél végén szeretnénk, hogy az olvasó megtegyen. Ami kimarad, azt tedd egy „következő hónapra” listába.
+  - phase: "Megírás"
+    title: "A levél szövege"
+    prompt: |
+      Írd meg a hírlevelet a kiválasztott témákból. Az első két mondatból derüljön ki, miért érdemes továbbolvasni. Rövid bekezdések, mindegyik témánál egy-egy egyértelmű link vagy gomb, egyetlen fő cselekvésre hívással. A hangnem legyen olyan, ahogy egy ismerősnek írnék, ne reklámszöveg. Számot, eredményt, vásárlói véleményt csak akkor írj, ha én megadtam. Összesen legfeljebb 250 szó.
+  - phase: "Tárgysor"
+    title: "Tárgysor és előnézeti szöveg"
+    prompt: |
+      Írj öt tárgysort ehhez a levélhez, mindegyik más megközelítéssel (kíváncsiság, konkrét haszon, hír, kérdés, személyes hang), legfeljebb 50 karakterben. Mindegyikhez írj egy előnézeti szöveget is (ez látszik a tárgy mellett a postafiókban), amely kiegészíti a tárgyat, nem ismétli. Kerüld a csupa nagybetűt, a sok felkiáltójelet és a megtévesztő „Re:” vagy „Utolsó esély” típusú tárgyat, ha nem igaz. Jelöld meg azt a kettőt, amelyet A/B tesztre javasolsz.
+  - phase: "Ellenőrzés"
+    title: "Kiküldés előtt"
+    prompt: |
+      Nézd át a kész levelet úgy, mint egy szigorú szerkesztő. Ellenőrizd: van-e elírás, működik-e minden hivatkozás leírása (a linkeket én kattintom végig), egyértelmű-e a fő cselekvésre hívás, olvasható-e telefonon, és benne van-e a leiratkozás lehetősége. Nézd meg azt is, nincs-e olyan állítás, amelyet nem tudok alátámasztani. Az eredményt egy pipálható listában add meg, a javasolt javításokkal.
+  - phase: "Kiértékelés"
+    title: "Mit tanultunk ebből a levélből?"
+    prompt: |
+      Kiküldés után bemásolom a hírlevelező rendszer adatait (megnyitás, kattintás, leiratkozás, melyik link hány kattintást kapott), és ha volt, az A/B teszt eredményét. Értelmezd őket röviden: mi működött, mi nem. Vesd össze az előző hónappal, ha megadtam. Kis mintánál jelezd, hogy az eltérés lehet véletlen is. A végén adj három konkrét javaslatot a következő hírlevélhez, és vedd elő a „következő hónapra” listát.

@@ -1,0 +1,69 @@
+title: "Iskolaválasztás súlyozott szempontokkal"
+summary: "Több iskola közül választanál a gyerekednek? Kérdéseket ad a nyílt napra, pontozza a jelölteket a ti szempontjaitok szerint, és megmutatja, mennyire szoros."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [iskola, szülőknek, döntés]
+published: "2026-11-23"
+published_at: '2026-11-23T21:15:00'
+updated: "2026-11-23"
+tested: []
+prompt: |
+  Iskolát választunk a gyerekemnek, és több lehetőség közül kell döntenünk. Segíts átláthatóan összevetni őket.
+
+  Milyen iskoláról van szó (általános, középiskola), és milyen a gyerek (érdeklődés, erősségek, ami nehezen megy neki): [GYEREK]
+  A szóba jöhető iskolák, és amit eddig tudunk róluk (távolság, profil, osztálylétszám, délutáni program, benyomások a nyílt napról): [ISKOLÁK]
+  Mi a legfontosabb nekünk, és mi kevésbé: [SZEMPONTOK]
+  Mit mondott a gyerek, melyik tetszett neki és miért: [GYEREK VÉLEMÉNYE]
+
+  Kérem:
+  1. Ha még nem voltunk mindenhol nyílt napon, adj tíz kérdést, amit érdemes feltenni, a mi szempontjainkra szabva.
+  2. Alakítsd át a szempontjainkat 4-6 súlyozott szemponttá (a súlyok összege 100%).
+  3. Pontozd az iskolákat 1-től 5-ig minden szempont szerint, kizárólag abból, amit leírtam. Ahol nincs adat, ne pontozz, hanem írd oda, mit kell kideríteni.
+  4. Számold ki a súlyozott összpontszámot, és mutasd meg a számítást.
+  5. Írd le, mennyire szoros az eredmény, és melyik szempont súlyának megváltozása fordítaná meg a sorrendet.
+
+  Iskoláról semmit ne állíts, amit nem én írtam (rangsor, felvételi pontszám, hírnév). A felvételi és beiratkozási határidőket ne te add meg, hanem jelezd, hogy a hivatalos oldalon és az iskolánál ellenőrizzük.
+example_input:
+  - field: GYEREK
+    value: "Általános iskola első osztály. Lili hatéves, élénk, sokat kérdez, szeret rajzolni, de nehezen ül egy helyben sokáig."
+  - field: ISKOLÁK
+    value: "A iskola: 5 perc gyalog, rendes délutáni napközi, nagy osztályok (28 fő), emelt angol. B iskola: 15 perc autóval, nagyon jó délutáni program szakkörökkel, 24 fős osztályok, kedves tanító a nyílt napon. C iskola: 25 perc tömegközlekedéssel, 20 fős osztályok, nagyon nyugodt hangulat, emelt angol és rajz szakkör."
+  - field: SZEMPONTOK
+    value: "Fontos, hogy közel legyen, mert dolgozunk, a délutáni program, és hogy ne vesszen el egy nagy osztályban. Az angol jó, de nem elsődleges."
+  - field: GYEREK VÉLEMÉNYE
+    value: "A B iskolában volt a legboldogabb, ott festhetett. A C-ben unatkozott."
+example_tool: Claude
+example_output: |
+  *A példa kitalált iskolákkal készült.*
+
+  **1. Kérdések a nyílt napra** (ahol még nem voltatok)
+  Hány gyerek lesz egy osztályban szeptemberben? Mozgásos szünetek vannak-e az órák között? Mit csinálnak délután 4 és 5 között? Hogyan kezelik az élénkebb gyerekeket? Ki lesz a tanító, és meddig marad az osztállyal? ...
+
+  **2-4. Súlyozott összevetés**
+
+  | Szempont | Súly | A | B | C |
+  |---|---|---|---|---|
+  | Távolság, napi út | 25% | 5 | 3 | 2 |
+  | Délutáni program | 20% | 3 | 5 | 4 |
+  | Osztálylétszám, figyelem | 20% | 3 | 4 | 5 |
+  | Angol és szakkörök | 15% | 4 | 3 | 5 |
+  | Lili benyomása | 20% | 4 | 5 | 3 |
+  | **Összesen** | 100% | **3,85** | **4,00** | **3,65** |
+
+  Számítás, például B: 3×0,25 + 5×0,2 + 4×0,2 + 3×0,15 + 5×0,2 = 0,75 + 1,00 + 0,80 + 0,45 + 1,00 = 4,00
+
+  **5. Mennyire szoros?**
+  Nagyon. A és B között 0,15 pont a különbség. Ha a távolság súlyát 25%-ról 35%-ra emelitek (a többi arányosan csökken), az A iskola kerül előre. A döntés tehát valójában azon múlik, mennyit ér nektek a napi 15 perc autózás a jobb délutáni programért és Lili lelkesedéséért.
+
+  *A beiratkozás időpontját és a körzeti iskola szabályait a hivatalos oldalon és az iskolánál ellenőrizzétek.*
+why: |
+  Az iskolaválasztásnál könnyű egyetlen benyomás alapján dönteni, vagy olyan szemponton rágódni, ami valójában kevésbé fontos. A súlyozott pontozás kimondatja, mi számít igazán, a szorosság vizsgálata pedig megmutatja, hol van a valódi döntés. A kitalált adatok tilalma azért kell, mert a modellek szívesen írnak hírnevet vagy rangsort olyan iskolához is, amelyről semmit nem tudnak.
+pitfalls:
+  - "A pontszám segít gondolkodni, de nem dönt helyettetek. Ha a számítás mást mond, mint a megérzésetek, beszéljétek meg, miért."
+  - "A gyerek nevét és az iskolák valódi nevét nem muszáj beírni, betűjelekkel is működik."
+  - "Ellenőrizd a számítást: a modell a szorzásban is tévedhet."
+follow_ups:
+  - "Számold újra úgy, hogy a távolság 35%-ot ér."
+  - "Írj egy rövid e-mailt a B iskolának, amelyben a délutáni programról érdeklődöm."
+core_fields: ["ISKOLÁK", "SZEMPONTOK"]
