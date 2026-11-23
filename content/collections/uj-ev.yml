@@ -1,0 +1,28 @@
+title: "Újévi AI promptok: fogadalom, visszatekintés, pénzügyek, karrier"
+h1: "Új év AI-jal"
+short: "Újévre"
+seo_title: "Újévi AI promptok: fogadalom, terv, költségvetés"
+description: "Fogadalomból megvalósítható terv, éves visszatekintés, havi költségvetés, előfizetések átnézése, karrierlépés: kitölthető AI promptok januárra, magyarul."
+order: 30
+updated: "2026-11-23"
+prompts: [ujevi-fogadalombol-megvalosithato-terv, eves-visszatekintes, ujevi-koszonto-uzenetek, szilveszteri-buli-programterve, havi-koltsegvetes-atnezese, elofizetesek-atnezese-es-lemondasa, otthoni-iratok-rendszerezese, lakas-szelektalasa-szobankent, heti-menu-es-bevasarlolista, edzesterv-kezdoknek, karriervaltas-atviheto-keszsegek, oneletrajz-allashirdetesre-szabva, fizetesemeles-kerese, onertekeles-megirasa, negyedeves-celok-okr, eves-marketingterv-kisvallalkozasnak]
+intro: |
+  Január az a hónap, amikor mindenki újrakezd valamit, és február közepére a legtöbben fel is adják. Ritkán az akarattal van baj: a fogadalom túl nagy, túl homályos, és nincs mögötte terv. Az AI ebben jó társ, mert segít a „idén rendet rakok” típusú szándékból kicsi, ellenőrizhető lépéseket csinálni.
+
+  ## Mire használhatod januárban?
+
+  - **Fogadalom és visszatekintés:** mi ment jól tavaly, mi nem, és egy fogadalomból heti szintű, betartható terv.
+  - **Pénz és háztartás:** a havi költségvetés átnézése, a fölösleges előfizetések kiszűrése, az otthoni papírok rendbetétele.
+  - **Rend és egészség:** szobánkénti szelektálás, heti menü bevásárlólistával, kezdő edzésterv.
+  - **Karrier:** önéletrajz frissítése egy konkrét álláshoz, fizetésemelés kérése, önértékelés az éves beszélgetésre.
+  - **Vállalkozás és csapat:** negyedéves célok és éves marketingterv.
+outro: |
+  ## Hogy ne álljon meg február közepén
+
+  Az újévi terv akkor marad életben, ha kicsi és mérhető. A [fogadalomból megvalósítható terv](/promptok/ujevi-fogadalombol-megvalosithato-terv/) prompt ezért heti lépésekre bont, és előre megkérdezi, mi szokott közbejönni. Hosszabb célokhoz (vizsga, karrierváltás, nagyobb projekt) a [munkafolyamatok](/munkafolyamatok/) adnak lépésről lépésre vezetett utat.
+
+  ## Mire figyelj?
+
+  - **Pénzügyi kérdés:** a költségvetési promptok rendszerezni segítenek, de nem pénzügyi tanácsadás. Hitelről, befektetésről szakemberrel dönts.
+  - **Egészség:** az edzéstervhez add meg, ha van egészségügyi korlátod, és ha bizonytalan vagy, kérdezd meg az orvosodat.
+  - **Személyes adatok:** bankszámlaszámot, jelszót, pontos jövedelmet nem kell beírnod. A kerekített összegek is elegendőek.

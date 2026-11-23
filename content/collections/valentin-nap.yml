@@ -1,0 +1,27 @@
+title: "Valentin-napi AI promptok: üzenet, ajándék, vers, program"
+h1: "Valentin-nap AI-jal"
+short: "Valentin-napra"
+seo_title: "Valentin-napi AI promptok: üzenet, ajándék, vers"
+description: "Személyes szerelmes üzenet, ajándékötlet keretből, vers vagy dal a párodnak, közös program: kitölthető AI promptok Valentin-napra, magyarul."
+order: 31
+updated: "2026-11-23"
+prompts: [szerelmes-uzenet-a-paromnak, ajandekotletek-szemelyre-szabva, szemelyre-szolo-vers, szemelyes-dal-ajandekba, hetvegi-program-keretbol, recept-abbol-ami-otthon-van, portre-kitalalt-szemelyrol, nehez-beszelgetes-elokeszitese, kozos-haztartas-koltsegmegosztasa]
+intro: |
+  Valentin-napon a legtöbben két dolgon akadnak el: mit adjanak, és mit írjanak. Az AI mindkettőben segít, de csak akkor lesz belőle személyes ajándék, ha te adod hozzá a közös emlékeket. Az alábbi promptok ezért mind konkrét részleteket kérnek: mi az, amit csak ti ketten tudtok.
+
+  ## Mire használhatod?
+
+  - **Üzenet:** szerelmes üzenet vagy levél, amelyben egy valódi közös emlék szerepel, nem képeslapszöveg.
+  - **Ajándék:** ötletlista a keretedhez és a párod érdeklődéséhez, a szokásos virág-csoki páros helyett vagy mellé.
+  - **Vers és dal:** saját vers, vagy egy személyes dal, amelyet a Sunóval meg is zenésíthetsz.
+  - **Program:** közös este vagy hétvége a keretetekhez igazítva, otthoni vacsora abból, ami a hűtőben van.
+  - **Ami nem romantikus, de fontos:** egy nehéz beszélgetés előkészítése, vagy a közös kiadások igazságos megosztása.
+outro: |
+  ## Hogy tényleg személyes legyen
+
+  Egy AI-jal írt üzenetből akkor lesz igazi ajándék, ha a végén átírod a saját szavaidra. Hagyd meg, ami tetszik, húzd ki, ami nem rád vall, és tegyél bele egy mondatot, amit csak te mondanál. Ha dalt készítenél, a [személyes dal ajándékba](/promptok/szemelyes-dal-ajandekba/) prompt után a [dal készítése Sunóval](/munkafolyamatok/dal-keszitese-sunoval/) munkafolyamat vezet végig.
+
+  ## Mire figyelj?
+
+  - **Más ember adatai:** a párod nevét, születésnapját nem kell beírnod; egy becenév és pár közös emlék elég.
+  - **Képek:** valódi emberről, a párodról se készíts képet a beleegyezése nélkül. Kitalált szereplős vagy illusztrált képeslaphoz használd a [portré kitalált személyről](/promptok/portre-kitalalt-szemelyrol/) promptot.
