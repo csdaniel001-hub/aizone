@@ -9,3 +9,5 @@ intro: |
   Az alábbi promptok mind működnek a Google Geminiben. A promptoldalon a **Megnyitás: Gemini** gomb a vágólapra másolja a kitöltött szöveget, és megnyitja a Geminit; ott csak be kell illesztened.
 
   Ha Google-fiókodban lévő dokumentummal vagy táblázattal dolgozol, hivatkozz rá a beszélgetésben, vagy töltsd fel fájlként, és a prompt megfelelő mezőjébe írd be, hogy a csatolt anyagot használja.
+
+  Most ismerkedsz vele? A [Gemini használata](/utmutatok/gemini-hasznalata/) útmutató végigvisz a csomagokon, a fontos beállításokon és az első feladatokon.

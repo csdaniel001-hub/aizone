@@ -9,16 +9,16 @@ export default [
     short: 'Az első beszélgetéstől a jó promptig: ezzel kezdd, ha most ismerkedsz az AI-jal.',
     page: true,
     seoTitle: 'Promptírás és AI-alapok: útmutatók kezdőknek',
-    description: 'Hogyan kérdezz jól egy AI-t? Hat magyar útmutató sorrendben: az első beszélgetéstől a jó prompton és a gyakori hibákon át a megfelelő AI kiválasztásáig.',
+    description: 'Hogyan kérdezz jól egy AI-t? Tizenegy magyar útmutató: az első beszélgetés, a ChatGPT, Gemini, Claude, Copilot és Midjourney használata, a jó prompt és a gyakori hibák.',
     intro: `A legtöbb csalódás az AI-jal nem a gépen múlik, hanem a kérdésen. Ugyanaz a chat egy homályos kérésre általános, semmitmondó választ ad, egy jól megírt promptra viszont használható, a te helyzetedre szabott eredményt.
 
-Ez az útvonal hat útmutatóból áll, és érdemes sorrendben végigmenni rajta. Az első a teljesen kezdőknek szól, a többi lépésenként építi fel, hogyan írj jó promptot, mit tegyél, ha az első válasz nem jó, és hogyan válaszd ki a feladatodhoz illő AI-t. Mindegyik végén kipróbálható promptokat találsz.`,
+Ez az útvonal tizenegy útmutatóból áll. Az első a teljesen kezdőknek szól, utána öt rövid útmutató mutatja be a legismertebb eszközöket (ChatGPT, Gemini, Claude, Copilot, Midjourney): csomagok, fontos beállítások, első feladatok. A többi lépésenként építi fel, hogyan írj jó promptot, mit tegyél, ha az első válasz nem jó, és hogyan válaszd ki a feladatodhoz illő AI-t. Mindegyik végén kipróbálható promptokat találsz.`,
     faq: [
       { q: 'Mi az a prompt?', a: 'A prompt az a szöveg, amit az AI-nak írsz: a kérdés vagy a feladat leírása. Minél pontosabban írod le, mit szeretnél, kinek szól és milyen formában kéred, annál jobb választ kapsz.' },
       { q: 'Kell programozni tudni a promptíráshoz?', a: 'Nem. A promptot hétköznapi magyar mondatokkal írod. A jó prompt nem technikai tudáson múlik, hanem azon, hogy mennyire pontosan írod le a helyzetedet és a célodat.' },
       { q: 'Melyik útmutatóval kezdjem?', a: 'Ha még sosem használtál AI-chatet, a gyorstalpalóval. Ha már próbáltad, de nem voltál elégedett az eredménnyel, a jó prompt hat eleméről szóló útmutatóval.' },
     ],
-    guides: ['ai-gyorstalpalo-kezdoknek', 'jo-prompt-irasa', 'gyakori-prompthibak', 'ha-az-elso-valasz-nem-jo', 'magyarul-vagy-angolul', 'melyik-ai-t-valasszam'],
+    guides: ['ai-gyorstalpalo-kezdoknek', 'chatgpt-hasznalata', 'gemini-hasznalata', 'claude-hasznalata', 'copilot-hasznalata', 'midjourney-hasznalata', 'jo-prompt-irasa', 'gyakori-prompthibak', 'ha-az-elso-valasz-nem-jo', 'magyarul-vagy-angolul', 'melyik-ai-t-valasszam'],
   },
   {
     slug: 'megbizhatosag',
