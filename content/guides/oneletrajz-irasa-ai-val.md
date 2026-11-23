@@ -3,8 +3,8 @@ title: "Önéletrajz írása AI-jal, lépésről lépésre"
 seo_title: "Önéletrajz írása AI-jal: lépésről lépésre"
 summary: "Hogyan írass önéletrajzot AI-jal úgy, hogy igaz maradjon, rád hasonlítson, és az adott állásra szóljon? Öt lépés, a tipikus hibákkal."
 date: "2026-11-15"
-updated: "2026-11-15"
-minutes: 3
+updated: "2026-11-23"
+minutes: 6
 order: 9
 related: [oneletrajz-nullarol, oneletrajz-allashirdetesre-szabva, allashirdetes-elemzese]
 ---
@@ -36,6 +36,25 @@ Ez a legfontosabb különbség egy átlagos és egy jó önéletrajz között.
 | Közösségi média kezelése | Heti négy poszttal egy év alatt megduplázta a követők számát |
 
 Kérd meg a modellt, hogy minden pontot igével kezdjen, és az eredményt mutassa meg.
+
+### Egy kidolgozott példa
+
+Egy kitalált pályázó, Péter, ügyfélszolgálatról jelentkezne belső értékesítői állásra. A nyersanyaga ennyi volt:
+
+> „Telefonos ügyfélszolgálat, 3 év, internetszolgáltató. Hibabejelentések, panaszok, csomagváltások. Betanítottam az újakat. A csomagváltásokból sokszor drágább csomag lett. Csapatvezető-helyettes voltam fél évig.”
+
+Ezt kérte:
+
+> „Ebből a nyersanyagból írj önéletrajzpontokat. Előbb tegyél fel legfeljebb öt kérdést a hiányzó számokról és eredményekről. Utána minden pont igével kezdődjön, és csak olyat írj, ami a válaszaimból következik. Ahol becslés van, jelöld.”
+
+A modell visszakérdezett: hány hívás volt naponta, hány új kollégát tanított be, milyen arányban lett a csomagváltásból drágább csomag, mit csinált csapatvezető-helyettesként. Péter válaszai után ezt kapta:
+
+- Napi átlagosan 60 ügyfélhívást kezelt hibabejelentés, panasz és csomagváltás ügyében.
+- A csomagváltási kérések nagyjából harmadát magasabb díjcsomag eladásával zárta (becslés a havi kimutatások alapján).
+- Betanított 12 új munkatársat, és összeállította a csapat panaszkezelési jegyzetét.
+- Hat hónapig csapatvezető-helyettesként beosztást készített és kezelte az eszkalált ügyeket.
+
+A második pont a legfontosabb: értékesítői álláshoz ez a valódi bizonyíték, és az első változatban még szóba sem került. A „becslés” jelölést a beküldés előtt kivette, mert a kimutatásokból utánanézett a pontos számnak.
 
 ## 4. lépés: igazítsd az álláshoz
 

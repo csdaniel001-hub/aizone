@@ -3,8 +3,8 @@ title: "Mit ne írj be egy AI-chatbe? Adatvédelem a gyakorlatban"
 seo_title: "Mit ne írj be az AI-ba? Adatvédelmi útmutató"
 summary: "Jelszó, ügyféladat, lelet, szerződés: mi az, amit jobb kihagyni az AI-nak írt kérésből, és hogyan kérhetsz segítséget érzékeny adatok nélkül?"
 date: "2026-11-15"
-updated: "2026-11-15"
-minutes: 3
+updated: "2026-11-23"
+minutes: 5
 order: 6
 related: [hivatalos-level-kozertheten, sajat-szoveg-javitasa, havi-koltsegvetes-atnezese]
 ---
@@ -22,9 +22,9 @@ Jó ökölszabály: **csak azt írd be, amit egy külső tanácsadónak is elkü
 ## Amit csak megfontolva
 
 - **Egészségügyi adatok.** Egy lelet értelmezéséhez nincs szükség a nevedre és a születési dátumodra. Takard ki, mielőtt feltöltöd.
-- **Pénzügyi helyzet.** A költségvetésedhez elég az összegek nagyságrendje; a számlaszám és a bank neve nem kell.
+- **Pénzügyi helyzet.** A költségvetésedhez elég az összegek nagyságrendje, a számlaszám és a bank neve nem kell.
 - **Céges dokumentumok.** Nézd meg, mit enged a munkahelyed. Sok cégnek van szabályzata arról, melyik eszköz használható és mire.
-- **Gyerekekről szóló adatok és fotók.** A keresztnév és az életkor elég egy meséhez; teljes név, iskola, lakhely ne kerüljön be.
+- **Gyerekekről szóló adatok és fotók.** A keresztnév és az életkor elég egy meséhez, a teljes név,, iskola, lakhely ne kerüljön be.
 
 ## Hogyan kérj segítséget érzékeny adatok nélkül?
 
@@ -36,6 +36,22 @@ A legtöbb feladathoz nem a konkrét adat kell, hanem a helyzet szerkezete. Hár
 
 **Általánosítás.** Pontos összeg helyett nagyságrend, konkrét cégnév helyett „egy 40 fős logisztikai cég”. A válasz minősége ettől alig romlik.
 
+### Egy példa: panaszlevél kitakarva
+
+Ezt szeretnéd megválaszolni:
+
+> „Tisztelt Uraim! Nagy Gábor vagyok, ügyfélszámom 4471-2209. A március 3-án a Rákóczi út 12. alá kiszállított hűtő sérülten érkezett, a futár, Tóth Ádám nem várta meg, hogy megnézzem. Kérem a cseréjét. Tel.: +36 30 123 4567”
+
+Így másold be:
+
+> „[ÜGYFÉL] vagyok, ügyfélszámom [ÜGYFÉLSZÁM]. A [DÁTUM]-án a [CÍM] alá kiszállított hűtő sérülten érkezett, a futár nem várta meg, hogy megnézzem. Kérem a cseréjét.”
+
+És kérd így:
+
+> „Írj udvarias válaszlevelet erre a panaszra egy háztartásigép-webshop nevében. Kérjünk elnézést, kérjünk fotót a sérülésről, és ajánljuk fel a cserét a fotó beérkezése után 5 munkanapon belül. A szögletes zárójeles helyeket hagyd meg, azokat én töltöm ki.”
+
+A válasz ugyanolyan jó lesz, mintha a valódi adatokat írtad volna be, és a futár neve, a telefonszám meg a lakcím nem került a chatbe.
+
 ## Nézd meg a beállításokat
 
 A nagy szolgáltatóknál többnyire te döntheted el néhány dologról:
@@ -44,7 +60,7 @@ A nagy szolgáltatóknál többnyire te döntheted el néhány dologról:
 - megőrzik-e az előzményeket;
 - emlékezzen-e a chat rád a beszélgetések között.
 
-Ezek a lehetőségek szolgáltatónként és előfizetésenként eltérnek, és időről időre változnak, ezért érdemes a saját fiókod adatvédelmi beállításaiban megnézni, mi az alapértelmezés. Az üzleti előfizetések jellemzően szigorúbb adatkezelést ígérnek, mint az ingyenes változatok; ezt a szerződésben vagy a szolgáltató leírásában ellenőrizd.
+Ezek a lehetőségek szolgáltatónként és előfizetésenként eltérnek, és időről időre változnak, ezért érdemes a saját fiókod adatvédelmi beállításaiban megnézni, mi az alapértelmezés. Az üzleti előfizetések jellemzően szigorúbb adatkezelést ígérnek, mint az ingyenes változatok, ezt a szerződésben vagy a szolgáltató leírásában ellenőrizd.
 
 ## Ha céges adatokkal dolgozol
 

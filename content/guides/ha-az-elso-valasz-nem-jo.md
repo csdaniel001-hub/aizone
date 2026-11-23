@@ -3,8 +3,8 @@ title: "Nem jó az AI első válasza? Így kérj jobbat"
 seo_title: "Nem jó az AI válasza? 7 javító kérés"
 summary: "Az első válasz ritkán a legjobb. Hét rövid visszakérdezés, amellyel újrakezdés nélkül pontosabb, rövidebb vagy használhatóbb választ kapsz."
 date: "2026-11-16"
-updated: "2026-11-16"
-minutes: 4
+updated: "2026-11-23"
+minutes: 6
 order: 12
 related: [kenyes-email-megirasa, panaszlevel-szolgaltatonak, hosszu-dokumentum-osszefoglalasa]
 ---
@@ -14,7 +14,7 @@ Ebben az útmutatóban hét rövid visszakérdezést találsz. Egyikhez sem kell
 
 ## 1. Mondd meg, mi a baj vele
 
-A „nem jó, írd újra" a leggyengébb kérés, mert a modell nem tudja, min változtasson, és találgatni fog. Nevezd meg a hibát: „Túl hivatalos.” „Túl hosszú.” „A második bekezdés nem igaz rám, mert nem vagyok vállalkozó.” Minél pontosabb a kifogás, annál pontosabb a javítás.
+A „nem jó, írd újra” a leggyengébb kérés, mert a modell nem tudja, min változtasson, és találgatni fog. Nevezd meg a hibát: „Túl hivatalos.” „Túl hosszú.” „A második bekezdés nem igaz rám, mert nem vagyok vállalkozó.” Minél pontosabb a kifogás, annál pontosabb a javítás.
 
 ## 2. Kérj változatokat, ne egyetlen megoldást
 
@@ -30,7 +30,7 @@ Ez az egyik leghasznosabb mondat: „Mielőtt válaszolsz, tegyél fel három k�
 
 ## 5. Adj példát arra, amit szeretnél
 
-Ha van egy korábbi leveled, posztod vagy szöveged, amely tetszik, másold be: „Ilyen stílusban írd meg.” Egy példa többet mond, mint tíz jelző. Csak olyat másolj be, amelyben nincs személyes vagy bizalmas adat; erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól részletesen.
+Ha van egy korábbi leveled, posztod vagy szöveged, amely tetszik, másold be: „Ilyen stílusban írd meg.” Egy példa többet mond, mint tíz jelző. Csak olyat másolj be, amelyben nincs személyes vagy bizalmas adat. Erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató szól részletesen.
 
 ## 6. Kérd, hogy ellenőrizze saját magát
 
@@ -39,6 +39,30 @@ Ha van egy korábbi leveled, posztod vagy szöveged, amely tetszik, másold be: 
 ## 7. Tudd, mikor érdemes újrakezdeni
 
 Ha a beszélgetés hosszúra nyúlt, és a modell elkezdi összekeverni a korábbi változatokat, nyiss újat. Előtte kérd meg: „Foglald össze egyetlen kérésben, amit eddig kértem, a végső feltételekkel együtt.” Ezt az összefoglalót másold be az új beszélgetés elejére, és tiszta lappal indulsz.
+
+## Egy beszélgetés három körben
+
+Így néz ki a gyakorlatban, ha az első válasz nem jó. A feladat: lemondani egy edzőtermi bérletet.
+
+**1. kör, a kérés:**
+
+> „Írj levelet, hogy lemondom az edzőtermi bérletemet.”
+
+A válasz hosszú, hivatalos, és olyan indoklást ír bele („egészségügyi okokból”), amit nem kértél.
+
+**2. kör, a hiba megnevezése (1. módszer):**
+
+> „Túl hosszú és túl hivatalos. Indoklás ne legyen benne, mert nem tartozik rájuk. A szerződésem szerint 30 napos a felmondási idő, ezt írd bele, és kérj írásos visszaigazolást.”
+
+A válasz már jó, de nem tudod, melyik hangnem illik hozzá.
+
+**3. kör, változatok (2. módszer) és önellenőrzés (6. módszer):**
+
+> „Írd meg két változatban: egy nagyon rövidet és egy kicsit barátságosabbat. Utána mondd meg, mit kell még ellenőriznem a szerződésemben, mielőtt elküldöm.”
+
+Az utolsó kérdésre a modell jellemzően a felmondás formáját (e-mail, levél, személyesen), a határidő számítását és az ügyfélszámot emeli ki. Ezeket a saját szerződésedben nézd meg, mert a modell nem ismeri.
+
+Három rövid üzenet, és a végén olyan levelet kapsz, amit tényleg el tudsz küldeni.
 
 ## Mi a közös ezekben?
 
