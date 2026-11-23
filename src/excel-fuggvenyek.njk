@@ -1,0 +1,69 @@
+---
+layout: base.njk
+permalink: /excel-fuggvenyek/
+pageType: page
+title: "Excel függvények magyarul és angolul, képletfordító"
+description: "Melyik Excel-függvény mi magyarul? FKERES = VLOOKUP, DARABTELI = COUNTIF: kereshető lista 360 függvénnyel, és képletfordító angol és magyar Excel között."
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'Eszközök', url: '/eszkoztar/' }, { name: 'Excel függvények magyarul', url: '/excel-fuggvenyek/' }], site.url) }}
+<h1>Excel függvények magyarul és angolul</h1>
+<p class="lead">Az AI, a fórumok és a legtöbb videó angol függvénynevekkel ír, a magyar Excel viszont magyarul várja őket: VLOOKUP helyett FKERES, COUNTIF helyett DARABTELI, vessző helyett pontosvessző. Itt egy teljes képletet is lefordíthatsz egy lépésben, vagy kikeresheted egy-egy függvény párját. Minden a böngésződben fut.</p>
+
+<div class="xf" data-xf>
+  <section class="xf-tr" aria-labelledby="xf-tr-h">
+    <h2 id="xf-tr-h">Képletfordító</h2>
+    <div class="ch-chips xf-dir" role="group" aria-label="Fordítás iránya">
+      <button type="button" aria-pressed="true" data-xf-dir="en">Angolból magyarra</button>
+      <button type="button" aria-pressed="false" data-xf-dir="hu">Magyarból angolra</button>
+    </div>
+    <div class="xf-cols">
+      <label class="xf-col"><span class="cl-label" data-xf-inlabel>Angol képlet</span>
+        <textarea class="cl-area xf-area" data-xf-in spellcheck="false" placeholder='=IFERROR(VLOOKUP(A2,Prices!A:C,3,FALSE),"no price")'></textarea></label>
+      <div class="xf-col"><span class="cl-label" data-xf-outlabel>Magyar képlet</span>
+        <pre class="cl-area xf-area xf-out" data-xf-out aria-live="polite"></pre></div>
+    </div>
+    <div class="ch-actions"><button type="button" class="btn btn--primary" data-xf-copy>Másolás</button><button type="button" class="mod" data-xf-sample>Példa</button><span class="cl-note" data-xf-note></span></div>
+    <p class="xf-hint">A fordító a függvényneveket, az IGAZ/HAMIS értéket, az argumentumok közti vesszőt (magyarul pontosvessző) és a tizedesjelet cseréli. Az idézőjelek közti szöveghez és a lapnevekhez nem nyúl. Az ismeretlen függvényneveket kiemeli, ezeket nézd át kézzel.</p>
+  </section>
+
+  <section class="xf-list" aria-labelledby="xf-list-h">
+    <h2 id="xf-list-h">Függvénykereső</h2>
+    <div class="pp-bar">
+      <label class="pp-search"><span class="sr-only">Keresés magyar vagy angol név, illetve leírás szerint</span><input type="search" placeholder="Pl. FKERES, COUNTIF, dátum, kerekít" data-xf-q></label>
+      <div class="ch-chips xf-cats" role="group" aria-label="Kategória">
+        <button type="button" aria-pressed="true" data-xf-cat="pop">Leggyakoribbak</button>
+        <button type="button" aria-pressed="false" data-xf-cat="">Mind <span>{{ excelfv.length }}</span></button>
+        {% set cats = ['Keresés és hivatkozás','Logikai','Szöveg','Dátum és idő','Matematika','Statisztika','Információs','Pénzügyi'] %}
+        {% for c in cats %}<button type="button" aria-pressed="false" data-xf-cat="{{ c }}">{{ c }}</button>{% endfor %}
+      </div>
+      <p class="pp-count" aria-live="polite" data-xf-count></p>
+    </div>
+    <div class="xf-tablewrap">
+    <table class="xf-table">
+      <thead><tr><th scope="col">Magyarul</th><th scope="col">Angolul</th><th scope="col">Mire jó?</th></tr></thead>
+      <tbody>
+      {% for f in excelfv %}<tr data-xf-row data-cat="{{ f.cat }}"{% if f.pop %} data-pop="1"{% endif %}><td><b>{{ f.hu }}</b>{% if f.ver %} <small>{{ f.ver }}</small>{% endif %}</td><td>{{ f.en }}</td><td>{% if f.d %}{{ f.d }} {% endif %}<span class="xf-cat">{{ f.cat }}</span>{% if f.slug %} <a href="https://support.microsoft.com/hu-hu/Excel/{{ f.slug }}" target="_blank" rel="noopener">Súgó</a>{% endif %}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="pp-empty" data-xf-empty hidden>Nincs találat. Próbáld angol vagy magyar névvel, vagy válaszd a Mind szűrőt.</p>
+  </section>
+  <script type="application/json" data-xf-map>{{ excelfv | jsonScript | safe }}</script>
+</div>
+
+<section class="section prose">
+  <h2>Mire figyelj a magyar Excelben?</h2>
+  <ul>
+    <li><strong>Pontosvessző a vessző helyett.</strong> A magyar Excel az argumentumokat pontosvesszővel választja el: <code>=HA(A2&gt;10;"sok";"kevés")</code>. Ha egy angol képletet vesszőkkel illesztesz be, hibát kapsz.</li>
+    <li><strong>Tizedesvessző.</strong> Magyar beállításnál a tizedesjel vessző: <code>0,5</code>, nem <code>0.5</code>.</li>
+    <li><strong>IGAZ és HAMIS.</strong> A TRUE és FALSE helyett ezt írd, például az FKERES pontos egyezésénél: <code>=FKERES(A2;B:C;2;HAMIS)</code>.</li>
+    <li><strong>A hibaüzenetek is magyarul jelennek meg:</strong> #HIÁNYZIK (#N/A), #ÉRTÉK! (#VALUE!), #HIV! (#REF!), #NÉV? (#NAME?), #ZÉRÓOSZTÓ! (#DIV/0!). A #NÉV? hiba szinte mindig angol függvénynévre utal.</li>
+  </ul>
+  <h2>Képletet kérnél az AI-tól?</h2>
+  <p>Mondd meg neki, hogy magyar Excelt használsz, és pontosvesszős, magyar függvénynevekkel kéred a képletet. Ha mégis angolul kapod, illeszd be a fenti fordítóba. A jó képletkérés lépéseit az <a href="/utmutatok/excel-keplet-kerese-ai-tol/">Excel-képlet kérése AI-tól</a> útmutató mutatja meg, kész promptot pedig a <a href="/promptok/excel-keplet-magyar-excelre/">képlet magyar Excelre</a> oldalon találsz.</p>
+  <p>A függvénynevek forrása a Microsoft magyar súgója. Az újabb dinamikus tömbfüggvények egy részének magyar nevét a Microsoft dokumentációja sem adja meg egyértelműen; ezeket inkább kihagytuk, mint hogy rossz nevet mutassunk.</p>
+</section>
+{{ ui.kitfaq(kits, page.url) }}
+<script src="/assets/excelfv.js?v={{ site.buildDate | default('1') }}" defer></script>

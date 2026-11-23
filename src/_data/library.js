@@ -220,7 +220,12 @@ export default function () {
     .map((c) => ({ ...c, url: `/gyujtemenyek/${c.slug}/`, introHtml: md.render(c.intro || ''), outroHtml: md.render(c.outro || ''), items: (c.prompts || []).map((s) => bySlug[s]).filter(Boolean) }))
     .filter((c) => c.items.length);
   // Glossary: one page of short definitions.
-  const glossary = (loadFile('glossary.yml').terms || []).map((g) => ({ ...g, html: md.render(g.def || '') })).sort((x, y) => x.term.localeCompare(y.term, 'hu'));
+  // Each term may have its own longer page: content/fogalmak/<id>.md (frontmatter: seo_title, summary).
+  const termDocs = Object.fromEntries(loadDir('fogalmak').map((d) => [d.slug, d]));
+  const glossary = (loadFile('glossary.yml').terms || []).map((g) => {
+    const d = termDocs[g.id];
+    return { ...g, html: md.render(g.def || ''), page: d ? { ...d, html: md.render(d.body || ''), url: `/ai-szotar/${g.id}/` } : null };
+  }).sort((x, y) => x.term.localeCompare(y.term, 'hu'));
 
   for (const p of prompts) p.guides = guides.filter((g) => (g.related || []).includes(p.slug));
 
@@ -259,6 +264,7 @@ export default function () {
       return out;
     })(),
     glossary,
+    glossaryPages: glossary.filter((g) => g.page),
     // Small lookup used by the "saved prompts" list in the right rail.
     promptIndex: prompts.map((p) => ({ s: p.slug, t: p.title, u: p.url, c: p.cat.title, x: fold(`${p.title} ${p.cat.title} ${(p.tags || []).join(' ')}`) })),
   };

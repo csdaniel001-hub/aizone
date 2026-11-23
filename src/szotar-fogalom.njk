@@ -1,0 +1,26 @@
+---
+layout: base.njk
+pageType: page
+ogType: article
+pagination:
+  data: library.glossaryPages
+  size: 1
+  alias: g
+permalink: "{{ g.page.url }}"
+---
+{% import "ui.njk" as ui %}
+{{ ui.crumbs([{ name: 'AI-szótár', url: '/ai-szotar/' }, { name: g.term, url: g.page.url }], site.url) }}
+<article>
+  <header class="art-head">
+  <h1>{{ g.term }}{% if g.en and g.en | lower != g.term | lower %} <span class="term-en">({{ g.en }})</span>{% endif %}</h1>
+  <p class="lead">{{ g.def }}</p>
+  <p class="meta-row"><span>AI-szótár</span>{% if g.page.updated %}<span>Frissítve: <time datetime="{{ g.page.updated }}">{{ g.page.updated | huDate }}</time></span>{% endif %}</p>
+  </header>
+  <section class="section prose guide">{{ g.page.html | safe }}</section>
+</article>
+{{ ui.adslot('prompt_after', library.ads, site.url, 'page', '') }}
+<section class="section">
+  <div class="section-head"><h2>További fogalmak</h2><a href="/ai-szotar/">Az AI-szótár összes fogalma</a></div>
+  <p class="glossary-index">{% for t in library.glossary %}{% if t.id != g.id %}<a href="{{ t.page.url if t.page else '/ai-szotar/#' + t.id }}">{{ t.term }}</a>{% endif %}{% endfor %}</p>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":{{ g.term | jsonScript | safe }},"url":"{{ site.url }}{{ g.page.url }}","description":{{ g.def | clip(240) | jsonScript | safe }},"inDefinedTermSet":{"@type":"DefinedTermSet","name":"AI-szótár","url":"{{ site.url }}/ai-szotar/"}}</script>

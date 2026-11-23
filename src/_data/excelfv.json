@@ -1,0 +1,2706 @@
+[
+{
+"en": "ABS",
+"hu": "ABS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/abs-function",
+"d": "A szám abszolút értékét adja.",
+"pop": 1
+},
+{
+"en": "ACOSH",
+"hu": "ACOSH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/acosh-function"
+},
+{
+"en": "BASE",
+"hu": "ALAP",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/base-function"
+},
+{
+"en": "PRICE",
+"hu": "ÁR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/price-function"
+},
+{
+"en": "PRICEMAT",
+"hu": "ÁR.LEJÁRAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/pricemat-function"
+},
+{
+"en": "PRICEDISC",
+"hu": "ÁR.LESZÁM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/pricedisc-function"
+},
+{
+"en": "ACOS",
+"hu": "ARCCOS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/acos-function"
+},
+{
+"en": "ACOT",
+"hu": "ARCCOT",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/acot-function"
+},
+{
+"en": "ACOTH",
+"hu": "ARCCOTH",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/acoth-function"
+},
+{
+"en": "ASIN",
+"hu": "ARCSIN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/asin-function"
+},
+{
+"en": "ATAN",
+"hu": "ARCTAN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/atan-function"
+},
+{
+"en": "ATAN2",
+"hu": "ARCTAN2",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/atan2-function"
+},
+{
+"en": "ASC",
+"hu": "ASC",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/asc-function"
+},
+{
+"en": "ASINH",
+"hu": "ASINH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/asinh-function"
+},
+{
+"en": "ATANH",
+"hu": "ATANH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/atanh-function"
+},
+{
+"en": "AVEDEV",
+"hu": "ÁTL.ELTÉRÉS",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/avedev-function"
+},
+{
+"en": "AVERAGE",
+"hu": "ÁTLAG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/average-function",
+"d": "A számok átlagát adja.",
+"pop": 1
+},
+{
+"en": "AVERAGEA",
+"hu": "ÁTLAGA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/averagea-function"
+},
+{
+"en": "AVERAGEIF",
+"hu": "ÁTLAGHA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/averageif-function",
+"d": "Egy feltételnek megfelelő cellák átlagát adja.",
+"pop": 1
+},
+{
+"en": "AVERAGEIFS",
+"hu": "ÁTLAGHATÖBB",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/averageifs-function",
+"d": "Több feltételnek megfelelő cellák átlagát adja.",
+"pop": 1
+},
+{
+"en": "SWITCH",
+"hu": "ÁTVÁLT",
+"cat": "Logikai",
+"ver": "2019",
+"slug": "functions/switch-function",
+"d": "Egy értéket több lehetőséggel vet össze, és az egyezőhöz tartozó eredményt adja.",
+"pop": 1
+},
+{
+"en": "EXACT",
+"hu": "AZONOS",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/exact-function"
+},
+{
+"en": "BAHTTEXT",
+"hu": "BAHTSZÖVEG",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/bahttext-function"
+},
+{
+"en": "LEFT",
+"hu": "BAL",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/left-function",
+"d": "A szöveg elejéről adott számú karaktert ad vissza.",
+"pop": 1
+},
+{
+"en": "BETA.DIST",
+"hu": "BÉTA.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/beta-dist-function"
+},
+{
+"en": "BETA.INVn",
+"hu": "BÉTA.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/beta-inv-function"
+},
+{
+"en": "BINOM.DIST",
+"hu": "BINOM.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/binom-dist-function"
+},
+{
+"en": "BINOM.DIST.RANGE",
+"hu": "BINOM.ELOSZL.TART",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/binom-dist-range-function"
+},
+{
+"en": "BINOM.INV",
+"hu": "BINOM.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/binom-inv-function"
+},
+{
+"en": "IRR",
+"hu": "BMR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/irr-function"
+},
+{
+"en": "CELL",
+"hu": "CELLA",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/cell-function"
+},
+{
+"en": "COS",
+"hu": "COS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/cos-function"
+},
+{
+"en": "COSH",
+"hu": "COSH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/cosh-function"
+},
+{
+"en": "COT",
+"hu": "COT",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/cot-function"
+},
+{
+"en": "COTH",
+"hu": "COTH",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/coth-function"
+},
+{
+"en": "CSC",
+"hu": "CSC",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/csc-function"
+},
+{
+"en": "CSCH",
+"hu": "CSCH",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/csch-function"
+},
+{
+"en": "REPLACE",
+"hu": "CSERE",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/replace-function"
+},
+{
+"en": "TRUNC",
+"hu": "CSONK",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/trunc-function"
+},
+{
+"en": "KURT",
+"hu": "CSÚCSOSSÁG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/kurt-function"
+},
+{
+"en": "COUNT",
+"hu": "DARAB",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/count-function",
+"d": "Megszámolja, hány számot tartalmazó cella van a tartományban.",
+"pop": 1
+},
+{
+"en": "COUNTA",
+"hu": "DARAB2",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/counta-function",
+"d": "Megszámolja a nem üres cellákat, a szöveget is beleértve.",
+"pop": 1
+},
+{
+"en": "COUNTIFS",
+"hu": "DARABHATÖBB",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/countifs-function",
+"d": "Megszámolja, hány sor felel meg egyszerre több feltételnek.",
+"pop": 1
+},
+{
+"en": "COUNTIF",
+"hu": "DARABTELI",
+"cat": "Statisztika",
+"ver": null,
+"slug": "get-started/use-the-countif-function-in-microsoft-excel",
+"d": "Megszámolja, hány cella felel meg egy feltételnek.",
+"pop": 1
+},
+{
+"en": "COUNTBLANK",
+"hu": "DARABÜRES",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/countblank-function",
+"d": "Megszámolja az üres cellákat.",
+"pop": 1
+},
+{
+"en": "DATE",
+"hu": "DÁTUM",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/date-function",
+"d": "Évből, hónapból és napból dátumot készít.",
+"pop": 1
+},
+{
+"en": "DATEVALUE",
+"hu": "DÁTUMÉRTÉK",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/datevalue-function"
+},
+{
+"en": "DATEDIF",
+"hu": "DÁTUMTÓLIG",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/datedif-function",
+"d": "Két dátum közötti különbséget adja napban, hónapban vagy évben.",
+"pop": 1
+},
+{
+"en": "VDB",
+"hu": "ÉCSRI",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/vdb-function"
+},
+{
+"en": "UNIQUE",
+"hu": "EGYEDI",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/unique-function",
+"d": "Egy lista egyedi értékeit adja vissza, ismétlődés nélkül.",
+"pop": 1
+},
+{
+"en": "SIGN",
+"hu": "ELŐJEL",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sign-function"
+},
+{
+"en": "COUPNCD",
+"hu": "ELSŐ.SZELVÉNYDÁTUM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/coupncd-function"
+},
+{
+"en": "ODDFPRICE",
+"hu": "ELTÉRŐ.EÁR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/oddfprice-function"
+},
+{
+"en": "ODDFYIELD",
+"hu": "ELTÉRŐ.EHOZAM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/oddfyield-function"
+},
+{
+"en": "ODDLPRICE",
+"hu": "ELTÉRŐ.UÁR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/oddlprice-function"
+},
+{
+"en": "ODDLYIELD",
+"hu": "ELTÉRŐ.UHOZAM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/oddlyield-function"
+},
+{
+"en": "OFFSET",
+"hu": "ELTOLÁS",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/offset-function"
+},
+{
+"en": "VALUE",
+"hu": "ÉRTÉK",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/value-function",
+"d": "Számnak látszó szöveget valódi számmá alakít.",
+"pop": 1
+},
+{
+"en": "VALUETOTEXT",
+"hu": "ÉRTÉK.SZÖVEGGÉ",
+"cat": "Szöveg",
+"ver": "2021",
+"slug": "functions/valuetotext-function"
+},
+{
+"en": "AMORLINC",
+"hu": "ÉRTÉKCSÖKK",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/amorlinc-function"
+},
+{
+"en": "AMORDEGRC",
+"hu": "ÉRTÉKCSÖKK.TÉNYEZŐVEL",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/amordegrc-function"
+},
+{
+"en": "AND",
+"hu": "ÉS",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/and-function",
+"d": "Akkor igaz, ha minden feltétel igaz.",
+"pop": 1
+},
+{
+"en": "SYD",
+"hu": "ÉSZÖ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/syd-function"
+},
+{
+"en": "YEAR",
+"hu": "ÉV",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/year-function",
+"d": "A dátum évét adja.",
+"pop": 1
+},
+{
+"en": "EXPON.DIST",
+"hu": "EXP.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/expon-dist-function"
+},
+{
+"en": "F.DIST",
+"hu": "F.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/f-dist-function"
+},
+{
+"en": "F.DIST.RT",
+"hu": "F.ELOSZLÁS.JOBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/f-dist-rt-function"
+},
+{
+"en": "F.INV",
+"hu": "F.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/f-inv-function"
+},
+{
+"en": "F.INV.RT",
+"hu": "F.INVERZ.JOBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/f-inv-rt-function"
+},
+{
+"en": "FACT",
+"hu": "FAKT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/fact-function"
+},
+{
+"en": "FACTDOUBLE",
+"hu": "FAKTDUPLA",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/factdouble-function"
+},
+{
+"en": "SKEW",
+"hu": "FERDESÉG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/skew-function"
+},
+{
+"en": "SKEW.P",
+"hu": "FERDESÉG.P",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/skew-p-function"
+},
+{
+"en": "PHI",
+"hu": "FI",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/phi-function"
+},
+{
+"en": "FISHER",
+"hu": "FISHER",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/fisher-function"
+},
+{
+"en": "FIXED",
+"hu": "FIX",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/fixed-function"
+},
+{
+"en": "VLOOKUP",
+"hu": "FKERES",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/vlookup-function",
+"d": "A táblázat első oszlopában keres, és a megadott oszlopból ad vissza értéket.",
+"pop": 1
+},
+{
+"en": "DEGREES",
+"hu": "FOK",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/degrees-function"
+},
+{
+"en": "TRANSLATE",
+"hu": "FORDÍTÁS",
+"cat": "Szöveg",
+"ver": "Microsoft 365",
+"slug": "functions/translate-function"
+},
+{
+"en": "DOLLAR",
+"hu": "FORINT",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/dollar-function"
+},
+{
+"en": "DOLLARDE",
+"hu": "FORINT.DEC",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/dollarde-function"
+},
+{
+"en": "DOLLARFR",
+"hu": "FORINT.TÖRT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/dollarfr-function"
+},
+{
+"en": "VSTACK",
+"hu": "FÜGG.HALMOZÁS",
+"cat": "Keresés és hivatkozás",
+"ver": "2024",
+"slug": "functions/vstack-function"
+},
+{
+"en": "CONCAT",
+"hu": "FŰZ",
+"cat": "Szöveg",
+"ver": "2019",
+"slug": "functions/concat-function",
+"d": "Több szöveget vagy cellát fűz össze egy szöveggé.",
+"pop": 1
+},
+{
+"en": "GAMMA",
+"hu": "GAMMA",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/gamma-function"
+},
+{
+"en": "GAMMA.DIST",
+"hu": "GAMMA.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/gamma-dist-function"
+},
+{
+"en": "GAMMA.INV",
+"hu": "GAMMA.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/gamma-inv-function"
+},
+{
+"en": "GAMMALN",
+"hu": "GAMMALN",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/gammaln-function"
+},
+{
+"en": "GAMMALN.PRECISE",
+"hu": "GAMMALN.PONTOS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/gammaln-precise-function"
+},
+{
+"en": "GAUSS",
+"hu": "GAUSS",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/gauss-function"
+},
+{
+"en": "FREQUENCY",
+"hu": "GYAKORISÁG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/frequency-function"
+},
+{
+"en": "SQRT",
+"hu": "GYÖK",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sqrt-function"
+},
+{
+"en": "SQRTPI",
+"hu": "GYÖKPI",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sqrtpi-function"
+},
+{
+"en": "IF",
+"hu": "HA",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/if-function",
+"d": "Ha a feltétel igaz, az egyik értéket adja, ha hamis, a másikat.",
+"pop": 1
+},
+{
+"en": "IFS",
+"hu": "HAELSŐIGAZ",
+"cat": "Logikai",
+"ver": "2019",
+"slug": "functions/ifs-function",
+"d": "Több feltételt vizsgál sorban, és az első igaz feltételhez tartozó értéket adja.",
+"pop": 1
+},
+{
+"en": "IFNA",
+"hu": "HAHIÁNYZIK",
+"cat": "Logikai",
+"ver": "2013",
+"slug": "functions/ifna-function",
+"d": "Csak a #HIÁNYZIK hibát cseréli a megadott értékre, például sikertelen keresésnél.",
+"pop": 1
+},
+{
+"en": "IFERROR",
+"hu": "HAHIBA",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/iferror-function",
+"d": "Ha a képlet hibát ad, helyette a megadott értéket mutatja.",
+"pop": 1
+},
+{
+"en": "FALSE",
+"hu": "HAMIS",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/false-function",
+"d": "A HAMIS logikai értéket adja.",
+"pop": 1
+},
+{
+"en": "HARMEAN",
+"hu": "HARM.KÖZÉP",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/harmean-function"
+},
+{
+"en": "POWER",
+"hu": "HATVÁNY",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/power-function"
+},
+{
+"en": "SUBSTITUTE",
+"hu": "HELYETTE",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/substitute-function",
+"d": "Egy szövegrészt egy másikra cserél a szövegben.",
+"pop": 1
+},
+{
+"en": "WEEKDAY",
+"hu": "HÉT.NAPJA",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/weekday-function",
+"d": "Megmondja, a hét hányadik napjára esik a dátum.",
+"pop": 1
+},
+{
+"en": "WEEKNUM",
+"hu": "HÉT.SZÁMA",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/weeknum-function",
+"d": "Megmondja, az év hányadik hetére esik a dátum.",
+"pop": 1
+},
+{
+"en": "NA",
+"hu": "HIÁNYZIK",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/na-function"
+},
+{
+"en": "ISERR",
+"hu": "HIBA.E",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "ERROR.TYPE",
+"hu": "HIBA.TÍPUS",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/error-type-function"
+},
+{
+"en": "ISERROR",
+"hu": "HIBÁS",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "HYPERLINK",
+"hu": "HIPERHIVATKOZÁS",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/hyperlink-function"
+},
+{
+"en": "HYPGEOM.DIST",
+"hu": "HIPGEOM.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/hypgeom-dist-function"
+},
+{
+"en": "ISREF",
+"hu": "HIVATKOZÁS",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "MATCH",
+"hu": "HOL.VAN",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/match-function",
+"d": "Megmondja, hányadik helyen áll egy érték egy sorban vagy oszlopban.",
+"pop": 1
+},
+{
+"en": "MONTH",
+"hu": "HÓNAP",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/month-function",
+"d": "A dátum hónapját adja számként.",
+"pop": 1
+},
+{
+"en": "EOMONTH",
+"hu": "HÓNAP.UTOLSÓ.NAP",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/eomonth-function",
+"d": "Egy dátumhoz képest adott számú hónappal később vagy korábban a hónap utolsó napját adja.",
+"pop": 1
+},
+{
+"en": "LEN",
+"hu": "HOSSZ",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/len-function",
+"d": "Megszámolja a szöveg karaktereit.",
+"pop": 1
+},
+{
+"en": "YIELD",
+"hu": "HOZAM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/yield-function"
+},
+{
+"en": "YIELDMAT",
+"hu": "HOZAM.LEJÁRAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/yieldmat-function"
+},
+{
+"en": "YIELDDISC",
+"hu": "HOZAM.LESZÁM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/yielddisc-function"
+},
+{
+"en": "TIME",
+"hu": "IDŐ",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/time-function"
+},
+{
+"en": "TIMEVALUE",
+"hu": "IDŐÉRTÉK",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/timevalue-function"
+},
+{
+"en": "ACCRINT",
+"hu": "IDŐSZAKI.KAMAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/accrint-function"
+},
+{
+"en": "TRUE",
+"hu": "IGAZ",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/true-function",
+"d": "Az IGAZ logikai értéket adja.",
+"pop": 1
+},
+{
+"en": "INDEX",
+"hu": "INDEX",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/index-function",
+"d": "Egy tartomány megadott sorában és oszlopában lévő értéket adja.",
+"pop": 1
+},
+{
+"en": "INDIRECT",
+"hu": "INDIREKT",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/indirect-function",
+"d": "Szövegként megadott hivatkozásból ad vissza értéket.",
+"pop": 1
+},
+{
+"en": "INFO",
+"hu": "INFÓ",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/info-function"
+},
+{
+"en": "INT",
+"hu": "INT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/int-function",
+"d": "Lefelé kerekít a legközelebbi egészre.",
+"pop": 1
+},
+{
+"en": "FISHERINV",
+"hu": "INVERZ.FISHER",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/fisherinv-function"
+},
+{
+"en": "MINVERSE",
+"hu": "INVERZ.MÁTRIX",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/minverse-function"
+},
+{
+"en": "NORMINV",
+"hu": "INVERZ.NORM",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/norminv-function"
+},
+{
+"en": "ISOWEEKNUM",
+"hu": "ISO.HÉT.SZÁMA",
+"cat": "Dátum és idő",
+"ver": "2013",
+"slug": "functions/isoweeknum-function",
+"d": "Az ISO szabvány szerinti hétszámot adja, ahogy Magyarországon is számoljuk.",
+"pop": 1
+},
+{
+"en": "ISO.CEILING",
+"hu": "ISO.PLAFON",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/iso-ceiling-function"
+},
+{
+"en": "FV",
+"hu": "JBÉ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/fv-function",
+"d": "Egy befektetés jövőbeli értékét számolja ki.",
+"pop": 1
+},
+{
+"en": "JIS",
+"hu": "JIS",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/jis-function"
+},
+{
+"en": "RIGHT",
+"hu": "JOBB",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/right-function",
+"d": "A szöveg végéről adott számú karaktert ad vissza.",
+"pop": 1
+},
+{
+"en": "EDATE",
+"hu": "KALK.DÁTUM",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/edate-function",
+"d": "Egy dátumhoz adott számú hónapot ad hozzá.",
+"pop": 1
+},
+{
+"en": "WORKDAY",
+"hu": "KALK.MUNKANAP",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/workday-function",
+"d": "Egy dátumtól adott számú munkanappal későbbi dátumot ad.",
+"pop": 1
+},
+{
+"en": "WORKDAY.INTL",
+"hu": "KALK.MUNKANAP.INTL",
+"cat": "Dátum és idő",
+"ver": "2010",
+"slug": "functions/workday-intl-function"
+},
+{
+"en": "DURATION",
+"hu": "KAMATÉRZ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/duration-function"
+},
+{
+"en": "PDURATION",
+"hu": "KAMATÉRZ.PER",
+"cat": "Pénzügyi",
+"ver": "2013",
+"slug": "functions/pduration-function"
+},
+{
+"en": "INTRATE",
+"hu": "KAMATRÁTA",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/intrate-function"
+},
+{
+"en": "RECEIVED",
+"hu": "KAPOTT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/received-function"
+},
+{
+"en": "CHAR",
+"hu": "KARAKTER",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/char-function"
+},
+{
+"en": "DB",
+"hu": "KCS2",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/db-function"
+},
+{
+"en": "DDB",
+"hu": "KCSA",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/ddb-function"
+},
+{
+"en": "IMAGE",
+"hu": "KÉP",
+"cat": "Keresés és hivatkozás",
+"ver": "2024",
+"slug": "functions/image-function"
+},
+{
+"en": "ROUNDUP",
+"hu": "KEREK.FEL",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/roundup-function",
+"d": "Mindig felfelé kerekít.",
+"pop": 1
+},
+{
+"en": "ROUNDDOWN",
+"hu": "KEREK.LE",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/rounddown-function",
+"d": "Mindig lefelé kerekít.",
+"pop": 1
+},
+{
+"en": "ROUND",
+"hu": "KEREKÍTÉS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/round-function",
+"d": "Megadott tizedesjegyre kerekít.",
+"pop": 1
+},
+{
+"en": "LOOKUP",
+"hu": "KERES",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/lookup-function"
+},
+{
+"en": "CHISQ.DIST",
+"hu": "KHINÉGYZET.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/chisq-dist-function"
+},
+{
+"en": "CHISQ.DIST.RT",
+"hu": "KHINÉGYZET.ELOSZLÁS.JOBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/chisq-dist-rt-function"
+},
+{
+"en": "CHISQ.INV",
+"hu": "KHINÉGYZET.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/chisq-inv-function"
+},
+{
+"en": "CHISQ.INV.RT",
+"hu": "KHINÉGYZET.INVERZ.JOBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/chisq-inv-rt-function"
+},
+{
+"en": "CHISQ.TEST",
+"hu": "KHINÉGYZET.PRÓBA",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/chisq-test-function"
+},
+{
+"en": "SMALL",
+"hu": "KICSI",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/small-function",
+"d": "A k-adik legkisebb értéket adja.",
+"pop": 1
+},
+{
+"en": "TRIM",
+"hu": "KIMETSZ",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/trim-function",
+"d": "Eltávolítja a fölösleges szóközöket a szövegből.",
+"pop": 1
+},
+{
+"en": "TRIMRANGE",
+"hu": "KIMETSZ.TARTOMÁNY",
+"cat": "Keresés és hivatkozás",
+"ver": "Microsoft 365",
+"slug": "functions/trimrange-function"
+},
+{
+"en": "PIVOTBY",
+"hu": "KIMUTATÁS.SZERINT",
+"cat": "Keresés és hivatkozás",
+"ver": "Microsoft 365",
+"slug": "functions/pivotby-function"
+},
+{
+"en": "GETPIVOTDATA",
+"hu": "KIMUTATÁSADATOT.VESZ",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/getpivotdata-function"
+},
+{
+"en": "LOWER",
+"hu": "KISBETŰ",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/lower-function",
+"d": "Csupa kisbetűssé alakítja a szöveget.",
+"pop": 1
+},
+{
+"en": "EXP",
+"hu": "KITEVŐ",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/exp-function"
+},
+{
+"en": "FVSCHEDULE",
+"hu": "KJÉ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/fvschedule-function"
+},
+{
+"en": "TBILLPRICE",
+"hu": "KJEGY.ÁR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/tbillprice-function"
+},
+{
+"en": "TBILLEQ",
+"hu": "KJEGY.EGYENÉRT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/tbilleq-function"
+},
+{
+"en": "TBILLYIELD",
+"hu": "KJEGY.HOZAM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/tbillyield-function"
+},
+{
+"en": "CODE",
+"hu": "KÓD",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/code-function"
+},
+{
+"en": "COMBIN",
+"hu": "KOMBINÁCIÓK",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/combin-function"
+},
+{
+"en": "COMBINA",
+"hu": "KOMBINÁCIÓK.ISM",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/combina-function"
+},
+{
+"en": "CORREL",
+"hu": "KORREL",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/correl-function"
+},
+{
+"en": "COVARIANCE.S",
+"hu": "KOVARIANCIA.M",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/covariance-s-function"
+},
+{
+"en": "COVARIANCE.P",
+"hu": "KOVARIANCIA.S",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/covariance-p-function"
+},
+{
+"en": "MID",
+"hu": "KÖZÉP",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/mid-function",
+"d": "A szöveg közepéből, adott pozíciótól ad vissza karaktereket.",
+"pop": 1
+},
+{
+"en": "QUARTILE.EXC",
+"hu": "KVARTILIS.KIZÁR",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/quartile-exc-function"
+},
+{
+"en": "QUARTILE.INC",
+"hu": "KVARTILIS.TARTALMAZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/quartile-inc-function"
+},
+{
+"en": "QUOTIENT",
+"hu": "KVÓCIENS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/quotient-function"
+},
+{
+"en": "SHEET",
+"hu": "LAP",
+"cat": "Információs",
+"ver": "2013",
+"slug": "functions/sheet-function"
+},
+{
+"en": "SHEETS",
+"hu": "LAPOK",
+"cat": "Információs",
+"ver": "2013",
+"slug": "functions/sheets-function"
+},
+{
+"en": "SLN",
+"hu": "LCSA",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/sln-function"
+},
+{
+"en": "ACCRINTM",
+"hu": "LEJÁRATI.KAMAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/accrintm-function"
+},
+{
+"en": "DISC",
+"hu": "LESZÁM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/disc-function"
+},
+{
+"en": "LINEST",
+"hu": "LIN.ILL",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/linest-function"
+},
+{
+"en": "GCD",
+"hu": "LKO",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/gcd-function"
+},
+{
+"en": "LCM",
+"hu": "LKT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/lcm-function"
+},
+{
+"en": "LN",
+"hu": "LN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/ln-function"
+},
+{
+"en": "LOG",
+"hu": "LOG",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/log-function"
+},
+{
+"en": "LOGEST",
+"hu": "LOG.ILL",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/logest-function"
+},
+{
+"en": "LOG10",
+"hu": "LOG10",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/log10-function"
+},
+{
+"en": "ISLOGICAL",
+"hu": "LOGIKAI",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "LOGNORM.DIST",
+"hu": "LOGNORM.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/lognorm-dist-function"
+},
+{
+"en": "LOGNORM.INV",
+"hu": "LOGNORM.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/lognorm-inv-function"
+},
+{
+"en": "ISPMT",
+"hu": "LRÉSZLETKAMAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/ispmt-function"
+},
+{
+"en": "TODAY",
+"hu": "MA",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/today-function",
+"d": "A mai dátumot adja.",
+"pop": 1
+},
+{
+"en": "MOD",
+"hu": "MARADÉK",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/mod-function",
+"d": "Az osztás maradékát adja.",
+"pop": 1
+},
+{
+"en": "MAX",
+"hu": "MAX",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/max-function",
+"d": "A legnagyobb értéket adja.",
+"pop": 1
+},
+{
+"en": "MAXA",
+"hu": "MAX2",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/maxa-function"
+},
+{
+"en": "MAXIFS",
+"hu": "MAXHA",
+"cat": "Statisztika",
+"ver": "2019",
+"slug": "functions/maxifs-function",
+"d": "A feltételeknek megfelelő cellák közül a legnagyobb értéket adja.",
+"pop": 1
+},
+{
+"en": "MDETERM",
+"hu": "MDETERM",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/mdeterm-function"
+},
+{
+"en": "PV",
+"hu": "MÉ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/pv-function",
+"d": "Egy befektetés jelenértékét számolja ki.",
+"pop": 1
+},
+{
+"en": "MEDIAN",
+"hu": "MEDIÁN",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/median-function",
+"d": "A számok mediánját, vagyis a sorba rendezett értékek középsőjét adja.",
+"pop": 1
+},
+{
+"en": "CONFIDENCE.NORM",
+"hu": "MEGBÍZHATÓSÁG.NORM",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/confidence-norm-function"
+},
+{
+"en": "CONFIDENCE.T",
+"hu": "MEGBÍZHATÓSÁG.T",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/confidence-t-function"
+},
+{
+"en": "MIRR",
+"hu": "MEGTÉRÜLÉS",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/mirr-function"
+},
+{
+"en": "SLOPE",
+"hu": "MEREDEKSÉG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/slope-function"
+},
+{
+"en": "GEOMEAN",
+"hu": "MÉRTANI.KÖZÉP",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/geomean-function"
+},
+{
+"en": "INTERCEPT",
+"hu": "METSZ",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/intercept-function"
+},
+{
+"en": "MIN",
+"hu": "MIN",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/min-function",
+"d": "A legkisebb értéket adja.",
+"pop": 1
+},
+{
+"en": "MINA",
+"hu": "MIN2",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/mina-function"
+},
+{
+"en": "MINIFS",
+"hu": "MINHA",
+"cat": "Statisztika",
+"ver": "2019",
+"slug": "functions/minifs-function",
+"d": "A feltételeknek megfelelő cellák közül a legkisebb értéket adja.",
+"pop": 1
+},
+{
+"en": "MDURATION",
+"hu": "MKAMATÉRZ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/mduration-function"
+},
+{
+"en": "MUNIT",
+"hu": "MMÁTRIX",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/munit-function"
+},
+{
+"en": "MODE.SNGL",
+"hu": "MÓDUSZ.EGY",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/mode-sngl-function"
+},
+{
+"en": "MODE.MULT",
+"hu": "MÓDUSZ.TÖBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/mode-mult-function"
+},
+{
+"en": "NOW",
+"hu": "MOST",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/now-function",
+"d": "Az aktuális dátumot és időt adja.",
+"pop": 1
+},
+{
+"en": "SECOND",
+"hu": "MPERC",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/second-function"
+},
+{
+"en": "RRI",
+"hu": "MR",
+"cat": "Pénzügyi",
+"ver": "2013",
+"slug": "functions/rri-function"
+},
+{
+"en": "MMULT",
+"hu": "MSZORZAT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/mmult-function"
+},
+{
+"en": "LARGE",
+"hu": "NAGY",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/large-function",
+"d": "A k-adik legnagyobb értéket adja, például a harmadik legjobb eredményt.",
+"pop": 1
+},
+{
+"en": "UPPER",
+"hu": "NAGYBETŰS",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/upper-function",
+"d": "Csupa nagybetűssé alakítja a szöveget.",
+"pop": 1
+},
+{
+"en": "DAY",
+"hu": "NAP",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/day-function",
+"d": "A dátum napját adja számként.",
+"pop": 1
+},
+{
+"en": "DAYS360",
+"hu": "NAP360",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/days360-function"
+},
+{
+"en": "DAYS",
+"hu": "NAPOK",
+"cat": "Dátum és idő",
+"ver": "2013",
+"slug": "functions/days-function"
+},
+{
+"en": "NEGBINOM.DIST",
+"hu": "NEGBINOM.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/negbinom-dist-function"
+},
+{
+"en": "SUMSQ",
+"hu": "NÉGYZETÖSSZEG",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumsq-function"
+},
+{
+"en": "NOT",
+"hu": "NEM",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/not-function",
+"d": "Megfordítja a logikai értéket.",
+"pop": 1
+},
+{
+"en": "ISNONTEXT",
+"hu": "NEM.SZÖVEG",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "NOMINAL",
+"hu": "NÉVLEGES",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/nominal-function"
+},
+{
+"en": "ISNA",
+"hu": "NINCS",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "NPV",
+"hu": "NMÉ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/npv-function"
+},
+{
+"en": "NORM.DIST",
+"hu": "NORM.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/norm-dist-function"
+},
+{
+"en": "NORM.S.DIST",
+"hu": "NORM.S.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/norm-s-dist-function"
+},
+{
+"en": "NORM.S.INV",
+"hu": "NORM.S.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/norm-s-inv-function"
+},
+{
+"en": "STANDARDIZE",
+"hu": "NORMALIZÁLÁS",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/standardize-function"
+},
+{
+"en": "GROWTH",
+"hu": "NÖV",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/growth-function"
+},
+{
+"en": "DETECTLANGUAGE",
+"hu": "NYELVFELISMERÉS",
+"cat": "Szöveg",
+"ver": "Microsoft 365",
+"slug": "functions/detectlanguage-function"
+},
+{
+"en": "HOUR",
+"hu": "ÓRA",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/hour-function"
+},
+{
+"en": "NETWORKDAYS",
+"hu": "ÖSSZ.MUNKANAP",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/networkdays-function",
+"d": "Megszámolja két dátum között a munkanapokat, az ünnepnapok listájával együtt.",
+"pop": 1
+},
+{
+"en": "NETWORKDAYS.INTL",
+"hu": "ÖSSZ.MUNKANAP.INTL",
+"cat": "Dátum és idő",
+"ver": "2010",
+"slug": "functions/networkdays-intl-function"
+},
+{
+"en": "CONCATENATE",
+"hu": "ÖSSZEFŰZ",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/concatenate-function"
+},
+{
+"en": "CUMIPMT",
+"hu": "ÖSSZES.KAMAT",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/cumipmt-function"
+},
+{
+"en": "CUMPRINC",
+"hu": "ÖSSZES.TŐKERÉSZ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/cumprinc-function"
+},
+{
+"en": "AGGREGATE",
+"hu": "ÖSSZESÍT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/aggregate-function"
+},
+{
+"en": "COLUMN",
+"hu": "OSZLOP",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/column-function"
+},
+{
+"en": "COLUMNS",
+"hu": "OSZLOPOK",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/columns-function"
+},
+{
+"en": "CHOOSECOLS",
+"hu": "OSZLOPVÁLASZTÁS",
+"cat": "Keresés és hivatkozás",
+"ver": "2024",
+"slug": "functions/choosecols-function"
+},
+{
+"en": "FLOOR.MATH",
+"hu": "PADLÓ.MAT",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/floor-math-function"
+},
+{
+"en": "FLOOR.PRECISE",
+"hu": "PADLÓ.PONTOS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/floor-precise-function"
+},
+{
+"en": "ODD",
+"hu": "PÁRATLAN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/odd-function"
+},
+{
+"en": "ISODD",
+"hu": "PÁRATLANE",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "EVEN",
+"hu": "PÁROS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/even-function"
+},
+{
+"en": "ISEVEN",
+"hu": "PÁROSE",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "PEARSON",
+"hu": "PEARSON",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/pearson-function"
+},
+{
+"en": "NPER",
+"hu": "PER.SZÁM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/nper-function"
+},
+{
+"en": "MINUTE",
+"hu": "PERCEK",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/minute-function"
+},
+{
+"en": "PERCENTILE.EXC",
+"hu": "PERCENTILIS.KIZÁR",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/percentile-exc-function"
+},
+{
+"en": "PERCENTILE.INC",
+"hu": "PERCENTILIS.TARTALMAZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/percentile-inc-function"
+},
+{
+"en": "PI",
+"hu": "PI",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/pi-function"
+},
+{
+"en": "CEILING.MATH",
+"hu": "PLAFON.MAT",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/ceiling-math-function"
+},
+{
+"en": "CEILING.PRECISE",
+"hu": "PLAFON.PONTOS",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/ceiling-precise-function"
+},
+{
+"en": "POISSON.DIST",
+"hu": "POISSON.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/poisson-dist-function"
+},
+{
+"en": "PPMT",
+"hu": "PRÉSZLET",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/ppmt-function"
+},
+{
+"en": "RADIANS",
+"hu": "RADIÁN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/radians-function"
+},
+{
+"en": "RANK.AVG",
+"hu": "RANG.ÁTL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/rank-avg-function"
+},
+{
+"en": "RANK.EQ",
+"hu": "RANG.EGY",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/rank-eq-function"
+},
+{
+"en": "RATE",
+"hu": "RÁTA",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/rate-function"
+},
+{
+"en": "REGEXTEST",
+"hu": "REGKIFPRÓBA",
+"cat": "Szöveg",
+"ver": "Microsoft 365",
+"slug": "functions/regextest-function"
+},
+{
+"en": "SORTBY",
+"hu": "RENDEZÉS.ALAP.SZERINT",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/sortby-function"
+},
+{
+"en": "TRIMMEAN",
+"hu": "RÉSZÁTLAG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/trimmean-function"
+},
+{
+"en": "PMT",
+"hu": "RÉSZLET",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/pmt-function",
+"d": "Egy hitel vagy törlesztés havi részletét számolja ki állandó kamattal.",
+"pop": 1
+},
+{
+"en": "SUBTOTAL",
+"hu": "RÉSZÖSSZEG",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/subtotal-function",
+"d": "Részösszeget számol, és figyelmen kívül hagyja a szűréssel elrejtett sorokat.",
+"pop": 1
+},
+{
+"en": "STOCKHISTORY",
+"hu": "RÉSZVÉNY.ELŐZMÉNYEK",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/stockhistory-function"
+},
+{
+"en": "RSQ",
+"hu": "RNÉGYZET",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/rsq-function"
+},
+{
+"en": "ROMAN",
+"hu": "RÓMAI",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/roman-function"
+},
+{
+"en": "IPMT",
+"hu": "RRÉSZLET",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/ipmt-function"
+},
+{
+"en": "N",
+"hu": "S",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/n-function"
+},
+{
+"en": "SEC",
+"hu": "SEC",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/sec-function"
+},
+{
+"en": "SECH",
+"hu": "SECH",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/sech-function"
+},
+{
+"en": "SIN",
+"hu": "SIN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sin-function"
+},
+{
+"en": "SINH",
+"hu": "SINH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sinh-function"
+},
+{
+"en": "REPT",
+"hu": "SOKSZOR",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/rept-function"
+},
+{
+"en": "ROW",
+"hu": "SOR",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/row-function"
+},
+{
+"en": "SORT",
+"hu": "SORBA.RENDEZ",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/sort-function",
+"d": "Sorba rendezi egy tartomány tartalmát.",
+"pop": 1
+},
+{
+"en": "ROWS",
+"hu": "SOROK",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/rows-function"
+},
+{
+"en": "SERIESSUM",
+"hu": "SORÖSSZEG",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/seriessum-function"
+},
+{
+"en": "SEQUENCE",
+"hu": "SORSZÁMLISTA",
+"cat": "Matematika",
+"ver": "2021",
+"slug": "functions/sequence-function"
+},
+{
+"en": "DEVSQ",
+"hu": "SQ",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/devsq-function"
+},
+{
+"en": "STEYX",
+"hu": "STHIBAYX",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/steyx-function"
+},
+{
+"en": "ISNUMBER",
+"hu": "SZÁM",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions",
+"d": "Akkor igaz, ha a cella számot tartalmaz.",
+"pop": 1
+},
+{
+"en": "NUMBERVALUE",
+"hu": "SZÁMÉRTÉK",
+"cat": "Szöveg",
+"ver": "2013",
+"slug": "functions/numbervalue-function"
+},
+{
+"en": "PERCENTOF",
+"hu": "SZÁZALÉK",
+"cat": "Matematika",
+"ver": "Microsoft 365",
+"slug": "functions/percentof-function"
+},
+{
+"en": "PERCENTRANK.EXC",
+"hu": "SZÁZALÉKRANG.KIZÁR",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/percentrank-exc-function"
+},
+{
+"en": "PERCENTRANK.INC",
+"hu": "SZÁZALÉKRANG.TARTALMAZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/percentrank-inc-function"
+},
+{
+"en": "COUPDAYS",
+"hu": "SZELVÉNYIDŐ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/coupdays-function"
+},
+{
+"en": "COUPDAYBS",
+"hu": "SZELVÉNYIDŐ.KEZDETTŐL",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/coupdaybs-function"
+},
+{
+"en": "COUPDAYSNC",
+"hu": "SZELVÉNYIDŐ.KIFIZETÉSTŐL",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/coupdaysnc-function"
+},
+{
+"en": "COUPNUM",
+"hu": "SZELVÉNYSZÁM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/coupnum-function"
+},
+{
+"en": "STDEV.S",
+"hu": "SZÓR.M",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/stdev-s-function"
+},
+{
+"en": "STDEV.P",
+"hu": "SZÓR.S",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/stdev-p-function"
+},
+{
+"en": "STDEVA",
+"hu": "SZÓRÁSA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/stdeva-function"
+},
+{
+"en": "STDEVPA",
+"hu": "SZÓRÁSPA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/stdevpa-function"
+},
+{
+"en": "MULTINOMIAL",
+"hu": "SZORHÁNYFAKT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/multinomial-function"
+},
+{
+"en": "PRODUCT",
+"hu": "SZORZAT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/product-function"
+},
+{
+"en": "SUMPRODUCT",
+"hu": "SZORZATÖSSZEG",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumproduct-function",
+"d": "Összeszorozza a tartományok egymásnak megfelelő elemeit, és összeadja a szorzatokat.",
+"pop": 1
+},
+{
+"en": "TEXT",
+"hu": "SZÖVEG",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/text-function",
+"d": "Számot vagy dátumot a megadott formátumú szöveggé alakít.",
+"pop": 1
+},
+{
+"en": "ISTEXT",
+"hu": "SZÖVEG.E",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions"
+},
+{
+"en": "SEARCH",
+"hu": "SZÖVEG.KERES",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/search-function",
+"d": "Megmondja, hányadik karakternél kezdődik egy szövegrész (kis- és nagybetűt nem különböztet meg).",
+"pop": 1
+},
+{
+"en": "FIND",
+"hu": "SZÖVEG.TALÁL",
+"cat": "Szöveg",
+"ver": null,
+"slug": "",
+"d": "Megmondja, hányadik karakternél kezdődik egy szövegrész (kis- és nagybetűt megkülönböztet).",
+"pop": 1
+},
+{
+"en": "TEXTBEFORE",
+"hu": "SZÖVEGELŐTTE",
+"cat": "Szöveg",
+"ver": "2024",
+"slug": "functions/textbefore-function",
+"d": "A megadott elválasztó előtti szövegrészt adja vissza.",
+"pop": 1
+},
+{
+"en": "TEXTSPLIT",
+"hu": "SZÖVEGFELOSZTÁS",
+"cat": "Szöveg",
+"ver": "2024",
+"slug": "functions/textsplit-function",
+"d": "Egy szöveget a megadott elválasztó mentén több cellára bont.",
+"pop": 1
+},
+{
+"en": "TEXTJOIN",
+"hu": "SZÖVEGÖSSZEFŰZÉS",
+"cat": "Szöveg",
+"ver": "2019",
+"slug": "functions/textjoin-function",
+"d": "Szövegeket fűz össze egy megadott elválasztóval, az üres cellák kihagyásával is.",
+"pop": 1
+},
+{
+"en": "TEXTAFTER",
+"hu": "SZÖVEGUTÁNA",
+"cat": "Szöveg",
+"ver": "2024",
+"slug": "functions/textafter-function",
+"d": "A megadott elválasztó utáni szövegrészt adja vissza.",
+"pop": 1
+},
+{
+"en": "SUM",
+"hu": "SZUM",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sum-function",
+"d": "Összeadja a megadott számokat vagy egy tartomány értékeit.",
+"pop": 1
+},
+{
+"en": "SUMIF",
+"hu": "SZUMHA",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumif-function",
+"d": "Csak azokat a cellákat adja össze, amelyek megfelelnek egy feltételnek.",
+"pop": 1
+},
+{
+"en": "SUMIFS",
+"hu": "SZUMHATÖBB",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumifs-function",
+"d": "Több feltétel alapján ad össze, például egy adott ügyfél adott havi forgalmát.",
+"pop": 1
+},
+{
+"en": "SUMX2MY2",
+"hu": "SZUMX2BŐLY2",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumx2my2-function"
+},
+{
+"en": "SUMX2PY2",
+"hu": "SZUMX2MEGY2",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumx2py2-function"
+},
+{
+"en": "SUMXMY2",
+"hu": "SZUMXBŐLY2",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/sumxmy2-function"
+},
+{
+"en": "FILTER",
+"hu": "SZŰRŐ",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/filter-function",
+"d": "A feltételeknek megfelelő sorokat adja vissza egy tartományból.",
+"pop": 1
+},
+{
+"en": "T",
+"hu": "T",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/t-function"
+},
+{
+"en": "T.DIST",
+"hu": "T.ELOSZL",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-dist-function"
+},
+{
+"en": "T.DIST.2T",
+"hu": "T.ELOSZLÁS.2SZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-dist-2t-function"
+},
+{
+"en": "T.DIST.RT",
+"hu": "T.ELOSZLÁS.JOBB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-dist-rt-function"
+},
+{
+"en": "T.INV",
+"hu": "T.INVERZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-inv-function"
+},
+{
+"en": "T.INV.2T",
+"hu": "T.INVERZ.2SZ",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-inv-2t-function"
+},
+{
+"en": "T.TEST",
+"hu": "T.PRÓB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/t-test-function"
+},
+{
+"en": "TAN",
+"hu": "TAN",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/tan-function"
+},
+{
+"en": "TANH",
+"hu": "TANH",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/tanh-function"
+},
+{
+"en": "EFFECT",
+"hu": "TÉNYLEGES",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/effect-function"
+},
+{
+"en": "AREAS",
+"hu": "TERÜLET",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/areas-function"
+},
+{
+"en": "TYPE",
+"hu": "TÍPUS",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/type-function"
+},
+{
+"en": "CLEAN",
+"hu": "TISZTÍT",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/clean-function"
+},
+{
+"en": "DECIMAL",
+"hu": "TIZEDES",
+"cat": "Matematika",
+"ver": "2013",
+"slug": "functions/decimal-function"
+},
+{
+"en": "PROPER",
+"hu": "TNÉV",
+"cat": "Szöveg",
+"ver": null,
+"slug": "functions/proper-function",
+"d": "Minden szó első betűjét nagybetűssé alakítja.",
+"pop": 1
+},
+{
+"en": "MROUND",
+"hu": "TÖBBSZ.KEREKÍT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/mround-function"
+},
+{
+"en": "ARRAYTOTEXT",
+"hu": "TÖMB.SZÖVEGGÉ",
+"cat": "Szöveg",
+"ver": "2021",
+"slug": "functions/arraytotext-function"
+},
+{
+"en": "YEARFRAC",
+"hu": "TÖRTÉV",
+"cat": "Dátum és idő",
+"ver": null,
+"slug": "functions/yearfrac-function"
+},
+{
+"en": "TRANSPOSE",
+"hu": "TRANSZPONÁLÁS",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/transpose-function",
+"d": "A sorokból oszlopot, az oszlopokból sort csinál.",
+"pop": 1
+},
+{
+"en": "TREND",
+"hu": "TREND",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/trend-function"
+},
+{
+"en": "UNICODE",
+"hu": "UNICODE",
+"cat": "Szöveg",
+"ver": "2013",
+"slug": "functions/unicode-function"
+},
+{
+"en": "UNICHAR",
+"hu": "UNIKARAKTER",
+"cat": "Szöveg",
+"ver": "2013",
+"slug": "functions/unichar-function"
+},
+{
+"en": "ISBLANK",
+"hu": "ÜRES",
+"cat": "Információs",
+"ver": null,
+"slug": "functions/is-functions",
+"d": "Akkor igaz, ha a cella üres.",
+"pop": 1
+},
+{
+"en": "COUPPCD",
+"hu": "UTOLSÓ.SZELVÉNYDÁTUM",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/couppcd-function"
+},
+{
+"en": "OR",
+"hu": "VAGY",
+"cat": "Logikai",
+"ver": null,
+"slug": "functions/or-function",
+"d": "Akkor igaz, ha legalább egy feltétel igaz.",
+"pop": 1
+},
+{
+"en": "CHOOSE",
+"hu": "VÁLASZT",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/choose-function"
+},
+{
+"en": "PROB",
+"hu": "VALÓSZÍNŰSÉG",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/prob-function"
+},
+{
+"en": "VAR.S",
+"hu": "VAR.M",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/var-s-function"
+},
+{
+"en": "VAR.P",
+"hu": "VAR.S",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/var-p-function"
+},
+{
+"en": "VARA",
+"hu": "VARA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/vara-function"
+},
+{
+"en": "PERMUT",
+"hu": "VARIÁCIÓK",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/permut-function"
+},
+{
+"en": "PERMUTATIONA",
+"hu": "VARIÁCIÓK.ISM",
+"cat": "Statisztika",
+"ver": "2013",
+"slug": "functions/permutationa-function"
+},
+{
+"en": "VARPA",
+"hu": "VARPA",
+"cat": "Statisztika",
+"ver": null,
+"slug": "functions/varpa-function"
+},
+{
+"en": "RAND",
+"hu": "VÉL",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/rand-function"
+},
+{
+"en": "RANDBETWEEN",
+"hu": "VÉLETLEN.KÖZÖTT",
+"cat": "Matematika",
+"ver": null,
+"slug": "functions/randbetween-function",
+"d": "Véletlen egész számot ad két érték között.",
+"pop": 1
+},
+{
+"en": "RANDARRAY",
+"hu": "VÉLETLENTÖMB",
+"cat": "Matematika",
+"ver": "2021",
+"slug": "functions/randarray-function"
+},
+{
+"en": "RTD",
+"hu": "VIA",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/rtd-function"
+},
+{
+"en": "HSTACK",
+"hu": "VÍZSZ.HALMOZÁS",
+"cat": "Keresés és hivatkozás",
+"ver": "2024",
+"slug": "functions/hstack-function"
+},
+{
+"en": "HLOOKUP",
+"hu": "VKERES",
+"cat": "Keresés és hivatkozás",
+"ver": null,
+"slug": "functions/hlookup-function",
+"d": "A táblázat első sorában keres, és a megadott sorból ad vissza értéket.",
+"pop": 1
+},
+{
+"en": "WEIBULL.DIST",
+"hu": "WEIBULL.ELOSZLÁS",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/weibull-dist-function"
+},
+{
+"en": "XIRR",
+"hu": "XBMR",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/xirr-function"
+},
+{
+"en": "XMATCH",
+"hu": "XHOL.VAN",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/xmatch-function",
+"d": "A HOL.VAN modern változata: alapból pontos egyezést keres, bármely irányban.",
+"pop": 1
+},
+{
+"en": "XLOOKUP",
+"hu": "XKERES",
+"cat": "Keresés és hivatkozás",
+"ver": "2021",
+"slug": "functions/xlookup-function",
+"d": "Bármely irányban keres egy tartományban, és a hozzá tartozó értéket adja; az FKERES modern utódja.",
+"pop": 1
+},
+{
+"en": "XNPV",
+"hu": "XNJÉ",
+"cat": "Pénzügyi",
+"ver": null,
+"slug": "functions/xnpv-function"
+},
+{
+"en": "XOR",
+"hu": "XVAGY",
+"cat": "Logikai",
+"ver": "2013",
+"slug": "functions/xor-function"
+},
+{
+"en": "Z.TEST",
+"hu": "Z.PRÓB",
+"cat": "Statisztika",
+"ver": "2010",
+"slug": "functions/z-test-function"
+}
+]

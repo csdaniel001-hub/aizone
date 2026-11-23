@@ -40,6 +40,12 @@ const FAQ = {
     ['Elmenti a statisztikámat?', 'Igen, a böngésződbe, ezen az eszközön: a napi fókuszperceket, a körök számát és azt, hány napja használod egymás után.'],
     ['Szól az időzítő, ha lejár?', 'Igen, rövid hangjelzéssel, a böngészőfülön pedig közben is látod a hátralévő időt. Ha nem hallod, nézd meg, nincs-e lenémítva a böngésző vagy a fül.'],
   ],
+  'excel-fuggvenyek': [
+    ['Miért nem működik a magyar Excelben a neten talált képlet?', 'Mert a magyar Excel magyar függvényneveket és pontosvesszőt vár: VLOOKUP helyett FKERES, COUNTIF helyett DARABTELI, a vessző helyett pontosvessző. A képletfordító ezt egy lépésben átírja.'],
+    ['Mi a VLOOKUP magyarul?', 'FKERES. Az újabb, rugalmasabb utódja az XLOOKUP, magyarul XKERES. A HLOOKUP magyarul VKERES, a MATCH pedig HOL.VAN.'],
+    ['Honnan származnak a magyar nevek?', 'A Microsoft magyar nyelvű súgójából, függvényenként ellenőrizve a súgóoldal címe és a példaképletek alapján. Ahol ezek ellentmondtak egymásnak, a függvényt kihagytuk.'],
+    ['Elküldi valahova a képletemet?', 'Nem. A fordítás és a keresés a böngésződben fut, semmi nem megy fel szerverre.'],
+  ],
   'tablazat-tisztito': [
     ['Hogyan törlöm a duplikált sorokat egy Excel-listából?', 'Másold be a táblázatot, és a táblázattisztító a nevek, e-mail-címek és telefonszámok egységesítése után törli az ismétlődő sorokat. Az eredményt egy gombbal visszamásolhatod az Excelbe.'],
     ['Milyen formára hozza a telefonszámokat?', 'Egységes nemzetközi formára, például +36 30 123 4567 vagy +36 1 234 5678. Amit nem ismer fel, azt nem írja át, csak jelöli.'],
@@ -136,6 +142,10 @@ export default [
     text: 'Bemásolt Excel-lista rendbetétele: ismétlődő és üres sorok törlése, egységes nevek, telefonszámok és dátumok, hibás e-mail-címek jelölése.',
     hint: 'Ha rendetlen a lista, a táblázattisztító egy lépésben rendbe teszi, mielőtt továbbdolgoznál vele.',
     prompts: [], cats: ['excel', 'irodai-munka', 'ertekesites'] },
+  { slug: 'excel-fuggvenyek', line: 'FKERES = VLOOKUP: képletfordító', short: 'Excel függvények', title: 'Excel függvények magyarul', icon: 'grid', isNew: true, hub: 'munka',
+    text: 'Angol Excel-képlet magyarra és vissza egy lépésben, és kereshető lista 360 függvény magyar és angol nevével.',
+    hint: 'Ha az AI vagy egy videó angol függvénynevekkel adja a képletet, a fordító egy lépésben átírja magyar Excelre.',
+    prompts: [], cats: ['excel', 'irodai-munka'] },
   { slug: 'korlevel', side: true, line: 'Személyre szabott levelek Excelből', short: 'Körlevél', title: 'Körlevél-készítő', icon: 'pen', isNew: true, hub: 'munka',
     text: 'Címlista Excelből, egy levél mezőkkel, és minden címzettnek kész, személyre szabott szöveg. Az adatok a böngésződben maradnak.',
     hint: 'Ha ugyanazt a levelet sok embernek küldenéd, a körlevél-készítő mindegyiknek személyre szabja.',
