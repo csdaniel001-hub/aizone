@@ -1,0 +1,79 @@
+title: "Nagyobb vásárlás előtt: termékek összevetése a saját szempontjaid szerint"
+seo_title: "Nagyobb vásárlás előtt: termékek összevetése"
+summary: "Mosógép, tévé, porszívó: két-három jelölt összevetése súlyozott szempontokkal, több évre számolt teljes költséggel és kérdésekkel az eladónak."
+category: mindennapok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vásárlás, háztartás, döntés]
+published: "2026-11-24"
+published_at: '2026-11-24T21:20:00'
+updated: "2026-11-24"
+tested: []
+prompt: |
+  Nagyobb háztartási vagy műszaki terméket vennék, és két-három jelölt között nem tudok dönteni. Segíts összevetni őket kizárólag az általam megadott adatok alapján.
+
+  Mit veszek, mire használom, kik használják: [MIT]
+  A jelöltek és az adataik (ár, a termékadatlap vagy az energiacímke fontos adatai, garancia, méret): [JELÖLTEK]
+  Mi a fontos nekem, és mi a kizáró ok (például nem fér be, túl hangos): [SZEMPONTOK]
+  Amivel számolni kell (áramár, használat gyakorisága, hány évre veszem): [KÖRÜLMÉNYEK]
+
+  Kérem:
+  1. Először nézd meg a kizáró okokat: melyik jelölt esik ki eleve, és miért.
+  2. Alakítsd a szempontjaimat 4-6 súlyozott szemponttá (összesen 100%), és pontozd a jelölteket 1-től 5-ig, kizárólag a megadott adatok alapján. Ahol nincs adat, ne pontozz, hanem írd le, mit kell kideríteni.
+  3. Számold ki a teljes költséget a megadott időszakra: vételár, energia a megadott áramárral és használattal, és amit még megadtam (fogyóeszköz, szűrő). Minden számítást mutass meg.
+  4. Írd le, mennyire szoros az eredmény, és milyen feltétel mellett fordulna meg.
+  5. Adj öt kérdést, amelyet vásárlás előtt érdemes feltenni az eladónak (szállítás, beüzemelés, régi készülék elszállítása, garancia érvényesítése, csere).
+
+  Árat, tesztet vagy véleményt ne találj ki, és ne ajánlj olyan terméket, amelyet nem adtam meg. Ha szerinted egy fontos adat hiányzik a döntéshez, kérdezz rá.
+example_input:
+  - field: MIT
+    value: "Mosógép egy négyfős családnak, panellakásba. Hetente kb. négyszer mosunk."
+  - field: JELÖLTEK
+    value: "A: 189 000 Ft, 8 kg, 69 kWh/100 mosási ciklus, centrifugálás 79 dB, 2 év garancia, mélység 53 cm. B: 239 000 Ft, 9 kg, 49 kWh/100 mosási ciklus, centrifugálás 72 dB, 3 év garancia + 10 év a motorra, mélység 58 cm."
+  - field: SZEMPONTOK
+    value: "A fürdőszobai fülke 55 cm mély, ennél mélyebb gép nem fér be. Fontos a csend, mert este mosunk, és vékonyak a falak."
+  - field: KÖRÜLMÉNYEK
+    value: "Évi kb. 220 mosás, 36 Ft/kWh áramár, öt évre számolnék."
+example_tool: Claude
+example_output: |
+  *A példa kitalált termékekkel és árakkal készült.*
+
+  **1. Kizáró ok**
+  A „B” gép 58 cm mély, a fülke 55 cm, így **nem fér be**. Hiába jobb több szempontból, ebbe a fürdőszobába nem jó választás. Az összevetést a teljesség kedvéért elvégzem, de a döntésnél ez az első.
+
+  **2. Súlyozott pontozás**
+
+  | Szempont | Súly | A | B |
+  |---|---|---|---|
+  | Kapacitás négy főre | 25% | 4 | 5 |
+  | Ötéves költség | 25% | 5 | 3 |
+  | Zajszint | 15% | 3 | 5 |
+  | Garancia | 20% | 3 | 5 |
+  | Méret (befér-e) | 15% | 5 | 1 |
+  | **Összesen** | 100% | **4,05** | **3,90** |
+
+  **3. Ötéves költség**
+  - A: 220 × 69 / 100 = 151,8 kWh/év → × 36 Ft = 5 465 Ft/év → öt év alatt 27 324 Ft. Összesen 189 000 + 27 324 = **216 324 Ft**
+  - B: 220 × 49 / 100 = 107,8 kWh/év → × 36 Ft = 3 881 Ft/év → öt év alatt 19 404 Ft. Összesen 239 000 + 19 404 = **258 404 Ft**
+
+  Az „A” öt év alatt kb. 42 000 Ft-tal olcsóbb, a „B” energiamegtakarítása ennyi idő alatt nem hozza be az árkülönbséget.
+
+  **4. Mennyire szoros?**
+  Pontszámban szoros (4,05 a 3,90 ellen), de a méret eldönti. Ha a fülke mélyebb volna, a „B” csendesebb működése és hosszabb garanciája miatt jó választás lenne, főleg az esti mosás miatt.
+
+  **5. Kérdések az eladónak**
+  1. A szállítás tartalmazza-e a beüzemelést és a vízkőszűrő bekötését?
+  2. Elszállítják-e a régi gépet, és mennyiért?
+  3. Hogyan kell regisztrálni a garanciát, és ki végzi a javítást?
+  4. Ha a gép mégsem fér be, mennyi idő alatt és milyen feltétellel cserélhető?
+  5. Van-e csendesebb (75 dB alatti) változata ugyanennek a modellnek 55 cm alatti mélységgel?
+why: |
+  Nagyobb vásárlásnál a legtöbben a vételárat és egy-két feltűnő adatot hasonlítanak össze, közben elsiklanak a kizáró ok vagy a több évre szóló működési költség fölött. A prompt ezért előbb a kizáró okokat nézi, utána súlyozott pontozást és teljes költséget számoltat, és minden számítást kiírat. A kitalált ár és teszt tilalma azért kell, mert a modellek magabiztosan írnak elavult árakat és nem létező teszteredményeket.
+pitfalls:
+  - "Az adatokat a gyártó termékadatlapjáról és az energiacímkéről másold be, ne emlékezetből."
+  - "Ellenőrizd a számítást: a modell a szorzásban és osztásban is tévedhet."
+  - "A pontozás segít gondolkodni, de a kizáró okot semmilyen pontszám nem írja felül."
+follow_ups:
+  - "Számold újra úgy, hogy hetente hétszer mosunk."
+  - "Írd meg, mit nézzek meg a boltban, amikor élőben látom a gépet."
+core_fields: ["MIT", "JELÖLTEK", "SZEMPONTOK"]

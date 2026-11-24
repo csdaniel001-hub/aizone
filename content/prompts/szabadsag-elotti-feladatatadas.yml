@@ -1,0 +1,78 @@
+title: "Szabadság előtti feladatátadás a kollégának"
+seo_title: "Szabadság előtti átadólista kollégának"
+summary: "Átadólista a szabadságod idejére: mi van folyamatban, hol mit talál a kollégád, ki dönthet helyetted, és mikor hívhat fel, hogy tényleg pihenni tudj."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szabadság, átadás, csapatmunka]
+published: "2026-11-24"
+published_at: '2026-11-24T21:05:00'
+updated: "2026-11-24"
+tested: []
+prompt: |
+  Szabadságra megyek, és szeretnék egy átlátható átadólistát készíteni annak, aki helyettesít, hogy a távollétem alatt ne kelljen engem keresni.
+
+  Mikor leszek távol, és ki helyettesít: [IDŐSZAK]
+  A folyamatban lévő ügyeim és teendőim, ahogy eszembe jutnak (ügyfelek, határidők, várakozó válaszok, rendszeres feladatok): [ÜGYEK]
+  Hol vannak a fájlok, jelszókezelő, ki kit ismer: [HOZZÁFÉRÉSEK]
+  Miben dönthet a helyettesem önállóan, és miben nem: [DÖNTÉSEK]
+
+  Kérem:
+  1. Rendezd az ügyeimet táblázatba: ügy, mi a következő lépés, határidő, kit kell keresni, hol található az anyag. Sürgősség szerint sorba rendezve.
+  2. Külön listában a rendszeres feladatokat (napi, heti) a távollét idejére, dátumokkal.
+  3. Egy rövid részt arról, miben dönthet a helyettes, és miben kell várni rám vagy a vezetőmre.
+  4. Egy egyértelmű szabályt arra, mikor kereshet meg a szabadságom alatt, és milyen módon (csak valódi vészhelyzetben, csak SMS-ben).
+  5. Az automatikus válasz szövegét magyarul és angolul.
+  6. A végén gyűjtsd össze, mi hiányzik a listámból, amit egy helyettes biztosan kérdezni fog.
+
+  Jelszót és hozzáférési adatot ne írj a listába, csak azt, hol található (például „a csapat jelszókezelőjében”).
+example_input:
+  - field: IDŐSZAK
+    value: "December 22-től január 5-ig leszek szabadságon, Gergő helyettesít."
+  - field: ÜGYEK
+    value: "Az Oázis Kertészet januári hírlevele: a szöveg kész, a képek hiányoznak, jan. 7-én kell kimennie. A Tóth Bútor ajánlatára választ várunk, ha jön, tovább kell küldeni Katának. Heti riport a vezetőnek hétfőnként. A karácsonyi akció hirdetései dec. 27-én lejárnak, le kell állítani."
+  - field: HOZZÁFÉRÉSEK
+    value: "Minden a közös meghajtó Ügyfelek mappájában van, a hirdetési fiókhoz Gergőnek is van hozzáférése."
+  - field: DÖNTÉSEK
+    value: "Kisebb szöveges javításokat jóváhagyhat, árat és határidőt nem módosíthat."
+example_tool: Claude
+example_output: |
+  *A példa kitalált ügyekkel készült.*
+
+  **1. Folyamatban lévő ügyek** (sürgősség szerint)
+
+  | Ügy | Következő lépés | Határidő | Kit keress | Hol van |
+  |---|---|---|---|---|
+  | Karácsonyi akció hirdetései | leállítani | dec. 27. | | hirdetési fiók |
+  | Tóth Bútor ajánlata | ha megjön a válasz, továbbítani Katának | amint megjön | Kata | e-mail |
+  | Oázis Kertészet hírlevél | képek beszerzése, végső ellenőrzés | jan. 7. kiküldés | ügyfél kapcsolattartója | Ügyfelek/Oázis |
+
+  **2. Rendszeres feladatok**
+  - Heti riport a vezetőnek: dec. 28. és jan. 4. (mindkettő hétfő).
+
+  **3. Döntések**
+  - Önállóan: kisebb szöveges javítások jóváhagyása.
+  - Várni kell rám vagy a vezetőre: árak, határidők módosítása, új megbízás vállalása.
+
+  **4. Mikor kereshetsz?**
+  Csak akkor, ha egy ügyfél azonnali döntést kér árról vagy határidőről, és a vezetőnk sem elérhető. Ilyenkor SMS-ben, és visszahívlak.
+
+  **5. Automatikus válasz**
+  Köszönöm a levelét. Január 5-ig szabadságon vagyok. Sürgős ügyben kollégámat, Gergőt keresse (e-mail-cím). Visszatérésem után válaszolok.
+
+  *Thank you for your email. I am on leave until 5 January. For urgent matters, please contact my colleague Gergő (email). I will reply when I return.*
+
+  **6. Amit Gergő biztosan kérdezni fog**
+  - Honnan lesznek a hírlevél képei, és ki hagyja jóvá a végső változatot?
+  - Ki az Oázis Kertészet kapcsolattartója, és mi az elérhetősége?
+  - Mi legyen, ha a Tóth Bútor módosítást kér az ajánlaton?
+why: |
+  Egy átadás attól jó, hogy a helyettes egyetlen dokumentumból el tud indulni, és nem kell a szabadság alatt kérdezgetnie. A prompt ezért sürgősség szerint rendez, külön kezeli a döntési jogkört, és előre kimondatja, mikor szabad zavarni. Az utolsó lépés, a hiányzó információk összegyűjtése, sokszor fontosabb, mint maga a lista.
+pitfalls:
+  - "Jelszót soha ne írj az átadólistába vagy a chatbe."
+  - "Az ügyfelek személyes adatait (telefonszám, cím) elég az átadólistába beírni, a chatbe nem kell."
+  - "Az átadást beszéljétek is át szóban, legalább tíz percben."
+follow_ups:
+  - "Írj belőle egy rövid e-mailt Gergőnek, amellyel elküldöm neki."
+  - "Készíts egy rövid listát arra, mit nézzek meg először, amikor visszajövök."
+core_fields: ["IDŐSZAK", "ÜGYEK"]

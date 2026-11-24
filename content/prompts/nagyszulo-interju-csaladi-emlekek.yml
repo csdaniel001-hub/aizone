@@ -1,0 +1,76 @@
+title: "Interjú a nagyszülővel: családi emlékek összegyűjtése"
+seo_title: "Interjú a nagyszülővel: kérdések családi emlékekhez"
+summary: "Kérdéssor ünnepi beszélgetéshez a nagyszülővel, majd a válaszaiból rövid családi történet, amelyet a család megőrizhet, kinyomtathat vagy továbbadhat."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [család, emlékek, karácsony]
+published: "2026-11-24"
+published_at: '2026-11-24T21:00:00'
+updated: "2026-11-24"
+tested: []
+prompt: |
+  Az ünnepek alatt szeretném leülni a nagyszülőmmel (szülőmmel), és összegyűjteni a családi történeteket, mielőtt elfelejtődnek. Segíts felkészülni, utána pedig rendezni, amit elmesélt.
+
+  Kiről van szó, mit tudok már róla (honnan származik, mivel foglalkozott, milyen ember): [KI]
+  Mire vagyok a legkíváncsibb: [TÉMÁK]
+  Mennyi időnk lesz, és hogyan beszélgetünk (karácsonyi asztalnál, kettesben, telefonon): [HELYZET]
+
+  Első lépésként kérem:
+  1. Legfeljebb 15 kérdést, témák szerint csoportosítva (gyerekkor, fiatalság, szerelem és család, munka, nehéz idők, ünnepek és receptek, üzenet az unokáknak). Legyenek nyitott, emlékeket előhívó kérdések („Milyen volt egy átlagos vasárnap, amikor kicsi voltál?”), ne igen-nem kérdések.
+  2. Jelöld meg azt az ötöt, amellyel érdemes kezdeni, ha kevés az idő.
+  3. Három tanácsot, hogyan tegyem fel a kérdéseket, hogy kényelmes legyen neki (például fotók elővétele, hagyni a csendeket).
+
+  Ha a beszélgetés után bemásolom a jegyzeteimet vagy a felvétel leírását:
+  4. Írj belőle 1-2 oldalas családi történetet, az ő hangján, egyes szám első személyben, a saját kifejezéseit megtartva.
+  5. Semmit ne tegyél hozzá, amit nem mondott. Ahol a jegyzet hiányos vagy ellentmondásos, jelöld [kérdezd meg] megjegyzéssel, ne töltsd ki feltételezéssel.
+
+  A nehéz vagy fájdalmas témáknál a kérdések legyenek tapintatosak, és mindig legyen lehetősége nemet mondani.
+example_input:
+  - field: KI
+    value: "Nagymamám, Ilona, 84 éves. Egy Békés megyei faluban nőtt fel, a varrodában dolgozott negyven évig. Csendes, de ha a fiatalságáról beszél, felragyog."
+  - field: TÉMÁK
+    value: "Hogyan ismerkedett meg a nagyapámmal, milyen volt a karácsony gyerekkorában, és a mákos bejgli receptje, amit senki nem tud úgy megcsinálni."
+  - field: HELYZET
+    value: "Karácsony másnapján kettesben, kb. egy óránk lesz. Telefonnal felveszem, ha beleegyezik."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  **Kérdések** (csillaggal az első öt, ha kevés az idő)
+
+  *Gyerekkor*
+  - * Milyen volt a házatok, ahol felnőttél? Melyik szobát szeretted a legjobban?
+  - Mit csináltatok a testvéreiddel egy átlagos vasárnapon?
+
+  *Fiatalság és szerelem*
+  - * Hol láttad először a nagyapát, és mi volt az első gondolatod róla?
+  - Milyen volt az első közös programotok?
+
+  *Munka*
+  - * Mire emlékszel az első napodra a varrodában?
+  - Volt kolléganőd, akivel egész életre barátok lettetek?
+
+  *Ünnepek és receptek*
+  - * Hogyan nézett ki a karácsony, amikor kislány voltál? Mi volt a fa alatt?
+  - * Kitől tanultad a mákos bejglit? Mi az a fogás, amit senki nem csinál jól?
+
+  *Üzenet az unokáknak*
+  - Mit szeretnél, hogy tudjunk rólad, amit talán sosem kérdeztünk meg?
+
+  **Tanácsok a beszélgetéshez**
+  1. Vegyetek elő régi fotókat: egy kép többet hoz elő, mint bármelyik kérdés.
+  2. Ha elhallgat, ne siess a következő kérdéssel. A legjobb történetek a szünetek után jönnek.
+  3. Kérdezd meg az elején, hogy felveheted-e, és mondd el, kinek szól majd a történet.
+
+  **Ha bemásolod a jegyzeteket**, az ő hangján írom meg, például így kezdődhet: „Tizenhét éves voltam, amikor a búcsúban megláttam a nagyapádat. Fehér inge volt, és rettenetesen táncolt. [kérdezd meg: melyik évben volt?]”
+why: |
+  A legtöbb családban csak akkor jövünk rá, mennyi mindent nem kérdeztünk meg, amikor már nincs kitől. Az ünnepek jó alkalmat adnak, de a beszélgetés könnyen megreked általános kérdéseknél. A prompt nyitott, konkrét emlékeket előhívó kérdéseket ad, a második lépésben pedig szigorúan tiltja a kitalálást, mert egy családi történetben minden hozzáköltött részlet meghamisítja az emléket.
+pitfalls:
+  - "Kérdezd meg, hogy felveheted-e a beszélgetést, és hogy kinek mutathatod meg a történetet."
+  - "Ha olyan témához értek, amiről nem szívesen beszél, lépj tovább. Nem kell minden kérdésre választ kapni."
+  - "A kész szöveget olvasd fel neki: ő tudja a legjobban, mi a pontatlan."
+follow_ups:
+  - "Írd át a történetet úgy, hogy egy tízéves unoka is szívesen elolvassa."
+  - "Készíts a receptből kinyomtatható oldalt a nagymama megjegyzéseivel."
+core_fields: ["KI", "TÉMÁK"]

@@ -1,0 +1,72 @@
+title: "Társasházi közgyűlés előkészítése: javaslat és levél"
+seo_title: "Társasházi közgyűlés: javaslat és levél a közösnek"
+summary: "Javaslatod van a társasházban? Levél a közös képviselőnek, a javaslat indoklása, várható ellenérvek és kérdések, amelyeket a közgyűlésen érdemes feltenni."
+category: mindennapok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [társasház, lakhatás, közgyűlés]
+published: "2026-11-24"
+published_at: '2026-11-24T21:15:00'
+updated: "2026-11-24"
+tested: []
+prompt: |
+  Egy javaslatot szeretnék a társasházunk közgyűlése elé vinni (vagy felkészülni egy napirendi pontra). Segíts úgy előkészíteni, hogy a lakók megértsék és támogassák.
+
+  Mi a javaslat vagy a probléma: [JAVASLAT]
+  A ház: hány lakás, milyen a hangulat, ki szokott ellenkezni és miért: [HÁZ]
+  Amit tudok a költségről (árajánlatok, a felújítási alap, havi közös költség): [KÖLTSÉG]
+  Mikor lesz a közgyűlés, és felkerült-e már a napirendre: [IDŐPONT]
+
+  Kérem:
+  1. Udvarias levelet a közös képviselőnek, amelyben kérem, hogy a javaslat kerüljön napirendre, a lényeget egy bekezdésben összefoglalva.
+  2. Egyoldalas tájékoztatót a lakóknak: mi a gond, mi a javaslat, mennyibe kerül lakásonként (ha megadtam a számokat, számold ki, és mutasd a számítást), és mi történik, ha nem csinálunk semmit.
+  3. A várható ellenérveket, és mindegyikre egy tárgyszerű, rövid választ.
+  4. Öt kérdést, amelyet a közgyűlésen érdemes feltenni a közös képviselőnek vagy a kivitelezőnek.
+  5. Egy listát arról, mit nézzek meg előtte az alapító okiratban, a szervezeti és működési szabályzatban (SZMSZ) vagy a házirendben.
+
+  A társasházi törvényről, a határozatképességről és a szavazási arányokról ne írj konkrét számot vagy szabályt: jelezd, hogy ezt a közös képviselőnél vagy jogásznál kell ellenőrizni. Ez nem jogi tanácsadás.
+example_input:
+  - field: JAVASLAT
+    value: "A lépcsőházi világítás mozgásérzékelős LED-re cserélése. Most egész éjjel ég, és két lámpa hónapok óta villog."
+  - field: HÁZ
+    value: "24 lakás, sok idős lakó. Legutóbb a kaputelefon cseréjét azért szavazták le, mert drágának tartották."
+  - field: KÖLTSÉG
+    value: "Egy villanyszerelő árajánlata 384 000 forint. A felújítási alapban van pénz. A lépcsőház villanyszámlája most kb. 18 000 forint havonta, a szerelő szerint ennek legalább a fele megspórolható."
+  - field: IDŐPONT
+    value: "Februárban lesz a rendes közgyűlés, még nincs napirenden."
+example_tool: Claude
+example_output: |
+  *A példa kitalált társasházzal készült.*
+
+  **1. Levél a közös képviselőnek**
+  Tisztelt Közös Képviselő Úr! A februári közgyűlés napirendjére szeretném javasolni a lépcsőházi világítás mozgásérzékelős LED-re cserélését. A mostani lámpák egész éjjel égnek, kettő hónapok óta villog. Egy villanyszerelőtől 384 000 forintos ajánlatot kaptam, amelyet csatolok. Kérem, jelezze, mi szükséges ahhoz, hogy a javaslat napirendre kerüljön. Köszönettel: (név, lakásszám)
+
+  **2. Tájékoztató a lakóknak (részlet)**
+  *Mennyibe kerül?* 384 000 Ft, a felújítási alapból, külön befizetés nélkül. Lakásonként ez 384 000 / 24 = 16 000 Ft-nak felel meg.
+  *Mit spórolunk?* Ha a havi 18 000 Ft-os számla a felére csökken, havonta 9 000 Ft, évente 108 000 Ft marad meg. Így a csere nagyjából 384 000 / 108 000 ≈ 3,6 év alatt térül meg.
+  *Ha nem csinálunk semmit:* tovább villognak a lámpák, és este baleseti veszélyes a lépcsőház, főleg az idősebb lakóknak.
+
+  **3. Várható ellenérvek**
+  - *„Drága.”* Nem kell külön befizetni, és a megtakarításból néhány év alatt visszajön.
+  - *„Idősen nem fogjuk időben felkapcsolni.”* Mozgásérzékelős, magától kapcsol. Az érzékelők helyét és a világítás idejét érdemes úgy kérni, hogy a lassabban közlekedőknek is elég legyen.
+  - *„Most is működik.”* Két lámpa hónapok óta hibás, a javításuk is pénzbe kerül.
+
+  **4. Kérdések a közgyűlésre**
+  1. Hány percig égjen a lámpa egy mozgás után, és ez utólag állítható-e?
+  2. Mennyi garanciát vállal a kivitelező?
+  3. Kértünk-e második árajánlatot?
+  4. Mennyi marad a felújítási alapban a csere után?
+  5. Mikor tudna kezdeni, és mennyi ideig tart?
+
+  **5. Amit előtte nézz meg**
+  Az alapító okiratban és az SZMSZ-ben: a felújítási alap felhasználásának szabályait, hogy kell-e több árajánlat, és milyen arányú szavazás szükséges. Ezt a közös képviselőtől is kérdezd meg.
+why: |
+  A társasházi javaslatok ritkán az ötleten buknak el, sokkal inkább azon, hogy a lakók nem látják, mennyibe kerül nekik és mit nyernek vele. A prompt ezért lakásonkénti költséget és megtérülést számoltat a megadott számokból, és előre kezelteti az ellenérveket. A jogi szabályok kitalálásának tilalma azért fontos, mert a határozatképesség és a szavazási arány házanként és ügyenként más lehet.
+pitfalls:
+  - "Ellenőrizd a számítást, főleg a megtérülést: a modell a szorzásban és osztásban is tévedhet."
+  - "A szavazási szabályokat a közös képviselőnél vagy jogásznál ellenőrizd, ne a chatbot válaszára hagyatkozz."
+  - "A lakók nevét és lakásszámát ne írd be a chatbe."
+follow_ups:
+  - "Készíts a tájékoztatóból kifüggeszthető, nagy betűs változatot a lépcsőházba."
+  - "Írj rövid üzenetet a ház közös csoportjába, amely felhívja a figyelmet a javaslatra."
+core_fields: ["JAVASLAT", "HÁZ"]

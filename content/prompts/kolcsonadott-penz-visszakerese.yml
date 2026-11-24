@@ -1,0 +1,64 @@
+title: "Kölcsönadott pénz visszakérése barától vagy rokontól"
+seo_title: "Kölcsönadott pénz visszakérése: üzenetminták"
+summary: "Hogyan kérd vissza a kölcsönadott pénzt úgy, hogy a kapcsolat ne menjen rá? Három üzenet növekvő határozottsággal, és válasz a tipikus kifogásokra."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [pénz, kényes üzenet, kapcsolatok]
+published: "2026-11-24"
+published_at: '2026-11-24T21:10:00'
+updated: "2026-11-24"
+tested: []
+prompt: |
+  Kölcsönadtam pénzt valakinek, és szeretném visszakérni, de nem akarom, hogy ezen múljon a kapcsolatunk. Segíts megfogalmazni.
+
+  Kinek adtam, milyen a kapcsolatunk: [KINEK]
+  Mennyit, mikor, és mit beszéltünk meg a visszaadásról: [MEGÁLLAPODÁS]
+  Mi történt azóta (szóba került-e, kértem-e már, mit mondott): [ELŐZMÉNY]
+  Mi a fontosabb most: a pénz minél előbb, vagy a kapcsolat megóvása: [CÉL]
+
+  Kérem:
+  1. Három üzenetet, növekvő határozottsággal: egy barátságos emlékeztetőt, egy egyenesebb kérést konkrét javaslattal, és egy határozott, de nem bántó üzenetet arra az esetre, ha az első kettő nem működik.
+  2. Mindegyikben legyen konkrét javaslat: egy összeg és egy dátum, vagy részletfizetés, ha nehéz neki egyben.
+  3. Rövid válaszokat a tipikus kifogásokra („most nem megy”, „azt hittem, ajándék volt”, „majd megadom”).
+  4. Egy mondatot arról, mikor érdemes inkább személyesen vagy telefonon beszélni.
+
+  Ne fenyegetőzzön, ne hivatkozzon jogi lépésre, ne hozzon fel régi sérelmeket. Üzenetként küldhető, természetes, magyaros nyelven írj, tegezve.
+example_input:
+  - field: KINEK
+    value: "Egy régi barátom, Ádám. Gyerekkorunk óta ismerjük egymást."
+  - field: MEGÁLLAPODÁS
+    value: "Áprilisban adtam neki 150 000 forintot az autója javítására. Azt mondta, nyár végéig visszaadja."
+  - field: ELŐZMÉNY
+    value: "Szeptemberben egyszer szóba hoztam, azt mondta, „majd a hónap végén”. Azóta nem jött szóba, de közben nyaralni volt."
+  - field: CÉL
+    value: "A barátság fontosabb, de a pénzre is szükségem lenne decemberben."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **1. Barátságos emlékeztető**
+  Szia Ádám! Remélem, jól vagy. Kicsit kínos, de szóba hozom: az áprilisi 150 ezres kölcsön ügyében tudnál valamit mondani? Decemberben jól jönne. Ha egyben most nehéz, megoldjuk részletekben is.
+
+  **2. Egyenesebb kérés javaslattal**
+  Szia! Visszatérnék a kölcsönre, mert decemberre szükségem lenne rá. Mit szólnál, ha december 10-ig átutalnál 75 ezret, a többit pedig január 10-ig? Ha ez nem megy, mondj egy ütemezést, ami neked működik, és megbeszéljük.
+
+  **3. Határozott, de nem bántó**
+  Ádám, a kölcsönről már kétszer írtam, és nem kaptam választ. Ez nekem rosszul esik, mert fontos vagy nekem, és nem akarom, hogy ez közénk álljon. Kérlek, írd meg a héten, mikor és hogyan tudod visszaadni. Bármilyen reális ütemezés jó, csak beszéljük meg.
+
+  **Ha ezt mondja…**
+  - *„Most nem megy.”* „Értem. Mennyit tudnál havonta, és mikortól?”
+  - *„Azt hittem, ajándék volt.”* „Kölcsönnek szántam, és akkor úgy beszéltük meg, hogy nyár végéig visszaadod. Lehet, hogy félreértettük egymást, de nekem szükségem van rá.”
+  - *„Majd megadom.”* „Rendben, mondj egy dátumot, hogy ne kelljen újra szóba hoznom.”
+
+  **Mikor beszélj inkább élőszóban?** Ha a harmadik üzenetre sem válaszol, vagy ha érzed, hogy szégyelli a helyzetet. Egy hívásban könnyebb részletfizetésben megegyezni, mint írásban.
+why: |
+  A kölcsön visszakérése azért nehéz, mert a pénz és a kapcsolat egyszerre van tétben, és a legtöbben vagy túl sokáig hallgatnak, vagy egyszerre robbannak. A prompt fokozatos üzeneteket ad, mindegyikben konkrét összeggel és dátummal, mert a homályos kérésre („majd ha tudod”) homályos válasz jön. A fenyegetés és a régi sérelmek tilalma azt szolgálja, hogy a beszélgetés a megoldásról szóljon.
+pitfalls:
+  - "Ha nagyobb összegről van szó, vagy a másik fél tagadja a tartozást, kérj jogi tanácsot. A prompt nem jogi tanácsadás."
+  - "A bankszámlaszámodat ne írd be a chatbe, azt az üzenetbe utólag tedd bele."
+  - "Az első üzenet előtt gondold végig, mennyi az a minimum, amibe belemennél."
+follow_ups:
+  - "Írd át rövidebbre, Messenger-üzenetnek."
+  - "Írj egy változatot rokonnak, akivel ritkán beszélek."
+core_fields: ["KINEK", "MEGÁLLAPODÁS"]
