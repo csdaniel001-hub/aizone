@@ -1,0 +1,73 @@
+title: "Versenybeszámoló poszt a futásodról, túrádról vagy meccsedről"
+seo_title: "Versenybeszámoló poszt: élmény, eredmény, köszönet"
+summary: "A versenyed után a jegyzeteidből olyan poszt lesz, amit végig is olvasnak: a nap története, az eredményed, a nehéz pillanat és köszönet a segítőknek."
+category: sport
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [sport, verseny, közösségi média, futás, beszámoló]
+published: "2026-11-25"
+published_at: '2026-11-25T16:40:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Most futottam, tekertem vagy játszottam egy versenyen, és szeretnék róla egy jó posztot. Segíts megírni a jegyzeteimből.
+
+  A verseny: mi, hol, mikor, milyen táv vagy forma: [VERSENY]
+  Az eredményem és a célom előtte: [EREDMÉNY]
+  Ami történt, ahogy eszembe jut (jó és rossz pillanatok, időjárás, emberek): [JEGYZETEK]
+  Hova posztolom (Instagram, Facebook, Strava), és kiknek szól: [FELÜLET]
+
+  Kérem:
+  1. Egy posztot, ami egy erős pillanattal kezdődik, nem azzal, hogy „tegnap lefutottam…”.
+  2. Legyen benne a nap íve: az eleje, a nehéz rész, és a vége, röviden.
+  3. Az eredményt őszintén: ha nem sikerült a cél, azt se szépítsd, de ne is legyen sajnálkozó.
+  4. Köszönet azoknak, akiket megemlítettem (szurkolók, csapattárs, szervezők).
+  5. Felületenként igazítsd a hosszát: Instagramra rövidebb, Facebookra lehet hosszabb, Stravára tömör.
+  6. Egy-két kérdés a végén, ami beszélgetést indít.
+
+  Ne írj bele edzés- vagy egészségügyi tanácsot, és ne találj ki élményt, ami nincs a jegyzeteimben. Természetes, személyes hangon, tegezve írj.
+example_input:
+  - field: VERSENY
+    value: "Félmaraton Budapesten, október közepén."
+  - field: EREDMÉNY
+    value: "2:04:30. A célom 2 órán belül volt."
+  - field: JEGYZETEK
+    value: "Hideg reggel, jó tempóban indultam. A 15. km-nél a hídon szembeszél, ott lassultam be nagyon. A 18. km-nél a párom és a lányom várt egy táblával. A célban sírtam egy kicsit. A szervezők frissítőpontjai nagyon jók voltak."
+  - field: FELÜLET
+    value: "Instagram és Facebook, a barátaimnak és a futócsoportomnak."
+example_tool: Claude
+example_output: |
+  *A példa kitalált versenyről készült.*
+
+  **Instagram**
+  A 18. kilométernél egy kartontábla mentett meg. 🪧
+
+  Félmaraton, 2:04:30. A cél két órán belül volt, ez most nem jött össze. A 15. km-nél a hídon olyan szembeszél fogadott, hogy azt hittem, sétálni fogok.
+
+  Aztán ott állt a párom és a lányom a táblával, és onnan már nem volt kérdés, hogy beérek.
+
+  A célban sírtam. Nem az idő miatt.
+
+  Ti hol szoktatok a legnehezebben túljutni egy versenyen? 👇
+
+  **Facebook**
+  Félmaraton, 2:04:30. Leírom, mert ez a nap megérdemli.
+
+  Hideg reggel volt, és jól indultam: az első 10 kilométeren azt hittem, meglesz a két órán belüli idő. A 15. km-nél aztán felértem a hídra, és jött a szembeszél. Ott ment el a tervezett tempó, és ott kezdtem el fejben alkudozni magammal.
+
+  A 18. kilométernél ott állt a párom és a lányom egy táblával. Ennél jobb frissítő nem volt az egész pályán, pedig a szervezők frissítőpontjai tényleg kiválóak voltak, köszönet érte!
+
+  A cél két órán belül volt, 4 és fél perc hiányzott. Mégis büszke vagyok, és a célban sírtam egy kicsit. Jövőre újra próbálom.
+
+  Köszönöm a futócsoportnak a közös hétvégi köröket, és a családomnak, hogy reggel hétkor kint álltak a hidegben. ❤️
+
+  Ki fut tavasszal? Lehet, hogy addigra kell egy új tábla. 😄
+why: |
+  A legtöbb versenybeszámoló így kezdődik: „Tegnap lefutottam…”, és utána jön az idő. A prompt egy erős pillanattal nyit, mert az emberek a történetet olvassák végig, nem a számot. Az eredményt őszintén kezeli, mert egy el nem ért cél is lehet jó poszt, ha nem mentegetőzés. Az edzéstanácsot szándékosan kizárja: a beszámoló élmény, nem útmutató.
+pitfalls:
+  - "Ha másokat (például a gyerekedet) megemlítesz vagy fotón megmutatsz, kérdezd meg őket, vagy gondold át, mit szeretnél nyilvánosan megosztani."
+  - "A rajtszámos fotókon a rajtszámod és a neved alapján könnyen megtalálható vagy. Ha ez zavar, takard ki."
+follow_ups:
+  - "Írj belőle egy rövid sztoriszöveget három képhez."
+  - "Írj egy köszönő üzenetet a futócsoport chatjébe."
+core_fields: ["VERSENY", "JEGYZETEK"]

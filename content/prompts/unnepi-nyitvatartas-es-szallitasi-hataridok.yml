@@ -1,0 +1,82 @@
+title: "Ünnepi nyitvatartás és szállítási határidők: egy üzenet minden csatornára"
+seo_title: "Ünnepi nyitvatartás és szállítási határidő ügyfeleknek"
+summary: "Egy pontos üzenet az ünnepi nyitvatartásról és az utolsó rendelési napról, a weboldalra, az e-mailre, a közösségi médiára és az automatikus válaszra igazítva."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ügyfélszolgálat, ünnepek, nyitvatartás, szállítás, webshop]
+published: "2026-11-25"
+published_at: '2026-11-25T16:49:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Közeledik az ünnepi időszak, és szeretném egyértelműen közölni az ügyfeleinkkel a nyitvatartást és a szállítási határidőket. Írd meg az üzeneteket.
+
+  A cég, és hogyan érnek el minket (bolt, webshop, telefon, chat): [CÉG]
+  Az ünnepi nyitvatartás napra pontosan: [NYITVATARTÁS]
+  Szállítás: meddig kell rendelni, hogy az ünnepekre megérkezzen, futárcég, és mi van utána: [SZÁLLÍTÁS]
+  Ami ilyenkor sok kérdést szokott okozni (csere, visszaküldés, ajándékutalvány): [GYAKORI]
+
+  Kérem:
+  1. Egy rövid, jól átlátható szöveget a weboldal tetejére (sáv) és egy hosszabbat a GYIK vagy egy külön oldal számára.
+  2. Egy e-mailt a vásárlóknak, figyelemfelkeltő, de nem riogató tárgysorral.
+  3. Egy közösségi posztot és egy rövid sztoriszöveget.
+  4. Egy automatikus választ e-mailre és chatre arra az időre, amikor zárva vagyunk.
+  5. Rövid válaszokat a gyakori kérdésekre, hogy az ügyfélszolgálat egységesen válaszoljon.
+
+  Minden dátum mindenhol ugyanaz legyen. Ha a megadott adatokban ellentmondást vagy hiányt látsz (például nem derül ki, mikor indul újra a szállítás), kérdezz rá, mielőtt megírod. Közérthetően, barátságosan, tegezve vagy magázva a cég hangneméhez igazodva írj.
+example_input:
+  - field: CÉG
+    value: "Kis budapesti teázó bolt és webshop, telefon és e-mail ügyfélszolgálat. A vásárlóinkat tegezzük."
+  - field: NYITVATARTÁS
+    value: "December 23-ig a megszokott rend. December 24. és 26. között zárva. 27-én és 28-án 10 és 14 óra között nyitva. December 31. és január 1. zárva. Január 2-től a megszokott rend."
+  - field: SZÁLLÍTÁS
+    value: "Futárral. A karácsonyra érkezéshez december 18-án éjfélig kell rendelni. A 18. után leadott rendeléseket december 27-től küldjük."
+  - field: GYAKORI
+    value: "Ajándékba vett tea cseréje, ajándékutalvány e-mailben."
+example_tool: Claude
+example_output: |
+  *A példa kitalált bolttal készült.*
+
+  **Sáv a weboldal tetején**
+  🎄 Karácsonyra? Rendelj december 18-án éjfélig! Az ünnepi nyitvatartást itt találod →
+
+  **E-mail**
+  *Tárgy: Ha karácsonyra kéred, december 18-ig rendelj*
+
+  Szia!
+
+  Közeleg a karácsony, ezért összeszedtük, mire figyelj, ha teát szeretnél ajándékba:
+
+  - **Karácsonyra érkezés:** december 18-án éjfélig add le a rendelésed.
+  - **Utána:** a december 18. után leadott rendeléseket december 27-től küldjük.
+  - **Az üzletben:** december 23-ig a megszokott rend szerint vagyunk nyitva.
+
+  **Ünnepi nyitvatartás**
+  - December 24–26.: zárva
+  - December 27–28.: 10–14 óra
+  - December 31. és január 1.: zárva
+  - Január 2-től: a megszokott rend
+
+  Ha az utolsó pillanatban jut eszedbe valami: az ajándékutalványt e-mailben azonnal megkapod, az ünnepek alatt is.
+
+  Boldog ünnepeket!
+  A [bolt neve] csapata
+
+  **Automatikus válasz (zárva tartás alatt)**
+  Szia! Köszönjük az üzeneted. December 24–26. között zárva vagyunk, december 27-én válaszolunk. A rendelésed állapotát a futárcég oldalán tudod követni. Ajándékutalványt a webshopban az ünnepek alatt is vehetsz.
+
+  **Gyakori kérdések**
+  - *Becserélhetem a tea ajándékot?* Igen, bontatlan csomagolásban [cserehatáridő] napon belül, a blokkal vagy a rendelésszámmal.
+  - *Odaér-e karácsonyra, ha 19-én rendelek?* Sajnos nem, december 27-től küldjük.
+
+  **Egy kérdés:** a cseréhez nem adtál meg határidőt. Mennyi legyen? Ezt minden szövegben ugyanúgy kell feltüntetni.
+why: |
+  Az ünnepi időszakban az ügyfélszolgálatok legtöbb kérdése ugyanaz: „Odaér-e karácsonyra?” és „Mikor vagytok nyitva?”. Ha ezek a weboldalon, az e-mailben és a közösségi médiában eltérő dátummal szerepelnek, a hiba az ügyfélszolgálaton csapódik le. A prompt ezért egyszerre írja meg az összes csatornát ugyanazokkal a dátumokkal, és kérdez, ha hiányzik egy adat, ahelyett, hogy kitalálná.
+pitfalls:
+  - "A futárcég ünnepi határidőit mindig a futárcég saját oldalán ellenőrizd, mert évente változnak."
+  - "A cserére és a visszaküldésre vonatkozó szöveg a jogszabályi elállási jogot nem korlátozhatja. Ez a prompt nem jogi tanácsadás."
+follow_ups:
+  - "Írj egy rövid emlékeztető posztot december 16-ra, hogy még két napig lehet rendelni."
+  - "Írj egy január eleji üzenetet: újra a megszokott rendben vagyunk, és ekkor jár le az ajándékcsere."
+core_fields: ["NYITVATARTÁS", "SZÁLLÍTÁS"]

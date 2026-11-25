@@ -1,0 +1,80 @@
+title: "Kiállítás vagy szakmai vásár után: az érdeklődők utánkövetése"
+seo_title: "Kiállítás utáni utánkövetés: e-mail érdeklődőknek"
+summary: "A standnál gyűjtött névjegyekből és jegyzetekből sorrendet állít fel, és mindegyik csoportnak más üzenetet ír, úgy, hogy emlékezzenek rád, és válaszoljanak is."
+category: ertekesites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [értékesítés, kiállítás, utánkövetés, e-mail, érdeklődők]
+published: "2026-11-25"
+published_at: '2026-11-25T16:55:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Egy szakmai kiállításról jöttem vissza egy csomó névjeggyel és jegyzettel. Segíts rangsorolni és megírni az utánkövető üzeneteket.
+
+  A kiállítás és amit ott bemutattunk: [KIÁLLÍTÁS]
+  Az érdeklődők, név nélkül, mindegyiknél egy sor arról, ki, mit kérdezett, mennyire volt érdeklődő: [ÉRDEKLŐDŐK]
+  Mi a következő lépés, amit szeretnék (bemutató, ajánlat, próba, telefonhívás): [KÖVETKEZŐ]
+
+  Kérem:
+  1. Rangsorold az érdeklődőket három csoportba: forró (konkrét igény és időpont), langyos (érdeklődött, de nem sürgős), hideg (csak érdeklődés vagy anyaggyűjtés). Mindegyiknél egy mondatban indokolj.
+  2. Mindhárom csoportnak írj egy utánkövető e-mailt, és mindegyikben legyen egy pont, amit személyre szabhatok a jegyzetem alapján (amiről beszéltünk).
+  3. A forró csoportnál a levél végén egy konkrét javaslat legyen időponttal, a hidegnél csak egy hasznos anyag, nyomás nélkül.
+  4. Egy ütemezést: mikor menjen ki az első levél (a kiállítás utáni napokban), és mikor az emlékeztető, ha nem jön válasz.
+
+  Ne legyen sablonos („Örültünk, hogy megismerhettük…”), a levél első mondata utaljon arra, amiről beszéltünk. Tegezve vagy magázva a szakma szokása szerint, rövid, tárgyszerű levelek legyenek.
+example_input:
+  - field: KIÁLLÍTÁS
+    value: "Egy budapesti élelmiszeripari szakkiállítás, ahol a hűtőkamrákba szánt hőmérséklet-figyelő rendszerünket mutattuk be."
+  - field: ÉRDEKLŐDŐK
+    value: "1. Egy pékség üzemvezetője: két hűtőkamrájuk van, márciusig cserélni akarják a régi rendszert, árajánlatot kért. 2. Egy étteremlánc beszerzője: érdeklődött, de jövőre csak a költségvetés után döntenek. 3. Egy egyetemista: szakdolgozatot ír a témáról. 4. Egy húsüzem minőségbiztosítója: a hatósági ellenőrzés miatt naplózás kell neki, bemutatót kért."
+  - field: KÖVETKEZŐ
+    value: "Forróknak online bemutató, a többieknek tájékoztató anyag."
+example_tool: Claude
+example_output: |
+  *A példa kitalált érdeklődőkkel készült.*
+
+  **Rangsor**
+  - *Forró:* 1. pékség (márciusi határidő és árajánlatkérés), 4. húsüzem (konkrét igény, bemutatót kért).
+  - *Langyos:* 2. étteremlánc (érdeklődik, de a döntés a jövő évi költségvetés után lesz).
+  - *Hideg:* 3. egyetemista (nem vásárló, de egy kedves válasz sokat számít, és a szakma kicsi).
+
+  **Forró csoport**
+  *Tárgy: A két hűtőkamra cseréje márciusig*
+
+  Kedves [Név]!
+
+  A kiállításon a két hűtőkamrájuk régi rendszerének cseréjéről beszéltünk, márciusi határidővel. [Személyre szabva: a húsüzemnél „a hatósági ellenőrzéshez szükséges naplózásról”.]
+
+  Az árajánlatot a hét végéig elküldöm. Előtte egy 20 perces online bemutatón megmutatnám, hogyan nézne ki a rendszer az Önök kamráinál. Megfelelne jövő kedden 10 órakor vagy csütörtökön 14 órakor?
+
+  Üdvözlettel:
+  [Név]
+
+  **Langyos csoport**
+  *Tárgy: Hőmérséklet-figyelés, ha jövőre napirendre kerül*
+
+  Kedves [Név]!
+
+  A kiállításon mondta, hogy a költségvetés után döntenek a hűtőrendszerekről. Csatolok egy kétoldalas összefoglalót, amit a döntés előkészítésekor hasznos lehet továbbítani. Ha tavasszal aktuális lesz, szívesen tartok bemutatót.
+
+  **Hideg csoport**
+  *Tárgy: Anyag a szakdolgozatodhoz*
+
+  Szia!
+
+  A standnál a szakdolgozatodról beszéltünk. Csatolok egy műszaki leírást, ha hasznos. Ha kérdésed van a rendszerről, írj nyugodtan.
+
+  **Ütemezés**
+  - *Forrók:* a kiállítás utáni első munkanapon. Emlékeztető 3-4 nap múlva.
+  - *Langyos:* 2-3 nappal később. Emlékeztető egy hónap múlva, egy hasznos hírrel vagy esettanulmánnyal.
+  - *Hideg:* egy héten belül, emlékeztető nélkül.
+why: |
+  A kiállításokon gyűjtött névjegyek nagy része a fiókban marad, vagy mindenki ugyanazt a sablonlevelet kapja egy hét múlva, amikor már senki nem emlékszik a beszélgetésre. A prompt előbb rangsorol, mert a forró érdeklődőket napokon belül el kell érni, és más üzenetet kívánnak, mint aki csak anyagot gyűjtött. Minden levél első mondata a konkrét beszélgetésre utal, mert ettől emlékeznek rád, és ettől válaszolnak.
+pitfalls:
+  - "Az érdeklődők nevét és elérhetőségét ne másold be a chatbe. A rangsoroláshoz elég, ha a cég típusát és a jegyzetedet írod be."
+  - "Hírlevélre csak az iratkozhat fel, aki ehhez kifejezetten hozzájárult. A névjegy átadása ezt még nem jelenti."
+follow_ups:
+  - "A pékség nem válaszolt. Írj egy rövid emlékeztetőt."
+  - "Készíts egy táblázatot az érdeklődőkről: csoport, következő lépés, határidő."
+core_fields: ["KIÁLLÍTÁS", "ÉRDEKLŐDŐK"]

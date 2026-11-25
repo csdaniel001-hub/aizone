@@ -1,0 +1,74 @@
+title: "Szerződésmegújítás előtti beszélgetés: maradjon az ügyfél, és tudd, miért"
+seo_title: "Szerződésmegújítás ügyféllel: felkészülés és kérdések"
+summary: "A lejárat előtt felkészít a beszélgetésre: mit ért el az ügyfél eddig, hol lehet elégedetlen, mit kérdezz tőle, és mit ajánlj, ha árat vagy lemondást hoz szóba."
+category: ertekesites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [értékesítés, szerződésmegújítás, ügyfélmegtartás, tárgyalás]
+published: "2026-11-25"
+published_at: '2026-11-25T16:52:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Egy ügyfelünk szerződése hamarosan lejár, és szeretnék jól felkészülni a megújításról szóló beszélgetésre. Segíts.
+
+  Az ügyfél: ki, mióta dolgozunk együtt, mit vesz tőlünk, mennyiért: [ÜGYFÉL]
+  Ami az elmúlt időszakban történt (eredmények, panaszok, használat, változás náluk): [ELŐZMÉNYEK]
+  Mikor jár le a szerződés, és mit szeretnénk (ugyanígy, áremeléssel, bővítéssel): [CÉL]
+  Mit sejtek, mi lesz az ügyfél álláspontja (árat kér, konkurenciát említ, mondana le): [SEJTÉS]
+
+  Kérem:
+  1. Egy rövid összefoglalót arról, mit ért el az ügyfél velünk, számokkal, ha van. Ezzel nyissuk a beszélgetést, ne az árral.
+  2. Jelöld a kockázatokat: hol lehet elégedetlen, mit hallgatott el esetleg, mi változott náluk.
+  3. 6-8 kérdést a beszélgetésre, ami kideríti, mi lesz a fontos nekik a következő évben. Nyitott kérdések legyenek, ne vezessenek rá a válaszra.
+  4. Mit mondjak, ha árat kér, ha a konkurenciát említi, vagy ha lemondást hoz szóba. Mindegyikre egy-két mondat, és egy javaslat, amit cserébe ajánlhatunk (hosszabb szerződés, kisebb csomag, plusz szolgáltatás).
+  5. Mi az, amit ne ígérjek meg a beszélgetésen, mert előbb belsőleg egyeztetni kell.
+
+  Ne legyen manipulatív, és ne nyomjon. Tárgyszerű, partneri hangon írj.
+example_input:
+  - field: ÜGYFÉL
+    value: "Egy 40 fős logisztikai cég, két éve használja a raktárkezelő szoftverünket, évi 2,4 millió forintért."
+  - field: ELŐZMÉNYEK
+    value: "Az idén 15 százalékkal kevesebb hibás kiszállítás volt náluk a szoftver bevezetése óta, ezt ők mondták. Tavasszal két hétig lassú volt a rendszer, panaszkodtak. Új operatív igazgatójuk van szeptember óta."
+  - field: CÉL
+    value: "Január 31-én jár le. 8 százalékos áremelést szeretnénk."
+  - field: SEJTÉS
+    value: "Az új igazgató valószínűleg mindent felülvizsgál, és lehet, hogy egy olcsóbb szoftvert néz."
+example_tool: Claude
+example_output: |
+  *A példa kitalált ügyféllel készült.*
+
+  **Nyitó összefoglaló**
+  Két év alatt a hibás kiszállítások száma 15 százalékkal csökkent náluk, ezt ők maguk mondták. Ezzel kezdd: „Ezt mondtátok az év közepén. Hol tartotok most ebben?”
+
+  **Kockázatok**
+  - *Új operatív igazgató:* nem ő választott minket, és nem ismeri a két évvel ezelőtti állapotot. Neki az eredményeket újra el kell mondani, a korábbi döntéshozóval együtt, ha lehet.
+  - *A tavaszi lassulás:* ha nem beszéltetek róla rendesen, ez lesz az első érve. Inkább te hozd szóba, mint ő.
+  - *Áremelés egy felülvizsgálat közepén:* ez gyanút kelthet, jól kell indokolni.
+
+  **Kérdések a beszélgetésre**
+  1. Mi változott a raktárban az elmúlt fél évben?
+  2. Mit tart az új vezetés a legfontosabbnak jövőre?
+  3. Mi az, ami most a legtöbb időt viszi el a csapatnak?
+  4. Mikor éreztétek legutóbb, hogy a rendszer akadályoz?
+  5. Hogyan mérik nálatok, hogy egy szoftver megéri-e?
+  6. Ki vesz még részt a döntésben a megújításról?
+
+  **Ha ezt mondják**
+  - *Árat kérnek:* „Értem. Nézzük meg, mire használjátok ténylegesen. Ha egy kisebb csomag is elég, abban meg tudunk állapodni.” Cserébe: kétéves szerződés változatlan áron.
+  - *A konkurenciát említik:* „Mit tud az, amit mi nem? Ha konkrét funkció hiányzik, nézzük meg, van-e megoldásunk rá.” Ne szidd a konkurenciát.
+  - *Lemondást hoznak szóba:* „Mi lenne az a változás, ami miatt maradnátok?” Ha a válasz nem az ár, ott tudsz segíteni.
+
+  **Ne ígérd meg előre**
+  - Árkedvezményt a 8 százalékos emelés helyett.
+  - Új funkciót fejlesztési dátummal.
+  - Kártérítést a tavaszi lassulásért.
+why: |
+  A szerződésmegújítások többsége ott csúszik el, hogy az értékesítő az árral nyit, és az ügyfél azonnal védekezni kezd. A prompt az elért eredményekkel nyittat, mert a megújítás valójában arról szól, megérte-e az elmúlt év. A kockázatok kiemelése azért fontos, mert egy új döntéshozó vagy egy rosszul lezárt panasz könnyen felülírja a két év közös munkáját. A „ne ígérd meg” lista megóv attól, hogy a beszélgetés hevében olyat vállalj, amit belsőleg nem tudtok teljesíteni.
+pitfalls:
+  - "Az ügyfél eredményeit csak akkor idézd számmal, ha tőlük származnak, vagy közösen mértétek. A saját becslést ne add ki az ő eredményükként."
+  - "A szerződéses összegeket és a cégnevet a nyilvános chatbotokban érdemes elhagyni vagy általánosítani, ha a cég szabályzata ezt kéri."
+follow_ups:
+  - "Írj egy rövid e-mailt, amivel időpontot kérek a beszélgetésre."
+  - "A beszélgetés után: ezt mondták. Írj belőle megújítási ajánlatot."
+core_fields: ["ÜGYFÉL", "CÉL"]

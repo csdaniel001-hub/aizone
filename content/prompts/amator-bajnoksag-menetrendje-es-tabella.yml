@@ -1,0 +1,87 @@
+title: "Amatőr bajnokság menetrendje és tabellája, vita nélkül"
+seo_title: "Amatőr bajnokság menetrend: sorsolás, tabella, szabály"
+summary: "Megadod a csapatokat, a pályákat és a szabad napokat, és kapsz egy igazságos körmérkőzéses menetrendet, tabellasablont és egyoldalas versenyszabályzatot."
+category: sport
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [sport, bajnokság, menetrend, tabella, szervezés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:43:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Amatőr bajnokságot szervezek, és szeretnék egy igazságos menetrendet és egyértelmű szabályokat. Segíts.
+
+  A sportág, a csapatok neve és száma: [CSAPATOK]
+  Hány kör legyen (egyszer vagy oda-vissza mindenki mindenkivel): [KÖRÖK]
+  A pályák, napok, időpontok, és mikor nem lehet játszani: [IDŐPONTOK]
+  Amit eddig vitát okozott (pontozás, holtverseny, elmaradt meccs): [VITÁK]
+
+  Kérem:
+  1. Körmérkőzéses menetrendet fordulónként, úgy, hogy minden csapat mindenkivel pontosan annyiszor játsszon, amennyit megadtam. Páratlan csapatszámnál legyen jelölve, ki pihen.
+  2. Ellenőrizd a menetrendet: sorold fel csapatonként, kivel mikor játszik, hogy látszódjon, nincs ismétlődés vagy kihagyás.
+  3. Egy tabellasablont (helyezés, csapat, meccs, győzelem, döntetlen, vereség, lőtt és kapott gól vagy pont, különbség, pont), amit táblázatba tudok másolni.
+  4. Egy egyoldalas szabályzatot: pontozás, holtversenyi sorrend (például egymás elleni eredmény, majd gólkülönbség), elmaradt és halasztott meccs, ki jelenti be az eredményt és hova.
+
+  A menetrendnél inkább kérdezz, ha valami nem egyértelmű, mint hogy rosszat adj. Tegezve, rendezetten írj.
+example_input:
+  - field: CSAPATOK
+    value: "Kispályás foci, 6 csapat: Vasutas, Kertvárosi Fiúk, Ügyvédi Kar, Pék FC, Retro, Hétfő Esti."
+  - field: KÖRÖK
+    value: "Egyszer mindenki mindenkivel."
+  - field: IDŐPONTOK
+    value: "Egy pálya, hétfő esténként 18, 19 és 20 órakor, egy este egy forduló. December 22. és 29. kimarad."
+  - field: VITÁK
+    value: "Tavaly vita volt a holtversenyből és abból, hogy mi van, ha egy csapat nem jön el."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapatokkal készült.*
+
+  **Menetrend (5 forduló, fordulónként 3 meccs: 18, 19, 20 óra)**
+
+  *1. forduló*
+  Vasutas – Hétfő Esti · Kertvárosi Fiúk – Retro · Ügyvédi Kar – Pék FC
+
+  *2. forduló*
+  Vasutas – Retro · Hétfő Esti – Pék FC · Kertvárosi Fiúk – Ügyvédi Kar
+
+  *3. forduló*
+  Vasutas – Pék FC · Retro – Ügyvédi Kar · Hétfő Esti – Kertvárosi Fiúk
+
+  *4. forduló*
+  Vasutas – Ügyvédi Kar · Pék FC – Kertvárosi Fiúk · Retro – Hétfő Esti
+
+  *5. forduló*
+  Vasutas – Kertvárosi Fiúk · Ügyvédi Kar – Hétfő Esti · Pék FC – Retro
+
+  A dátumokat a hétfőkhöz rendeld, a december 22-i és 29-i hétfőt kihagyva.
+
+  **Ellenőrzés (ki kivel, melyik fordulóban)**
+  - *Vasutas:* Hétfő Esti (1), Retro (2), Pék FC (3), Ügyvédi Kar (4), Kertvárosi Fiúk (5)
+  - *Kertvárosi Fiúk:* Retro (1), Ügyvédi Kar (2), Hétfő Esti (3), Pék FC (4), Vasutas (5)
+  - *Ügyvédi Kar:* Pék FC (1), Kertvárosi Fiúk (2), Retro (3), Vasutas (4), Hétfő Esti (5)
+  - *Pék FC:* Ügyvédi Kar (1), Hétfő Esti (2), Vasutas (3), Kertvárosi Fiúk (4), Retro (5)
+  - *Retro:* Kertvárosi Fiúk (1), Vasutas (2), Ügyvédi Kar (3), Hétfő Esti (4), Pék FC (5)
+  - *Hétfő Esti:* Vasutas (1), Pék FC (2), Kertvárosi Fiúk (3), Retro (4), Ügyvédi Kar (5)
+
+  Mindenki mindenkivel egyszer játszik, ismétlés nincs.
+
+  **Tabella**
+  | Hely | Csapat | M | Gy | D | V | LG | KG | GK | P |
+  |---|---|---|---|---|---|---|---|---|---|
+
+  **Szabályzat**
+  - *Pontozás:* győzelem 3 pont, döntetlen 1, vereség 0.
+  - *Holtverseny:* 1. egymás elleni eredmény, 2. gólkülönbség, 3. több lőtt gól, 4. sorsolás.
+  - *Ha egy csapat nem jön el:* 15 perc várakozás után a meccs 3–0-val az ellenfélé. Kétszeri távolmaradás után a szervező dönt a csapat kizárásáról.
+  - *Halasztás:* legalább 48 órával előtte, mindkét csapat beleegyezésével, és a bajnokság utolsó fordulója előtt le kell játszani.
+  - *Eredmény:* a hazai csapat kapitánya a meccs után egy órán belül beírja a közös chatbe.
+why: |
+  Egy amatőr bajnokság legtöbb vitája nem a pályán, hanem a menetrendből és a szabályokból születik. A prompt ezért kéri, hogy a menetrendet csapatonként visszaellenőrizze, mert a chatbotok kézzel írt sorsolásnál könnyen kihagynak vagy megdupláznak egy párosítást. A holtversenyt és az elmaradt meccset előre rögzítő szabályzat azért kell, mert ezekről a szezon közepén már nem lehet vita nélkül dönteni.
+pitfalls:
+  - "Az ellenőrző listát mindig nézd át magad is. Nagyobb csapatszámnál kérd meg a chatbotot, hogy táblázatban is mutassa meg, kivel ki hányszor játszik."
+  - "A szabályzatot a szezon előtt küldd el minden kapitánynak, és kérj tőlük visszaigazolást."
+follow_ups:
+  - "Írd át oda-vissza körösre, a tavaszi fordulókkal együtt."
+  - "Készíts egy rövid, kapitányoknak szóló üzenetet a menetrendről és a szabályokról."
+core_fields: ["CSAPATOK", "IDŐPONTOK"]

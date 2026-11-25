@@ -1,0 +1,81 @@
+title: "Ügyfél kéri a személyes adatait vagy azok törlését: válasz GDPR-kérésre"
+seo_title: "GDPR adatkérés megválaszolása: hozzáférés és törlés"
+summary: "Ha egy ügyfél kéri, hogy mondd meg, milyen adatait tároljátok, vagy töröld őket, a prompt rendezi a teendőket, és pontos választ ír határidővel."
+category: ugyfelszolgalat
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ügyfélszolgálat, GDPR, adatvédelem, személyes adat, válaszlevél]
+published: "2026-11-25"
+published_at: '2026-11-25T16:46:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Egy ügyfél adatvédelmi kérést küldött. Segíts átgondolni a teendőket és megírni a választ.
+
+  A kérés szövege, név és elérhetőség NÉLKÜL: [KÉRÉS]
+  Milyen cég vagyunk, és milyen adatokat kezelünk az ügyfelekről, hol (webshop, hírlevél, számlázás, CRM): [ADATAINK]
+  Mikor érkezett a kérés: [DÁTUM]
+  Van-e adatvédelmi felelősünk vagy jogászunk: [FELELŐS]
+
+  Kérem:
+  1. Mondd meg, milyen típusú kérés ez (hozzáférés, helyesbítés, törlés, leiratkozás, adathordozás), és ha több is, válaszd szét.
+  2. Egy belső teendőlistát: hol kell megkeresni az ügyfél adatait, mit kell törölni vagy kiadni, és mit nem lehet törölni (például a számlákat jogszabály miatt meg kell őrizni).
+  3. Hogyan ellenőrizzük, hogy tényleg az ügyfél kéri (ne adjunk ki adatot idegennek), de ne nehezítsük feleslegesen.
+  4. Egy választ az ügyfélnek: köszönjük a kérést, mit teszünk, mikorra, és mi az, amit nem tudunk törölni, és miért.
+  5. Figyelmeztess a válaszadási határidőre, és írd oda, hogy a pontos szabályokat az adatvédelmi felelőssel ellenőrizni kell.
+
+  Közérthetően, udvariasan, magázva írd az ügyfélnek szóló levelet. A belső részeknél légy tömör.
+example_input:
+  - field: KÉRÉS
+    value: "„Szeretném tudni, milyen adataimat tárolják, és kérem, hogy töröljék a fiókomat és minden adatomat. Hírlevelet se küldjenek többet.”"
+  - field: ADATAINK
+    value: "Kis online cipőbolt. Webshopfiók (név, cím, telefon, rendelések), hírlevél-feliratkozás, számlázó program, és egy táblázat a reklamációkról."
+  - field: DÁTUM
+    value: "November 24."
+  - field: FELELŐS
+    value: "Nincs külön, a könyvelőnk szokott segíteni."
+example_tool: Claude
+example_output: |
+  *A példa kitalált üggyel készült. Ez nem jogi tanácsadás.*
+
+  **A kérés típusa**
+  Három kérés van benne: 1) hozzáférés (milyen adatokat tárolunk), 2) törlés (fiók és adatok), 3) leiratkozás a hírlevélről.
+
+  **Belső teendők**
+  1. *Hírlevél:* azonnal iratkoztasd le. Ez a legegyszerűbb, és erre nem kell várni.
+  2. *Adatok összegyűjtése:* webshopfiók, rendelések, hírlevéllista, számlázó program, reklamációs táblázat. Mindenhonnan írd ki, mit tárolsz róla.
+  3. *Törlés:* a webshopfiókot, a hírlevél-adatokat és a lezárt reklamációt törölheted.
+  4. *Ami marad:* a kiállított számlákat a számviteli szabályok miatt több évig meg kell őrizni. Ezeket nem törölheted, de az ügyfélnek meg kell mondani, hogy miért maradnak.
+
+  **Azonosítás**
+  Ha a kérés arról az e-mail-címről jött, ami a fiókhoz tartozik, ez általában elég. Ha másik címről, kérj vissza egy adatot, amit csak ő tudhat (például egy rendelésszámot). Személyi igazolványt ne kérj.
+
+  **Válasz az ügyfélnek**
+
+  Tárgy: Adatvédelmi kérése
+
+  Tisztelt [Név]!
+
+  Köszönjük megkeresését. Hírlevelünkről a mai napon leiratkoztattuk.
+
+  Mellékelten küldjük, milyen adatait kezeljük: a webshopfiókjában tárolt nevét, címét és telefonszámát, a rendeléseit, a hírlevél-feliratkozását, valamint egy korábbi reklamációját.
+
+  Kérésére a webshopfiókját, a hírlevél-adatait és a reklamációval kapcsolatos adatait töröljük. A kiállított számlákat jogszabály alapján meg kell őriznünk, ezért ezeket a megőrzési idő végéig tároljuk, más célra nem használjuk őket.
+
+  A törlést [dátum]-ig elvégezzük, és erről értesítjük.
+
+  Üdvözlettel:
+  [Név]
+  [Cég]
+
+  **Határidő**
+  Az ilyen kérésekre általában egy hónapon belül kell válaszolni, ami november 24-től számít. A pontos szabályokat és a számlák megőrzési idejét a könyvelőddel vagy egy adatvédelmi szakértővel ellenőrizd.
+why: |
+  Egy kis cégnél egy adatvédelmi kérés gyakran pánikot vagy halogatást okoz, pedig a határidő fut. A prompt előbb szétválasztja a kéréseket, mert egy levélben sokszor több is van, és ezek különböző lépést kívánnak. Külön kiemeli azt, amit nem lehet törölni, mert az ügyfélnek ezt is meg kell magyarázni. Az azonosításnál a túlzott óvatosságtól is óv: egy személyi igazolvány bekérése több adatot gyűjt, mint amennyit törölni kellene.
+pitfalls:
+  - "Ez a prompt nem jogi tanácsadás. Összetett vagy vitás esetben kérj adatvédelmi szakértőt."
+  - "Az ügyfél nevét, e-mail-címét és a tárolt adatait ne másold be a chatbe. Elég, ha leírod, milyen típusú adatokat kezeltek."
+follow_ups:
+  - "Írj egy rövid belső eljárásrendet arra, hogyan kezeljük az ilyen kéréseket a jövőben."
+  - "Az ügyfél azt írja, a számlákat is töröljük. Hogyan válaszoljak?"
+core_fields: ["KÉRÉS", "ADATAINK"]
