@@ -1,0 +1,68 @@
+title: "Koncert-setlist összeállítása, hogy ne üljön le a közönség"
+seo_title: "Setlist összeállítása koncertre: sorrend és átvezetők"
+summary: "Megadod a dalaitokat és a műsoridőt, és kapsz egy sorrendet ívvel, tartalékdalokkal és rövid átkötő szövegekkel, amit a színpadon tényleg ki lehet mondani."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [zenekar, koncert, setlist, fellépés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:00:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Koncertre készülünk, és jó sorrendet szeretnénk a dalainkból. Segíts összeállítani a setlistet.
+
+  A dalaink: cím, tempó (lassú, közepes, gyors), hangulat, és melyik a legismertebb: [DALOK]
+  A fellépés: hol, mennyi a műsoridő, mi előtt vagy után lépünk fel: [FELLÉPÉS]
+  A közönség (ismernek-e minket, eljönnek-e kifejezetten miattunk): [KÖZÖNSÉG]
+  Technikai korlátok (hangolás, hangszercsere, ki énekel melyik dalban): [TECHNIKA]
+
+  Kérem:
+  1. Egy setlistet, ami belefér a műsoridőbe, dalonként egy mondattal arról, miért az a helye.
+  2. Jelöld, hol vannak a csúcspontok és hol a lélegzetvételnyi szünetek. Ne legyen három lassú dal egymás után.
+  3. Két tartalékdalt: egyet, ha kifutunk az időből (melyiket hagyjuk ki), és egyet ráadásnak.
+  4. Rövid átkötő mondatokat 2-3 helyre, ahol hangolni kell vagy hangszert cserélünk, hogy ne legyen kínos csend.
+
+  Ne írj hosszú konferanszt. Az átkötők legyenek rövidek, természetesek, olyanok, amiket egy zenész tényleg mondana. Tegezve, közvetlenül írj.
+example_input:
+  - field: DALOK
+    value: "Szélcsend (lassú, balladás), Ugyanaz a busz (gyors, a legismertebb), Tükör (közepes), Novemberi (lassú), Rossz irány (gyors), Hazafelé (közepes, sing-along refrén), Pince (gyors, zajos), Lámpák (közepes), Utolsó ital (lassú, akusztikus)"
+  - field: FELLÉPÉS
+    value: "Budapesti klub, 40 perc, mi vagyunk a második zenekar a háromból."
+  - field: KÖZÖNSÉG
+    value: "Kevesen ismernek minket, a főzenekar közönsége lesz ott."
+  - field: TECHNIKA
+    value: "A Novemberinél és az Utolsó italnál akusztikus gitárra váltunk, a Pincében a basszusgitáros énekel."
+example_tool: Claude
+example_output: |
+  *A példa kitalált zenekarral készült.*
+
+  **Setlist (kb. 38 perc)**
+  1. *Rossz irány:* gyors nyitás, mert aki nem ismer, annak az első fél percben kell eldöntenie, hogy figyel-e.
+  2. *Ugyanaz a busz:* a legismertebb dal korán jön, amíg a terem még tele van a főzenekarra várókkal.
+  3. *Tükör:* közepes tempó, itt lehet először köszönni.
+  4. *Lámpák:* lendületben tart, de kíméli a hangot a következő blokk előtt.
+  5. *Novemberi:* az első lassú dal, akusztikus gitárral. Ez a csend pillanata.
+  6. *Hazafelé:* visszahozza az energiát, és a refrént a közönség is tudja énekelni a második körre.
+  7. *Pince:* a csúcspont, a legzajosabb dal a vége felé.
+  8. *Szélcsend:* lassú, emlékezetes zárás. A Pince után ez a dal marad meg a közönségben, amíg a főzenekar színpadra áll.
+
+  **Csúcsok és szünetek:** csúcs a 2. és a 7. dalnál, levegővétel az 5. dalnál, és a 8. a lecsengés.
+
+  **Tartalék**
+  - Ha kifutottok az időből: a *Lámpák* maradjon ki, nélküle is ív marad.
+  - Ráadásnak: *Utolsó ital*, akusztikusan, ha a főzenekar előtt még van idő.
+
+  **Átkötők**
+  - Gitárcsere a Novemberi előtt: „Most lassítunk egy kicsit. Ezt a dalt egy novemberi éjszakán írtuk, amikor senki nem aludt.”
+  - Hangolás a Hazafelé előtt: „Amíg hangolunk: ki látott minket már élőben? Akkor ti tudjátok a refrént.”
+  - A Pince előtt: „Ezt a dalt Peti énekli, aki eddig csak basszusozott. Most kiderül, miért.”
+why: |
+  Egy jó setlist nem a dalok legjobb sorrendje papíron, hanem az, ami egy idegen közönséget is ott tart. A prompt ezért kéri, hogy a legismertebb dal korán jöjjön, ne a végére tartogassátok, és hogy minden dal helyét indokolja, így ha valamit átraktok, látjátok, mit bontotok meg. A tartalékdalok azért kellenek, mert klubkoncerten szinte mindig csúszik az idő.
+pitfalls:
+  - "A dalok hosszát mérjétek le a próbán, ne becsüljétek. A setlist ideje enélkül csak tipp."
+  - "Az átkötőket ne olvassátok fel papírról. Elég, ha a lényegük megvan, a színpadon mondjátok a saját szavaitokkal."
+follow_ups:
+  - "Írd át 25 percre, fesztiválnyitónak."
+  - "Ugyanez akusztikus felállásban, kávézós fellépésre."
+core_fields: ["DALOK", "FELLÉPÉS"]

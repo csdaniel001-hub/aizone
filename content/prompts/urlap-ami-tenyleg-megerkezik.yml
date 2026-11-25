@@ -1,0 +1,74 @@
+title: "Kapcsolatfelvételi űrlap, ami tényleg megérkezik, és nem csak spam jön rajta"
+seo_title: "Kapcsolati űrlap beállítása: megérkezik, spam nélkül"
+summary: "Az AI-jal épített oldalad űrlapja szépen néz ki, de az üzenetek nem érkeznek meg. Kiderül, miért, és lépésenként beállítod a küldést és a spamszűrést."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vibe coding, űrlap, e-mail, spam, weboldal]
+published: "2026-11-25"
+published_at: '2026-11-25T16:48:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Van egy kapcsolatfelvételi űrlap az AI-jal épített oldalamon, de nem vagyok biztos benne, hogy működik. Segíts rendbe tenni.
+
+  Az oldal: mivel készült, hol fut (saját tárhely, Vercel, Netlify, WordPress): [OLDAL]
+  Mi történik most, amikor valaki elküldi az űrlapot (semmi, hibaüzenet, megérkezik, de spam): [MOST]
+  Hova szeretném kapni az üzeneteket (e-mail, táblázat, Slack): [CÉL]
+  Az űrlap kódja, vagy hogy hol van: [KÓD]
+
+  Kérem:
+  1. Előbb mondd meg, valószínűleg miért nem érkezik meg az üzenet. Sok AI által írt űrlap csak kinézetre működik, valójában sehova nem küld semmit.
+  2. Javasolj 2-3 megoldást a tárhelyemhez illően (például a tárhely saját űrlapkezelője, egy űrlapküldő szolgáltatás, vagy saját szerverfüggvény), egyszerűen elmagyarázva az előnyöket és a hátrányokat.
+  3. A választott megoldást lépésenként, és írd meg, mit kérjek a kódoló AI-tól.
+  4. Spam ellen: rejtett csapdamező (honeypot), egyszerű ellenőrzés vagy captcha, és melyik mennyire zavarja a valódi látogatót.
+  5. Adatvédelem: mit kell az űrlap mellé írni (mire használom az adatot, adatkezelési tájékoztató link), és mit ne kérjek feleslegesen.
+  6. Egy tesztelési listát: mit küldjek be próbaként, és honnan tudom, hogy minden rendben.
+
+  Kezdőnek magyarázz. Ne tervezz bele adatbázist, ha nem muszáj.
+example_input:
+  - field: OLDAL
+    value: "Egy fodrászszalon bemutatkozó oldala, Lovable-lel készült, Netlifyn fut."
+  - field: MOST
+    value: "Elküldés után kiírja, hogy „Köszönjük!”, de semmi nem jön az e-mail-fiókomba."
+  - field: CÉL
+    value: "Az e-mail-fiókomba."
+  - field: KÓD
+    value: "A Contact.tsx fájlban van, egy név, telefonszám, e-mail és üzenet mező."
+example_tool: Claude
+example_output: |
+  *A példa kitalált oldallal készült.*
+
+  **Miért nem érkezik meg?**
+  Nagy valószínűséggel az űrlap csak kiírja a köszönő üzenetet, de az adatokat nem küldi el sehova. Ez nagyon gyakori az AI által épített oldalaknál: a gomb működik, a háttérben viszont nincs küldés. Ezt a Contact.tsx-ben ellenőrizheted: ha a küldés gombhoz csak egy állapotváltás tartozik (például „sikeres = igaz”), és nincs hálózati hívás, akkor ez a gond.
+
+  **Megoldások Netlifyhoz**
+  1. *Netlify saját űrlapkezelése:* a legegyszerűbb, mert az oldalad már ott fut. Az ingyenes csomagban korlátozott számú beküldés jár havonta, egy szalonnak ez általában elég. Hátránya: Reactnál van egy kis trükk a beállításban.
+  2. *Űrlapküldő szolgáltatás:* egy külső szolgáltatás továbbítja e-mailben. Egyszerű, de az adatok egy harmadik félhez is eljutnak.
+  3. *Saját szerverfüggvény e-mail-küldővel:* a legrugalmasabb, de kezdőnek ez a legbonyolultabb.
+
+  **Javaslat: Netlify Forms, lépésenként**
+  Ezt írd a kódoló AI-nak:
+  „A Contact.tsx űrlapját állítsd be Netlify Formshoz. Reacthoz kell egy rejtett HTML-változat is, hogy a Netlify felismerje az űrlapot. Adj hozzá egy rejtett honeypot mezőt a spam ellen. Elküldéskor valóban küldje el az adatokat, és csak sikeres küldés után írja ki, hogy »Köszönjük!«, hiba esetén pedig egy hibaüzenetet.”
+  Utána a Netlify felületén az űrlap beállításainál add meg az e-mail-címedet az értesítéshez.
+
+  **Spam ellen**
+  - *Honeypot:* egy rejtett mező, amit csak a robotok töltenek ki. A látogató nem veszi észre. Ezzel kezdj.
+  - *Captcha:* hatékonyabb, de zavarja a látogatót. Csak akkor kapcsold be, ha a honeypot után is sok a spam.
+
+  **Adatvédelem**
+  Írd a gomb fölé: „Az adataidat csak arra használjuk, hogy válaszoljunk az üzenetedre.” és egy link az adatkezelési tájékoztatóra. Kérdezd meg magadtól: kell-e a telefonszám és az e-mail is? Ha a válaszhoz elég az egyik, a másik legyen opcionális.
+
+  **Tesztelés**
+  1. Küldj egy rendes üzenetet: megjön-e az e-mail, és benne van-e minden mező?
+  2. Küldj üres űrlapot: kapsz-e hibaüzenetet?
+  3. Nézd meg a Netlify felületén a beérkezett űrlapokat, és a spammappát az e-mail-fiókodban.
+why: |
+  Az AI által épített oldalakon az egyik leggyakoribb rejtett hiba, hogy az űrlap csak kinézetre működik: a látogató köszönő üzenetet lát, az üzenet viszont soha nem érkezik meg. Ez egy vállalkozásnál elveszett ügyfeleket jelent. A prompt előbb ezt a hibát keresteti meg, aztán a tárhelyhez illő, legegyszerűbb megoldást javasolja. A spamszűrést és az adatvédelmi szöveget is beépíti, mert az első valódi üzenetek mellett szinte biztosan a robotok is megjelennek.
+pitfalls:
+  - "Az ingyenes csomagok korlátait (beküldések száma havonta) a szolgáltató aktuális oldalán ellenőrizd, mert ezek változnak."
+  - "Az adatkezelési tájékoztatót ne a chatbottal írasd meg teljes egészében egy vállalkozásnak. Kérj hozzá szakértőt, ez a prompt nem jogi tanácsadás."
+follow_ups:
+  - "Az üzenetek megérkeznek, de a spammappába mennek. Mit tehetek?"
+  - "Szeretném, ha a beérkezett üzenetek egy Google-táblázatba is bekerülnének. Hogyan?"
+core_fields: ["OLDAL", "MOST"]

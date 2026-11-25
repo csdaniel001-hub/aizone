@@ -1,0 +1,69 @@
+title: "Hír a testületi ülés anyagaiból: mi az, ami tényleg érinti a lakókat"
+seo_title: "Testületi ülés anyagaiból hír: előterjesztésből cikk"
+summary: "Az önkormányzati előterjesztésekből és a napirendből kiszűri a lakókat érintő döntéseket, és hírt ír belőlük úgy, hogy közben jelöli, mit kell még megkérdezni."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, önkormányzat, helyi hír, közügyek]
+published: "2026-11-25"
+published_at: '2026-11-25T16:24:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Megkaptam az önkormányzati testületi ülés napirendjét és előterjesztéseit. Segíts kiszűrni, mi a hír, és írj belőle cikket.
+
+  A település, és kiknek írunk: [TELEPÜLÉS]
+  A napirend és az előterjesztések szövege vagy összefoglalója: [ANYAGOK]
+  Ha már megvolt az ülés: a döntések vagy a jegyzőkönyv: [DÖNTÉSEK]
+
+  Kérem:
+  1. Sorold fel a napirendi pontokat, és mindegyikhez egy mondatban írd le, mit jelent a lakóknak, közérthetően. Jelöld, melyik érint sok embert (díjak, adók, közlekedés, intézmények, beruházások).
+  2. Válaszd ki a fő hírt, és indokold.
+  3. Írj hírt a fő témából: hírszerű cím, lead (ki, mit, mikor döntött vagy tervez dönteni), a részletek számokkal, és hogy mikortól, kit érint.
+  4. Ha a döntés még nem született meg, a cikk ezt egyértelműen mondja ki („a testület csütörtökön dönt…”).
+  5. A végén listázd, mit kell még megkérdezni (a polgármestert, az ellenzéki képviselőket, az érintett intézményt), és mely számokat kell ellenőrizni az eredeti dokumentumban.
+
+  Csak az anyagokból dolgozz. A hivatali nyelvet fordítsd le közérthető magyarra, de a számokat és a neveket pontosan vedd át. Tárgyszerű, semleges hangon írj.
+example_input:
+  - field: TELEPÜLÉS
+    value: "Egy 15 ezres kisváros, a helyi hírportálunk olvasói."
+  - field: ANYAGOK
+    value: "1. A helyi parkolási díjak módosítása: óradíj 300-ról 400 forintra, január 1-jétől. 2. Az óvoda tetőfelújítására 28 millió forint pályázati pénz felhasználása. 3. A városi napok időpontja. 4. Bizottsági beszámolók."
+  - field: DÖNTÉSEK
+    value: "Még nem volt meg, csütörtökön lesz."
+example_tool: Claude
+example_output: |
+  *A példa kitalált előterjesztésekkel készült.*
+
+  **Napirendi pontok**
+  1. *Parkolási díjak:* januártól 400 forint lenne egy óra parkolás a mostani 300 helyett. **Sok embert érint.**
+  2. *Óvoda tetőfelújítása:* 28 millió forint pályázati pénzből újítanák fel a tetőt. **Érinti az óvodás családokat.**
+  3. *Városi napok:* az időpont kijelölése.
+  4. *Bizottsági beszámolók:* rutinpont, hírértéke általában nincs.
+
+  **A fő hír:** a parkolási díjak, mert napi szinten érint mindenkit, aki autóval jár a belvárosba, és egyharmados emelésről van szó.
+
+  **A hír**
+
+  **Drágulhat a parkolás januártól**
+
+  Óránként 400 forintba kerülhet a parkolás a városban január 1-jétől. Az emelésről a képviselő-testület csütörtöki ülésén dönt, az előterjesztés a mostani 300 forintos óradíj egyharmados növelését javasolja.
+
+  A testület ugyanezen az ülésen dönt arról is, hogy 28 millió forint pályázati pénzből felújítják az óvoda tetejét.
+
+  [...]
+
+  **Utánajárni**
+  - Mi az indoklás az emelésre, és mire fordítják a bevételt? (polgármester)
+  - Mit szólnak hozzá az ellenzéki képviselők?
+  - Változnak-e a bérletek és a lakossági engedélyek díjai is? Az előterjesztésben ellenőrizni.
+  - Mikor kezdődik a tetőfelújítás, és be kell-e zárni közben az óvodát?
+why: |
+  Egy testületi ülés anyaga gyakran több tucat oldal hivatali szöveg, és a lakókat érintő döntések elvesznek a rutinpontok között. A prompt előbb minden pontot lefordít arra, mit jelent a lakóknak, és csak utána választja ki a fő hírt. Külön kéri a feltételes megfogalmazást, ha még nincs döntés, mert az egyik leggyakoribb hiba, hogy egy előterjesztést elfogadott döntésként írnak meg.
+pitfalls:
+  - "Minden számot vess össze az eredeti dokumentummal, mielőtt közlöd. A chatbot is elírhat egy összeget."
+  - "Ha az anyag hosszú, pontonként másold be, mert a nagyon hosszú szövegből a chatbot kihagyhat részleteket."
+follow_ups:
+  - "Írd meg a döntés utáni frissítést, ha a testület módosította a javaslatot."
+  - "Írj rövid magyarázó dobozt: hogyan dönt a testület, és hogyan lehet megnézni az ülést."
+core_fields: ["TELEPÜLÉS", "ANYAGOK"]

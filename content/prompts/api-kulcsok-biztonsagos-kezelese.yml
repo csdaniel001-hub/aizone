@@ -1,0 +1,68 @@
+title: "API-kulcsok és jelszavak biztonságos kezelése a vibe coding projektedben"
+seo_title: "API-kulcs biztonságos kezelése: .env és titkok"
+summary: "Megkeresi a projektedben, hol van kódba írva API-kulcs vagy jelszó, áthelyezi őket biztonságos helyre, és megmondja, mit csinálj, ha egy kulcs már kikerült."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vibe coding, biztonság, API-kulcs, env, titkok]
+published: "2026-11-25"
+published_at: '2026-11-25T16:42:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  AI-jal építettem egy alkalmazást, és nem vagyok biztos benne, hogy az API-kulcsok és jelszavak jó helyen vannak. Segíts rendet tenni, lépésről lépésre.
+
+  Milyen alkalmazás, mivel készült, hol fut (saját gép, Vercel, Netlify, Replit stb.): [PROJEKT]
+  Milyen kulcsokat, jelszavakat használ (például OpenAI, Stripe, adatbázis), a kulcsok értéke NÉLKÜL: [KULCSOK]
+  Van-e a projekt GitHubon, és nyilvános vagy privát: [GITHUB]
+
+  Kérem:
+  1. Mondd meg, hol szoktak lenni a kulcsok rossz helyen ilyen projektekben (kódba írva, frontend kódban, feltöltött konfigurációs fájlban), és milyen keresőkifejezéssel tudom megtalálni őket a kódban.
+  2. Írd le egyszerűen, mi a .env fájl és a környezeti változó, és miért nem kerülhet a kulcs a böngészőben futó kódba.
+  3. Lépésenként: hogyan helyezzem át a kulcsokat .env fájlba, hogyan zárjam ki a .gitignore-ral, és hogyan állítsam be őket a tárhelyen, ahol az alkalmazás fut.
+  4. Ha egy kulcs már felkerült GitHubra, vagy a frontendben volt: mit csináljak azonnal (kulcs visszavonása és új kulcs, nem elég törölni a fájlból).
+  5. Egy rövid ellenőrzőlistát a végére, amit minden új kulcsnál végigcsinálhatok.
+
+  Kezdőnek magyarázz. Kérlek, figyelmeztess, ha bármikor a kulcs tényleges értékét másolnám be a chatbe.
+example_input:
+  - field: PROJEKT
+    value: "Egy receptajánló webalkalmazás, Lovable-lel készült, React frontend, Vercelen fut."
+  - field: KULCSOK
+    value: "OpenAI API-kulcs (a receptekhez) és egy Supabase adatbázis-kulcs."
+  - field: GITHUB
+    value: "Igen, nyilvános repó."
+example_tool: Claude
+example_output: |
+  *A példa kitalált projekttel készült.*
+
+  **Hol lehet rossz helyen?**
+  A React-alkalmazásokban a leggyakoribb hiba, hogy az OpenAI-kulcs a frontend kódban van, mert az AI így oldotta meg a hívást. Ami a frontendben van, azt bárki láthatja a böngészőjében. Keress a kódban ezekre: `sk-`, `OPENAI`, `apiKey`, `SUPABASE`, `key:`.
+
+  **Mi a .env és a környezeti változó?**
+  A .env egy fájl a projektben, amiben a kulcsok vannak, de nem kerül fel a GitHubra. A kód csak a kulcs nevére hivatkozik (például `OPENAI_API_KEY`), az értéket a gép vagy a tárhely adja hozzá futás közben.
+
+  **Áthelyezés lépésenként**
+  1. Hozz létre egy `.env` fájlt a projekt gyökerében, és írd bele: `OPENAI_API_KEY=` és mögé a kulcsot (ezt csak a saját gépeden, ne a chatben).
+  2. Nyisd meg a `.gitignore` fájlt, és írd bele egy új sorba: `.env`.
+  3. Az OpenAI-hívást vidd át a szerveroldalra (Vercelen egy szerverfüggvénybe), és a frontend ezt hívja, ne közvetlenül az OpenAI-t. Ezt kérd a kódoló AI-tól így: „Az OpenAI-hívást tedd át egy Vercel szerverfüggvénybe, ami a kulcsot környezeti változóból olvassa. A frontend csak ezt a függvényt hívja.”
+  4. A Vercelen: Settings → Environment Variables, itt add meg ugyanazt a nevet és a kulcsot.
+  5. A Supabase-nél: a frontendbe csak a nyilvános (anon) kulcs kerülhet, és csak akkor, ha az adatbázisban be vannak állítva a hozzáférési szabályok. A szervizkulcs soha.
+
+  **Ha a kulcs már nyilvános volt**
+  Mivel nyilvános a repód, és a kulcs a kódban volt, tekintsd kiszivárgottnak. **Most:** az OpenAI felületén vond vissza a régi kulcsot, és csinálj újat. A fájlból törölni nem elég, a GitHub korábbi változataiban megmarad. Nézd meg az OpenAI-fiókodban a felhasználást is.
+
+  **Ellenőrzőlista új kulcsnál**
+  - A kulcs a .env-ben van, nem a kódban?
+  - A .env benne van a .gitignore-ban?
+  - Csak a szerveroldali kód használja?
+  - Be van állítva a tárhelyen is?
+  - Van költségkorlát a szolgáltatónál?
+why: |
+  A vibe coding projektek egyik leggyakoribb és legdrágább hibája, hogy az API-kulcs a frontend kódba vagy egy nyilvános repóba kerül, és valaki más költ rá. A prompt előbb megmutatja, hol kell keresni, aztán lépésenként áthelyezteti a kulcsokat. A legfontosabb rész a kiszivárgott kulcs kezelése: a kezdők többsége csak kitörli a fájlból, pedig a kulcsot vissza kell vonni, mert a régi változatokban megmarad.
+pitfalls:
+  - "A kulcsok tényleges értékét soha ne másold be a chatbe. A prompt szándékosan csak a nevüket kéri."
+  - "Minden fizetős API-nál állíts be költségkorlátot a szolgáltató felületén, így egy kiszivárgott kulcs sem okoz nagy kárt."
+follow_ups:
+  - "Nézd át ezt a fájlt, és mondd meg, van-e benne olyan, ami nem kerülhetne a frontendbe."
+  - "Hogyan állítsam be a Supabase hozzáférési szabályait, hogy mindenki csak a saját adatait lássa?"
+core_fields: ["PROJEKT", "KULCSOK"]

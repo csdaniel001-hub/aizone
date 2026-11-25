@@ -1,0 +1,70 @@
+title: "Helyreigazítási kérelem érkezett: elbírálás és válasz a szerkesztőségnek"
+seo_title: "Helyreigazítási kérelem: elbírálás és válasz"
+summary: "Összeveti a kérelmet a megjelent cikkel, szétválogatja a tényállításokat és a véleményt, és vázlatot ad a helyreigazításra vagy az indokolt elutasításra."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, helyreigazítás, sajtójog, szerkesztés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:15:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Helyreigazítási kérelmet kaptunk egy megjelent cikkünkre. Segíts átgondolni, mi a teendő, és készíts vázlatot.
+
+  A cikk érintett részei, szó szerint: [CIKK]
+  A kérelem szövege, szó szerint: [KÉRELEM]
+  Mit tudunk mi az ügyről (forrásaink, dokumentumaink): [BIZONYÍTÉKOK]
+  Mikor jelent meg a cikk, és mikor érkezett a kérelem: [DÁTUMOK]
+
+  Kérem:
+  1. Állítsd párba a kérelem minden kifogását a cikk pontos mondatával.
+  2. Mindegyiknél mondd meg, hogy az a mondat tényállítás, vélemény vagy értékelés, és miért. Helyreigazítást általában a valótlan tényállítás alapoz meg, a véleményt nem kell helyreigazítani.
+  3. A bizonyítékaink alapján jelöld, melyik tényállítást tudjuk alátámasztani, melyiket nem, és melyiknél hiányzik még valami.
+  4. Ha valamelyik pontnál indokolt a helyreigazítás, írj vázlatot. Rövid, tárgyszerű legyen, és csak azt rögzítse, mi volt valótlan és mi a való.
+  5. Ha valamelyik pontnál elutasítást javasolsz, írd le az indoklás vázlatát.
+  6. A végén írd le, melyik kérdést kell mindenképp jogásszal egyeztetni, és figyelmeztess, ha a határidők miatt sürgős a döntés.
+
+  A törvényi határidőket és formai követelményeket ne te állapítsd meg pontosan, csak jelezd, hogy ellenőrizni kell. Tárgyszerű, szerkesztőségi nyelven írj.
+example_input:
+  - field: CIKK
+    value: "„A cég tavaly elbocsátotta a dolgozói harmadát.” és „A vezetés hónapokig elhallgatta a csőd közeli helyzetet.”"
+  - field: KÉRELEM
+    value: "A cég szerint nem a dolgozók harmadát, hanem 18 százalékát bocsátották el, és nem volt csőd közeli helyzet, csak átszervezés."
+  - field: BIZONYÍTÉKOK
+    value: "Egy volt dolgozó nyilatkozata a harmadról. A cég éves beszámolója szerint a létszám 240-ről 196-ra csökkent. A csődről nincs dokumentumunk, a kifejezés a szerzőtől származik."
+  - field: DÁTUMOK
+    value: "A cikk november 10-én jelent meg online, a kérelem november 24-én érkezett e-mailben."
+example_tool: Claude
+example_output: |
+  *A példa kitalált üggyel készült. Ez a vázlat nem jogi tanácsadás.*
+
+  **1. A dolgozói harmad**
+  - *Mondat:* „A cég tavaly elbocsátotta a dolgozói harmadát.”
+  - *Jellege:* tényállítás, számszerű és ellenőrizhető.
+  - *Bizonyíték:* a beszámoló szerint 240-ről 196-ra csökkent a létszám. Ez 44 fő, vagyis kb. 18 százalék, és ebben benne lehet a természetes fluktuáció is. A volt dolgozó nyilatkozata ezzel szemben nem elég.
+  - *Javaslat:* indokolt a helyreigazítás.
+
+  **2. „Csőd közeli helyzet”**
+  - *Mondat:* „A vezetés hónapokig elhallgatta a csőd közeli helyzetet.”
+  - *Jellege:* két állítás van benne. Az, hogy csőd közeli helyzet volt, tényállításként érthető. Az, hogy „elhallgatta”, szintén tényt állít a vezetés magatartásáról.
+  - *Bizonyíték:* dokumentum nincs, a kifejezés a szerzőé.
+  - *Javaslat:* ezt nem tudjuk alátámasztani. Erősen megfontolandó a helyreigazítás, a döntés előtt egyeztess jogásszal.
+
+  **Helyreigazítás vázlata**
+  „November 10-én megjelent cikkünkben valótlanul állítottuk, hogy a cég tavaly elbocsátotta dolgozói harmadát, és hogy a vezetés hónapokig elhallgatta a cég csőd közeli helyzetét. Valójában a cég létszáma egy év alatt 240-ről 196 főre csökkent, és a cég nem volt csőd közeli helyzetben.”
+
+  **Jogásszal egyeztetni**
+  - A második mondat helyreigazítása kötelező-e, vagy elég-e a pontosítás.
+  - A közlés határideje és formája: a sajtójogi határidők rövidek, és november 24. óta már telik az idő. Ma döntsetek.
+why: |
+  Egy helyreigazítási kérelemre a szerkesztőségek gyakran vagy ösztönösen elutasítóan, vagy pánikszerűen reagálnak. A prompt a tényleges munkát rendezi el: mondatonként párosít, szétválasztja a tényállítást a véleménytől, és csak a bizonyítékok alapján javasol. A helyreigazítás vázlatánál a tárgyszerűség a lényeg, mert ilyenkor nem magyarázkodni kell, hanem rögzíteni, mi a való.
+
+  A határidőket szándékosan nem a chatbotra bízza, mert ott egy téves nap is komoly következménnyel jár.
+pitfalls:
+  - "Ez a prompt nem jogi tanácsadás. Helyreigazítási ügyben mindig egyeztess a lap jogászával, különösen, ha bírósági út fenyeget."
+  - "A forrásaid nevét és a bizalmas dokumentumokat ne másold be a chatbe. Elég, ha leírod, mi áll bennük."
+follow_ups:
+  - "Írj belső jegyzetet a szerzőnek arról, mi volt a hiba és mire figyeljen legközelebb."
+  - "Írd meg az elutasító válasz vázlatát az első pontra, ha mégis tartani akarjuk."
+core_fields: ["CIKK", "KÉRELEM"]

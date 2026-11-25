@@ -69,6 +69,7 @@ A szakkifejezésnél azt a szót használd, amit a magyar felhasználók tényle
 - **AI-jal** (nem „AI-val”), mert „éj-áj”-nak ejtjük; ugyanígy: AI-ját, AI-jához. Az URL-ekben (slug) maradhat „ai-val”.
 - **LLM**, első említésnél: nagy nyelvi modell
 - **system prompt**, **few-shot prompting**, **chain of thought**, **RAG**, **knowledge cutoff**, **temperature**: angolul, első említésnél egy rövid magyar magyarázattal
+- **booster** (kártyajáték-csomag), **artist alley** (rajzolók standsora rajongói találkozón), **pre-save** (dal előmentése megjelenés előtt), **honeypot** (rejtett spamcsapda-mező űrlapon): angolul, első említésnél rövid magyar magyarázattal
 - Maradhat magyarul, mert így használják: prompt, token, hallucináció, kontextusablak, finomhangolás, képgenerátor, képarány, negatív prompt
 
 A `lib/szohasznalat.js` kiszűri a tiltott szavakat, az ismert gépies fordulatokat, valamint a túl hosszú vagy rövid summary-t és seo_title-t; hiba esetén semmi nem mehet ki.

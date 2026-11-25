@@ -1,0 +1,71 @@
+title: "Artist alley asztal rajongói találkozóra: készlet, árak, elrendezés"
+seo_title: "Artist alley asztal terve: készlet, árak, elrendezés"
+summary: "Az első standodhoz terv: mennyit gyárts le, hogyan áraz, mi kerüljön az asztal elejére, és mit csomagolj, hogy a nap végén ne a raktáron maradjon minden."
+category: geek-kultura
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [artist alley, rajongói találkozó, kitűző, matrica, kisvállalkozás]
+published: "2026-11-25"
+published_at: '2026-11-25T16:30:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Asztalt béreltem egy rajongói találkozó artist alley részén, ahol a rajzolók a saját termékeiket árulják. Segíts megtervezni.
+
+  A rendezvény: melyik, hány nap, hány látogató várható, mekkora az asztal: [RENDEZVÉNY]
+  A termékeim: mit tervezek (print, matrica, kitűző, akril kulcstartó), és mennyibe kerül egy darab legyártása: [TERMÉKEK]
+  A témáim: saját karakterek vagy fanart, melyik rajongói körnek szól: [TÉMÁK]
+  A keretem a gyártásra, és mennyit szeretnék legalább visszakeresni: [KERET]
+
+  Kérem:
+  1. Készletjavaslatot termékenként: hány darabot gyárts első alkalomra, és miért. Inkább kevesebb terméktípus nagyobb választékkal, mint mindenből egy kevés.
+  2. Árjavaslatot, ami fedezi a gyártást, az asztalbérletet, és marad haszon is. Mutasd meg a számítást. Javasolj egy-két csomagajánlatot is (például 3 matrica olcsóbban).
+  3. Az asztal elrendezését: mi legyen elöl, szemmagasságban, mi a háttérben, és hova kerüljön az ártábla.
+  4. Egy csomagolási listát a napra (asztalterítő, tartók, aprópénz, kártyaolvasó, névjegy, ragasztó, víz).
+  5. A nap végén mit jegyezz fel, hogy legközelebb jobban tervezz.
+
+  Ne becsüld meg az eladásokat konkrét számmal. Ha a megtérüléshez feltételezés kell, írd le, mi az. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: RENDEZVÉNY
+    value: "Egy budapesti anime- és képregényes találkozó, két nap, az asztal 120 x 60 cm, a bérlet 25 000 forint."
+  - field: TERMÉKEK
+    value: "A4-es print (gyártás 450 Ft/db), matrica (120 Ft/db), kitűző (280 Ft/db)."
+  - field: TÉMÁK
+    value: "Saját fantasy karaktereim és néhány fanart két népszerű animéből."
+  - field: KERET
+    value: "80 000 forint gyártásra. Szeretném legalább a bérletet és a gyártást visszakeresni."
+example_tool: Claude
+example_output: |
+  *A példa kitalált számokkal készült. A rendezvény fanart-szabályait előre nézd meg.*
+
+  **Készlet (kb. 76 000 Ft)**
+  - *Print:* 6 féle, darabonként 15 db = 90 db × 450 Ft = 40 500 Ft. A print viszi a hasznot, de lassabban fogy.
+  - *Matrica:* 12 féle, darabonként 15 db = 180 db × 120 Ft = 21 600 Ft. Olcsó belépő termék, sokan ezzel kezdik.
+  - *Kitűző:* 5 féle, darabonként 10 db = 50 db × 280 Ft = 14 000 Ft.
+
+  **Árak**
+  - Print: 2 500 Ft
+  - Matrica: 600 Ft, 3 darab 1 500 Ft
+  - Kitűző: 1 200 Ft, 2 darab 2 000 Ft
+
+  **A megtérülés:** a költség 25 000 Ft bérlet + kb. 76 000 Ft gyártás = kb. 101 000 Ft. Ezt például 25 print, 60 matrica és 20 kitűző eladása fedezi (62 500 + 36 000 + 24 000 Ft, a csomagkedvezmények nélkül). Ez egy feltételezés, nem előrejelzés: az első rendezvényen sokan kevesebbet adnak el.
+
+  **Elrendezés**
+  - *Elöl, középen:* a matricák és a kitűzők, ezekhez nyúlnak először.
+  - *Hátul, magasítva:* a printek egy állványon, hogy messziről is látsszanak.
+  - *Ártábla:* jól olvasható betűkkel, az asztal elején és az állványon is. Sokan nem kérdeznek, csak továbbmennek.
+  - Ha van saját karakter, azt tedd a legjobb helyre. A fanartot sokan árulják, a saját karaktereid egyediek.
+
+  **Csomagolási lista**
+  asztalterítő, printtartó állvány, csipesz, aprópénz (sok 500 és 1000 forintos), kártyaolvasó vagy QR-kód az utaláshoz, névjegy, ragasztószalag, olló, víz, uzsonna, telefontöltő.
+
+  **A nap végén jegyezd fel:** melyik termékből mennyi fogyott, melyik órában volt a legnagyobb forgalom, és mit kérdeztek, ami nem volt.
+why: |
+  Az első artist alley asztalnál a leggyakoribb hiba, hogy valaki túl sokféle terméket gyárt túl kevés darabbal, vagy alulárazza a munkáját. A prompt a költségekből indul ki, és kimondja a megtérülés feltételezéseit, de nem ígér eladást. Az asztal elrendezése azért kap külön részt, mert egy zsúfolt rendezvényen a látogatónak két másodperce van eldönteni, megáll-e.
+pitfalls:
+  - "Fanartot csak ott árulj, ahol a rendezvény engedi. A szabályokat a szervező oldalán nézd meg, mert eltérhetnek."
+  - "Az árbevétel adózási kérdéseiről kérdezz könyvelőt. Ez a prompt nem pénzügyi vagy adótanácsadás."
+follow_ups:
+  - "Írj szöveget az ártáblára és egy rövid bemutatkozót az asztalra."
+  - "A rendezvény után: ezek fogytak, ezek nem. Mit gyártsak legközelebb?"
+core_fields: ["RENDEZVÉNY", "TERMÉKEK"]

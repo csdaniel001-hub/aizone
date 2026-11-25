@@ -1,0 +1,67 @@
+title: "Táblázatból kis alkalmazás: amikor az Excel már nem elég"
+seo_title: "Táblázatból alkalmazás kódoló AI-jal: első lépések"
+summary: "Ha egy közös táblázatot folyton elrontanak, a kódoló AI ezzel előbb megérti a táblázatot, és csak utána épít belőle egyszerű alkalmazást."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vibe coding, táblázat, Excel, Google Táblázatok, alkalmazás]
+published: "2026-11-25"
+published_at: '2026-11-25T16:39:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Van egy táblázatunk, amit többen használunk, és szeretnénk belőle egy egyszerű alkalmazást. Segíts megtervezni és elindítani, kezdőként.
+
+  Mire használjuk a táblázatot, és kik: [CÉL]
+  Az oszlopok, és egy-két kitalált példasor: [OSZLOPOK]
+  Mi a baj most a táblázattal (mit rontanak el, mi hiányzik): [PROBLÉMA]
+  Mivel szeretném építeni (Lovable, Replit, Claude, Cursor, vagy nem tudom): [ESZKÖZ]
+
+  Kérem:
+  1. Előbb mondd el a saját szavaiddal, hogyan érted a táblázatot: mi egy sor, mi kötelező, mi számolt mező, és kérdezz rá, ami nem egyértelmű.
+  2. Mondd meg őszintén, kell-e ehhez alkalmazás, vagy egy jobban beállított táblázat (legördülő menük, védett oszlopok, űrlap) is megoldja.
+  3. Ha alkalmazás kell: írd le a legkisebb működő változatot, legfeljebb 3 képernyővel, és hogy ki mit láthat és módosíthat.
+  4. Írd meg az első promptot a választott eszközhöz, amivel ezt a legkisebb változatot elkészíttethetem.
+  5. Mondd meg, hogyan vigyem át a meglévő adatokat, és mit csináljak a régi táblázattal az átállás alatt.
+
+  Kezdőnek magyarázz, szakszavak nélkül vagy azok magyarázatával. Ne tervezz bele bejelentkezést, fizetést vagy értesítést, ha nem kértem.
+example_input:
+  - field: CÉL
+    value: "Egy 12 fős iroda közös autóinak foglalása. Mindenki ide írja be, mikor viszi az autót."
+  - field: OSZLOPOK
+    value: "Dátum, Autó (3 közül), Ki viszi, Honnan, Hova, Km óra induláskor, Km óra érkezéskor. Példa: 11.27., Skoda, Kata, iroda, Győr, 45 210, 45 480."
+  - field: PROBLÉMA
+    value: "Ketten is lefoglalják ugyanazt az autót ugyanarra a napra, és a kilométereket sokan elfelejtik beírni."
+  - field: ESZKÖZ
+    value: "Nem tudom, de nem programozok."
+example_tool: Claude
+example_output: |
+  *A példa kitalált irodával készült.*
+
+  **Így értem a táblázatot**
+  Egy sor egy út. Kötelező: dátum, autó, ki viszi. A kilométerek az út után kerülnek be, a megtett táv ebből számolható. Kérdés: egy autót egy nap csak egyszer lehet foglalni, vagy délelőtt és délután is?
+
+  **Kell-e alkalmazás?**
+  A dupla foglalás egy táblázatban is kiszűrhető figyelmeztetéssel, de valóban nem akadályozható meg. Itt egy kis alkalmazás tényleg segít, mert a foglaláskor meg tudja mondani, hogy az autó foglalt.
+
+  **A legkisebb működő változat (3 képernyő)**
+  1. *Naptár:* melyik autó melyik nap foglalt.
+  2. *Foglalás:* dátum, autó, név. Ha foglalt, nem engedi.
+  3. *Út lezárása:* az indulási és érkezési km beírása. Akinek nyitott útja van, az a főoldalon figyelmeztetést lát.
+
+  Mindenki láthatja és foglalhat, de csak a saját foglalását módosíthatja.
+
+  **Az első prompt (például Lovable-be)**
+  „Készíts egy egyszerű autófoglaló alkalmazást egy irodának, magyar nyelvű felülettel. Három autó van: Skoda, Ford, Opel. Egy autót egy napra egy ember foglalhat. Képernyők: 1) naptár, ami mutatja, melyik autó melyik nap foglalt, 2) foglalás űrlap: dátum, autó, név, és ha az autó már foglalt aznap, ne engedje, 3) út lezárása: induló és érkező kilométeróra. Akinek van lezáratlan útja, a főoldalon lásson figyelmeztetést. Egyelőre bejelentkezés nélkül, egy névlistából lehessen választani. Előbb csak a naptárat és a foglalást készítsd el, és mondd meg, hogyan próbáljam ki.”
+
+  **Átállás**
+  A meglévő sorokat CSV-ként töltsd le, és kérd meg az eszközt, hogy importálja. Egy hétig fusson a kettő együtt, a táblázatba ne lehessen új foglalást írni, csak olvasni.
+why: |
+  Sok csapatnál egy közös táblázat nő túl önmagán, és ilyenkor jön az ötlet, hogy „csináljunk belőle appot”. A prompt előbb ellenőrizteti, hogy az AI tényleg érti-e a táblázatot, aztán őszintén megkérdezi, kell-e egyáltalán alkalmazás, mert sokszor egy jól beállított táblázat is elég. Ha mégis kell, a legkisebb változattal indul, és tiltja a bejelentkezést, fizetést és értesítést, mert a kezdők ezeken csúsznak el leggyakrabban.
+pitfalls:
+  - "Valódi adatokat (neveket, rendszámokat) csak akkor tölts fel az alkalmazásba, ha tudod, hol tárolja őket, és ki fér hozzájuk."
+  - "Mielőtt bevezetitek, ketten próbáljátok ki egy hétig. A hibák így derülnek ki, nem a tervezésnél."
+follow_ups:
+  - "Most adjuk hozzá, hogy mindenki csak a saját nevével foglalhasson. Mi a legegyszerűbb mód?"
+  - "Készíts havi kimutatást: ki hány kilométert ment melyik autóval."
+core_fields: ["CÉL", "OSZLOPOK"]

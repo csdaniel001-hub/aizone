@@ -1,0 +1,77 @@
+title: "Esküvői zenelista és brief a DJ-nek, hogy ne legyen meglepetés"
+seo_title: "Esküvői zenelista DJ-nek: blokkok, tiltólista, brief"
+summary: "Az esküvő minden szakaszára zenei irány, a ti dalaitokkal és a tiltólistával együtt, egy oldalas briefben, amit a DJ vagy a zenekar egyből használni tud."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [esküvő, zenelista, DJ, rendezvény]
+published: "2026-11-25"
+published_at: '2026-11-25T16:06:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Esküvőt szervezünk, és szeretnénk egyértelmű zenei kérést adni a DJ-nek. Állítsd össze a briefet.
+
+  A nap menete (szertartás, vacsora, nyitótánc, buli, éjfél) és a fontos időpontok: [MENET]
+  Milyen zenét szeretünk mi, és milyet a vendégek nagy része (korosztályok): [ÍZLÉS]
+  A kötelező dalok (nyitótánc, bevonulás, menyecsketánc stb.): [KÖTELEZŐ]
+  Amit semmiképp ne játsszon: [TILTÓLISTA]
+
+  Kérem:
+  1. Egy oldalas briefet a DJ-nek: szakaszonként (érkezés, szertartás, vacsora, nyitótánc, buli első fele, éjféli blokk, zárás) a hangulat, a tempó és 3-5 példaelőadó vagy -stílus.
+  2. A kötelező dalokat időponttal és azzal, hogy ki ad jelet a DJ-nek.
+  3. Egy rövid részt arról, hogyan kezelje a vendégek kéréseit (mit játsszon, mit ne, mikor szóljon nekünk).
+  4. A tiltólistát külön, jól láthatóan.
+  5. Egy listát azokról a kérdésekről, amiket a DJ-vel a szerződés előtt érdemes tisztázni (technika, szünetek, ki beszél a mikrofonba).
+
+  Konkrét dalcímeket csak ott írj, ahol én megadtam, máshol előadókat vagy stílust adj meg, mert a DJ-nek is legyen mozgástere. Tegezve, rendezetten írj.
+example_input:
+  - field: MENET
+    value: "15:00 szertartás a kertben, 17:00 vacsora, 20:30 nyitótánc, utána buli, éjfélkor menyecsketánc és torta, hajnali 3-ig."
+  - field: ÍZLÉS
+    value: "Mi indie és 2000-es évekbeli pop zenét szeretünk. A vendégek fele 50 feletti, ők a retro magyar slágereket és a diszkót."
+  - field: KÖTELEZŐ
+    value: "Nyitótánc: egy lassú dal, amit mi küldünk el. Bevonulás: egy instrumentális zongoradarab, amit szintén küldünk."
+  - field: TILTÓLISTA
+    value: "Ne legyen mulatós és ne legyen lakodalmas rock. A Macarenát se."
+example_tool: Claude
+example_output: |
+  *A példa kitalált esküvővel készült.*
+
+  **Zenei brief: Anna és Bence esküvője**
+
+  **Érkezés (14:30–15:00):** halk akusztikus pop és indie, beszélgetés mellé. Pl. akusztikus feldolgozások, könnyű gitáros dalok.
+
+  **Szertartás (15:00):** bevonulás a küldött zongoradarabra, a jelet a szertartásvezető adja. Kivonulásra vidám, ismert, tempós dal a 2000-es évekből.
+
+  **Vacsora (17:00–20:00):** háttérzene, ami nem nyomja el a beszélgetést. Soul, lounge, a 70-es és 80-as évek lassabb slágerei, néhány magyar retro dal az idősebb vendégeknek.
+
+  **Nyitótánc (20:30):** a küldött dal. A jelet a vőfély adja, előtte 5 perccel szóljon a DJ-nek.
+
+  **Buli, első rész (20:40–24:00):** az első órában a 80-as és 90-es évek diszkója és magyar retro slágerek, hogy az idősebbek is táncoljanak. Utána fokozatosan 2000-es évekbeli pop és indie táncdalok.
+
+  **Éjféli blokk:** menyecsketánc a hagyományos zenére, utána torta, közben lassabb, ünnepi zene.
+
+  **Zárás (3:00):** egy közös, mindenki által ismert dal, aztán halkuló zene.
+
+  **Vendégkérések:** ami belefér a stílusba, mehet. Ami a tiltólistán van, azt udvariasan utasítsa el. Ha valaki ragaszkodik hozzá, kérjen jelet tőlünk.
+
+  **Tiltólista:**
+  - mulatós
+  - lakodalmas rock
+  - Macarena
+
+  **Tisztázni a szerződés előtt:**
+  - Hozza-e a hangosítást a szertartáshoz is, vagy csak a terembe?
+  - Mennyi szünetet tart, és mi szól közben?
+  - Ki beszél a mikrofonba: ő, a vőfély vagy egyikük sem?
+  - Hogyan küldjük át a két kötelező dalt, és milyen formátumban?
+why: |
+  A DJ-k leggyakoribb panasza, hogy a pár csak annyit mond: „jó zenét kérünk”. A prompt szakaszokra bontja az estét, mert a vacsora alatti háttérzene és az éjféli buli egészen mást kíván. Szándékosan előadókat és stílust kér dalcímek helyett, mert egy jó DJ a terem hangulatához igazítja a konkrét dalokat. A tiltólista külön, jól látható helyen van, mert az a lényeg, hogy semmiképp ne maradjon el.
+pitfalls:
+  - "A briefet küldd el a DJ-nek a szerződéskötés előtt, és kérdezd meg, mit tud vállalni belőle."
+  - "Ha zenekar játszik, kérdezd meg, mely dalok vannak a repertoárjukban. Egy zenekar nem tud bármit lejátszani."
+follow_ups:
+  - "Írj egy rövidebb változatot a vőfélynek, csak a jelzésekkel és időpontokkal."
+  - "Állíts össze ötletlistát az érkezéshez, csak akusztikus dalokból."
+core_fields: ["MENET", "ÍZLÉS"]

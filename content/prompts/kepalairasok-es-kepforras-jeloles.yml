@@ -1,0 +1,63 @@
+title: "Képaláírások és képforrás-jelölés a cikk képeihez"
+seo_title: "Képaláírás írása cikkhez: forrás és pontos szöveg"
+summary: "Minden képhez pontos, informatív aláírás és helyes forrásjelölés, és egy figyelmeztetés ott, ahol a kép felhasználási joga vagy hitelessége kérdéses."
+category: ujsagiras
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, képaláírás, fotó, képjog, szerkesztés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:18:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Képeket teszek a cikkemhez, és pontos képaláírásokat szeretnék, rendes forrásjelöléssel. Segíts.
+
+  A cikk témája egy mondatban: [CIKK]
+  A képek: mit ábrázolnak, hol és mikor készültek, ki készítette, honnan van (saját, ügynökség, sajtóanyag, közösségi média, AI-generált): [KÉPEK]
+  A lapunk szokása az aláírásra és a forrásjelölésre (ha van): [SZOKÁS]
+
+  Kérem:
+  1. Minden képhez egy aláírást: mi, ki, hol, mikor látható, egy-két mondatban. Ne ismételje meg a cikk címét, hanem adjon hozzá valamit.
+  2. Mindegyikhez a forrásjelölést a lapunk szokása szerint (ha nincs, javasolj egységes formát).
+  3. Jelöld, ha egy képnél kérdéses a felhasználási jog (például közösségi médiából átvett kép), vagy ha hiányzik egy adat (dátum, készítő), és mondd meg, mit kell ellenőrizni.
+  4. AI-generált vagy illusztrációs képnél javasolj egyértelmű jelölést, hogy az olvasó ne tekintse dokumentumfotónak.
+
+  Csak azt írd az aláírásba, amit megadtam. Ha egy adat nincs meg, ne találd ki, hanem jelezd. Tárgyszerű újságírói nyelven írj.
+example_input:
+  - field: CIKK
+    value: "Árvíz után takarítanak egy Tisza menti faluban."
+  - field: KÉPEK
+    value: "1. Önkéntesek homokzsákokat hordanak, a saját fotósunk készítette, november 20., a falu főutcája. 2. Elöntött kert drónfelvételen, egy helyi lakos töltötte fel a Facebookra, dátum nincs. 3. A polgármester a sajtótájékoztatón, az önkormányzat sajtóanyaga. 4. Illusztráció a gátakról, AI-jal generáltuk."
+  - field: SZOKÁS
+    value: "Fotó: Név / Lap neve formában jelöljük."
+example_tool: Claude
+example_output: |
+  *A példa kitalált képekkel készült.*
+
+  **1. kép**
+  Önkéntesek homokzsákokat hordanak a falu főutcáján november 20-án, a víz visszahúzódása után.
+  *Fotó: [fotós neve] / [lap neve]*
+
+  **2. kép**
+  Elöntött kert a faluban, drónról.
+  *Fotó: [feltöltő neve] / Facebook*
+  ⚠ Ellenőrizni: kérj írásos engedélyt a feltöltőtől. A közösségi médián való megjelenés nem jelent szabad felhasználást. A dátumot is kérdezd meg tőle, mert enélkül nem tudod, ehhez az árvízhez tartozik-e a kép.
+
+  **3. kép**
+  A polgármester a november 21-i sajtótájékoztatón.
+  *Fotó: [település] Önkormányzata*
+  ⚠ Ellenőrizni: a sajtótájékoztató dátumát a sajtóanyagból. Ha az önkormányzat sajtóanyagában a fotós neve is szerepel, azt is tüntesd fel.
+
+  **4. kép**
+  Illusztráció: így véd a gát az áradás ellen.
+  *Illusztráció: AI-jal készült / [lap neve]*
+  Javaslat: az aláírás első szava legyen „Illusztráció”, hogy egyértelmű legyen, nem a helyszínen készült fotó.
+why: |
+  A képaláírás az egyik legolvasottabb szöveg egy cikkben, mégis gyakran utolsó pillanatban, sietve készül. A prompt az aláíráshoz többletinformációt kér, nem a cím ismétlését, és minden képnél külön megnézi a forrást. A közösségi médiából átvett képek és az AI-jal generált illusztrációk a két leggyakoribb kockázat: az egyik jogi, a másik hitelességi, ezért ezeket külön jelöli.
+pitfalls:
+  - "A felhasználási jog kérdésében a prompt csak figyelmeztet, nem dönt. Bizonytalan esetben kérdezd meg a szerkesztőséged jogászát."
+  - "A képeket nem kell feltöltened a chatbe, elég a leírásuk. Ha mégis feltöltöd, a kép tartalmát a chatbot láthatja, de a készítőt és a dátumot nem tudja."
+follow_ups:
+  - "Írj rövid engedélykérő üzenetet a Facebook-feltöltőnek."
+  - "Írd meg az aláírásokat egy galériához, ahol 12 kép van."
+core_fields: ["KÉPEK"]

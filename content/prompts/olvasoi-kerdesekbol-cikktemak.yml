@@ -1,0 +1,64 @@
+title: "Olvasói kérdésekből cikktémák: amire a közönséged tényleg kíváncsi"
+seo_title: "Cikktémák olvasói kérdésekből: kommentek és üzenetek"
+summary: "Bemásolod a kommenteket, üzeneteket és e-maileket, és rendezett listát kapsz arról, mit kérdeznek legtöbben, melyikből lehet cikk, és mit kell hozzá utánajárni."
+category: ujsagiras
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, témaötlet, olvasók, közösség, szerkesztés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:21:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Összegyűjtöttem, mit kérdeznek tőlünk az olvasók. Segíts belőle cikktémákat csinálni.
+
+  A lap vagy rovat, és kiknek írunk: [LAP]
+  Az olvasói kérdések, kommentek, üzenetek (bemásolva, név nélkül): [KÉRDÉSEK]
+  Amiről már írtunk a közelmúltban: [MEGLÉVŐ]
+
+  Kérem:
+  1. Csoportosítsd a kérdéseket témák szerint, és mindegyik csoportnál írd oda, nagyjából hányan kérdeztek rá.
+  2. Válogasd ki az 5 legjobb cikktémát. Mindegyikhez: munkacím, egy mondat arról, mire ad választ, miért érdekes most, és milyen műfajban lenne a legjobb (magyarázó cikk, kérdés-felelet, riport, gyakorlati útmutató).
+  3. Mindegyik témánál írd le, kit kell megkérdezni vagy mit kell utánanézni, hogy a cikk ne csak vélemény legyen.
+  4. Jelöld, ha egy kérdés valójában már megírt cikkünkre vonatkozik. Ilyenkor elég lehet a régi cikk frissítése vagy egy link.
+  5. Jelöld azokat a kérdéseket is, amelyek mögött tévhit vagy álhír lehet. Ezekből tényellenőrző cikk készülhet.
+
+  A kommentek tartalmát ne vedd tényként, csak jelzésként. Tárgyszerűen írj.
+example_input:
+  - field: LAP
+    value: "Egy megyei hírportál, a megyében élőknek ír."
+  - field: KÉRDÉSEK
+    value: "„Mikor lesz kész a 4-es út felújítása?” „Igaz, hogy bezár a városi uszoda?” „Hol lehet lomtalanításra jelentkezni?” „Mikor indul újra a busz a faluba?” „Az uszodát tényleg eladják?” „Miért nincs még mindig közvilágítás az új lakóparkban?” „A lomtalanításnál a bútort is elviszik?” „Ki dönt arról, hova kerül a buszmegálló?”"
+  - field: MEGLÉVŐ
+    value: "Októberben írtunk a 4-es út felújításának kezdetéről."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kérdésekkel készült.*
+
+  **Témák és gyakoriság**
+  - *Városi uszoda (2 kérdés):* bezár-e, eladják-e.
+  - *Lomtalanítás (2):* hol lehet jelentkezni, mit visznek el.
+  - *Buszközlekedés (2):* mikor indul újra a járat, ki dönt a megállóról.
+  - *4-es út (1)* és *közvilágítás az új lakóparkban (1)*.
+
+  **Az 5 legjobb téma**
+  1. **Mi lesz a városi uszodával?** Arra ad választ, terveznek-e bezárást vagy eladást. *Műfaj:* magyarázó cikk. *Utánajárni:* önkormányzati határozatok, a fenntartó nyilatkozata.
+  2. **Lomtalanítás: hogyan jelentkezz, és mit visznek el?** *Műfaj:* gyakorlati útmutató. *Utánajárni:* a hulladékszállító tájékoztatója.
+  3. **Mikor jár újra a busz a faluba?** *Műfaj:* rövid hír vagy kérdés-felelet. *Utánajárni:* a közlekedési szolgáltató és az önkormányzat.
+  4. **Ki dönt a buszmegállókról, és hogyan lehet javasolni?** *Műfaj:* magyarázó cikk. *Utánajárni:* a szolgáltató eljárása, korábbi lakossági kérések.
+  5. **Miért sötét még az új lakópark?** *Műfaj:* riport. *Utánajárni:* a beruházó, az önkormányzat és az áramszolgáltató, hogy kinek a feladata.
+
+  **Már megírt téma**
+  A 4-es útról októberben volt cikk. Elég lehet frissíteni a várható befejezéssel, ha van új információ.
+
+  **Lehetséges tévhit**
+  Az uszoda eladásáról szóló kérdés mögött pletyka is lehet. Ha nincs erről döntés, a cikk ezt egyértelműen mondja ki, a forrás megjelölésével.
+why: |
+  A szerkesztőségek sokszor saját ötleteikből dolgoznak, miközben a kommentekben és az üzenetekben ott van, mire kíváncsiak az olvasók. A prompt ezt a nyers anyagot rendezi témákba, és mindegyikhez kijelöli, mit kell utánajárni, mert egy olvasói kérdésből csak akkor lesz cikk, ha valaki tényleg válaszol rá. A már megírt témák kiszűrése azért hasznos, mert sokszor elég egy frissítés, nem kell új cikk.
+pitfalls:
+  - "Az olvasók nevét, e-mail-címét és telefonszámát töröld a bemásolt szövegből."
+  - "A gyakoriság csak a bemásolt anyagra vonatkozik, nem reprezentatív. Ha döntést hozol a számok alapján, ezt tartsd észben."
+follow_ups:
+  - "Írd meg az uszodás cikk kérdéseit az önkormányzatnak."
+  - "Készíts egy heti rovatot az olvasói kérdésekből, rövid válaszokkal."
+core_fields: ["KÉRDÉSEK"]

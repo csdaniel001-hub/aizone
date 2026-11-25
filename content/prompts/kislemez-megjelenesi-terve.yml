@@ -1,0 +1,87 @@
+title: "Kislemez megjelenési terve: négy hét a dal kiadása előtt és után"
+seo_title: "Kislemez megjelenés terve: kiadás, promó, ütemezés"
+summary: "Hétre bontott terv a dalod kiadásához: mikor töltsd fel a terjesztőhöz, mikor jelentsd be, mit posztolj, és mit csinálj a megjelenés utáni első héten."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [zenei kiadás, Spotify, promóció, zenész, kislemez]
+published: "2026-11-25"
+published_at: '2026-11-25T16:09:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Kislemezt adok ki streamingre, és szeretnék hozzá tervet, hogy ne csak feltöltsem és elfelejtsem. Készíts ütemtervet.
+
+  A dal, a stílus, és ki vagyok (szóló, zenekar, hány követő): [DAL]
+  Mikor szeretném kiadni, és kész-e már minden (master, borító): [IDŐPONT]
+  Hol vagyok jelen (Instagram, TikTok, YouTube, Facebook), és mennyi időm van rá hetente: [CSATORNÁK]
+  Van-e pénz hirdetésre, és mennyi: [KERET]
+
+  Kérem:
+  1. Hétre bontott tervet a megjelenés előtti 4 héttől a megjelenés utáni 2. hétig. Minden hétre 3-5 konkrét feladatot.
+  2. Jelöld, mi a határidő a terjesztőnél (mennyivel előbb kell feltölteni), és mikor érdemes a lejátszólistákhoz beküldeni. Ha nem tudod pontosan, írd oda, hogy a terjesztő súgójában ellenőrizni kell.
+  3. Öt posztötletet a csatornáimra, amit a heti időmbe bele tudok illeszteni, mindegyik egy mondatban.
+  4. Ha van keret, mondd meg, mire érdemes költeni és mire nem.
+  5. A végén egy rövid listát arról, mit mérjek a megjelenés után, hogy legközelebb okosabb legyek.
+
+  Reális legyen a heti időmhöz mérten. Ne ígérj számokat (lejátszás, követő). Tegezve írj.
+example_input:
+  - field: DAL
+    value: "Szóló előadó vagyok, elektronikus pop magyar szöveggel, ez a második kislemezem. Instagramon 1200 követő."
+  - field: IDŐPONT
+    value: "Január 16-án, péntek. A master kész, a borító még nincs."
+  - field: CSATORNÁK
+    value: "Instagram és TikTok, hetente kb. 4 órát tudok rászánni."
+  - field: KERET
+    value: "30 000 forint."
+example_tool: Claude
+example_output: |
+  *A példa kitalált előadóval készült.*
+
+  **4. hét a megjelenés előtt (december 19. körül)**
+  - Borító véglegesítése (a terjesztők négyzetes, nagy felbontású képet kérnek, a pontos méretet nézd meg a súgóban).
+  - Feltöltés a terjesztőhöz. A legtöbb legalább 1-3 hetet kér, a lejátszólistás beküldéshez viszont jobb a több idő.
+  - Rövid, 15 másodperces részletek kivágása a dalból videókhoz.
+
+  **3. hét előtte**
+  - Ha a dal megjelent a Spotify for Artists felületén, küldd be a szerkesztői lejátszólistákhoz. Ezt csak a megjelenés előtt lehet.
+  - Első teaser: egy hangulatkép a borítóval, dátum nélkül.
+
+  **2. hét előtte**
+  - Bejelentés dátummal és a borítóval.
+  - Előmentési link (pre-save) megosztása, ha a terjesztőd ad ilyet.
+
+  **1. hét előtte**
+  - Két rövid videó a dal részletével (stúdióból, szobából, bárhonnan).
+  - Személyes üzenet 10-15 embernek, akik az előző dalodat megosztották.
+
+  **A megjelenés hete**
+  - Pénteken reggel poszt és sztori a linkkel.
+  - Az első három napban válaszolj minden kommentre.
+
+  **1-2. hét utána**
+  - Egy videó arról, hogyan készült a dal.
+  - Ha van hirdetési keret, most költsd el (lásd lent).
+
+  **Öt posztötlet**
+  1. 15 mp a refrénből, szöveg a képernyőn.
+  2. „Ezt a sort írtam meg először”: egy sor a dalból és mögötte a történet.
+  3. Előtte–utána: a demó és a kész dal egymás után.
+  4. Kérdés a követőknek, egy döntésről, ami a dal készítésekor felmerült.
+  5. Egy köszönő poszt az első héten.
+
+  **A 30 000 forint**
+  A megjelenés utáni második héten tedd a legjobban teljesítő videód mögé hirdetésként, olyan közönségre, amely hasonló előadókat hallgat. A fizetős lejátszólistás szolgáltatásokra ne költs, sokszor csak álhallgatottságot adnak.
+
+  **Mit mérj?**
+  - Melyik videó hozta a legtöbb profilmegtekintést?
+  - Hány hallgatód jött lejátszólistáról, és hány a saját profilodról?
+why: |
+  A kezdő előadók többsége a megjelenés napján kezd promózni, pedig a lejátszólistás beküldés és az előmentés csak előtte működik. A prompt ezért visszafelé tervez, hetekre bontva, a heti időkeretedhez igazítva. A számok ígérgetését tiltja, mert a terv attól jó, hogy végrehajtható, nem attól, hogy hány lejátszást jósol.
+pitfalls:
+  - "A terjesztők határidői és a Spotify for Artists szabályai változhatnak. A dátumokat mindig az aktuális súgóban ellenőrizd."
+  - "Fizetős lejátszólistás és követőszerző szolgáltatásoktól óvakodj, a streamingszolgáltatók büntethetik a mesterséges hallgatottságot."
+follow_ups:
+  - "Írd meg a bejelentő posztot és a megjelenés napi posztot."
+  - "Készíts e-mail-sablont lejátszólista-szerkesztőknek."
+core_fields: ["DAL", "IDŐPONT"]

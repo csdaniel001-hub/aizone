@@ -1,0 +1,70 @@
+title: "Fanart posztolása: leírás, hashtagek és hivatkozás az eredetire"
+seo_title: "Fanart posztolása: leírás és hashtagek Instagramra"
+summary: "A rajzodhoz posztszöveg, ami megmutatja a munkát mögötte, felületenként jól működő tagek, és tisztességes hivatkozás az eredeti műre, hogy meg is találjanak."
+category: geek-kultura
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fanart, rajz, Instagram, közösségi média, rajongók]
+published: "2026-11-25"
+published_at: '2026-11-25T16:27:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Rajzoltam egy fanartot, és szeretném jól posztolni. Segíts a szöveggel és a tagekkel.
+
+  Mit rajzoltam: melyik műből, melyik szereplő vagy jelenet, milyen stílusban: [RAJZ]
+  Mivel és mennyi ideig készült, mi volt benne nehéz vagy új nekem: [FOLYAMAT]
+  Hova posztolom (Instagram, TikTok, X, Tumblr, Pixiv, Reddit): [FELÜLET]
+  Kinek szól: magyar vagy nemzetközi közönség: [KÖZÖNSÉG]
+
+  Kérem:
+  1. Posztszöveget minden megadott felületre, a felület szokásai szerint (rövid vagy hosszabb, emoji vagy nélküle). Legyen benne egy mondat a folyamatról, mert az emberek azt szeretik látni.
+  2. Tageket felületenként: néhány nagy, ismert tag, néhány közepes rajongói tag, és néhány a technikára vagy stílusra. Ne legyen 30 tag egymás után, inkább kevesebb, de jó.
+  3. Az eredeti mű és az alkotó megnevezését, ahogy a rajongói közösségek szokták („Szereplő a Műből”, alkotó tagelése, ha van hivatalos fiókja).
+  4. Egy mondatot, ha a felület szabályai szerint valamit jelölni kell (például AI-jal készült-e, felnőtt tartalom-e).
+  5. Egy javaslatot, mikor érdemes posztolni (például egy új epizód vagy évforduló idején).
+
+  Ne írj el semmit a szereplőkről és a műről, amiben nem vagy biztos. Ha nem ismered a művet, mondd, és csak a megadott adatokból dolgozz. Laza, természetes hangon írj.
+example_input:
+  - field: RAJZ
+    value: "Egy népszerű fantasy anime főszereplője, a sorozat második évadának fináléjából, akvarell stílusban."
+  - field: FOLYAMAT
+    value: "Hagyományos akvarell, papírra. Kb. 9 óra. Először csináltam ilyen nagy, sötét hátteret akvarellel."
+  - field: FELÜLET
+    value: "Instagram és TikTok (időlapsus videó)."
+  - field: KÖZÖNSÉG
+    value: "Nemzetközi, de a magyar rajongóknak is szeretném megmutatni."
+example_tool: Claude
+example_output: |
+  *A példa kitalált rajzzal készült. A mű és a szereplő nevét a saját posztodban írd be pontosan.*
+
+  **Instagram**
+  [Szereplő neve] a(z) [anime címe] második évadának fináléjából 🌙
+
+  Hagyományos akvarell, papírra, kb. 9 óra munka. Ez volt az első alkalom, hogy ekkora sötét hátteret festettem akvarellel. Rengeteg rétegezés, és kétszer majdnem kidobtam 😅
+
+  Melyik jelenet volt nektek a legerősebb a fináléban?
+
+  🇭🇺 Magyar rajongóknak: a teljes folyamatvideó a TikTokon!
+
+  *Tagek:* #[animecíme] #[szereplőneve] #fanart #animefanart #watercolor #akvarell #traditionalart #magyarrajzolo
+
+  **TikTok (időlapsus)**
+  9 óra akvarell 1 percben 🎨 [Szereplő neve] a(z) [anime címe] fináléjából. A háttér volt a legnehezebb, nézd meg a 0:40-nél!
+
+  *Tagek:* #[animecíme] #fanart #watercolor #artprocess #animeart
+
+  **Hivatkozás az eredetire:** a leírás első sorában nevezd meg a szereplőt és a művet. Ha az alkotónak vagy a stúdiónak van hivatalos fiókja, a nagy felületeken sok rajongó megjelöli őket. A legtöbb alkotó örül neki.
+
+  **Jelölés:** a munkád kézzel készült, nem kell AI-jelölés. Ha később digitálisan javítasz rajta, azt nem kötelező jelezni, de a folyamatvideónál hiteles, ha megemlíted.
+
+  **Mikor?** Egy új évad bejelentése vagy a finálé évfordulója körül többen keresik a sorozat tagjeit.
+why: |
+  A rajzolók sok órát töltenek egy fanarttal, aztán egy sorban leírják, mi az, és bedobnak harminc taget. A prompt a folyamatot teszi a középpontba, mert a közönség azt szereti látni, hogyan készült a kép. Felületenként más tageket kér, mert ami Instagramon működik, az TikTokon nem biztos. A hivatkozás az eredeti műre nem csak udvariasság, a rajongók így találnak rá a munkádra.
+pitfalls:
+  - "A chatbotok nem mindig ismerik pontosan a szereplők és a művek nevét, főleg a kevésbé ismert sorozatoknál. A neveket és a hivatalos tageket te írd be."
+  - "A fanartot ne add el engedély nélkül, a szerzői jogok a mű jogtulajdonosáé. Rajongói találkozókon a szabályok rendezvényenként eltérnek."
+follow_ups:
+  - "Írj három rövid szöveget a TikTok-videóba, ami a képernyőn jelenik meg."
+  - "Írj egy válaszsablont arra, ha valaki megkérdezi, megvásárolhatja-e a képet."
+core_fields: ["RAJZ", "FELÜLET"]

@@ -1,0 +1,63 @@
+title: "Mit változtatott az AI? A kódváltozások átnézése, mielőtt elfogadod"
+seo_title: "AI kódváltozás átnézése elfogadás előtt: diff kezdőknek"
+summary: "A kódoló AI néha a kértnél többet módosít. Egy másik chatben átnézeted a változásokat, és kiderül, mit nem kértél, és mi lehet veszélyes."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vibe coding, kódátnézés, diff, hibakeresés, verziókezelés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:45:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  A kódoló AI módosította a projektemet, és mielőtt elfogadom, szeretném megérteni, mit csinált. Nézd át a változásokat.
+
+  Mit kértem tőle, szó szerint: [KÉRÉS]
+  A változások (a diff, vagy az érintett fájlok előtte és utána): [VÁLTOZÁSOK]
+  Milyen projekt, mivel készül: [PROJEKT]
+
+  Kérem:
+  1. Foglald össze egyszerűen, fájlonként, mit változtatott az AI.
+  2. Válogasd szét: mi az, amit kértem, és mi az, amit nem kértem (átnevezések, törölt kód, új csomagok, átírt funkciók).
+  3. Jelöld a kockázatos változásokat: törölt ellenőrzések, módosított jogosultságok, adatbázis-változás, új külső csomag, kulcsok vagy jelszavak a kódban.
+  4. Mondd meg, mit próbáljak ki kézzel a böngészőben, hogy lássam, nem romlott-e el semmi.
+  5. A végén javaslat: elfogadjam, részben fogadjam el, vagy vonjam vissza, és ha részben, mit írjak az AI-nak, hogy csak a kért módosítás maradjon.
+
+  Kezdőnek magyarázz. Ha a diff túl hosszú, és nem fér el a válaszban, mondd meg, melyik részt küldjem el külön.
+example_input:
+  - field: KÉRÉS
+    value: "„A kapcsolat oldalon a gomb legyen narancssárga.”"
+  - field: VÁLTOZÁSOK
+    value: "3 fájl változott: contact.css (a gomb színe), contact.js (az űrlap ellenőrző függvénye 40 sorról 12 sorra rövidült), package.json (új csomag: color-utils)."
+  - field: PROJEKT
+    value: "Egy kis cég bemutatkozó oldala, sima HTML, CSS és JavaScript, kódoló AI-jal építem."
+example_tool: Claude
+example_output: |
+  *A példa kitalált projekttel készült.*
+
+  **Mit változtatott?**
+  - *contact.css:* a gomb színe narancssárga lett. **Ezt kérted.**
+  - *contact.js:* az űrlap ellenőrző függvénye 40 sorról 12 sorra rövidült. **Ezt nem kérted.**
+  - *package.json:* bekerült egy új csomag, a color-utils. **Ezt sem kérted.**
+
+  **Kockázatos változások**
+  1. *Az űrlapellenőrzés átírása:* ha a rövidebb változatból kimaradtak ellenőrzések (például hogy az e-mail-cím formátuma helyes-e, vagy hogy üres üzenetet ne lehessen küldeni), akkor hibás vagy kéretlen üzenetek érkezhetnek. Ehhez látnom kell a régi és az új függvényt.
+  2. *Új csomag:* egy gombszín miatt nem kell külső csomag. Minden új csomag egy újabb függőség, amit karban kell tartani, és ami biztonsági kockázat is lehet.
+
+  **Próbáld ki kézzel**
+  - Küldj üres űrlapot: kapsz-e hibaüzenetet?
+  - Írj rossz e-mail-címet (például „abc”): elfogadja?
+  - Küldj egy rendes üzenetet: megérkezik?
+
+  **Javaslat: részben fogadd el**
+  Csak a CSS-változást tartsd meg. Ezt írd a kódoló AI-nak:
+  „Csak a contact.css-ben a gomb színének változtatását tartsd meg. A contact.js és a package.json változásait vond vissza, azokhoz nem kértem módosítást.”
+why: |
+  A kódoló AI-ok gyakran „rendet raknak” a kért feladat mellett, és közben átírnak vagy törölnek olyan kódot, amit nem kellett volna. Egy kezdő ezt nem veszi észre, mert csak azt nézi, hogy a kért dolog működik-e. A prompt szétválogatja a kért és a nem kért változásokat, és a kockázatosakat külön kiemeli. A végén pontos visszavonó üzenetet ad, mert az „ezt ne” helyett sokkal jobban működik, ha megmondod, pontosan mi maradjon.
+pitfalls:
+  - "Ezt a promptot lehetőleg egy másik chatben vagy másik eszközzel futtasd, ne ugyanabban, amelyik a kódot írta. Így kisebb az esély, hogy saját magát igazolja."
+  - "Mielőtt elfogadsz egy nagyobb változást, ments vagy commitolj, hogy vissza tudj lépni."
+follow_ups:
+  - "Itt a régi és az új ellenőrző függvény. Mi maradt ki az újból?"
+  - "Írj egy szabályt a kódoló AI-nak, hogy ne módosítson olyan fájlt, amit nem kértem."
+core_fields: ["KÉRÉS", "VÁLTOZÁSOK"]

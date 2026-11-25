@@ -1,0 +1,76 @@
+title: "Stúdiós brief hangmérnöknek vagy producernek, mielőtt felveszitek a dalt"
+seo_title: "Stúdiós brief hangmérnöknek: referenciák és elvárások"
+summary: "Egy oldal arról, hogyan szóljon a dalod, referenciákkal, hangszerelési kérésekkel és határidővel, hogy a stúdióban ne a magyarázkodásra menjen el az idő."
+category: zene
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [stúdió, hangmérnök, producer, felvétel, keverés]
+published: "2026-11-25"
+published_at: '2026-11-25T16:12:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Stúdióba megyünk felvenni egy dalt, és szeretnék előre egy egyértelmű briefet küldeni a hangmérnöknek. Segíts megírni.
+
+  A dal: cím, stílus, tempó, hossz, felállás (ki mit játszik): [DAL]
+  Referenciadalok, és mit szeretek bennük (hangzás, dob, ének, tér): [REFERENCIÁK]
+  Ami most a demóban van, és mi zavar benne: [DEMÓ]
+  A munka keretei (felvétel, keverés, master, hány nap, határidő, keret): [KERETEK]
+
+  Kérem:
+  1. Egy oldalas briefet, ami így épül fel: a dal egy mondatban, a cél hangzás, referenciák (mindegyiknél pontosan mit veszünk át belőle), hangszerenkénti kérések, amit NEM szeretnénk, és a keretek.
+  2. A referenciáknál fordítsd le a homályos kifejezéseimet („legyen nagy”, „melegebb”) olyan leírásra, amit egy hangmérnök ért (például: több tér a dobon, kevesebb magas az éneken). Ha nem egyértelmű, mit akarok, kérdezz rá.
+  3. Egy listát arról, mit vigyünk magunkkal vagy küldjünk előre (demó, kottát, szöveget, tempót, hangnemet).
+  4. Öt kérdést, amit érdemes feltenni a stúdiónak az első nap előtt.
+
+  Rövid, áttekinthető legyen, ne esszé. Tegezve írj.
+example_input:
+  - field: DAL
+    value: "Hajnali vonat, indie rock, 118 BPM, 3:40, négytagú zenekar: ének-gitár, gitár, basszus, dob."
+  - field: REFERENCIÁK
+    value: "Egy brit indie zenekar 2000-es évek eleji albuma, mert nyers és élő. Egy mai indie pop dal, mert tiszta és modern az ének."
+  - field: DEMÓ
+    value: "Próbatermi telefonos felvétel. A gitárok összemosódnak, és az ének eltűnik a refrénben."
+  - field: KERETEK
+    value: "Egy nap felvétel, egy nap keverés, mastert külön csináltatunk. Január végéig kell."
+example_tool: Claude
+example_output: |
+  *A példa kitalált dallal készült.*
+
+  **Brief: Hajnali vonat**
+
+  **A dal egy mondatban:** gyors, gitáros indie rock egy hajnali hazaútról, a refrénnél kinyílik.
+
+  **Cél hangzás:** élőben feljátszott, nyers hangszerek modern, tiszta énekkel. Az együttes egy teremben szóljon, ne rétegelt stúdióprodukció.
+
+  **Referenciák**
+  - *A 2000-es évek eleji brit indie album:* a dob és a gitárok élő, kicsit nyers hangja, kevés utólagos effekt. Nem vesszük át: a sokszor elmosódott éneket.
+  - *A mai indie pop dal:* az ének tisztasága és előtérben tartása a refrénben is.
+
+  **Hangszerenként**
+  - *Ének:* előtérben, a refrénben se tűnjön el. Kevés zengetés, inkább közeli hangzás.
+  - *Gitárok:* a két gitár váljon szét, például az egyik balra, a másik jobbra, és ne ugyanazt a hangtartományt töltsék ki.
+  - *Dob:* élő, egy teremben felvett hatás, a refrénben kicsit több tér.
+  - *Basszus:* stabil, a lábdobbal együtt mozogjon.
+
+  **Amit nem szeretnénk:** túlkompresszált, „rádiós” fal, automatikusan hangolt ének.
+
+  **Keretek:** 1 nap felvétel, 1 nap keverés, master külön. Határidő: január 31.
+
+  **Küldjük előre:** a demót, a szöveget, a pontos tempót (118 BPM) és a hangnemet, valamint a két referencia linkjét.
+
+  **Kérdések a stúdiónak**
+  1. Fel tudjuk-e venni a dobot, a basszust és a ritmusgitárt egyszerre, élőben?
+  2. Mennyi idő jut egy napon belül az ének felvételére?
+  3. Hány javítási kört tartalmaz a keverés?
+  4. Milyen formátumban kapjuk meg a sávokat a masterhez?
+  5. Van-e saját erősítőjük, vagy hozzuk a sajátunkat?
+why: |
+  A stúdióban órára fizetsz, és a legtöbb idő azzal megy el, hogy a zenekar elmagyarázza, mit is szeretne. A prompt ezt előre hozza: a homályos kifejezéseket („legyen nagy”) lefordítja olyan kérésekre, amelyeket egy hangmérnök ért. A „mit nem veszünk át” rész azért fontos, mert egy referenciadalból sosem minden kell, és ha ezt nem mondod ki, a hangmérnök az egészet fogja másolni.
+pitfalls:
+  - "A referenciadalokat linkként küldd a hangmérnöknek, a chatbot nem hallja őket. A leírás csak a te szavaidból készül, ezért légy minél konkrétabb."
+  - "A briefet egyeztesd a zenekar többi tagjával is, mielőtt elküldöd. A stúdióban már késő vitatkozni a hangzásról."
+follow_ups:
+  - "Írj egy rövid visszajelzést az első keverésről a jegyzeteim alapján."
+  - "Készíts egy napi ütemtervet a felvételi napra."
+core_fields: ["DAL", "REFERENCIÁK"]
