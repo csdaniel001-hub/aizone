@@ -1,0 +1,75 @@
+title: "Visszaküldés webshopnak: elállás 14 napon belül vagy hibás termék"
+seo_title: "Webshop visszaküldés: elállási és hibás termék levél"
+summary: "Meggondoltad magad, vagy hibás lett a rendelés? Kiderül, melyik eset a tiéd, és kapsz egy elküldhető levelet a webshopnak, határidővel és kéréssel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [webshop, visszaküldés, elállás, jótállás, vásárlás]
+published: "2026-11-25"
+published_at: '2026-11-25T15:10:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Online rendeltem valamit, és vissza szeretném küldeni. Segíts eldönteni, melyik eset ez, és írd meg a levelet a webshopnak.
+
+  Mit rendeltem, mikor és honnan: [RENDELÉS]
+  Mikor kaptam meg: [ÁTVÉTEL]
+  Mi a gond (meggondoltam magam, nem jó a méret, hibás, nem az jött, amit rendeltem): [PROBLÉMA]
+  Mit szeretnék (pénz vissza, csere, javítás): [KÉRÉS]
+
+  Kérem:
+  1. Két-három mondatban mondd meg, hogy ez inkább elállás (meggondoltam magam, nem kell indoklás) vagy hibás teljesítés (a termék hibás vagy nem felel meg a rendelésnek), és miért.
+  2. Írd le röviden, mire figyeljek ebben az esetben: határidők, ki fizeti a visszaküldést, mit érdemes lefotózni vagy megőrizni.
+  3. Írd meg a levelet a webshopnak: tárgysorral, a rendelés adataival, a kérésemmel és egy határidővel, amikor választ várok. Udvarias, de egyértelmű legyen.
+  4. Ha az eset a hagyományos 14 napos elállás alól kivétel lehet (például egyedi gyártás, felbontott higiéniai termék), szólj, és írd le, mit tehetek.
+
+  Ha valamit nem tudsz biztosan a magyar szabályokról, írd oda, hogy ellenőrizni kell, ne találj ki számot vagy határidőt. Közérthetően, tegezve írj.
+example_input:
+  - field: RENDELÉS
+    value: "Téli kabát, 34 990 Ft, november 18-án rendeltem egy magyar ruha-webshopból, rendelésszám: 2026-118447."
+  - field: ÁTVÉTEL
+    value: "November 21-én, csomagautomatából."
+  - field: PROBLÉMA
+    value: "A cipzár a második felvételnél kiakadt, és nem lehet felhúzni. Egyébként a méret is kicsit nagy."
+  - field: KÉRÉS
+    value: "A pénzemet szeretném vissza, nem kérek cserét."
+example_tool: Claude
+example_output: |
+  *A példa kitalált rendeléssel készült.*
+
+  **Melyik eset ez?**
+  Kettő is lehet. A cipzár hibája hibás teljesítés, a „kicsit nagy” pedig önmagában elállási ok lenne. Mivel november 21-én kaptad meg, még bőven benne vagy a 14 napos elállási időben. Ilyenkor az elállás a legegyszerűbb út: nem kell bizonyítanod a hibát, és a pénzed visszajár. A hibát viszont érdemes megemlíteni, mert akkor a visszaküldés költségét is kérheted.
+
+  **Mire figyelj?**
+  - Az elállást a kézhezvételtől számított 14 napon belül kell jelezned, ez nálad december 5-ig tart. A jelzés számít, nem az, mikor ér oda a csomag.
+  - Elállásnál a webshop a vételárat és az eredeti szállítási díjat 14 napon belül köteles visszautalni. A visszaküldés díja általában a vevőt terheli, hibás terméknél viszont jogosan kérheted, hogy ezt is ők állják.
+  - Fotózd le a hibás cipzárat, és őrizd meg a visszaküldés feladóvevényét.
+
+  **A levél**
+
+  Tárgy: Elállás és hibás termék, rendelésszám: 2026-118447
+
+  Tisztelt Ügyfélszolgálat!
+
+  November 18-án rendeltem egy téli kabátot (rendelésszám: 2026-118447, 34 990 Ft), amelyet november 21-én vettem át. A második felvételnél a cipzár kiakadt, azóta nem lehet felhúzni. A hibáról fotót csatolok.
+
+  A szerződéstől a 14 napos elállási időn belül elállok, és kérem a vételár, valamint a szállítási díj visszautalását. Mivel a termék hibás, kérem, hogy a visszaküldés költségét is Önök viseljék: kérem, küldjenek visszaküldési címkét, vagy írják meg, hogyan térítik meg a díjat.
+
+  Kérem, legkésőbb november 28-ig erősítsék meg, hova és hogyan küldjem vissza a terméket.
+
+  Köszönettel:
+  (név, telefonszám)
+
+  **Kivétel?** Egy bolti kabát nem egyedi gyártású és nem higiéniai termék, így nálad nem az.
+why: |
+  A legtöbben ott rontják el, hogy nem tudják, melyik jogukra hivatkozzanak. Az elállás gyors és nem kell hozzá indoklás, de határideje van. A hibás termék más szabályok alá esik, viszont ott a visszaküldés költsége is kérhető. A prompt ezért előbb eldönti az esetet, és csak utána ír levelet, határidővel, mert határidő nélkül a válasz is ráér.
+
+  A végén lévő utasítás azért fontos, mert a chatbotok hajlamosak magabiztosan rossz határidőt mondani. Így jelzik, ha valamit ellenőrizni kell.
+pitfalls:
+  - "Ez a prompt nem jogi tanácsadás. Ha a webshop nem válaszol vagy elutasít, a békéltető testület és a fogyasztóvédelmi hatóság segíthet."
+  - "A bankkártyaszámodat és a jelszavaidat ne írd be a chatbe. A rendelésszám és a termék adatai elegendők."
+  - "Külföldi webshopnál, főleg az EU-n kívül, más szabályok is vonatkozhatnak a vásárlásra. Ezt írd bele a RENDELÉS mezőbe."
+follow_ups:
+  - "Három nap telt el, és nem válaszoltak. Írj egy rövid, határozottabb emlékeztetőt."
+  - "A webshop azt írja, hogy a hiba a használat miatt van. Hogyan válaszoljak?"
+core_fields: ["RENDELÉS", "PROBLÉMA"]

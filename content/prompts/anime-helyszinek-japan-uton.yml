@@ -1,0 +1,69 @@
+title: "Anime-helyszínek egy japán úton: útiterv a kedvenc sorozataidból"
+seo_title: "Anime-helyszínek Japánban: útiterv a kedvenceidből"
+summary: "Megadod a kedvenc animéidet és az utad napjait, és kapsz egy útitervet a valódi helyszínekkel, amit a rendes városnézésbe is be lehet illeszteni."
+category: geek-kultura
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [anime, japán, utazás, útiterv, rajongók]
+published: "2026-11-25"
+published_at: '2026-11-25T15:40:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Japánba utazom, és szeretném meglátogatni néhány kedvenc animém valódi helyszínét. Segíts beilleszteni őket az útitervembe.
+
+  A kedvenc animéim, filmjeim: [ANIMÉK]
+  Az utam: hány nap, melyik városokban leszek, honnan hova utazom: [ÚT]
+  Mi fér bele (mennyi időt szánnék erre, mennyire bánom a hosszabb vonatozást): [KERET]
+  Mi érdekel még a helyszíneken kívül: [EGYÉB]
+
+  Kérem:
+  1. Minden animéhez sorold fel azokat a valódi helyszíneket, amelyekről biztosan tudod, hogy szerepelnek benne vagy ihlették, egy mondattal arról, melyik jelenet és mit látni ott ma.
+  2. Jelöld, ha egy helyszín bizonytalan, csak rajongói feltételezés, vagy a sorozat csak lazán merített belőle.
+  3. Rendezd őket az utam városai és napjai szerint, úgy, hogy a közeli helyek egy napra kerüljenek, és javasolj melléjük nem animés látnivalót is a környékről.
+  4. Írd meg, melyik helyszín lakóövezet vagy működő hely (templom, iskola, bolt), és ott mire figyeljek, hogy ne zavarjam az ott élőket.
+
+  Ha egy animéhez nem tudsz biztos helyszínt, mondd ki, ne találj ki. A nyitvatartást és a belépőt írd úgy, hogy indulás előtt ellenőrizni kell. Tegezve, közérthetően írj.
+example_input:
+  - field: ANIMÉK
+    value: "Your Name (Kimi no Na wa), Slam Dunk, Lucky Star"
+  - field: ÚT
+    value: "10 nap, Tokió (6 nap) és Kiotó (4 nap), Tokióba érkezem, Kiotóból utazom haza Oszakán át."
+  - field: KERET
+    value: "Összesen két fél napot szánnék rá, egy egynapos kirándulás Tokióból belefér."
+  - field: EGYÉB
+    value: "Szeretem a régi városnegyedeket és a tengerpartot."
+example_tool: Claude
+example_output: |
+  *A példa a megadott kedvencekkel készült. A helyszíneket indulás előtt érdemes ellenőrizni.*
+
+  **Your Name**
+  - *Szuga-szentély lépcsője, Jocuja (Tokió):* a film utolsó jelenetének lépcsője. Ma is egy csendes lakónegyed közepén van, a lépcső alján gyakran várnak a rajongók egy jó fotóra.
+
+  **Slam Dunk**
+  - *Kamakurakókómae vasúti átjáró (Kamakura):* a nyitóképsor ismert vasúti átjárója az Enoden vonal mellett, háttérben a tengerrel. Tokióból egynapos kirándulásként jól bejárható.
+
+  **Lucky Star**
+  - *Vasinomija-szentély (Szaitama prefektúra):* a sorozat egyik ismert helyszíne, a rajongók a megjelenés után tömegesen kezdték látogatni. A tokiói központtól nagyjából egy óra vonattal.
+
+  **Az utadba illesztve**
+  - *Tokió, 2. nap délután:* Szuga-szentély, utána séta Jocujában és a közeli Sindzsuku-gjoen kertben.
+  - *Tokió, 4. nap (egész nap):* Kamakura. Délelőtt a Nagy Buddha és a régi templomok, délután az Enoden vonal a tengerpart mentén, a Slam Dunk-átjáró és Enosima.
+  - *Vasinomija:* ha a két fél napba nem fér bele, ezt hagyd ki, mert külön félnapot kíván.
+  - *Kiotó:* a fenti animékhez nincs ott ismert helyszín, ott a régi negyedekre koncentrálj.
+
+  **Mire figyelj?**
+  - A kamakurai átjáró működő vasúti átjáró, forgalmas utcán. Ne állj a sínekre és az úttestre fotózni, a helyiek ezt nagyon zokon veszik.
+  - A Szuga-szentély lakóövezetben van: halkan, és az ott élők ablakait ne fotózd.
+why: |
+  Az anime-helyszínek felkeresése népszerű a Japánba utazó rajongók körében, de a neten keringő listák fele pontatlan vagy rajongói találgatás. A prompt ezért külön jelölteti a biztos és a bizonytalan helyszíneket, és tiltja a kitalálást. A helyszíneket a meglévő útitervhez igazítja, mert a legtöbben nem anime-zarándokútra mennek, hanem egy rendes utazásba szeretnének belecsempészni néhány megállót.
+
+  A helyiekre vonatkozó rész azért van benne, mert több helyszínen éppen a rajongók viselkedése miatt vezettek be korlátozást.
+pitfalls:
+  - "A chatbotok az ismert helyszínekben jók, a ritkább sorozatoknál viszont gyakran tévednek. Minden helyszínt nézz meg térképen és friss fotókon indulás előtt."
+  - "A belépőket, nyitvatartást és a vonatjegyárakat mindig a hivatalos oldalakon ellenőrizd."
+  - "Ha vezetett túrát vagy különleges eseményt (például rajongói kiállítást) keresel, kérdezz rá külön, és nézd meg a szervező saját oldalán."
+follow_ups:
+  - "Készíts ebből napi bontású, nyomtatható listát a vonatcsatlakozásokkal."
+  - "Milyen anime- és mangaboltokat érdemes még megnézni Tokióban és Kiotóban?"
+core_fields: ["ANIMÉK", "ÚT"]

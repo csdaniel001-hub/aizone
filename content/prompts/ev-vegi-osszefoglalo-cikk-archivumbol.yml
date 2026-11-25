@@ -1,0 +1,72 @@
+title: "Év végi összefoglaló cikk a saját archívumból"
+seo_title: "Év végi összefoglaló cikk: így válogass az archívumból"
+summary: "A saját idei cikkeidből válogatott, történetként felépített évösszefoglaló, ami nem csak a címek listája, hanem megmutatja, mi változott egy év alatt."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [újságírás, évösszefoglaló, archívum, szerkesztés, helyi hírek]
+published: "2026-11-25"
+published_at: '2026-11-25T15:30:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Év végi összefoglaló cikket írok a saját idei cikkeinkből. Segíts kiválogatni és történetté szervezni.
+
+  A lap vagy rovat, és kiknek ír: [LAP]
+  Az idei cikkek listája (cím, dátum, egy mondat a tartalomról): [CIKKEK]
+  Melyik cikkek voltak a legolvasottabbak, ha tudod: [OLVASOTTSÁG]
+  A cikk formája és terjedelme (hónapról hónapra, témák szerint, toplista): [FORMA]
+
+  Kérem:
+  1. Előbb válogass: jelöld meg azt a 8-12 témát, ami az év szempontjából számított, és mindegyiknél egy mondatban indokold, miért. Külön jelöld, ha egy téma több cikken átívelő történet volt.
+  2. Javasolj 2-3 vezérfonalat, ami összeköti az évet (például „ez volt az építkezések éve”), és mondd meg, melyikhez van a legtöbb anyag.
+  3. Írd meg a cikket a választott formában: erős nyitás, a témák a vezérfonal szerint, minden témánál hivatkozás az eredeti cikkre, és egy zárás arról, mi marad nyitva jövőre.
+  4. A végén sorold fel azokat a pontokat, ahol utána kell nézni, mi történt azóta (például egy beruházás elkészült-e).
+
+  Csak a megadott cikkekből dolgozz, új tényt ne tegyél hozzá. Ha egy ügy kimenetele a listából nem derül ki, írd úgy, hogy nyitott maradjon. Újságírói, tárgyszerű magyar nyelven írj.
+example_input:
+  - field: LAP
+    value: "Egy kisvárosi hírportál helyi rovata, a város lakóinak ír."
+  - field: CIKKEK
+    value: "Január: lezárták a főtéri parkolót a felújítás miatt. Március: tüntetés a fák kivágása ellen. Május: elkezdődött a főtér felújítása, 18 hónapos határidővel. Június: bezárt a 40 éves cukrászda. Augusztus: rekord látogatottság a városi fesztiválon. Szeptember: új bölcsőde nyílt a lakótelepen. Október: a főtéri építkezés két hónapot csúszik. November: új tulajdonos nyitja újra a cukrászdát."
+  - field: OLVASOTTSÁG
+    value: "A cukrászda bezárása és újranyitása, valamint a fakivágás elleni tüntetés."
+  - field: FORMA
+    value: "Témák szerinti összefoglaló, kb. 5000 karakter."
+example_tool: Claude
+example_output: |
+  *A példa kitalált cikklistával készült.*
+
+  **1. Válogatás**
+  - *A főtér felújítása* (január, március, május, október): az év leghosszabb, négy cikken átívelő története, a parkolólezárástól a csúszásig.
+  - *A cukrászda bezárása és újranyitása* (június, november): a legolvasottabb téma, lezárult történet jó véggel.
+  - *Rekord a fesztiválon* (augusztus): az év egyetlen egyértelműen ünnepi híre.
+  - *Új bölcsőde* (szeptember): kevés olvasó, de sok családot érint.
+  [...]
+
+  **2. Vezérfonal**
+  1. „A főtér éve”: ehhez van a legtöbb anyag, és jövőre is folytatódik.
+  2. „Ami eltűnt, és ami visszajött”: a cukrászda és a fák története erre épül.
+
+  **3. A cikk (részlet)**
+
+  **Egy év a felvonulási terület mögött**
+
+  Januárban még csak egy lezárt parkoló volt, decemberre a város legtöbbet emlegetett témája lett. A főtér felújítása köré szerveződött az év: márciusban a fák kivágása ellen tüntettek, májusban 18 hónapos határidővel elkezdődött a munka, októberben pedig kiderült, hogy két hónapot csúszik. (Cikkeink: …)
+
+  Volt, ami eltűnt, és visszajött. Júniusban negyven év után bezárt a cukrászda, ez lett az év legolvasottabb híre. Novemberben új tulajdonossal nyitott újra. [...]
+
+  **4. Utánanézni**
+  - Tartja-e az októberben bejelentett új határidőt a főtéri építkezés?
+  - Hány gyereket vett fel az új bölcsőde, van-e várólista?
+why: |
+  Az évösszefoglalók többsége hónapról hónapra felsorolja a címeket, és az olvasó a harmadik hónapnál feladja. A prompt ezért előbb válogattat, aztán vezérfonalat keres, mert egy évből akkor lesz cikk, ha látszik, mi változott. Az új tények tilalma azért kell, mert a modell hajlamos „kiegészíteni” a történeteket, egy összefoglaló cikkben viszont minden állításnak az archívumból kell jönnie.
+
+  Az utánanézendő pontok listája a szerkesztő munkáját segíti: az év végén sok ügy állása változott meg az eredeti cikk óta.
+pitfalls:
+  - "Ha a cikkeitek fizetős felületen vannak, a teljes szövegek helyett elég a címet és egy mondatos összefoglalót bemásolni."
+  - "A kész szöveg minden tényét vesd össze az eredeti cikkel, főleg a dátumokat és a számokat."
+follow_ups:
+  - "Írj belőle egy rövid, öt pontos változatot a hírlevélbe."
+  - "Javasolj három fotót vagy grafikát a cikkhez az archívum alapján."
+core_fields: ["LAP", "CIKKEK"]

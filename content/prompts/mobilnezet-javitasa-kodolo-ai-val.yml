@@ -1,0 +1,66 @@
+title: "Mobilon szétesik az oldal: így írd le a hibát a kódoló AI-nak"
+seo_title: "Mobilnézet javítása kódoló AI-jal: hibaleírás lépésről"
+summary: "Ha a telefonon kilóg, összecsúszik vagy olvashatatlan az oldalad, ezzel a prompttal az AI előbb megkeresi az okot, és csak utána javít, kis lépésekben."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vibe coding, mobilnézet, reszponzív, hibajavítás, weboldal]
+published: "2026-11-25"
+published_at: '2026-11-25T15:50:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Az oldalam asztali gépen jól néz ki, de mobilon szétesik. Segíts megjavítani, de előbb értsük meg, mi a baj.
+
+  Milyen oldal, mivel készült (sima HTML, React, WordPress, Lovable stb.): [OLDAL]
+  Mit látok mobilon, oldalanként vagy elemenként (mi lóg ki, mi csúszik össze, mi túl kicsi): [HIBÁK]
+  Milyen telefonon vagy milyen szélességen néztem: [ESZKÖZ]
+  A hibás részhez tartozó kód vagy fájl (ha tudod): [KÓD]
+
+  Kérem:
+  1. Előbb írd le a hibák valószínű okát elemenként, egyszerű szavakkal (például: fix szélesség, túl nagy kép, egymás mellé kényszerített elemek, hiányzó viewport beállítás).
+  2. Ha valamihez nem látsz elég kódot, kérdezz rá, ne találgass. Mondd meg, melyik fájlt vagy részt küldjem.
+  3. Utána javíts egyszerre egy hibát. Mindegyiknél mutasd meg, mi változik, és mondd meg, hogyan ellenőrizzem a böngészőben (például a fejlesztői eszközök mobilnézetében, 360 és 430 pixel között).
+  4. Az asztali nézet ne romoljon el: ha egy javítás azt is érinti, szólj előre.
+
+  Ne írd át az egész oldalt, és ne cseréld le a dizájnt. Csak azt módosítsd, ami a mobilos hibához kell. Közérthetően, kezdőnek magyarázva írj.
+example_input:
+  - field: OLDAL
+    value: "Egyoldalas bemutatkozó oldal egy kávézónak, sima HTML és CSS, egy kódoló AI írta."
+  - field: HIBÁK
+    value: "A felső menü kilóg jobbra, oldalra lehet görgetni. A három árkártya egymás mellett marad, és nagyon keskenyek. A nagy fejléckép levágja a címet."
+  - field: ESZKÖZ
+    value: "Saját telefonon (kb. 390 pixel széles) és a Chrome mobilnézetében."
+  - field: KÓD
+    value: "Bemásolom a style.css menüre, kártyákra és fejlécre vonatkozó részét."
+example_tool: Claude
+example_output: |
+  *A példa kitalált oldallal készült.*
+
+  **A hibák valószínű oka**
+  1. *Kilógó menü:* a menüpontok egy sorban vannak, és nincs beállítva, hogy keskeny képernyőn tördelődjenek vagy összecsukódjanak. Ezért lesz az oldal szélesebb a kijelzőnél, és ezért lehet oldalra görgetni.
+  2. *Keskeny árkártyák:* a három kártya egy sorba van kényszerítve minden szélességen. Mobilon egymás alá kellene kerülniük.
+  3. *Levágott cím a fejlécen:* a fejléckép fix magasságú, a cím pedig nagy betűmérettel abszolút pozícióban ül rajta, így keskeny kijelzőn nem fér el.
+
+  Egy kérdés: a HTML-ben szerepel a `<meta name="viewport" ...>` sor a fejrészben? Ha nem, az önmagában is okozhat ilyen hibákat, ezért ezzel kezdenénk.
+
+  **1. javítás: a menü**
+  A menü konténerére ez kerül:
+  ```css
+  .menu { flex-wrap: wrap; gap: 8px 16px; }
+  ```
+  Így a menüpontok keskeny képernyőn új sorba törnek. Ellenőrzés: a Chrome mobilnézetében 360 pixelen nézd meg, hogy eltűnt-e a vízszintes görgetés. Az asztali nézetet nem érinti, ott a menü elfér egy sorban.
+
+  Ha ez rendben van, jöhet a második: a kártyák egymás alá rendezése.
+why: |
+  A kezdő vibe coderek többsége annyit ír, hogy „mobilon rossz, javítsd meg”, mire az AI újraírja a fél oldalt, és közben az asztali nézet is elromlik. A prompt ezért előbb okot kerestet, és csak utána javíttat, egyszerre egy hibát, mindegyikhez ellenőrzési lépéssel. Így látod, melyik változtatás mit csinál, és ha valami rossz irányba megy, könnyű visszalépni.
+
+  A konkrét szélesség (360 és 430 pixel között) azért kell, mert a mai telefonok nagy része ebbe a sávba esik, és a fejlesztői eszközök mobilnézetében pont ezt lehet beállítani.
+pitfalls:
+  - "Mielőtt bármit módosíttatsz, ments egy másolatot vagy készíts commitot. Ebben a [mentés és verziók kezdőknek](/promptok/mentes-es-verziok-kezdoknek/) prompt segít."
+  - "Képernyőképet is küldhetsz a hibáról, a legtöbb chatbot ebből gyorsabban érti a problémát, mint a leírásból."
+  - "Ha egy oldalépítővel (például WordPress-témával) készült az oldal, előbb nézd meg, van-e a témában mobilos beállítás. Sokszor egy kapcsoló megoldja."
+follow_ups:
+  - "Most jöhet a következő hiba. Ugyanígy: ok, javítás, ellenőrzés."
+  - "Nézd át a teljes CSS-t, és sorold fel, hol van még fix szélesség, ami később gondot okozhat mobilon."
+core_fields: ["OLDAL", "HIBÁK"]

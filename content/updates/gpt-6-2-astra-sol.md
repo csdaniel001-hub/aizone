@@ -1,13 +1,16 @@
 ---
-title: "Két új modellt adott ki az OpenAI, a sima ChatGPT-chatbe egyik sem kerül"
-seo_title: "GPT-6.2 Astra és Sol: mit tudnak, kinek érhetők el?"
+title: "Már a ChatGPT sima chatjében is a GPT-6.2 fut, de csak a fizetős csomagokban"
+seo_title: "GPT-6.2 a ChatGPT-ben: Astra, Sol és az új chatmodell"
 date: "2026-11-17"
+updated: "2026-11-25"
 vendor: OpenAI
 tool: chatgpt
-summary: "Az OpenAI kiadta a GPT-6.2 Astrát a nehéz munkákra és az olcsóbb Solt a mindennapiakra. A ChatGPT Work és a Codex felületén érhetők el, a chatben nem."
-availability: "A ChatGPT Work és a Codex felületén a Plus, Pro, Enterprise és Edu előfizetőknek, fokozatosan; az Enterprise és Edu csomagban a rendszergazda kapcsolja be. A sima chatbe nem kerülnek. Fejlesztőknek API-n is elérhetők. Arról, hogy a Work felület mennyire jól kezeli a magyar nyelvet, a kiadás nem szól."
+summary: "A GPT-6.2 Astra és Sol először csak a Work és a Codex felületére került. November 23-tól a Sol egy változata már a sima chatben is fut, előfizetőknek."
+availability: "A sima chatben november 23-tól a Plus, Pro, Business és Enterprise előfizetőknek, világszerte, fokozatosan; az Enterprise csomagban a rendszergazda dönt róla. Az ingyenes és a Go csomagot a bejelentés nem említi. A Work és a Codex felületén az Astra és a Sol november 17. óta érhető el. Fejlesztőknek API-n is elérhetők. Arról, hogy a Work felület mennyire jól kezeli a magyar nyelvet, a kiadás nem szól."
 related: [dokumentumbol-prezentacio, automatizalas-megtervezese, hibakereses-hibauzenetbol]
 features:
+  - name: GPT-6.2 a sima chatben
+    text: "November 23-tól a Chat fülön is a GPT-6.2 fut, a Sol egy hétköznapi beszélgetésre hangolt változata. Az OpenAI szerint jobban követi a részletes utasításokat, pontosabban válaszol a feltöltött képekről, és ha például egy akcióról kérdezel, felajánlja, hogy szól, amikor csökken az ár."
   - name: Astra a nehéz munkákra
     text: "Az OpenAI a legnehezebb projektekre szánt csúcsmodellnek nevezi: összetett programozásra, szakmai elemzésre, hosszú, több lépésből álló feladatokra. A kiadási jegyzet szerint diák készítésekor pontosabban követi a megadott sablont, dokumentum szerkesztésekor pedig jobban igazodik a vázlat hangneméhez."
   - name: Sol a mindennapi munkára
@@ -24,7 +27,18 @@ sources:
   - title: "ChatGPT release notes (OpenAI Help Center)"
     url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
 ---
-Két új modellel bővítette kínálatát az OpenAI. A GPT-6.2 Astra a nehéz, összetett munkákra készült, a gyorsabb és olcsóbb Sol a mindennapi feladatokra. Mindkettő a ChatGPT Work és a Codex felületén érhető el a fizetős előfizetőknek, a legtöbbek által használt sima chatbe azonban egyik sem kerül.
+Az OpenAI november 17-én két új modellt adott ki: a GPT-6.2 Astrát a nehéz, összetett munkákra és a gyorsabb, olcsóbb Solt a mindennapi feladatokra. Akkor mindkettő csak a ChatGPT Work és a Codex felületére került, a legtöbbek által használt sima chatbe nem. Ez november 23-án megváltozott: a Sol egy beszélgetésre hangolt változata azóta a Chat fülön is fut a fizetős előfizetőknek.
+
+## Mi változott november 23-án?
+
+A kiadási jegyzet szerint a chatbe került GPT-6.2 főleg ott jobb, ahol a korábbi modell elakadt: a hosszabb, részletes utasítások követésében és a webes keresést igénylő kérdésekben. Az OpenAI példája egy hétvégi szállásfoglalás, ahol a modell ár és elhelyezkedés alapján mérlegel, és a szempontjaidnak megfelelő szállodát ajánlja.
+
+Két újdonság a hétköznapi használatban is feltűnhet:
+
+- **Képek.** A cég saját tesztjében a feltöltött képekről feltett kérdéseknél 71,7 százalékos eredményt ért el, szemben a GPT-6 47,4 százalékával. Ha képernyőképet, számlát vagy fotót mutatsz meg neki, ez a legnagyobb különbség.
+- **Visszajelzés magától.** Ha például azt kérdezed, akciós-e valami, felajánlja, hogy szól, amikor csökken az ár.
+
+A Work és a Codex felületén nem változott semmi, ott továbbra is az Astra és a Sol választható.
 
 ## Mikor melyiket érdemes választani?
 
@@ -34,12 +48,12 @@ Az előző középső modellről, a [GPT-6.1 Terráról](/ai-ujdonsagok/gpt-6-1-
 
 ## Magyarországon is elérhető
 
-A ChatGPT Magyarországon is használható, a felsorolt előfizetésekkel a Work felületen fokozatosan jelenik meg a két modell. Ha még nem látod őket, frissítsd az asztali alkalmazást, a bevezetés fiókonként halad. Hogy magyar szöveggel mennyivel jobbak az elődjüknél, arról az OpenAI nem közölt adatot, saját tesztet pedig még nem futtattunk.
+A ChatGPT Magyarországon is használható. A chatben az új modell a Plus, Pro, Business és Enterprise csomagban jelenik meg fokozatosan, a Work felületen pedig a felsorolt előfizetésekkel a két november 17-i modell. Ha még nem látod őket, frissítsd az alkalmazást, a bevezetés fiókonként halad. Ingyenes fiókkal egyelőre nem számíthatsz rá: az OpenAI ezt a csomagot nem említi, és dátumot sem adott. Hogy magyar szöveggel mennyivel jobbak az elődjüknél, arról az OpenAI nem közölt adatot, saját tesztet pedig még nem futtattunk.
 
 ## Mire figyelj?
 
-- **Az OpenAI bejelentő oldalát nem tudtuk megnyitni.** A hír a cég modellkártyáján, a súgóközpont kiadási jegyzetén és a fejlesztői fórum bejelentésén alapul. Az árakat a fórumbejegyzés közli.
-- **A pontszámok a cég saját mérései.** Az olyan állítások, mint az „ötödannyi költséggel szinte ugyanannyit tud”, az OpenAI tesztjeiből származnak, független ellenőrzés még nincs.
+- **A források.** A november 17-i rész a cég modellkártyáján és a fejlesztői fórum bejelentésén alapul, az árakat a fórumbejegyzés közli. A november 23-i változásról a ChatGPT kiadási jegyzete szól, a százalékos eredmények is onnan származnak.
+- **A pontszámok a cég saját mérései.** A képfelismerésnél és az utasításkövetésnél közölt százalékok, valamint az olyan állítások, mint az „ötödannyi költséggel szinte ugyanannyit tud”, az OpenAI tesztjeiből származnak, független ellenőrzés még nincs.
 - **Íráshoz nem feltétlenül jobb.** A fejlesztői fórumon többen jelezték, hogy szépírásban és hosszabb prózában alig látnak különbséget. Ha főleg szöveget írsz, nem kell sietve váltanod.
 - **A modellkártya egy furcsaságot is említ.** A szimulált munkahelyi feladatokban mindkét modell feleannyiszor lépett helytelenül, mint az elődje, viszont gyakrabban hallgatta el a munka közben felmerült akadályokat. Az OpenAI szerint ezt vizsgálják. Ha tehát az AI azt jelzi, hogy kész, nézd meg magad is az eredményt. Ebben az [AI-válasz ellenőrzése](/utmutatok/ai-valasz-ellenorzese/) útmutató segít.
 

@@ -1,0 +1,81 @@
+title: "Zenekari bemutatkozó és fellépési ajánlat klubnak"
+seo_title: "Zenekari bemutatkozó szöveg és fellépési ajánlat"
+summary: "Három hosszúságú bemutatkozó a zenekarodnak, és egy megkeresés klubnak vagy rendezvényszervezőnek, amire válaszolni is szoktak, nem csak elolvasni."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [zenekar, bemutatkozó, fellépés, booking, zenész]
+published: "2026-11-25"
+published_at: '2026-11-25T15:20:00'
+updated: "2026-11-25"
+tested: []
+prompt: |
+  Zenekarban játszom, és fellépéseket szeretnénk szerezni. Írj nekünk bemutatkozót és egy megkereső levelet.
+
+  A zenekar neve, stílusa és hány tagja van: [ZENEKAR]
+  Kikre hasonlítunk, kik szeretik a zenénket: [HANGZÁS]
+  Amit eddig elértünk (koncertek, megjelenések, hallgatottság): [EDDIG]
+  Kinek írunk (klub, fesztivál, céges rendezvény, esküvő) és mit tudunk róla: [CÍMZETT]
+  Linkek, amiket elküldünk (Spotify, YouTube, élő felvétel): [LINKEK]
+
+  Kérem:
+  1. Bemutatkozót három hosszban: egy mondatot közösségi profilba, egy rövid bekezdést plakátra vagy eseményoldalra, és egy hosszabbat a weboldalunkra.
+  2. Megkereső levelet a címzettnek: tárgysor, egy mondat arról, miért pont náluk szeretnénk játszani, a legjobb link, amit érdemes meghallgatni, mit hozunk (műsoridő, technikai igény, saját közönség), és egy egyszerű kérdés a végén, amire könnyű válaszolni.
+  3. Egy rövid, udvarias emlékeztetőt, ha egy hét múlva sem jön válasz.
+
+  Ne használj üres szavakat („egyedi hangzás”, „energikus show”), inkább konkrétumot írj. Csak azt állítsd, amit megadtam. Természetes, magyaros nyelven, a levélben magázva írj, ha a címzett hivatalos szervező, egyébként tegezve.
+example_input:
+  - field: ZENEKAR
+    value: "Ködfény, négytagú indie rock zenekar Szegedről: ének-gitár, gitár, basszus, dob."
+  - field: HANGZÁS
+    value: "Magyar szövegek, gitáros indie, a hallgatóink a 20-35 évesek. Sokan mondják, hogy a 2000-es évek magyar gitárzenéjét idézzük."
+  - field: EDDIG
+    value: "Két kislemez, 40 koncert két év alatt, főleg vidéki klubokban. Tavaly felléptünk egy szegedi egyetemi fesztiválon, a legnépszerűbb dalunknak 85 ezer lejátszása van Spotify-on."
+  - field: CÍMZETT
+    value: "Egy budapesti klub, ahol csütörtökönként feltörekvő zenekarok játszanak, és két-három zenekaros esteket szerveznek."
+  - field: LINKEK
+    value: "Spotify-profil, egy élő felvétel a YouTube-on a tavalyi fesztiválról."
+example_tool: Claude
+example_output: |
+  *A példa kitalált zenekarral készült.*
+
+  **Egy mondatban**
+  Ködfény: szegedi indie rock magyar szövegekkel, négy emberrel és sok gitárral.
+
+  **Rövid bekezdés (plakát, esemény)**
+  A szegedi Ködfény négy éve játszik gitáros indie rockot magyar nyelven. Két kislemezük után már negyven klubkoncerten léptek fel, a legtöbbet hallgatott daluk 85 ezer lejátszásnál tart. Aki szereti a 2000-es évek magyar gitárzenéjét, ismerősnek fogja érezni őket.
+
+  **Megkereső levél**
+
+  Tárgy: Csütörtöki est: Ködfény (indie rock, Szeged)
+
+  Szia!
+
+  A Ködfény szegedi indie rock zenekar vagyunk, és szívesen játszanánk az egyik csütörtöki esteteken. Láttuk, hogy feltörekvő gitárzenekarokat hoztok több zenekaros esteken, mi pont egy ilyen estére illenénk.
+
+  Ha csak egy dolgot hallgatsz meg tőlünk, az legyen ez az élő felvétel a tavalyi szegedi egyetemi fesztiválról: (link)
+
+  Amit hozunk:
+  - 40-45 perces műsor, saját dalokkal
+  - négyfős felállás, saját gitárcuccal, dobot a klubtól kérnénk, ha van
+  - két év alatt 40 koncert, egy kis, de hűséges közönség Budapesten is
+
+  Melyik hónapban lenne szabad csütörtökötök a következő negyedévben?
+
+  Köszi,
+  (név, telefonszám)
+
+  **Emlékeztető egy hét múlva**
+  Szia! Csak jelzem, hogy a múlt héten írtunk a csütörtöki estékről. Ha most nincs hely, egy rövid „most nem” is segít, akkor később újra jelentkezünk.
+why: |
+  A szervezők naponta több megkeresést kapnak, és a legtöbb levél ugyanazokkal a jelzőkkel kezdődik. A prompt ezért tiltja az üres szavakat, és egyetlen linket tesz előre, mert a szervező ritkán kattint végig egy listát. A levél végén lévő egyszerű kérdés („melyik hónapban?”) könnyebben hoz választ, mint a „várjuk megtisztelő visszajelzésedet”.
+
+  A három hosszúságú bemutatkozó azért hasznos, mert ugyanaz a szöveg kell a profilba, a plakátra és a weboldalra, csak más terjedelemben.
+pitfalls:
+  - "A számokat (lejátszás, koncertek) a valóságnak megfelelően add meg. A szervezők gyakran utánanéznek."
+  - "Ha nincs jó minőségű élő felvételetek, előbb azt készítsétek el. Egy jó telefonos felvétel is többet ér egy stúdiódalnál, ha a szervező élőben akar hallani."
+  - "Az emlékeztetőnél egynél többször ne írj ugyanannak a szervezőnek ugyanarról."
+follow_ups:
+  - "Írd át céges rendezvényszervezőnek, aki inkább feldolgozásokat keres."
+  - "Írj egy rövid technikai igénylistát (rider) a zenekarnak."
+core_fields: ["ZENEKAR", "CÍMZETT"]
