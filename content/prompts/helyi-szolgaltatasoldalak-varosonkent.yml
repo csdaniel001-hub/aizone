@@ -1,0 +1,73 @@
+title: "Helyi szolgáltatásoldalak városonként, a duplikált oldalak csapdája nélkül"
+seo_title: "Helyi SEO szolgáltatásoldal városonként: így ne bukj el"
+summary: "Ha több városban dolgozol, ez a prompt megmondja, melyik településnek érdemes saját oldal, és mi kerüljön rá, hogy ne ugyanaz a szöveg legyen más városnévvel."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [SEO, helyi SEO, szolgáltatásoldal, vállalkozás, városok]
+published: "2026-11-29"
+published_at: '2026-11-29T10:42:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Több településen dolgozom, és szeretnék helyi keresésekre is megjelenni. Segíts megtervezni, kell-e minden városnak külön oldal, és mi legyen rajtuk.
+
+  A vállalkozás és a szolgáltatás: [VÁLLALKOZÁS]
+  A települések, ahol dolgozom, és mennyi munkám van ott: [TELEPÜLÉSEK]
+  Amit az egyes településekről valóban tudok mondani (ott elvégzett munkák, ügyfelek véleménye, helyi sajátosság, kiszállás, ár): [HELYI TUDÁS]
+  A mostani oldalaim: [OLDALAK]
+
+  Kérem:
+  1. Mondd meg őszintén, melyik településnek érdemes saját oldal, és melyiket elég egy közös „Hol dolgozunk?” oldalon felsorolni. A döntés alapja az legyen, van-e valódi, csak arra a helyre jellemző tartalom.
+  2. Figyelmeztess, ha a terv arra vezetne, hogy sok oldal ugyanazt mondja más városnévvel. A keresők ezt gyenge vagy kéretlen tartalomnak tekinthetik.
+  3. Egy saját oldalra érdemes településhez írj vázlatot: cím, bevezető, ott végzett munkák, helyi sajátosság, gyakori kérdés a helyiektől, kapcsolat.
+  4. Javasolj title-t és meta description-t az oldalhoz.
+  5. Írd le, mit tegyek a Google-cégprofilommal és a belső linkekkel, hogy a helyi oldalak és a főoldal erősítsék egymást.
+
+  Ne találj ki ügyfelet, munkát vagy véleményt. Ahol nincs helyi tudás, ott inkább jelezd, hogy nem kell külön oldal. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Villanyszerelő egyéni vállalkozó, főleg lakásfelújításoknál és hibaelhárításnál."
+  - field: TELEPÜLÉSEK
+    value: "Budaörs (a munkáim fele), Törökbálint, Biatorbágy, Érd, és néha Budapest XI. kerület."
+  - field: HELYI TUDÁS
+    value: "Budaörsön sok régi kockaház felújításán dolgoztam, ott gyakori az alumínium vezeték cseréje. Érden két társasházban csináltam teljes felújítást, van két ügyfélvéleményem. A többi helyről nincs külön mondanivalóm, csak kiszállok oda."
+  - field: OLDALAK
+    value: "Főoldal, Szolgáltatások, Kapcsolat."
+example_tool: Claude
+example_output: |
+  *A példa kitalált vállalkozással készült.*
+
+  **Kell-e külön oldal?**
+  - **Budaörs:** igen. A munkáid fele ott van, és van valódi, helyi tartalmad (kockaházak, alumíniumvezeték-csere).
+  - **Érd:** igen, de rövidebb oldallal. Van két ügyfélvéleményed és két konkrét munkád.
+  - **Törökbálint, Biatorbágy, XI. kerület:** nem kell külön oldal. Egy közös „Hol dolgozunk?” oldalon sorold fel őket a kiszállási feltételekkel.
+
+  **Figyelmeztetés**
+  Ha az öt településre öt, csak városnévben eltérő oldalt írnál, az a keresők szemében kéretlen, tömegesen gyártott tartalom lehet, és a teljes oldalad megítélését ronthatja. Két jó helyi oldal többet ér.
+
+  **Vázlat: Budaörs**
+  - *Cím:* Villanyszerelő Budaörsön: kockaházak felújítása és hibaelhárítás
+  - *Bevezető:* a munkáim fele Budaörsön van, főleg régi kockaházakban.
+  - *Ott végzett munkák:* alumíniumvezeték cseréje, elosztótábla korszerűsítése felújításkor [a konkrét munkákat te írd le, fotóval, ha van].
+  - *Helyi sajátosság:* miért gyakori a régi házakban az alumínium vezeték, és mikor érdemes cserélni.
+  - *Gyakori kérdés:* „Mennyi idő egy teljes vezetékcsere egy kockaházban?” [a választ a saját tapasztalatodból írd meg]
+  - *Kapcsolat:* telefon, és hogy Budaörsön általában milyen gyorsan tudsz kimenni.
+
+  **Title és meta description**
+  - *Title:* Villanyszerelő Budaörs – kockaház-felújítás, hibaelhárítás
+  - *Meta description:* Budaörsi villanyszerelő régi kockaházak felújítására és hibaelhárításra. Alumíniumvezeték-csere, elosztótábla-korszerűsítés. Hívj most!
+
+  **Google-cégprofil és belső linkek**
+  - A cégprofilban szolgáltatási területként add meg mind az öt települést.
+  - A főoldalról linkelj a budaörsi és az érdi oldalra, és mindkettőről vissza a Szolgáltatások oldalra.
+  - A budaörsi munkákról tölts fel fotót a cégprofilba is.
+why: |
+  A helyi SEO-ban az egyik leggyakoribb, és a keresők által büntetett hiba, hogy valaki tíz városra tíz egyforma oldalt gyárt. A prompt ezért előbb dönt arról, melyik településnek van valódi, saját tartalma, és csak oda ír oldalt. A helyi tudás mező a lényeg: ami csak arra a helyre igaz, attól lesz az oldal hasznos az olvasónak és a keresőnek is.
+pitfalls:
+  - "A keresők szabályai és a helyi találatok működése változik. Ez a prompt bevált gyakorlatot követ, de találati helyezést nem garantál."
+  - "A Google-cégprofilban csak valós címet és szolgáltatási területet adj meg. A nem létező telephely a profil felfüggesztéséhez vezethet."
+follow_ups:
+  - "Írd meg a közös „Hol dolgozunk?” oldalt a három kisebb településsel."
+  - "Írj kérdéseket, amiket a budaörsi ügyfeleimtől kérhetek a véleményükhöz."
+core_fields: ["VÁLLALKOZÁS", "TELEPÜLÉSEK", "HELYI TUDÁS"]

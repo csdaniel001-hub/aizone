@@ -1,0 +1,81 @@
+title: "Angol nyelvű előadás nem anyanyelvűként: egyszerű mondatok, nehéz szavak helyett"
+seo_title: "Angol nyelvű előadás: szöveg nem anyanyelvűeknek"
+summary: "A magyar vázlatodból olyan angol előadás lesz, amit magabiztosan ki tudsz mondani: rövid mondatok, egyszerű szavak, és tartalék válaszok a kérdésekre."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, angol, nyelvtanulás, konferencia, előadás]
+published: "2026-11-29"
+published_at: '2026-11-29T10:36:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Angolul kell előadnom, de nem vagyok anyanyelvi beszélő. Segíts olyan szöveget írni, amit magabiztosan ki tudok mondani.
+
+  A vázlatom vagy a szövegem (magyarul vagy angolul): [SZÖVEG]
+  A közönség (nemzetközi kollégák, ügyfelek, konferencia), és ők anyanyelviek-e: [KÖZÖNSÉG]
+  Az angoltudásom szintje, és mi nehéz nekem (kiejtés, szókincs, rögtönzés): [SZINT]
+  Mennyi idő van: [IDŐ]
+
+  Kérem:
+  1. Írd meg az előadói szöveget angolul, rövid, egyszerű mondatokban, a szintemhez igazítva. Kerüld a nehezen kiejthető szavakat, ha van egyszerűbb.
+  2. Jelöld azokat a szavakat, amelyeket magyarok gyakran rosszul ejtenek ki, és írd mellé egyszerű magyar átírással a helyes kiejtést.
+  3. Adj 4-5 „mentő mondatot”, ha elakadok vagy nem értek egy kérdést (például „Let me rephrase that.”).
+  4. Írj tartalék választ a 3 legvalószínűbb kérdésre, szintén egyszerű angolsággal.
+  5. Mondd meg, hol tartsak szünetet, és melyik az a 2-3 mondat, amit érdemes szó szerint megtanulnom (nyitás, fő üzenet, zárás).
+
+  A szakmai kifejezéseket hagyd meg, ha a közönség ismeri őket. A cél az érthetőség, nem a szép, bonyolult angolság.
+example_input:
+  - field: SZÖVEG
+    value: "Bemutatom a csapatunk új ügyfélszolgálati folyamatát: korábban egy kérés átlagosan 3 napig várt, most 1 nap alatt lezárjuk. Ennek kulcsa, hogy a kéréseket a beérkezéskor kategorizáljuk."
+  - field: KÖZÖNSÉG
+    value: "Nemzetközi kollégák a cég más országaiból, a legtöbben szintén nem anyanyelviek."
+  - field: SZINT
+    value: "Középfok, olvasni jól tudok, de beszédben izgulok, és a kérdésekre nehezen reagálok."
+  - field: IDŐ
+    value: "5 perc."
+example_tool: Claude
+example_output: |
+  *A példa kitalált előadással készült.*
+
+  **Előadói szöveg (részlet)**
+  „Good morning, everyone. **Before: three days. Now: one day.** *(szünet)*
+  That is how long a customer request waits in our team.
+  Today I want to show you how we did it.
+  The key is simple. We sort every request when it arrives. *(szünet)*
+  Let me show you how it works.”
+
+  **Kiejtés**
+  - *process* → „prószesz” (nem „procesz”)
+  - *customer* → „kasztömör”
+  - *category* → „ketögori”, a hangsúly az elején
+  - *required* → „rikvájörd”
+
+  **Mentő mondatok**
+  - „Let me rephrase that.” *(Hadd fogalmazzam meg másképp.)*
+  - „Could you repeat the question, please?”
+  - „That's a good question. I'll come back to it at the end.”
+  - „I'm not sure, but I'll check and send you the answer.”
+  - „In other words…”
+
+  **Tartalék válaszok**
+  1. *How do you sort the requests?*
+  „We use five categories. When a request arrives, it goes into one of them. Each category has one owner.”
+  2. *Did you need new software?*
+  „No. We use the same system. We only changed the process.”
+  3. *Can other teams use this?*
+  „Yes, I think so. I'm happy to share our categories with you.”
+
+  **Szó szerint megtanulni**
+  - Nyitás: „Before: three days. Now: one day.”
+  - Fő üzenet: „The key is simple. We sort every request when it arrives.”
+  - Zárás: „One change, two days saved. Thank you.”
+why: |
+  Egy nem anyanyelvi előadónál a legnagyobb gond nem a nyelvtan, hanem az, hogy a bonyolult, írott angolságot élőben nem tudja magabiztosan kimondani. A prompt ezért rövid mondatokat és egyszerű szavakat kér, és külön jelöli a magyarok számára nehéz kiejtést. A mentő mondatok és a tartalék válaszok a kérdések okozta pánik ellen kellenek. Ha a közönség is nagyrészt nem anyanyelvi, az egyszerű angol számukra is könnyebben követhető.
+pitfalls:
+  - "A kiejtés magyar átírása csak segítség. Ha teheted, hallgasd meg a szavakat egy online szótárban, vagy olvastasd fel egy felolvasó eszközzel."
+  - "Ne tanuld meg az egész szöveget szó szerint, mert ha egy szót elfelejtesz, megakadsz. Csak a nyitást, a fő üzenetet és a zárást."
+follow_ups:
+  - "Írd meg a teljes 5 perces szöveget, és jelöld, mennyi idő jut egy részre."
+  - "Játsszuk el a kérdéseket: kérdezz tőlem angolul, és javítsd a válaszaimat."
+core_fields: ["SZÖVEG", "SZINT"]

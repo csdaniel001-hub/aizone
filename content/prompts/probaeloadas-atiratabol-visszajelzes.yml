@@ -1,0 +1,74 @@
+title: "Próbaelőadás átiratából visszajelzés: töltelékszavak, tempó, érthetőség"
+seo_title: "Próbaelőadás visszajelzés: átirat elemzése AI-jal"
+summary: "Felveszed magad próba közben, és az átiratból kiderül, hol beszélsz túl gyorsan, hol ismétled magad, mennyi a töltelékszó, és melyik mondat érthetetlen."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, gyakorlás, előadás, visszajelzés, beszéd]
+published: "2026-11-29"
+published_at: '2026-11-29T10:33:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Felvettem magam, ahogy elpróbálom az előadásomat, és van róla átiratom. Adj visszajelzést.
+
+  Az átirat (ahogy elhangzott, a töltelékszavakkal együtt): [ÁTIRAT]
+  Mennyi ideig tartott, és mennyi az előírt idő: [IDŐ]
+  Kinek szól az előadás, és mi a fő üzenete: [CÉL]
+  Mire figyeljek leginkább (például izgulok, túl hosszú, monoton): [FÓKUSZ]
+
+  Kérem:
+  1. Számold meg a leggyakoribb töltelékszavakat (például „ööö”, „hát”, „ugye”, „szóval”, „igazából”), és mondd meg, hol sűrűsödnek.
+  2. Becsüld meg a tempót a szavak száma és az idő alapján, és mondd meg, hol lehetett túl gyors vagy túl lassú.
+  3. Jelöld azokat a mondatokat, amelyek túl hosszúak, félbemaradtak vagy nehezen követhetők, és írd át őket röviden.
+  4. Keresd meg az ismétléseket: ugyanaz a gondolat kétszer, vagy egy szó túl sokszor.
+  5. Mondd meg, kiderül-e a fő üzenet, és hol vész el.
+  6. Három konkrét dolgot a következő próbára, sorrendben, a legfontosabbal kezdve.
+
+  Legyél őszinte, de ne bántó. Ne javasolj teljes újraírást, csak ott változtass, ahol tényleg kell. Tegezve írj.
+example_input:
+  - field: ÁTIRAT
+    value: "Szóval, ööö, sziasztok. Ma a, a negyedéves eredményekről szeretnék beszélni, ugye, ami, hát, igazából elég jó lett. Szóval az első és legfontosabb, hogy a bevétel nőtt, nőtt 12 százalékkal, ami, ööö, ami azt jelenti, hogy túlteljesítettük a tervet, mert a terv igazából 8 százalék volt, és ez szerintem nagyon jó, és azért is, mert közben a piac, ööö, a piac stagnált, szóval mi jobban teljesítettünk, mint a piac. Ööö, a második dolog..."
+  - field: IDŐ
+    value: "Az egész 9 perc lett, 7 perc az előírt. Ez a részlet az első 40 másodperc."
+  - field: CÉL
+    value: "A csapatnak szól, a fő üzenet: jó negyedévet zártunk, és a következő a megtartásról fog szólni."
+  - field: FÓKUSZ
+    value: "Úgy érzem, sokat ööözök, és túllógok."
+example_tool: Claude
+example_output: |
+  *A példa kitalált átirattal készült.*
+
+  **Töltelékszavak (az első 40 másodpercben)**
+  - „ööö”: 5×
+  - „szóval”: 3×
+  - „igazából”: 2×
+  - „ugye”, „hát”: 1-1×
+  Leginkább a mondatok elején sűrűsödnek, és ott, ahol számot mondasz. Ilyenkor valószínűleg a következő számot keresed fejben.
+
+  **Tempó**
+  A részlet kb. 85 szó 40 másodperc alatt, ez nem gyors. A gond nem a tempó, hanem hogy a töltelékszavak és az ismétlések elveszik az időt. Ezért lóg ki az előadás 2 percet.
+
+  **Átírandó mondat**
+  *Eredeti:* „…a bevétel nőtt, nőtt 12 százalékkal, ami, ööö, ami azt jelenti, hogy túlteljesítettük a tervet, mert a terv igazából 8 százalék volt, és ez szerintem nagyon jó, és azért is, mert közben a piac…”
+  *Röviden:* „A bevétel 12 százalékkal nőtt. A terv 8 százalék volt, és mindezt egy stagnáló piacon értük el.”
+
+  **Ismétlések**
+  „nőtt, nőtt”, „ami, ami”, „a piac, a piac”: ezek a mondat közbeni újrakezdések. Ha a mondat rövidebb, ezek maguktól eltűnnek.
+
+  **A fő üzenet**
+  A jó negyedév kiderül, de a nyitásban nem: „elég jó lett” helyett mondd ki rögtön a 12 százalékot.
+
+  **Három dolog a következő próbára**
+  1. Kezdd egy erős mondattal, töltelékszó nélkül: „12 százalékkal nőtt a bevételünk.” Ezt az egy mondatot tanuld meg szó szerint.
+  2. A számokat írd fel egy kártyára, hogy ne fejben keresd őket.
+  3. Ahol most „szóval”-t mondanál, tarts egy másodperc szünetet. A szünet nem hallatszik olyan hosszúnak, mint amilyennek érzed.
+why: |
+  Az előadók többsége nem hallja a saját töltelékszavait és ismétléseit, amíg nem látja leírva. A prompt az átiratból dolgozik, mert ott minden látszik: a félbemaradt mondatok, az újrakezdések és a „szóval”-ok. Számokat ad, mert az „ööözöl” visszajelzésnél sokkal többet mond, hogy hol és hányszor. A végén csak három dolgot kér a következő próbára, mert egyszerre mindent nem lehet javítani.
+pitfalls:
+  - "Az átiratot egy diktáló vagy átíró eszköz készíti, ez a töltelékszavakat néha kihagyja. Nézd meg, hogy benne maradtak-e, mert enélkül a visszajelzés pontatlan."
+  - "Ha munkahelyi, bizalmas adatok vannak az előadásban, a számokat cseréld ki, mielőtt bemásolod."
+follow_ups:
+  - "Itt a második próba átirata. Mi javult, és mi maradt?"
+  - "Írj nekem egy nyitó és egy záró mondatot, amit szó szerint megtanulhatok."
+core_fields: ["ÁTIRAT", "IDŐ"]

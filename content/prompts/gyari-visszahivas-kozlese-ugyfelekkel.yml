@@ -1,0 +1,76 @@
+title: "Gyári visszahívási kampány: értesítés az ügyfeleknek pánik nélkül"
+seo_title: "Gyári visszahívás: értesítés és telefon az ügyfélnek"
+summary: "Ha a gyártó visszahívási kampányt indít, egyértelmű, nyugodt értesítést írsz az érintett ügyfeleknek, és felkészíted a csapatot a telefonos kérdésekre."
+category: autokereskedes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, szerviz, visszahívás, ügyfélkommunikáció]
+published: "2026-11-29"
+published_at: '2026-11-29T10:51:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  A gyártó visszahívási kampányt indított, és értesítenünk kell az érintett ügyfeleinket. Segíts megírni az üzeneteket.
+
+  A kampány: melyik modellek, milyen hiba, mi a javítás, mennyi idő, ingyenes-e (a gyártói tájékoztató alapján): [KAMPÁNY]
+  A gyártó előírt szövege vagy kötelező elemei, ha van: [GYÁRTÓI SZÖVEG]
+  Hogyan érjük el az ügyfeleket (levél, e-mail, SMS, telefon), és hogyan foglalhatnak időpontot: [CSATORNÁK]
+  Ami biztosan kérdés lesz (csereautó, mennyi ideig tart, vezethető-e addig): [KÉRDÉSEK]
+
+  Kérem:
+  1. Egy e-mail- vagy levélértesítést: mi a teendő, miért fontos, ingyenes, és hogyan foglaljon időpontot. Legyen nyugodt, de egyértelmű.
+  2. Egy rövid SMS-t, ami ugyanezt mondja, és az időpontfoglalásra visz.
+  3. Egy telefonos forgatókönyvet a csapatnak: hogyan kezdjék a hívást, és mit mondjanak a gyakori kérdésekre.
+  4. Egy emlékeztetőt azoknak, akik két hét alatt nem foglaltak időpontot.
+
+  Csak a gyártói tájékoztatóban szereplő tényeket írd le a hibáról és a kockázatról. Ha a gyártói szöveg kötelező, az legyen az alap, és ne írd át a lényegét. Ne bagatellizáld és ne is fújd fel a kockázatot. Magázva, udvariasan írj.
+example_input:
+  - field: KAMPÁNY
+    value: "Egy kompakt SUV 2024-es és 2025-ös gyártású példányai. A gyártó szerint a hátsó ablaktörlő motorjának csatlakozója kilazulhat, és ilyenkor a törlő leállhat. A javítás ingyenes, kb. 30 perc."
+  - field: GYÁRTÓI SZÖVEG
+    value: "Nincs kötelező szöveg, csak a hiba és a javítás leírása, és hogy az ügyfélnek ingyenes."
+  - field: CSATORNÁK
+    value: "E-mail és SMS, online időpontfoglalás a weboldalunkon, telefon."
+  - field: KÉRDÉSEK
+    value: "Vezethetik-e addig az autót, kapnak-e csereautót, és mi van, ha már elromlott."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kampánnyal készült.*
+
+  **E-mail**
+  *Tárgy: Ingyenes javítás az Ön autóján: hátsó ablaktörlő*
+
+  Tisztelt [Név]!
+
+  A gyártó szervizkampányt indított az Ön autótípusának 2024-es és 2025-ös gyártású példányaira. A tájékoztatás szerint a hátsó ablaktörlő motorjának csatlakozója kilazulhat, ilyenkor a hátsó törlő leállhat.
+
+  A javítás **ingyenes**, és körülbelül **30 percet** vesz igénybe. Kérjük, foglaljon időpontot, amikor Önnek kényelmes:
+  [időpontfoglalás linkje] vagy telefonon: [telefonszám]
+
+  Ha a hátsó törlő már nem működik, kérjük, jelezze a foglaláskor.
+
+  Üdvözlettel:
+  [Kereskedés neve] szerviz
+
+  **SMS**
+  [Kereskedés]: Ingyenes, kb. 30 perces javítás az autója hátsó ablaktörlőjén, gyártói kampány keretében. Időpont: [rövid link] vagy [telefon].
+
+  **Telefonos forgatókönyv**
+  *Nyitás:* „Jó napot kívánok, [név] vagyok a [kereskedés] szervizétől. Egy gyártói szervizkampány miatt keresem, ami az Ön autóját is érinti. Egy rövid, ingyenes javításról van szó.”
+
+  - *Vezethetem addig az autót?* „A gyártó tájékoztatása szerint a hiba a hátsó ablaktörlőt érinti. Ha valami szokatlant tapasztal, vagy bizonytalan, kérjük, minél előbb hozza be.” [Ha a gyártó ad erre konkrét iránymutatást, azt mondják.]
+  - *Kapok csereautót?* „A javítás kb. 30 perc, ennyi időre általában meg lehet várni nálunk.” [Ha van csereautó-szabály, azt írjátok ide.]
+  - *Már elromlott, mi a teendő?* „Akkor ezt a foglaláskor jelezze, és a javítást ugyanígy ingyen elvégezzük.”
+
+  **Emlékeztető két hét után**
+  *Tárgy: Emlékeztető: ingyenes ablaktörlő-javítás*
+  Tisztelt [Név]! Két hete jeleztük, hogy autója hátsó ablaktörlőjén egy ingyenes, kb. 30 perces javítást végzünk a gyártó kampánya keretében. Ha még nem foglalt időpontot, itt megteheti: [link].
+why: |
+  Egy visszahívási kampányról szóló üzenet két irányba is elcsúszhat: ha túl ijesztő, az ügyfelek pánikba esnek és felhívják a szervizt, ha túl laza, nem foglalnak időpontot. A prompt ezért csak a gyártói tájékoztató tényeiből dolgozik, és előre megírja a telefonos válaszokat, mert a csapat ugyanazokat a kérdéseket fogja kapni. A kötelező gyártói szöveg előírása azért fontos, mert sok kampánynál a gyártó pontosan meghatározza, mit kell közölni.
+pitfalls:
+  - "Biztonsági kockázatot érintő kampánynál (például fék, kormányzás, légzsák) mindig a gyártó előírt szövegét és utasításait kövesd. Ez a prompt nem helyettesíti a gyártói és jogi előírásokat."
+  - "Az ügyfelek nevét és alvázszámát ne másold be a chatbe. A sablonokba a rendszeretek tölti be az adatokat."
+follow_ups:
+  - "Írj belső tájékoztatót a szervizes és a recepciós kollégáknak a kampányról."
+  - "Írj rövid közösségi posztot, ami a kampányra hívja fel a figyelmet, ügyfélnév nélkül."
+core_fields: ["KAMPÁNY", "CSATORNÁK"]

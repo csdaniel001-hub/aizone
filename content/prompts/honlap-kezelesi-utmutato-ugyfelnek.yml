@@ -1,0 +1,89 @@
+title: "Kezelési útmutató az ügyfélnek a kész honlap átadásakor"
+seo_title: "Honlap átadása ügyfélnek: kezelési útmutató megírása"
+summary: "Elkészült a honlap, és az ügyfélnek magának kell frissítenie. Olyan útmutató lesz belőle, amiből laikusként is boldogul, és nem hív minden apróság miatt."
+category: honlapkeszites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [honlapkészítés, átadás, útmutató, WordPress, ügyfél]
+published: "2026-11-29"
+published_at: '2026-11-29T10:54:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Elkészítettem egy honlapot egy ügyfélnek, és átadás előtt kezelési útmutatót szeretnék neki írni. Segíts.
+
+  Az oldal: mivel készült (WordPress, Wix, saját rendszer), milyen oldalak és funkciók vannak rajta: [OLDAL]
+  Mit kell az ügyfélnek magának csinálnia (hír feltöltése, árak módosítása, kép cseréje, nyitvatartás): [FELADATOK]
+  Mit NE csináljon egyedül (bővítmények frissítése, téma módosítása): [TILOS]
+  Az ügyfél: mennyire ért a számítógéphez, és mi a megállapodásunk a támogatásról: [ÜGYFÉL]
+
+  Kérem:
+  1. Egy rövid bevezetőt: hogyan lép be, és mi a három leggyakoribb feladata.
+  2. Minden feladathoz lépésenkénti leírást, egyszerű nyelven, a menüpontok pontos nevével, ahogy megadtam. Ahol egy menüpont nevét nem adtam meg, jelöld, hogy oda képernyőkép kell.
+  3. Egy „Ezt ne csináld egyedül” részt, egy mondattal arról, miért.
+  4. Egy „Ha valami elromlott” részt: mit nézzen meg először, és mikor szóljon nekem.
+  5. Egy rövid részt a biztonságról: jelszó, ki férhet hozzá, mi a teendő, ha gyanús levelet kap.
+  6. A végén a támogatási megállapodásunk, egyszerűen leírva.
+
+  Laikusnak szóljon, szakszavak nélkül vagy azok magyarázatával. Ne találd ki a menüpontok nevét. Tegezve vagy magázva, ahogy az ügyféllel beszélek.
+example_input:
+  - field: OLDAL
+    value: "WordPress, egy pékség oldala: Főoldal, Termékeink, Hírek, Kapcsolat. A Hírek a Bejegyzések menüben van, a termékek egy egyedi menüpontban, aminek a neve Termékek."
+  - field: FELADATOK
+    value: "Hír feltöltése képpel (pl. ünnepi nyitvatartás), termék árának módosítása, új termék felvétele."
+  - field: TILOS
+    value: "A bővítmények és a WordPress frissítése, a téma beállításai, felhasználók törlése."
+  - field: ÜGYFÉL
+    value: "A tulajdonos, aki az e-mailt és a Facebookot jól használja, de WordPressben még nem dolgozott. Havi díjért én frissítem a rendszert, és két munkanapon belül válaszolok. Tegezzük egymást."
+example_tool: Claude
+example_output: |
+  *A példa kitalált honlappal készült.*
+
+  **Kezelési útmutató: [pékség neve] honlapja**
+
+  **Belépés**
+  Nyisd meg a böngészőben: [domain]/wp-admin, és írd be a felhasználónevedet és a jelszavadat. A bal oldalon látod a menüt.
+
+  A három leggyakoribb feladatod:
+  1. hír feltöltése (például ünnepi nyitvatartás),
+  2. egy termék árának módosítása,
+  3. új termék felvétele.
+
+  **Hír feltöltése képpel**
+  1. A bal oldali menüben kattints a **Bejegyzések** menüre, aztán az **Új hozzáadása** gombra.
+  2. Írd be a címet, például „Ünnepi nyitvatartás”.
+  3. Alá írd a szöveget.
+  4. Kép: [ide képernyőkép kell a kiemelt kép beállításáról].
+  5. Jobb oldalt kattints a **Közzététel** gombra.
+
+  **Termék árának módosítása**
+  1. A bal oldali menüben kattints a **Termékek** menüre.
+  2. Keresd meg a terméket, és kattints a nevére.
+  3. Az ár mezőjében írd át az árat. [ide képernyőkép kell az ár mezőről]
+  4. Kattints a **Frissítés** gombra.
+
+  **Ezt ne csináld egyedül**
+  - *Frissítések:* ezeket én végzem a havi díj keretében. Ha egyszerre frissül minden, elromolhat az oldal.
+  - *A téma beállításai:* ettől megváltozhat az oldal kinézete.
+  - *Felhasználók törlése:* elveszhetnek a hozzá tartozó bejegyzések.
+
+  **Ha valami elromlott**
+  1. Frissítsd az oldalt a böngészőben, és nézd meg egy másik gépről vagy a telefonodról is.
+  2. Ha egy hír vagy termék rosszul jelenik meg, nyisd meg újra, és nézd meg, nem maradt-e piszkozatban.
+  3. Ha az oldal nem nyílik meg, vagy furcsa hibaüzenet jelenik meg, ne próbálkozz tovább, írj nekem.
+
+  **Biztonság**
+  - A jelszavadat ne add meg senkinek, e-mailben se. Én soha nem fogok jelszót kérni levélben.
+  - Ha valaki a honlapod nevében gyanús levelet küld (például hogy fizess a domainért), előbb hívj fel.
+
+  **Támogatás**
+  A havi díj keretében én frissítem a rendszert, és két munkanapon belül válaszolok. Írj: [e-mail], vagy hívj: [telefon].
+why: |
+  Egy honlap átadásakor a fejlesztő gyakran csak egy belépési adatot ad, és utána minden apróság miatt hívják. A prompt a leggyakoribb feladatokat írja le lépésenként, laikus nyelven, és külön kimondja, mit ne csináljon az ügyfél egyedül, mert a legtöbb hiba a frissítésekből és a beállítások átírásából jön. A menüpontok nevét szándékosan nem találja ki, mert egy rossz menünév jobban összezavar, mint ha nincs is útmutató.
+pitfalls:
+  - "A belépési adatokat soha ne írd bele az útmutatóba. Azokat külön, biztonságos módon add át."
+  - "Az útmutatót próbáld ki egy ismerősön, aki nem ért a WordPresshez. Ahol elakad, ott kell képernyőkép."
+follow_ups:
+  - "Készíts ebből egy rövid, egyoldalas emlékeztetőt, amit kinyomtathat."
+  - "Írj egy átadási e-mailt, amivel elküldöm az útmutatót és a következő lépéseket."
+core_fields: ["OLDAL", "FELADATOK"]

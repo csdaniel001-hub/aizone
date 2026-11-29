@@ -1,0 +1,83 @@
+title: "Családi diavetítés születésnapra, évfordulóra vagy esküvőre: sorrend és feliratok"
+seo_title: "Fotós diavetítés ünnepre: sorrend, feliratok, zene"
+summary: "A fotóidból történet lesz: fejezetekre bontott sorrend, rövid feliratok, ami megnevetteti vagy meghatja a vendégeket, és tipp arra, mennyi kép fér egy dalba."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [diavetítés, fotók, születésnap, esküvő, évforduló, család]
+published: "2026-11-29"
+published_at: '2026-11-29T10:39:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Diavetítést készítek egy családi ünnepre a fotóinkból. Segíts sorrendet és feliratokat írni.
+
+  Az alkalom, és kinek szól (szülinapos, házaspár, nagyszülő): [ALKALOM]
+  A fotók csoportokba szedve, egy sor arról, mi van rajtuk és mikor készültek: [FOTÓK]
+  A hangulat, amit szeretnék (megható, vicces, vegyes), és kik lesznek ott: [HANGULAT]
+  Milyen hosszú legyen, és lesz-e alatta zene: [HOSSZ]
+
+  Kérem:
+  1. Bontsd a vetítést 3-5 fejezetre, mindegyiknek egy rövid címmel, ami a vásznon is megjelenhet.
+  2. A fejezeteken belül javasolj sorrendet a fotócsoportokra, és mondd meg, melyik kép legyen a fejezet nyitóképe.
+  3. Írj rövid feliratokat (legfeljebb egy sor) a képek kb. harmadához. Ne minden képhez, mert az fárasztó.
+  4. Írj egy nyitó és egy záró szöveget a vetítésre.
+  5. Mondd meg, nagyjából hány kép fér a megadott időbe, és ha túl sok a fotó, melyik csoportból válogassak szigorúbban.
+  6. Javasolj zenei hangulatot fejezetenként (konkrét dal nélkül, csak stílust és tempót).
+
+  A feliratok legyenek kedvesek, és senkin ne nevessenek ki úgy, hogy az kínos legyen. Csak abból dolgozz, amit a fotókról leírtam. Tegezve, természetesen írj.
+example_input:
+  - field: ALKALOM
+    value: "Apukám 60. születésnapja, a család és a régi barátai lesznek ott."
+  - field: FOTÓK
+    value: "Gyerekkori fekete-fehér képek (kb. 15 db), katonaidő (5), esküvő anyával (10), mi gyerekként vele, nyaralások a Balatonon (30), horgászás (15), az unokákkal (20), a barátokkal a régi zenekarban (10)."
+  - field: HANGULAT
+    value: "Vegyes: legyen benne nevetés is, de a végén legyen megható. Sok régi barát lesz ott."
+  - field: HOSSZ
+    value: "Kb. 8 perc, zenével."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  **Fejezetek**
+  1. **A kezdetek** (gyerekkor, katonaidő)
+  2. **Anya és a zenekar** (esküvő, a régi zenekar)
+  3. **A nyarak** (mi gyerekként, Balaton, horgászás)
+  4. **A nagypapa** (az unokákkal)
+
+  **Sorrend és nyitóképek**
+  - *A kezdetek:* időrendben. Nyitókép: a legkorábbi fekete-fehér portré.
+  - *Anya és a zenekar:* előbb a zenekar, aztán az esküvő, így a barátok is korán szerepelnek. Nyitókép: egy közös zenekari fotó.
+  - *A nyarak:* a Balaton és a horgászás vegyesen, ne két külön blokk legyen. Nyitókép: egy nagy, napos balatoni csoportkép.
+  - *A nagypapa:* a legutolsó kép legyen az, amelyiken a legtöbb unoka van vele.
+
+  **Feliratok (példák)**
+  - „Már akkor is így nézett a fényképezőgépbe.”
+  - „A haj azóta kevesebb lett. A mosoly nem.”
+  - „Az első közös dal. Anya szerint ez ma is a legszebb.”
+  - „A hal valójában kisebb volt. Mi tudjuk.”
+  - „A legjobb horgásztárs: az unoka, aki egy halat sem fogott.”
+
+  **Nyitó szöveg**
+  „Hatvan év, néhány száz fotóban. Ez egy kis válogatás abból, amit velünk élt.”
+
+  **Záró szöveg**
+  „Boldog születésnapot, Apa! Köszönjük az összes nyarat.”
+
+  **Képszám**
+  8 percbe, képenként 4-5 másodperccel, kb. 100-110 kép fér, a fejezetcímekkel együtt. Neked kb. 105 fotód van, ez épp jó. Ha mégis sok, a Balatonnál válogass szigorúbban, mert ott a legtöbb a hasonló kép.
+
+  **Zene**
+  - *A kezdetek:* lassú, nosztalgikus, hangszeres.
+  - *Anya és a zenekar:* annak a korszaknak a zenéje, élénkebb tempóval.
+  - *A nyarak:* vidám, nyári, közepes tempó.
+  - *A nagypapa:* lassú, meleg, megható lezárás.
+why: |
+  Egy családi diavetítés ott szokott elcsúszni, hogy időrendben jön az összes kép, egyforma tempóban, és a vendégek a harmadik percben már a telefonjukat nézik. A prompt fejezetekre bontja a vetítést, mert így van íve: a nevetés az elején, a meghatottság a végén. A feliratokat a képek harmadára korlátozza, mert ennyitől lesz személyes, de nem fárasztó. A képszámítás segít a legnehezebb részben: eldönteni, mit hagyj ki.
+pitfalls:
+  - "A fotókat nem kell feltöltened, elég a leírásuk. Ha mégis feltöltöd őket, a chatbot láthatja, de a nevekről és a történetekről csak azt tudja, amit leírsz."
+  - "Ha gyerekek vagy idős rokonok is szerepelnek, és a vetítés felvétele később a közösségi médiára kerülhet, előtte kérdezd meg őket."
+follow_ups:
+  - "Írj még tíz feliratot a nyaralásos képekhez, viccesebbet."
+  - "Írj egy rövid köszöntőt, amit a vetítés után el tudok mondani."
+core_fields: ["ALKALOM", "FOTÓK"]

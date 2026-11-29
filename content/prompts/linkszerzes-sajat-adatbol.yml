@@ -1,0 +1,70 @@
+title: "Linkszerzés saját adatból: tartalom, amit mások szívesen hivatkoznak"
+seo_title: "Linkszerzés saját adatból: hivatkozható tartalom"
+summary: "A vállalkozásod saját adataiból, tapasztalatából olyan anyag lesz, amit újságírók, bloggerek és szakmai oldalak szívesen linkelnek, linkvásárlás nélkül."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [SEO, linkszerzés, tartalommarketing, PR, saját adat]
+published: "2026-11-29"
+published_at: '2026-11-29T10:48:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Szeretnék több minőségi hivatkozást (linket) az oldalamra, de nem akarok linket venni. Segíts olyan tartalmat kitalálni a saját adataimból, amit mások szívesen hivatkoznak.
+
+  A vállalkozás és a szakterület: [VÁLLALKOZÁS]
+  Milyen adataim vagy tapasztalataim vannak, amit más nem tud (rendelések, ügyfélkérdések, mérések, árak alakulása, évek tapasztalata): [ADATOK]
+  Kik írnak a témámról (helyi újság, szakmai blogok, egyesületek, fórumok): [KIK ÍRNAK]
+
+  Kérem:
+  1. 5 tartalomötletet a saját adataimból (például éves összesítés, felmérés, lista, térkép, kalkulátor, gyakori tévhitek a gyakorlatban). Mindegyikhez: mit tartalmazna, miért hivatkoznák, és kik.
+  2. Mindegyiknél jelöld, mennyi munka (alacsony, közepes, magas), és melyikkel érdemes kezdeni.
+  3. A legjobb ötlethez írj vázlatot: cím, a fő megállapítások (az adataim alapján, kitalált szám nélkül), és egy grafikon vagy táblázat, ami kiemelhető.
+  4. Írj egy rövid megkereső levelet egy újságírónak vagy bloggernek, aki ezt felhasználhatná.
+  5. Mondd meg, mit kerüljek (linkvásárlás, linkcsere tömegesen, kéretlen tömeges levelek), mert ezek ártanak.
+
+  Ne találj ki adatot. Ahol csak feltételezni lehet, jelezd, hogy mit kell előbb összeszámolnom. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Online kerékpár-alkatrész bolt, 9 éve."
+  - field: ADATOK
+    value: "9 év rendelési adata: melyik alkatrész mikor fogy, milyen idényben, melyik megyébe. Sok ügyfélkérdés arról, mikor kell láncot cserélni. A szervizpartnereink adatai a leggyakoribb javításokról."
+  - field: KIK ÍRNAK
+    value: "Kerékpáros blogok, egy-két országos kerékpáros portál, városi kerékpáros egyesületek, néha a helyi sajtó a bringázásról."
+example_tool: Claude
+example_output: |
+  *A példa kitalált bolttal készült.*
+
+  **Öt ötlet**
+  1. **Mikor kezdik a magyarok a szezont?** Az alkatrészrendelésekből, hónapról hónapra, kilenc év alatt. *Ki hivatkozná:* kerékpáros portálok, helyi sajtó tavasszal. *Munka:* közepes.
+  2. **A leggyakoribb kerékpárhibák a szervizekben.** A szervizpartnerek adataiból. *Ki:* blogok, egyesületek. *Munka:* közepes, előbb engedélyt kell kérni a partnerektől.
+  3. **Megyék szerinti bringázási térkép** a rendelésekből. *Ki:* helyi sajtó, egyesületek. *Munka:* magas.
+  4. **Láncnyúlás-kalkulátor:** mikor kell cserélni, a megtett kilométer alapján. *Ki:* blogok, fórumok. *Munka:* közepes.
+  5. **Tévhitek a láncról, amiket az ügyfeleink kérdeznek.** *Ki:* blogok. *Munka:* alacsony.
+
+  **Ezzel kezdj:** az 1. ötlet. Egyedi, csak neked van ilyen adatod, és minden tavasszal újra aktuális.
+
+  **Vázlat: „Mikor kezdik a magyarok a bringaszezont?”**
+  - *Fő megállapítások:* [az adataidból számold ki] melyik hónapban ugrik meg a rendelések száma, változott-e ez az évek alatt, és melyik alkatrész fogy először.
+  - *Grafikon:* havi rendelések kilenc évre, egymásra rajzolva. Ez önmagában is megosztható.
+
+  **Megkereső levél**
+  *Tárgy: Kilenc év rendelési adata: mikor indul a bringaszezon Magyarországon?*
+
+  Szia [Név]!
+
+  Olvastam a cikkedet a tavaszi kerékpáros felkészülésről. Online kerékpár-alkatrész boltként kilenc év rendelési adatából megnéztük, melyik hónapban indul valójában a szezon, és hogyan változott ez. Ha hasznos a következő cikkedhez, szívesen elküldöm a grafikont és a számokat, forrásmegjelöléssel szabadon felhasználhatod.
+
+  **Mit kerülj**
+  - Linket venni vagy pénzért linkcserét kérni: a keresők szabályai tiltják, és büntethetik.
+  - Ugyanazt a levelet száz címre: inkább tíz személyre szabott levél.
+  - Olyan „felmérést”, ami csak a saját termékedet dicséri. Ezt senki nem hivatkozza.
+why: |
+  A linkszerzés a SEO egyik legnehezebb része, és sok vállalkozás rossz megoldáshoz nyúl: linket vesz, vagy tömeges leveleket küld. A prompt a saját adatokból indul ki, mert egy újságíró vagy blogger olyan tartalmat hivatkozik szívesen, ami máshol nincs meg. Minden ötletnél jelöli a munkát, így a kis vállalkozások is a legkönnyebben megvalósíthatóval kezdhetik. A kitalált adat tilalma azért fontos, mert egy hamis szám egyetlen hivatkozás után is visszaüthet.
+pitfalls:
+  - "Partnerek vagy ügyfelek adatait csak engedéllyel és összesítve használd, személyes adat nélkül."
+  - "A keresők linkekre vonatkozó szabályait a Google saját irányelveiben nézd meg, mert azok változhatnak."
+follow_ups:
+  - "Írd meg a teljes cikket, ha összeszámoltam a havi rendeléseket."
+  - "Írj öt rövid közösségi posztot, ami a grafikonra hívja fel a figyelmet."
+core_fields: ["VÁLLALKOZÁS", "ADATOK"]

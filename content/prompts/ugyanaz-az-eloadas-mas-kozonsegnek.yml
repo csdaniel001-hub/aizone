@@ -1,0 +1,81 @@
+title: "Ugyanaz az előadás más közönségnek: szakmairól laikusra vagy vezetőire"
+seo_title: "Prezentáció átírása más közönségnek: laikus, vezető"
+summary: "Megvan a prezentációd egy közönségre, de máshol is el kell mondanod. Kiderül, mit hagyj ki, mit magyarázz el, és mi legyen az új sorrend, diánként."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [prezentáció, közönség, átírás, előadás]
+published: "2026-11-29"
+published_at: '2026-11-29T10:30:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Van egy kész prezentációm, de most egy másik közönségnek kell elmondanom. Segíts átalakítani.
+
+  A prezentáció diánként: cím és egy-két mondat a tartalomról: [DIÁK]
+  Az eredeti közönség, és amit tőlük vártam: [EREDETI]
+  Az új közönség: kik, mit tudnak a témáról, mi érdekli őket, mennyi idő van: [ÚJ]
+  Mit szeretnék, hogy az új közönség tegyen vagy gondoljon a végén: [CÉL]
+
+  Kérem:
+  1. Egy mondatban írd le, mi lesz a fő üzenet az új közönségnek. Ha más, mint az eredeti, mondd meg, miért.
+  2. Diánként: megtartjuk, átírjuk, kihagyjuk vagy összevonjuk. Indokolj röviden.
+  3. Írd meg az átírt diák új címét és tartalmát. A címek legyenek állítások, ne témamegjelölések.
+  4. Jelöld a szakszavakat és rövidítéseket, amiket az új közönség nem ért, és adj helyettük egyszerűbb megfogalmazást vagy egy mondatos magyarázatot.
+  5. Javasolj egy új nyitást, ami az új közönség szempontjából indít.
+  6. Mondd meg, milyen kérdéseket tehet fel ez a közönség, amit az eredeti nem tett volna.
+
+  Ne tegyél hozzá új tényt vagy számot, csak az eredeti tartalomból dolgozz. Tegezve, közérthetően írj.
+example_input:
+  - field: DIÁK
+    value: "1. Projekt háttere: a raktári folyamatok digitalizálása. 2. Architektúra: vonalkódolvasók, WMS, ERP-integráció. 3. Módszertan: két hónapos pilot egy raktárban. 4. Eredmények: a komissiózási hibák 22 százalékkal csökkentek, a kiszolgálási idő 14 százalékkal rövidült. 5. Technikai kockázatok: az ERP-interfész terhelése. 6. Következő lépések: kiterjesztés három raktárra."
+  - field: EREDETI
+    value: "Az IT-csapat, akiknek a technikai megoldást mutattam be, és jóváhagyást kértem a műszaki tervre."
+  - field: ÚJ
+    value: "A cégvezetés, 10 perc, a technikai részletek nem érdeklik őket, a költség és az eredmény igen."
+  - field: CÉL
+    value: "Hagyják jóvá a kiterjesztést a három másik raktárra."
+example_tool: Claude
+example_output: |
+  *A példa kitalált projekttel készült.*
+
+  **Az új fő üzenet**
+  A pilot két hónap alatt 22 százalékkal csökkentette a hibás kiszedést, ezért érdemes kiterjeszteni a másik három raktárra. Az eredeti a műszaki terv jóváhagyásáról szólt, ez az üzleti döntésről.
+
+  **Diánként**
+  1. *Háttér:* átírjuk. Nem a digitalizálás a téma, hanem az, milyen gondot old meg.
+  2. *Architektúra:* kihagyjuk. A vezetésnek nem kell tudnia, melyik rendszer hogyan kapcsolódik.
+  3. *Módszertan:* összevonjuk az eredményekkel, egy mondatban.
+  4. *Eredmények:* megtartjuk, ez lesz a középpont.
+  5. *Technikai kockázatok:* átírjuk üzleti kockázatra.
+  6. *Következő lépések:* megtartjuk, ez a kérés.
+
+  **Az új diák**
+  1. *Minden huszadik csomagban hiba volt a kiszedésnél.* Ezt akartuk megoldani. [Ha ez a szám nem az eredetiből jön, előtte ellenőrizd.]
+  2. *Egy raktárban két hónapig kipróbáltuk: 22 százalékkal kevesebb hiba, 14 százalékkal gyorsabb kiszolgálás.*
+  3. *Egy kockázat van: a többi raktár bekapcsolásakor terhelés éri a vállalatirányítási rendszert.* Ezt a bevezetés ütemezésével kezeljük.
+  4. *A kérés: hagyjuk jóvá a kiterjesztést a három másik raktárra.*
+
+  **Szakszavak az új közönségnek**
+  - *komissiózás* → kiszedés, vagyis a rendelés összeállítása a polcokról
+  - *WMS, ERP* → raktárkezelő rendszer, vállalatirányítási rendszer (inkább ne is említsd)
+  - *pilot* → próbaidőszak egy raktárban
+
+  **Új nyitás**
+  „Tavaly minden huszadik csomagunkban volt valami hiba. Két hónap alatt ezt sikerült lényegesen csökkenteni egy raktárban.”
+
+  **Várható kérdések**
+  - Mennyibe kerül a kiterjesztés, és mikor térül meg?
+  - Mennyi időre zavarja meg a raktárak munkáját a bevezetés?
+  - Mi lesz, ha nem csináljuk meg?
+
+  *Figyelem: a költségről és a megtérülésről nincs adat a diákban. Erre a vezetés biztosan rákérdez, ezért készülj fel rá.*
+why: |
+  Ugyanazt a prezentációt szinte mindenki többször elmondja, más-más közönségnek, de a legtöbben csak lerövidítik, ahelyett hogy átírnák. A prompt előbb a fő üzenetet igazítja az új közönséghez, mert egy vezetői döntéshez más kell, mint egy műszaki jóváhagyáshoz. Diánként dönt, és jelöli a szakszavakat, mert ami az eredeti közönségnek magától értetődő, az az újnak akadály. A várható kérdések pedig megmutatják, mi hiányzik még az anyagból.
+pitfalls:
+  - "Ha a dia képet vagy grafikont tartalmaz, írd le röviden, mit mutat. A chatbot nem látja a diáidat, csak a leírásukat."
+  - "Az új számokat vagy állításokat mindig vesd össze az eredeti anyaggal. A prompt tiltja az új tényeket, de érdemes ellenőrizni."
+follow_ups:
+  - "Írd meg az előadói jegyzetet a négy új diához, 10 percre."
+  - "Készíts egy 30 másodperces összefoglalót, ha a vezetés csak ennyit hallgatna meg."
+core_fields: ["DIÁK", "ÚJ"]

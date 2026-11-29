@@ -1,0 +1,71 @@
+title: "AI-keresőkben is idézhető tartalom: így írd át a meglévő oldalad"
+seo_title: "AI-keresők és tartalom: így idézzenek a chatbotok"
+summary: "A meglévő cikkedből kiderül, hol nehéz kiemelni a választ, és átírja úgy, hogy a Google AI-összefoglalói és a chatbotok keresései is könnyebben idézzék."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [SEO, AI-keresés, AI Overviews, tartalom, chatbotok]
+published: "2026-11-29"
+published_at: '2026-11-29T10:45:00'
+updated: "2026-11-29"
+tested: []
+prompt: |
+  Szeretném, ha a cikkemet a Google AI-összefoglalói és a chatbotok keresései (például a ChatGPT, a Gemini vagy a Perplexity) is könnyebben megtalálnák és idéznék. Nézd át, és javasolj változtatásokat.
+
+  A cikk szövege vagy a fő részei, alcímekkel: [CIKK]
+  Milyen kérdésekre szeretném, hogy válaszoljon (amit az emberek keresnek vagy kérdeznek a chatbotoktól): [KÉRDÉSEK]
+  Ki írta, és mi alapján ért hozzá: [SZERZŐ]
+
+  Kérem:
+  1. Minden kérdésnél mondd meg, hol van a válasz a cikkben, és kiemelhető-e egy-két mondatban. Ha a válasz szét van szórva vagy hiányzik, jelezd.
+  2. Írd meg minden kérdéshez a „kiemelhető választ”: két-három mondat, ami önmagában is érthető, a kérdés szavaival kezdődik, és konkrét (számmal, feltétellel, ha van).
+  3. Javasolj alcímeket, amelyek a kérdésekre utalnak, és mondd meg, hova kerüljenek a kiemelhető válaszok.
+  4. Jelöld azokat az állításokat, amelyekhez forrás vagy dátum kell, mert enélkül kevésbé hiteles.
+  5. Mondd meg, hogyan látszódjon, ki írta és mi alapján (szerzői doboz, tapasztalat, frissítés dátuma).
+  6. Jelöld, ha a cikk valamit túl általánosan mond, amit sok más oldal is ugyanígy leír. Ezeknél javasolj saját adatot, példát vagy tapasztalatot.
+
+  Ne írd át az egész cikket, és ne tegyél bele olyan tényt, ami nincs benne. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: CIKK
+    value: "Cím: Mikor kell cserélni a téli gumit? Bevezető a téli vezetés veszélyeiről. Alcím: Mi a 7 fokos szabály? Egy bekezdés, a végén: „ezért 7 fok alatt érdemes téli gumira váltani”. Alcím: Mennyi a minimális profilmélység? Egy hosszú bekezdés, közepén: „a téli guminál legalább 4 mm javasolt”. Alcím: A márkákról. Általános leírás."
+  - field: KÉRDÉSEK
+    value: "Mikor kell téli gumira váltani? Mennyi legyen a téli gumi profilmélysége? Milyen idős gumit érdemes cserélni?"
+  - field: SZERZŐ
+    value: "Egy gumiszerviz tulajdonosa, 18 éve dolgozik a szakmában."
+example_tool: Claude
+example_output: |
+  *A példa kitalált cikkel készült.*
+
+  **Hol van a válasz?**
+  1. *Mikor kell téli gumira váltani?* Megvan, de a bekezdés végén. Elöl kellene lennie.
+  2. *Mennyi legyen a profilmélység?* Megvan, de egy hosszú bekezdés közepén, nehezen kiemelhető.
+  3. *Milyen idős gumit érdemes cserélni?* **Hiányzik.** Erről nincs semmi a cikkben.
+
+  **Kiemelhető válaszok**
+  1. „Téli gumira akkor érdemes váltani, amikor a nappali hőmérséklet tartósan 7 fok alá csökken. Ilyenkor a nyári gumi keveréke megkeményedik, és romlik a tapadása.”
+  2. „A téli gumi profilmélysége legalább 4 milliméter legyen. Ennél kopottabb gumin a hóban és latyakban jelentősen romlik a tapadás.” [Ha van rá forrás vagy előírás, írd mellé.]
+  3. *Ehhez a saját tapasztalatodból kell választ írnod.* Például: hány éves gumit szoktál cserére javasolni, és miért.
+
+  **Alcímek**
+  - „Mikor kell téli gumira váltani?” → az 1. válasz közvetlenül alatta.
+  - „Mennyi legyen a téli gumi profilmélysége?” → a 2. válasz az első két mondatban.
+  - Új alcím: „Hány éves téli gumit érdemes lecserélni?”
+
+  **Forrás és dátum kell**
+  - A 4 mm-es érték: szakmai ajánlás vagy jogszabályi minimum? Írd le, melyik.
+  - A cikk tetejére: „Frissítve: [dátum]”, mert a szezonális tartalomnál ez fontos.
+
+  **Szerző**
+  Egy rövid szerzői doboz a cikk elején: „Írta: [név], gumiszerviz-tulajdonos, 18 éve a szakmában.” Ez megmutatja, hogy a tanács gyakorlatból jön.
+
+  **Túl általános**
+  „A márkákról” rész sok más oldalon is ugyanígy szerepel. Helyette írd le, melyik gumikat látod a szervizben a legtöbbet, és mi a tapasztalatod velük. Ezt más nem tudja megírni.
+why: |
+  A keresők egyre több kérdésre AI-jal összefoglalt választ adnak, és a chatbotok is weboldalakból idéznek. Arra, hogy pontosan melyik oldalt idézik, nincs biztos recept, de a jól kiemelhető, konkrét, forrással alátámasztott válaszok és a látható szakértelem az olvasónak és a keresőnek is segít. A prompt ezért kérdésenként keresi meg a választ, és megmutatja, hol hiányzik. A túl általános részek kiszűrése azért fontos, mert egy AI-összefoglaló pont azt a tartalmat nem fogja idézni, ami minden oldalon ugyanígy szerepel.
+pitfalls:
+  - "Az AI-összefoglalók és a chatbotok forrásválasztása nem nyilvános, és gyakran változik. Ez a prompt bevált tartalmi gyakorlatot követ, de idézést vagy helyezést nem garantál."
+  - "A kiemelhető válaszban szereplő számokat és szabályokat mindig ellenőrizd, mielőtt közlöd."
+follow_ups:
+  - "Írj a cikk végére egy GYIK-részt ezekből a kérdésekből, rövid válaszokkal."
+  - "Javasolj még három kérdést, amit az emberek erről a témáról kérdezni szoktak."
+core_fields: ["CIKK", "KÉRDÉSEK"]
