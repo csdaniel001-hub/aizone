@@ -1,0 +1,69 @@
+title: "Örökölt Excel-táblázat: mit csinálnak ezek a képletek?"
+seo_title: "Örökölt Excel-tábla megértése: képletek magyarázata"
+summary: "Megkaptad valaki más táblázatát tele képletekkel? Sorról sorra kiderül, mit számolnak, mi függ mitől, és hol romolhat el, ha hozzányúlsz."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [excel, képletek, táblázat, átadás, hibakeresés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:45:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Megörököltem egy Excel-táblázatot egy kollégától, és nem értem a képleteit. Segíts megfejteni, mielőtt hozzányúlok.
+
+  Mire használjuk a táblázatot, és milyen munkalapok vannak: [TÁBLÁZAT]
+  A képletek, cellacímmel együtt (például D2: =…): [KÉPLETEK]
+  Ha tudom: melyik cella mit jelent (fejlécek, mértékegységek): [FEJLÉCEK]
+  Mit kellene változtatnom rajta: [VÁLTOZTATÁS]
+
+  Kérem:
+  1. Minden képletet magyarázz el egyszerűen: mit számol, milyen cellákból, és mi az eredmény jelentése. A függvényneveket magyarul és angolul is írd (például FKERES / VLOOKUP).
+  2. Rajzold fel szövegesen, mi függ mitől: melyik cella melyiket használja, és mi az a kiinduló adat, amit kézzel töltünk ki.
+  3. Jelöld a kockázatos részeket: rögzített tartomány, ami nem bővül új sorokkal, beégetett szám a képletben, hiba eltakarása (HAHIBA) vagy más munkalapra mutató hivatkozás.
+  4. A változtatáshoz mondd meg, melyik képleteket kell módosítani, és hogyan teszteljem, hogy nem rontottam el semmit.
+  5. Egy rövid leírást a táblázatról, amit a táblázat első lapjára tehetek a következő kollégának.
+
+  Ha egy képlet hibásnak tűnik, szólj, de ne javítsd ki magadtól. Kezdőnek magyarázva, tegezve írj.
+example_input:
+  - field: TÁBLÁZAT
+    value: "Havi árajánlatkészítő. Két munkalap: Ajánlat és Árlista."
+  - field: KÉPLETEK
+    value: "Ajánlat!C2: =HAHIBA(FKERES(A2;Árlista!$A$2:$C$50;3;HAMIS);0)  Ajánlat!D2: =C2*B2  Ajánlat!D20: =SZUM(D2:D19)  Ajánlat!D21: =D20*1,27"
+  - field: FEJLÉCEK
+    value: "Ajánlat: A = termékkód, B = darabszám, C = egységár, D = összeg. Árlista: A = termékkód, B = megnevezés, C = nettó ár."
+  - field: VÁLTOZTATÁS
+    value: "Az árlistába 30 új terméket kell felvenni."
+example_tool: Claude
+example_output: |
+  *A példa kitalált táblázattal készült.*
+
+  **A képletek**
+  - *C2:* `=HAHIBA(FKERES(A2;Árlista!$A$2:$C$50;3;HAMIS);0)` – megkeresi az A2-ben lévő termékkódot az Árlista első oszlopában, és a harmadik oszlopból (nettó ár) visszaadja az egységárat. Az FKERES (angolul VLOOKUP) a pontos egyezést keresi, mert az utolsó érték HAMIS. A HAHIBA (IFERROR) 0-t ír, ha nem találja a kódot.
+  - *D2:* `=C2*B2` – egységár × darabszám.
+  - *D20:* `=SZUM(D2:D19)` – a tételek összege (SUM).
+  - *D21:* `=D20*1,27` – a nettó összeg 27 százalékos áfával.
+
+  **Mi függ mitől?**
+  Kézzel töltöd ki: termékkód (A), darabszám (B). → C (egységár, az Árlistából) → D (összeg) → D20 (nettó összesen) → D21 (bruttó).
+
+  **Kockázatos részek**
+  1. **Az Árlista tartománya rögzített: `$A$2:$C$50`.** Ha az 50. sor alá veszel fel új terméket, az FKERES nem fogja megtalálni, és a HAHIBA miatt nem hibát, hanem **0 forintot** ír. Ez a legveszélyesebb, mert észrevétlenül rossz ajánlat mehet ki.
+  2. **Az áfa beégetett szám (1,27).** Ha egyszer változik, minden képletben kézzel kell átírni.
+  3. **A SZUM csak a 19. sorig ér.** Ha 18-nál több tétel kell, az összeg kimarad.
+
+  **A változtatáshoz**
+  - 30 új termék után az árlista kb. 80 sorig ér majd. Módosítsd a C oszlop képletében a tartományt például `Árlista!$A$2:$C$500`-ra, vagy alakítsd az árlistát Excel-táblázattá (Beszúrás → Táblázat), akkor magától bővül.
+  - *Teszt:* vegyél fel egy új terméket a lista végére, írd be a kódját az ajánlatba, és nézd meg, nem 0-t ad-e.
+
+  **Leírás a következő kollégának**
+  „Az Ajánlat lapon az A és B oszlopot kell kitölteni. Az egységárat az Árlista lapról keresi a termékkód alapján. Ha egy tétel ára 0, a kód nincs az árlistában. Az áfa a D21-ben van beégetve (27%).”
+why: |
+  Egy örökölt táblázatnál a legnagyobb veszély nem az, hogy nem érted, hanem hogy hozzányúlsz, és valami csendben elromlik. A prompt ezért nemcsak magyarázza a képleteket, hanem kifejezetten keresi a rejtett csapdákat: a rögzített tartományt, a beégetett számot és a hibát eltakaró HAHIBA-t, mert ezek nem jeleznek hibát, csak rossz eredményt adnak. A végén egy leírást is kér, hogy a következő kollégának ne kelljen ugyanezt végigcsinálnia.
+pitfalls:
+  - "Mielőtt bármit módosítasz, ments egy másolatot a táblázatról."
+  - "Bizalmas üzleti adatokat (ügyfélnevek, árak) nem kell bemásolnod, a képletek és a fejlécek elegendők."
+follow_ups:
+  - "Írd át a C oszlop képletét XKERES-re, hogy jobban kezelje a hiányzó kódot."
+  - "Hogyan jelöljem pirossal, ha egy tétel egységára 0?"
+core_fields: ["KÉPLETEK"]

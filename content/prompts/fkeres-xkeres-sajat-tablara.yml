@@ -1,0 +1,70 @@
+title: "FKERES vagy XKERES a saját táblázatodra, magyar Excelben"
+seo_title: "FKERES és XKERES saját táblára: képlet lépésenként"
+summary: "Leírod, melyik táblából mit kell átvenni, és kész képletet kapsz FKERES-sel és XKERES-sel, magyar függvénynevekkel, a gyakori hibák okaival együtt."
+category: excel
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [excel, FKERES, XKERES, VLOOKUP, képlet]
+published: "2026-12-08"
+published_at: '2026-12-08T21:48:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Egy táblázatból adatot kell átvennem egy másikba, és FKERES-sel vagy XKERES-sel szeretném megoldani. Segíts a saját táblázatomra.
+
+  Az első tábla (ahova az adat kell): munkalap neve, oszlopok, és melyik oszlop a közös azonosító: [CÉLTÁBLA]
+  A második tábla (ahonnan az adat jön): munkalap neve, oszlopok: [FORRÁSTÁBLA]
+  Mit kell átvenni, és mi legyen, ha nincs találat: [FELADAT]
+  Milyen Excel-verzióm van (Microsoft 365, régebbi, Google Táblázatok), és milyen nyelvű: [VERZIÓ]
+
+  Kérem:
+  1. A képletet a cél tábla első sorára, FKERES-sel és, ha a verzióm tudja, XKERES-sel is. Magyar függvénynevekkel és pontosvesszővel, ha magyar az Excelem.
+  2. Magyarázd el a képlet minden részét egyszerűen.
+  3. Mondd meg, hogyan húzzam le a többi sorra úgy, hogy a tartomány ne csússzon el ($ jelek).
+  4. Sorold fel a leggyakoribb okokat, amiért nem talál (szóköz a cellában, szám szövegként tárolva, kis- és nagybetű, rossz oszlopszám), és hogyan ellenőrizzem őket.
+  5. Ha a közös azonosító nem egyedi a forrástáblában (például egy név kétszer szerepel), szólj, mert akkor az első találatot hozza.
+
+  Ha a verzióm nem ismeri az XKERES-t, csak FKERES-t vagy INDEX és HOL.VAN megoldást adj. Kezdőnek magyarázva, tegezve írj.
+example_input:
+  - field: CÉLTÁBLA
+    value: "Rendelések lap: A = rendelésszám, B = vevőkód, C = vevő neve (ide kellene)."
+  - field: FORRÁSTÁBLA
+    value: "Vevők lap: A = vevő neve, B = vevőkód, C = város."
+  - field: FELADAT
+    value: "A vevőkód alapján a vevő nevét kell átvenni. Ha nincs ilyen kód, írja ki, hogy „Ismeretlen”."
+  - field: VERZIÓ
+    value: "Microsoft 365, magyar."
+example_tool: Claude
+example_output: |
+  *A példa kitalált táblázattal készült.*
+
+  **Fontos előbb:** a Vevők lapon a vevőkód a B oszlopban van, a név pedig az A-ban, vagyis **a név a kód előtt áll**. Az FKERES csak jobbra tud keresni, ezért itt az XKERES a jobb megoldás.
+
+  **XKERES (Microsoft 365)**
+  A Rendelések!C2 cellába:
+  `=XKERES(B2;Vevők!$B$2:$B$1000;Vevők!$A$2:$A$1000;"Ismeretlen")`
+  - `B2`: amit keresel, a rendelés vevőkódja.
+  - `Vevők!$B$2:$B$1000`: hol keresed, a Vevők lap kódoszlopában.
+  - `Vevők!$A$2:$A$1000`: mit adjon vissza, a nevet ugyanabból a sorból.
+  - `"Ismeretlen"`: ezt írja, ha nem talál ilyen kódot.
+
+  **FKERES-sel**
+  Az FKERES-hez a kódnak a keresett tartomány első oszlopában kell lennie. Itt ez nincs így, ezért vagy átrendezed a Vevők lapot (a kód kerüljön az A oszlopba), vagy INDEX és HOL.VAN kombinációt használsz:
+  `=HAHIBA(INDEX(Vevők!$A$2:$A$1000;HOL.VAN(B2;Vevők!$B$2:$B$1000;0));"Ismeretlen")`
+
+  **Lehúzás**
+  A `$` jelek rögzítik a Vevők lap tartományát, a `B2` viszont nem rögzített, így lehúzáskor B3, B4 lesz belőle. Fogd meg a C2 cella jobb alsó sarkát, és húzd le.
+
+  **Ha nem talál, pedig ott van**
+  - *Szóköz:* a kód végén láthatatlan szóköz van. Ellenőrzés: `=HOSSZ(B2)` a két lapon ugyanazt adja-e.
+  - *Szám szövegként:* az egyik lapon a kód szám, a másikon szöveg (a cella bal oldalra igazodik, zöld háromszöggel). Alakítsd át egységesre.
+  - *Nem egyedi kód:* ha egy kód kétszer szerepel a Vevők lapon, az első találatot hozza. Nézd meg a duplikátumokat.
+why: |
+  Az FKERES (angolul VLOOKUP) a legtöbbet keresett Excel-függvény, és a leggyakoribb hiba vele az, hogy a keresett oszlop nem az első, vagy a tartomány elcsúszik lehúzáskor. A prompt a saját táblázatod szerkezetéből indul ki, ezért észreveszi, ha az FKERES ott nem is működhet, és XKERES-t vagy INDEX és HOL.VAN megoldást ad helyette. A hibaokok listája azért került bele, mert a „nem talál, pedig ott van” a legidegesítőbb helyzet.
+pitfalls:
+  - "A Google Táblázatokban és a régebbi Excelekben a függvények neve és elérhetősége eltérhet. Írd meg pontosan, mit használsz."
+  - "Ha angol nyelvű az Excel, a függvénynevek angolok (XLOOKUP, VLOOKUP), és vessző lehet a pontosvessző helyett."
+follow_ups:
+  - "A vevő városát is át kellene venni. Hogyan bővítsem a képletet?"
+  - "Hogyan találom meg a duplikált vevőkódokat a Vevők lapon?"
+core_fields: ["CÉLTÁBLA", "FORRÁSTÁBLA", "FELADAT"]

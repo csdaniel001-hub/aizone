@@ -1,0 +1,58 @@
+title: "Köszönőüzenet ajándékért: személyes, akkor is, ha nem tetszett"
+seo_title: "Köszönőüzenet ajándékért: rokonnak, barátnak"
+summary: "Az ünnepek után több köszönőüzenetet kell írnod? Mindenkinek személyes, rövid üzenet készül, és akkor is őszinte marad, ha az ajándék nem éppen a te ízlésed."
+category: unnepek
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [köszönet, ajándék, karácsony, üzenet, ünnepek]
+published: "2026-12-08"
+published_at: '2026-12-08T21:57:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Az ünnepek után több embernek szeretnék köszönőüzenetet írni az ajándékért. Segíts, hogy mindegyik személyes legyen.
+
+  Kitől mit kaptam, és mi a viszonyunk (nagymama, kolléga, barát, keresztszülő): [AJÁNDÉKOK]
+  Tetszett-e, használom-e, vagy inkább nem az én ízlésem (őszintén, csak neked): [VÉLEMÉNY]
+  Hogyan küldöm (üzenet, kártya, telefonhívás előtti jegyzet): [FORMA]
+
+  Kérem:
+  1. Mindenkinek egy rövid üzenetet (2-4 mondat), ami megnevezi az ajándékot, és egy konkrét dolgot mond róla: hogyan használom, mire emlékeztet, miért esett jól.
+  2. Ha egy ajándék nem tetszett, ne hazudj, hanem a gesztust, a figyelmességet vagy az ajándékozót köszönd meg őszintén.
+  3. A hangnem igazodjon a viszonyhoz: a nagymamának melegebb, a kollégának rövidebb.
+  4. Ne kezdődjön minden üzenet ugyanazzal a mondattal.
+
+  Természetes, magyaros hangon írj, sablonszövegek nélkül.
+example_input:
+  - field: AJÁNDÉKOK
+    value: "Nagymamától egy kötött sál. Anna barátnőmtől egy főzőkönyv. A kollégáimtól egy közös ajándékutalvány egy könyvesboltba. Pista bácsitól, a keresztapámtól egy illatos gyertyakészlet."
+  - field: VÉLEMÉNY
+    value: "A sálat nagyon szeretem, már hordom. A főzőkönyvből ki akarok próbálni egy receptet. Az utalványnak örültem. A gyertyák illata nem az én ízlésem, túl erős."
+  - field: FORMA
+    value: "Mindenkinek üzenetben, a nagymamának kártyán."
+example_tool: Claude
+example_output: |
+  *A példa kitalált ajándékokkal készült.*
+
+  **Nagymamának (kártyán)**
+  Drága Mama! A sálat azóta minden nap hordom, és mindig eszembe jutsz, amikor reggel megkötöm. Tudom, mennyi munka volt vele, köszönöm szépen. Sokszor ölellek!
+
+  **Annának**
+  Anna, a főzőkönyvet már végiglapoztam, és a hétvégén megcsinálom belőle a sült tököt. Ha jól sikerül, meghívlak! Köszi, hogy ennyire eltaláltad. ❤️
+
+  **A kollégáknak**
+  Sziasztok! Nagyon köszönöm az utalványt, a szünetben már ki is választottam belőle két könyvet. Jólesett, hogy így gondoltatok rám!
+
+  **Pista bácsinak**
+  Kedves Pista bácsi! Köszönöm szépen a gyertyákat és a kedves ajándékot. Nagyon jólesett, hogy az ünnepek alatt is gondoltál rám. Remélem, hamarosan találkozunk!
+
+  *Pista bácsinál az ajándékozót és a gesztust köszöntem meg, nem a gyertyák illatát, így az üzenet őszinte marad.*
+why: |
+  Az ünnepek utáni köszönőüzenetek gyakran ugyanazzal a mondattal mennek mindenkinek, és ezt az ajándékozó érzi. A prompt minden üzenetben egy konkrét dolgot kér az ajándékról, mert ettől lesz személyes. Kifejezetten kezeli azt a helyzetet is, amikor az ajándék nem tetszett: ilyenkor a gesztust köszöni meg, nem hazudik, így az üzenet kedves és őszinte is marad.
+pitfalls:
+  - "A kézzel írt kártyán a saját szavaid többet érnek a tökéletes megfogalmazásnál. Használd a vázlatot kiindulásnak."
+  - "Ha egy ajándékot visszavinnél vagy becserélnél, azt ne a köszönőüzenetben említsd."
+follow_ups:
+  - "Írj még öt üzenetet a többi rokonnak, ezek a jegyzeteim: …"
+  - "Írj egy rövid köszönőposztot a közösségi médiára a sok jókívánságért."
+core_fields: ["AJÁNDÉKOK"]

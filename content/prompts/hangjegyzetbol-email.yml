@@ -1,0 +1,63 @@
+title: "Hangjegyzetből rendezett e-mail: elmondod, és kész a levél"
+seo_title: "Hangjegyzetből e-mail: diktálásból rendezett levél"
+summary: "Útközben bediktálod, mit akarsz írni, ahogy eszedbe jut, és rendezett, rövid e-mail lesz belőle tárgysorral, a lényeggel elöl és egyértelmű kéréssel."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [e-mail, diktálás, hangjegyzet, időspórolás, irodai munka]
+published: "2026-12-08"
+published_at: '2026-12-08T21:27:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Bediktáltam, mit akarok írni egy e-mailben. Csinálj belőle rendes, rövid levelet.
+
+  A diktált szöveg (ahogy a telefon leírta): [DIKTÁLÁS]
+  Kinek szól, és milyen a viszonyunk (kolléga, főnök, ügyfél, tegezés vagy magázás): [CÍMZETT]
+  Mit szeretnék elérni a levéllel: [CÉL]
+
+  Kérem:
+  1. Egy tárgysort, amiből kiderül, miről szól és mit kérek.
+  2. A levelet úgy, hogy az első két mondatban benne legyen a lényeg és a kérés. Utána jöhetnek a részletek.
+  3. Ha több kérés vagy kérdés van benne, számozd őket, hogy könnyű legyen rájuk válaszolni.
+  4. Szedd ki az ismétléseket és a töltelékszavakat, de semmi tartalmat ne hagyj el. Ha valamit nem értettél a diktálásból (rossz felismerés), jelöld szögletes zárójelben.
+  5. A végén egy rövid listát arról, mit hagytál ki vagy változtattál, hogy ellenőrizni tudjam.
+
+  Ne tegyél hozzá olyat, amit nem mondtam. A hangnem a címzetthez illő legyen, természetes, nem hivatalos sablonszöveg.
+example_input:
+  - field: DIKTÁLÁS
+    value: "szia Kata szóval a jövő heti workshop ügyében írok hogy a terem az nem jó mert csak húsz fős és mi harmincan leszünk ööö tehát kéne egy nagyobb és a másik hogy a catering az még nincs megrendelve azt ki csinálja meg te vagy én és hát a harmadik hogy a meghívót még nem küldtük ki pedig kéne mert csütörtök van már szóval ha tudsz akkor ma délután beszéljünk vagy írj vissza köszi"
+  - field: CÍMZETT
+    value: "Kolléga, tegeződünk."
+  - field: CÉL
+    value: "Rendezzük el a workshop három nyitott ügyét, lehetőleg még ma."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **Tárgy:** Jövő heti workshop: 3 nyitott kérdés, ma beszélnünk kellene
+
+  Szia Kata!
+
+  A jövő heti workshopnál három dolgot még el kell intéznünk, és mivel már csütörtök van, jó lenne ma rendezni őket. Ráérsz ma délután egy rövid beszélgetésre, vagy írsz vissza?
+
+  1. **Terem:** a mostani csak 20 fős, mi 30-an leszünk, ezért nagyobb kellene.
+  2. **Catering:** még nincs megrendelve. Ki intézze, te vagy én?
+  3. **Meghívó:** még nem küldtük ki, pedig már esedékes.
+
+  Köszi!
+
+  ---
+  **Mit változtattam:**
+  - A három ügyet számoztam, a kérést (ma délután beszéljünk) előre hoztam.
+  - Kihagytam a töltelékszavakat („szóval”, „ööö”, „hát”).
+  - Tartalmat nem hagytam el, és nem tettem hozzá.
+why: |
+  A diktálás gyors, de a leírt szöveg összevissza: töltelékszavak, ismétlések, a lényeg valahol a közepén. A prompt a kérést előre hozza, és a több ügyet számozza, mert egy elfoglalt címzett így tud gyorsan válaszolni. A változtatások listája azért van a végén, mert egy diktálásból készült levelet mindig érdemes átfutni, mielőtt elküldöd.
+pitfalls:
+  - "A diktálás a neveket, számokat és dátumokat gyakran rosszul ismeri fel. Ezeket mindig ellenőrizd a kész levélben."
+  - "Bizalmas ügyfél- vagy cégadatot ne diktálj és ne másolj be nyilvános chatbotba."
+follow_ups:
+  - "Írd át rövidebbre, Teams-üzenetnek."
+  - "Írd meg ugyanezt hivatalosabban, a vezetőmnek."
+core_fields: ["DIKTÁLÁS", "CÍMZETT"]

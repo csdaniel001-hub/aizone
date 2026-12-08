@@ -1,0 +1,72 @@
+title: "Lakásbiztosítási kár bejelentése: mit fotózz, mit írj, mire figyelj"
+seo_title: "Lakásbiztosítási kár bejelentése: lépések és levél"
+summary: "Beázás, betörés vagy viharkár után végigvezet a bejelentésen: mit dokumentálj, mit ne dobj ki, és hogyan írd le a kárt, hogy ne legyen belőle vita."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [biztosítás, kár, lakás, beázás, ügyintézés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:09:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Kár ért a lakásunkban, és be kell jelentenem a biztosítónak. Segíts felkészülni.
+
+  Mi történt, mikor, és hogyan vettük észre: [ESEMÉNY]
+  Mi sérült meg (falak, padló, bútorok, gépek), és nagyjából mennyi lehet az értékük: [KÁROK]
+  A biztosításom: melyik biztosító, mire szól, ha tudom (a kötvényből): [BIZTOSÍTÁS]
+  Mit csináltunk eddig (elzártuk a vizet, szóltunk a szomszédnak, rendőrség): [EDDIG]
+
+  Kérem:
+  1. Egy sorrendet: mit kell azonnal megtenni (kármegelőzés, hatóság, ha kell), és mit a következő napokban.
+  2. Egy dokumentálási listát: mit fotózz és hogyan (közeli és távoli kép, dátum), milyen számlákat, garancialevelet keress elő, mit ne dobj ki a kárszakértő érkezéséig.
+  3. Egy rövid, tárgyszerű kárleírást a bejelentéshez: mi történt, mikor, mi sérült. Feltételezés és túlzás nélkül.
+  4. Egy listát a kérdésekről, amiket a biztosítónak érdemes feltenni (határidők, önrész, kárszakértő, javíttathatok-e már).
+  5. Figyelmeztess, ha valamit a kötvényben kell ellenőriznem (bejelentési határidő, kizárások).
+
+  A határidőket és a fedezetet ne te állapítsd meg, azt a kötvény dönti el. Ez nem jogi vagy biztosítási tanácsadás. Tegezve, nyugodt hangon írj.
+example_input:
+  - field: ESEMÉNY
+    value: "Tegnap este a fölöttünk lakó szomszédnál elrepedt egy cső, és átázott a mi fürdőszobánk és előszobánk mennyezete."
+  - field: KÁROK
+    value: "A mennyezet és a fal festése tönkrement, az előszobai laminált padló felpúposodott, és egy szekrény alja megázott."
+  - field: BIZTOSÍTÁS
+    value: "Lakásbiztosításunk van, a biztosító nevét és a kötvényszámot tudom. A részleteket nem ismerem."
+  - field: EDDIG
+    value: "A szomszéd elzárta a vizet, kicseréltük a padlón a vizes rongyokat, és lefotóztuk a mennyezetet."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kárral készült. Ez nem jogi vagy biztosítási tanácsadás.*
+
+  **Most azonnal**
+  - Szellőztess, és ha lehet, kapcsold le a beázott részen lévő lámpák és konnektorok áramkörét.
+  - A szekrényt húzd el a faltól, hogy kiszáradjon, de ne dobd ki.
+  - Kérd el a szomszédtól a biztosítója nevét és a kötvényszámát. Lehet, hogy az ő biztosítója is érintett.
+
+  **A következő napokban**
+  - Jelentsd be a kárt a biztosítódnál. A bejelentési határidő a kötvényben van, sok helyen rövid, ezért ne halogasd.
+  - Ne javíttass semmit, amíg a biztosító nem mondja, hogy lehet, vagy a kárszakértő meg nem nézte.
+
+  **Dokumentálás**
+  - Fotók minden sérült felületről: egy távoli (hol van a lakásban) és egy közeli (mekkora a kár).
+  - A felpúposodott padlóról több szögből.
+  - Ha megvan, a padló és a szekrény számlája.
+  - A szomszéd adatai és egy rövid írásos nyilatkozat tőle arról, hogy nála repedt el a cső.
+
+  **Kárleírás**
+  „December 7-én este a felettünk lévő lakásban elrepedt egy vízvezeték, emiatt átázott a fürdőszobánk és az előszobánk mennyezete. Megsérült a mennyezet és a falak festése, az előszobai laminált padló felpúposodott, és egy előszobaszekrény alja megázott. A szomszéd a vizet még aznap este elzárta.”
+
+  **Kérdések a biztosítónak**
+  - Mikor jön kárszakértő, vagy elég a fotó?
+  - Mennyi az önrész?
+  - Megkezdhetem-e a szárítást vagy a javítást, és ha igen, mit tartsak meg bizonyítéknak?
+  - Érintett-e a szomszéd biztosítója, és kinek kell intéznie?
+why: |
+  Egy kár utáni első napokban a legtöbben gyorsan rendbe szeretnék tenni a lakást, és közben pont a bizonyítékot dobják ki. A prompt ezért előbb a kármegelőzést és a dokumentálást rendezi, csak utána a bejelentést. A kárleírást tárgyszerűnek kéri, mert a túlzás vagy a feltételezés vitát szül. A határidőket és a fedezetet szándékosan a kötvényre bízza, mert ezek biztosítónként eltérnek.
+pitfalls:
+  - "Ez nem jogi vagy biztosítási tanácsadás. Vitás esetben fordulj a biztosító ügyfélszolgálatához, vagy kérj független szakértőt."
+  - "A kötvényszámot és a személyes adataidat nem kell bemásolnod a chatbe."
+follow_ups:
+  - "A kárszakértő kevesebbet ajánlott, mint amennyibe a javítás kerül. Hogyan kérjek felülvizsgálatot?"
+  - "Írj egy rövid üzenetet a szomszédnak, hogy kérjem el a biztosítója adatait."
+core_fields: ["ESEMÉNY", "KÁROK"]

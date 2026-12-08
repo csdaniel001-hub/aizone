@@ -1,0 +1,71 @@
+title: "Nyelvvizsga írásbeli feladatának értékelése, mielőtt beadod"
+seo_title: "Nyelvvizsga írásbeli értékelése: levél és esszé javítás"
+summary: "A nyelvvizsgára írt leveledet vagy esszédet szempontonként értékeli, megmutatja a visszatérő hibáidat, és javított változatot ad, amiből tanulhatsz."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [nyelvvizsga, angol, német, írásbeli, nyelvtanulás]
+published: "2026-12-08"
+published_at: '2026-12-08T21:18:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Nyelvvizsgára készülök, és írtam egy gyakorló írásbeli feladatot. Értékeld úgy, ahogy egy vizsgáztató tenné, és segíts javítani.
+
+  A nyelv, a szint, és ha tudom, a vizsga típusa: [VIZSGA]
+  A feladat szövege (mit kellett írni, hány szóban, milyen szempontokkal): [FELADAT]
+  Amit írtam: [SZÖVEG]
+
+  Kérem:
+  1. Értékeld négy szempont szerint: a feladat teljesítése (minden kért pontra kitértem-e), szerkezet és kohézió, szókincs, nyelvhelyesség. Mindegyikre egy rövid szöveges értékelés és egy becslés (gyenge, közepes, jó, kiváló).
+  2. Jelöld a hibákat, csoportosítva: melyik visszatérő (például névelők, igeidők, prepozíciók), és melyik egyszeri.
+  3. Mindegyik visszatérő hibához egy rövid magyarázatot magyarul, és két saját példamondatot.
+  4. A szöveg javított változatát, ahol a változtatásokat jelölöd. A stílusom maradjon, ne írd át egy tökéletes, de idegen szöveggé.
+  5. Három kifejezést vagy szerkezetet, amivel a következő szövegem erősebb lehet ezen a szinten.
+
+  A pontos pontozást ne állítsd biztosra, mert az vizsgánként eltér. Ha a szövegem rövidebb vagy hosszabb a megengedettnél, szólj. A magyarázatokat magyarul, tegezve írd.
+example_input:
+  - field: VIZSGA
+    value: "Angol, B2, általános nyelvvizsga."
+  - field: FELADAT
+    value: "Írj e-mailt egy barátodnak, aki a városodba költözik. Írj a lakáskeresésről, a közlekedésről, és ajánlj egy programot. 150-200 szó."
+  - field: SZÖVEG
+    value: "Hi Tom, I am very happy that you will move to Szeged! I live here since five years so I can give you some advices. Finding a flat is not easy, the prices are high especially near to the university. I suggest you to check the Facebook groups. The public transport is quite good, there are trams and buses, but I go everywhere with bike. You should visit the Dóm Square, in summer there is open air theatre. Write me when you arrive! Best, Anna"
+example_tool: Claude
+example_output: |
+  *A példa kitalált szöveggel készült. A pontozás becslés, vizsgánként eltérhet.*
+
+  **Értékelés**
+  - *A feladat teljesítése:* jó. Mindhárom pontra kitértél. A szöveg kb. 85 szó, ez **jóval kevesebb a kért 150-200-nál**. Vizsgán ez pontlevonást jelenthet.
+  - *Szerkezet:* közepes. Logikus a sorrend, de nincsenek bekezdések és kötőszavak.
+  - *Szókincs:* közepes. Érthető, de egyszerű (good, high, nice).
+  - *Nyelvhelyesség:* közepes. Néhány tipikus, visszatérő hiba.
+
+  **Visszatérő hibák**
+  1. *Igeidő, amikor valami a múltban kezdődött és ma is tart:* „I live here since five years” → **„I have lived here for five years.”** Magyarul jelen időt használunk („öt éve lakom itt”), angolul present perfectet, és „for” jön az időtartam elé.
+     - I have worked here for two years.
+     - She has known him since 2020.
+  2. *Megszámlálhatatlan főnév:* „some advices” → **„some advice”**. Az advice angolul nem kap -s-t.
+  3. *Ige + szerkezet:* „I suggest you to check” → **„I suggest checking”** vagy **„I suggest (that) you check”**.
+
+  **Egyszeri hibák**
+  „near to the university” → „near the university”, „with bike” → „by bike”, „Write me” → „Write to me”.
+
+  **Javított változat (részlet)**
+  Hi Tom,
+  I'm so happy that you're moving to Szeged! **I've lived** here **for** five years, so I can give you some **advice**.
+  …
+
+  **Három szerkezet a következőhöz**
+  - „It's worth + -ing”: It's worth checking the local Facebook groups.
+  - „If I were you, I'd…”
+  - „On top of that, …” két gondolat összekötésére.
+why: |
+  A nyelvvizsgára készülők gyakran csak egy kijavított szöveget kérnek, és nem tanulnak a hibáikból. A prompt ezért szempontonként értékel, ahogy egy vizsgáztató, és szétválasztja a visszatérő hibákat az egyszeriektől, mert a pontokat a visszatérő hibák viszik el. Kifejezetten kéri, hogy a javított szöveg a te stílusodban maradjon, mert egy túl tökéletes minta a vizsgán úgysem a tiéd lesz.
+pitfalls:
+  - "A vizsgák pontozása és formai követelményei eltérnek. A konkrét vizsga hivatalos útmutatóját és mintafeladatait is nézd meg."
+  - "Ne a javított szöveget tanuld meg, hanem a visszatérő hibák szabályát. A vizsgán más témát kapsz."
+follow_ups:
+  - "Adj egy új, hasonló feladatot, és értékeld a következő próbálkozásomat."
+  - "Készíts tíz gyakorlómondatot a present perfecttel kapcsolatos hibámra."
+core_fields: ["VIZSGA", "SZÖVEG"]

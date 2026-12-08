@@ -1,0 +1,72 @@
+title: "Év végi lezárás a munkában, hogy januárban ne a káoszra érkezz vissza"
+seo_title: "Év végi lezárás munkában: teendők a szünet előtt"
+summary: "A szünet előtti utolsó napokra: mit zárj le, mit adj át, mit írj fel magadnak, és mi legyen az első három teendőd januárban, amikor még semmire nem emlékszel."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [munka, év vége, szabadság, tervezés, teendők]
+published: "2026-12-08"
+published_at: '2026-12-08T21:24:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Az év végi szünet előtt szeretném rendesen lezárni a munkámat. Segíts összerakni, mit kell még megcsinálnom, és mi vár januárban.
+
+  A munkám röviden, és a futó ügyeim (projekt, határidő, ki várja): [ÜGYEK]
+  Hány munkanapom van még a szünetig, és mikor jövök vissza: [IDŐ]
+  Ki helyettesít, vagy ki érhet el, ha valami sürgős: [HELYETTES]
+  Amit idén elértem, és amit jövőre szeretnék: [ÉV]
+
+  Kérem:
+  1. Válogasd szét az ügyeimet: mit zárjak le a szünetig, mit adjak át, és mi várhat januárig. Legyen reális a hátralévő napokhoz képest.
+  2. Egy napokra bontott tervet a szünetig.
+  3. Egy „januári jegyzetet” magamnak: hol tartanak az ügyek, mi az első három teendőm, és kinek kell visszaírnom. Úgy írd, hogy két hét szünet után is értsem.
+  4. Egy rövid automatikus válasz szövegét az e-mailre a szünet idejére.
+  5. Egy rövid összefoglalót az évemről (eredmények, tanulságok), amit később az önértékelésnél vagy a fizetésemelésnél használhatok.
+
+  Ne tervezz túl sokat a hátralévő napokra. Ha nem fér bele minden, mondd meg, mit hagyjak januárra. Tegezve, tömören írj.
+example_input:
+  - field: ÜGYEK
+    value: "Marketinges vagyok egy kis cégnél. Futó ügyek: januári hírlevél (még nincs kész), egy ügynökségi árajánlat jóváhagyása (a főnököm várja), az év végi kampány riportja (december 20-ig kell), és két ügyfélnek kellene válaszolnom."
+  - field: IDŐ
+    value: "Még 4 munkanapom van, január 5-én jövök vissza."
+  - field: HELYETTES
+    value: "A kollégám, Péter, de ő is szabadságon lesz 27-től."
+  - field: ÉV
+    value: "Idén elindítottam a hírlevelet, 30 százalékkal több feliratkozót hozott. Jövőre a videós tartalmat szeretném felfuttatni."
+example_tool: Claude
+example_output: |
+  *A példa kitalált munkával készült.*
+
+  **Szétválogatás**
+  - *Lezárni a szünetig:* a kampányriport (határidő), az árajánlat jóváhagyásra küldése, a két ügyfélválasz.
+  - *Január elejére:* a januári hírlevél. Ha a szünet előtt csak a vázlatot készíted el, januárban két nap alatt befejezhető.
+  - *Átadni:* semmit nem kell, mert Péter is szabadságon lesz. Ha az ügyfélválaszokat elküldöd, nem marad nyitott szál.
+
+  **Napokra bontva**
+  1. nap: a két ügyfélválasz, az árajánlat összefoglalása és elküldése a főnöködnek.
+  2–3. nap: a kampányriport, a 3. nap délutánján leadva.
+  4. nap: a hírlevél vázlata, az automatikus válasz beállítása, a januári jegyzet.
+
+  **Januári jegyzet**
+  *Január 5., amikor visszajössz:*
+  1. Nézd meg, jóváhagyta-e a főnököd az ügynökségi árajánlatot. Ha igen, írj az ügynökségnek.
+  2. A januári hírlevél vázlata a [mappa] mappában van. Fejezd be, és küldd ki január 8-ig.
+  3. Kérdezd meg a két ügyfelet, kaptak-e választ a kérdéseikre.
+
+  **Automatikus válasz**
+  „Köszönöm az üzenetét. December 24. és január 4. között szabadságon vagyok, január 5-től válaszolok. Sürgős esetben kérem, írjon a [cím] címre.”
+
+  **Az éved röviden**
+  - Elindítottad a cég hírlevelét, ami 30 százalékkal több feliratkozót hozott.
+  - Jövőre a videós tartalom felfuttatása a cél.
+  *Ezt mentsd el, a következő önértékelésnél vagy bértárgyalásnál jól jön.*
+why: |
+  Az év végi napok gyakran kapkodással telnek, és januárban az ember nem emlékszik, hol tartott. A prompt reálisan osztja be a hátralévő napokat, és ha nem fér bele minden, kimondja, mi várhat. A legfontosabb része a januári jegyzet, amelyet két hét szünet után is meg lehet érteni. Az év összefoglalója azért került bele, mert év végén a legkönnyebb felírni az eredményeket, később pedig elfelejtődnek.
+pitfalls:
+  - "Bizalmas ügyfél- és cégadatokat ne másolj be a nyilvános chatbotokba. Elég, ha az ügyek jellegét írod le."
+  - "Az automatikus válaszban ne add meg, hova utazol vagy pontosan mikor nem vagy otthon."
+follow_ups:
+  - "Írd meg a két ügyfélválaszt a jegyzeteim alapján."
+  - "Készíts egy rövid év végi összefoglalót a főnökömnek az eredményeimről."
+core_fields: ["ÜGYEK", "IDŐ"]

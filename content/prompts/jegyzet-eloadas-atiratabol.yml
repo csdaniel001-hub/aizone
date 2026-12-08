@@ -1,0 +1,64 @@
+title: "Jegyzet egy előadás vagy videó átiratából: a lényeg, kérdésekkel"
+seo_title: "Előadás átiratából jegyzet: lényeg, fogalmak, kérdések"
+summary: "Az egyetemi előadás, webinár vagy hosszú videó átiratából rendezett jegyzetet kapsz fogalmakkal, példákkal és önellenőrző kérdésekkel, a töltelékszöveg nélkül."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [jegyzetelés, előadás, egyetem, átirat, tanulás]
+published: "2026-12-08"
+published_at: '2026-12-08T21:21:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Van egy átiratom egy előadásról vagy videóról, és rendezett jegyzetet szeretnék belőle tanuláshoz. Készítsd el.
+
+  Az átirat (vagy egy része): [ÁTIRAT]
+  Milyen tárgy, és mire kell (vizsga, beadandó, saját érdeklődés): [CÉL]
+  Ha volt hozzá dia vagy tankönyvfejezet, a címe: [ANYAG]
+
+  Kérem:
+  1. A jegyzetet tematikus egységekre bontva, címekkel, nem az elhangzás sorrendjében, ha az összevissza volt.
+  2. A fontos fogalmakat külön, egymondatos definícióval, úgy, ahogy az előadó használta.
+  3. Az előadó példáit röviden, mert ezek segítenek megérteni.
+  4. Jelöld, ha az előadó hangsúlyozott valamit („ez vizsgakérdés”, „ezt jegyezzék meg”).
+  5. A végén 6-8 önellenőrző kérdést, amire a jegyzet alapján válaszolni lehet.
+  6. Jelöld azokat a részeket, amelyek az átiratban érthetetlenek vagy hiányosak (rossz felismerés, félbemaradt mondat).
+
+  Csak az átiratból dolgozz, ne tegyél hozzá saját tudást. Ha valami hiányzik, jelezd, ne pótold. Tömören, tegezve írj.
+example_input:
+  - field: ÁTIRAT
+    value: "…szóval az alternatív költség, ugye, ez az, amiről lemondunk, amikor döntünk. Például ha ma este moziba megyek, akkor az alternatív költség nem csak a jegy ára, hanem az is, hogy nem tanulok, vagy nem dolgozom. Ezt jegyezzék meg, mert a zh-ban mindig van ilyen feladat. Na és akkor a másik, a holtköltség, angolul sunk cost, ez az, amit már elköltöttünk, és nem kapjuk vissza, tehát a döntésnél nem kéne számítania. Mégis… ööö… az emberek gyakran… [érthetetlen]… mondjuk végignéznek egy rossz filmet, mert kifizették a jegyet…"
+  - field: CÉL
+    value: "Mikroökonómia, egyetem első év, zárthelyire."
+  - field: ANYAG
+    value: "Nincs dia."
+example_tool: Claude
+example_output: |
+  *A példa kitalált átirattal készült.*
+
+  **1. Alternatív költség**
+  - *Definíció:* amiről lemondunk, amikor egy döntést hozunk.
+  - *Példa:* ha ma este moziba mész, az alternatív költség nemcsak a jegy ára, hanem az is, hogy közben nem tanulsz vagy nem dolgozol.
+  - ⭐ *Az előadó kiemelte: a zárthelyiben mindig van ilyen feladat.*
+
+  **2. Holtköltség (sunk cost)**
+  - *Definíció:* a már elköltött pénz, idő vagy energia, ami nem jön vissza, ezért a döntésnél elvileg nem kellene számítania.
+  - *Példa:* valaki végignéz egy rossz filmet, mert kifizette a jegyet.
+  - ⚠ *Hiányos rész:* az előadó itt magyarázta, miért döntenek mégis így az emberek, de az átirat érthetetlen. Nézd meg a jegyzetekben vagy a tankönyvben.
+
+  **Önellenőrző kérdések**
+  1. Mi az alternatív költség egy mondatban?
+  2. Miért nem csak a pénzbeli kiadás számít bele az alternatív költségbe?
+  3. Mondj egy saját példát az alternatív költségre!
+  4. Mi a holtköltség?
+  5. Miért nem kellene a holtköltségnek befolyásolnia a döntést?
+  6. Mi a különbség a két fogalom között?
+why: |
+  Az átiratok tele vannak töltelékszóval, ismétléssel és félbemaradt mondattal, ezért közvetlenül tanulni belőlük nehéz. A prompt tematikusan rendez, külön kiemeli a fogalmakat és az előadó példáit, és megjelöli, amit az előadó vizsgaszempontból fontosnak mondott. Az önellenőrző kérdések azért kellenek, mert a jegyzet elolvasása még nem tanulás. A hiányos részek jelölése megvéd attól, hogy a chatbot kitalálja, ami az átiratból hiányzik.
+pitfalls:
+  - "Az előadások felvételéhez és átírásához kérd az előadó engedélyét, ha nem nyilvános az anyag."
+  - "A jegyzet csak olyan jó, mint az átirat. A szakkifejezéseket a felismerő gyakran elírja, ezeket vesd össze a tankönyvvel."
+follow_ups:
+  - "Készíts tanulókártyákat a fogalmakból."
+  - "Írj három zh-szerű feladatot az alternatív költségről, megoldással."
+core_fields: ["ÁTIRAT", "CÉL"]

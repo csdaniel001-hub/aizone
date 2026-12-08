@@ -1,0 +1,75 @@
+title: "Repülőjegy-keresési terv: mikor, honnan és hogyan keress olcsóbban"
+seo_title: "Olcsó repülőjegy keresése: terv rugalmas dátumokkal"
+summary: "Megadod, hova és mikor utaznál, és keresési tervet kapsz: melyik reptérről, milyen napokon, poggyásszal vagy anélkül, rejtett költségek nélkül."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [utazás, repülőjegy, fapados, spórolás, tervezés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:03:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Repülőjegyet keresek, és szeretném a lehető legjobb áron megvenni anélkül, hogy a végén meglepetés érne. Készíts keresési tervet.
+
+  Honnan és hova utaznék: [ÚTVONAL]
+  Mikor, és mennyire vagyok rugalmas (napok, hét, hónap): [IDŐPONT]
+  Hányan utazunk, és milyen poggyász kell: [UTASOK ÉS POGGYÁSZ]
+  Mi fontos (ár, átszállás nélkül, időpont, kényelem): [SZEMPONTOK]
+
+  Kérem:
+  1. Mondd meg, milyen alternatívákat érdemes megnézni: más indulási vagy érkezési repteret, más napot, átszállásos útvonalat. Mindegyiknél írd le, mit nyerhetek és mit veszíthetek vele (idő, transzfer költsége).
+  2. Írd le, milyen keresőt vagy módszert érdemes használni (például rugalmas dátumos keresés, árfigyelés), konkrét árak ígérgetése nélkül.
+  3. Számold ki, hogyan hasonlítsam össze a jegyeket valós végösszeg alapján: alapár, poggyász, ülőhely, transzfer a reptérre.
+  4. Írd le, mire figyeljek foglaláskor: a név pontos írása, a poggyászméretek, az online check-in határideje, a lemondási feltételek.
+  5. Egy rövid tervet: mikortól figyeljem az árakat, és mikor döntsek.
+
+  Konkrét járatokat és árakat ne találj ki, mert azokat nem látod. Ha egy szabály légitársaságonként változik, írd oda, hogy a foglalás előtt ellenőrizni kell. Tegezve írj.
+example_input:
+  - field: ÚTVONAL
+    value: "Budapestről Lisszabonba."
+  - field: IDŐPONT
+    value: "Március második felében, 5 nap. A napokon rugalmas vagyok, a héten kevésbé."
+  - field: UTASOK ÉS POGGYÁSZ
+    value: "Ketten, egy közös feladott bőrönddel, és mindkettőnknek egy kis hátizsák."
+  - field: SZEMPONTOK
+    value: "Az ár a legfontosabb, de egy átszállásnál többet nem szeretnénk."
+example_tool: Claude
+example_output: |
+  *A példa általános keresési tervet ad, konkrét árak nélkül.*
+
+  **Alternatívák**
+  - *Közvetlen járat, ha van:* a legrövidebb, de nem mindig a legolcsóbb. Nézd meg, mely napokon jár.
+  - *Egy átszállással:* sokszor olcsóbb, de számolj az átszállási idővel, és nézd meg, egy jegyen van-e az út. Ha két külön jegy, a késés miatt lekésett csatlakozás a te kockázatod.
+  - *Kedd, szerda, csütörtök:* gyakran olcsóbb indulási napok, mint a péntek vagy a vasárnap. Rugalmas dátumos keresővel ez gyorsan látszik.
+
+  **Hogyan keress?**
+  - Használj rugalmas dátumos keresést (havi nézet), és állíts be árfigyelést az útvonalra.
+  - A végső foglalást lehetőleg a légitársaság saját oldalán intézd. Így egyszerűbb a módosítás és a panasz.
+
+  **A valós végösszeg**
+  | | A jegy | B jegy |
+  |---|---|---|
+  | Alapár (2 fő) | … | … |
+  | 1 feladott bőrönd | … | … |
+  | 2 kis hátizsák (benne van-e?) | … | … |
+  | Ülőhely, ha egymás mellé szeretnétek | … | … |
+  | Transzfer a reptérre és vissza | … | … |
+  | **Összesen** | … | … |
+
+  **Foglaláskor**
+  - A nevet pontosan úgy írd, ahogy az útlevélben vagy a személyi igazolványban szerepel.
+  - Mérd le a kis hátizsákot: a fapadosoknál szigorúak a méretek, és légitársaságonként eltérnek.
+  - Jegyezd fel az online check-in határidejét. Több fapados díjat számol a reptéri utasfelvételért.
+
+  **Terv**
+  Kezdj el most figyelni, mert a márciusi utakra a foglalás hónapokkal korábban is jó áron sikerülhet. Ha két-három hét alatt nem esik az ár, és megfelel a keretednek, foglalj, ne várj az utolsó pillanatra.
+why: |
+  A repülőjegy ára ritkán az, ami a keresőben elsőként megjelenik: a poggyász, az ülőhely és a reptéri transzfer együtt sokszor többet tesz ki, mint a különbség két jegy között. A prompt ezért valós végösszeg szerint hasonlíttat, és sorra veszi a rejtett költségeket. Konkrét árakat szándékosan nem kér a chatbottól, mert azokat nem látja, és könnyen kitalálná őket.
+pitfalls:
+  - "A chatbot nem lát élő árakat és menetrendet. A járatokat és az árakat mindig a keresőkben és a légitársaság oldalán nézd meg."
+  - "A poggyászszabályok és díjak légitársaságonként eltérnek, és változnak. Foglalás előtt mindig a légitársaság aktuális oldalát nézd meg."
+follow_ups:
+  - "Itt van három jegy, amit találtam. Számold ki a valós végösszeget."
+  - "Mit tegyek, ha a járatom késik vagy törlik? Milyen jogaim lehetnek?"
+core_fields: ["ÚTVONAL", "IDŐPONT"]

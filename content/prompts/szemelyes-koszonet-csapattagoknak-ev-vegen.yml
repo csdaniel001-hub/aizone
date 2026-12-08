@@ -1,0 +1,56 @@
+title: "Személyes köszönet minden csapattagnak év végén, nem sablonszöveggel"
+seo_title: "Év végi köszönet csapattagoknak: személyes üzenetek"
+summary: "A jegyzeteidből minden csapattagodnak rövid, személyes köszönőüzenet készül, ami konkrétan megnevezi, mit csinált jól idén, sablonmondatok nélkül."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vezetés, köszönet, év vége, csapat, elismerés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:39:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Év végén minden csapattagomnak szeretnék egy személyes köszönőüzenetet írni. Segíts, hogy ne legyen sablonos.
+
+  A csapattagok, és mindegyikről egy-két jegyzet: mit csinált jól idén, egy konkrét helyzet, ha eszembe jut: [CSAPAT]
+  Milyen formában küldöm (kártya, e-mail, chat), és milyen hosszú legyen: [FORMA]
+  A stílusom és a viszonyunk (tegeződünk, közvetlen, inkább visszafogott): [STÍLUS]
+
+  Kérem:
+  1. Minden csapattagnak egy rövid üzenetet (3-5 mondat), ami egy konkrét dolgot nevez meg, amit idén jól csinált, és hogy ez miért számított.
+  2. Mindegyik üzenet másképp kezdődjön, ne ugyanazzal a mondattal.
+  3. Ha valakiről túl kevés a jegyzet, ne találj ki semmit. Inkább írd oda, hogy erről a csapattagról még írjak egy konkrét helyzetet.
+  4. A végén nézd át, nem kerül-e valaki hátrányba a többiekhez képest (rövidebb, általánosabb üzenet).
+
+  Ne használj üres dicséreteket („nagyszerű munkát végeztél”, „nélküled nem ment volna”), csak konkrétumot. A stílusomhoz igazodj, természetes magyarsággal.
+example_input:
+  - field: CSAPAT
+    value: "Réka: tavasszal átvette a nagy ügyfél projektjét, amikor a kolléga felmondott, és határidőre leszállította. Bence: ő írta meg az új betanítási anyagot, azóta a két új kolléga sokkal gyorsabban beállt. Zsófi: mindig ő veszi észre a hibákat a riportokban, egyszer egy nagy számlázási hibát is."
+  - field: FORMA
+    value: "Kézzel írt kártya, rövid."
+  - field: STÍLUS
+    value: "Tegeződünk, közvetlen vagyok, de nem érzelgős."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **Réka**
+  Tavasszal egyik napról a másikra kaptad meg a nagy ügyfél projektjét, és határidőre leszállítottad. Akkor ezt nem mondtam elégszer, most leírom: ez az egész csapatot kihúzta egy nehéz helyzetből. Köszönöm!
+
+  **Bence**
+  A betanítási anyagod azóta is dolgozik helyetted: a két új kolléga hetekkel hamarabb állt be, mint korábban bárki. Ez a te munkád eredménye. Köszönöm, hogy rászántad az időt!
+
+  **Zsófi**
+  Ha te nem veszed észre azt a számlázási hibát, abból komoly gond lett volna. Jó érzés tudni, hogy a riportjainkat valaki ilyen alaposan átnézi. Köszönöm, és jó pihenést!
+
+  **Ellenőrzés**
+  Mindhárom üzenet hasonló hosszú, és mindegyik egy konkrét eredményt nevez meg, senki nem kerül hátrányba.
+why: |
+  Az év végi köszönet akkor ér valamit, ha a csapattag érzi, hogy a vezetője tényleg tudja, mit csinált. A prompt ezért minden üzenetben egy konkrét helyzetet kér, és tiltja az üres dicséreteket. Külön ellenőrizteti, hogy senki ne kapjon rövidebb vagy általánosabb üzenetet, mert egy csapatban ezeket összehasonlítják. Ha a jegyzet kevés, nem talál ki semmit, hanem kér még egy helyzetet.
+pitfalls:
+  - "Egy kézzel írt kártyán a saját kézírásod és egy-két saját szavad többet ér, mint a tökéletes megfogalmazás. Használd a vázlatot kiindulásnak."
+  - "Ha valakinek nehéz éve volt, gondold át, mit írsz. Ilyenkor jobb lehet személyesen beszélni vele."
+follow_ups:
+  - "Írj egy rövid, közös köszönőüzenetet az egész csapatnak a chatbe."
+  - "Írd át e-mailre, egy kicsit hosszabban."
+core_fields: ["CSAPAT"]

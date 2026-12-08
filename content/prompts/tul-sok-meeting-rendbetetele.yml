@@ -1,0 +1,68 @@
+title: "Túl sok meeting a csapatban: átvilágítás és új rend"
+seo_title: "Túl sok meeting rendbetétele: átvilágítás és szabályok"
+summary: "Átnézi a csapat rendszeres megbeszéléseit: melyik maradjon, melyik rövidüljön, melyiket váltsa írásos frissítés, és milyen szabályokat vezess be."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [vezetés, meetingek, hatékonyság, csapat, időgazdálkodás]
+published: "2026-12-08"
+published_at: '2026-12-08T21:42:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  A csapatunknak túl sok a megbeszélése, és szeretném rendbe tenni. Segíts átvilágítani és új rendet kitalálni.
+
+  A rendszeres megbeszéléseink: név, gyakoriság, hossz, kik vannak ott, mi a célja: [MEETINGEK]
+  Mi a gond most (nincs idő dolgozni, unalmas, ugyanaz hangzik el, nincs döntés): [GOND]
+  A csapat (hányan, egy helyen vagy távmunkában, milyen munka): [CSAPAT]
+
+  Kérem:
+  1. Minden megbeszélésnél dönts: marad, rövidül, ritkul, írásos frissítésre cserélhető, vagy megszűnhet. Indokolj röviden.
+  2. Számold ki, mennyi időt szabadítana fel ez egy héten a csapatnak összesen és fejenként.
+  3. Írd le, mi váltsa ki a megszüntetett vagy írásosra cserélt megbeszéléseket (például heti írásos státusz egy közös dokumentumban), hogy ne vesszen el információ.
+  4. Javasolj 4-5 egyszerű szabályt a megmaradt megbeszélésekre (napirend előre, döntés és felelős a végén, meetingmentes sáv).
+  5. Írj egy rövid üzenetet a csapatnak, amelyben bejelented a változást, és kéred a visszajelzésüket egy hónap után.
+
+  Reális legyen: a csapatnak szüksége van közös időre is. Ne szüntess meg mindent. Tegezve, tömören írj.
+example_input:
+  - field: MEETINGEK
+    value: "Napi állómegbeszélés, minden reggel 30 perc, 8 fő. Heti csapatmegbeszélés, hétfőn 60 perc, 8 fő. Heti projektmegbeszélés, szerdán 60 perc, 8 fő, de mindig ugyanaz a 3 ember beszél. Kéthetente egyéni beszélgetés mindenkivel, 30 perc."
+  - field: GOND
+    value: "A kollégák szerint nincs idejük dolgozni, a napi megbeszélés elhúzódik, és a projektmegbeszélésen a többség csak ül."
+  - field: CSAPAT
+    value: "8 fő, hibrid munka, szoftverfejlesztés."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **Döntések**
+  - *Napi állómegbeszélés:* **rövidül 15 percre.** Mindenki három dolgot mond: mit csinált, mit fog, mi akadályozza. A részletek utána, csak az érintettekkel.
+  - *Heti csapatmegbeszélés:* **marad 60 perc**, de napirenddel, és a végén mindig döntés és felelős.
+  - *Heti projektmegbeszélés:* **csak a 3 érintettel**, a többiek írásos összefoglalót kapnak. Ez ugyanis valójában egy háromfős munkamegbeszélés.
+  - *Egyéni beszélgetések:* **maradnak.** Ezek a csapat egészsége szempontjából a legfontosabbak.
+
+  **Felszabaduló idő hetente**
+  - Napi megbeszélés: 15 perc × 5 nap × 8 fő = 10 óra.
+  - Projektmegbeszélés: 5 fő × 60 perc = 5 óra.
+  - **Összesen kb. 15 óra a csapatnak, fejenként átlagosan majdnem 2 óra.**
+
+  **Ami kiváltja**
+  A projektmegbeszélés után a három résztvevő közül valaki 5 pontban leírja a döntéseket a közös csatornába.
+
+  **Szabályok**
+  1. Napirend nélkül nincs megbeszélés.
+  2. Minden megbeszélés végén: mi a döntés, ki a felelős, mi a határidő.
+  3. Kedd és csütörtök délelőtt meetingmentes sáv, a fókuszmunkára.
+  4. Akinek nincs szerepe a napirendben, nyugodtan kihagyhatja, és az összefoglalóból értesül.
+
+  **Üzenet a csapatnak**
+  Sziasztok! Hallottam, hogy túl sok a megbeszélés, és igazatok van. Január elejétől a napi állómegbeszélés 15 perces lesz, a szerdai projektmegbeszélésre csak a projekt három érintettje jön, a többiek írásos összefoglalót kapnak, és kedden, csütörtökön délelőtt nem lesz megbeszélés. Egy hónap múlva megkérdezlek titeket, hogy működik-e.
+why: |
+  A megbeszélések lassan szaporodnak: mindegyik jó okkal indul, aztán senki nem kérdezi meg, kell-e még. A prompt minden megbeszélést külön mérlegel, és kiszámolja, mennyi idő szabadul fel, mert a számok meggyőzőbbek, mint az érzés. Kifejezetten kéri, hogy a megszüntetett megbeszéléseket valami váltsa ki, mert különben elvész az információ, és pár hét múlva visszajönnek. A csapat visszajelzése egy hónap után azért fontos, mert az új rend is csak próba.
+pitfalls:
+  - "Az egyéni beszélgetéseket ne áldozd fel az időspórolásért. A csapattagok ezt veszik észre a legjobban."
+  - "A változást egyeztesd a saját vezetőddel is, ha az ő megbeszéléseit vagy az ügyfélmegbeszéléseket is érinti."
+follow_ups:
+  - "Írj napirendsablont a heti csapatmegbeszélésre."
+  - "Készíts egy rövid kérdőívet a csapatnak egy hónap után a megbeszélésekről."
+core_fields: ["MEETINGEK", "GOND"]

@@ -1,0 +1,63 @@
+title: "Kihagyás az önéletrajzban: így magyarázd el magabiztosan"
+seo_title: "Kihagyás az önéletrajzban: GYES, pihenő, elbocsátás"
+summary: "Hónapok vagy évek kimaradtak a munkából? Kapsz egy őszinte sort az önéletrajzba és egy választ az interjúra, ami nem mentegetőzik, hanem előre néz."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [önéletrajz, állásinterjú, kihagyás, GYES, újrakezdés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:36:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Az önéletrajzomban van egy hosszabb kihagyás, és nem tudom, hogyan magyarázzam el. Segíts.
+
+  Mettől meddig tartott a kihagyás, és mi volt az oka (annyit írj, amennyit szeretnél): [KIHAGYÁS]
+  Mit csináltam közben, ami a munkához kapcsolódhat (tanfolyam, önkéntesség, családi vállalkozás, saját projekt): [KÖZBEN]
+  Milyen állásra jelentkezem most: [ÁLLÁS]
+
+  Kérem:
+  1. Egy rövid, egysoros bejegyzést az önéletrajzba erre az időszakra, őszintén, mentegetőzés nélkül.
+  2. Ha a „közben” időszakban volt valami hasznos, mondd meg, hogyan érdemes feltüntetni.
+  3. Egy 30-60 másodperces választ az interjúra, arra a kérdésre, hogy „Mit csinált ebben az időszakban?”. Legyen benne: röviden az ok, mit tanultam vagy csináltam, és miért vagyok most készen.
+  4. Mondd meg, mit NEM kell elmondanom. Egészségügyi vagy családi részleteket senkinek nem kötelező megosztani.
+  5. Két-három gyakori kérdést, ami ebből következhet, és rövid választ rájuk.
+
+  Ne tanácsold, hogy elrejtsem vagy meghamisítsam a dátumokat. Bátorító, de reális hangon, tegezve írj.
+example_input:
+  - field: KIHAGYÁS
+    value: "Három év GYES és GYED, 2023 és 2026 között, két gyerekkel."
+  - field: KÖZBEN
+    value: "Elvégeztem egy online projektmenedzsment tanfolyamot, és az óvodai szülői munkaközösségben szerveztem a rendezvényeket."
+  - field: ÁLLÁS
+    value: "Projektkoordinátor egy közepes cégnél. Előtte öt évig irodavezető voltam."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **Az önéletrajzba**
+  *2023–2026: Szülési szabadság, GYES/GYED*
+  - Projektmenedzsment online tanfolyam (elvégezve: [év])
+  - Óvodai rendezvények szervezése a szülői munkaközösségben (költségvetés, önkéntesek koordinálása)
+
+  **Hogyan tüntesd fel a hasznosat?**
+  A tanfolyamot tedd a képzések közé is, a szervezést pedig a fenti sorba, konkrétumokkal: hány rendezvény, hány fő, mekkora költségvetés. Ezek egy projektkoordinátori állásnál valódi tapasztalatnak számítanak.
+
+  **Válasz az interjúra**
+  „2023 és 2026 között otthon voltam a két gyerekemmel. Közben elvégeztem egy projektmenedzsment tanfolyamot, mert az irodavezetői munkám során is ez a terület érdekelt a legjobban. Az óvodában a szülői munkaközösségben én szerveztem a rendezvényeket, ott a gyakorlatban is használtam, amit tanultam. A gyerekek most már közösségbe járnak, és nagyon várom, hogy újra teljes energiával dolgozzak, ezúttal projektkoordinátorként.”
+
+  **Amit nem kell elmondanod**
+  A családi beosztásotok, a gyerekek napirendje vagy a további családtervezés nem tartozik az interjúra. Ha ilyet kérdeznek, udvariasan visszaterelheted: „A munkavégzésem megszervezése megoldott.”
+
+  **Lehetséges kérdések**
+  - *Mennyire naprakész a tudása?* „A tanfolyamon a mai projektmenedzsment-eszközöket használtuk, és szívesen tanulok bele a cégnél használt rendszerekbe.”
+  - *Miért éppen projektkoordinátor?* „Irodavezetőként is sok projektet koordináltam, és a tanfolyam után biztos vagyok benne, hogy ebben szeretnék továbblépni.”
+why: |
+  A kihagyás miatt sokan mentegetőznek az interjún, vagy megpróbálják eltüntetni az önéletrajzból, és mindkettő rosszabb benyomást kelt, mint maga a kihagyás. A prompt egy rövid, őszinte sort ír, és a közben szerzett tapasztalatot konkrétan mutatja meg, mert egy szervezési feladat vagy tanfolyam valódi érv. Külön kimondja, mit nem kell elmondani, mert sokan túl sok személyes részletet osztanak meg.
+pitfalls:
+  - "A dátumokat soha ne hamisítsd meg. Egy háttérellenőrzésnél kiderül, és az sokkal rosszabb, mint a kihagyás."
+  - "Egészségügyi okból tartott kihagyásnál nem kötelező a diagnózist vagy a részleteket elmondanod. Elég annyi, hogy egészségügyi okból voltál távol, és most készen állsz."
+follow_ups:
+  - "Írd át a teljes önéletrajzomat projektkoordinátori állásra."
+  - "Írj motivációs levelet, amiben a kihagyást is röviden, pozitívan említem."
+core_fields: ["KIHAGYÁS", "ÁLLÁS"]

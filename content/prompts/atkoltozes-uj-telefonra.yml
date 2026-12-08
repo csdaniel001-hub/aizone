@@ -1,0 +1,66 @@
+title: "Átköltözés új telefonra: mit ments, mit vigyél át, mit ne felejts el"
+seo_title: "Új telefon beállítása: adatok átvitele a régiről"
+summary: "Új telefont kaptál? Személyre szabott sorrendet kapsz az átköltözéshez: fotók, chatek, bankos és kétlépcsős azonosítós appok, hogy semmi ne vesszen el."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [telefon, adatmentés, beállítás, ajándék, okostelefon]
+published: "2026-12-08"
+published_at: '2026-12-08T21:12:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Új telefonom lett, és szeretném úgy átköltöztetni a régiről, hogy semmi ne vesszen el. Készíts sorrendet.
+
+  A régi és az új telefon (gyártó, típus, Android vagy iPhone): [TELEFONOK]
+  Ami fontos rajta (fotók, WhatsApp vagy Messenger, bankos app, kétlépcsős azonosító, jegyzetek, zenék): [FONTOS]
+  Hogyan mentek most (felhő, számítógép, semmi): [MENTÉS]
+  Mennyire értek hozzá: [SZINT]
+
+  Kérem:
+  1. Egy sorrendet: mit csinálj még a régi telefonon (mentés, kijelentkezés), mit az átköltözés közben, és mit utána.
+  2. Külön figyelmeztess a kényes appokra: banki appok, kétlépcsős azonosító (hitelesítő app), ügyfélkapus vagy más hivatalos azonosítás. Ezeknél írd le, mire figyeljek, hogy ne zárjam ki magam.
+  3. Az üzenetküldő alkalmazásoknál (WhatsApp, Viber stb.) mondd meg, hogyan menthetők az üzenetek, és hogy Android és iPhone között ez bonyolultabb lehet.
+  4. Egy ellenőrzőlistát, mielőtt a régi telefont eladom vagy továbbadom (gyári visszaállítás, fiókok eltávolítása, SIM és memóriakártya).
+
+  A menüpontok nevét csak akkor írd le pontosan, ha biztos vagy benne, mert gyártónként és verziónként eltérnek. Egyébként írd le, mit keressek a beállításokban. Kezdőnek magyarázva, tegezve írj.
+example_input:
+  - field: TELEFONOK
+    value: "Régi: egy négyéves androidos Samsung. Új: iPhone."
+  - field: FONTOS
+    value: "Fotók, WhatsApp, a bankom appja, egy hitelesítő app a munkahelyi fiókhoz, és a névjegyek."
+  - field: MENTÉS
+    value: "A fotók a Google Fotókban vannak, mást nem mentek."
+  - field: SZINT
+    value: "Alapszinten, eddig mindig a boltban állították be."
+example_tool: Claude
+example_output: |
+  *A példa általános sorrendet ad. A pontos menüpontok gyártónként és verziónként eltérnek.*
+
+  **Még a régi telefonon**
+  1. *Névjegyek:* nézd meg a beállításokban, hogy a Google-fiókodba mentődnek-e. Ha igen, az iPhone-on a Google-fiók hozzáadásával átjönnek.
+  2. *Fotók:* a Google Fotókban már megvannak. Nézd meg, hogy a mentés naprakész-e, mielőtt bármit törölsz.
+  3. *Hitelesítő app:* **ezt csináld legelőször.** Nézd meg az appban, van-e fiókátviteli vagy mentési lehetőség. Ha nincs, a munkahelyi IT-tól kérj segítséget, mielőtt a régi telefont kikapcsolod. Ha ezt elrontod, kizárhatod magad a munkahelyi fiókodból.
+  4. *Bankos app:* általában az új telefonon újra be kell jelentkezni és aktiválni. Készítsd elő a banki azonosítókat, és tudd, hogyan érheted el a bankot, ha elakadsz.
+
+  **Átköltözés közben**
+  - Az iPhone első beállításakor az Apple felajánlhat egy átköltöztető alkalmazást Androidról. Ezzel a névjegyek, a fotók és sok más adat átjöhet.
+  - *WhatsApp:* Androidról iPhone-ra az üzenetek átvitele külön folyamat, nem a sima felhőmentéssel megy. Nézd meg a WhatsApp súgójában az aktuális módot, és csináld meg, mielőtt a régi telefonon kijelentkezel.
+
+  **Utána**
+  - Nyisd meg az összes fontos appot, és jelentkezz be.
+  - A régi telefont még egy-két hétig ne add el. Ha valami hiányzik, még elő tudod venni.
+
+  **Mielőtt eladod a régit**
+  - Jelentkezz ki a Google-fiókból és a többi fiókból.
+  - Állítsd vissza gyári beállításokra.
+  - Vedd ki a SIM-kártyát és a memóriakártyát, ha van.
+why: |
+  Egy telefoncserénél nem a fotók szoktak elveszni, hanem a hitelesítő appok, a banki aktiválás és az üzenetek, főleg Android és iPhone között. A prompt ezért ezeket külön kiemeli, és a sorrendet úgy állítja fel, hogy a kényes lépések a régi telefon kikapcsolása előtt történjenek. A menüpontok nevét szándékosan nem találja ki, mert azok gyártónként és verziónként eltérnek.
+pitfalls:
+  - "Jelszót, PIN-kódot vagy biztonsági kódot soha ne írj be a chatbe."
+  - "Az üzenetküldő alkalmazások átviteli módja időnként változik. Mindig az alkalmazás saját súgójában nézd meg az aktuális lépéseket."
+follow_ups:
+  - "Elakadtam a WhatsApp-átvitelnél. Ezt írja ki a telefon: …"
+  - "Hogyan állítsam be az új telefont, hogy automatikusan mentsen mindent?"
+core_fields: ["TELEFONOK", "FONTOS"]

@@ -1,0 +1,81 @@
+title: "Kaució visszakérése kiköltözéskor, vita nélkül"
+seo_title: "Kaució visszakérése albérletből: levél, ellenőrzőlista"
+summary: "Kiköltözés előtt ellenőrzőlistát kapsz arról, mit fotózz és mit javíts, utána pedig udvarias, de határozott levelet a kaució visszakéréséhez, határidővel."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [albérlet, kaució, kiköltözés, bérlés, levél]
+published: "2026-12-08"
+published_at: '2026-12-08T21:00:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Albérletből költözöm ki, és szeretném hiánytalanul visszakapni a kauciót. Segíts felkészülni és megírni a levelet.
+
+  A bérlet: mióta lakom ott, mennyi a kaució, mi van a szerződésben a kaucióról és az átadásról: [BÉRLET]
+  A lakás állapota: mi volt már beköltözéskor is hibás, mi romlott el közben, mit javítottam: [ÁLLAPOT]
+  A kiköltözés napja, és hogyan adjuk át a lakást: [ÁTADÁS]
+  Volt-e már vita a bérbeadóval: [ELŐZMÉNYEK]
+
+  Kérem:
+  1. Egy ellenőrzőlistát a kiköltözés előtti napokra: mit takaríts, mit javíts meg, mit fotózz le, és milyen dokumentumot (átadás-átvételi jegyzőkönyv, mérőóra-állások) készíts.
+  2. Mondd meg, mi számít általában rendeltetésszerű használatnak (ezért nem vonhatnak le), és mi a kár, amiért igen. Ha bizonytalan, írd, hogy a szerződés és a jogszabály dönt.
+  3. Írj egy levelet a bérbeadónak a kaució visszakéréséről: a kiköltözés dátuma, az átadás rendben volt, a bankszámlaszám helye, és egy határidő.
+  4. Írj egy második, határozottabb levelet arra az esetre, ha nem fizet vagy indokolatlanul levon.
+
+  Ez nem jogi tanácsadás, ezért ahol a pontos jogszabályi részlet számít, jelezd, hogy ellenőrizni kell. Udvariasan, tegezve vagy magázva, ahogy a bérbeadóval beszélek.
+example_input:
+  - field: BÉRLET
+    value: "Két éve lakom egy budapesti egyszobás lakásban, a kaució kéthavi bér, 360 000 forint. A szerződés szerint a kaució a kiköltözés után jár vissza, ha a lakás rendben van."
+  - field: ÁLLAPOT
+    value: "Beköltözéskor a fürdőszobai csempe sarka már le volt pattanva, erről van fotóm. Közben kiégett két villanykörte és elkopott a szőnyegpadló a kanapé előtt."
+  - field: ÁTADÁS
+    value: "December 31-én adom át, a bérbeadó személyesen jön. Magázzuk egymást."
+  - field: ELŐZMÉNYEK
+    value: "Nem volt vita, de egyszer szóvá tette, hogy a falon lyukak vannak a képektől."
+example_tool: Claude
+example_output: |
+  *A példa kitalált bérlettel készült. Ez nem jogi tanácsadás.*
+
+  **Ellenőrzőlista a kiköltözés előtt**
+  - Cseréld ki a két villanykörtét.
+  - Töltsd be a képek helyén lévő lyukakat glettel, és ha szükséges, fesd át foltszerűen.
+  - Alapos takarítás: konyha (sütő, hűtő belseje), fürdő, ablakok.
+  - Fotózz le minden helyiséget, dátummal, különösen a szőnyegpadlót és a fürdőszobai csempét. Tedd mellé a beköltözéskori fotót.
+  - Az átadáskor írjatok átadás-átvételi jegyzőkönyvet: a mérőóra-állásokkal, a kulcsok számával és a lakás állapotával. Mindketten írjátok alá.
+
+  **Rendeltetésszerű használat vagy kár?**
+  - A kopott szőnyegpadló két év után általában rendeltetésszerű használatnak számít, nem kárnak.
+  - A beköltözéskor már meglévő csempehiba nem a te felelősséged, ezt bizonyítja a fotód.
+  - A falon lévő lyukak határesetek. Ezért érdemes betömni őket. Hogy ez mennyiben levonható, azt a szerződés és a jogszabály dönti el.
+
+  **Levél a kaució visszakéréséről**
+
+  Tárgy: Kaució visszafizetése, [cím]
+
+  Tisztelt [Név]!
+
+  December 31-én átadtam a lakást, az átadás-átvételi jegyzőkönyvet mindketten aláírtuk. Ennek alapján kérem a 360 000 forintos kaució visszautalását a következő bankszámlára: [számlaszám], legkésőbb január 15-ig.
+
+  Köszönöm a két évet!
+
+  Üdvözlettel:
+  [Név]
+
+  **Ha nem fizet vagy levon**
+
+  Tisztelt [Név]!
+
+  A kaució visszautalását január 15-ig kértem, ez eddig nem történt meg. Az átadás-átvételi jegyzőkönyv szerint a lakást rendben adtam át, a szőnyegpadló kopása rendeltetésszerű használatból ered, a csempe sérülése pedig beköltözéskor is megvolt, erről fotóm van. Kérem, hogy a kauciót január 25-ig utalja vissza, vagy írásban indokolja, mire hivatkozva tartja vissza.
+
+  Üdvözlettel:
+  [Név]
+why: |
+  A kaucióvita leggyakrabban azért alakul ki, mert nincs bizonyíték: nincs beköltözéskori fotó, nincs átadás-átvételi jegyzőkönyv. A prompt ezért előbb ellenőrzőlistát ad, és csak utána levelet. Szétválasztja a rendeltetésszerű használatot és a kárt, mert a legtöbb levonásról szóló vita ezen múlik. A második, határozottabb levél előre megírva azért hasznos, mert vita esetén nem dühből kell fogalmazni.
+pitfalls:
+  - "Ez a prompt nem jogi tanácsadás. Ha a bérbeadó nem fizet, és nem tudtok megegyezni, kérj jogi segítséget."
+  - "A bankszámlaszámodat ne írd be a chatbe, a levélbe utólag írd be."
+follow_ups:
+  - "A bérbeadó 50 000 forintot le akar vonni a falfestésre. Hogyan válaszoljak?"
+  - "Készíts egy egyszerű átadás-átvételi jegyzőkönyv-sablont."
+core_fields: ["BÉRLET", "ÁLLAPOT"]

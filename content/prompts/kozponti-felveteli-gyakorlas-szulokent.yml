@@ -1,0 +1,68 @@
+title: "Központi felvételi gyakorlás otthon, szülőként: hibaelemzés és terv"
+seo_title: "Központi felvételi gyakorlás: hibaelemzés szülőknek"
+summary: "A gyereked megoldott egy próbafeladatsort, és a hibáiból kiderül, mi a minta: figyelmetlenség, hiányzó tudás vagy időhiány, és hogyan gyakoroljatok a vizsgáig."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [felvételi, középiskola, matek, magyar, szülőknek]
+published: "2026-12-08"
+published_at: '2026-12-08T21:15:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  A gyerekem a központi írásbeli felvételire készül, és megoldott egy próbafeladatsort. Segíts kielemezni a hibáit, és tervet készíteni a vizsgáig.
+
+  Melyik tárgy (matematika vagy magyar), és hányadikos a gyerek: [TÁRGY]
+  A feladatok, amiket rontott, röviden: a feladat, a helyes megoldás, és amit ő írt: [HIBÁK]
+  Mennyi idő alatt oldotta meg, és befejezte-e: [IDŐ]
+  Mennyi idő van a vizsgáig, és hetente mennyi gyakorlás fér bele: [IDŐKERET]
+
+  Kérem:
+  1. Minden hibánál mondd meg, valószínűleg miért rontotta el: figyelmetlenség, nem olvasta végig a feladatot, hiányzó tudás, rossz módszer vagy időhiány.
+  2. Foglald össze, mi a fő minta a hibákban, és melyik a legfontosabb, amin javítani lehet a hátralévő időben.
+  3. Egy heti gyakorlási tervet a vizsgáig, a hetente rendelkezésre álló idővel. Legyen benne ismétlés és teljes feladatsor időre is.
+  4. Mindegyik hibatípushoz egy-egy gyakorlófeladatot, ugyanolyan nehézséggel, megoldással együtt.
+  5. Néhány mondatot nekem, szülőként: hogyan segítsek úgy, hogy ne legyen belőle veszekedés.
+
+  A megoldásokat lépésenként írd le, ellenőrizd a számolást. Ha egy feladatnál nem vagy biztos a helyes megoldásban, szólj. Tegezve írj nekem.
+example_input:
+  - field: TÁRGY
+    value: "Matematika, 8. osztályos."
+  - field: HIBÁK
+    value: "1. Egy 4800 forintos cipő árát 25 százalékkal csökkentik. Mennyi lesz az új ár? Helyes: 3600 Ft. Ő ezt írta: 1200 Ft. 2. Egy téglalap kerülete 30 cm, az egyik oldala 9 cm. Mekkora a területe? Helyes: 54 cm². Ő ezt írta: 21 cm². 3. Az utolsó két feladatra nem maradt ideje."
+  - field: IDŐ
+    value: "A 45 percből az utolsó két feladat kimaradt."
+  - field: IDŐKERET
+    value: "Hat hét van hátra, hetente 3×45 perc fér bele."
+example_tool: Claude
+example_output: |
+  *A példa kitalált feladatokkal készült.*
+
+  **A hibák oka**
+  1. *Cipő:* 4800 × 0,25 = 1200, ezt írta. A csökkenés mértékét adta meg, nem az új árat. Ez a feladat végigolvasásának hibája: kiszámolta a jó számot, de nem a kérdésre válaszolt. Új ár: 4800 − 1200 = 3600 Ft.
+  2. *Téglalap:* a kerület 30 cm, tehát a két oldal összege 15 cm, a másik oldal 15 − 9 = 6 cm, a terület 9 × 6 = 54 cm². Ő valószínűleg 30 − 9 = 21-et számolt, és ezt írta területnek. Ez módszerhiba: a kerület és az oldalak kapcsolata nem világos neki.
+  3. *Időhiány:* a végén két feladat kimaradt.
+
+  **A fő minta**
+  A legtöbb pontot a végigolvasás és az idő viszi el, nem a tudás hiánya. Ezen hat hét alatt sokat lehet javítani.
+
+  **Heti terv (3×45 perc)**
+  - *1–2. hét:* két alkalom rövid, vegyes feladatok, mindegyiknél hangosan elmondja, mit kérdez a feladat. Egy alkalom kerület-terület gyakorlás.
+  - *3–4. hét:* két alkalom feladatsor-részletek időre (20 perc), egy alkalom a hibák átnézése.
+  - *5–6. hét:* hetente egy teljes feladatsor 45 percre, utána a hibák közös átnézése.
+
+  **Gyakorlófeladatok**
+  - *Végigolvasás:* Egy 2400 forintos könyv árát 20 százalékkal csökkentik. Mennyit kell fizetni? *Megoldás:* 2400 × 0,2 = 480, 2400 − 480 = 1920 Ft.
+  - *Kerület-terület:* Egy téglalap kerülete 24 cm, egyik oldala 7 cm. Mekkora a területe? *Megoldás:* a két oldal összege 12 cm, a másik oldal 5 cm, a terület 35 cm².
+
+  **Neked, szülőként**
+  Ne a hibákat számold vele, hanem azt, mennyit javult. A gyakorlás után kérdezd meg, melyik feladat ment a legjobban. Ha feszült, inkább rövidebb alkalom legyen, mint veszekedés.
+why: |
+  A felvételi előtti hetekben sok szülő több feladatsort old meg a gyerekkel, de nem nézi meg, miért születtek a hibák. A prompt a hibák okát keresi, mert a figyelmetlenségre, a hiányzó tudásra és az időhiányra mást kell gyakorolni. A tervet a hátralévő időhöz méri, és a szülőnek is ad néhány mondatot, mert a közös gyakorlás gyakran feszültséggel jár.
+pitfalls:
+  - "A chatbot is elronthat egy számolást. A megoldásokat ellenőrizd, vagy kérd meg, hogy mutassa meg a lépéseket."
+  - "A hivatalos feladatsorokat és a vizsga pontos időpontját az Oktatási Hivatal oldalán találod. A gyakorláshoz a korábbi évek eredeti feladatai a legjobbak."
+follow_ups:
+  - "Írj még öt hasonló szöveges feladatot, egyre nehezebben."
+  - "Itt a magyar feladatsor hibái. Elemezd ugyanígy."
+core_fields: ["TÁRGY", "HIBÁK"]

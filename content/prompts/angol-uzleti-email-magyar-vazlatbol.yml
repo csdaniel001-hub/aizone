@@ -1,0 +1,65 @@
+title: "Angol üzleti e-mail a magyar vázlatodból, természetes hangnemben"
+seo_title: "Angol üzleti e-mail magyar vázlatból: természetes levél"
+summary: "Magyarul leírod, mit akarsz mondani, és olyan angol e-mailt kapsz, ami nem tükörfordítás, hanem úgy szól, ahogy egy angolul dolgozó kolléga írná."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [angol, e-mail, üzleti levél, fordítás, munka]
+published: "2026-12-08"
+published_at: '2026-12-08T21:30:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Angol nyelvű e-mailt kell írnom, de magyarul tudom jól megfogalmazni. Írd meg angolul úgy, hogy természetesen hangozzon, ne tükörfordításnak.
+
+  Amit mondani akarok, magyarul: [VÁZLAT]
+  Kinek írok (ügyfél, külföldi kolléga, beszállító, vezető), és mennyire ismerjük egymást: [CÍMZETT]
+  Az angoltudásom szintje: [SZINT]
+
+  Kérem:
+  1. Az angol e-mailt tárgysorral, a címzetthez illő udvariassági szinttel. Ne legyen túl merev, de túl laza se.
+  2. Ahol a magyar mondat szó szerint fordítva furcsa lenne angolul, ott fogalmazd át, és a végén mutass 3-4 ilyen helyet: mit írtam volna szó szerint, és miért jobb a te változatod.
+  3. Ha a vázlatomban van olyan, ami angol üzleti környezetben nyersnek vagy udvariatlannak hathat (például egy közvetlen kritika), szólj, és javasolj finomabb megfogalmazást.
+  4. Egy rövid magyar összefoglalót arról, mit írtál, hogy biztos legyek benne, hogy azt mondja, amit akarok.
+
+  Ne tegyél hozzá új információt. A szinthez igazodj: ha én kezdő vagyok, ne használj olyan fordulatot, amit nem tudnék megmagyarázni, ha rákérdeznek.
+example_input:
+  - field: VÁZLAT
+    value: "Köszönöm az ajánlatot. Sajnos az ár magasabb, mint amire számítottunk, a keretünk 8000 euró. Tudnának kedvezményt adni, vagy kisebb csomagot ajánlani? A döntést jövő péntekig meg kell hoznunk."
+  - field: CÍMZETT
+    value: "Egy holland beszállító, akivel még nem dolgoztunk, de egyszer már beszéltünk telefonon."
+  - field: SZINT
+    value: "Középfok, írásban megy, de nem tudom, mennyire udvarias, amit írok."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **Subject:** Your proposal: budget and next steps
+
+  Dear [Name],
+
+  Thank you for your proposal and for taking the time to speak with us last week.
+
+  Having reviewed it, we found that the price is above what we had planned for. Our budget for this project is €8,000. Would you be able to offer a discount, or suggest a smaller package that fits within this range?
+
+  We need to make a decision by next Friday, so we would appreciate hearing from you before then.
+
+  Kind regards,
+  [Name]
+
+  **Ahol nem szó szerint fordítottam**
+  - *„Sajnos az ár magasabb, mint amire számítottunk”* → szó szerint „Unfortunately the price is higher than we expected”. Ez nem hibás, de kicsit csalódottnak hat. A „the price is above what we had planned for” semlegesebb, és tárgyalásnál jobb.
+  - *„Tudnának kedvezményt adni?”* → „Can you give a discount?” helyett a „Would you be able to offer…” udvariasabb, egy új partnernek ez illik.
+  - *„A döntést péntekig meg kell hoznunk”* → hozzátettem, hogy „so we would appreciate hearing from you before then”, mert angolul a határidő mellé szokás udvariasan odatenni, mit kérünk.
+
+  **Magyarul, ellenőrzésre**
+  Megköszönöd az ajánlatot és a telefont, jelzed, hogy az ár a tervezett felett van, a keret 8000 euró, kedvezményt vagy kisebb csomagot kérsz, és péntekig választ vársz.
+why: |
+  A magyar vázlatból szó szerint fordított angol e-mail ritkán hibás, de gyakran nyers vagy túl merev, és egy új üzleti partner ezt észreveszi. A prompt ezért nem fordít, hanem újrafogalmaz, és megmutatja, hol és miért tért el a szó szerinti változattól, így tanulsz is belőle. A magyar összefoglaló a végén biztonsági háló: ellenőrizheted, hogy a levél tényleg azt mondja-e, amit akartál.
+pitfalls:
+  - "Árakat, szerződéses feltételeket és határidőket mindig ellenőrizd a kész angol szövegben."
+  - "Ha a levél jogi vagy szerződéses kötelezettséget tartalmaz, kérj szakértői átnézést. Ez a prompt nem jogi tanácsadás."
+follow_ups:
+  - "A beszállító 7500 eurót ajánlott, de a szállítás külön van. Írj választ."
+  - "Írd meg ugyanezt egy kicsit közvetlenebb hangnemben, egy régi partnernek."
+core_fields: ["VÁZLAT", "CÍMZETT"]

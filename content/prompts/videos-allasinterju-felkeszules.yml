@@ -1,0 +1,81 @@
+title: "Videós állásinterjú: technika, háttér, és a kérdések, amik online másképp mennek"
+seo_title: "Videós állásinterjú felkészülés: ellenőrzőlista, tippek"
+summary: "Az online interjú előtt végigveszi a technikát, a hátteret és a fényt, és felkészít arra, hogyan válaszolj kamerába úgy, hogy ne a jegyzetedet olvasd."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [állásinterjú, online interjú, videóhívás, felkészülés]
+published: "2026-12-08"
+published_at: '2026-12-08T21:33:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Online, videós állásinterjúm lesz, és szeretnék felkészülni rá. Segíts.
+
+  Az állás és a cég röviden: [ÁLLÁS]
+  Milyen platformon lesz (Teams, Zoom, Google Meet, ha tudom), és hány ember interjúztat: [PLATFORM]
+  Hol leszek közben (otthon, iroda, mekkora a hely), milyen eszközzel (laptop, telefon): [KÖRÜLMÉNYEK]
+  Mi szokott gondot okozni nekem interjún (izgulás, hosszú válaszok, csend): [GYENGESÉG]
+
+  Kérem:
+  1. Egy technikai ellenőrzőlistát az előző napra és a kezdés előtti 15 percre: internet, hang, kamera, értesítések, töltő, a link és a tartalék megoldás, ha megszakad.
+  2. Tanácsot a háttérre, a fényre és a kamera magasságára, egyszerűen.
+  3. Mire figyeljek online másképp, mint személyesen: szemkontaktus a kamerával, rövidebb válaszok, a késleltetés miatti egymásba beszélés, jegyzetek használata.
+  4. A gyengeségemhez 2-3 konkrét gyakorlatot.
+  5. Három jó kérdést, amit az interjú végén feltehetek, az állás alapján.
+  6. Mit mondjak, ha megszakad a kapcsolat vagy nem hallok valamit.
+
+  Tegezve, gyakorlatiasan írj. A platformok menüpontjait csak általánosan említsd, mert változnak.
+example_input:
+  - field: ÁLLÁS
+    value: "Ügyfélkapcsolati munkatárs egy budapesti szoftvercégnél."
+  - field: PLATFORM
+    value: "Teams, két ember interjúztat."
+  - field: KÖRÜLMÉNYEK
+    value: "Otthon, egy kis albérletben, laptoppal. A hátam mögött az ágy van."
+  - field: GYENGESÉG
+    value: "Izgulok, és túl hosszan válaszolok."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **Előző nap**
+  - Próbálj ki egy hívást valakivel ugyanazon a platformon: hang, kamera, a neved megjelenése.
+  - Frissítsd a laptopot és a Teamst, nehogy az interjú előtt induljon el egy frissítés.
+  - Mentsd el a linket és a toborzó telefonszámát.
+
+  **15 perccel előtte**
+  - Zárd be a többi programot, kapcsold ki az értesítéseket.
+  - Laptop a töltőn, egy pohár víz kéznél.
+  - Lépj be 3-5 perccel korábban.
+
+  **Háttér, fény, kamera**
+  - Az ágyat ne lássák: fordítsd el az asztalt, vagy használj enyhe háttérelmosást.
+  - A fény elölről jöjjön (ablak vagy lámpa előtted), ne a hátad mögül.
+  - A kamera szemmagasságban legyen: tegyél a laptop alá pár könyvet.
+
+  **Online másképp**
+  - A szemkontaktus a kamerával megy, nem a képernyőn lévő arcokkal. Válaszolás közben nézz a kamerába.
+  - A válaszaid legyenek rövidebbek, mint személyesen, 1-2 perc. A késleltetés miatt várj egy pillanatot, mielőtt megszólalsz.
+  - A jegyzetedet tedd a kamera közelébe, csak kulcsszavakkal. Ne olvass fel.
+
+  **Gyakorlatok**
+  - *Hosszú válaszok:* vedd fel magad telefonnal, ahogy három gyakori kérdésre válaszolsz, és mérd az időt. Ami két percnél hosszabb, azt rövidítsd.
+  - *Izgulás:* a kezdés előtt tíz perccel mondd el hangosan a bemutatkozásodat.
+
+  **Kérdések a végén**
+  1. Hogyan néz ki egy átlagos hét ebben a szerepben?
+  2. Mi alapján mondanák, hogy az első három hónapom jól sikerült?
+  3. Milyen ügyféltípusokkal dolgoznék a legtöbbet?
+
+  **Ha megszakad**
+  „Elnézést, megszakadt a kapcsolat. Elmondaná még egyszer az utolsó kérdést?” Ha nem tudsz visszacsatlakozni, hívd fel a toborzót.
+why: |
+  A videós interjúkon sokan a szakmai kérdésekre készülnek, és a technika vagy a háttér miatt kezdenek bizonytalanul. A prompt ezért ellenőrzőlistával indít, és külön foglalkozik azzal, mi megy online másképp, mint személyesen: a kamerába nézés, a rövidebb válaszok és a késleltetés. A gyengeségre adott gyakorlatok konkrétak, mert az „izgulj kevesebbet” tanács nem segít.
+pitfalls:
+  - "Ha munkahelyi gépről interjúzol, nézd meg, van-e rajta olyan, amit nem szeretnél, hogy lássanak (megosztott képernyő, értesítések)."
+  - "A háttérelmosás néha furcsán vágja ki a hajat vagy a kezet. Próbáld ki előre."
+follow_ups:
+  - "Kérdezz tőlem három gyakori ügyfélkapcsolati interjúkérdést, és értékeld a válaszaimat."
+  - "Írj egy egyperces bemutatkozást az önéletrajzom alapján."
+core_fields: ["ÁLLÁS", "KÖRÜLMÉNYEK"]

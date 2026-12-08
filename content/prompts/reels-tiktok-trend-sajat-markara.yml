@@ -1,0 +1,68 @@
+title: "Reels- és TikTok-trend a saját márkádra, kínos másolás nélkül"
+seo_title: "TikTok és Reels trend márkának: forgatókönyv ötletből"
+summary: "Leírod a trendet, és kiderül, illik-e a márkádhoz. Ha igen, saját videó lesz belőle forgatókönyvvel, felirattal és figyelmeztetéssel a zenehasználatról."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [TikTok, Reels, rövid videó, trend, közösségi média]
+published: "2026-12-08"
+published_at: '2026-12-08T21:51:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Láttam egy trendet TikTokon vagy Instagramon, és azon gondolkodom, hogy a márkámmal is megcsinálnám. Segíts eldönteni, és ha jó, megtervezni.
+
+  A trend leírása (mi történik benne, milyen formátum, hang vagy zene, milyen poén): [TREND]
+  A márkám, és kiknek szól: [MÁRKA]
+  A hangnem, ami illik hozzánk (vicces, szakmai, közvetlen): [HANGNEM]
+  Ki fog szerepelni, és mivel forgatunk: [LEHETŐSÉGEK]
+
+  Kérem:
+  1. Őszintén mondd meg, illik-e a trend a márkához, és miért. Ha nem, mondd ki, és javasolj egy közeli, jobban illő ötletet.
+  2. Ha illik: három saját változatot, amelyik a trend lényegét megtartja, de a mi termékünkről vagy életünkről szól.
+  3. A legjobbhoz rövid forgatókönyvet: jelenetek másodpercre, mit mondunk vagy mi a felirat, és az első két másodperc, ami megállítja a görgetést.
+  4. Leírást és 3-5 hashtaget.
+  5. Figyelmeztess, ha a trend zenéjét üzleti fiókon nem lehet szabadon használni, és mondd meg, mi a megoldás.
+
+  Ne ígérj megtekintésszámot. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: TREND
+    value: "Az emberek megmutatják, mit képzel a vevő a munkájukról, és mi a valóság. Két rövid jelenet egymás után, egy ismert, felkapott zenére."
+  - field: MÁRKA
+    value: "Kis családi pékség Debrecenben, Instagramon és TikTokon is jelen vagyunk, főleg helyi vásárlók követnek."
+  - field: HANGNEM
+    value: "Közvetlen, kicsit vicces."
+  - field: LEHETŐSÉGEK
+    value: "A tulajdonos és egy pék szerepelne, telefonnal forgatunk."
+example_tool: Claude
+example_output: |
+  *A példa kitalált pékséggel készült.*
+
+  **Illik-e?**
+  Igen, nagyon jól. Egy pékségnél a „mit gondolnak, és mi a valóság” azonnal érthető, és a hajnali munka valódi, szimpatikus történet.
+
+  **Három változat**
+  1. *„Amit gondolnak: reggel 7-kor kinyitunk. A valóság: hajnali 3-kor már dagasztunk.”*
+  2. *„Amit gondolnak: egy kifli 2 perc. A valóság: a tészta 12 órát pihen.”*
+  3. *„Amit gondolnak: a pék egész nap kenyeret eszik. A valóság: egész nap kenyeret eszik.”* (A poén az, hogy itt nincs különbség.)
+
+  **Forgatókönyv (az 1. változat, kb. 10 mp)**
+  - *0–2 mp:* felirat: „Mit gondolnak, mikor kezdünk?” A tulajdonos kinyitja a boltot, napfény, kávé.
+  - *2–4 mp:* felirat: „7:00 ☀️”
+  - *4–9 mp:* sötét pékség, a pék dagaszt, a falon az óra: 3:00. Felirat: „A valóság:”
+  - *9–10 mp:* a pék a kamerába mosolyog, liszt az arcán.
+
+  **Leírás**
+  Hajnali 3-kor már itt vagyunk, hogy 7-re friss legyen a kiflid. 🥐 #debrecen #pekseg #frisspekaru #kezmuves
+
+  **Zene**
+  Üzleti fiókon a felkapott, ismert zenék sokszor nem használhatók szabadon. Az app saját, kereskedelmi célra engedélyezett zenetárából válassz, vagy használj eredeti hangot (például a dagasztás hangját).
+why: |
+  A márkák egy része minden trendre ráugrik, ami kínos, más része egyikre sem, mert nem tudja, illik-e hozzá. A prompt előbb őszintén eldönti, illik-e a trend, és ha nem, mást javasol. Ha illik, saját változatokat kér, mert a trend formátumát érdemes átvenni, nem a tartalmát. A zenére vonatkozó figyelmeztetés azért fontos, mert üzleti fiókon a felkapott zenék használata gyakran korlátozott.
+pitfalls:
+  - "A platformok zenehasználati szabályai üzleti fiókra eltérnek a személyestől, és változnak. Posztolás előtt nézd meg az app aktuális szabályait."
+  - "Ha alkalmazottak szerepelnek a videóban, kérd a hozzájárulásukat."
+follow_ups:
+  - "Írj még öt ötletet ugyanebből a trendből, más termékekkel."
+  - "Írj forgatókönyvet a 3. változathoz is."
+core_fields: ["TREND", "MÁRKA"]

@@ -1,0 +1,75 @@
+title: "Kampány a csendes januárra: amikor az ünnepek után senki nem vásárol"
+seo_title: "Januári kampány kisvállalkozásnak: forgalom ünnep után"
+summary: "Az ünnepek utáni csendes hetekre kapsz egy kampánytervet, ami nem csak leárazás: a januári élethelyzetekre épít, és a decemberi vásárlókat is visszahozza."
+category: marketing
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [marketing, január, kampány, kisvállalkozás, akció]
+published: "2026-12-08"
+published_at: '2026-12-08T21:54:00'
+updated: "2026-12-08"
+tested: []
+prompt: |
+  Az ünnepek után januárban mindig visszaesik a forgalmunk. Segíts egy kampányt kitalálni erre az időszakra.
+
+  A vállalkozás, a termékek vagy szolgáltatások, és kiknek szólnak: [VÁLLALKOZÁS]
+  Hogyan szokott alakulni a január nálunk, és mi fogyott decemberben: [ADATOK]
+  Mire van keretünk (pénz, idő, csatornák: hírlevél, közösségi média, helyi hirdetés): [KERET]
+  Amit nem szeretnénk (például nagy leárazás, ami rontja az árazásunkat): [KORLÁTOK]
+
+  Kérem:
+  1. Három kampányötletet a januári élethelyzetekre építve (újév, fogadalmak, ajándékutalvány beváltása, rendrakás, téli szürkeség), mindegyikhez egy mondatot arról, miért szólna a vásárlóinknak.
+  2. Jelöld, melyikhez nem kell leárazás, és melyikhez kell.
+  3. A legjobbhoz egy háromhetes tervet: mikor mit posztolunk, mikor megy hírlevél, mi az ajánlat.
+  4. Egy hírlevél tárgysort és szövegvázlatot, és két posztszöveget.
+  5. Hogyan szólítsuk meg újra a decemberi vásárlókat, akik ajándékba vásároltak nálunk.
+  6. Mit mérjünk, hogy jövőre tudjuk, mi működött.
+
+  Ne ígérj számokat. Ha a kampány árengedményt tartalmaz, figyelmeztess a jogszabályi feltételekre (például az árcsökkentés feltüntetésére), de a részletes jogi szabályt ne te állapítsd meg. Tegezve, gyakorlatiasan írj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kis budapesti gyertya- és lakásillatbolt, webshoppal is. A vásárlóink 25-45 éves nők."
+  - field: ADATOK
+    value: "Decemberben a forgalom háromszorosa a szokásosnak, főleg ajándékcsomagok. Januárban a felére esik vissza."
+  - field: KERET
+    value: "Hírlevél (2500 feliratkozó), Instagram, kevés pénz hirdetésre."
+  - field: KORLÁTOK
+    value: "Nem szeretnénk 30-40 százalékos leárazást, mert akkor senki nem vesz teljes áron."
+example_tool: Claude
+example_output: |
+  *A példa kitalált bolttal készült.*
+
+  **Három ötlet**
+  1. **„Most magadnak”:** aki decemberben másoknak vett ajándékot, januárban magának választ. *Leárazás nélkül*, egy kis ajándékkal (például mécses) egy bizonyos összeg felett.
+  2. **Téli szürkeség ellen:** „Egy hét, egy illat” sorozat, minden héten egy hangulat (erdő, citrus, vanília). *Leárazás nélkül.*
+  3. **Ajándékba kapott gyertya újratöltése:** aki kiégette az ajándékba kapott gyertyát, kedvezményesen vehet utántöltőt. *Kis kedvezménnyel*, csak az utántöltőkre.
+
+  **A legjobb: „Most magadnak” (3 hét)**
+  - *1. hét:* hírlevél a decemberi vásárlóknak: „Másoknak már adtál. Most te jössz.” Két Instagram-poszt az új téli illatokról.
+  - *2. hét:* sztorik: a bolt mindennapjai, hogyan készül egy gyertya. Egy poszt az ajándékról.
+  - *3. hét:* emlékeztető hírlevél, „még egy hétig”.
+
+  **Hírlevél**
+  *Tárgy:* Decemberben másoknak választottál. Most magadnak?
+  Szöveg: rövid köszönet a decemberi vásárlásért, a januári téli illatok, és hogy 8000 forint felett ajándék mécsest küldünk.
+
+  **Posztok**
+  - „Januárban is jár egy jó illat. 🕯️ Az új téli kollekciónk most érkezett.”
+  - „Te kinek vettél decemberben gyertyát? És magadnak?”
+
+  **A decemberi vásárlók**
+  A hírlevél első köre csak nekik menjen, személyesebb hangon: köszönd meg, hogy tőletek vásároltak ajándékot.
+
+  **Mérés**
+  Hány decemberi vásárló vásárolt újra januárban, és melyik hírlevél hozta a legtöbb vásárlást.
+
+  *Ha mégis kedvezményt adtok, nézzetek utána, milyen szabályok vonatkoznak az árcsökkentés feltüntetésére.*
+why: |
+  A január a kiskereskedelem egyik leggyengébb hónapja, és a legtöbb vállalkozás leárazással reagál, ami rontja a teljes árú eladásokat. A prompt a januári élethelyzetekből indul ki, és külön jelöli, melyik ötlethez nem kell kedvezmény. A decemberi vásárlók újbóli megszólítása a legolcsóbb lépés, mert ők már ismerik a boltot. A mérés azért került a végére, mert a következő januárban ez lesz a legértékesebb adat.
+pitfalls:
+  - "Az árengedmények feltüntetésére jogszabályi szabályok vonatkoznak. Ha leárazol, nézz utána, vagy kérdezz szakértőt, ez a prompt nem jogi tanácsadás."
+  - "Hírlevelet csak azoknak küldj, akik ehhez hozzájárultak. A vásárlás önmagában nem jelent feliratkozást."
+follow_ups:
+  - "Írd meg a teljes hírlevelet a decemberi vásárlóknak."
+  - "Készíts négy hétre Instagram-tartalomnaptárt a téli illatokhoz."
+core_fields: ["VÁLLALKOZÁS", "ADATOK"]
