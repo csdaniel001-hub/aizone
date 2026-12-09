@@ -1,5 +1,5 @@
 document.documentElement.setAttribute('data-theme', 'light');
-/* AIZone front end. No dependencies, no network requests. */
+/* AIZone front end. No dependencies. Egyetlen hálózati kérés: a saját promptlista (/assets/prompt-index.json), amit a böngésző gyorsítótáraz. */
 (function () {
   'use strict';
   const $ = (s, r) => (r || document).querySelector(s);
@@ -26,7 +26,19 @@ document.documentElement.setAttribute('data-theme', 'light');
 
   /* ---------- small helpers shared by the features below ---------- */
   const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let INDEX = []; try { INDEX = JSON.parse($('#prompt-index').textContent); } catch (e) { /* no index on this page */ }
+  // A promptlista külön fájlban van, hogy ne kelljen minden oldalba beágyazni (kisebb oldalak, és egy új prompt nem változtat meg minden oldalt).
+  // Ha egy oldalon mégis van beágyazott lista (például az offline előnézetben), azt használja.
+  let INDEX = [];
+  const INDEX_READY = (() => {
+    const el = $('#prompt-index');
+    if (el) { try { INDEX = JSON.parse(el.textContent); } catch (e) { /* hibás beágyazott lista */ } return Promise.resolve(INDEX); }
+    return fetch('/assets/prompt-index.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((a) => { INDEX = Array.isArray(a) ? a : []; return INDEX; })
+      .catch(() => INDEX);
+  })();
+  window.aizIndex = INDEX_READY;
+  INDEX_READY.then((a) => { if (a.length) $$('[data-prompt-count]').forEach((b) => { b.textContent = a.length; }); });
   const openIn = (a, getText) => a.addEventListener('click', () => {
     const pattern = a.dataset.open, text = getText();
     if (pattern.includes('{q}') && encodeURIComponent(text).length < 6000) { a.href = pattern.replace('{q}', encodeURIComponent(text)); return; }
@@ -158,7 +170,7 @@ document.documentElement.setAttribute('data-theme', 'light');
     list.innerHTML = items.map((p) => `<li><a href="${esc(p.u)}"><span class="rail-thumb">[ ]</span><span><strong>${esc(p.t)}</strong><em>${esc(p.c)}</em></span></a></li>`).join('');
   };
   const seen = (id) => { const r = store.get('aik_recent', []).filter((x) => x !== id); r.unshift(id); store.set('aik_recent', r.slice(0, 8)); paintRecent(); };
-  paintRecent();
+  INDEX_READY.then(paintRecent);
   window.aikSeen = seen;
 
   /* ---------- prompt builder ---------- */
@@ -455,7 +467,7 @@ document.documentElement.setAttribute('data-theme', 'light');
     let f = favs(); f = f.includes(b.dataset.fav) ? f.filter((x) => x !== b.dataset.fav) : f.concat(b.dataset.fav);
     store.set('aik_favs', f); paintFavs(); document.dispatchEvent(new Event('aik:favs'));
   });
-  paintFavs();
+  paintFavs(); INDEX_READY.then(paintFavs);
 
   /* ---------- before/after comparison slider in guides ---------- */
   document.addEventListener('input', (e) => { if (e.target.matches('[data-cmp]')) e.target.closest('.g-cmp').style.setProperty('--p', e.target.value + '%'); });
@@ -760,20 +772,21 @@ document.addEventListener('click', (e) => {
 // Home: the "prompt of the day" changes every day, the same for every visitor on a given date.
 (() => {
   const card = document.querySelector('[data-today]'); if (!card) return;
-  let idx = []; try { idx = JSON.parse(document.getElementById('prompt-index').textContent); } catch (e) { return; }
-  if (!idx.length) return;
-  const d = new Date(), day = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
-  const p = idx[(day * 37) % idx.length]; if (!p) return;
-  card.setAttribute('href', p.u);
-  card.querySelector('[data-today-title]').textContent = p.t;
-  card.querySelector('[data-today-cat]').textContent = p.c;
+  (window.aizIndex || Promise.resolve([])).then((idx) => {
+    if (!idx.length) return;
+    const d = new Date(), day = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+    const p = idx[(day * 37) % idx.length]; if (!p) return;
+    card.setAttribute('href', p.u);
+    card.querySelector('[data-today-title]').textContent = p.t;
+    card.querySelector('[data-today-cat]').textContent = p.c;
+  });
 })();
 
 // Home hero field: live search over the prompt index, with example tasks typed into the placeholder.
 (() => {
   const form = document.querySelector('[data-ask]'); if (!form) return;
   const input = form.q, drop = form.querySelector('[data-ask-drop]');
-  let idx = []; try { idx = JSON.parse(document.getElementById('prompt-index').textContent); } catch (e) { /* no index */ }
+  let idx = []; (window.aizIndex || Promise.resolve([])).then((a) => { idx = a; if (document.activeElement === input && input.value) show(); });
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const qWords = (t) => fold(String(t || '')).replace(/[^\p{L}\p{N}\s]+/gu, ' ').split(/\s+/).filter(Boolean);
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

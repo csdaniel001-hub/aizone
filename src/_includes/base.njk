@@ -54,7 +54,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
       <ul class="side-nav">
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
         {% for h in hubs %}<li><a class="side-hub{% if h.featured %} side-hub--feat{% endif %}" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
-        <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge">{{ library.prompts.length }}</span></a></li>
+        <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge" data-prompt-count>{{ (library.prompts.length / 100) | round(0, "floor") * 100 }}+</span></a></li>
         {% set inLocalAi = page.url == '/utmutatok/lokalis-ai/' or (g and g.area and g.area.url == '/utmutatok/lokalis-ai/') %}
         <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url and not inLocalAi %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
         <li><a class="side-sub" href="/utmutatok/lokalis-ai/"{% if inLocalAi %} aria-current="page"{% endif %}>{{ ui.icon('terminal') }}Lokális AI</a></li>
@@ -169,7 +169,6 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   </aside>
 </div>
 <div class="scrim" data-menu-close hidden></div>
-<script type="application/json" id="prompt-index">{{ library.promptIndex | jsonScript | safe }}</script>
 {% if site.consent_banner %}
 <div class="consent" data-consent-box hidden role="dialog" aria-label="Sütik és látogatottságmérés">
   <p>Szeretnénk mérni, mely oldalakat használják a látogatók (Google Analytics). Ehhez a hozzájárulásod kell; nélküle is minden funkció működik. Hirdetési sütit nem használunk. A kedvenceidet és a jegyzeteidet csak a böngésződ tárolja. <a href="/adatvedelem/">Részletek</a></p>
