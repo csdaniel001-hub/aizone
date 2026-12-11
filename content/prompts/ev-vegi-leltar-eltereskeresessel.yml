@@ -1,0 +1,87 @@
+title: "Év végi leltár Excelben: a számolt és a nyilvántartott készlet összevetése"
+seo_title: "Leltár Excelben: eltérések keresése képletekkel"
+summary: "A nyilvántartás és a leltárkor megszámolt készlet két listájából olyan táblázat lesz, amely megmutatja az eltéréseket, azok értékét és a kimaradt tételeket."
+category: excel
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [leltár, készlet, Excel, XKERES, kisbolt, év vége]
+published: "2026-12-11"
+published_at: '2026-12-11T17:32:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Év végi leltárt csinálok. Van egy nyilvántartásom és egy lista arról, amit ténylegesen megszámoltunk. Segíts összevetni őket Excelben.
+
+  A nyilvántartás oszlopai és néhány minta sor: [NYILVÁNTARTÁS]
+  A számlálás oszlopai és néhány minta sor: [SZÁMLÁLÁS]
+  Milyen Excelt használok (magyar vagy angol, melyik verzió): [EXCEL]
+  Mit szeretnék a végén látni: [CÉL]
+
+  Kérem:
+  1. Mondd meg, hogyan alakítsam a két listát táblázattá (Ctrl+T), és milyen nevet adjak nekik.
+  2. Képletet a számolt mennyiség behúzására a nyilvántartás mellé, úgy, hogy ha egy tételt nem számoltak meg, az látszódjon, ne hibaüzenet legyen.
+  3. Képletet az eltérésre darabban és forintban.
+  4. Képletet, amely a számlálásban megjelöli azokat a tételeket, amelyek nincsenek a nyilvántartásban.
+  5. Egy rövid összesítést: hány tétel egyezik, hány tér el, mennyi a hiány és a többlet értéke.
+  6. A minta soraimon számold ki, mit kell látnom, hogy ellenőrizni tudjam a képleteket.
+
+  A képleteket a megadott Excel-nyelven írd, a magyar Excelben pontosvesszővel. A mintán kívül ne találj ki adatot.
+example_input:
+  - field: NYILVÁNTARTÁS
+    value: "Cikkszám, Megnevezés, Nyilvántartott, Egységár. B-101, Belső gumi 28\", 40, 1890. B-102, Fékbetét V, 25, 2490. B-103, Lánc 8s, 12, 6990. B-104, Nyereg, 6, 12900."
+  - field: SZÁMLÁLÁS
+    value: "Cikkszám, Számolt. B-101, 37. B-102, 25. B-104, 7. B-110, 3."
+  - field: EXCEL
+    value: "Magyar Microsoft 365"
+  - field: CÉL
+    value: "Lássam, mi hiányzik, mi a többlet, és mennyi pénz a különbség összesen."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kerékpárbolt adataival készült.*
+
+  **1. Táblázatok**
+  Jelöld ki a nyilvántartást, Ctrl+T, majd a Táblázattervezés fülön a neve legyen `Nyilvantartas`. A számlálásé `Szamlalas`.
+
+  **2. Számolt mennyiség (új oszlop a Nyilvantartas táblában: Számolt)**
+  ```
+  =XKERES([@Cikkszám];Szamlalas[Cikkszám];Szamlalas[Számolt];"nincs számolva")
+  ```
+
+  **3. Eltérés (darab) és Eltérés (Ft)**
+  ```
+  =HA(ESZÁM([@Számolt]);[@Számolt]-[@Nyilvántartott];"")
+  =HA(ESZÁM([@[Eltérés (db)]]);[@[Eltérés (db)]]*[@Egységár];"")
+  ```
+
+  **4. Nem nyilvántartott tétel (új oszlop a Szamlalas táblában)**
+  ```
+  =HA(DARABTELI(Nyilvantartas[Cikkszám];[@Cikkszám])=0;"nincs a nyilvántartásban";"")
+  ```
+
+  **5. Összesítés**
+  ```
+  Eltérő tételek:  =DARABTELI(Nyilvantartas[Eltérés (db)];"<>0")-DARABÜRES(Nyilvantartas[Eltérés (db)])
+  Hiány értéke:    =SZUMHA(Nyilvantartas[Eltérés (Ft)];"<0")
+  Többlet értéke:  =SZUMHA(Nyilvantartas[Eltérés (Ft)];">0")
+  ```
+
+  **6. Amit a mintán látnod kell**
+  | Cikkszám | Nyilvántartott | Számolt | Eltérés (db) | Eltérés (Ft) |
+  |---|---|---|---|---|
+  | B-101 | 40 | 37 | -3 | -5 670 |
+  | B-102 | 25 | 25 | 0 | 0 |
+  | B-103 | 12 | nincs számolva | | |
+  | B-104 | 6 | 7 | 1 | 12 900 |
+
+  - Hiány: -5 670 Ft, többlet: 12 900 Ft.
+  - A B-103-as láncot nem számolták meg: ezt újra kell számolni, mielőtt hiánynak veszed.
+  - A B-110 a számlálásban szerepel, de a nyilvántartásban nem: vagy elírták a cikkszámot, vagy kimaradt a felvétele.
+why: |
+  Az összevetés kézzel lassú, és a legfontosabb hibák pont a két lista széleinél bújnak meg: a meg nem számolt tétel nem nulla darab, és a nyilvántartásból hiányzó tétel nem többlet. A prompt ezt a két esetet külön jelölteti, így nem írsz le hiánynak valamit, amit csak elfelejtettek megszámolni. A minta sorainak kiszámolt eredményével a képletet még az éles adatok előtt ellenőrizni tudod.
+pitfalls:
+  - "Ha a cikkszámokban szóköz vagy eltérő írásmód van (B-101 és B101), az XKERES nem találja meg őket. Előbb egységesítsd az írásmódot."
+  - "A leltári eltérés könyvelése és adózása nem Excel-kérdés. A végleges számokat egyeztesd a könyvelőddel, ez a prompt nem pénzügyi vagy adótanácsadás."
+follow_ups:
+  - "Rendezd az eltéréseket forintérték szerint, a legnagyobb hiány legyen elöl."
+  - "Készíts feltételes formázást, hogy a hiány piros, a többlet zöld legyen."
+core_fields: ["NYILVÁNTARTÁS", "SZÁMLÁLÁS", "EXCEL"]

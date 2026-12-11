@@ -1,0 +1,80 @@
+title: "Új kolléga első hete: napi terv, hogy ne csak papírokat töltsön"
+seo_title: "Új kolléga első hete: betanítási terv vezetőknek"
+summary: "Az új kolléga szerepéből és a csapat működéséből napokra bontott első heti terv készül, amelyben már az első napokban van valódi, kicsi, befejezhető feladat."
+category: vezetes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [betanítás, új kolléga, vezetés, első hét, csapat]
+published: "2026-12-11"
+published_at: '2026-12-11T17:34:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Jövő héten új kolléga érkezik a csapatomba. Segíts megtervezni az első hetét.
+
+  A szerepe és a tapasztalata: [SZEREP]
+  A csapat és hogyan dolgozunk (eszközök, napi ritmus, kik a kulcsemberek): [CSAPAT]
+  Amit az első hét végére tudnia kellene: [CÉL]
+  Ami adott (hozzáférések, gép, kötelező oktatások, ha tudom): [ADOTTSÁGOK]
+
+  Kérem:
+  1. Napokra bontott tervet hétfőtől péntekig: délelőtt, délután, kivel találkozik, mit csinál.
+  2. Már a második-harmadik napon legyen egy kicsi, valódi feladat, amit be tud fejezni, és ami látszik.
+  3. Jelölj ki egy „kérdezz bátran” embert, aki nem én vagyok, és írd le, mikor üljenek le.
+  4. Ne zsúfold tele: maradjon idő olvasni és körülnézni.
+  5. Péntekre egy rövid visszatekintő beszélgetést, három kérdéssel.
+  6. Egy listát arról, mit kell nekem előre elintéznem, hogy hétfőn ne várakozással teljen a nap.
+
+  Ne találj ki olyan eszközt vagy embert, amit nem írtam.
+example_input:
+  - field: SZEREP
+    value: "Junior marketinges, Dávid. Egyetemi gyakorlata volt egy ügynökségnél, főleg közösségi médiában."
+  - field: CSAPAT
+    value: "4 fős marketingcsapat egy bútor-webshopnál. Asana a feladatokhoz, Slack, Canva, Meta hirdetéskezelő. Hétfő 9:30 heti egyeztetés. Kulcsemberek: Eszter (tartalom), Márk (hirdetések), Judit (ügyfélszolgálat vezetője, másik csapat)."
+  - field: CÉL
+    value: "Ismerje a termékkategóriákat és a hangnemünket, és tudjon önállóan Instagram-posztot előkészíteni jóváhagyásra."
+  - field: ADOTTSÁGOK
+    value: "A laptop megvan. Kötelező munkavédelmi oktatás hétfő délelőtt 1 óra. A Meta hirdetéskezelőhöz csak a próbaidő után kap hozzáférést."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **Hétfő**
+  - De.: munkavédelmi oktatás (1 óra), utána veled: kávé, a hét terve, mi a célja a hétnek.
+  - 9:30 helyett ezen a héten a heti egyeztetésen csak hallgat, a végén bemutatod.
+  - Du.: Eszterrel végignézik a webshop kategóriáit és az elmúlt hónap posztjait. Este semmi feladat.
+
+  **Kedd**
+  - De.: Asana és Slack bejárása Eszterrel: hol vannak a futó feladatok, melyik csatorna mire való.
+  - Du.: Judittal fél óra: milyen kérdéseket kapnak a vásárlók leggyakrabban. Ebből érti meg a legjobban, mire figyelnek az ügyfelek.
+
+  **Szerda: az első valódi feladat**
+  - Egy Instagram-poszt előkészítése egy már kiválasztott termékről: Canva-kép a meglévő sablonból és szöveg. Eszter nézi át délután.
+
+  **Csütörtök**
+  - De.: a szerdai poszt javítása Eszter visszajelzése alapján, majd a második poszt önállóan.
+  - Du.: Márkkal fél óra a hirdetésekről. Hozzáférés még nincs, ezért Márk mutatja a saját képernyőjén.
+
+  **Péntek**
+  - De.: szabad idő olvasásra, körülnézésre.
+  - Du.: visszatekintés veled (30 perc):
+    1. Mi volt a legváratlanabb a héten?
+    2. Mi az, amit még mindig nem értesz?
+    3. Mit csinálnál szívesen a jövő héten?
+
+  **„Kérdezz bátran” ember:** Eszter. Kedden és csütörtökön délután 15 percre üljenek le.
+
+  **Amit előre intézz el:**
+  - Slack-, Asana- és Canva-meghívó péntekig kimenjen.
+  - Szólj Eszternek, Márknak és Juditnak, hogy időt foglaltál náluk.
+  - Válassz ki előre két terméket a szerdai és a csütörtöki poszthoz.
+  - Mondd meg Dávidnak előre, hogy a hirdetéskezelő a próbaidő után jön, ne érezze kizárásnak.
+why: |
+  Az első hét általában hozzáférésekre várással és olvasnivalóval telik, és az új kolléga péntekre sem érzi, hogy hozzátett valamit. A prompt már szerdára valódi, kicsi feladatot tesz, így gyorsan van mire visszajelzést adni. A „kérdezz bátran” ember azért nem a vezető, mert neki sok kolléga nem kérdez meg minden apróságot.
+pitfalls:
+  - "A terv a te elképzelésed. Ha a kollégák nem tudnak róla, hogy időt foglaltál náluk, a terv nem működik. Egyeztess velük előre."
+  - "Ne másolj be a chatbe személyes adatot az új kollégáról (fizetés, lakcím, egészségügyi adat)."
+follow_ups:
+  - "Írd meg a hétfő reggeli üdvözlő Slack-üzenetet a csapatnak."
+  - "Készíts egy második és harmadik heti tervet is, fokozatosan több önállósággal."
+core_fields: ["SZEREP", "CSAPAT", "CÉL"]

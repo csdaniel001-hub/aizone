@@ -1,0 +1,85 @@
+title: "Évértékelő prezentáció a csapatnak: mit értünk el, mi nem ment, mi jön"
+seo_title: "Évértékelő prezentáció csapatnak AI-jal"
+summary: "Az év számaiból és jegyzeteiből rövid, őszinte évértékelő prezentáció lesz a csapatnak, amely a sikerek mellett a kudarcokat és a jövő évi célokat is kimondja."
+category: prezentaciok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [évértékelés, prezentáció, csapat, év vége, vezetés, diák]
+published: "2026-12-11"
+published_at: '2026-12-11T17:31:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Évértékelő prezentációt tartok a csapatomnak. Segíts megírni a diák vázlatát és a beszédet.
+
+  A csapat és a hallgatóság (kik ülnek ott, mennyien): [CSAPAT]
+  Az év számai és eredményei (ami van, nem kell szépnek lennie): [EREDMÉNYEK]
+  Ami nem sikerült vagy nehéz volt: [NEHÉZSÉGEK]
+  A jövő évi tervek, amiket már tudok: [TERVEK]
+  Mennyi időm van: [IDŐ]
+
+  Kérem:
+  1. Diánkénti vázlatot: dia címe (egy állítás, nem egy szó), 2-3 pont, és mit mondjak hozzá.
+  2. Legfeljebb 8-10 diát, az időhöz mérten.
+  3. A sikereknél a csapattagok konkrét munkáját is említsd, ne csak „a csapat” legyen.
+  4. A nehézségeket mondd ki egyenesen, és írd mellé, mit tanultunk belőlük. Ne szépítsd, de ne is hibáztass senkit.
+  5. Az utolsó dián 2-3 jövő évi cél legyen, nem húsz.
+  6. A végén javasolj egy kérdést, amit feltehetek a csapatnak a beszélgetéshez.
+
+  Csak az általam megadott számokat használd. Ha egy állításhoz hiányzik adat, jelöld.
+example_input:
+  - field: CSAPAT
+    value: "Egy 9 fős webshopos ügyfélszolgálati csapat, a vezetőjük vagyok. Ott lesz a felettesem is."
+  - field: EREDMÉNYEK
+    value: "Átlagos első válaszidő 9 óráról 3 órára ment le. 41 ezer megkeresés (tavaly 33 ezer). Elégedettség 4,1-ről 4,4-re (ötös skálán). Nóra megírta az új tudásbázist, 60 cikk. Péter bevezette a chates ügyfélszolgálatot júniusban."
+  - field: NEHÉZSÉGEK
+    value: "Novemberben a Black Friday alatt összeomlott a válaszidő, 2 napig 20 óra fölött volt. Két ember kilépett, a pótlásuk 3 hónapig tartott."
+  - field: TERVEK
+    value: "Hétvégi ügyelet bevezetése. Black Fridayre időben felvenni 2 diákot."
+  - field: IDŐ
+    value: "15 perc, utána beszélgetés."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **1. dia: Többen kerestek minket, és gyorsabbak lettünk**
+  - 41 ezer megkeresés (tavaly 33 ezer, +24%)
+  - Első válaszidő: 9 óra → 3 óra
+  *Mondd:* „Nyolcezerrel több kérdést kaptunk, mint tavaly, mégis harmadannyi idő alatt válaszoltunk. Ez nem magától lett így.”
+
+  **2. dia: Az ügyfelek is észrevették**
+  - Elégedettség: 4,1 → 4,4
+  *Mondd:* röviden, és lépj tovább a miértre.
+
+  **3. dia: Nóra tudásbázisa válaszol helyettünk is**
+  - 60 új cikk
+  - [Hiányzó adat: hány megkeresést váltott ki? Ha van látogatottsági szám, ide jöhet.]
+  *Mondd:* köszönd meg Nórának név szerint.
+
+  **4. dia: Júniustól chaten is elérhetők vagyunk**
+  - Péter vezette be
+  - [Hiányzó adat: a chates megkeresések aránya]
+
+  **5. dia: Black Fridayn nem bírtuk**
+  - 2 napig 20 óra fölötti válaszidő
+  *Mondd:* „Ez nem azon múlt, hogy valaki nem dolgozott eleget. Kevesen voltunk, és túl későn kezdtünk készülni.”
+
+  **6. dia: Két kollégánk hiányát három hónapig éreztük**
+  - 2 kilépés, 3 hónapos pótlás
+  *Mondd:* tanulság: a toborzást a kilépés napján kell indítani, nem később.
+
+  **7. dia: Jövőre két dolgot csinálunk másképp**
+  - Hétvégi ügyelet
+  - Black Fridayre 2 diák, időben felvéve
+
+  **8. dia: Kérdés nektek**
+  „Mi volt az az egy dolog idén, ami a legtöbb fölösleges munkát okozta nektek?”
+why: |
+  Az évértékelő könnyen vagy dicshimnusz lesz, vagy számhalmaz. A prompt minden diának egy állítást ad címnek, így a csapat a lényeget is látja, nem csak a grafikont. A kudarcok tanulsággal együtt kerülnek elő, a felettes előtt ez hitelesebb, mint a csak sikerekről szóló beszámoló. A hiányzó adatokat a modell jelöli, nem találja ki.
+pitfalls:
+  - "Ha a felettesed is ott ül, nézd át, nincs-e olyan megfogalmazás, ami egy kollégát rossz színben tüntet fel."
+  - "A modell nem tudja, mi számít jónak a te területeden. Ha egy szám csak összehasonlítva mond valamit (iparági átlag, tavalyi év), add meg mellé."
+follow_ups:
+  - "Írd át 5 percesre a felettesemnek szóló változatba."
+  - "Írj egy rövid köszönő e-mailt a csapatnak a prezentáció után."
+core_fields: ["CSAPAT", "EREDMÉNYEK", "NEHÉZSÉGEK"]

@@ -1,0 +1,71 @@
+title: "Raid-beosztás guildnek: ki jön, milyen szerepben és mi a tartalék"
+seo_title: "Raid-beosztás guildnek: szerepek, időpont, tartalék"
+summary: "A guild jelentkezéseiből olyan raid-beosztás készül, amelyben megvan a tank, a heal és a DPS, kiderül, ki a tartalék, és mi a teendő, ha valaki lemondja."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [guild, raid, MMO, beosztás, szervezés, közösség]
+published: "2026-12-11"
+published_at: '2026-12-11T17:30:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Guildvezető vagyok, raidet szervezek. Segíts összerakni a beosztást a jelentkezésekből.
+
+  A játék és a raid (hány fős, milyen nehézségű): [RAID]
+  A jelentkezők: név, karakter, milyen szerepet tud vinni (tank, heal, DPS), mikor ér rá: [JELENTKEZŐK]
+  A tervezett időpontok: [IDŐPONTOK]
+  Amire figyelni kell (új tag, akinek tanulnia kell, valaki csak egy alkalmon tud jönni): [SZEMPONTOK]
+
+  Kérem:
+  1. Melyik időpont a legjobb, és miért (hányan érnek rá, megvan-e minden szerep).
+  2. A beosztást szerepenként: tankok, healerek, DPS. Ha valaki több szerepet tud, írd le, mit javasolsz neki és miért.
+  3. A tartaléklistát sorrendben: ki ugrik be, ha valaki lemond, és melyik szerepbe.
+  4. Hol gyenge a csapat (például csak egy ember tud tankolni), és mit lehet tenni.
+  5. Egy rövid, Discordba bemásolható üzenetet a beosztással, az időponttal és azzal, meddig lehet lemondani.
+
+  Ne találj ki jelentkezőt vagy szerepet, amit nem írtam. Ha egy szerepre nincs elég ember, mondd meg egyenesen.
+example_input:
+  - field: RAID
+    value: "FFXIV, 8 fős savage raid, a guild második hete próbálkozik az első bosszal."
+  - field: JELENTKEZŐK
+    value: "Mira: Paladin (tank), csak szerda. Bence: Warrior (tank) vagy Dragoon (DPS), szerda és péntek. Lili: White Mage (heal), szerda és péntek. Ákos: Scholar (heal), csak péntek. Dóri: Sage (heal), szerda és péntek. Gergő: Black Mage (DPS), szerda és péntek. Zoli: Samurai (DPS), szerda és péntek. Réka: Bard (DPS), szerda és péntek. Tomi: Reaper (DPS), csak péntek, most jött a guildbe."
+  - field: IDŐPONTOK
+    value: "Szerda 20:00 vagy péntek 20:00"
+  - field: SZEMPONTOK
+    value: "Tomi új, még nem látta a bosst. Mira a fő tank, vele könnyebb."
+example_tool: Claude
+example_output: |
+  *A példa kitalált guilddel készült.*
+
+  **1. Időpont: szerda 20:00**
+  Szerdán 7-en értek rá (Mira, Bence, Lili, Dóri, Gergő, Zoli, Réka), pénteken 8-an, de pénteken nincs Mira, és akkor Bence az egyetlen tank. Szerdán megvan a két tank (Mira és Bence), de 8 helyett 7 ember van. Ha a 8. hely betölthető, a szerda az erősebb. Ha nem, a péntek az egyetlen teljes alkalom.
+
+  **2. Beosztás (szerda)**
+  - **Tank:** Mira (Paladin, fő tank), Bence (Warrior, második tank)
+  - **Heal:** Lili (White Mage), Dóri (Sage)
+  - **DPS:** Gergő (Black Mage), Zoli (Samurai), Réka (Bard), + 1 üres hely
+
+  Bence tankként kell, mert nélküle Mira egyedül maradna. A Dragoonját pénteken érdemes hozni, ha ott más tankol.
+
+  **3. Tartalék**
+  Szerdára nincs tartalék, mindenki be van osztva. Pénteken Ákos (heal) és Tomi (DPS) tud jönni.
+
+  **4. Gyenge pont**
+  Csak két ember tud tankolni, és pénteken csak egy. Ha Bence kiesik, a raid elmarad. Érdemes megkérdezni a guildben, kinek van felhúzott tankja.
+
+  **5. Discord-üzenet**
+  > **Raid: szerda 20:00, első boss**
+  > Tank: Mira, Bence · Heal: Lili, Dóri · DPS: Gergő, Zoli, Réka
+  > Egy DPS-hely még szabad, szólj, ha jönnél!
+  > Lemondani legkésőbb kedd estig lehet, hogy legyen idő pótolni.
+  > Pénteken Tomival egy tanulós kört csinálunk, ha összejön a csapat.
+why: |
+  A raidszervezés ott csúszik el, hogy a beosztás csak a fejekben van, és az utolsó pillanatban derül ki, hogy nincs tank. A prompt a szerepek szerint nézi a csapatot, nem csak a létszámot, és megnevezi a gyenge pontot, mielőtt gond lenne belőle. A kész Discord-üzenet a lemondási határidővel együtt sok kérdéstől kímél meg.
+pitfalls:
+  - "Az AI nem ismeri a guild belső szabályait (ki kap elsőbbséget, hogyan osztjátok a lootot). Ezeket írd meg a szempontoknál."
+  - "Ha a jelentkezések ellentmondanak egymásnak (valaki kétszer jelentkezett), előbb tisztázd vele, ne az AI döntse el."
+follow_ups:
+  - "Írj egy rövid, barátságos üzenetet Tominak, hogy mire készüljön az első raidje előtt."
+  - "Készíts egy négyhetes forgatót, hogy mindenki nagyjából ugyanannyit raidelhessen."
+core_fields: ["RAID", "JELENTKEZŐK", "IDŐPONTOK"]

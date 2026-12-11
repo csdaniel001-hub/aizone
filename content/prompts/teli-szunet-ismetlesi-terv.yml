@@ -1,0 +1,72 @@
+title: "Téli szünet tanulással, de nem egész nap: ismétlési terv januári dolgozatokra"
+seo_title: "Téli szünet ismétlési terv januári dolgozatokra"
+summary: "A januári dolgozatokból és a szünet napjaiból reális ismétlési terv készül, amelyben az ünnepek szabadok maradnak, és a legnehezebb tárgy kapja a legtöbb időt."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [téli szünet, tanulási terv, ismétlés, dolgozat, félévzárás, időbeosztás]
+published: "2026-12-11"
+published_at: '2026-12-11T17:35:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Január elején dolgozatok jönnek, és a téli szünetben szeretnék készülni rájuk, de nem az egész szünetet tanulással tölteni. Készíts reális tervet.
+
+  A dolgozatok: tárgy, téma, időpont: [DOLGOZATOK]
+  Mennyire megy az adott tárgy (jól, közepesen, gyengén): [SZINT]
+  A szünet napjai és ami foglalt (utazás, ünnepek, program): [SZÜNET]
+  Naponta mennyi időt szánnék rá legfeljebb: [IDŐ]
+
+  Kérem:
+  1. Napokra bontott tervet, amelyben az ünnepnapok és a foglalt napok teljesen szabadok.
+  2. A gyengébb tárgy kapjon több alkalmat, de rövidebbeket, ne egy nagy blokkot.
+  3. Minden alkalomnál írd le konkrétan, mit csináljak (például: 10 feladat a jegyzet 3. fejezetéből, nem „matek ismétlés”).
+  4. Az utolsó napokra ne tegyél új anyagot, csak ismétlést és egy próbadolgozatot.
+  5. Ha a megadott időbe nem fér bele minden, mondd meg, mit hagynék ki legkésőbb, és miért.
+
+  A tervet ne zsúfold tele: ha egy nap kimarad, ne boruljon az egész.
+example_input:
+  - field: DOLGOZATOK
+    value: "Matek, másodfokú egyenletek, január 7. Történelem, reformkor, január 8. Angol, szódolgozat a 4. leckéből, január 9."
+  - field: SZINT
+    value: "Matek gyengén, történelem közepesen, angol jól."
+  - field: SZÜNET
+    value: "December 20-tól január 4-ig szünet. December 24-26 és december 31-január 1 ünnep. December 27-29 a nagyszülőknél vagyunk, ott lehet tanulni, de kevesebbet."
+  - field: IDŐ
+    value: "Napi 1 óra, a nagyszülőknél fél óra."
+example_tool: Claude
+example_output: |
+  *A példa kitalált tanulóval készült.*
+
+  **December 20-23: alapozás (napi 1 óra)**
+  - Dec. 20.: Matek, 30 perc: a másodfokú egyenlet megoldóképlete, 5 egyszerű feladat. Történelem, 30 perc: a reformkor fő eseményeinek időrendje egy lapon.
+  - Dec. 21.: Matek, 30 perc: 6 feladat, köztük 2, ahol először rendezni kell az egyenletet. Angol, 30 perc: a 4. lecke szavai, első átnézés.
+  - Dec. 22.: szabad nap (tartalék, ha valami elmaradt).
+  - Dec. 23.: Matek, 30 perc: szöveges feladatok, 3 darab. Történelem, 30 perc: a fontos személyek, egy mondat mindegyikről.
+
+  **December 24-26: szabad.**
+
+  **December 27-29: nagyszülők (napi fél óra)**
+  - Dec. 27.: Matek: 5 vegyes feladat.
+  - Dec. 28.: Angol: szavak kikérdezése (akár a nagyszülők kérdezhetik).
+  - Dec. 29.: Matek: a hibás feladatok újra.
+
+  **December 30: Történelem, 1 óra:** egy oldalas vázlat a reformkorról emlékezetből, utána javítás a könyvből.
+
+  **December 31-január 1: szabad.**
+
+  **Január 2-4: ismétlés, új anyag nélkül**
+  - Jan. 2.: Matek próbadolgozat: 8 feladat időre, 40 perc. Utána 20 perc a hibákra.
+  - Jan. 3.: Történelem: vázlat újra, csak a hiányzó részek. Angol: szavak még egyszer.
+  - Jan. 4.: szabad, vagy matek, ha a próbadolgozat rosszul sikerült.
+
+  **Ha nem fér bele:** az angolból vegyél el először, mert az megy a legjobban, és a szavakat a dolgozat előtti napokban is át lehet nézni.
+why: |
+  A szünetre szóló tanulási tervek vagy túl nagyok, és az első nap után borulnak, vagy túl homályosak („ismételj matekot”). A prompt a szabad napokat előre kivédi, konkrét, befejezhető feladatokat ad, és tartaléknapot hagy. A gyenge tárgy rövidebb, gyakoribb alkalmakat kap, mert a sok kis gyakorlás jobban rögzül, mint egy hosszú délután.
+pitfalls:
+  - "Az AI nem ismeri a tananyagot és a tanár elvárásait. A feladatokat a saját jegyzetedből és tankönyvedből válaszd."
+  - "Ha egy tárgy nagyon nem megy, a terv nem pótolja a segítséget. Kérdezz a tanártól vagy egy osztálytárstól is."
+follow_ups:
+  - "Írj nekem 8 gyakorló feladatot másodfokú egyenletekre, megoldással a végén."
+  - "Kérdezz ki a reformkorból tíz kérdéssel, egyenként."
+core_fields: ["DOLGOZATOK", "SZÜNET", "IDŐ"]

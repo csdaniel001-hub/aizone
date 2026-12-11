@@ -1,0 +1,74 @@
+title: "Kiadási jegyzet commitokból: amit a felhasználó is megért"
+seo_title: "Kiadási jegyzet commitokból AI-jal, érthetően"
+summary: "A git log nyers commitüzeneteiből olyan kiadási jegyzet lesz, amely a felhasználónak szól: mi az új, mi javult, mire kell figyelni frissítés előtt."
+category: fejlesztes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [changelog, kiadási jegyzet, git, commit, release, dokumentáció]
+published: "2026-12-11"
+published_at: '2026-12-11T17:33:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Kiadás előtt állok. Írj kiadási jegyzetet a commitjaimból a felhasználóknak.
+
+  A commitok listája (például git log --oneline v1.4.0..HEAD): [COMMITOK]
+  Kik olvassák (végfelhasználók, fejlesztők, akik az API-t használják, ügyfelek): [OLVASÓK]
+  A verziószám és a kiadás dátuma: [VERZIÓ]
+
+  Kérem:
+  1. Csoportosítsd a változásokat: Új, Javítva, Megváltozott, és ha van, Figyelem: frissítés előtt.
+  2. Minden tételt a felhasználó szemszögéből írj meg: mit vesz észre, nem azt, mit csináltunk a kódban.
+  3. A belső változásokat (refaktor, CI, tesztek, függőségfrissítés) hagyd ki, kivéve ha a felhasználó is érzékeli (gyorsabb lett, megszűnt egy hiba).
+  4. Ha egy commit visszafelé nem kompatibilis változást sejtet (átnevezés, törölt opció, megváltozott alapérték), tedd a Figyelem részbe, és írd le, mit kell tennie a felhasználónak.
+  5. A végén külön sorolj fel minden commitot, amelyből nem derült ki egyértelműen, mit változtat, hogy megkérdezhessem a fejlesztőt.
+
+  Ne írj le olyan változást, ami nincs a commitokban, és ne találj ki számokat (például „50%-kal gyorsabb”).
+example_input:
+  - field: COMMITOK
+    value: |
+      a1f3c2e fix: date picker off-by-one in Safari
+      9b2e771 feat: export invoices as CSV
+      77c0d1a refactor: split invoice service
+      4de9a10 chore(deps): bump axios to 1.8
+      c3b88f2 feat!: rename config key apiUrl -> baseUrl
+      0e5f4b9 perf: cache customer list
+      e88a1d3 ci: run tests on node 22
+      5f6a7c0 fix stuff
+  - field: OLVASÓK
+    value: "Kisvállalkozások, akik a számlázó webappunkat használják, és néhány fejlesztő, aki saját telepítést futtat."
+  - field: VERZIÓ
+    value: "2.0.0, december 11."
+example_tool: Claude
+example_output: |
+  *A példa kitalált commitokkal készült.*
+
+  ## 2.0.0 (december 11.)
+
+  ### Figyelem: frissítés előtt
+  - **Saját telepítést futtatsz?** A beállításokban az `apiUrl` kulcs új neve `baseUrl`. Frissítés előtt írd át a konfigurációs fájlodban, különben az alkalmazás nem találja a szervert. A webes felület felhasználóinak nincs teendője.
+
+  ### Új
+  - **Számlák exportálása CSV-be.** A számlákat táblázatként is letöltheted, és megnyithatod Excelben vagy átadhatod a könyvelődnek.
+
+  ### Javítva
+  - **Dátumválasztó Safariban.** Safariban a kiválasztott dátum egy nappal eltolódott, ez megszűnt.
+
+  ### Megváltozott
+  - **Gyorsabb ügyféllista.** Az ügyféllista ismételt megnyitáskor gyorsabban betölt.
+
+  ---
+  **Kihagyva (belső változás):** 77c0d1a (refaktor), 4de9a10 (függőség), e88a1d3 (CI).
+
+  **Kérdezd meg a fejlesztőt:**
+  - `5f6a7c0 fix stuff`: nem derül ki, mit javít. Ha a felhasználó is érzékeli, a Javítva részbe kerüljön.
+  - `0e5f4b9 perf: cache customer list`: frissül-e azonnal a lista, ha új ügyfelet veszel fel? Ha nem, ezt a Figyelem részbe kell írni.
+why: |
+  A commitüzenet a fejlesztőnek szól, a kiadási jegyzet a felhasználónak. A prompt minden változást arra fordít le, amit a felhasználó észrevesz, és külön figyelmeztetést ír a visszafelé nem kompatibilis változásokhoz, mert ezek okozzák a legtöbb bosszúságot frissítéskor. A homályos commitokat nem találgatja, hanem kérdésként visszaadja.
+pitfalls:
+  - "A commitüzenet nem mindig mondja meg az igazat (a „fix typo” mögött is lehet logikai változás). A Figyelem részt a diff alapján is ellenőrizd."
+  - "Ha a commitokban ügyfélnevek, belső jegyek vagy kulcsok szerepelnek, ezeket szedd ki, mielőtt bemásolod a chatbe."
+follow_ups:
+  - "Írj belőle egy rövid, három mondatos bejelentést az alkalmazásba, felugró üzenetnek."
+  - "Készíts migrációs útmutatót lépésenként az apiUrl átnevezéséhez."
+core_fields: ["COMMITOK", "OLVASÓK"]

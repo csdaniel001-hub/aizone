@@ -1,0 +1,68 @@
+title: "Ünnep utáni csere- és visszaküldési roham: válaszok, amik nem ígérnek túl"
+seo_title: "Csere és visszaküldés ünnep után: válaszminták"
+summary: "A bolt visszaküldési szabályaiból és a januári tipikus kérdésekből válaszminták készülnek, amelyek gyorsan, kedvesen és a szabályokhoz hűen kezelik a cseréket."
+category: ugyfelszolgalat
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [ügyfélszolgálat, csere, visszaküldés, ajándék, január, webshop]
+published: "2026-12-11"
+published_at: '2026-12-11T17:36:00'
+updated: "2026-12-11"
+tested: []
+prompt: |
+  Webshopos ügyfélszolgálaton dolgozom. Karácsony után jönnek a csere- és visszaküldési kérések. Segíts előre megírni a válaszokat.
+
+  A bolt szabályai (határidő, ki fizeti a szállítást, mit lehet cserélni, mit nem): [SZABÁLYOK]
+  Az ünnepi különszabály, ha van (például meghosszabbított határidő): [KÜLÖNSZABÁLY]
+  A tipikus kérdések, amiket várunk: [KÉRDÉSEK]
+  A hangnemünk (tegezünk vagy magázunk, milyen a stílus): [HANGNEM]
+
+  Kérem:
+  1. Minden tipikus kérdésre egy rövid választ, amelyben benne van a következő lépés (mit küldjön, hova, meddig).
+  2. Ahol a kérés a szabályainkon kívül esik, a válasz mondja meg egyenesen, mit tudunk helyette ajánlani, és ne ígérjen olyat, amit a szabály nem enged.
+  3. Ha egy kérdésnél a törvény is számít (például elállási jog, garancia), jelöld, hogy ezt a válaszba kerülés előtt egyeztessem a vezetőmmel vagy a jogászunkkal.
+  4. Egy rövid listát arról, mely esetekben ne a sablonnal válaszoljak, hanem adjam tovább.
+
+  Csak az általam megadott szabályokat használd. Ha hiányzik egy szabály, ne találd ki, hanem jelöld.
+example_input:
+  - field: SZABÁLYOK
+    value: "Elállás 14 napon belül, a visszaküldés postaköltségét a vásárló fizeti. Cserénél, ha más méret kell, az új csomag postaköltségét mi álljuk. Higiéniai termék (fülhallgató, kozmetikum) bontás után nem küldhető vissza."
+  - field: KÜLÖNSZABÁLY
+    value: "A november 15. és december 24. között vásárolt termékek január 15-ig visszaküldhetők."
+  - field: KÉRDÉSEK
+    value: "1. Ajándékba kaptam, nincs nálam a számla, cserélhetem? 2. Kibontottam a fülhallgatót, de nem tetszik. 3. Már decemberben is visszaküldtem egyszer, most újra cserélnék. 4. Pénzt szeretnék vissza utalvány helyett."
+  - field: HANGNEM
+    value: "Tegezünk, közvetlen, rövid mondatok."
+example_tool: Claude
+example_output: |
+  *A példa kitalált webshop szabályaival készült.*
+
+  **1. Ajándék, számla nélkül**
+  Szia! Persze, cseréljük. Elég, ha megírod a rendelésszámot vagy azt, aki vásárolta (név, e-mail-cím), mi megkeressük. Ha november 15. és december 24. között vették, január 15-ig küldheted vissza. Az új méret postaköltségét mi álljuk.
+  *[Hiányzó szabály: ha sem rendelésszám, sem vásárló nincs, mit teszünk? Ezt egyeztesd.]*
+
+  **2. Kibontott fülhallgató**
+  Szia! Sajnos a fülhallgatót higiéniai okokból bontás után nem tudjuk visszavenni. Ha hibás, azt persze nézzük: írd meg, mi a gond vele, és küldünk lépéseket.
+  *[Jogi kérdés: a bontott higiéniai termékre vonatkozó kivételt egyeztesd a vezetőddel, mielőtt ezt a választ használod.]*
+
+  **3. Második csere**
+  Szia! Nálunk nincs korlát, hogy hányszor cserélhetsz, amíg a határidőn belül vagy. Küldd el a terméket, és írd meg, mit kérsz helyette.
+  *[Hiányzó szabály: valóban nincs korlát? Ha van, ezt a választ át kell írni.]*
+
+  **4. Pénz utalvány helyett**
+  Szia! Elállásnál a vételárat visszautaljuk, nem utalványt adunk. Írd meg a rendelésszámot és a bankszámlaszámot egy válaszüzenetben, és a termék beérkezése után indítjuk a visszautalást.
+  *[Jogi kérdés: az elállás utáni visszatérítés határidejét és módját egyeztesd a jogászotokkal.]*
+
+  **Mikor ne sablonnal válaszolj:**
+  - Ha a vásárló hibát jelez, és már javították vagy cserélték egyszer.
+  - Ha a vásárló dühös, vagy jogi lépést említ.
+  - Ha a határidő után néhány nappal jelentkezik: ezt a vezetőd döntse el.
+why: |
+  Januárban ugyanazok a kérdések jönnek tömegesen, és a fáradt ügyfélszolgálatos vagy túl merev, vagy olyat ígér, amit a bolt nem vállal. A prompt a válaszokat a bolt saját szabályaihoz köti, és jelöli, ahol a szabály hiányzik vagy jogi kérdés is van. Így a sablonok gyorsítanak, de nem visznek bele vitába.
+pitfalls:
+  - "Az elállási jog és a garancia törvényi kérdés. Ez a prompt nem jogi tanácsadás: a végleges szövegeket nézesd át szakemberrel."
+  - "Ne másold be a chatbe a vásárlók személyes adatait (név, cím, bankszámlaszám). A sablont adatok nélkül írasd meg."
+follow_ups:
+  - "Írd át a válaszokat magázó változatra is."
+  - "Készíts egy rövid GYIK-részt a webshopra ugyanezekről a kérdésekről."
+core_fields: ["SZABÁLYOK", "KÉRDÉSEK"]

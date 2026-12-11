@@ -1,44 +1,49 @@
 ---
-title: "A V8.2 lett az alapértelmezett a Midjourney-ben, a V9 heteken belül érkezhet"
-seo_title: "Midjourney V8.2 és V9: hol tartunk most?"
+title: "Megjelent a Midjourney V9: hosszabb promptok, olvasható szöveg és gondolkodó mód"
+seo_title: "Midjourney V9: mit tud az új alapértelmezett modell?"
 date: "2026-11-11"
 vendor: Midjourney
 tool: midjourney
-summary: "A Midjourney-ben jelenleg a V8.2 az alapértelmezett modell, új szerkesztőmodellel. A csapat szerint a V9 30 napon belül megjelenhet, új alapmodellel."
-availability: "A V8.2 minden Midjourney-előfizetőnél alapértelmezett; a V9 megjelenése a csapat ígérete, nem rögzített dátum."
+summary: "December 9. óta a V9 a Midjourney alapértelmezett modellje: négyszer hosszabb promptot követ, jobban ír szöveget a képre, és 4K-s felskálázót kapott."
+availability: "December 9. óta minden Midjourney-előfizetőnél ez az alapértelmezett verzió, a weben és a Discordon is. A szerkesztés, a Pan és a Zoom Out egyelőre a V8.2-es szerkesztőmodellel fut, és a Niji 8 sem érhető el V9-en. A V8.2 továbbra is választható."
 related: [portre-kitalalt-szemelyrol, filmes-jelenet, karakterlap-tobb-nezetbol]
-updated: "2026-11-15"
+updated: "2026-12-11"
 features:
-  - name: V8.2 a jelenlegi alapértelmezés
-    text: "A hivatalos dokumentáció szerint a V8.2 2026. július 24. óta az alapértelmezett verzió. A frissítés az esztétikára, a képminőségre és a személyre szabásra koncentrált."
-  - name: Új szerkesztőmodell
-    text: "A V8.2-vel érkezett Edit Model a dokumentáció szerint a korábbi Omni Reference, Character Reference és Retexture eszközöket váltja ki."
-  - name: Natív HD képek
-    text: "A V8.1 óta külön felskálázás nélkül is kérhető nagyobb, 2K felbontású kép."
-  - name: A V9 úton van
-    text: "A beszámolók szerint a csapat a november 11-i közösségi tájékoztatón azt mondta, hogy a V9-et 30 napon belül szeretnék kiadni. Új alapmodellt, új felskálázót és a prompt pontosabb követését segítő gondolkodó módot ígérnek; a képenkénti költség akár a duplájára is nőhet."
+  - name: Négyszer hosszabb promptok
+    text: "A hivatalos dokumentáció szerint a V9 pontosabban követi a promptot, és az akár négyszer hosszabb lehet, mint a V8.2-ben."
+  - name: Szöveg a képen
+    text: "A dokumentáció szerint a V9 megbízhatóbban jelenít meg szöveget a képen, hosszabb szövegrészeket is."
+  - name: Gondolkodó mód
+    text: "A nehezebb, sok elemből álló képekhez bekapcsolható a Thinking mód: a prompt végére írt --thinking paraméterrel vagy a promptsor alatti Image menüben. Hogy mennyivel drágább, a dokumentáció nem írja."
+  - name: 4K-s felskálázó
+    text: "Az új felskálázó a korábbi Subtle és Creative felskálázót váltja: a normál képet négyszeresére, a HD képet kétszeresére nagyítja, mindkettőt 4096 pixelesre. A dokumentáció szerint a HD kép 2, a 4K-s felskálázás 2,5 perc GPU-időbe kerül."
+  - name: Egyirányú mintázat
+    text: "Az új --tile x és --tile y paraméterrel csak vízszintesen vagy csak függőlegesen ismétlődő mintázat is kérhető, a sima --tile továbbra is mindkét irányban ismétel."
 sources:
   - title: "Version: hivatalos dokumentáció (Midjourney)"
     url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
-  - title: "Midjourney V9: megjelenés, Thinking mód és költség (Maverick Frame)"
-    url: "https://maverickframe.com/blog/midjourney-latest-version/"
+  - title: "Midjourney News & Updates (Midjourney)"
+    url: "https://www.midjourney.com/updates"
 ---
-A V8.2 lett az alapértelmezett modell a Midjourney-ben, új szerkesztőmodellel. A csapat szerint a következő nagy verzió, a V9 harminc napon belül megjelenhet, új alapmodellel.
+December 9. óta a V9 az alapértelmezett modell a Midjourney-ben. Az új alapmodell a cég szerint jóval hosszabb promptokat is követ, megbízhatóbban ír szöveget a képre, és új 4K-s felskálázót, valamint egy gondolkodó módot kapott a nehezebb feladatokhoz.
 
-## Mi változik most?
+*Frissítve december 11-én: novemberben még csak azt írtuk, hogy a V9 heteken belül érkezhet. Megjelent, a cikket ennek megfelelően átírtuk.*
 
-Ha most kezdesz a Midjourney-vel, nincs teendőd: az alapértelmezett V8.2-t kapod. A korábbi útmutatók egy része elavult, mert a karakter- és stílusreferenciák kezelése megváltozott; ha egy régi parancs nem működik, a hivatalos dokumentációban nézd meg a mostani megfelelőjét.
+## Mi változott?
 
-A V9 megjelenéséig nem érdemes várni a munkával. Amikor megjön, a régebbi promptok más eredményt adhatnak, ezért a bevált képeidhez jegyezd fel, melyik verzióval készültek. A [képgeneráló promptjainkat](/temak/kepgeneralas/) úgy írtuk meg, hogy verziótól függetlenül működjenek.
+A legnagyobb újdonság, hogy a V9 jobban érti a hosszú, részletes leírást. A dokumentáció szerint a prompt négyszer hosszabb lehet, mint a V8.2-ben, és a modell pontosabban követi. Ez a magyar felhasználóknak is jó hír: aki eddig rövid kulcsszavakkal próbálkozott, most nyugodtan leírhatja mondatokban, mit szeretne látni.
 
-## Készülj fel a verzióváltásra
+A másik nagy változás a szöveg. A korábbi verziók a képre írt feliratokat gyakran összekeverték, a V9 a cég szerint hosszabb szövegrészt is megbízhatóan megjelenít. Plakátnál, borítónál, meghívónál ez sok utómunkát spórolhat meg, de a magyar ékezetes betűket mindig ellenőrizd.
 
-Egy új alapmodell mindig átrendezi, mi működik. Ezek a szokások megkímélnek a bosszúságtól:
+A Midjourney közlése szerint a V9 az első modelljük, amelynél a weboldal promptsorában gépelés közben élő előnézet jelenik meg.
 
-- **Írd le, ne csak hivatkozz.** A stíluskódok és a referenciaképek kezelése verzióról verzióra változik, a pontos szöveges leírás viszont átvihető. Egy jó prompt a témát, a fényt, a kamerát és a hangulatot is megnevezi, ahogy a [képgeneráló prompt felépítése](/utmutatok/kepgeneralo-prompt-felepitese/) útmutató mutatja.
-- **Rögzítsd a verziót a fontos sorozatoknál.** Ha egy kampány képeinek össze kell illeniük, add meg kifejezetten a verziót, hogy a váltás ne törje meg a stílust.
-- **Tarts meg egy tesztpromptot.** Ugyanazt a három promptot futtasd le minden új verzión, például a [portré](/promptok/portre-kitalalt-szemelyrol/), a [filmes jelenet](/promptok/filmes-jelenet/) és a [karakterlap](/promptok/karakterlap-tobb-nezetbol/) mintát. Tíz perc alatt látod, mi lett jobb és mi romlott.
+## Mire figyelj?
 
-## Mit várj a V9-től?
+- **A szerkesztés még a régi modellel megy.** A V9-es képek szerkesztése, a Pan és a Zoom Out a dokumentáció szerint a V8.2-es szerkesztőmodellel fut, így a szerkesztett kép már V8.2-es lesz.
+- **A Niji 8 kimaradt.** Az anime stílusú Niji 8 nem érhető el V9-en, ahhoz továbbra is a V8.2-es családot kell használni.
+- **Számolj a gépidővel.** A HD kép és a 4K-s felskálázás több GPU-időt használ, ez az előfizetésed keretéből fogy.
+- **A régi sorozatokhoz maradhatsz V8.2-n.** Ha egy kampány képeinek egységesnek kell lenniük, a prompt végére írt --v 8.2 paraméterrel vagy a beállításokban visszaválthatsz.
 
-A csapat új alapmodellt ígér, részletes képességlista a bejegyzés írásakor nem volt. A „30 napon belül” vállalás, a Midjourney korábban is csúszott már, ezért határidős munkát ne tervezz rá.
+## Tesztelj, mielőtt átállsz
+
+Ugyanazt a három promptot futtasd le V9-en és V8.2-n is, például a [portré](/promptok/portre-kitalalt-szemelyrol/), a [filmes jelenet](/promptok/filmes-jelenet/) és a [karakterlap](/promptok/karakterlap-tobb-nezetbol/) mintát. Tíz perc alatt látod, mi lett jobb és mi változott. A [képgeneráló prompt felépítése](/utmutatok/kepgeneralo-prompt-felepitese/) útmutató a hosszabb, mondatos promptokhoz is jó kiindulás.
