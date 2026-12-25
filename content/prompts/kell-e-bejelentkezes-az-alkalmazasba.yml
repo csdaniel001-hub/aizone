@@ -1,0 +1,72 @@
+title: "Kell egyáltalán bejelentkezés? Döntés, mielőtt az AI beépíti"
+seo_title: "Kell bejelentkezés az alkalmazásba? Döntés"
+summary: "Mielőtt fiókkezelést kérnél a kódoló AI-tól, végigveszi, kell-e az alkalmazásodba bejelentkezés, melyik fajta, és mi az, amit nem szabad saját kézzel megírni."
+category: vibe-coding
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [bejelentkezés, felhasználói fiók, vibe coding, biztonság, tervezés, alkalmazás]
+published: "2026-12-26"
+published_at: '2026-12-26T01:12:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egy alkalmazást építek AI-jal, és nem tudom, kell-e bele bejelentkezés. Segíts dönteni, mielőtt bármit kódolnánk.
+
+  Mit csinál az alkalmazás: [ALKALMAZÁS]
+  Kik használják, nagyjából hányan: [FELHASZNÁLÓK]
+  Milyen adatot tárol, és kinek szabad látnia: [ADATOK]
+  Mivel építem: [ESZKÖZ]
+
+  Kérem:
+  1. Mondd meg egyértelműen: kell bejelentkezés, nem kell, vagy most még nem. Indokold két-három mondatban.
+  2. Ha nem kell, írd le, hogyan működjön nélküle, és mikor kell majd újragondolni.
+  3. Ha kell, javasolj egy megoldást kész szolgáltatással, és mondd meg, miért ne írjunk saját jelszókezelést.
+  4. Írd le táblázatban, ki mit láthat és mit módosíthat.
+  5. Írj egy bemásolható kérést a kódoló AI-nak, és egy próbát, amellyel ellenőrzöm, hogy más adatát tényleg nem látom.
+
+  Közérthetően írj, nem vagyok programozó. Ha hiányzik egy adat a döntéshez, kérdezz.
+example_input:
+  - field: ALKALMAZÁS
+    value: "Edzésnapló: beírom a gyakorlatot, a súlyt és az ismétlést, és grafikonon látom a fejlődést."
+  - field: FELHASZNÁLÓK
+    value: "Először csak én, később pár barátom."
+  - field: ADATOK
+    value: "Edzésadatok és testsúly. Mindenki csak a sajátját lássa."
+  - field: ESZKÖZ
+    value: "Webalkalmazás, amelyet egy kódoló AI ír."
+example_tool: Claude
+example_output: |
+  *A példa kitalált alkalmazással készült.*
+
+  **Döntés: most még nem kell.**
+  Amíg egyedül használod, egy fiókkezelés csak plusz hibalehetőség. Előbb derüljön ki, hogy maga a napló jó-e.
+
+  **Hogyan működjön most?**
+  Az adatok a böngésződben maradjanak, a gépeden. Két dolog kell mellé:
+  - **Exportálás gomb**, mert a böngésző adatainak törlésekor minden elvész.
+  - **Importálás**, hogy telefonra is át tudd vinni.
+
+  **Mikor gondold újra?** Amint az első barátod is használná, vagy két eszközön szeretnéd ugyanazt látni.
+
+  **Akkor milyen legyen?** Kész bejelentkezési szolgáltatás, például e-mailben kapott belépési linkkel. Saját jelszókezelést ne kérj: a jelszavak tárolása, a visszaállítás és a próbálgatás elleni védelem külön szakma, és egy hiba mindenki adatát érinti.
+
+  | Ki? | Saját napló | Más naplója |
+  |---|---|---|
+  | Bejelentkezett felhasználó | látja, módosítja, törli | nem látja |
+  | Látogató | nem látja | nem látja |
+
+  **Kérés a kódoló AI-nak, most**
+  > Az edzésnapló adatait a böngészőben tárold, bejelentkezés és szerver nélkül. Legyen Exportálás gomb, amely JSON-fájlt ment, és Importálás, amely visszatölti. Importálás előtt kérdezze meg, felülírhatja-e a meglévő adatokat.
+
+  **Próba most:** exportálj, töröld a böngésző adatait ennél az oldalnál, importálj. Minden bejegyzésnek vissza kell jönnie.
+
+  **Próba később, bejelentkezéssel:** hozz létre két fiókot, és az egyikkel belépve nyisd meg a másik naplójának címét. Ha látsz bármit, az alkalmazás nem mehet ki.
+why: |
+  A kódoló AI szívesen beépít egy bejelentkezést, ha kéred, és nem kérdezi meg, kell-e. Pedig ez a legérzékenyebb rész: ha rossz, mások adata kerül ki. A prompt előbb dönt, és ha kell fiók, kész szolgáltatást javasol, meg egy olyan próbát, amelyet programozói tudás nélkül is el tudsz végezni.
+pitfalls:
+  - "A testsúly és más egészségi adat különösen érzékeny. Mielőtt másokét tárolod, nézz utána az adatvédelmi teendőknek. Ez a prompt nem jogi tanácsadás."
+  - "Attól, hogy egy gomb nem látszik, az adat még elérhető lehet. Ezért kell a két fiókos próba."
+follow_ups:
+  - "Már négyen használnánk. Írd meg a kérést a bejelentkezés beépítéséhez, kis lépésekben."
+  - "Mi történjen, ha valaki törölni szeretné a fiókját?"
+core_fields: ["ALKALMAZÁS", "FELHASZNÁLÓK", "ADATOK"]

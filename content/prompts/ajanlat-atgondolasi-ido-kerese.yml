@@ -1,0 +1,86 @@
+title: "Állásajánlatot kaptál, de várnál egy másikra: így kérj időt"
+seo_title: "Állásajánlat: gondolkodási idő kérése e-mailben"
+summary: "Udvarias, őszinte üzenetet ír, amellyel gondolkodási időt kérsz egy állásajánlatra, és egy másikat, amellyel a másik céget gyorsabb döntésre kéred."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [állásajánlat, gondolkodási idő, e-mail, álláskeresés, tárgyalás, döntés]
+published: "2026-12-26"
+published_at: '2026-12-26T01:25:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Kaptam egy állásajánlatot, de még nem tudok dönteni. Segíts időt kérni úgy, hogy ne veszítsem el.
+
+  Az ajánlat: cég, pozíció, meddig kérnek választ: [AJÁNLAT]
+  Miért kell idő (másik folyamat, családi egyeztetés, tisztázatlan részlet): [OK]
+  Mennyi időre van szükségem: [MENNYI]
+  Ha van másik folyamat: hol tart, mikor döntenek: [MÁSIK]
+  Mennyire szeretném ezt az állást: [ÉRDEKLŐDÉS]
+
+  Kérem:
+  1. Mondd meg, reális-e, amennyi időt kérek, és mi a kockázata.
+  2. Írj üzenetet az ajánlatot adó cégnek: köszönet, konkrét nap, rövid indok.
+  3. Ha van másik cég, írj nekik is, hogy tudnak-e gyorsabban dönteni.
+  4. Írd le, mit válaszoljak, ha azt mondják: holnapig kell a döntés.
+  5. Adj listát arról, mit kérdezzek meg az ajánlatról, amíg várok.
+
+  Ne hazudj a nevemben, és ne találj ki másik ajánlatot. A blöfföt ne javasold.
+example_input:
+  - field: AJÁNLAT
+    value: "Logisztikai koordinátor egy gyártó cégnél. Kedden küldték, péntekig kérnek választ."
+  - field: OK
+    value: "Egy másik cégnél is végső körben vagyok."
+  - field: MENNYI
+    value: "Jövő szerdáig."
+  - field: MÁSIK
+    value: "Csütörtökön lesz az utolsó beszélgetés, azt mondták, egy héten belül döntenek."
+  - field: ÉRDEKLŐDÉS
+    value: "Jó ajánlat, de a másik jobban érdekel."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **1. Reális?**
+  Péntek helyett szerda három munkanap plusz, ez általában belefér. A kockázat az, hogy van másik jelöltjük is. Mivel ezt az állást is elfogadnád, kérj egyszer, konkrét nappal, és azt tartsd is be.
+
+  **2. Az ajánlatot adó cégnek**
+  > **Tárgy:** Logisztikai koordinátor: válaszadási határidő
+  >
+  > Kedves Eszter!
+  >
+  > Köszönöm az ajánlatot, örültem neki. Komolyan gondolom, ezért szeretnék megalapozottan dönteni. Egy másik folyamat végén is járok, és addig nem lenne tisztességes igent mondanom.
+  >
+  > Megfelelne, ha jövő szerdán délig adnék végleges választ?
+  >
+  > Üdvözlettel:
+  > [név]
+
+  **3. A másik cégnek**
+  > Kedves Tibor!
+  >
+  > A csütörtöki beszélgetés előtt szeretném jelezni, hogy kaptam egy ajánlatot, amelyre jövő szerdán délig kell válaszolnom. Az Önök pozíciója továbbra is nagyon érdekel. Van rá esély, hogy keddig visszajelezzenek?
+  >
+  > Üdvözlettel:
+  > [név]
+
+  **4. Ha azt mondják: holnapig**
+  > Köszönöm, hogy szólt. Holnap délután 4-ig választ adok.
+
+  Ezután döntened kell: elfogadnád-e akkor is, ha a másikból semmi nem lesz? Ha igen, valószínűleg ez a biztosabb választás. Ha nem, a másikra vársz, de lehet, hogy egyik sem lesz meg.
+
+  **5. Amíg vársz, tisztázd**
+  - bruttó alapbér, bónusz, annak feltételei
+  - próbaidő és felmondási idő
+  - otthoni munka, munkaidő, készenlét
+  - kezdés napja
+  - megkapod-e a szerződéstervezetet, mielőtt felmondasz a mostani helyeden
+why: |
+  A legtöbben vagy hallgatnak a határidőig, vagy kitalálnak egy ürügyet. Egy konkrét nap és egy őszinte mondat többet ér: a cég tudja, mire számítson. A másik cégnek szóló levél azért hasznos, mert egy valódi határidő sokszor felgyorsítja a döntést.
+pitfalls:
+  - "Szóbeli ajánlatra ne mondj fel. Várd meg az írásos ajánlatot vagy a szerződést."
+  - "Ha már aláírtál, ez a levél nem erre való: nézd meg a szerződést, és kérj szakmai segítséget. A prompt nem jogi tanácsadás."
+follow_ups:
+  - "A másik cég is ajánlatot adott. Írj udvarias visszalépést az elsőnek."
+  - "Írd át magázó helyett tegező hangnemre."
+core_fields: ["AJÁNLAT", "OK", "MENNYI"]

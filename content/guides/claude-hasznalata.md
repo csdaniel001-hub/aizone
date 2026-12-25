@@ -3,7 +3,7 @@ title: "Claude használata: hosszú szövegekhez, elemzéshez és alkotáshoz"
 seo_title: "Claude használata magyarul: kezdő útmutató"
 summary: "Az Anthropic Claude-ja erős a hosszú dokumentumokban, az írásban és a kódban. Csomagok, az első adatvédelmi beállítás, projektek és öt jó első feladat."
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 8
 order: 1.4
 toc: true
@@ -30,6 +30,8 @@ Az Anthropic hivatalos árlistája szerint (2026. novemberi állapot) a Claude-n
 | **Max** | a Pro használati keretének ötszöröse, korai hozzáférés újdonságokhoz |
 | **Ultra** | a legnagyobb egyéni keret |
 | **Team, Enterprise** | cégeknek, közös adminisztrációval |
+
+**Melyik modell válaszol?** Az Anthropic december 21-i bejelentése szerint az ingyenes csomag alapmodellje [a Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), a fizetős csomagokban a nehezebb feladatokra szánt Opus 5.6 is választható. A cég szigorú szűrőket is beépített: ha egy kérésed például haladó biológiai vagy kiberbiztonsági témába esik, előfordulhat, hogy egy korábbi modell válaszol helyette.
 
 A Pro az USA-ban [havi 20 dollár, éves előfizetéssel havi 17](https://claude.com/pricing); a súgó szerint [ahol lehetséges, helyi pénznemben fizetsz](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan), és régiónként változhat, hogy az adó benne van-e a megjelenített árban. A forintösszeget a fizetésnél látod.
 
@@ -77,6 +79,7 @@ Céges csomagoknál (Team, Enterprise) és az API-n alapból nem tanítanak a c�
 ## Források
 
 - [Anthropic: Claude-csomagok és árak](https://claude.com/pricing)
+- [Anthropic: a Claude Opus 5.6 és Sonnet 5.6 bemutatása](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [Claude súgó: a Pro csomag](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 - [Anthropic Adatvédelmi Központ: a modellfejlesztési beállítás módosítása](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings)
 - [Anthropic Adatvédelmi Központ: meddig tárolják az adataidat](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)

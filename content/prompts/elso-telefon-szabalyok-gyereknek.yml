@@ -1,0 +1,76 @@
+title: "A gyerek első telefonja: szabályok, amelyeket együtt írtok meg"
+seo_title: "Első telefon a gyereknek: családi szabályok"
+summary: "A gyerek korából és a félelmeitekből rövid, közösen vállalt telefonos megállapodás készül: mikor, mire, mit csináljon baj esetén, és mit vállal a szülő."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [első telefon, gyerek, szülő, képernyőidő, családi szabályok, biztonság]
+published: "2026-12-26"
+published_at: '2026-12-26T01:01:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  A gyerekem most kap először saját telefont. Segíts olyan szabályokat összeírni, amelyeket együtt átbeszélünk, és ő is alá tud írni.
+
+  A gyerek kora, és mire kell neki a telefon: [GYEREK]
+  Mitől tartok a legjobban: [FÉLELMEK]
+  Mit engednénk és mit nem (alkalmazások, idő, helyek): [KERETEK]
+  Milyen telefonos szabályok vannak az iskolában: [ISKOLA]
+
+  Kérem:
+  1. Egyoldalas megállapodást, legfeljebb nyolc ponttal, a gyerek korához illő mondatokkal.
+  2. Legyen benne külön rész arról, mit vállalok én szülőként.
+  3. Írd le, mit csináljon, ha valami ijesztő, kínos vagy furcsa dolog történik. Az üzenet az legyen, hogy szólhat, és nem veszem el érte a telefont.
+  4. Írj három kérdést, amelyet ő válaszol meg, mielőtt véglegesítjük.
+  5. Javasolj időpontot, amikor újra átnézzük, és azt, miről látjuk majd, hogy lazíthatunk.
+
+  Ne legyen fenyegető vagy kioktató. Ha valamelyik szabályom betarthatatlan vagy ellentmondásos, szólj.
+example_input:
+  - field: GYEREK
+    value: "Hanna, 10 éves. Egyedül jár haza, ezért kell. Zenét is szeretne hallgatni."
+  - field: FÉLELMEK
+    value: "Idegenek üzenete, bántó osztálycsoport, és hogy este is nyomkodja."
+  - field: KERETEK
+    value: "Hívás, üzenet a családdal, zene, térkép. Közösségi oldal nem. Este 8 után nincs telefon. Mindig vegye fel, ha hívom."
+  - field: ISKOLA
+    value: "Reggel le kell adni, tanítás után kapja vissza."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  **Hanna telefonja: így csináljuk**
+
+  1. A telefon azért van, hogy elérjük egymást, és zenét hallgass.
+  2. Ha hazaindulsz, írsz egy üzenetet. Ha hazaértél, még egyet.
+  3. Este 8-kor a telefon a konyhában tölt, reggelig ott marad.
+  4. Új alkalmazást együtt töltünk le.
+  5. Csak olyannak válaszolsz, akit személyesen ismersz.
+  6. Másról nem küldesz képet úgy, hogy nem kérdezted meg.
+  7. Úttesten átkelve a telefon a zsebedben van.
+  8. Az iskolában az iskola szabálya érvényes.
+
+  **Mit vállalunk mi, a szüleid?**
+  - Nem olvassuk el titokban az üzeneteidet. Ha aggódunk, szólunk, és együtt nézzük meg.
+  - Vacsoránál mi sem telefonozunk.
+
+  **Ha baj van**
+  Ha valaki olyat ír vagy küld, amitől rossz érzésed lesz, ne válaszolj, ne töröld ki, és szólj nekünk. Akkor is, ha te is hibáztál. Ezért nem vesszük el a telefont.
+
+  **Három kérdés neked**
+  - Melyik szabály tűnik nehéznek?
+  - Mi hiányzik a listáról?
+  - Mit csináljunk, ha valamelyikünk elfelejti betartani?
+
+  **Átnézzük:** hat hét múlva. Ha az esti töltés és a hazaérkezési üzenet működik, beszélhetünk egy új alkalmazásról.
+
+  ---
+  **Amit módosítottam:** a „mindig vegye fel, ha hívom” szabály nem tartható, mert az iskolában leadja a telefont, közlekedés közben pedig veszélyes is. Helyette a két üzenet szerepel. Ha nem éred el, állapodjatok meg egy időben, például hogy tíz percen belül visszahív.
+why: |
+  A felülről kapott tiltólistát a gyerekek gyorsan kijátsszák, a közösen írt megállapodáshoz jobban ragaszkodnak. A legfontosabb pont a „szólhatsz, nem vesszük el” ígéret: sokan épp azért hallgatnak a bajról, mert a telefont féltik. A szülői vállalások hitelessé teszik az egészet.
+pitfalls:
+  - "A megállapodás nem helyettesíti a telefon szülői felügyeleti beállításait. A kettőt együtt használd."
+  - "Az alkalmazások korhatára változik, letöltés előtt nézd meg az áruházban."
+follow_ups:
+  - "Írd át a megállapodást 13 évesnek, aki már használhat egy közösségi oldalt."
+  - "Hogyan mondjam el neki, hogy bekapcsolom a képernyőidő-korlátot? Írj rá három mondatot."
+core_fields: ["GYEREK", "KERETEK"]

@@ -1,0 +1,79 @@
+title: "Csoportmunka felosztása, hogy ne egy ember csinálja meg az egészet"
+seo_title: "Csoportmunka felosztása iskolában, egyetemen"
+summary: "A beadandóból és a csapattagok lehetőségeiből igazságos munkamegosztást készít határidőkkel, ellenőrzési ponttal és azzal, mi legyen, ha valaki eltűnik."
+category: tanulas
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [csoportmunka, beadandó, iskola, egyetem, munkamegosztás, határidő]
+published: "2026-12-26"
+published_at: '2026-12-26T01:20:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Csoportmunkát kaptunk, és szeretném, ha mindenki dolgozna benne. Segíts felosztani.
+
+  A feladat és mit kell beadni: [FELADAT]
+  Határidő, és mi alapján értékelnek: [HATÁRIDŐ]
+  A csapat: ki miben jó, mennyi ideje van: [CSAPAT]
+  Korábbi rossz tapasztalat, ha volt: [TAPASZTALAT]
+
+  Kérem:
+  1. Bontsd a feladatot olyan részekre, amelyeknek egy-egy gazdája lehet, és becsüld meg, melyik hány óra.
+  2. Oszd szét úgy, hogy az órák nagyjából egyenlők legyenek. Írd le, miért az kapta.
+  3. Adj belső határidőket. Az összerakásra legalább két nap maradjon.
+  4. Írd le, mit jelent az, hogy egy rész „kész”.
+  5. Mi legyen, ha valaki nem készül el? Adj egy udvarias üzenetet és egy B tervet.
+  6. Írj rövid üzenetet a csoport chatjébe a beosztással.
+
+  Magát a beadandót ne írd meg, csak a munkát szervezd meg.
+example_input:
+  - field: FELADAT
+    value: "Tízperces prezentáció a magyar borvidékekről, diákkal és egyoldalas összefoglalóval."
+  - field: HATÁRIDŐ
+    value: "Január 29., péntek. Tartalom 50%, előadás 30%, diák 20%."
+  - field: CSAPAT
+    value: "Dorka jól ír. Máté ügyes a diákban, de hétvégén dolgozik. Zoé szívesen ad elő. Bálint mindenben közepes, sok ideje van."
+  - field: TAPASZTALAT
+    value: "Legutóbb ketten csináltak meg mindent az utolsó este."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **1-2. Részek és gazdák**
+  | Rész | Gazda | Becslés | Miért ő? |
+  |---|---|---|---|
+  | Források, adatok három borvidékről | Bálint | 4 óra | neki van a legtöbb ideje, és ez az első lépés |
+  | Összefoglaló és a diák szövege | Dorka | 4 óra | jól ír |
+  | Diák, képek, térkép | Máté | 4 óra | hétköznap is meg tudja csinálni |
+  | Előadás szövege, próba vezetése | Zoé | 3-4 óra | szívesen ad elő |
+
+  Mindenki előad egy rövid részt, így mindenki érti az egészet. Zoé nyit és zár.
+
+  **3. Belső határidők**
+  - január 15., péntek: Bálint adatai a közös mappában
+  - január 20., szerda: Dorka szövegei
+  - január 25., hétfő: Máté diái
+  - január 27., szerda: közös próba időre, utána csak apró javítás
+
+  **4. Mikor kész?**
+  - **Adatok:** borvidékenként öt tény, mindegyikhez forrás.
+  - **Szöveg:** egy oldal, és diánként legfeljebb három rövid pont.
+  - **Diák:** minden képnek megvan a forrása, és más gépen is megnyílik.
+  - **Előadás:** kétszer egymás után belefér tíz percbe.
+
+  **5. Ha valaki elakad**
+  > Szia Máté! Tegnapra beszéltük meg a diákat, de még nem látom a mappában. Elakadtál valamin? Ha ma estig felteszed, ami megvan, holnap ketten befejezzük.
+
+  *B terv:* ha másnap sincs válasz, Bálint viszi tovább a diákat egy egyszerű sablonnal. Ha valaki végig nem dolgozott, azt a leadás előtt jelezzétek a tanárnak, ne utána.
+
+  **6. Üzenet a csoportba**
+  > Sziasztok! Javaslat a beosztásra: Bálint adatok (jan. 15.), Dorka szöveg (jan. 20.), Máté diák (jan. 25.), Zoé előadás és próba (jan. 27.). Mindenkinek kb. 4 óra. Kinek nem jó így? Holnap estig írjatok, utána ez él.
+why: |
+  A csoportmunka azért borul fel, mert a „majd megcsináljuk” mögött nincs név és dátum. A prompt minden részhez egy gazdát és egy ellenőrizhető „kész” állapotot rendel, az órákat pedig egymás mellé teszi, így látszik, ha valaki aránytalanul sokat vállalt. Az elakadásra szánt üzenet segítséget kínál, nem számonkér.
+pitfalls:
+  - "A becsült órák csak kiindulásnak jók. Az első rész után nézzétek meg, mennyi volt valójában."
+  - "Ha AI-t is használtok a tartalomhoz, előbb nézzétek meg, mit enged az iskola, és a forrásokat ellenőrizzétek."
+follow_ups:
+  - "Csak hárman vagyunk. Oszd el újra úgy, hogy senkinek ne legyen öt óránál több."
+  - "Milyen kérdéseket tehet fel a tanár az előadás után? Írj tízet a próbához."
+core_fields: ["FELADAT", "HATÁRIDŐ", "CSAPAT"]

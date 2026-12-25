@@ -1,44 +1,42 @@
 ---
-title: "December 11-én megszűnik a ChatGPT régi hangmódja"
-seo_title: 'ChatGPT hangmód: mi változik december 11-én?'
+title: "Megszűnt a ChatGPT régi hangmódja, tizenöt új hang érkezett"
+seo_title: "ChatGPT hangmód: mi változott decemberben?"
 date: '2026-11-10'
 vendor: OpenAI
 tool: chatgpt
-summary: "Az OpenAI december 11-én kivezeti a ChatGPT két régebbi hangmódját. A beszélgetés a GPT-Live modellre költözik, az élő videó egyelőre a régi módban marad."
-availability: A ChatGPT hangos beszélgetését használókat érinti. A kiadási jegyzet nem sorol fel csomagokat és országokat.
+summary: "Az OpenAI december 11-én kivezette a ChatGPT két régi hangmódját, egy héttel később pedig a Live 1.2 modellel tizenöt új hang és élő videó is érkezett."
+availability: "A hangos beszélgetés az új modellel az ingyenes és a Go csomagban is elérhető, a weben, asztali gépen és telefonon. A kamera és a képernyő megosztása a Plus és a Pro előfizetőké, csak az iOS- és az Android-alkalmazásban. Országlistát a kiadási jegyzet nem közöl."
 related:
 - nyelvgyakorlas-beszelgetopartnerrel
 - angol-gyakorlas-sajat-hibakbol
 - allasinterju-probainterju
-updated: '2026-11-16'
+updated: '2026-12-26'
 features:
-- name: Mi szűnik meg
-  text: A Standard és az Advanced hangmód az általános hangos beszélgetésekben. A kivezetés napja 2026. december 11.
-- name: Mi jön helyette
-  text: A GPT-Live, az OpenAI júliusban bemutatott újabb hangmodellje. A cég szerint a hangos használat a megjelenése óta közel megduplázódott, és szinte minden hangos felhasználó már ezt használja.
-- name: Mi marad átmenetileg
-  text: Az élő videó és a képernyőmegosztás az Advanced hangmódban marad, amíg a GPT-Live nem támogatja őket.
-- name: Teendő
-  text: Nincs. Ha a hangmód december közepén másképp szól vagy másképp reagál, ez az oka.
+- name: Mi szűnt meg
+  text: A Standard és az Advanced hangmód. December 11. óta a hangos beszélgetés alapból a GPT-Live modellcsaláddal működik.
+- name: Live 1.2
+  text: December 18-án kezdték bevezetni. Az ingyenes és a Go csomagban csak hanggal használható, a Plus és a Pro előfizetőknél a hosszabb, összetettebb munkában is ez beszél.
+- name: Kamera és képernyőmegosztás
+  text: A Plus és a Pro csomagban beszélgetés közben megmutathatod a kamerád képét vagy a telefonod képernyőjét. Az OpenAI szerint a videó nem fogyasztja gyorsabban a keretet.
+- name: Tizenöt új hang
+  text: Az új hangokat az ingyenes és a Go csomag is megkapja. Hogy melyik mennyire szól jól magyarul, arról a kiadási jegyzet nem ír.
 sources:
-- title: ChatGPT Release Notes (OpenAI Help Center)
+- title: ChatGPT release notes (OpenAI Help Center)
   url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-- title: ChatGPT Updates & Release Notes (Releasebot)
-  url: https://releasebot.io/updates/openai/chatgpt
-- title: AI News This Week for Small Business, 15 November 2026 (Lilach Bullock)
-  url: https://www.lilachbullock.com/ai-news-this-week-for-small-business-15-november-2026/
 ---
-December 11-én kivezeti a ChatGPT két régebbi hangmódját az OpenAI. A hangos beszélgetés a júliusban bemutatott GPT-Live modellre költözik, az élő videó és a képernyőmegosztás egyelőre a régi módban marad.
+December 11-én kivezette a ChatGPT két régi hangmódját az OpenAI, egy héttel később pedig új hangmodellt adott ki Live 1.2 néven. Az új modellt az ingyenes felhasználók is megkapják, élő videót viszont csak az előfizetők használhatnak.
 
-## Mi változik a felhasználóknak?
+*Frissítve december 26-án: novemberben még a bejelentett kivezetésről írtunk. Azóta megtörtént, és új modell is érkezett, a cikket ennek megfelelően átírtuk.*
 
-Ha a ChatGPT-vel beszélgetni szoktál, a legtöbb esetben már most is a GPT-Live válaszol, vagyis a váltást valószínűleg észre sem veszed. A változás azoknak számít, akik kifejezetten a régi hangokat vagy a régi mód viselkedését szerették: december 11. után ezek nem választhatók.
+## Mi változott a felhasználóknak?
 
-A bejegyzés az OpenAI hivatalos kiadási jegyzetén alapul, amelyet egy kiadásjegyzet-gyűjtő oldalon és egy heti összefoglalóban olvastunk; a súgóoldalt közvetlenül nem tudtuk megnyitni.
+Ha korábban a Standard vagy az Advanced módot szeretted, ezek már nem választhatók. A cserébe kapott hangválaszték viszont bővült: tizenöt új hang közül lehet válogatni, ingyenes fiókkal is.
+
+A legnagyobb különbség a telefonon látszik. Plus vagy Pro előfizetéssel beszélgetés közben megmutathatsz valamit a kamerának, például egy étlapot, és megkérdezheted, melyik fogás húsmentes. Ha nem találod a funkciót, előbb frissítsd az alkalmazást.
 
 ## Mire jó a hangmód magyarul?
 
-A hangos beszélgetés ott erős, ahol a gépelés lassít: nyelvgyakorlásnál, próbainterjúnál, vagy amikor vezetés, főzés közben kérdeznél. Három ötlet, amelyhez kész promptunk van:
+A hangos beszélgetés ott erős, ahol a gépelés lassít: nyelvgyakorlásnál, próbainterjúnál, vagy amikor főzés közben kérdeznél. Három ötlet, amelyhez kész promptunk van:
 
 - [Nyelvgyakorlás beszélgetőpartnerrel](/promptok/nyelvgyakorlas-beszelgetopartnerrel/): a szintedhez igazodik, és a végén összeszedi a hibáidat.
 - [Állásinterjú próbainterjú](/promptok/allasinterju-probainterju/): kérdez, visszakérdez, majd értékel.
@@ -46,4 +44,6 @@ A hangos beszélgetés ott erős, ahol a gépelés lassít: nyelvgyakorlásnál,
 
 ## Mire figyelj?
 
-A hangos válasz meggyőzőbbnek hat, mint az írott, pedig ugyanúgy tévedhet. Számot, dátumot, nevet ne fogadj el hallás után; kérd el írásban is, és ellenőrizd. A beszélgetésbe se mondj be olyat, amit le sem írnál: jelszót, bankkártyaadatot, mások személyes adatait. Erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató ad listát.
+- **A hang meggyőzőbb, mint az írás.** Pedig ugyanúgy tévedhet. Számot, dátumot, nevet kérj el írásban is, és ellenőrizd.
+- **Nézd meg, mi látszik.** Képernyőmegosztás előtt zárd be a banki alkalmazást és a privát üzeneteidet, a kamerával pedig ne mutass mások adatait tartalmazó iratot.
+- **Kimondva is adat.** Olyat ne mondj be, amit le sem írnál. Erről a [Mit ne írj be egy AI-chatbe?](/utmutatok/mit-ne-irj-be-az-ai-ba/) útmutató ad listát.

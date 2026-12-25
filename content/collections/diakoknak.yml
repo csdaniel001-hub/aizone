@@ -3,8 +3,8 @@ short: "Diákoknak"
 seo_title: "AI promptok diákoknak: tanulás, vizsga, beadandó"
 description: "Promptok, amelyekkel az AI nem megoldja helyetted a feladatot, hanem megtanít rá: korrepetálás, kikérdezés, vizsgaterv, esszé és szakdolgozat."
 order: 2
-updated: "2026-11-15"
-prompts: [hazi-feladat-megertese, feynman-modszer, gyakorlokerdesek-sajat-jegyzetbol, jegyzet-rendszerezese, tanulasi-terv-vizsgaig, erettsegi-tetel-vazlat, fogalom-magyarazat-harom-szinten, kotelezo-olvasmany-megertese, fogalmazas-vazlat, visszajelzes-sajat-esszere, szakdolgozat-vazlat, angol-gyakorlas-sajat-hibakbol, nyelvgyakorlas-beszelgetopartnerrel, prezentacio-vazlata]
+updated: "2026-12-26"
+prompts: [hazi-feladat-megertese, feynman-modszer, gyakorlokerdesek-sajat-jegyzetbol, jegyzet-rendszerezese, tanulasi-terv-vizsgaig, erettsegi-tetel-vazlat, fogalom-magyarazat-harom-szinten, kotelezo-olvasmany-megertese, fogalmazas-vazlat, visszajelzes-sajat-esszere, szakdolgozat-vazlat, angol-gyakorlas-sajat-hibakbol, nyelvgyakorlas-beszelgetopartnerrel, prezentacio-vazlata, csoportmunka-felosztasa]
 intro: |
   Az AI kétféleképpen használható a tanulásban. Az egyik, hogy megírja helyetted a házit: gyors, de a dolgozatnál nem lesz ott. A másik, hogy korrepetitorként használod, aki éjjel is ráér, és tizedszer is elmagyarázza ugyanazt. Ez a válogatás a második módszerhez készült.
 

@@ -3,7 +3,7 @@ title: "Saját fotó átalakítása AI-jal: profilkép, avatar, új háttér"
 seo_title: "Saját fotó átalakítása AI-jal: így csináld"
 summary: "Profilkép, rajzfilmes avatar vagy új háttér a saját fotódból úgy, hogy felismerhető maradj: kész promptok, javítókörök és a gyakori hibák."
 date: "2026-11-15"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 9
 order: 11
 toc: true
@@ -19,9 +19,9 @@ Ha nem átalakítanád, csak feljavítanád a képet (élesség, zaj, régi fot�
 
 **ChatGPT.** A szövegmező melletti **+** jellel töltöd fel a fotót, és leírod, mit szeretnél. A november eleji Images 2.6 frissítés óta [a képen meg is jelölheted](https://openai.com/index/introducing-images-2-6/), melyik részét kell módosítani, ami háttér- vagy ruhacserénél sokat segít. Az OpenAI szerint a szereplők a többszöri szerkesztés során is egységesebbek maradnak.
 
-**Gemini.** Szintén a **+** jellel tölts fel. Az első feltöltésnél a Gemini rövid nyilatkozatot kér arról, hogy jogod van a képhez. A Flash vagy Pro modell mellett a Nano Banana 2 dolgozik, amely [több referenciaképet is elfogad](https://support.google.com/gemini/answer/14286560). Figyelj arra, hogy a gyors Flash-Lite mód nem többszöri szerkesztésre készült, és hogy a Google szerint saját fiókkal képet szerkeszteni csak 18 éven felül lehet.
+**Gemini.** Szintén a **+** jellel tölts fel. Az első feltöltésnél a Gemini rövid nyilatkozatot kér arról, hogy jogod van a képhez. A decemberben megjelent Nano Banana 3 [több referenciaképet is elfogad](https://support.google.com/gemini/answer/14286560), és a szerkesztőben a kép egyes elemeit külön is kijelölheted. A Google szerint képet szerkeszteni csak 18 éven felül lehet.
 
-**Midjourney.** A V8-as modellekben a weboldal Edit funkciójával dolgozhatsz, amely [legfeljebb négy referenciaképet](https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference) kezel. Előfizetés kell hozzá, és inkább stilizált, látványos képekhez erős; ha az arcod hű megtartása a cél, a chatbe épített eszközökkel általában kevesebb a javítgatás.
+**Midjourney.** A weboldal Edit funkciójával dolgozhatsz, amely [legfeljebb négy referenciaképet](https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference) kezel. Előfizetés kell hozzá, és inkább stilizált, látványos képekhez erős; ha az arcod hű megtartása a cél, a chatbe épített eszközökkel általában kevesebb a javítgatás.
 
 Mindhárom szolgáltatás elérhető Magyarországon, és a ChatGPT meg a Gemini magyar promptot is jól ért.
 

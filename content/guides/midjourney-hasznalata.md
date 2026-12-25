@@ -3,7 +3,7 @@ title: "Midjourney használata kezdőknek: előfizetés, felület, első képek"
 seo_title: "Midjourney használata: kezdő útmutató magyarul"
 summary: "A Midjourney a látványos, művészi képek eszköze. Melyik csomag kell, hogyan használd a webes felületen, mit jelentenek a paraméterek, és mire figyelj."
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 8
 order: 4.1
 toc: true
@@ -59,7 +59,7 @@ A paramétereket a prompt végére írod, két kötőjellel.
 | `--sref` | egy kép stílusának átvétele | `--sref` + képlink |
 | `--seed` | egy kép kis változtatással való megismétléséhez | `--seed 1234` |
 
-Az alapértelmezett verzió a dokumentáció szerint [a V8.2](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version). Régebbi cikkekben és videókban gyakran szerepel a `--cref` (karakterreferencia) és az `--oref`: ezek a V8-as modellekben nem működnek, a helyüket a webes **Edit** funkció vette át, amely legfeljebb négy referenciaképet kezel. Ha egy régi prompt nem úgy működik, ahogy a videóban látod, valószínűleg ez az oka.
+Az alapértelmezett verzió december 9. óta [a V9](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), a fenti paraméterek közül a dokumentáció a `--no`, a `--raw`, a `--s`, a `--c` és a `--sref` működését ehhez is megerősíti. Hogy miben jobb az elődjénél, arról [külön cikk szól](/ai-ujdonsagok/midjourney-v8-2-es-v9/). Régebbi cikkekben és videókban gyakran szerepel a `--cref` (karakterreferencia) és az `--oref`: ezekre a V9-ben ne építs, a helyüket a webes **Edit** funkció vette át, amely legfeljebb négy referenciaképet kezel. Ha egy régi prompt nem úgy működik, ahogy a videóban látod, valószínűleg ez az oka.
 
 ## Három jó első próba
 

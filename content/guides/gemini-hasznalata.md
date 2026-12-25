@@ -3,7 +3,7 @@ title: "Gemini használata: a Google AI-ja lépésről lépésre"
 seo_title: "Gemini használata magyarul: kezdő útmutató"
 summary: "A Gemini a Google-fiókoddal azonnal használható. Mit tud ingyen, mennyibe kerülnek a csomagok forintban, és melyik adatvédelmi kapcsolót nézd meg először."
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 8
 order: 1.3
 toc: true
@@ -57,7 +57,7 @@ A **Gem** egy elmentett, állandó utasításokkal ellátott Gemini. Ha rendszer
 
 ## Képek, kutatás, hang
 
-- **Képkészítés és -szerkesztés:** írd le, mit szeretnél, vagy tölts fel egy fotót, és mondd meg, mit változtasson. A Google szerint a saját fiókkal képet szerkeszteni 18 éves kortól lehet. A jó képprompt felépítését a [képgeneráló prompt felépítéséről](/utmutatok/kepgeneralo-prompt-felepitese/) szóló útmutató, a saját fotók átalakítását [ez az útmutató](/utmutatok/sajat-foto-atalakitasa-ai-val/) mutatja meg.
+- **Képkészítés és -szerkesztés:** írd le, mit szeretnél, vagy tölts fel egy fotót, és mondd meg, mit változtasson. A legújabb képmodell a december 8-án megjelent [Nano Banana 3](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/), amellyel saját stílust is elmenthetsz, és a kép egyes elemeit külön módosíthatod. Ingyenes fiókkal is elérhető, kisebb kerettel. A Google szerint ehhez és a képek szerkesztéséhez 18 évesnek kell lenned. A jó képprompt felépítését a [képgeneráló prompt felépítéséről](/utmutatok/kepgeneralo-prompt-felepitese/) szóló útmutató, a saját fotók átalakítását [ez az útmutató](/utmutatok/sajat-foto-atalakitasa-ai-val/) mutatja meg.
 - **Deep Research:** hosszabb kérdésnél a Gemini percekig keres, és forrásokkal ellátott jelentést készít. A forrásokat akkor is nyisd meg, ha a jelentés meggyőzőnek tűnik.
 - **Gemini Live:** élőszóban beszélgethetsz vele, telefonon a kamerát is megmutathatod neki. Erről bővebben: [Beszélgetés hangon az AI-jal](/utmutatok/beszelgetes-hangon-az-ai-val/).
 
@@ -80,4 +80,5 @@ A könyvtár promptjainál a **Megnyitás: Gemini** gomb a kitöltött szöveget
 
 - [Google: Gemini-csomagok és árak (magyar oldal)](https://gemini.google/subscriptions/?hl=hu)
 - [Gemini súgó: a tevékenységek kezelése és törlése](https://support.google.com/gemini/answer/13278892)
+- [Google: a Nano Banana 3 bemutatása](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
 - [Gemini súgó: képek készítése és szerkesztése](https://support.google.com/gemini/answer/14286560)

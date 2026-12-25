@@ -1,0 +1,87 @@
+title: "Késik a megrendelt autó: így szólj a vevőnek, mielőtt ő kérdezne rá"
+seo_title: "Késik az új autó szállítása: üzenet a vevőnek"
+summary: "A gyári csúszásról ír telefonos vázlatot és rövid levelet a vevőnek: mi történt, mi az új időpont, mi bizonytalan még, és mit tudsz addig felajánlani."
+category: autokereskedes
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [autókereskedés, szállítási határidő, késés, vevő, kommunikáció, új autó]
+published: "2026-12-26"
+published_at: '2026-12-26T01:26:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egy megrendelt autó később érkezik, mint ahogy ígértük. Segíts szólni a vevőnek.
+
+  Az autó, az eredeti és az új időpont: [RENDELÉS]
+  Mit tudunk a késés okáról, és mennyire biztos az új időpont: [OK]
+  A vevő helyzete (eladta a régi autóját, lejár valami, hányadik csúszás): [VEVŐ]
+  Mit ajánlhatok fel valóban: [LEHETŐSÉGEK]
+  Amit a szerződés mond a késésről, ha tudom: [SZERZŐDÉS]
+
+  Kérem:
+  1. Telefonos vázlatot: az első mondatban legyen benne a késés és az új időpont.
+  2. Rövid levelet a hívás utánra, amely írásban rögzíti a lényeget.
+  3. Válaszd szét, mi biztos és mi csak várható.
+  4. Írj választ három várható reakcióra: dühös, el akar állni, kedvezményt kér.
+  5. Mondd meg, mikor hívjam újra, akkor is, ha nincs hír.
+
+  Ne ígérj olyat, ami nincs a lehetőségeim között, és ne hárítsd a felelősséget a gyárra. Ha jogi kérdés jön elő, jelezd.
+example_input:
+  - field: RENDELÉS
+    value: "Családi egyterű, január közepére ígértük, most február végét jelzik."
+  - field: OK
+    value: "A gyár szerint egy alkatrész hiányzik. Az új időpont tájékoztató jellegű."
+  - field: VEVŐ
+    value: "Szabó úr, a régi autóját január 20-án átadja a vevőjének. Ez az első csúszás."
+  - field: LEHETŐSÉGEK
+    value: "Csereautó kedvezményes áron legfeljebb hat hétre, vagy egy hasonló készletes autó megtekintése."
+  - field: SZERZŐDÉS
+    value: "Nem néztem meg."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kereskedéssel készült.*
+
+  **1. Telefonon**
+  > „Jó napot, Szabó úr! Nem jó hírrel hívom: az autója nem január közepén, hanem várhatóan február végén érkezik. A gyárban egy alkatrész hiányzik. Tudom, hogy a régi autóját 20-án átadja, ezért két megoldást is hoztam. Elmondhatom?”
+
+  - *Első:* csereautó kedvezményes áron, legfeljebb hat hétre.
+  - *Második:* van egy hasonló autónk készleten, megnézheti a héten.
+
+  **2. Levél a hívás után**
+  > **Tárgy:** Új autója: várható érkezés február végén
+  >
+  > Tisztelt Szabó Úr!
+  >
+  > Köszönöm a mai beszélgetést. Írásban is összefoglalom:
+  > - Az autó várható érkezése január közepéről február végére módosult.
+  > - Ez a gyár mostani tájékoztatása, végleges dátumot még nem kaptunk.
+  > - Január 20-tól csereautót tudunk adni kedvezményes áron, legfeljebb hat hétre.
+  >
+  > Pénteken akkor is hívom, ha nincs újabb hírem.
+  >
+  > Elnézését kérem a kellemetlenségért.
+  > [név, telefonszám]
+
+  **3. Biztos és várható**
+  | Biztos | Csak várható |
+  |---|---|
+  | január közepén nem lesz itt | február vége |
+  | a csereautó lehetősége | hogy több csúszás nem jön |
+
+  Január 20-tól hat hét március 3-ig tart. Ha február végénél tovább csúszik az autó, a csereautó ideje is lejár. Erre előre legyen válaszod.
+
+  **4. Reakciók**
+  - **Dühös:** „Igaza van, ez nekünk is rossz, de Önnek okoz gondot. A 20-i átadást szeretném megoldani először.”
+  - **El akar állni:** „Megértem. Megnézem, mit ír erre a szerződés, és holnap délig pontos választ adok.” *Ne mondj igent vagy nemet, amíg nem nézted meg, és nem egyeztettél.*
+  - **Kedvezményt kér:** „Ezt nem tudom egyedül eldönteni. Holnapig megkérdezem, és visszahívom.”
+
+  **5. Következő hívás:** péntek, hír nélkül is. Utána hetente.
+why: |
+  A vevő a késést még elviseli, azt viszont nem, ha neki kell rákérdeznie. A prompt a hírrel kezd, nem a magyarázattal, és szétválasztja a biztosat a várhatótól, hogy ne legyen második csalódás. A pénteki hívás ígérete azért erős, mert akkor is betartható, ha a gyár nem válaszol.
+pitfalls:
+  - "A késés jogkövetkezményei a szerződéstől és a jogszabályoktól függenek. Elállási és kártérítési kérdésben előbb egyeztess a jogásszal, a prompt nem jogi tanácsadás."
+  - "A vevő nevét, rendelésszámát és telefonszámát ne másold be nyilvános chatbotba."
+follow_ups:
+  - "Másodszor is csúszik az autó. Írd át a hívást ennek megfelelően."
+  - "Írj rövid heti állapotüzenetet, amelyet SMS-ben küldhetek."
+core_fields: ["RENDELÉS", "OK", "LEHETŐSÉGEK"]

@@ -3,8 +3,8 @@ short: "Vállalkozóknak"
 seo_title: "AI promptok kisvállalkozóknak: ajánlat, marketing"
 description: "Értékajánlat, megkeresés, ajánlatkövetés, közösségi média, reklamációkezelés: válogatott AI promptok egyéni és kisvállalkozóknak."
 order: 5
-updated: "2026-11-15"
-prompts: [ertekajanlat-megfogalmazasa, landing-oldal-szovegvazlat, hideg-email-elso-megkereses, linkedin-megkereses, igenyfelmero-hivas-kerdesei, ajanlat-utankovetese, arkifogas-kezelese, targyalas-elokeszitese, instagram-poszt-szovege, kozossegi-media-tartalomnaptar, logootletek-vazlat, valasz-reklamaciora, negativ-ertekeles-megvalaszolasa, dontesi-memo]
+updated: "2026-12-26"
+prompts: [ertekajanlat-megfogalmazasa, landing-oldal-szovegvazlat, hideg-email-elso-megkereses, linkedin-megkereses, igenyfelmero-hivas-kerdesei, ajanlat-utankovetese, arkifogas-kezelese, targyalas-elokeszitese, instagram-poszt-szovege, kozossegi-media-tartalomnaptar, logootletek-vazlat, valasz-reklamaciora, negativ-ertekeles-megvalaszolasa, dontesi-memo, arkerdesre-valasz-egyeztetes-elott, husegprogram-kisvallalkozasnak]
 intro: |
   Kisvállalkozóként nincs marketingosztályod, értékesítési csapatod és asszisztensed: ezeket a feladatokat te végzed, többnyire este. Az AI ebben a helyzetben olyan, mint egy gyors, sokoldalú segéd, aki megírja az első változatot, hogy neked csak dönteni és javítani kelljen.
 

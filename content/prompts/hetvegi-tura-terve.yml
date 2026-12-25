@@ -1,0 +1,74 @@
+title: "Hétvégi túra megtervezése: táv, idő, sötétedés, visszaút"
+seo_title: "Túraterv készítése: táv, idő, felszerelés"
+summary: "A túraútvonal adataiból és a csapat kondíciójából reális időterv készül indulási idővel, pihenőkkel, visszafordulási ponttal és a felszerelés listájával."
+category: sport
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [túra, kirándulás, természetjárás, időterv, felszerelés, hétvége]
+published: "2026-12-26"
+published_at: '2026-12-26T01:07:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egynapos túrát szervezek. Segíts reális időtervet és felszereléslistát készíteni.
+
+  Az útvonal: táv, szintemelkedés, körtúra vagy oda-vissza: [ÚTVONAL]
+  Kik jönnek, milyen kondícióban, van-e gyerek vagy kutya: [CSAPAT]
+  Mikor megyünk, mikor sötétedik, milyen időt mondanak: [IDŐPONT]
+  Hogyan jutunk oda és haza (autó, utolsó busz): [KÖZLEKEDÉS]
+
+  Kérem:
+  1. Számold ki a menetidőt, és írd le a számítást, hogy ellenőrizhessem. A leglassabb emberhez igazodj.
+  2. Adj időtervet indulással, pihenőkkel, érkezéssel, legalább másfél óra tartalékkal sötétedés előtt.
+  3. Jelölj ki egy időpontot, amikor vissza kell fordulni, bárhol tartunk.
+  4. Írd le a felszerelést ehhez az évszakhoz, személyenként és közösen.
+  5. Mondd meg, ha a terv a csapatnak túl nehéz, és mit rövidítenél.
+
+  Ösvényt, forrást, menedékházat ne nevezz meg, ha én nem írtam, mert nem tudod ellenőrizni.
+example_input:
+  - field: ÚTVONAL
+    value: "Körtúra, 12 km, 450 m szintemelkedés, erdei úton."
+  - field: CSAPAT
+    value: "Négy felnőtt, közepes kondícióban, egyikük ritkán túrázik."
+  - field: IDŐPONT
+    value: "Január közepe, sötétedés kb. 16:30. 0 fok körül, helyenként hó."
+  - field: KÖZLEKEDÉS
+    value: "Autóval, 1 óra út."
+example_tool: Claude
+example_output: |
+  *A példa kitalált túrával készült.*
+
+  **1. Menetidő**
+  - 12 km, óránként 3,5 km-rel (havas út, lassabb társ): kb. 3 óra 25 perc
+  - 450 m emelkedő, 100 méterenként 10 perc: 45 perc
+  - Séta összesen: **kb. 4 óra 10 perc**, pihenőkkel együtt **5 óra**
+
+  **2. Időterv**
+  | Idő | Mi történik? |
+  |---|---|
+  | 8:30 | indulás otthonról |
+  | 9:45 | séta kezdete (15 perc cipőhúzás, eligazítás) |
+  | 11:15 | első pihenő, 10 perc, meleg tea |
+  | 12:30 | ebéd, 30 perc. Ennél hosszabb állásban kihűltök |
+  | 14:45 | vissza az autónál |
+
+  A sötétedésig így 1 óra 45 perc tartalék marad.
+
+  **3. Visszafordulás:** ha **12:30-kor** még nem vagytok túl a kör felén, forduljatok vissza azon az úton, amelyen jöttetek. A körtúránál könnyű azt mondani, hogy „már csak kicsi van hátra”.
+
+  **4. Felszerelés**
+  - **Mindenkinél:** vízálló bakancs, réteges ruha, sapka, kesztyű, tartalék zokni, 1 liter víz vagy tea, étel, fejlámpa.
+  - **Közösen:** letöltött térkép két telefonon, külső akkumulátor, elsősegélycsomag, izolációs fólia, csúszásgátló a cipőre.
+
+  **5. Nem túl nehéz?** A ritkán túrázó társnak ez télen hosszú nap. Ha nem biztos magában, válasszatok 8 km körüli útvonalat, vagy olyat, amelyet félúton le lehet rövidíteni.
+
+  **Indulás előtt:** mondjátok meg valakinek otthon, merre mentek, és mikorra várjon jelentkezést.
+why: |
+  A túrák nagy része azért csúszik sötétbe, mert a terv csak a távot nézi, az emelkedőt, a pihenőt és a lassabb társat nem. A prompt kiszámolja és meg is mutatja a menetidőt, így át tudod írni, ha gyorsabbak vagytok. A visszafordulási idő előre eldönti azt a vitát, amelyet fáradtan nehéz lefolytatni.
+pitfalls:
+  - "Az útvonalat hivatalos turistatérképen, az időjárást indulás előtti este és reggel is ellenőrizd. A chatbot egyiket sem ismeri biztosan."
+  - "Lezárt szakaszról vagy vadászatról az illetékes erdészet vagy nemzeti park oldalán tájékozódj."
+follow_ups:
+  - "Írd át a tervet úgy, hogy egy 6 éves gyerek is velünk jön."
+  - "Fogalmazz meg egy üzenetet a csapatnak a találkozóval és a felszereléssel."
+core_fields: ["ÚTVONAL", "CSAPAT", "IDŐPONT"]

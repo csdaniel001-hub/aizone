@@ -1,0 +1,79 @@
+title: "Fejvadász írt? Válasz, amely nyitva hagyja az ajtót, és közben szűr is"
+seo_title: "Fejvadász megkeresésére válasz: minták"
+summary: "Az állásajánlatos üzenetre háromféle választ ír aszerint, hogy érdekel, talán, vagy most nem, és megmutatja, mit kérdezz meg, mielőtt telefonáltok."
+category: allaskereses
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fejvadász, LinkedIn, álláslehetőség, válasz, karrier, bérsáv]
+published: "2026-12-26"
+published_at: '2026-12-26T01:24:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Megkeresett egy fejvadász vagy toborzó. Segíts jól válaszolni.
+
+  Az üzenete: [ÜZENET]
+  A mostani helyzetem, és mennyire vagyok nyitott: [HELYZETEM]
+  Ami nekem fontos vagy kizáró ok: [SZEMPONTOK]
+  Milyen hangnemben írok: [HANGNEM]
+
+  Kérem:
+  1. Mondd meg, mi derül ki az üzenetből, mi hiányzik, és van-e benne gyanús jel.
+  2. Írj három rövid választ: érdekel, talán, most nem.
+  3. A „talán” válaszban legyen legfeljebb három kérdés, köztük a bérsáv.
+  4. Írd le, mit ne áruljak el az első üzenetben.
+  5. Adj négy kérdést az első telefonhoz.
+
+  Ne legyen hízelgő vagy túl lelkes. Ne állíts rólam olyat, amit nem írtam.
+example_input:
+  - field: ÜZENET
+    value: "Kedves Nóra! Izgalmas lehetőségem van egy dinamikusan fejlődő nemzetközi cégnél pénzügyi vezető pozícióra. Mikor tudnánk beszélni? Üdv, Gergely"
+  - field: HELYZETEM
+    value: "Pénzügyi controller vagyok, jól érzem magam, de vezetői szerepért váltanék."
+  - field: SZEMPONTOK
+    value: "Legalább heti két nap otthoni munka. Budapest. Nem mennék vissza könyvvizsgálathoz."
+  - field: HANGNEM
+    value: "Udvarias, tömör, tegeződő."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **1. Mi derül ki?**
+  - **Tudjuk:** pénzügyi vezetői szerep, nemzetközi cég.
+  - **Nem tudjuk:** a cég nevét, a helyszínt, a bérsávot, hány embert vezetnél, miért üres a hely.
+  - **Gyanús jel:** önmagában nincs, a fejvadász gyakran nem írja le elsőre a cég nevét. Az üzenet viszont általános, lehet, hogy sokan megkapták. Nézd meg a profilját és a cégét.
+
+  **2. Három válasz**
+
+  *Érdekel:*
+  > Szia Gergely! Köszönöm, vezetői szerep érdekel. Átküldenéd előtte a munkaköri leírást és a bérsávot? Csütörtökön vagy pénteken 17 óra után tudok beszélni.
+
+  *Talán:*
+  > Szia Gergely! Köszönöm a megkeresést. Jó helyen vagyok, de vezetői szerepért elgondolkodnék. Mielőtt telefonálunk, három kérdés:
+  > 1. Mekkora a bérsáv?
+  > 2. Budapesti a hely, és megoldható heti két nap otthoni munka?
+  > 3. Hány fős csapatot kell vezetni?
+  > Ha ezek rendben vannak, szívesen beszélek.
+
+  *Most nem:*
+  > Szia Gergely! Köszönöm, hogy gondoltál rám, most nem szeretnék váltani. Ha később budapesti pénzügyi vezetői szereped lesz, írj nyugodtan.
+
+  **3. Amit most ne írj le**
+  - a mostani fizetésedet
+  - hogy mennyire szeretnél váltani
+  - a munkahelyed belső ügyeit
+
+  **4. Az első telefonhoz**
+  1. Ki a megbízó, és kizárólagos-e a megbízásod?
+  2. Miért üres a pozíció, mi lett az előző vezetővel?
+  3. Milyen a folyamat, hány kör, mikorra döntenek?
+  4. Elküldöd-e bárkinek az önéletrajzomat a jóváhagyásom nélkül?
+why: |
+  Sokan vagy nem válaszolnak a fejvadásznak, vagy rögtön telefonálnak, és fél óra után derül ki, hogy a bér feleannyi. Három rövid kérdés ezt az elején kiszűri. Az utolsó telefonos kérdés azért fontos, mert ha ketten is beküldik az önéletrajzodat ugyanoda, abból kellemetlen helyzet lehet.
+pitfalls:
+  - "Ha pénzt, személyi okmányt vagy bankszámlaadatot kér a jelentkezéshez, az csalás. Ne válaszolj."
+  - "Céges e-mail-címről és gépről ne levelezz állásügyben."
+follow_ups:
+  - "Visszaírta a bérsávot, és alacsonyabb, mint amit szeretnék. Mit válaszoljak?"
+  - "Készíts egy háromperces bemutatkozást az első telefonhoz a megadott adatokból."
+core_fields: ["ÜZENET", "HELYZETEM"]

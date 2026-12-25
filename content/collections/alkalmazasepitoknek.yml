@@ -3,8 +3,8 @@ short: "Alkalmazásépítőknek"
 seo_title: "Vibe coding kezdőknek: promptok az első alkalmazáshoz"
 description: "Válogatott promptok azoknak, akik programozói tudás nélkül építenének alkalmazást vagy honlapot AI-jal: tervezés, építés, hibák, mentés, biztonság és élesítés."
 order: 10
-updated: "2026-11-15"
-prompts: [elso-prompt-uj-alkalmazashoz, adatok-megtervezese-az-alkalmazashoz, kepernyo-megtervezese-szavakkal, mentes-es-verziok-kezdoknek, szabalyfajl-a-kodolo-ai-nak, uj-funkcio-kis-lepesben, elakadt-ai-ujrainditasa, ai-irta-kod-magyarazata, elesites-elotti-biztonsagi-atnezes, alkalmazas-elesitese-lepesrol-lepesre, automatizalas-megtervezese, honlap-felepitese-es-menuje]
+updated: "2026-12-26"
+prompts: [elso-prompt-uj-alkalmazashoz, adatok-megtervezese-az-alkalmazashoz, kepernyo-megtervezese-szavakkal, mentes-es-verziok-kezdoknek, szabalyfajl-a-kodolo-ai-nak, uj-funkcio-kis-lepesben, elakadt-ai-ujrainditasa, ai-irta-kod-magyarazata, elesites-elotti-biztonsagi-atnezes, alkalmazas-elesitese-lepesrol-lepesre, automatizalas-megtervezese, honlap-felepitese-es-menuje, kell-e-bejelentkezes-az-alkalmazasba, fizetes-beepitesenek-elokeszitese]
 intro: |
   Van egy ötleted, és hallottad, hogy ma már kódolás nélkül is meg lehet építeni. Ez igaz, de a siker nem azon múlik, melyik eszközt választod, hanem azon, milyen sorrendben és mekkora lépésekben haladsz. Ez a válogatás az elejétől a végéig végigvisz: a promptok abban a sorrendben állnak, ahogy használni érdemes őket.
 

@@ -1,0 +1,82 @@
+title: "Kilépő beszélgetés: kérdések, amelyekre őszinte választ is kaphatsz"
+seo_title: "Kilépő interjú kérdések vezetőknek, HR-eseknek"
+summary: "A távozó kolléga helyzetéhez igazított kérdéssort és menetrendet ad a kilépő beszélgetéshez, és megmutatja, hogyan lesz a válaszokból valódi változás."
+category: vezetes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [kilépő interjú, felmondás, HR, vezetés, visszajelzés, csapat]
+published: "2026-12-26"
+published_at: '2026-12-26T01:23:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egy kollégám távozik, és kilépő beszélgetést tartok vele. Segíts felkészülni, hogy ne formaság legyen.
+
+  A távozó szerepe, mióta van itt, mit tudok a távozás okáról: [KOLLÉGA]
+  Ki vezeti a beszélgetést (közvetlen vezető, HR, más): [KI VEZETI]
+  Mit szeretnék megérteni: [KÉRDÉSEIM]
+  Ami érzékeny vagy feszült: [ÉRZÉKENY]
+
+  Kérem:
+  1. Mondd meg, jó ember vezeti-e a beszélgetést. Ha szerinted nem, javasolj mást.
+  2. Írj egy nyitást, amelyből kiderül, mire használjuk, amit mond, és mit nem tudok megígérni.
+  3. Adj hat-nyolc nyitott kérdést. Előbb konkrét helyzetekre kérdezz, csak utána véleményre.
+  4. Jelöld, melyik kérdést ne tegyem fel, mert vádnak vagy marasztalásnak hangzik.
+  5. Írj három mondatot arra, ha kritikát kapok, és legszívesebben védekeznék.
+  6. Adj egy egyszerű táblázatot, amelyben a válaszokból teendő lesz.
+
+  Ne próbáld meg rábeszéltetni velem, hogy maradjon.
+example_input:
+  - field: KOLLÉGA
+    value: "Tamás, senior tesztelő, négy éve van itt. Azt mondta, több fizetést kapott máshol."
+  - field: KI VEZETI
+    value: "Én, a közvetlen vezetője."
+  - field: KÉRDÉSEIM
+    value: "Tényleg csak a pénz miatt megy-e. Más is készül-e elmenni."
+  - field: ÉRZÉKENY
+    value: "Tavaly nem kapta meg a csapatvezetői helyet, én döntöttem."
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **1. Te vezesd?**
+  Ne egyedül te. A tavalyi döntés a tiéd volt, erről neked valószínűleg nem beszél nyíltan. Kérd meg a HR-t vagy egy másik vezetőt a beszélgetésre, te pedig külön ülj le vele elköszönni és megköszönni a munkáját.
+
+  **2. Nyitás**
+  > Köszönöm, hogy időt szánsz rá. Azért ülünk le, hogy értsük, min változtassunk azoknak, akik maradnak. Amit mondasz, összefoglalva kerül a vezetőkhöz. Teljes névtelenséget nem ígérhetek, mert kevesen vagyunk, ezért ha valamit nem szeretnél továbbadni, szólj.
+
+  **3. Kérdések**
+  1. Mikor gondoltál először arra, hogy váltasz? Mi történt akkoriban?
+  2. Mi volt az utolsó olyan hét, amikor jó érzés volt itt dolgozni?
+  3. Mi az, amit az új helyen másképp fogsz csinálni?
+  4. Volt olyan, amit többször jeleztél, és nem változott?
+  5. Hogyan élted meg a tavalyi csapatvezetői döntést és azt, ahogyan elmondtuk?
+  6. Mire figyeljen az, aki a helyedre jön?
+  7. Mi az az egy dolog, amit holnap megváltoztatnál?
+
+  **4. Ezt ne kérdezd**
+  - „Ki készül még elmenni?” Kínos helyzetbe hozza, és nem fog válaszolni. Helyette: „Mi az, ami szerinted másoknak is nehéz?”
+  - „Mennyit kapsz ott?” Ha akarja, elmondja.
+  - „Mit tehetnénk, hogy maradj?” Erre már nem ez a beszélgetés való.
+
+  **5. Ha kritikát kapsz**
+  - „Ezt így még nem hallottam, köszönöm.”
+  - „Tudsz mondani rá egy példát?”
+  - „Leírom, és nem magyarázkodom, mert most az a fontos, te hogyan élted meg.”
+
+  **6. A beszélgetés után**
+  | Mit mondott? | Hallottuk már mástól? | Mit teszünk? | Ki, meddig? |
+  |---|---|---|---|
+  | | igen / nem | | |
+
+  Ha egy sor második oszlopában igen áll, az már nem egyetlen ember véleménye.
+why: |
+  A „több pénzt kaptam” gyakran a legkönnyebben kimondható ok, nem az egyetlen. A konkrét helyzetekre kérdező mondatokból többet tudsz meg, mint a „mi volt a baj?” kérdésből. A prompt azt is kimondja, ha nem neked kellene vezetned a beszélgetést, mert ezen sok múlik.
+pitfalls:
+  - "Olyan titoktartást ne ígérj, amelyet nem tudsz betartani."
+  - "Zaklatás, megkülönböztetés vagy szabálytalanság említésekor ne folytasd kérdéssorral: a cég erre szolgáló eljárása szerint járj el. A prompt nem jogi tanácsadás."
+  - "A jegyzetet név nélkül másold be a chatbe."
+follow_ups:
+  - "Írd meg az elköszönő beszélgetést is, amelyet én tartok vele."
+  - "Itt van öt kilépő beszélgetés névtelen jegyzete. Mi ismétlődik bennük?"
+core_fields: ["KOLLÉGA", "KI VEZETI"]

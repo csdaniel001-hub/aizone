@@ -7,7 +7,7 @@ tools: [chatgpt, claude, gemini, copilot]
 tags: [guild, raid, MMO, beosztás, szervezés, közösség]
 published: "2026-12-11"
 published_at: '2026-12-11T17:30:00'
-updated: "2026-12-11"
+updated: "2026-12-26"
 tested: []
 prompt: |
   Guildvezető vagyok, raidet szervezek. Segíts összerakni a beosztást a jelentkezésekből.
@@ -39,14 +39,14 @@ example_output: |
   *A példa kitalált guilddel készült.*
 
   **1. Időpont: szerda 20:00**
-  Szerdán 7-en értek rá (Mira, Bence, Lili, Dóri, Gergő, Zoli, Réka), pénteken 8-an, de pénteken nincs Mira, és akkor Bence az egyetlen tank. Szerdán megvan a két tank (Mira és Bence), de 8 helyett 7 ember van. Ha a 8. hely betölthető, a szerda az erősebb. Ha nem, a péntek az egyetlen teljes alkalom.
+  Szerdán 7-en értek rá (Mira, Bence, Lili, Dóri, Gergő, Zoli, Réka), pénteken 8-an, de pénteken nincs Mira, és akkor Bence az egyetlen tank. Szerdán megvan a két tank (Mira és Bence), de 8 helyett 7 ember van. A pénteki csapat létszámra teljes, de egy tankkal és három healerrel nem indulhat. Szerdán csak egy DPS hiányzik, azt könnyebb pótolni.
 
   **2. Beosztás (szerda)**
   - **Tank:** Mira (Paladin, fő tank), Bence (Warrior, második tank)
   - **Heal:** Lili (White Mage), Dóri (Sage)
   - **DPS:** Gergő (Black Mage), Zoli (Samurai), Réka (Bard), + 1 üres hely
 
-  Bence tankként kell, mert nélküle Mira egyedül maradna. A Dragoonját pénteken érdemes hozni, ha ott más tankol.
+  Bence tankként kell, mert nélküle Mira egyedül maradna. A Dragoonját akkor érdemes hozni, ha lesz harmadik tankotok.
 
   **3. Tartalék**
   Szerdára nincs tartalék, mindenki be van osztva. Pénteken Ákos (heal) és Tomi (DPS) tud jönni.
@@ -59,7 +59,7 @@ example_output: |
   > Tank: Mira, Bence · Heal: Lili, Dóri · DPS: Gergő, Zoli, Réka
   > Egy DPS-hely még szabad, szólj, ha jönnél!
   > Lemondani legkésőbb kedd estig lehet, hogy legyen idő pótolni.
-  > Pénteken Tomival egy tanulós kört csinálunk, ha összejön a csapat.
+  > Pénteken Tomival egy tanulós kört csinálunk, ha akad még egy tank.
 why: |
   A raidszervezés ott csúszik el, hogy a beosztás csak a fejekben van, és az utolsó pillanatban derül ki, hogy nincs tank. A prompt a szerepek szerint nézi a csapatot, nem csak a létszámot, és megnevezi a gyenge pontot, mielőtt gond lenne belőle. A kész Discord-üzenet a lemondási határidővel együtt sok kérdéstől kímél meg.
 pitfalls:

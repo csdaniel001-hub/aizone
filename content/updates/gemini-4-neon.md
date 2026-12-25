@@ -11,7 +11,7 @@ related:
 - hibakereses-hibauzenetbol
 - funkcio-specifikacio-kodolas-elott
 - ismeretlen-kod-megertese
-updated: '2026-11-19'
+updated: "2026-12-26"
 features:
 - name: Hol a helye a családban
   text: A Google a legnehezebb, hosszan futó munkákra a Carbont, a gyors, mindennapi feladatokra a Hydrogent szánja. A Neon a kettő között áll, a mélységet és a költséget próbálja egyensúlyba hozni.
@@ -21,7 +21,11 @@ features:
   text: A modell négy fokozatban gondolkodik, alapból a „high” szinten. A Google szerint ez feladatonként 32 százalékkal olcsóbb, mint a Carbon.
 - name: Fejlesztői ár
   text: Millió bemeneti tokenenként 3, kimeneti tokenenként 15 dollár, 1 millió tokenes kontextusablakkal. Ez a cég közlése.
+- name: Azóta új kistestvért kapott
+  text: "December 18-án a Hydrogen utódjaként megjelent a Gemini Helium. A Google szerint gyorsabb, és azonos feladathoz több mint 40 százalékkal kevesebb kimeneti tokent használ."
 sources:
+- title: Introducing Gemini Helium (Google blog)
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 - title: Introducing Gemini 4 Neon (Google blog)
   url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
 ---
@@ -30,6 +34,10 @@ sources:
 ## Miért fontos?
 
 A Google eddig két végletet kínált: a gyors, olcsóbb Hydrogent és a drága, lassú, de alapos Carbont. A Neon a kettő közé lép. A legtöbb munkahelyi feladathoz, például egy hosszabb elemzéshez, egy program hibájának felderítéséhez vagy egy szerződés átnézéséhez ez a középút lehet a legjobb ár-érték arány.
+
+## A Hydrogen helyén már a Helium fut
+
+*Frissítve december 26-án.* A Google december 18-án kiadta a Gemini Heliumot, amely a gyors, mindennapi feladatokra szánt Hydrogent váltja. A Neon szerepe nem változott, továbbra is a nehezebb munkáké. A Helium az ingyenes felhasználókhoz is eljut: a Google szerint náluk az automatikus modellválasztás kapcsolja be, amikor a kérés indokolja, a legtöbb kérésre viszont a Flash-Lite válaszol. A bevezetés a cég szerint világszerte zajlik, országlistát nem közölt.
 
 ## Amit a Google állít róla
 

@@ -1,0 +1,85 @@
+title: "Fájlnevezési rend a közös mappához: vége a „végleges_v3_jó” korszaknak"
+seo_title: "Fájlnevezési szabály közös mappához, mintákkal"
+summary: "A közös mappátok valódi fájlneveiből egyszerű elnevezési és mapparendet készít, átnevezett mintákkal és egy olyan leírással, amelyet a csapat be is tart."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [fájlnév, mappa, rendszerezés, közös meghajtó, csapat, verziókezelés]
+published: "2026-12-26"
+published_at: '2026-12-26T01:22:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  A közös mappánkban senki nem talál semmit. Segíts egyszerű elnevezési rendet kialakítani.
+
+  Néhány valódi fájlnév, ahogy most vannak: [FÁJLNEVEK]
+  Milyen munkáink vannak, és hogyan keresünk rájuk (ügyfél, dátum, projekt): [KERESÉS]
+  Hányan használjuk, és hol van a mappa: [KÖRNYEZET]
+  Ami kötött (ügyfélkód, iktatószám): [KÖTÖTTSÉG]
+
+  Kérem:
+  1. Mondd meg, mi a három legnagyobb gond a mostani nevekkel.
+  2. Adj egy névsablont legfeljebb négy elemmel, és indokold a sorrendet.
+  3. Nevezd át a felsorolt fájlokat. Ha valamelyikről nem derül ki, mi az, kérdezz.
+  4. Javasolj mappaszerkezetet, legfeljebb három szint mélyen.
+  5. Írd le, hogyan jelöljük a vázlatot, a jóváhagyottat és a régit.
+  6. Írj egy féloldalas leírást a csapatnak, és egy tervet az átállásra. A régi fájlokat ne kelljen mind átnevezni.
+example_input:
+  - field: FÁJLNEVEK
+    value: "ajánlat_végleges_v3_jó.docx; Kovács kft új.docx; szerz.pdf; 2026 márc ajánlat Kovács.docx; logo FINAL final.png"
+  - field: KERESÉS
+    value: "Mindig ügyfél szerint keresünk, azon belül a legfrissebbet."
+  - field: KÖRNYEZET
+    value: "Öten használjuk, OneDrive, verzióelőzmény van."
+  - field: KÖTÖTTSÉG
+    value: "Nincs."
+example_tool: Claude
+example_output: |
+  *A példa kitalált céggel készült.*
+
+  **1. A három fő gond**
+  - Nem derül ki, melyik ügyfélé a fájl.
+  - A „végleges” szó semmit nem jelent, ha kettő is van belőle.
+  - A dátum hol van, hol nincs, és mindenhol máshogy írva.
+
+  **2. Névsablon**
+  `ügyfél_típus_dátum_állapot`, például `kovacs_ajanlat_2026-03-12_kesz.docx`
+
+  Az ügyfél áll elöl, mert úgy kerestek. A dátum év-hónap-nap formában van, így a név szerinti sorrend egyben időrend is. Ékezet és szóköz nélkül a fájl minden rendszerben gond nélkül megnyílik.
+
+  **3. Átnevezve**
+  | Régi | Új |
+  |---|---|
+  | 2026 márc ajánlat Kovács.docx | kovacs_ajanlat_2026-03-**??**_kesz.docx (melyik napon ment ki?) |
+  | ajánlat_végleges_v3_jó.docx | **?** melyik ügyfélé? |
+  | Kovács kft új.docx | **?** szerződés, ajánlat vagy levél? |
+  | szerz.pdf | **?** kivel és mikor kötöttétek? |
+  | logo FINAL final.png | sajat_logo_**dátum**_kesz.png, ha a ti logótok |
+
+  Ötből háromról a gazdája sem mondaná meg ránézésre, mi az. Ezért kell a szabály.
+
+  **4. Mappák**
+  ```
+  Ugyfelek / Kovacs / Ajanlatok
+                    / Szerzodesek
+  Sajat    / Arculat
+  ```
+
+  **5. Állapot**
+  - `vazlat`: még dolgozunk rajta
+  - `kesz`: kiküldve vagy jóváhagyva, nem írjuk felül
+  - A régi változatot ne mentsétek külön, a OneDrive megőrzi az előzményeket.
+
+  **6. Leírás a csapatnak**
+  > Hétfőtől minden új fájl neve: **ügyfél_típus_dátum_állapot**. Kisbetű, ékezet és szóköz nélkül. Példa: `kovacs_ajanlat_2026-03-12_kesz.docx`. „Végleges” és „v2” nincs többé. Ha nem tudod, hova tedd, kérdezz a csoportban.
+
+  **Átállás:** csak az új fájlokra érvényes. A régiekből azt nevezzétek át, amelyiket megnyitjátok. Fél év után a hozzá nem nyúlt régiek mehetnek egy `Archiv` mappába.
+why: |
+  A bonyolult iktatási rendet két hétig tartja be mindenki. A prompt a valódi fájlneveitekből indul, és a sablon első eleme az lesz, ami alapján kerestek. A régi fájlok tömeges átnevezését szándékosan kerüli, mert az napokig tart, és attól megy el a csapat kedve.
+pitfalls:
+  - "Az átnevezés eltörheti azokat a linkeket és hivatkozásokat, amelyek a régi névre mutatnak. Megosztott fájlnál előbb próbáld ki eggyel."
+  - "Ha a fájlnevekben ügyfelek vagy magánszemélyek neve szerepel, bemásolás előtt cseréld ki őket."
+follow_ups:
+  - "Bővítsd a sablont úgy, hogy számlák és fotók is beleférjenek."
+  - "Írj három mondatot arra az esetre, ha egy kolléga továbbra is „végleges” néven ment."
+core_fields: ["FÁJLNEVEK", "KERESÉS"]

@@ -1,0 +1,84 @@
+title: "Hűségprogram kisvállalkozásnak: egyszerű jutalom, amelyen nem buksz"
+seo_title: "Hűségprogram kisvállalkozásnak: ötlet, számolás"
+summary: "A vásárlási szokásokból és az árrésből egyszerű hűségprogramot tervez, kiszámolja, mibe kerül egy jutalom, és megmondja, mikor nem éri meg elindítani."
+category: marketing
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [hűségprogram, visszatérő vásárló, kisvállalkozás, pontgyűjtés, árrés, marketing]
+published: "2026-12-26"
+published_at: '2026-12-26T01:29:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Hűségprogramot szeretnék a vállalkozásomnak. Segíts egyszerűt tervezni, és számold ki, megéri-e.
+
+  Mit árulok, és mennyi egy átlagos vásárlás: [VÁLLALKOZÁS]
+  Milyen gyakran jönnek vissza a vevők: [GYAKORISÁG]
+  Mennyi marad egy vásárláson (árrés forintban vagy százalékban): [ÁRRÉS]
+  Mivel tudom követni a vásárlásokat (kártya, pénztárprogram, semmi): [ESZKÖZ]
+  Mit szeretnék elérni: [CÉL]
+
+  Kérem:
+  1. Mondd meg, való-e hűségprogram ehhez a vállalkozáshoz. Ha nem, mi lenne jobb.
+  2. Tervezz egy programot, amely egy mondatban elmondható a pultnál.
+  3. Számold ki, mennyibe kerül egy jutalom, és az árrés hány százalékát viszi el.
+  4. Számold ki, mennyivel többször kell visszajönnie a vevőnek, hogy megérje.
+  5. Írd le a szabályokat: lejárat, kivételek, mi történik elveszett kártyánál.
+  6. Mondd meg, mit mérjek az első három hónapban, és mikor állítsam le.
+
+  A számítást lépésenként mutasd. Hiányzó adatnál kérdezz, ne becsülj.
+example_input:
+  - field: VÁLLALKOZÁS
+    value: "Kávézó, egy átlagos vásárlás 1 500 Ft."
+  - field: GYAKORISÁG
+    value: "A törzsvendégek kb. havi 4 alkalommal jönnek."
+  - field: ÁRRÉS
+    value: "Vásárlásonként kb. 900 Ft marad. Egy cappuccino alapanyaga 300 Ft."
+  - field: ESZKÖZ
+    value: "Papírkártya, pecsét."
+  - field: CÉL
+    value: "Jöjjenek gyakrabban."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kávézó adataival készült.*
+
+  **1. Való-e ide?** Igen. Gyakori, kis összegű vásárlás, itt egy pecsétes kártya jól működik.
+
+  **2. A program egy mondatban**
+  > „Minden vásárlásnál kapsz egy pecsétet, nyolc után a kilencedik cappuccino a vendégünk.”
+
+  Az első kártyát egy ajándék pecséttel add oda, így a vendég rögtön úgy érzi, elkezdte.
+
+  **3. Mibe kerül egy jutalom?**
+  - Nyolc vásárlás árrése: 8 × 900 = 7 200 Ft
+  - Az ajándék cappuccino alapanyaga: 300 Ft
+  - 300 / 7 200 = **4,2%**
+
+  Az ajándék pecséttel az első kártya hét vásárlás után betelik: 300 / 6 300 = 4,8%.
+
+  Ha viszont a vendég az ajándék helyett amúgy vett volna egy kávét, akkor nem 300, hanem kb. 900 Ft árréstől is elesel. Együtt 1 200 Ft, az árrés 16,7%-a. A valóság a kettő között lesz.
+
+  **4. Mikor éri meg?**
+  Rossz esetben jutalmanként 1 200 Ft a költség, ez 1 200 / 900 = 1,33 vásárlás. Kártyánként tehát **két plusz látogatás** már biztosan nyereség. Havi négy alkalomnál egy kártya kb. két hónapig tart, vagyis havi egy plusz látogatás elég.
+
+  **5. Szabályok**
+  - egy vásárlás, egy pecsét, összegtől függetlenül
+  - a kártya hat hónapig érvényes, ezt írd rá
+  - elveszett kártyát nem pótoltok, de újat ajándék pecséttel adtok
+  - más akcióval nem vonható össze
+
+  **6. Mit mérj?**
+  - hány kártyát adtál ki, és hány jött vissza betelve
+  - a betelt kártyák átlagosan mennyi idő alatt teltek be (dátum a kártyán)
+  - *Leállítanám,* ha három hónap után is csak azok váltják be, akik eddig is havi négyszer jöttek, és nem jönnek gyakrabban.
+
+  **Hiányzik:** hány törzsvendéged van. Enélkül a havi összköltséget nem tudom megmondani.
+why: |
+  A hűségprogramok többsége azoknak ad kedvezményt, akik enélkül is jönnének. A prompt ezért a rossz esetet is kiszámolja, és abból mondja meg, hány plusz látogatás kell. Ha a program nem fér el egyetlen mondatban, a pultnál senki nem fogja elmondani.
+pitfalls:
+  - "Ha nevet, telefonszámot vagy e-mail-címet is gyűjtesz hozzá, adatkezelési teendőid lesznek. A papírkártya ezt elkerüli."
+  - "Az ajándékok számlázását és adózását kérdezd meg a könyvelődtől. A számítás tájékoztató, nem pénzügyi tanácsadás."
+follow_ups:
+  - "Írd meg a kártya szövegét és egy pultra tehető kis tábláét."
+  - "Fodrászat vagyok, a vendégek hathetente jönnek. Tervezz ehhez mást."
+core_fields: ["VÁLLALKOZÁS", "ÁRRÉS", "GYAKORISÁG"]

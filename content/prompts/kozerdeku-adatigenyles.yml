@@ -1,0 +1,79 @@
+title: "Közérdekű adatigénylés írása: pontos kérdés, amelyre nem lehet mellébeszélni"
+seo_title: "Közérdekű adatigénylés minta és megírása"
+summary: "Az ötletedből pontos közérdekű adatigénylést ír: milyen adatot, milyen időszakra, milyen formában kérsz, és felkészít arra, ha hiányos választ kapsz."
+category: ujsagiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [közérdekű adat, adatigénylés, önkormányzat, újságírás, Infotv, helyi ügyek]
+published: "2026-12-26"
+published_at: '2026-12-26T01:15:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Közérdekű adatigénylést szeretnék beadni. Segíts pontosan megfogalmazni.
+
+  Mit szeretnék megtudni, és miért fontos: [KÉRDÉS]
+  Melyik szervhez fordulok: [SZERV]
+  Milyen időszakra és milyen bontásban kell: [IDŐSZAK]
+  Mit tudok már nyilvános forrásból: [ELŐZMÉNY]
+
+  Kérem:
+  1. Bontsd a kérdést konkrét, meglévő adatokra vagy dokumentumokra. Jelöld, ha valamelyik véleményt vagy magyarázatot kér, mert az nem adatigénylés.
+  2. Írd meg a levelet: hivatkozás a 2011. évi CXII. törvényre (Infotv.), számozott adatkérések, időszak, kért formátum (szerkeszthető táblázat), válaszcím.
+  3. Legyen benne kérés arra, hogy ha egy rész nem adható ki, a többit küldjék el, és jelöljék meg az elutasítás jogalapját.
+  4. Írd le, milyen kitérő válaszokra számíthatok, és mit írjak vissza.
+  5. Készíts határidőnaplót a beadás dátumához.
+
+  Paragrafust csak akkor írj, ha biztos vagy benne, és jelöld, hogy ellenőrizni kell. A hangnem legyen tárgyszerű.
+example_input:
+  - field: KÉRDÉS
+    value: "Mennyit költött a város karácsonyi díszvilágításra, és kitől vette?"
+  - field: SZERV
+    value: "Mintaváros Polgármesteri Hivatala"
+  - field: IDŐSZAK
+    value: "2024, 2025 és 2026, évente."
+  - field: ELŐZMÉNY
+    value: "A 2026-os költségvetésben csak egy összevont „városüzemeltetés” sor szerepel. A levelet január 4-én küldöm."
+example_tool: Claude
+example_output: |
+  *A példa kitalált településsel készült.*
+
+  **Tárgy:** Közérdekű adatigénylés: karácsonyi díszvilágítás, 2024-2026
+
+  > Tisztelt Polgármesteri Hivatal!
+  >
+  > Az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény alapján az alábbi közérdekű adatok megküldését kérem:
+  >
+  > 1. A 2024., 2025. és 2026. évi karácsonyi díszvilágításra kifizetett bruttó összeg, évenként, külön a beszerzésre, a bérlésre, valamint a fel- és leszerelésre.
+  > 2. Az 1. pontban szereplő kifizetések címzettjeinek neve és a kifizetések dátuma.
+  > 3. A kapcsolódó szerződések és megrendelők másolata.
+  >
+  > Az 1. és 2. pont adatait szerkeszthető táblázatban (például xlsx vagy csv), a 3. pontot pdf-ben kérem, erre az e-mail-címre.
+  >
+  > Ha valamelyik adat kiadását megtagadják, kérem, a többi adatot küldjék meg, és az elutasítás indokát és jogalapját jelöljék meg.
+  >
+  > Köszönettel:
+  > [név, e-mail-cím]
+
+  **Miért így?** A „miért költöttek ennyit” kérdést kihagytam: az magyarázat, nem adat. Azt sajtókérdésként, külön levélben tedd fel, amikor a számok már megvannak.
+
+  **Kitérő válaszok**
+  - *„Az adat a költségvetésben megtalálható.”* → Kérd a pontos oldalszámot és sort, és jelezd, hogy a költségvetés összevont tételt tartalmaz.
+  - *„Üzleti titok.”* → Kérd, hogy a szerződést a titkosnak tartott részek kitakarásával küldjék meg, az összeg pedig szerepeljen benne.
+  - *Csak egy év adata érkezik.* → Válaszban sorold fel, melyik pont maradt megválaszolatlan.
+
+  **Határidőnapló**
+  | Dátum | Mi történik? |
+  |---|---|
+  | január 4. | beküldés, a visszaigazolás mentése |
+  | január 19. | az általános 15 napos határidő vége, ha 4-én megkapták |
+  | február 3. | a határidő vége, ha értesítettek a legfeljebb 15 napos hosszabbításról |
+why: |
+  A homályos adatigénylésre homályos válasz jön. A prompt meglévő adatokra bontja a kérdést, időszakot és formátumot ad meg, és leválasztja róla a magyarázatot kérő részt, mert arra hivatkozva az egészet el szokták hárítani. A határidőnapló azért hasznos, mert a jogorvoslatnak is ideje van.
+pitfalls:
+  - "Ez a prompt nem jogi tanácsadás. A határidőket, a kivételeket és a jogorvoslat menetét a hatályos törvényben vagy a NAIH (naih.hu) tájékoztatóiban ellenőrizd."
+  - "Az igénylésed nyilvánossá válhat. Csak annyi személyes adatot írj bele, amennyi a válaszhoz kell."
+follow_ups:
+  - "Letelt a határidő, és nem jött válasz. Írj udvarias, de határozott emlékeztetőt."
+  - "Megjöttek az adatok. Milyen kérdéseket tegyek fel a hivatalnak a cikk előtt?"
+core_fields: ["KÉRDÉS", "SZERV", "IDŐSZAK"]

@@ -1,0 +1,79 @@
+title: "Zenekari próba terve: két óra, amelyből nem egy a duma"
+seo_title: "Zenekari próba terve: hatékony próba két órában"
+summary: "A közelgő koncertből és a gyenge pontokból percre bontott próbatervet készít: mit játsszatok, mit gyakoroljon mindenki otthon, és mit ne nyissatok ki aznap."
+category: zene
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [zenekar, próba, gyakorlás, koncert, próbaterem, időbeosztás]
+published: "2026-12-26"
+published_at: '2026-12-26T01:16:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Zenekari próbánk lesz, és szeretném, ha tényleg haladnánk. Készíts próbatervet.
+
+  Kik játszunk, milyen hangszeren: [ZENEKAR]
+  Mennyi a próba ideje, és ebből mennyi megy el pakolásra: [IDŐ]
+  A dalok, és mindegyiknél mi nem megy: [DALOK]
+  Mire készülünk, és mikor: [CÉL]
+  Ami a próbákat el szokta vinni: [IDŐRABLÓK]
+
+  Kérem:
+  1. Percre bontott tervet a hasznos időre, egy rövid szünettel.
+  2. A legnehezebb részek jöjjenek az elején, amikor még frissek vagyunk. Csak a rossz részletet gyakoroljuk, ne mindig az egész dalt.
+  3. Mindegyik blokknál írd le, miből tudjuk, hogy kész.
+  4. Írd ki, kinek mit kell otthon megcsinálnia a próba előtt.
+  5. Mondd meg, melyik dalt hagyjuk ki most, és miért.
+  6. A végére tegyél öt percet: mi ment, mi a házi feladat.
+
+  Zeneelméleti tanácsot csak ahhoz adj, amit leírtam.
+example_input:
+  - field: ZENEKAR
+    value: "Dob, basszus, gitár, ének."
+  - field: IDŐ
+    value: "2 óra, ebből 20 perc a be- és kipakolás."
+  - field: DALOK
+    value: "1. dal: a refrén előtti leállás szétcsúszik. 2. dal: az énekes nem tudja a második versszakot. 3. dal: jól megy. 4. dal: új, még csak a riff van meg."
+  - field: CÉL
+    value: "Egyórás kocsmakoncert három hét múlva."
+  - field: IDŐRABLÓK
+    value: "A gitáros két dal között mindig játszik, és sokat vitázunk a sorrenden."
+example_tool: Claude
+example_output: |
+  *A példa kitalált zenekarral készült.*
+
+  **Hasznos idő: 100 perc**
+
+  | Perc | Mi? | Akkor kész, ha |
+  |---|---|---|
+  | 0-10 | Bemelegítés a 3. dallal, hangerő beállítása | az ének mindenkinek hallatszik |
+  | 10-35 | 1. dal: csak a leállás és az azt követő négy ütem | háromszor egymás után egyszerre álltok le |
+  | 35-45 | 1. dal egyben, kétszer | a második hiba nélkül megy |
+  | 45-65 | 2. dal egyben, háromszor | az ének papír nélkül megvan |
+  | 65-70 | Szünet | |
+  | 70-95 | 1., 2., 3. dal egymás után, megállás nélkül, kétszer | hiba esetén is továbbmentek |
+  | 95-100 | Mi ment, mi a házi feladat | mindenki kimondja a sajátját |
+
+  **A leállás gyakorlása:** előbb lassabban, a dobos hangosan számol. Ha így háromszor jó, jöhet az eredeti tempó.
+
+  **Otthonra, a próba előtt**
+  - **Ének:** a 2. dal második versszaka fejből. Ezt nem a próbaterem idejében kell megtanulni.
+  - **Dob:** az 1. dal leállása metronómmal.
+  - **Gitár, basszus:** a 4. dal riffje, hogy a következő próbán onnan induljatok.
+
+  **Kimarad:** a 4. dal. Három hét van a koncertig, előbb a kész dalok legyenek biztosak.
+
+  **Időrablók ellen**
+  - Két dal között a hangszerek némítva, amíg valaki beszél.
+  - A dalsorrendről üzenetben szavaztok, nem a próbán.
+
+  **Egy kérdés:** három kész dal nem tölt ki egy órát. Van még repertoárotok, vagy rövidebb műsort kell egyeztetni a hellyel?
+why: |
+  A legtöbb próbán a zenekar elejétől végéig eljátssza azt, ami amúgy is megy, és a rossz négy ütemre nem marad idő. A prompt a hibás részlettel kezd, és minden blokkhoz hallható célt ad. Az otthoni feladat azért van külön, mert a próbaterem óradíjáért nem érdemes szöveget tanulni.
+pitfalls:
+  - "Az AI nem hallja, hogyan játszotok. Vegyétek fel a próbát telefonnal, és abból írjátok meg a következő tervet."
+  - "A percek irányszámok. Ha valami végre összeállt, ne szakítsátok félbe a táblázat kedvéért."
+follow_ups:
+  - "Tervezd meg a következő két próbát is a koncertig."
+  - "Írd át a tervet egy háromnegyed órás akusztikus próbára, dob nélkül."
+core_fields: ["IDŐ", "DALOK", "CÉL"]

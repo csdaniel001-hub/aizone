@@ -1,0 +1,72 @@
+title: "Két oldalad verseng ugyanarra a keresésre? Így döntsd el, melyik maradjon"
+seo_title: "Kulcsszó-kannibalizáció: két oldal egy keresésre"
+summary: "Kiszűri, hogy a honlapod oldalai valóban egymás elől veszik-e el a keresőket, és párokra bontva megmondja, mit vonj össze, mit írj át, és mit hagyj békén."
+category: seo
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [SEO, kulcsszó, Search Console, tartalom, átirányítás, honlap]
+published: "2026-12-26"
+published_at: '2026-12-26T01:14:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Azt gyanítom, hogy a honlapomon több oldal ugyanarra a keresésre versenyez (kulcsszó-kannibalizáció). Segíts eldönteni, van-e valódi gond.
+
+  A keresés, amelyről szó van: [KERESÉS]
+  Az érintett oldalak: cím, URL, miről szól, kinek: [OLDALAK]
+  Search Console-adatok oldalanként ugyanarra a keresésre (kattintás, megjelenés, átlagos pozíció, időszak): [ADATOK]
+  Melyik oldal hoz üzletet: [ÉRTÉK]
+
+  Kérem:
+  1. Mondd meg, hogy ugyanazt a szándékot szolgálják-e. Ha nem, ne javasolj összevonást.
+  2. Írd le, mit mutatnak az adatok, és mit nem lehet belőlük megállapítani.
+  3. Adj egy döntést: összevonás, átírás más szándékra, belső linkek rendezése, vagy semmi teendő.
+  4. Összevonásnál írd le, melyik URL marad, mi kerül át a másikból, és hova irányítsd át.
+  5. Sorold fel, mit mérjek, és mennyi idő után.
+
+  Helyezést ne ígérj. Ha kevés az adat a döntéshez, mondd ki.
+example_input:
+  - field: KERESÉS
+    value: "parketta csiszolás ár"
+  - field: OLDALAK
+    value: "A) /parkettacsiszolas/ szolgáltatásoldal, ajánlatkéréssel. B) /blog/mennyibe-kerul-a-parkettacsiszolas/ cikk az árakról. C) /blog/parkettacsiszolas-hazilag/ útmutató barkácsolóknak."
+  - field: ADATOK
+    value: "Utolsó 3 hónap. A: 12 kattintás, 900 megjelenés, 14. hely. B: 85 kattintás, 2 100 megjelenés, 7. hely. C: 1 kattintás, 60 megjelenés, 31. hely."
+  - field: ÉRTÉK
+    value: "Az ajánlatkérések az A oldalról jönnek."
+example_tool: Claude
+example_output: |
+  *A példa kitalált honlappal és adatokkal készült.*
+
+  **1. Ugyanaz a szándék?**
+  - **B** pontosan erre válaszol: mennyibe kerül.
+  - **A** annak szól, aki már megrendelné. Részben fedi a B-t.
+  - **C** más olvasó: saját maga csinálná. Nem versenyez, hagyd békén.
+
+  **2. Mit mutatnak az adatok?**
+  - A B kattintási aránya 4,0% (85 / 2 100), az A-é 1,3% (12 / 900). A kereső és a látogató is a cikket tartja jobb válasznak.
+  - Azt nem lehet látni, hogy az A rontja-e a B helyezését. Ehhez napi bontás kellene: ha a két oldal felváltva jelenik meg, az gyanús.
+
+  **3. Döntés: ne vond össze, oszd szét a szerepeket**
+  Az A hozza az ajánlatkéréseket, a B a látogatókat. Az összevonással az egyiket elveszítenéd.
+
+  **Teendők**
+  - **B:** maradjon az ároldal. Az első képernyőn legyen ársáv, alatta jól látható link: „Kérj pontos árat a saját padlódra” az A oldalra.
+  - **A:** a címéből és az első bekezdéséből vedd ki az „ár” hangsúlyt, helyette a folyamat, a terület és a referencia legyen elöl. Egy rövid árblokk maradhat, linkkel a B-re.
+  - **Belső linkek:** ahol a linkszöveg „parkettacsiszolás ára”, az mindenhol a B-re mutasson.
+
+  **4. Ha mégis összevonnád:** a B URL-je maradjon, mert az áll jobban, az A pedig 301-es átirányítást kapna. Itt nem javaslom.
+
+  **5. Mit mérj, 6-8 hét múlva**
+  - a B helyezését és kattintásait erre a keresésre
+  - hányan mennek át a B-ről az A-ra
+  - az ajánlatkérések számát. Ha ez csökken, az átírás nem volt jó.
+why: |
+  Sok SEO-eszköz minden közös kulcsszónál riaszt, és könnyű olyan oldalt is megszüntetni, amelyik pénzt hoz. A prompt a keresési szándékból indul ki, nem a kulcsszó egyezéséből, és megkérdezi, melyik oldal hoz üzletet. A „semmi teendő” is érvényes válasz benne.
+pitfalls:
+  - "Átirányítás előtt nézd meg, milyen más keresésekre hoz látogatót a megszűnő oldal."
+  - "Egyszerre egy párt módosíts, különben nem tudod, mi okozta a változást."
+follow_ups:
+  - "Írd át az A oldal címét és első bekezdését az új szerephez."
+  - "Milyen Search Console-szűrővel látom napi bontásban a két oldalt?"
+core_fields: ["KERESÉS", "OLDALAK", "ADATOK"]

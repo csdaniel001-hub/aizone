@@ -3,8 +3,8 @@ short: "Irodai dolgozóknak"
 seo_title: "AI promptok irodai munkához: e-mail, Excel, jegyzet"
 description: "E-mailek, megbeszélések, összefoglalók, Excel és fordítás: válogatott AI promptok asszisztenseknek, ügyintézőknek és irodai dolgozóknak."
 order: 7
-updated: "2026-11-15"
-prompts: [kenyes-email-megirasa, sajat-szoveg-javitasa, email-lanc-osszefoglalasa, meeting-jegyzetbol-teendok, heti-statuszjelentes, onertekeles-megirasa, hosszu-dokumentum-osszefoglalasa, forditas-termeszetes-magyarra, hivatalos-level-kozertheten, prezentacio-vazlata, excel-keplet-magyar-excelre, excel-hibauzenet-megfejtese, kimutatas-pivot-terv]
+updated: "2026-12-26"
+prompts: [kenyes-email-megirasa, sajat-szoveg-javitasa, email-lanc-osszefoglalasa, meeting-jegyzetbol-teendok, heti-statuszjelentes, onertekeles-megirasa, hosszu-dokumentum-osszefoglalasa, forditas-termeszetes-magyarra, hivatalos-level-kozertheten, prezentacio-vazlata, excel-keplet-magyar-excelre, excel-hibauzenet-megfejtese, kimutatas-pivot-terv, homalyos-feladat-tisztazasa, fajlnevezesi-rend-kozos-mappahoz, munkaido-osszesites-excelben]
 intro: |
   Az irodai munka nagy része szöveg: e-mailek, jegyzetek, összefoglalók, jelentések. Ezek külön-külön aprók, együtt viszont a nap felét elviszik. Itt azokat a promptokat gyűjtöttük össze, amelyek ezekből a mindennapos feladatokból vesznek le terhet.
 

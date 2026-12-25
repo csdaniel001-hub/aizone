@@ -3,7 +3,7 @@ title: "ChatGPT használata magyarul: fiók, csomagok, beállítások, első fel
 seo_title: "ChatGPT használata magyarul: kezdő útmutató"
 summary: "Hogyan kezdj neki a ChatGPT-nek: regisztráció, mit tud az ingyenes csomag, melyik beállítást kapcsold ki az első napon, és öt feladat, amivel kipróbálhatod."
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 9
 order: 1.2
 toc: true
@@ -23,7 +23,7 @@ Bejelentkezés nélkül is kipróbálhatod korlátozottan, de saját fiókkal me
 
 ## Mit tud az ingyenes csomag, és mikor érdemes fizetni?
 
-A ChatGPT-nek ingyenes és több fizetős csomagja van. A hivatalos árlista szerint (2026. novemberi állapot) az ingyenes csomag [korlátlan szöveges beszélgetést ad a GPT-6 modellel](https://chatgpt.com/pricing), visszaélés elleni korlátokkal. A fájlfeltöltés, a képkészítés, a hangos beszélgetés, a mélyebb kutatás (deep research) és a memória ingyen is elérhető, de korlátozott mennyiségben.
+A ChatGPT-nek ingyenes és több fizetős csomagja van. A hivatalos árlista szerint (2026. decemberi állapot) az ingyenes csomagban [a GPT-6 Luna és a GPT-6.1 Terra modell válaszol](https://chatgpt.com/pricing). A fájlfeltöltés, a képkészítés, a hangos beszélgetés, a mélyebb kutatás (deep research) és a memória ingyen is elérhető, de korlátozott mennyiségben.
 
 | Csomag | Kinek való? |
 |---|---|
@@ -56,7 +56,8 @@ Bármelyik beállítás mellett igaz: jelszót, bankkártyaszámot, mások szem�
 - **Új chat:** minden új témához nyiss újat. Egy beszélgetésen belül a ChatGPT emlékszik az előzményekre, de ha egy chatbe öt témát zsúfolsz, összekeveri őket.
 - **A + jel a szövegmező mellett:** itt csatolsz fájlt (PDF, Word, Excel, kép), és itt éred el a képkészítést és a mélyebb kutatást.
 - **Mikrofon:** diktálhatsz is, a ChatGPT a magyar beszédet is jól leírja. Erről szól a [Diktálás ChatGPT-ben](/utmutatok/diktalas-chatgpt-ben/) útmutató.
-- **Hangos beszélgetés:** élőszóban is beszélgethetsz vele, ez hasznos nyelvgyakorláshoz vagy autóban.
+- **Hangos beszélgetés:** élőszóban is beszélgethetsz vele, ingyenes fiókkal is. Plus és Pro előfizetéssel a telefonos alkalmazásban közben a kamerád képét vagy a képernyődet is megmutathatod neki.
+- **A modell neve a szövegmezőben:** a Plus, a Pro és a Business csomagban itt állíthatod, mennyire gondolkodjon alaposan. Gyors kérdéshez elég az Instant, dokumentumhoz vagy hosszabb munkához válassz közepes vagy magasabb szintet. Régebbi leírásokban még külön Chat és Work fül szerepel: ezeket [december 14-től egybenyitották](/ai-ujdonsagok/gpt-6-2-astra-sol/).
 - **Oldalsáv:** itt vannak a korábbi beszélgetéseid, fizetős csomagban a projektjeid is.
 
 ## Hogyan kérj tőle valamit?
@@ -95,6 +96,7 @@ A promptoldalakon a **Megnyitás: ChatGPT** gombbal a kitöltött szöveg egybő
 ## Források
 
 - [OpenAI: ChatGPT csomagok és árak](https://chatgpt.com/pricing)
+- [OpenAI súgó: a ChatGPT kiadási jegyzete](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 - [OpenAI súgó: adatkezelési beállítások a ChatGPT-ben](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)
 - [OpenAI súgó: memória a ChatGPT-ben](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)
 - [OpenAI: így védi a ChatGPT az adatvédelmet](https://openai.com/index/how-chatgpt-protects-privacy/)

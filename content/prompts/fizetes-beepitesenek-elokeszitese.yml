@@ -1,0 +1,82 @@
+title: "Fizetés az AI-jal épített alkalmazásban: mit dönts el, mielőtt pénzt kérsz"
+seo_title: "Fizetés beépítése alkalmazásba: előkészítés"
+summary: "Mielőtt fizetési funkciót kérnél a kódoló AI-tól, összeszedi a döntéseket, a buktatókat, a tesztelendő helyzeteket, és ír egy biztonságos első kérést."
+category: vibe-coding
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [online fizetés, vibe coding, előfizetés, tesztelés, biztonság, alkalmazás]
+published: "2026-12-26"
+published_at: '2026-12-26T01:13:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  AI-jal építek egy alkalmazást, és pénzt szeretnék kérni érte. Segíts mindent átgondolni, mielőtt a fizetést beépítjük.
+
+  Mit árulok, mennyiért, egyszeri vagy havi díjjal: [TERMÉK]
+  Kik vesznek, melyik országból: [VEVŐK]
+  Van-e cégem vagy vállalkozásom, és hogyan számlázok most: [VÁLLALKOZÁS]
+  Mivel épül az alkalmazás, van-e benne felhasználói fiók: [TECHNIKA]
+
+  Kérem:
+  1. Sorold fel a döntéseket, amelyeket nekem kell meghoznom, mindegyikhez egy javasolt egyszerű megoldással.
+  2. Írd le a fizetés útját lépésenként, és jelöld, mi történik a szolgáltatónál, és mi nálunk.
+  3. Mondd meg, honnan tudja az alkalmazás biztosan, hogy a fizetés sikerült, és miért nem elég a „sikeres fizetés” oldal.
+  4. Készíts tesztlistát a rossz esetekkel is.
+  5. Írj egy első kérést a kódoló AI-nak, kizárólag tesztmódra.
+  6. Külön listázd, mit kell könyvelővel vagy jogásszal tisztáznom.
+
+  Kártyaadat soha ne menjen át a mi alkalmazásunkon. Díjat és adószabályt ne találj ki.
+example_input:
+  - field: TERMÉK
+    value: "Étrendtervező, havi 1 990 Ft, 7 nap ingyenes próba."
+  - field: VEVŐK
+    value: "Magyar magánszemélyek."
+  - field: VÁLLALKOZÁS
+    value: "Egyéni vállalkozó vagyok, számlázóprogramom van, a számlákat kézzel állítom ki."
+  - field: TECHNIKA
+    value: "Webalkalmazás kódoló AI-jal, e-mailes bejelentkezés már van."
+example_tool: Claude
+example_output: |
+  *A példa kitalált termékkel készült.*
+
+  **1. Amit neked kell eldöntened**
+  | Kérdés | Egyszerű kezdés |
+  |---|---|
+  | Kell-e kártya a próbához? | nem, így nem fizet senki véletlenül |
+  | Mi történik a próba után? | a funkciók zárolódnak, az adat megmarad |
+  | Hogyan mondják le? | egy gombbal a fiókban, a kifizetett hónap végéig él |
+  | Mi van sikertelen terhelésnél? | e-mail, 3 nap türelmi idő, utána zárolás |
+  | Ki állítja ki a számlát? | tíz vevőig kézzel is megy, fölötte kösd össze a számlázóprogrammal |
+
+  **2. A fizetés útja**
+  1. *Nálunk:* a felhasználó az Előfizetek gombra kattint.
+  2. *A szolgáltatónál:* megadja a kártyáját a szolgáltató oldalán.
+  3. *A szolgáltatónál:* megtörténik a terhelés.
+  4. *Nálunk:* a szolgáltató szervere értesíti a miénket, és ekkor nyitjuk meg a hozzáférést.
+  5. *Nálunk:* elkészül a számla.
+
+  **3. Miért nem elég a „sikeres fizetés” oldal?**
+  Annak a címét bárki beírhatja a böngészőbe. A hozzáférést csak a szolgáltató szerverétől kapott, aláírással ellenőrzött értesítés nyithatja meg.
+
+  **4. Tesztek, tesztkártyával**
+  - sikeres fizetés, elutasított kártya, félbehagyott fizetés
+  - a felhasználó bezárja az ablakot közvetlenül fizetés után
+  - ugyanaz az értesítés kétszer érkezik meg (csak egyszer számítson)
+  - lemondás a hónap közepén, visszatérítés
+
+  **5. Első kérés a kódoló AI-nak**
+  > Építsd be a havi előfizetést a kiválasztott fizetési szolgáltatóval, kizárólag tesztmódban. A fizetés a szolgáltató saját oldalán történjen. A hozzáférést csak a szolgáltató aláírt szerverértesítése kapcsolja be, az aláírást ellenőrizd. A titkos kulcs környezeti változóban legyen, soha ne a kódban vagy a böngészőben. Előbb a tervet írd le, és várd meg a jóváhagyásomat.
+
+  **6. Könyvelővel, jogásszal**
+  - számlázás és áfa havi díjnál
+  - általános szerződési feltételek, elállási jog digitális szolgáltatásnál
+  - adatkezelési tájékoztató, mert az étrend egészségi adatot is érinthet
+why: |
+  A fizetés az a rész, ahol egy hiba azonnal valódi pénzbe és bizalomba kerül. A kódoló AI a sikeres utat szépen megírja, a dupla értesítést vagy a félbehagyott fizetést viszont kihagyja, ha nem kéred. A prompt ezért a döntésekkel és a rossz esetekkel kezd, és az első kérést tesztmódra korlátozza.
+pitfalls:
+  - "Élesítés előtt nézesd át a fizetési részt egy fejlesztővel. Ezt ne spórold meg."
+  - "A prompt nem jogi, adózási vagy pénzügyi tanácsadás, a 6. pontot szakemberrel tisztázd."
+follow_ups:
+  - "Írd meg a felhasználónak szóló e-maileket: próba vége, sikertelen terhelés, lemondás."
+  - "Mi változik, ha havi díj helyett egyszeri vásárlás lesz?"
+core_fields: ["TERMÉK", "VÁLLALKOZÁS", "TECHNIKA"]

@@ -1,0 +1,81 @@
+title: "Visszatérnél egy régi játékodhoz? Felzárkóztató terv, hogy ne add fel egy este után"
+seo_title: "Visszatérés egy régi játékhoz: felzárkózási terv"
+summary: "Hosszú kihagyás után segít visszatérni egy online játékhoz: mit nézz meg először, mit hagyj figyelmen kívül, és mi legyen az első három estéd célja."
+category: gaming
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [online játék, MMO, visszatérés, felzárkózás, kihagyás, gaming]
+published: "2026-12-26"
+published_at: '2026-12-26T01:28:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Régen játszottam egy játékkal, és visszatérnék, de elveszettnek érzem magam. Segíts egy egyszerű tervvel.
+
+  A játék, és nagyjából mikor hagytam abba: [JÁTÉK]
+  Hol tartottam (szint, karakter, felszerelés, amire emlékszem): [ÁLLAPOT]
+  Mit szerettem benne, és miért hagytam abba: [MIÉRT]
+  Mennyi időm van hetente, és egyedül vagy társasággal játszom: [IDŐ]
+  Friss patch-jegyzék vagy visszatérőknek szóló hivatalos leírás, ha be tudom másolni: [FRISSÍTÉSEK]
+
+  Kérem:
+  1. Mondd meg, mit nézzek meg a játékban az első tíz percben, mielőtt bármit eladnék vagy törölnék.
+  2. Adj tervet az első három estére, mindegyikre egyetlen céllal.
+  3. Írd le, mit hagyjak most figyelmen kívül, még ha hiányzik is.
+  4. Kezdjem elölről, vagy folytassam a régi karakterrel? Indokold.
+  5. Írj egy rövid üzenetet, amellyel társaságot keresek.
+  6. Mondd meg, miről fogom tudni, hogy nem érdemes tovább erőltetni.
+
+  Csak a bemásolt frissítésekből állíts konkrétumot a játék mostani állapotáról. Amit nem tudsz biztosan, azt jelöld, és mondd meg, hol nézzem meg.
+example_input:
+  - field: JÁTÉK
+    value: "Egy fantasy MMO, nagyjából két éve nem léptem be."
+  - field: ÁLLAPOT
+    value: "Maximális szintű gyógyító az akkori kiegészítőben. A táskám tele van, a gombkiosztásra nem emlékszem."
+  - field: MIÉRT
+    value: "A közös dungeonöket szerettem. A napi kötelező feladatok miatt hagytam abba."
+  - field: IDŐ
+    value: "Heti két este, 1-2 óra. A régi guildem megszűnt."
+  - field: FRISSÍTÉSEK
+    value: "Nincs, csak annyit tudok, hogy azóta új kiegészítő jött."
+example_tool: Claude
+example_output: |
+  *A példa általános MMO-helyzettel készült, nem egy konkrét játékról szól.*
+
+  **1. Első tíz perc: csak nézz, ne törölj**
+  - Van-e postád: a visszatérők gyakran kapnak ajándékot, és ez lejárhat. *(Ellenőrizd a játékban.)*
+  - Változtak-e a képességeid, maradtak-e elosztatlan pontok.
+  - Hol állsz, és melyik küldetés az aktív.
+  - A tele táskához még ne nyúlj. Két éve tudtad, mi mire jó, most nem.
+
+  **2. Három este, három cél**
+  | Este | Cél | Akkor jó, ha |
+  |---|---|---|
+  | 1. | Gombok: rakj ki legfeljebb nyolc képességet, és gyakorolj egy bábun vagy könnyű ellenfélen | nem kell keresned a gyógyítást |
+  | 2. | A fő történet következő két-három küldetése | tudod, hova kell menni |
+  | 3. | Egy könnyű dungeon | végigértetek, és élvezted |
+
+  A harmadik este előtt írd be a chatbe: „Két év után jöttem vissza, bocsi, ha lassú leszek.” Ettől a legtöbb csapat türelmesebb.
+
+  **3. Ezt most hagyd**
+  - a napi feladatokat, mert ezek miatt hagytad abba
+  - a legjobb felszerelés vadászatát
+  - a két év alatt lemaradt eseményeket és gyűjtögetnivalót
+
+  **4. Folytasd a régi karakterrel**
+  Heti két este mellett az újrakezdés hónapokig tartana. Ha a gyógyítás túl sok elsőre, a történetet csináld egyedül, és csak utána menj csapatba.
+
+  **5. Üzenet**
+  > Szia! Két év szünet után tértem vissza, gyógyítóval játszom, heti két este. Nyugodt guildet keresek közös dungeonökhöz, ahol nem kötelező minden nap belépni. Van helyetek?
+
+  **6. Mikor engedd el?**
+  Ha a harmadik este után sincs olyan pillanat, amelyre másnap szívesen gondolsz, akkor valószínűleg a régi társaság hiányzik, és nem a játék. Keresd meg őket inkább, és kérdezd meg, most mivel játszanak.
+why: |
+  A visszatérők az első este mindent be akarnak hozni, és a századik értesítésnél kilépnek. A prompt estéként egyetlen célt ad, és abból indul ki, miért hagytad abba annak idején, hogy ne ugyanabba fuss bele. Azért kér patch-jegyzéket, mert a chatbot a játékod mai állapotát könnyen rosszul tudja.
+pitfalls:
+  - "Az AI régi vagy téves információt is adhat egy folyamatosan frissülő játékról. A buildet és az árakat friss, játékon belüli forrásból nézd meg."
+  - "Ne vegyél azonnal kiegészítőt vagy szintugrást. Előbb nézd meg, élvezed-e még a játékot."
+follow_ups:
+  - "Bemásolom a patch-jegyzéket. Csak azt emeld ki, ami a karakteremet érinti."
+  - "Hogyan rendezzem a táskámat, ha a tárgyak feléről nem tudom, mi az?"
+core_fields: ["JÁTÉK", "ÁLLAPOT", "IDŐ"]

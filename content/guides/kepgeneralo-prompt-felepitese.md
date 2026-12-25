@@ -3,7 +3,7 @@ title: "Képgeneráló prompt felépítése: téma, kamera, fény, stílus"
 seo_title: "Képgeneráló prompt felépítése lépésről lépésre"
 summary: "Miért lesz a generált kép „majdnem jó”? Hét építőelem, képarány, felirat és javítókörök, kész példákkal ChatGPT-hez, Geminihez és Midjourney-hez."
 date: "2026-11-15"
-updated: "2026-11-23"
+updated: "2026-12-26"
 minutes: 10
 order: 4
 toc: true
@@ -111,7 +111,7 @@ Chatbe épített generátornál írd le egyszerűen a prompt végére: „Ne leg
 
 ## Felirat a képen
 
-A mai modellek sokkal jobban írnak, mint egy-két éve: a Google a Gemini Nano Banana 2 modelljénél kifejezetten megbízható szövegmegjelenítést ígér, és az OpenAI is ezen dolgozik. Ennek ellenére a magyar, ékezetes szövegnél gyakori a hiba (kimaradt vagy rossz ékezet, elcserélt betű). Ha mégis a modellel íratod:
+A mai modellek sokkal jobban írnak, mint egy-két éve: a Google a Nano Banana 3-nál a feliratok pontos irányítását ígéri, a Midjourney pedig a V9-nél hosszabb szövegrészeket is. Ennek ellenére a magyar, ékezetes szövegnél gyakori a hiba (kimaradt vagy rossz ékezet, elcserélt betű). Ha mégis a modellel íratod:
 
 - **Idézőjelben add meg a pontos szöveget:** „A plakáton nagy betűkkel ez álljon: »Nyári vásár«.”
 - **Legyen rövid.** Két-három szó még jól megy, egy bekezdés ritkán.
@@ -124,9 +124,9 @@ Nyomtatott anyagnál, logónál és árnál biztosabb, ha üres helyet hagyatsz,
 
 **ChatGPT.** A november eleji Images 2.6 frissítés óta minden csomagban gyorsabb a képgenerálás, és a szerkesztésnél [a képen meg is jelölheted](https://openai.com/index/introducing-images-2-6/), melyik részt kell megváltoztatni. Természetes, teljes mondatokkal írt prompttal dolgozik a legjobban, magyarul is. Az egymás utáni javításokat ugyanabban a chatben kérd.
 
-**Gemini.** A Gemini appban a Flash vagy Pro modell mellett a Nano Banana 2 készíti a képeket, és [több referenciaképet is elfogad](https://support.google.com/gemini/answer/14286560). Google AI-előfizetéssel egy kész képet újra lehet készíttetni a részletesebb Nano Banana Pro modellel („Redo with Pro”). A gyors Flash-Lite módban más modell fut, ami nem többszöri szerkesztésre készült.
+**Gemini.** A Gemini appban 18 év felett a [Nano Banana 3](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) készíti a képeket, és [több referenciaképet is elfogad](https://support.google.com/gemini/answer/14286560). Referenciaképekből, színekből és betűtípusokból saját stílust menthetsz el, amelyet a promptban @ jellel hívsz elő. A kép egyes elemeit külön is módosíthatod, és átlátszó hátterű képet is kérhetsz.
 
-**Midjourney.** Az alapértelmezett verzió [a V8.2](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version). Itt a prompt mellett paraméterekkel is irányítasz: `--ar` a képarány, `--no` a kizárás, `--raw` a kevésbé „feldíszített”, a szöveghez hívebb kép, `--s` (stylize) a művészi szabadság mértéke, `--c` (chaos) a változatok közti eltérés. A stílus átvételére a `--sref` való egy referenciaképpel, az erősségét a `--sw` állítja 0 és 1000 között. Régebbi cikkekben még `--cref` vagy `--oref` szerepel: ezek a V8-as modellekben nem működnek, a helyüket a webes Edit funkció vette át. Midjourney-ben az angol prompt általában pontosabb eredményt ad (erről bővebben: [Magyarul vagy angolul promptolj?](/utmutatok/magyarul-vagy-angolul/)).
+**Midjourney.** Az alapértelmezett verzió december 9. óta [a V9](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), amely a dokumentáció szerint négyszer hosszabb promptot is követ, mint a V8.2. Itt a prompt mellett paraméterekkel is irányítasz: `--ar` a képarány, `--no` a kizárás, `--raw` a kevésbé „feldíszített”, a szöveghez hívebb kép, `--s` (stylize) a művészi szabadság mértéke, `--c` (chaos) a változatok közti eltérés. A stílus átvételére a `--sref` való egy referenciaképpel, az erősségét a `--sw` állítja 0 és 1000 között. Régebbi cikkekben még `--cref` vagy `--oref` szerepel: ezekre a V9-ben ne építs, a helyüket a webes Edit funkció vette át. Midjourney-ben az angol prompt általában pontosabb eredményt ad (erről bővebben: [Magyarul vagy angolul promptolj?](/utmutatok/magyarul-vagy-angolul/)).
 
 ## Három példa összerakva
 

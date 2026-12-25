@@ -1,0 +1,93 @@
+title: "API-hibaválaszok egységesítése: egy formátum, amelyből a kliens is ért"
+seo_title: "API-hibaválaszok egységesítése és hibakódok"
+summary: "Az összevissza API-hibákból egységes hibaformátumot, státuszkód-táblát és átállási tervet készít, úgy, hogy a meglévő kliensek közben ne törjenek el."
+category: fejlesztes
+level: profi
+tools: [chatgpt, claude, gemini, copilot]
+tags: [API, hibakezelés, HTTP, státuszkód, backend, dokumentáció]
+published: "2026-12-26"
+published_at: '2026-12-26T01:10:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Az API-nk végpontjai mindenféle formában adnak vissza hibát. Tervezz egységes hibaválaszt és átállást.
+
+  Néhány valódi hibaválasz a mostani rendszerből (érzékeny adat nélkül): [PÉLDÁK]
+  Technológia és keretrendszer: [STACK]
+  Kik használják az API-t, és tudjuk-e egyszerre frissíteni őket: [KLIENSEK]
+  Kötöttségek (verziózás, naplózás, többnyelvűség): [KÖTÖTTSÉGEK]
+
+  Kérem:
+  1. Sorold fel, mi következetlen a példákban, és melyik okoz valódi gondot a kliensnek.
+  2. Javasolj egy hibaformátumot mezőkkel és indoklással. Legyen benne stabil, gépnek szóló kód és külön embernek szóló üzenet.
+  3. Táblázatot: helyzet, HTTP-státusz, hibakód, újrapróbálható-e.
+  4. Írd át a példáimat az új formátumra.
+  5. Átállási tervet úgy, hogy a régi kliensek működjenek tovább.
+  6. Mondd meg, mi az, ami soha nem kerülhet a válaszba, csak a naplóba.
+
+  Ha a példákból nem derül ki, mi okozta a hibát, kérdezz rá, ne találd ki.
+example_input:
+  - field: PÉLDÁK
+    value: |
+      GET /orders/99 → 200 {"success": false, "msg": "Not found"}
+      POST /orders → 500 {"error": "duplicate key value violates unique constraint orders_ref_key"}
+      POST /orders → 400 "Invalid"
+  - field: STACK
+    value: "Node.js, Express, PostgreSQL"
+  - field: KLIENSEK
+    value: "Saját webes felület (azonnal frissíthető) és egy mobilalkalmazás, ahol a régi verziók hónapokig élnek."
+  - field: KÖTÖTTSÉGEK
+    value: "Az útvonalak nincsenek verziózva. Minden kérésnek van azonosítója a naplóban."
+example_tool: Claude
+example_output: |
+  *A példa kitalált rendszerrel készült.*
+
+  **1. Mi a gond?**
+  - A „nincs ilyen rendelés” 200-zal jön, így a kliens, a gyorsítótár és a monitorozás is sikernek látja. **Ez a legsúlyosabb.**
+  - Az ismétlődő hivatkozás 500-as, pedig a hívó hibája. A kliens feleslegesen újrapróbálja.
+  - Az adatbázis üzenete kijut, és elárulja a belső felépítést.
+  - A 400-as válasz sima szöveg, a másik kettő JSON.
+
+  **2. Javasolt formátum**
+  ```json
+  {
+    "error": {
+      "code": "ORDER_REF_DUPLICATE",
+      "message": "Ezzel a hivatkozással már van rendelés.",
+      "details": [{ "field": "ref", "issue": "duplicate" }],
+      "requestId": "req_8f2c"
+    }
+  }
+  ```
+  A kliens a `code` alapján dönt, ez nem változhat. A `message` szabadon átírható és fordítható.
+
+  **3. Helyzetek**
+  | Helyzet | Státusz | Kód | Újrapróbálható? |
+  |---|---|---|---|
+  | Hibás bemenet | 400 | VALIDATION_FAILED | nem |
+  | Nincs ilyen elem | 404 | ORDER_NOT_FOUND | nem |
+  | Már létezik | 409 | ORDER_REF_DUPLICATE | nem |
+  | Túl sok kérés | 429 | RATE_LIMITED | igen, várakozás után |
+  | Váratlan hiba | 500 | INTERNAL_ERROR | csak ha a művelet biztonságosan ismételhető |
+
+  **4. Az „Invalid” átírva** (a hibás mezőt nem ismerem, ezért kérdés: melyik mező volt rossz?)
+  ```json
+  { "error": { "code": "VALIDATION_FAILED", "message": "Hibás adat.", "details": [], "requestId": "req_8f2d" } }
+  ```
+
+  **5. Átállás**
+  1. Közös hibakezelő middleware, minden hiba ezen megy át.
+  2. Az új kliensek egy fejléccel kérik az új formátumot (például `X-Error-Format: 2`). Fejléc nélkül marad a régi válasz, a régi státusszal.
+  3. A webes felület átáll, utána az új mobilverzió.
+  4. Naplózzátok, hány kérés jön fejléc nélkül. Ha ez elhanyagolható, a régi formátum kivezethető.
+
+  **6. Csak naplóba:** SQL-hiba, stack trace, fájlútvonal, belső hosztnév, token, személyes adat. A válaszba a `requestId` kerül, azzal a naplóban visszakereshető.
+why: |
+  A hibaválasz is a szerződés része, csak ritkán tervezi meg valaki. A prompt szétválasztja a gépnek szóló kódot és az embernek szóló üzenetet, mert ha a kliens a szöveget vizsgálja, egy elírás javítása is eltörheti. A régi mobilverziók miatt az átállás fejléccel indul, nem egy éles váltással.
+pitfalls:
+  - "A 200-as hibák javítása a kliensnek viselkedésváltozás. Előbb nézd meg, melyik régi kliens épít a success mezőre."
+  - "Valódi naplórészletből vedd ki a tokeneket, e-mail-címeket és ügyféladatokat, mielőtt bemásolod."
+follow_ups:
+  - "Írd meg a közös hibakezelő middleware-t Expresshez, tesztekkel."
+  - "Készíts OpenAPI-sémát a hibaformátumhoz."
+core_fields: ["PÉLDÁK", "KLIENSEK"]

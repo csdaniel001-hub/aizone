@@ -1,0 +1,67 @@
+title: "Szerelőt hívsz? Így írd le a hibát, hogy a megfelelő alkatrésszel jöjjön"
+seo_title: "Szerelő hívása: így írd le jól a hibát"
+summary: "A saját szavaiddal elmondott hibából rövid, pontos üzenet lesz a szerelőnek, a feltehető kérdésekkel és azzal, mit nézz meg, mielőtt bárkit kihívsz."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [szerelő, háztartási gép, hiba, javítás, otthon, üzenet]
+published: "2026-12-26"
+published_at: '2026-12-26T01:02:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Elromlott valami itthon, és szerelőt hívok. Segíts pontosan leírni a hibát.
+
+  Mi romlott el (típus, kor, ha tudom): [ESZKÖZ]
+  Mit csinál vagy nem csinál, mióta: [HIBA]
+  Mit próbáltam már: [PRÓBÁLKOZÁS]
+  Mikor érek rá, és van-e valami nehezítés (emelet, parkolás): [KÖRÜLMÉNYEK]
+
+  Kérem:
+  1. Először mondd meg, van-e a leírásban bármi, ami miatt azonnal el kell zárni vagy áramtalanítani, és kit hívjak ilyenkor.
+  2. Sorolj fel legfeljebb három dolgot, amit szétszerelés nélkül, biztonságosan megnézhetek.
+  3. Írj egy rövid üzenetet a szerelőnek: eszköz, hiba, mióta, mit próbáltam, mikor jöhet.
+  4. Írd le, milyen fotót vagy adatot küldjek mellé.
+  5. Adj öt kérdést az árról és a garanciáról, amelyet még a kiszállás előtt felteszek.
+
+  Ne találgasd biztosra a hiba okát, és gázos vagy elektromos javítást ne magyarázz el.
+example_input:
+  - field: ESZKÖZ
+    value: "Elöltöltős mosógép, kb. 7 éves, a típusát nem tudom."
+  - field: HIBA
+    value: "Tegnap óta nem szívja le a vizet, a program végén áll benne a víz. Zúg, de nem megy ki."
+  - field: PRÓBÁLKOZÁS
+    value: "Újraindítottam, másik programot is próbáltam."
+  - field: KÖRÜLMÉNYEK
+    value: "Hétköznap 16 óra után, harmadik emelet, lift van."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **Biztonság:** a gépben víz áll. Húzd ki a konnektorból, és zárd el a vízcsapját. Ha a víz a konnektorhoz vagy elosztóhoz ért, ne nyúlj hozzá, előbb kapcsold le az áramkört.
+
+  **Amit megnézhetsz**
+  1. Nincs-e megtörve vagy összenyomva a kifolyócső a gép mögött.
+  2. A lefolyó, amelybe a cső megy, nem dugult-e el.
+  3. A használati utasítás szerint a szűrő tisztítása. Tegyél alá lapos edényt és törülközőt, mert kifolyik a víz.
+
+  **Üzenet a szerelőnek**
+  > Jó napot! Egy kb. 7 éves, elöltöltős mosógéphez keresek szerelőt. Tegnap óta nem ereszti le a vizet: a szivattyú zúg, de a víz a dobban marad. Újraindítottam, másik programmal is ugyanez. Hétköznap 16 óra után vagyok otthon, harmadik emelet, van lift. Mikor tudna jönni, és mennyi a kiszállási díj?
+
+  **Küldd mellé:** fotót az adattábláról (sokszor az ajtó peremén van), és egy tízmásodperces videót a zúgásról.
+
+  **Kérdezd meg előre**
+  - Mennyi a kiszállási díj, és beleszámít-e a javítás árába?
+  - Mennyit fizetek, ha nem javíttatom meg?
+  - Szól-e az alkatrész áráról, mielőtt beépíti?
+  - Mennyi garanciát ad a munkára és az alkatrészre?
+  - Ad-e számlát?
+why: |
+  A „nem jó a mosógép” üzenetre a szerelő csak felmérni tud kijönni, és kétszer fizetsz kiszállást. A típus, a pontos tünet és egy rövid videó alapján már sejti, mit hozzon magával. A biztonsági kérdés azért áll legelöl, mert a víz és az áram mellett az üzenet várhat.
+pitfalls:
+  - "Gázszagnál ne írj promptot: ne kapcsolj villanyt, szellőztess, menj ki, és kintről hívd a gázszolgáltató éjjel-nappali hibabejelentőjét."
+  - "Ha a gép még jótállásos, előbb a kereskedőt vagy a márkaszervizt keresd, mert a külsős javítás gondot okozhat az igényérvényesítésnél."
+follow_ups:
+  - "A szerelő 60 ezer forintot mond egy 7 éves gépre. Milyen szempontok szerint döntsem el, megéri-e?"
+  - "Írd át az üzenetet telefonhíváshoz, három mondatban."
+core_fields: ["ESZKÖZ", "HIBA"]

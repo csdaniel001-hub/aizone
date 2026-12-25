@@ -1,0 +1,77 @@
+title: "Kódátnézési megjegyzések, amelyek segítenek, és nem sértenek"
+seo_title: "Code review megjegyzések: így írj visszajelzést"
+summary: "A nyers, sietve írt kódátnézési megjegyzésekből egyértelmű, tiszteletteljes visszajelzés lesz: mi blokkoló, mi csak javaslat, és melyikhez kell indoklás."
+category: fejlesztes
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [code review, pull request, visszajelzés, csapatmunka, fejlesztés, kommunikáció]
+published: "2026-12-26"
+published_at: '2026-12-26T01:11:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Átnéztem egy kolléga pull requestjét, és összeírtam a nyers megjegyzéseimet. Segíts úgy megfogalmazni őket, hogy érthetők és segítőkészek legyenek.
+
+  A nyers megjegyzéseim, soronként: [MEGJEGYZÉSEK]
+  Az érintett kódrészletek, ha fontosak: [KÓD]
+  Kinek szól (junior, senior, új a csapatban): [SZERZŐ]
+  A csapat szokásai (nyelv, jelölések, formázó eszköz): [SZOKÁSOK]
+
+  Kérem:
+  1. Sorold be mindegyiket: blokkoló, javaslat vagy kérdés. Ha szerinted rossz helyre tenném, szólj.
+  2. Írd át őket úgy, hogy a kódról szóljanak, ne az emberről, és derüljön ki belőlük, miért számít.
+  3. Ahol lehet, adj rövid kódjavaslatot.
+  4. Mondd meg, melyiket hagynám el, mert ízlés kérdése, vagy egy eszköz magától javítja.
+  5. Írj egy kétmondatos összefoglalót a pull request tetejére.
+
+  Ne tompítsd el a valódi hibákat. Dicséret csak akkor legyen benne, ha a megjegyzéseimben van alapja.
+example_input:
+  - field: MEGJEGYZÉSEK
+    value: |
+      - ezt miért így???
+      - SQL injection, ezt nem lehet
+      - rossz a behúzás
+      - a getData név semmit nem mond
+      - tesztek jók
+  - field: KÓD
+    value: |
+      const q = `SELECT * FROM users WHERE email = '${email}'`;
+      setTimeout(() => load(), 500);
+  - field: SZERZŐ
+    value: "Junior, két hónapja van a csapatban. Az első megjegyzés a setTimeoutra vonatkozik."
+  - field: SZOKÁSOK
+    value: "Magyarul írunk, Prettier fut a mentéskor."
+example_tool: Claude
+example_output: |
+  *A példa kitalált kóddal készült.*
+
+  **Összefoglaló a PR tetejére**
+  > A tesztek jól lefedik a változást. Egy dolgot a beolvasztás előtt javítani kell (SQL-lekérdezés), a többi kérdés és javaslat.
+
+  **Blokkoló**
+  > Az `email` itt közvetlenül bekerül a lekérdezésbe, így egy megfelelően összerakott bemenettel bárki átírhatja az SQL-t. Paraméterezve ez nem fordulhat elő:
+  > ```js
+  > const q = "SELECT * FROM users WHERE email = $1";
+  > await db.query(q, [email]);
+  > ```
+  > Ha gondolod, nézzük át együtt, máshol is van-e hasonló.
+
+  **Kérdés**
+  > Mire vár itt az 500 ezredmásodperc? Ha egy másik betöltésre, akkor lassú gépen ez kevés lehet. Meg tudjuk várni magát a betöltést (`await`)?
+
+  **Javaslat**
+  > A `getData` helyett beszédesebb lenne egy név arról, mit ad vissza, például `getUserByEmail`. Nem akadálya a beolvasztásnak.
+
+  **Elhagynám**
+  - „Rossz a behúzás”: a Prettier mentéskor javítja. Ha mégis átjutott, a beállítást kell megnézni, nem a kollégát figyelmeztetni.
+
+  **Megjegyzés neked:** a `$1` helyőrző PostgreSQL-re jellemző, MySQL-nél `?` kell. Az adatbázist nem írtad, ezt ellenőrizd.
+why: |
+  Az „ezt miért így???” a szerzőnek támadás, neked csak egy kérdés volt. A prompt megtartja a tartalmat, és szétválasztja, mi akadályozza a beolvasztást és mi nem, így a kolléga nem tíz egyforma súlyú megjegyzést kap. Az indoklás azért kell, mert abból a következő alkalommal is tud dolgozni.
+pitfalls:
+  - "Az AI nem látja az egész kódbázist. A javasolt kódot próbáld ki, mielőtt elküldöd."
+  - "Céges kódot csak olyan eszközbe másolj, amelyet a céged engedélyez."
+follow_ups:
+  - "Fordítsd le a megjegyzéseket angolra, ugyanilyen hangnemben."
+  - "Írj a csapatnak féloldalas megállapodást arról, mit jelent nálunk a blokkoló és a javaslat."
+core_fields: ["MEGJEGYZÉSEK", "SZERZŐ"]

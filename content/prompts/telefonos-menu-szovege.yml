@@ -1,0 +1,77 @@
+title: "Telefonos menü szövege: a hívó harminc másodpercen belül jó helyre jusson"
+seo_title: "Telefonos menü szövege ügyfélszolgálatnak"
+summary: "A leggyakoribb hívásokból rövid telefonos menüt ír: köszöntés, menüpontok, várakozás, nyitvatartáson kívüli üzenet, és jelzi, mit érdemes elhagyni."
+category: ugyfelszolgalat
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [telefonos menü, ügyfélszolgálat, hangüzenet, köszöntés, várakozás, hívás]
+published: "2026-12-26"
+published_at: '2026-12-26T01:09:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Telefonos menüt (gépi hangú választót) írok az ügyfélszolgálatunknak. Segíts, hogy rövid és érthető legyen.
+
+  A cég és a szolgáltatás: [CÉG]
+  Miért hívnak, nagyjából milyen arányban: [HÍVÁSOK]
+  Milyen csoportok veszik fel a telefont, és mikor: [CSOPORTOK]
+  Amit máshol gyorsabban el lehet intézni (honlap, e-mail): [MÁSHOL]
+  Kötelező elem, például tájékoztatás a hívás rögzítéséről: [KÖTELEZŐ]
+
+  Kérem:
+  1. A köszöntést és a menüpontokat felolvasható szövegként. Legfeljebb négy pont legyen, a leggyakoribb elöl.
+  2. Minden pontnál előbb a téma, utána a gomb: „Számlázás: kettes gomb”.
+  3. Legyen mindig út élő emberhez.
+  4. Írd meg a várakozási és a nyitvatartáson kívüli üzenetet is.
+  5. Becsüld meg a felolvasás hosszát (kb. 2 szó másodpercenként), és ha 30 másodpercnél több, rövidíts.
+  6. Sorold fel, mit hagytál ki, és miért.
+
+  Reklám ne legyen benne. Várakozási időt csak akkor ígérj, ha megadtam.
+example_input:
+  - field: CÉG
+    value: "Kertigép-webshop és szerviz."
+  - field: HÍVÁSOK
+    value: "50% hol a csomagom, 25% szerviz, 15% termékkérdés vásárlás előtt, 10% számla."
+  - field: CSOPORTOK
+    value: "Ügyfélszolgálat (rendelés, számla, termék) H-P 8-16. Szerviz H-P 8-14."
+  - field: MÁSHOL
+    value: "A csomag a visszaigazoló e-mailben lévő linken követhető."
+  - field: KÖTELEZŐ
+    value: "A hívást rögzítjük."
+example_tool: Claude
+example_output: |
+  *A példa kitalált céggel készült.*
+
+  **Köszöntés és menü (kb. 25 másodperc)**
+  > Jó napot kívánunk, ez a Zöldkert ügyfélszolgálata. A hívást rögzítjük.
+  > A csomagját a visszaigazoló e-mailben kapott linken is követheti.
+  > Rendelés és szállítás: egyes gomb.
+  > Szerviz: kettes gomb.
+  > Termékkérdés: hármas gomb.
+  > Számla és minden más: négyes gomb.
+  > Ha nem választ, kapcsoljuk munkatársunkat.
+
+  **Várakozás (30 másodpercenként legfeljebb egyszer)**
+  > Minden munkatársunk beszél. Kérjük, tartsa a vonalat, vagy írjon nekünk e-mailt.
+
+  **Szerviz 14 és 16 óra között**
+  > A szerviz ma már bezárt, hétköznap 8 és 14 óra között érhető el. Ha most szeretne üzenni, nyomja meg a négyes gombot.
+
+  **Nyitvatartáson kívül**
+  > Jó napot kívánunk, ez a Zöldkert ügyfélszolgálata. Hétköznap 8 és 16 óra között vagyunk elérhetők. A csomagját a visszaigazoló e-mailben kapott linken bármikor követheti.
+
+  **Amit kihagytam**
+  - A cég bemutatását: aki hív, tudja, hova telefonál.
+  - A külön számlázási pontot: a hívások 10%-a, és ugyanaz a csoport veszi fel.
+  - A „hívása fontos számunkra” mondatot, mert csak nyújtja a várakozást.
+
+  **Tisztázd:** a hívásrögzítés pontos szövegét és azt, hogy hol olvasható az adatkezelési tájékoztató, egyeztesd az adatvédelemért felelős kollégával.
+why: |
+  A legtöbb telefonos menü a cég felépítését követi, a hívó viszont a saját gondját keresi benne. A prompt a hívások arányából építi fel a sorrendet, és a témát mondja előbb, mert mire a hívó felismeri a sajátját, már a gombot is hallja. A csomagkövető link egyetlen mondata a hívások felét érinti.
+pitfalls:
+  - "A hívásrögzítés adatvédelmi kérdés. A tájékoztatás szövegét szakemberrel nézesd át, ez a prompt nem jogi tanácsadás."
+  - "Felvétel előtt olvasd fel hangosan. Ami leírva jó, kimondva gyakran hosszú."
+follow_ups:
+  - "Írd meg az ünnepi nyitvatartás üzenetét december 24. és január 2. között."
+  - "Készíts tegező változatot fiatalosabb márkának."
+core_fields: ["CÉG", "HÍVÁSOK", "CSOPORTOK"]

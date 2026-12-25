@@ -1,0 +1,71 @@
+title: "Családi heti logisztika: ki kit visz, mikor, és hol ütközik a naptár"
+seo_title: "Családi heti beosztás: ki kit visz és mikor"
+summary: "A különórákból, munkaidőkből és egyéb programokból átlátható heti beosztás készül, amely előre jelzi az ütközéseket, és megoldást is javasol rájuk."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [család, heti terv, különóra, naptár, beosztás, gyerek]
+published: "2026-12-26"
+published_at: '2026-12-26T01:03:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Minden héten kapkodunk, hogy ki kit visz hova. Segíts összerakni a családi heti beosztást.
+
+  Kik vagyunk, és ki tud vezetni vagy egyedül közlekedni: [CSALÁD]
+  Fix programok: ki, melyik nap, mettől meddig, hol: [PROGRAMOK]
+  Munkaidők, és mikor vagyunk otthon: [MUNKA]
+  Utazási idők a fontosabb helyek között: [UTAK]
+  Amit szeretnénk (közös vacsora, egy szabad délután): [KÍVÁNSÁGOK]
+
+  Kérem:
+  1. Napi bontást időrendben: ki, kit, honnan, hova, mikor induljon.
+  2. Az ütközéseket külön, és mindegyikre egy-két reális megoldást.
+  3. Számold bele az utazási időt, és jelöld, ahol tíz percnél kevesebb tartalék van.
+  4. Mondd meg, melyik nap a legzsúfoltabb, és mit lehetne onnan elvinni.
+  5. A végén adj egy rövid változatot, amelyet kiírhatok a hűtőre.
+
+  Csak a megadott adatokból dolgozz. Ami hiányzik, azt kérdezd meg.
+example_input:
+  - field: CSALÁD
+    value: "Kata és Balázs (mindketten vezetnek, egy autó), Lilla 12 éves (egyedül buszozik), Zsombor 7 éves."
+  - field: PROGRAMOK
+    value: "Zsombor úszás: kedd 17:00-18:00, uszoda. Lilla zongora: kedd 17:30-18:15, zeneiskola. Zsombor foci: csütörtök 16:30-17:30, sportpálya."
+  - field: MUNKA
+    value: "Kata 16:00-kor végez, 16:20-ra ér Zsomborért az iskolába. Balázs 17:00-kor végez, 17:30-ra ér haza busszal. Az autó Katánál van."
+  - field: UTAK
+    value: "Iskola-uszoda 20 perc, iskola-sportpálya 10 perc, uszoda-otthon 15 perc, zeneiskola-otthon busszal 20 perc."
+  - field: KÍVÁNSÁGOK
+    value: "Kedden is legyen közös vacsora."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  **Kedd (a legzsúfoltabb)**
+  - 16:20 Kata felveszi Zsombort az iskolában, 16:40-re az uszodában vannak.
+  - 17:00-18:00 Zsombor úszik, Kata ott marad.
+  - 17:30-18:15 Lilla zongorázik, busszal megy és jön, 18:35 körül ér haza.
+  - 17:30 Balázs hazaér, ő készíti a vacsorát.
+  - 18:15 körül indul Kata és Zsombor, 18:30-ra otthon vannak.
+  - **18:45 közös vacsora.**
+
+  **Csütörtök**
+  - 16:20 Kata felveszi Zsombort, 16:30-ra a pályára érnek.
+  - 17:30 vége, indulás haza. *(A pálya és az otthon közti utat nem adtad meg.)*
+
+  **Ütközések és szűk helyek**
+  - **Csütörtök 16:30: nulla perc tartalék.** Zsombornak átöltözni sincs ideje. Megoldás: a focicuccot reggel felveszi a ruha alá, vagy megkérdezitek az edzőt, belefér-e öt perc késés.
+  - **Kedd:** nincs ütközés, de csak akkor, ha Lilla egyedül buszozik. Ha télen, sötétben ezt nem szeretnétek, Balázs elé mehet a zeneiskolához, és a vacsorát előre kell elkészíteni.
+
+  **Hűtőre**
+  > **Kedd:** Kata: Zsombor, úszás. Lilla: zongora, busszal. Balázs: vacsora, 18:45.
+  > **Csütörtök:** Kata: Zsombor, foci 16:30. Focicucc reggel a táskába!
+why: |
+  A családi naptárban csak a programok látszanak, az utak nem, és a legtöbb kapkodás abból lesz. A prompt az indulási időket számolja ki, és kimondja, hol nincs tartalék. A hűtőre szánt rövid változat azért kell, mert a részletes táblát senki nem nézi meg reggel hétkor.
+pitfalls:
+  - "A becsült utazási idők csúcsidőben hosszabbak lehetnek. Az első héten mérd meg a szűk szakaszokat."
+  - "Címet, iskolanevet nem kell megadnod, elég a „sportpálya” vagy az „iskola”."
+follow_ups:
+  - "Mi történik, ha Kata kedden nem ér rá? Írj B tervet."
+  - "Készíts belőle naptárbejegyzéseket: cím, nap, kezdés, vége."
+core_fields: ["CSALÁD", "PROGRAMOK", "MUNKA"]

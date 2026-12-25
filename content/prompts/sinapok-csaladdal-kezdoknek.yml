@@ -1,0 +1,84 @@
+title: "Első sínapok a családdal: felszerelés, költség, napirend kezdőknek"
+seo_title: "Síelés családdal kezdőknek: terv és költség"
+summary: "Kezdő családnak készít síelési tervet: mit kölcsönözzetek, mennyi oktatás kell, hogyan nézzen ki egy nap, és mi az a költség, amelyet sokan kifelejtenek."
+category: sport
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [síelés, család, kezdő, felszerelés, téli sport, költségvetés]
+published: "2026-12-26"
+published_at: '2026-12-26T01:06:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Először megyünk síelni a családdal. Segíts megtervezni, hogy élmény legyen, ne kapkodás.
+
+  Kik jönnek, hány évesek, ki síelt már: [CSALÁD]
+  Hova és hány napra megyünk, ha már tudjuk: [ÚTICÉL]
+  Mi van meg a felszerelésből: [FELSZERELÉS]
+  A teljes keret, és amit már kifizettünk: [KERET]
+  Az ismert árak (bérlet, kölcsönzés, oktatás, szállás, út): [ÁRAK]
+
+  Kérem:
+  1. Felszereléslistát három oszlopban: vegyük meg, kölcsönözzük, már megvan.
+  2. Mennyi oktatást javasolsz kinek, és miért.
+  3. Az első nap és egy átlagos nap menetrendjét, pihenőkkel.
+  4. Költségtáblát az ismert árakból, és külön listát arról, aminek az árát még meg kell néznem.
+  5. A legfontosabb biztonsági tudnivalókat kezdőknek, röviden.
+
+  Árat ne találj ki. Ha a terv túl feszes a kisebb gyereknek, mondd meg.
+example_input:
+  - field: CSALÁD
+    value: "Két felnőtt (apa síelt már, anya nem), Áron 9 éves és Luca 5 éves, ők kezdők."
+  - field: ÚTICÉL
+    value: "Szlovákia, 3 nap, autóval."
+  - field: FELSZERELÉS
+    value: "Téli kabát mindenkinek, a gyerekeknek overall. Se síléc, se bukósisak."
+  - field: KERET
+    value: "400 000 Ft, ebből a szállás (150 000 Ft) kifizetve."
+  - field: ÁRAK
+    value: "Kölcsönzés: felnőtt 9 000 Ft/nap, gyerek 6 000 Ft/nap. Oktatás: 16 000 Ft/óra egy-két főnek. A bérletek árát még nem tudom."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal és kitalált árakkal készült.*
+
+  **1. Felszerelés**
+  | Vegyétek meg | Kölcsönözzétek | Megvan |
+  |---|---|---|
+  | vízálló kesztyű (kicsiknek 2 pár), síszemüveg, vastag, magas zokni, naptej, aláöltözet | léc, bakancs, bot, bukósisak | kabát, gyerekoveral |
+
+  Anyának és apának vízálló nadrág is kell, ezt gyakran kölcsönözni is lehet.
+
+  **2. Oktatás**
+  - **Áron és Anya:** együtt napi 1 óra az első két napon.
+  - **Luca:** szintén az első két napon napi 1 óra, külön, játékosan. Öt évesen egy óra figyelem sok, utána szánkó jön.
+  - **Apa:** nem kell, de ne ő tanítsa a többieket. Ebből szokott veszekedés lenni.
+
+  **3. Első nap**
+  - 9:00 kölcsönző (hagyjatok rá egy órát, a bakancspróba lassú)
+  - 10:30 oktatás a tanulópályán
+  - 12:00 hosszú ebéd, Lucának pihenő
+  - 13:30 gyakorlás ugyanott, legfeljebb másfél óra
+  - 15:00 vége, akkor is, ha még menne. A legtöbb esés fáradtan történik.
+
+  A többi napon a kölcsönzés kimarad, így 9:30-kor kezdhettek.
+
+  **4. Költség**
+  | Tétel | Számítás | Összeg |
+  |---|---|---|
+  | Szállás (kifizetve) | | 150 000 Ft |
+  | Kölcsönzés | (2 × 9 000 + 2 × 6 000) × 3 nap | 90 000 Ft |
+  | Oktatás | 4 óra × 16 000 | 64 000 Ft |
+  | **Eddig összesen** | | **304 000 Ft** |
+
+  Marad **96 000 Ft** a bérletekre, az üzemanyagra, az ételre és a biztosításra. Ez szűk lehet. Nézzétek meg előbb a bérletárakat: kezdőknek sok helyen elég egy olcsóbb, tanulópályás jegy.
+
+  **5. Biztonság:** sisak mindenkinek, síelésre is érvényes utasbiztosítás, és csak a tanulópályán, amíg a megállás biztosan nem megy. Az elöl haladónak elsőbbsége van.
+why: |
+  Az első síelés ritkán a hegyen romlik el, inkább a kölcsönzőben, a fázó kezeken és a túl hosszú napon. A prompt ezért pihenőkkel és korai befejezéssel tervez. A hiányzó árakat külön sorolja fel, így nem a pénztárnál derül ki, hogy a bérlet nem fért a keretbe.
+pitfalls:
+  - "A biztosításnál nézd meg, hogy a síelés és a pályamentés benne van-e, nem minden alapcsomag tartalmazza."
+  - "Ha valakinek ízületi, szív- vagy más panasza van, indulás előtt kérdezze meg az orvosát. A terv nem egészségügyi tanács."
+follow_ups:
+  - "Írj csomagolási listát erre a három napra, személyenként."
+  - "Mi legyen a B terv, ha Luca az első óra után nem akar többet síelni?"
+core_fields: ["CSALÁD", "KERET"]

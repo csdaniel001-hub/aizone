@@ -1,0 +1,67 @@
+title: "„Mennyibe kerül?”: válasz az árkérdésre, amikor még nem tudod a pontos árat"
+seo_title: "Árkérdés megválaszolása: így írj az érdeklődőnek"
+summary: "Az első üzenetben érkező árkérdésre ad őszinte választ: ársávot, azt, hogy mitől függ, és két kérdést, amellyel a beszélgetés tovább tud menni."
+category: ertekesites
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [árkérdés, érdeklődő, értékesítés, szolgáltatás, válasz, ajánlat]
+published: "2026-12-26"
+published_at: '2026-12-26T01:08:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egy érdeklődő rögtön az árat kérdezi, de az ár a részletektől függ. Segíts jól válaszolni.
+
+  Mit kínálok: [SZOLGÁLTATÁS]
+  Az áraim: a legkisebb, a jellemző és a nagyobb munka ára: [ÁRAK]
+  Mitől lesz valami olcsóbb vagy drágább: [TÉNYEZŐK]
+  Az érdeklődő üzenete: [ÜZENET]
+  Hol írunk egymásnak, tegezünk vagy magázunk: [CSATORNA]
+
+  Kérem:
+  1. Egy rövid választ, amelynek az első mondatában már ott az ár vagy az ársáv.
+  2. Írd le egy-két mondatban, mitől függ, hogy a sáv melyik végén lesz.
+  3. Tegyél fel legfeljebb két könnyen megválaszolható kérdést.
+  4. Adj egy még rövidebb változatot is, chatüzenetnek.
+  5. Írd meg, mit válaszoljak, ha erre azt írja: „ez sok”.
+
+  Ne kerüld meg az árat, ne sürgess, és ne ígérj olyat, amit nem írtam. Ha a sávom olyan széles, hogy semmit nem mond, szólj.
+example_input:
+  - field: SZOLGÁLTATÁS
+    value: "Lakásfestés Budapesten, anyaggal vagy anyag nélkül."
+  - field: ÁRAK
+    value: "Egy szoba 70 000 Ft-tól. Egy 60 m²-es lakás jellemzően 280-380 ezer Ft. 100 m² fölött egyedi ajánlat."
+  - field: TÉNYEZŐK
+    value: "Glettelés, sötét szín átfestése, bútorok mozgatása, ki veszi a festéket."
+  - field: ÜZENET
+    value: "Üdv, mennyi egy lakásfestés?"
+  - field: CSATORNA
+    value: "Facebook-üzenet, magázás."
+example_tool: Claude
+example_output: |
+  *A példa kitalált vállalkozással és árakkal készült.*
+
+  **Válasz**
+  > Üdvözlöm! Egy 60 négyzetméteres lakás festése nálunk jellemzően 280 és 380 ezer forint között van, egy szoba 70 ezer forinttól indul.
+  >
+  > Az alsó ár akkor reális, ha a falak jó állapotban vannak, és világosból világosra festünk. Glettelésnél vagy sötét szín átfestésénél a sáv teteje a valószínűbb.
+  >
+  > Hány négyzetméteres a lakás, és van-e repedés vagy sötét fal? Ha küld pár fotót, még ma pontosabb árat tudok mondani.
+
+  **Rövid változat**
+  > Üdvözlöm! 60 m²-es lakás jellemzően 280-380 ezer Ft, egy szoba 70 ezertől. Hány négyzetméter, és kell-e glettelni?
+
+  **Ha azt írja, hogy sok**
+  > Megértem. Olcsóbb úgy lehet, ha a festéket Önök veszik meg, vagy most csak a legfontosabb helyiségeket festjük. Melyik lenne jobb? Ha megírja, mennyit szánnak rá, megmondom, mi fér bele.
+
+  ---
+  **Megjegyzés:** nem írtad, hogy a 280-380 ezres ár anyaggal vagy anyag nélkül értendő. Ezt mindenképp tedd bele, mert ebből lesz a legtöbb félreértés.
+why: |
+  Az „attól függ, hívjon fel” válaszra sok érdeklődő egyszerűen továbblép. Egy őszinte ársáv kiszűri azokat, akiknek biztosan nem fér bele, a többiekkel pedig a részletekről lehet beszélni. A két könnyű kérdés azért működik, mert telefonról, fél perc alatt meg lehet rájuk válaszolni.
+pitfalls:
+  - "Csak olyan sávot írj, amelyet tartani tudsz. Az érdeklődő mindig az alsó számot jegyzi meg."
+  - "Magánszemélynek bruttó árat írj, hogy ne a számlánál derüljön ki az áfa."
+follow_ups:
+  - "Írj utánkövető üzenetet, ha három napja nem válaszol."
+  - "Készíts belőle ár-GYIK-ot a honlapomra."
+core_fields: ["SZOLGÁLTATÁS", "ÁRAK", "ÜZENET"]

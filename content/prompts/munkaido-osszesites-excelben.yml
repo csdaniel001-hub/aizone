@@ -1,0 +1,84 @@
+title: "Ledolgozott órák összesítése Excelben, 24 óra fölött és éjfél után is"
+seo_title: "Munkaidő-számítás Excelben: órák összesítése"
+summary: "Kezdés, befejezés és szünet alapján kiszámolja a napi és havi munkaidőt Excelben, úgy, hogy az éjszakai műszak és a 24 óra fölötti összeg is jó legyen."
+category: excel
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [Excel, munkaidő, órák, jelenléti ív, képlet, műszak]
+published: "2026-12-26"
+published_at: '2026-12-26T01:04:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Munkaidőt szeretnék számolni Excelben, de az összeg mindig furcsa. Segíts rendbe tenni.
+
+  A táblázatom oszlopai és néhány sor: [TÁBLA]
+  Előfordul-e éjfélen átnyúló műszak: [ÉJSZAKA]
+  Milyen Excelt használok (nyelv, verzió): [EXCEL]
+  Mit szeretnék látni a végén (napi óra, havi összeg, túlóra, bér): [CÉL]
+
+  Kérem:
+  1. Képletet a napi ledolgozott időre, a szünet levonásával, amely éjfél után is jó eredményt ad.
+  2. A havi összeghez a megfelelő cellaformátumot, hogy 24 óra fölött se nullázódjon.
+  3. Képletet arra, hogyan lesz az időből tizedes óra (például 7:30-ból 7,5), és magyarázd el, mikor melyik kell.
+  4. Ha túlórát kérek, a napi eltérést a normától.
+  5. A minta sorokon számold végig az eredményt, hogy ellenőrizni tudjam.
+
+  A képleteket az én Excelem nyelvén írd. Ha egy adat nem idő, hanem szöveg, mondd meg, miről veszem észre.
+example_input:
+  - field: TÁBLA
+    value: "A: Dátum, B: Kezdés, C: Befejezés, D: Szünet. 2. sor: 8:00, 16:30, 0:30. 3. sor: 22:00, 6:00, 0:30. 4. sor: 9:00, 18:15, 0:45."
+  - field: ÉJSZAKA
+    value: "Igen."
+  - field: EXCEL
+    value: "Magyar Microsoft 365"
+  - field: CÉL
+    value: "Napi idő, havi összeg, tizedes óra, és eltérés a napi 8 órától."
+example_tool: Claude
+example_output: |
+  *A példa kitalált adatokkal készült.*
+
+  **1. Napi idő (E2)**
+  ```
+  =MARADÉK(C2-B2;1)-D2
+  ```
+  A MARADÉK oldja meg az éjfélt: a 6:00 mínusz 22:00 negatív lenne, így viszont 8 óra lesz belőle.
+
+  **2. Havi összeg (E5)**
+  ```
+  =SZUM(E2:E4)
+  ```
+  Formátum: Ctrl+1 → Egyéni → `[ó]:pp`. A szögletes zárójel miatt nem kezdi újra a számolást 24 óránál.
+
+  **3. Tizedes óra (F2)**
+  ```
+  =E2*24
+  ```
+  Formátum: Szám, két tizedessel. Bért ebből számolj, mert az Excel az időt napban tárolja: a 8:00 neki 0,333.
+
+  **4. Eltérés a 8 órától (G2)**
+  ```
+  =F2-8
+  ```
+  Tizedes órával dolgozz, mert a negatív időt az Excel alapbeállításban ##### jelekkel mutatja.
+
+  **5. Ellenőrzés**
+  | Sor | Napi idő | Tizedes | Eltérés |
+  |---|---|---|---|
+  | 2. | 8:00 | 8,00 | 0,00 |
+  | 3. | 7:30 | 7,50 | -0,50 |
+  | 4. | 8:30 | 8,50 | 0,50 |
+  | **Összesen** | **24:00** | **24,00** | **0,00** |
+
+  Ha az összeg helyén 0:00 áll, a formátum maradt a régi: írd át `[ó]:pp`-re.
+
+  **Szöveg vagy idő?** Az idő alapból jobbra igazodik a cellában, a szöveg balra. Biztosat az `=ESZÁM(B2)` mond: IGAZ, ha valódi idő.
+why: |
+  A munkaidő-táblák három helyen szoktak elromlani: az éjszakai műszaknál, a 24 óra fölötti összegnél, és amikor valaki az időt közvetlenül megszorozza az órabérrel. A prompt mindhármat külön kéri, a minta sorok kiszámolt eredményével pedig azonnal látod, jól másoltad-e be a képletet.
+pitfalls:
+  - "A pótlék, a túlóra és a munkaidőkeret szabályai jogi és bérszámfejtési kérdések. A táblázat csak az időt számolja, nem jogi tanácsadás."
+  - "Ha a kezdés és a befejezés azonos, a képlet nullát ad, nem 24 órát."
+follow_ups:
+  - "Tegyél bele hétvégejelölést, és összegezd külön a hétvégi órákat."
+  - "Készíts figyelmeztetést, ha valaki elfelejtette beírni a befejezést."
+core_fields: ["TÁBLA", "EXCEL"]

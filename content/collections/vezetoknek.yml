@@ -3,8 +3,8 @@ short: "Vezetőknek"
 seo_title: "AI promptok vezetőknek: visszajelzés, célok, döntés"
 description: "Egyéni megbeszélés, nehéz visszajelzés, delegálás, negyedéves célok, döntési memó: válogatott AI promptok csapat- és cégvezetőknek."
 order: 9
-updated: "2026-11-15"
-prompts: [egy-az-egyben-megbeszeles, nehez-visszajelzes-elokeszitese, feladat-delegalasa, negyedeves-celok-okr, retrospektiv-megbeszeles, dontesi-memo, allashirdetes-megirasa, heti-statuszjelentes, targyalas-elokeszitese, kerdoiv-szoveges-valaszok, prezentacio-vazlata]
+updated: "2026-12-26"
+prompts: [egy-az-egyben-megbeszeles, nehez-visszajelzes-elokeszitese, feladat-delegalasa, negyedeves-celok-okr, retrospektiv-megbeszeles, dontesi-memo, allashirdetes-megirasa, heti-statuszjelentes, targyalas-elokeszitese, kerdoiv-szoveges-valaszok, prezentacio-vazlata, kilepo-beszelgetes-kerdesei, szabadsag-nyilvantarto-tabla, uj-kollega-elso-hete]
 intro: |
   A vezetői munka legnehezebb részei beszélgetések: visszajelzést adni, feladatot átadni, döntést megindokolni. Ezeket nem lehet kiszervezni, de fel lehet rájuk készülni. Az itt összegyűjtött promptok felkészülő társként működnek: segítenek végiggondolni a helyzetet, mielőtt belemész.
 

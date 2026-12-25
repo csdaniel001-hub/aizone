@@ -1,0 +1,82 @@
+title: "A második kötet terve: mit vigyél tovább, és mit zárj le az elsőből"
+seo_title: "Regénysorozat második kötete: tervezés"
+summary: "Az első kötet végéből összeszedi a nyitott szálakat és a kötelező következményeket, majd olyan új konfliktust javasol, amely nem az előző ismétlése."
+category: regenyiras
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [regénysorozat, második kötet, cselekmény, regényírás, konfliktus, szereplők]
+published: "2026-12-26"
+published_at: '2026-12-26T01:18:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Kész az első kötet, és a másodikat tervezem. Segíts úgy felépíteni, hogy ne az első ismétlése legyen.
+
+  Az első kötet rövid tartalma, a végével együtt: [ELSŐ KÖTET]
+  A nyitva hagyott szálak, amelyekről tudok: [NYITOTT SZÁLAK]
+  A főszereplő: honnan hova jutott: [FŐSZEREPLŐ]
+  Hány kötetre tervezem, és mi a sorozat vége, ha tudom: [SOROZAT]
+  Amit semmiképp nem szeretnék: [KERÜLNI]
+
+  Kérem:
+  1. Listát arról, minek kell megváltoznia az első kötet eseményei miatt. Olyat is, amire talán nem gondoltam.
+  2. A nyitott szálakat három csoportban: a második kötet elején, a végén, vagy csak később záruljon.
+  3. Három különböző központi konfliktust, mindegyiknél azzal, mit tesz próbára a főszereplőben.
+  4. Mondd meg, melyik illik legjobban az eddigiekhez, és mi a gyenge pontja.
+  5. Írd le, hogyan kapja meg az új olvasó a szükséges előzményt tömény visszatekintés nélkül.
+  6. Tegyél fel három kérdést, amelyre csak én tudok válaszolni.
+
+  Kész jelenetet ne írj. A saját ötleteimet ne cseréld le, építs rájuk.
+example_input:
+  - field: ELSŐ KÖTET
+    value: "Ilka, a hídvám fiatal beszedője rájön, hogy a város tanácsa hamis vámlistákkal tüntet el embereket. A végén nyilvánosságra hozza a listákat, a tanács megbukik, de a bátyja nevét is megtalálja a hamisítók között."
+  - field: NYITOTT SZÁLAK
+    value: "Hova kerültek az eltűntek. Miért tette a bátyja. Ki vezeti most a várost."
+  - field: FŐSZEREPLŐ
+    value: "Félénk szabálykövetőből olyan ember lett, aki szembe mer menni a hatalommal."
+  - field: SOROZAT
+    value: "Három kötet. A vége: Ilka elhagyja a várost."
+  - field: KERÜLNI
+    value: "Megint egy gonosz tanács, és szerelmi háromszög."
+example_tool: Claude
+example_output: |
+  *A példa kitalált regénnyel készült.*
+
+  **1. Ami már nem lehet ugyanaz**
+  - Ilka híres. Nem tud többé észrevétlenül kérdezősködni, pedig az első kötetben ez volt az ereje.
+  - A vám hiteltelen. Miből él a város, ha senki nem fizet?
+  - Az eltűntek családjai válaszokat várnak, és tőle várják.
+  - A bátyja nevét csak ő látta. Ha hallgat, ugyanazt teszi, mint a tanács.
+
+  **2. Nyitott szálak**
+  | Mikor záruljon? | Szál |
+  |---|---|
+  | az elején | ki vezeti a várost |
+  | a végén | miért tette a bátyja |
+  | a harmadikban | hova kerültek az eltűntek (egy része már itt derüljön ki) |
+
+  **3. Három lehetséges konfliktus**
+  - **A hallgatás ára.** Ilkát kérik fel, hogy ő vizsgálja ki a hamisítást, miközben eltitkolja a bátyja szerepét. *Próbára teszi:* az igazságérzetét, amikor neki fáj.
+  - **Az üres kassza.** Vám nélkül éhezik a város, és Ilkának vissza kell állítania azt, amit lerombolt. *Próbára teszi:* tud-e építeni is.
+  - **Aki visszajött.** Egy eltűnt hazatér, és azt állítja, önként ment el. *Próbára teszi:* mi van, ha a leleplezése csak félig volt igaz.
+
+  **4. Amelyik a legjobban illik**
+  A hallgatás ára. Megfordítja az első kötetet: ott mások titkát leplezte le, itt ő őriz egyet. Új gonosz tanács sem kell hozzá.
+  *Gyenge pontja:* ha túl sokáig titkolja, az olvasó elveszíti a türelmét. A titok a kötet közepén kerüljön ki, ne a végén.
+
+  **5. Előzmény az új olvasónak**
+  Az első fejezetben valaki rosszul mesélje el, mi történt, például egy utcai mutatványos, Ilka pedig ne javítsa ki. Így az új olvasó megtudja a lényeget, a régi pedig látja, mit titkol.
+
+  **6. Három kérdés neked**
+  1. A bátyja kényszerből tette, vagy hitt benne?
+  2. Ilka az olvasóval közli a titkot az elején, vagy az olvasó is később tudja meg?
+  3. Miért hagyja el a várost a harmadik kötet végén: elűzik, vagy ő dönt így?
+why: |
+  A második kötetek gyakran megismétlik az elsőt nagyobb ellenféllel. A prompt a következményekből indul: mi nem lehet ugyanaz többé, és mi az, ami a főszereplőnek most a legkényelmetlenebb. A nyitott szálak ütemezése azért kell, hogy ne minden válasz a harmadik kötet végére torlódjon.
+pitfalls:
+  - "Az AI szereti a kerek, kiszámítható megoldásokat. A három konfliktust kiindulásnak vedd, és írd át a saját történetedre."
+  - "Ha a kézirat részleteit is bemásolod, előbb nézd meg az eszköz adatkezelési beállításait."
+follow_ups:
+  - "Bontsd a kiválasztott konfliktust tíz fordulópontra."
+  - "Ellenőrizd, melyik mellékszereplőnek nincs szerepe a második kötetben, és kell-e egyáltalán."
+core_fields: ["ELSŐ KÖTET", "FŐSZEREPLŐ"]

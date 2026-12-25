@@ -1,0 +1,74 @@
+title: "Homályos feladatot kaptál? Kérdezz vissza jól, egyetlen üzenetben"
+seo_title: "Homályos feladat tisztázása: jó visszakérdezés"
+summary: "A főnöktől vagy ügyféltől kapott félmondatos kérésből kideríti, mi hiányzik, és rövid üzenetet ír, amelyre egy perc alatt lehet válaszolni."
+category: irodai-munka
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [feladat, visszakérdezés, főnök, e-mail, kommunikáció, félreértés]
+published: "2026-12-26"
+published_at: '2026-12-26T01:21:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Kaptam egy feladatot, de nem világos, mit várnak tőlem. Segíts jól visszakérdezni.
+
+  A kérés szó szerint: [KÉRÉS]
+  Ki kérte, és milyen a munkakapcsolatunk: [KITŐL]
+  Amit a háttérről tudok: [HÁTTÉR]
+  Mennyi időm van rá: [IDŐ]
+
+  Kérem:
+  1. Írd le, hogyan értheti a kérést: két vagy három valószínű változatban.
+  2. Mondd meg, melyik hiányzó információ változtatná meg igazán a munkámat. A többit döntsem el magam.
+  3. Írj egy rövid üzenetet legfeljebb három kérdéssel. Mindegyikhez tegyél javaslatot, hogy elég legyen annyit válaszolni: „jó”.
+  4. Írd bele, mit csinálok, ha nem kapok választ időben.
+  5. Mondd meg, mit kezdhetek el már most, ami mindegyik változatnál hasznos.
+
+  Ne legyen mentegetőző, és ne tűnjön úgy, hogy a másik rosszul fogalmazott.
+example_input:
+  - field: KÉRÉS
+    value: "Szia, csinálnál egy összefoglalót a tavalyi kampányokról? Jó lenne hamar. Köszi!"
+  - field: KITŐL
+    value: "A marketingigazgató, tegeződünk, keveset ér rá."
+  - field: HÁTTÉR
+    value: "Tavaly 14 kampány volt. Jövő kedden vezetőségi ülés lesz. Az adatok megvannak, de három helyen."
+  - field: IDŐ
+    value: "Ma szerda van, péntekig más munkám is van."
+example_tool: Claude
+example_output: |
+  *A példa kitalált helyzettel készült.*
+
+  **1. Mit jelenthet?**
+  - **A:** egy-két dia a keddi vezetőségi ülésre, a legfontosabb számokkal.
+  - **B:** részletes elemzés mind a 14 kampányról, tervezéshez.
+  - **C:** egy táblázat, hogy kéznél legyen.
+
+  A keddi ülés miatt az A a legvalószínűbb.
+
+  **2. Ami tényleg számít**
+  - Mire kell (ettől függ a terjedelem és a forma).
+  - Mikorra kell.
+  - Mi alapján nézzük a sikert: bevétel, érdeklődők vagy elérés.
+
+  A színt, a sorrendet és a táblázat formáját döntsd el magad.
+
+  **3-4. Üzenet**
+  > Szia! Megcsinálom, három gyors kérdés, hogy jó legyen elsőre:
+  >
+  > 1. A keddi vezetőségire kell? Ha igen, két diát készítek.
+  > 2. Az öt legnagyobb kampányt emelném ki, a többi egy táblázatba kerülne. Jó így?
+  > 3. A bevételt és az érdeklődők számát mutatnám. Kell más?
+  >
+  > Ha holnap délig nem írsz, ezekkel indulok, és hétfő délre küldöm.
+
+  **5. Amit most elkezdhetsz**
+  Gyűjtsd egy táblába a 14 kampány nevét, időszakát, költségét és eredményét a három helyről. Ez mindhárom változathoz kell, és itt derül ki, ha egy adat hiányzik.
+why: |
+  A „mit szeretnél pontosan?” kérdés visszaadja a munkát annak, akinek nincs ideje. A prompt ehelyett javaslatot tesz, amelyre elég egy „jó”, és kimondja, mi történik válasz nélkül. Így akkor sem állsz, ha a másik két napig nem ír vissza.
+pitfalls:
+  - "Ha a feladat pénzről, jogi kötelezettségről vagy nyilvános megjelenésről szól, ne indulj el hallgatólagos jóváhagyással, várd meg a választ."
+  - "Belső adatot és ügyfélnevet ne másolj be olyan eszközbe, amelyet a céged nem engedélyez."
+follow_ups:
+  - "Azt válaszolta: „Mindegy, csak jó legyen.” Mit írjak erre?"
+  - "Írd át az üzenetet külső ügyfélnek, magázva."
+core_fields: ["KÉRÉS", "KITŐL"]

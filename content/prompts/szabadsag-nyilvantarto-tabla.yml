@@ -1,0 +1,88 @@
+title: "Szabadság-nyilvántartó Excelben: ki mennyit vett ki, és mennyi maradt"
+seo_title: "Szabadság-nyilvántartó Excel táblázat képletekkel"
+summary: "Kis csapatnak készít egyszerű szabadság-nyilvántartót Excelben: bejegyzett időszakok, munkanapok ünnepek nélkül, hátralévő napok és ütközésjelzés."
+category: excel
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [Excel, szabadság, nyilvántartás, csapat, munkanap, képlet]
+published: "2026-12-26"
+published_at: '2026-12-26T01:05:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Egyszerű szabadság-nyilvántartót szeretnék Excelben a csapatnak. Tervezd meg, és írd meg a képleteket.
+
+  A csapat: név és éves keret (napban): [CSAPAT]
+  A már ismert szabadságok: ki, mettől, meddig: [SZABADSÁGOK]
+  Munkaszüneti napok, amelyek nem számítanak bele: [ÜNNEPEK]
+  Hányan lehetnek egyszerre távol: [KORLÁT]
+  Milyen Excelt használok: [EXCEL]
+
+  Kérem:
+  1. A munkalapok és oszlopok felépítését, a lehető legkevesebb lappal.
+  2. Képletet arra, hány munkanap esik egy időszakra a hétvégék és ünnepek nélkül.
+  3. Képletet arra, ki mennyit vett ki, és mennyije maradt.
+  4. Jelzést, ha két időszak átfedi egymást, és túllépjük a korlátot.
+  5. A megadott adatokon számold végig, mit kell látnom.
+
+  Az éves keretet ne becsüld meg, csak azt használd, amit megadtam.
+example_input:
+  - field: CSAPAT
+    value: "Anna 25 nap, Bence 22 nap, Csilla 28 nap."
+  - field: SZABADSÁGOK
+    value: "Anna: 2027. március 15-19. Bence: 2027. március 18-19. Csilla: 2027. április 6-9."
+  - field: ÜNNEPEK
+    value: "2027. március 15."
+  - field: KORLÁT
+    value: "Egyszerre egy ember lehet távol."
+  - field: EXCEL
+    value: "Magyar Microsoft 365"
+example_tool: Claude
+example_output: |
+  *A példa kitalált csapattal készült.*
+
+  **1. Felépítés: két lap, három táblázat (Ctrl+T)**
+  - **Csapat** lap: `Csapat` (Név, Keret, Kivett, Maradt) és mellette `Unnepek` (Dátum).
+  - **Napló** lap: `Naplo` (Név, Kezdet, Vége, Munkanap, Ütközés).
+
+  **2. Munkanapok a naplóban**
+  ```
+  =ÖSSZ.MUNKANAP([@Kezdet];[@Vége];Unnepek[Dátum])
+  ```
+
+  **3. Kivett és maradt nap a Csapat táblában**
+  ```
+  =SZUMHA(Naplo[Név];[@Név];Naplo[Munkanap])
+  =[@Keret]-[@Kivett]
+  ```
+
+  **4. Ütközés (hányan vannak még távol az időszak alatt)**
+  ```
+  =HA(DARABHATÖBB(Naplo[Név];"<>"&[@Név];Naplo[Kezdet];"<="&[@Vége];Naplo[Vége];">="&[@Kezdet])>=1;"ütközik";"")
+  ```
+  Az 1-es a korlátod. Ha egyszerre ketten is hiányozhatnak, írd át 2-re.
+
+  **5. Amit látnod kell**
+  | Név | Időszak | Munkanap | Ütközés |
+  |---|---|---|---|
+  | Anna | márc. 15-19. | 4 | ütközik |
+  | Bence | márc. 18-19. | 2 | ütközik |
+  | Csilla | ápr. 6-9. | 4 | |
+
+  | Név | Keret | Kivett | Maradt |
+  |---|---|---|---|
+  | Anna | 25 | 4 | 21 |
+  | Bence | 22 | 2 | 20 |
+  | Csilla | 28 | 4 | 24 |
+
+  Annánál azért 4 a munkanap, mert március 15. ünnep. Ha 5-öt látsz, az ünnepet nem vetted fel az `Unnepek` táblába. Anna és Bence március 18-án és 19-én egyszerre lenne távol, ezt beszéljétek meg.
+why: |
+  Kis csapatnál a szabadságok gyakran e-mailekben és fejben élnek, és nyáron derül ki, hogy mindenki ugyanarra a hétre készül. A naplóalapú felépítésnél csak egy sort kell beírni, a többit a képletek számolják. Az ünnepek külön táblában vannak, így évente egyszer kell frissíteni őket.
+pitfalls:
+  - "A magyar áthelyezett munkanapokat (szombati munkanap) az ÖSSZ.MUNKANAP nem ismeri. Ezeket kézzel kell korrigálni."
+  - "Az éves keret, a kiadás és az átvitel szabályai munkajogi kérdések. Ezeket a bérszámfejtővel egyeztesd, a táblázat nem jogi tanácsadás."
+  - "A betegség okát ne írd bele közös táblázatba."
+follow_ups:
+  - "Készíts mellé havi naptárnézetet, amelyen színnel látszik, ki van távol."
+  - "Hogyan zárjam le a képletes oszlopokat, hogy a csapat csak a naplóba írhasson?"
+core_fields: ["CSAPAT", "SZABADSÁGOK", "EXCEL"]

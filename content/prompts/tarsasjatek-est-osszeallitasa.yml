@@ -1,0 +1,76 @@
+title: "Társasjátékest: melyik játék kerüljön az asztalra, és milyen sorrendben"
+seo_title: "Társasjátékest szervezése: játékok és sorrend"
+summary: "A polcodon lévő társasokból, a létszámból és a vendégek ízléséből állít össze egy estét: bemelegítő, fő játék, levezetés, és terv a későn érkezőkre."
+category: geek-kultura
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [társasjáték, játékest, barátok, szervezés, játékválasztás, geek]
+published: "2026-12-26"
+published_at: '2026-12-26T01:17:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Társasjátékestet tartok. Segíts kiválasztani a játékokat abból, ami megvan.
+
+  A játékaim: név, játékosszám, időtartam, nehézség: [JÁTÉKOK]
+  Kik jönnek, és mennyire tapasztaltak: [VENDÉGEK]
+  Mettől meddig tart az este, jön-e valaki később vagy megy korábban: [IDŐ]
+  Amit kerülnék (blöff, kiesés, túl hosszú szabály): [KERÜLNI]
+
+  Kérem:
+  1. Programot: bemelegítő, fő játék, levezetés, szabálymagyarázattal és szünettel együtt.
+  2. Mindegyik választásnál egy mondatot arról, miért ez.
+  3. Tervet a későn érkezőre és arra, ha az első játék nem tetszik.
+  4. Ha ennyi emberhez nincs jó játékom, mondd meg, és javasolj két asztalt.
+  5. Sorold fel, mit készítsek elő, mielőtt megjönnek.
+
+  Csak a felsorolt játékokból válassz, és a megadott játékosszámot tartsd be.
+example_input:
+  - field: JÁTÉKOK
+    value: "Városépítős: 2-4 fő, 45 perc, könnyű. Szóasszociációs partijáték: 4-8 fő, 20 perc, nagyon könnyű. Űrgazdasági: 2-5 fő, 150 perc, nehéz. Kooperatív mentős: 2-6 fő, 60 perc, közepes."
+  - field: VENDÉGEK
+    value: "Hatan leszünk. Ketten rendszeresen játszunk, négyen ritkán."
+  - field: IDŐ
+    value: "18:00-22:00. Egy ember csak 19:00 körül ér ide."
+  - field: KERÜLNI
+    value: "Hosszú szabálymagyarázat, és hogy valaki kiessen, és csak nézzen."
+example_tool: Claude
+example_output: |
+  *A példa kitalált játékokkal készült.*
+
+  | Idő | Mi? | Miért? |
+  |---|---|---|
+  | 18:00-18:20 | Érkezés, italok | nem kell azonnal kezdeni |
+  | 18:20-19:00 | Szóasszociációs, két kör | öt fővel is megy, a későn érkező a második kör után beszállhat |
+  | 19:00-19:30 | Vacsora | mindenki itt van, kéz szabad |
+  | 19:30-19:45 | A kooperatív játék szabályai | 15 percnél ne legyen több |
+  | 19:45-20:45 | Kooperatív mentős, hatan | együtt nyertek vagy vesztek, senki nem marad le |
+  | 20:45-21:00 | Szünet | |
+  | 21:00-22:00 | Levezetés (lásd lent) | |
+
+  **Levezetés, válasszatok ott:**
+  - ha még van energia, újra a kooperatív, nehezebb beállítással
+  - ha fáradtak vagytok, szóasszociációs, vegyes csapatokkal
+
+  **Ha a szóasszociációs nem jön be:** egy kör után hagyjátok abba, és kezdjétek előbb a vacsorát.
+
+  **Ami most a polcon marad**
+  - **Űrgazdasági:** öt főig megy, 150 perc és nehéz. Két gyakorlott játékosnak másik estére.
+  - **Városépítős:** négy főig jó. Két asztallal működne, de a másik kettőnek az űrgazdasági túl hosszú lenne erre az estére.
+
+  **Készítsd elő**
+  - olvasd át a kooperatív játék szabályát, és rakd ki az asztalra
+  - fogalmazd meg két mondatban, mi a cél: ezzel kezdd a magyarázatot
+  - étel, amitől nem lesz zsíros a kártya
+  - egy tál a telefonoknak, ha ebben megegyeztek
+
+  **Egy tanács:** a kooperatív játéknál a két gyakorlott ne döntsön mindenki helyett. Kérdezzetek, ne utasítsatok.
+why: |
+  A játékest ritkán a rossz játékon csúszik el, inkább azon, hogy nyolckor kezdődik egy háromórás szabálymagyarázat. A prompt a létszámot és a tapasztalatot veszi előre, és a szabályt is beleszámolja az időbe. A kihagyott játékokat is megindokolja, így nem ott helyben kell róluk vitázni.
+pitfalls:
+  - "A dobozon szereplő időtartam gyakorlott játékosokra vonatkozik. Első alkalommal számolj másfélszeresével."
+  - "Az AI rosszul emlékezhet egy játék szabályaira. A játékosszámot és az időt a dobozról írd be."
+follow_ups:
+  - "Írj meghívót a csoportba, amelyből kiderül, mikor kezdünk, és ki mit hozzon."
+  - "Heten lettünk. Hogyan alakítsam át két asztalra?"
+core_fields: ["JÁTÉKOK", "VENDÉGEK", "IDŐ"]

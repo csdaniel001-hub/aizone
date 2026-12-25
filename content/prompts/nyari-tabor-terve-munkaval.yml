@@ -1,0 +1,76 @@
+title: "Nyári táborok és szabadságok: ki vigyáz a gyerekre a tizenegy hétben?"
+seo_title: "Nyári tábor választás: tervezés munka mellett"
+summary: "A nyári szünet heteit, a szülők szabadságát és a szóba jöhető táborokat egy táblába rendezi, és megmutatja, melyik hét maradt felügyelet nélkül."
+category: mindennapok
+level: kezdo
+tools: [chatgpt, claude, gemini, copilot]
+tags: [nyári tábor, nyári szünet, gyerek, szabadság, család, tervezés]
+published: "2026-12-26"
+published_at: '2026-12-26T01:00:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Előre meg akarom tervezni a nyári szünetet, hogy minden hétre legyen felügyelet a gyereknek. Segíts beosztani.
+
+  A szünet első és utolsó hete: [SZÜNET]
+  A gyerek kora, és mit szeret, mit nem: [GYEREK]
+  Kinek mennyi szabadsága van, és melyik hét kötött: [SZABADSÁGOK]
+  Nagyszülő vagy más segítség: ki, mikor, legfeljebb mennyit: [SEGÍTSÉG]
+  A kinézett táborok: hét, ár, napi időtartam: [TÁBOROK]
+  Mennyit tudunk táborra költeni összesen: [KERET]
+
+  Kérem:
+  1. Táblázatot hetenként: ki van a gyerekkel, mennyibe kerül, mi bizonytalan még.
+  2. Külön sorold fel a lefedetlen heteket, és mindegyikre adj két megoldást a megadott lehetőségekből.
+  3. Számold össze a táborok árát, és hasonlítsd a kerethez.
+  4. Jelöld, melyik tábor napi időtartama nem fér össze a munkaidővel.
+  5. Írd meg, melyik foglalással sietnék, és mit kérdezzek meg a szervezőtől fizetés előtt.
+
+  Ne tegyél egymás után kettőnél több táboros hetet, ha van más megoldás. Tábort, árat és időpontot ne találj ki.
+example_input:
+  - field: SZÜNET
+    value: "Hat hétre tervezek: július 5-től augusztus 13-ig. A többit a nagyszülők már vállalták."
+  - field: GYEREK
+    value: "Marci, 8 éves. Szeret focizni és legózni, az ottalvós tábortól még fél."
+  - field: SZABADSÁGOK
+    value: "Anya: 2 hét, ebből az augusztus 2-i hét közös nyaralás. Apa: ugyanaz az egy hét."
+  - field: SEGÍTSÉG
+    value: "Nagymama egy hetet tud vállalni, csak júliusban."
+  - field: TÁBOROK
+    value: "Focitábor: július 5-i hét, 48 000 Ft, 8-16 óra. Legótábor: július 19-i hét, 55 000 Ft, 9-15 óra. Úszótábor: augusztus 9-i hét, 52 000 Ft, 8-16 óra."
+  - field: KERET
+    value: "160 000 Ft. Mindketten 8:30-tól 16:30-ig dolgozunk."
+example_tool: Claude
+example_output: |
+  *A példa kitalált családdal készült.*
+
+  | Hét eleje | Ki van Marcival? | Ár | Megjegyzés |
+  |---|---|---|---|
+  | Július 5. | Focitábor | 48 000 Ft | 16:00-kor vége, valakinek hamarabb kell indulnia |
+  | Július 12. | Nagymama | 0 Ft | kérdezd meg, jó-e neki |
+  | Július 19. | Legótábor | 55 000 Ft | 9:00-15:00, reggel és délután is kimarad idő |
+  | Július 26. | Anya szabadságon | 0 Ft | a második szabad hete |
+  | Augusztus 2. | Közös nyaralás | 0 Ft | fix |
+  | Augusztus 9. | Úszótábor | 52 000 Ft | 16:00-kor vége |
+
+  **Lefedetlen hét:** nincs, de csak akkor, ha a nagymama a július 12-i hetet vállalja.
+
+  **Költség:** 48 000 + 55 000 + 52 000 = **155 000 Ft**, 5 000 Ft-tal a keret alatt.
+
+  **Gond a munkaidővel:** a legótábor 9:00-kor kezdődik és 15:00-kor véget ér, tehát reggel fél órát, délután legalább másfél órát kell megoldani. Kérdezd meg, van-e reggeli és délutáni ügyelet. Ha nincs, cseréld meg ezt a hetet a nagymamáéval, és keress a július 12-i hétre másik tábort.
+
+  **Amivel sietnék:** előbb a nagymama hete, mert arra épül a többi. Utána a legótábor, de csak az ügyelet tisztázása után.
+
+  **Kérdések fizetés előtt:**
+  - Van-e ügyelet, és mennyibe kerül?
+  - Benne van-e az árban az ebéd?
+  - Mennyit kapunk vissza, ha a gyerek megbetegszik?
+why: |
+  A táborokat sokan egyenként foglalják le, és csak június végén derül ki, hogy maradt két üres hét. A heti tábla ezt már januárban megmutatja, amikor még van választék. A napi időtartamot azért nézi külön, mert egy 15 óráig tartó tábor mellett is szervezni kell a délutánt.
+pitfalls:
+  - "A tábor árát, időpontját és a szabad helyeket mindig a szervezőnél ellenőrizd."
+  - "A gyerek teljes nevét, iskoláját és egészségügyi adatait ne írd be, a tervezéshez nem kellenek."
+follow_ups:
+  - "Írj rövid üzenetet a nagymamának, amelyben megkérdezem, jó-e neki a július 12-i hét."
+  - "Két gyerekem van, 6 és 11 évesek. Tervezd át úgy, hogy legyen közös hetük is."
+core_fields: ["SZÜNET", "SZABADSÁGOK", "TÁBOROK"]

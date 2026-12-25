@@ -1,0 +1,86 @@
+title: "Online előadás kikapcsolt kamerák előtt: így marad veled a közönség"
+seo_title: "Online előadás tartása: figyelem fenntartása"
+summary: "A meglévő előadásodhoz tervez bevonó pontokat online közönségnek: mikor kérdezz, mit írjanak a chatbe, mit vágj ki, és mi legyen, ha senki sem válaszol."
+category: prezentaciok
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [online előadás, Teams, Zoom, közönség, figyelem, prezentáció]
+published: "2026-12-26"
+published_at: '2026-12-26T01:19:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Online tartok előadást, és félek, hogy a többség közben mást csinál. Segíts úgy átalakítani, hogy figyeljenek.
+
+  Az előadás témája és mostani felépítése, percekkel: [FELÉPÍTÉS]
+  Kik lesznek ott, hányan, bekapcsolják-e a kamerát: [KÖZÖNSÉG]
+  Milyen felületen, milyen eszközökkel (chat, szavazás): [FELÜLET]
+  Mit tudjanak vagy tegyenek a végén: [CÉL]
+
+  Kérem:
+  1. Mondd meg, melyik rész hosszabb megszakítás nélkül nyolc percnél, és hol vesztem el őket.
+  2. Tegyél be három-öt bevonó pontot pontos időponttal. Mindegyik legyen fél perc alatt megválaszolható.
+  3. Írd le szó szerint, mit kérdezzek, és mit mondok, ha nem jön válasz.
+  4. Javasold, mit vágjak ki, vagy mit küldjek el inkább előre.
+  5. Adj egy első percet, amelyben azonnal csinálniuk kell valamit.
+  6. Készíts technikai listát az előadás előtti tizenöt percre.
+
+  Ne legyen kínos csapatépítő játék. Senkit ne szólíts fel név szerint előzetes szólás nélkül.
+example_input:
+  - field: FELÉPÍTÉS
+    value: "Új költségelszámolási rendszer. Bevezetés 5 perc, miért váltunk 10 perc, a rendszer bemutatása 25 perc, kérdések 5 perc."
+  - field: KÖZÖNSÉG
+    value: "60 kolléga több irodából, a kamerák többsége kikapcsolva."
+  - field: FELÜLET
+    value: "Teams, chat és szavazás is van."
+  - field: CÉL
+    value: "Hétfőtől az új rendszerben adják le a költségeket."
+example_tool: Claude
+example_output: |
+  *A példa kitalált előadással készült.*
+
+  **1. Hol veszíted el őket?**
+  A rendszer bemutatása 25 perc egyben. A „miért váltunk” 10 perce is sok: őket az érdekli, mit kell hétfőn csinálniuk.
+
+  **2. Átalakított menet (45 perc)**
+  | Perc | Mi? |
+  |---|---|
+  | 0-2 | **Kezdés feladattal** |
+  | 2-5 | Miért váltunk: három mondat, egy példa |
+  | 5-12 | Bemutató 1.: egy taxiszámla leadása elejétől a végéig |
+  | 12-13 | **Szavazás** |
+  | 13-20 | Bemutató 2.: több tétel, hiányzó számla |
+  | 20-21 | **Chatkérdés** |
+  | 21-27 | Bemutató 3.: jóváhagyás és kifizetés |
+  | 27-32 | **Próba:** mindenki megnyitja a rendszert, és belép |
+  | 32-42 | Kérdések |
+  | 42-45 | Hétfői teendő, link |
+
+  **3. Mit mondj?**
+  - **0. perc:** „Írjátok be a chatbe egy számmal: hány napot vártatok legutóbb egy költség kifizetésére?”
+    *Ha csend van:* „Kezdem én: tizenkettőt.”
+  - **12. perc, szavazás:** „Mi kell a taxiszámla leadásához? A: papír. B: fotó. C: mindkettő.”
+    *Ha kevesen szavaznak:* mondd ki a helyes választ, és menj tovább, ne könyörögj.
+  - **20. perc:** „Milyen költségetek volt legutóbb, ami nem fért bele a régi rendszerbe?”
+    *Ha csend van:* legyen nálad két előre összegyűjtött példa.
+  - **27. perc:** „Két percig nem beszélek. Lépjetek be, és tegyetek egy pipát a chatbe, ha sikerült.”
+
+  **4. Kivágni vagy előre küldeni**
+  - A váltás részletes indoklása: egyoldalas levélben, előző nap.
+  - Ritka esetek, például külföldi napidíj: külön leírásba.
+
+  **5. Tizenöt perccel előtte**
+  - belépés másik fiókkal is, hogy lásd, amit a közönség
+  - értesítések kikapcsolva, csak a bemutató ablak megosztva
+  - a szavazás előre beállítva
+  - egy kolléga figyeli a chatet, és szól, ha elakadt valaki
+  - a link egy jegyzetben, bemásolásra készen
+why: |
+  Online előadásnál nem látod az arcokat, ezért könnyű végigbeszélni negyven percet üres szobának. A prompt rövid blokkokra vágja az előadást, és a csendre is ad kész mondatot, mert attól fél a legtöbb előadó. A közös belépés többet ér tíz diánál: aki egyszer bejutott, hétfőn is be fog.
+pitfalls:
+  - "Sok kis bevonó pont ugyanúgy fáraszt, mint a hosszú monológ. Háromnegyed órára négy elég."
+  - "Ha felveszed az előadást, szólj előre, és a chat tartalmát is vedd figyelembe."
+follow_ups:
+  - "Írd meg az előző napi levelet, egy képernyőnél nem hosszabban."
+  - "Készíts egyoldalas emlékeztetőt a hétfői teendőkről."
+core_fields: ["FELÉPÍTÉS", "KÖZÖNSÉG", "CÉL"]

@@ -1,0 +1,85 @@
+title: "Honlap másik nyelven: mit fordíts le először, és mit hagyj ki"
+seo_title: "Többnyelvű honlap készítése: fordítási terv"
+summary: "Eldönti, mely oldalakat érdemes lefordítani, mit kell a külföldi vevőnek másképp írni, és milyen sorrendben készüljön el a honlapod másik nyelvű része."
+category: honlapkeszites
+level: halado
+tools: [chatgpt, claude, gemini, copilot]
+tags: [többnyelvű honlap, fordítás, angol honlap, tartalom, weboldal, külföldi vevő]
+published: "2026-12-26"
+published_at: '2026-12-26T01:27:00'
+updated: "2026-12-26"
+tested: []
+prompt: |
+  Szeretném, ha a honlapom más nyelven is elérhető lenne. Segíts megtervezni, mielőtt mindent lefordítunk.
+
+  A vállalkozás, és kiknek szólna az új nyelv: [CÉL]
+  Milyen nyelv, és ki tud rajta válaszolni a megkeresésekre: [NYELV]
+  A mostani oldalak listája, látogatottsággal, ha tudom: [OLDALAK]
+  Milyen rendszerben van a honlap: [RENDSZER]
+  Mennyi időm vagy pénzem van rá: [KERET]
+
+  Kérem:
+  1. Mondd meg, megéri-e most, vagy elég egyetlen idegen nyelvű oldal.
+  2. Oszd három csoportba az oldalakat: most fordítsuk, később, soha. Indokold.
+  3. Írd le, mit kell nemcsak lefordítani, hanem átírni a külföldi olvasónak.
+  4. Adj technikai listát: URL-ek, nyelvválasztó, hreflang (ez jelzi a keresőnek a nyelvi változatokat), űrlap, visszaigazoló e-mail.
+  5. Készíts ellenőrző listát anyanyelvi átnézéshez.
+  6. Írd le, hogyan maradjon friss a második nyelv is.
+
+  Automatikus fordítást átnézés nélkül ne javasolj.
+example_input:
+  - field: CÉL
+    value: "Balatoni vendégház. Egyre több osztrák és német vendég érdeklődik."
+  - field: NYELV
+    value: "Német. A feleségem jól beszél németül, ő válaszol."
+  - field: OLDALAK
+    value: "Kezdőlap, Szobák, Árak, Környék, Blog (32 cikk), Rólunk, Kapcsolat, Házirend"
+  - field: RENDSZER
+    value: "WordPress"
+  - field: KERET
+    value: "Két hétvége, és egy fordító 60 000 forintig."
+example_tool: Claude
+example_output: |
+  *A példa kitalált vendégházzal készült.*
+
+  **1. Megéri?** Igen. Van valódi érdeklődés, és van, aki németül válaszol. Az egész honlapra viszont nincs szükség.
+
+  **2. Mit fordítsatok?**
+  | Most | Később | Soha |
+  |---|---|---|
+  | Kezdőlap, Szobák, Árak, Kapcsolat, Házirend | Környék, 2-3 cikk a legnépszerűbb programokról | a többi blogcikk, a részletes Rólunk |
+
+  A Házirend azért van az elsők között, mert a félreértések (érkezés, kutya, dohányzás) ott dőlnek el.
+
+  **3. Amit át kell írni**
+  - **Megközelítés:** a „7-es út felől” helyett a határtól, autópálya-matricával.
+  - **Árak:** írjátok ki, mi van benne (idegenforgalmi adó, reggeli), és milyen pénznemben fizethetnek.
+  - **Környék:** a „lángosos a strandon” magyarnak egyértelmű, németül kell mellé egy félmondat.
+  - **Bizalom:** németül író vendégek véleménye, ha van ilyen, változtatás nélkül.
+
+  **4. Technika**
+  - külön címek, például `/de/zimmer/`, ne ugyanaz az oldal cserélje a szöveget
+  - nyelvválasztó felirattal („Deutsch”), ne csak zászlóval
+  - hreflang mindkét nyelvi változaton, oda-vissza
+  - az űrlap és a visszaigazoló e-mail is németül menjen
+  - ahol nincs német oldal, a nyelvválasztó a német kezdőlapra vigyen
+
+  **5. Anyanyelvi átnézéshez**
+  - természetes-e a megszólítás (a magázó „Sie” biztonságos)
+  - jók-e a dátumok, árak, mértékegységek
+  - egyértelmű-e a lemondási feltétel
+  - van-e olyan mondat, amelyen megakad
+
+  A 60 ezer forintot erre az átnézésre költsétek, ne a nyers fordításra.
+
+  **6. Hogy friss maradjon**
+  Írjátok fel, melyik öt oldalnak van német párja. Ha a magyar árlista változik, ugyanaznap a német is. Egy elavult német ár rosszabb, mint ha nincs német oldal.
+why: |
+  A teljes honlap lefordítása drága, és fél év múlva a fele elavul. A prompt a foglaláshoz szükséges oldalakat veszi előre, és rákérdez arra is, ki válaszol az idegen nyelvű levélre. Az átírásra szoruló részek azért kerülnek külön listába, mert ezek szó szerint lefordítva is érthetetlenek.
+pitfalls:
+  - "A lemondási feltételt, a szerződési feltételeket és az adatkezelési tájékoztatót szakemberrel fordíttasd."
+  - "Az AI-fordítás gördülékeny akkor is, ha téves. Árat, időpontot és feltételt mindig vess össze az eredetivel."
+follow_ups:
+  - "Írd át a kezdőlapom szövegét német vendégeknek. Itt a magyar változat:"
+  - "Írj német válaszsablont az öt leggyakoribb kérdésre, magyar fordítással mellette."
+core_fields: ["CÉL", "NYELV", "OLDALAK"]

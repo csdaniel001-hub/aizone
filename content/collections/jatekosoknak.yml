@@ -3,8 +3,8 @@ short: "Játékosoknak"
 seo_title: "AI promptok gamereknek és szerepjátékosoknak"
 description: "Válogatott AI promptok játékosoknak: játékajánló, segítség spoiler nélkül, build, gamer PC, beállítások, szerepjáték, Discord, stream, indexkép és saját játék."
 order: 9
-updated: "2026-11-15"
-prompts: [jatekajanlo-az-izlesed-alapjan, elakadtam-a-jatekban-spoiler-nelkul, karakterbuild-tervezese, grafikai-beallitasok-hangolasa, gamer-pc-osszeallitasa-keretbol, szerepjatek-kaland-egy-estere, karakter-hattertortenete, discord-szerver-felepitese, stream-es-videocim-jatekos-tartalomhoz, youtube-indexkep, karakter-illusztracio, sajat-jatekotlet-egyoldalas-terve, valo-ez-a-jatek-a-gyerekemnek]
+updated: "2026-12-26"
+prompts: [jatekajanlo-az-izlesed-alapjan, elakadtam-a-jatekban-spoiler-nelkul, karakterbuild-tervezese, grafikai-beallitasok-hangolasa, gamer-pc-osszeallitasa-keretbol, szerepjatek-kaland-egy-estere, karakter-hattertortenete, discord-szerver-felepitese, stream-es-videocim-jatekos-tartalomhoz, youtube-indexkep, karakter-illusztracio, sajat-jatekotlet-egyoldalas-terve, valo-ez-a-jatek-a-gyerekemnek, visszateres-egy-regi-jatekhoz, raid-beosztas-guildnek, tarsasjatek-est-osszeallitasa]
 intro: |
   Az AI a játékban nem csalás és nem végigjátszás-pótló, inkább egy türelmes haver, aki visszakérdez. Ebben a válogatásban azok a minták vannak, amelyeket játék előtt, közben és utána használhatsz.
 
