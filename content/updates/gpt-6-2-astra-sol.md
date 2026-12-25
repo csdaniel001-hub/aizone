@@ -16,7 +16,7 @@ features:
   - name: GPT-6.3 Astra
     text: "December 11-én jelent meg, a cég szerint jobb a programozásban, a vizuális tervezésben és az elemzésben. A feltöltött videóról és hangfelvételről is lehet kérdezni tőle."
   - name: GPT-6.2 a sima chatben
-    text: "November 23-án a gyors beszélgetésekbe is bekerült a GPT-6.2, a Sol egy hétköznapi beszélgetésre hangolt változata. Az OpenAI szerint jobban követi a részletes utasításokat, pontosabban válaszol a feltöltött képekről, és ha például egy akcióról kérdezel, felajánlja, hogy szól, amikor csökken az ár."
+    text: "November 23. óta a gyors beszélgetésekben is a GPT-6.2 válaszol, a Sol egy hétköznapi beszélgetésre hangolt változata. Az OpenAI szerint jobban követi a részletes utasításokat, pontosabban válaszol a feltöltött képekről, és ha például egy akcióról kérdezel, felajánlja, hogy szól, amikor csökken az ár."
   - name: GPT-6.2 Astra a nehéz munkákra
     text: "Novemberben ez volt a legnehezebb projektekre szánt csúcsmodell: összetett programozásra, szakmai elemzésre, hosszú, több lépésből álló feladatokra. A kiadási jegyzet szerint diák készítésekor pontosabban követi a megadott sablont, dokumentum szerkesztésekor pedig jobban igazodik a vázlat hangneméhez."
   - name: Sol a mindennapi munkára
