@@ -7,7 +7,7 @@ tools: [chatgpt, claude, gemini, copilot]
 tags: [értékesítés, szerződésmegújítás, ügyfélmegtartás, tárgyalás]
 published: "2026-11-25"
 published_at: '2026-11-25T16:52:00'
-updated: "2026-11-25"
+updated: "2026-12-26"
 tested: []
 prompt: |
   Egy ügyfelünk szerződése hamarosan lejár, és szeretnék jól felkészülni a megújításról szóló beszélgetésre. Segíts.
@@ -68,6 +68,7 @@ why: |
 pitfalls:
   - "Az ügyfél eredményeit csak akkor idézd számmal, ha tőlük származnak, vagy közösen mértétek. A saját becslést ne add ki az ő eredményükként."
   - "A szerződéses összegeket és a cégnevet a nyilvános chatbotokban érdemes elhagyni vagy általánosítani, ha a cég szabályzata ezt kéri."
+  - "A szerződés feltételeiről szóló végleges szöveget jogásszal nézesd át. Ez a prompt a beszélgetésre készít fel, nem jogi tanácsadás."
 follow_ups:
   - "Írj egy rövid e-mailt, amivel időpontot kérek a beszélgetésre."
   - "A beszélgetés után: ezt mondták. Írj belőle megújítási ajánlatot."

@@ -14,7 +14,7 @@ tags:
 - karrier
 - munkahelyváltás
 published: '2026-11-21'
-updated: '2026-11-21'
+updated: "2026-12-26"
 prompt: |
   Két állásajánlat között választok. Segíts átláthatóan összevetni.
 
@@ -68,6 +68,7 @@ why: |
 pitfalls:
 - A bruttó bér összehasonlításánál a cafeteria és más juttatások értéke cégenként eltérhet. Kérj róla pontos tájékoztatást.
 - Ne hagyd, hogy egy szempont eltakarja a többit. Aludj rá egyet, mielőtt döntesz.
+- "A nettó összeget és a juttatások adózását bérszámfejtővel vagy könyvelővel ellenőrizd. Ez a prompt nem pénzügyi vagy jogi tanácsadás."
 follow_ups:
 - Írj e-mailt a B cégnek a nyitott kérdéseimmel.
 - Hogyan mondjam le udvariasan azt az ajánlatot, amit nem választok?

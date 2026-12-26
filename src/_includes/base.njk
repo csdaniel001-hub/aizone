@@ -54,7 +54,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
       <ul class="side-nav">
         <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ ui.icon('home') }}Főoldal</a></li>
         {% for h in hubs %}<li><a class="side-hub{% if h.featured %} side-hub--feat{% endif %}" href="/{{ h.slug }}/"{% if page.url == '/' + h.slug + '/' %} aria-current="page"{% endif %}>{{ ui.icon(h.icon) }}{{ h.title }}<span class="badge badge--hot">új</span></a></li>{% endfor %}
-        <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge" data-prompt-count>{{ (library.prompts.length / 100) | round(0, "floor") * 100 }}+</span></a></li>
+        <li><a href="/promptok/"{% if page.url == '/promptok/' %} aria-current="page"{% endif %}>{{ ui.icon('grid') }}Promptkönyvtár<span class="badge" data-prompt-count hidden></span></a></li>
         {% set inLocalAi = page.url == '/utmutatok/lokalis-ai/' or (g and g.area and g.area.url == '/utmutatok/lokalis-ai/') %}
         <li><a href="/utmutatok/"{% if '/utmutatok/' in page.url and not inLocalAi %} aria-current="page"{% endif %}>{{ ui.icon('info') }}Útmutatók</a></li>
         <li><a class="side-sub" href="/utmutatok/lokalis-ai/"{% if inLocalAi %} aria-current="page"{% endif %}>{{ ui.icon('terminal') }}Lokális AI</a></li>
@@ -108,7 +108,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     </header>
     <div class="top-search-row wrap" data-search-row></div>
     {% if library.updates.length %}
-    <div class="ticker"><span class="ticker-label"><i class="pulse" aria-hidden="true"></i>Friss</span><span class="ticker-items">{% for u in library.updates | limit(4) %}<a href="{{ u.url }}" data-tick{% if not loop.first %} hidden{% endif %}>{{ u.title }}<time datetime="{{ u.date }}">{{ u.date | huDate }}</time></a>{% endfor %}</span><a class="ticker-all" href="/ai-ujdonsagok/">Összes hír</a></div>
+    <div class="ticker"><span class="ticker-label"><i class="pulse" aria-hidden="true"></i>Friss</span><span class="ticker-items" data-news-ticks>{% if page.url == '/' %}{% for u in library.updates | limit(4) %}<a href="{{ u.url }}" data-tick{% if not loop.first %} hidden{% endif %}>{{ u.title }}<time datetime="{{ u.date }}">{{ u.date | huDate }}</time></a>{% endfor %}{% endif %}</span><a class="ticker-all" href="/ai-ujdonsagok/">Összes hír</a></div>
     {% endif %}
     {{ ui.adslot('header_below', library.ads, site.url, pageType, adCategory) }}
     <main id="tartalom" class="wrap">
@@ -154,8 +154,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     {% if library.updates.length %}
     <section>
       <h2>Friss AI hírek</h2>
-      <ul class="rail-list">
-        {% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><span class="rail-thumb rail-thumb--n">{{ ui.icon('bolt') }}</span><span><strong>{{ u.title }}</strong><em>{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></em></span></a></li>{% endfor %}
+      <ul class="rail-list" data-news-rail>
+        {% if page.url == '/' %}{% for u in library.updates | limit(3) %}<li><a href="{{ u.url }}"><span class="rail-thumb rail-thumb--n">{{ ui.icon('bolt') }}</span><span><strong>{{ u.title }}</strong><em>{{ u.vendor }}, <time datetime="{{ u.date }}">{{ u.date | huDate }}</time></em></span></a></li>{% endfor %}{% else %}<li><a href="/ai-ujdonsagok/">Összes AI hír</a></li>{% endif %}
       </ul>
     </section>
     {% endif %}

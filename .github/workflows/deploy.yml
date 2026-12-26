@@ -8,6 +8,10 @@ on:
         description: 'IndexNow: kézzel beküldendő útvonalak szóközzel (pl. / /geekzone/)'
         required: false
         default: ''
+# Egyszerre csak egy feltöltés fusson, a következő megvárja az előzőt.
+concurrency:
+  group: rackhost-feltoltes
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest

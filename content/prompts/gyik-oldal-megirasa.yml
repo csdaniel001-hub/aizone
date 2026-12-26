@@ -6,7 +6,7 @@ tools: [chatgpt, claude, gemini, copilot]
 tags: [GYIK, honlap, szöveg]
 published: "2026-11-16"
 published_at: '2026-11-16T07:01:00'
-updated: "2026-11-16"
+updated: "2026-12-26"
 tested: []
 prompt: |
   Írj Gyakori kérdések (GYIK) oldalt egy vállalkozás honlapjára.
@@ -58,6 +58,7 @@ example_output: |
 why: |
   A GYIK akkor hasznos, ha a vevő szavaival kérdez, és az első mondatban válaszol. A „csak a megadott tényekből" szabály és a HIÁNYZIK jelölés megakadályozza, hogy a modell kitaláljon egy szállítási határidőt vagy egy bőrgyógyászati állítást, amelyért aztán te felelsz.
 pitfalls:
+  - "A visszaküldési szabályt ne szűkítsd saját belátásod szerint: a 14 napos elállást és a kivételeket (például a felbontott higiéniai termékét) jogszabály rögzíti. A végleges szöveget szakemberrel ellenőriztesd, ez a prompt nem jogi tanácsadás."
   - "Az árakat és a határidőket közzététel előtt vesd össze az ÁSZF-fel; a két szövegnek egyeznie kell."
   - "Egészségre vonatkozó állítást (például „érzékeny bőrre jó\") csak akkor írj ki, ha alá tudod támasztani."
 follow_ups:

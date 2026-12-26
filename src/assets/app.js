@@ -38,7 +38,15 @@ document.documentElement.setAttribute('data-theme', 'light');
       .catch(() => INDEX);
   })();
   window.aizIndex = INDEX_READY;
-  INDEX_READY.then((a) => { if (a.length) $$('[data-prompt-count]').forEach((b) => { b.textContent = a.length; }); });
+  // A promptok száma és a friss hírek is külön, kis fájlból jönnek, így egy új hír vagy prompt nem változtat meg minden oldalt.
+  const FRESH_READY = fetch('/assets/friss.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  FRESH_READY.then((d) => {
+    if (!d) return;
+    $$('[data-prompt-count]').forEach((b) => { b.textContent = d.count; b.hidden = false; });
+    const t = $('[data-news-ticks]'), r = $('[data-news-rail]');
+    if (t && !t.children.length) t.innerHTML = d.ticks;
+    if (r && !$('time', r)) r.innerHTML = d.rail;
+  });
   const openIn = (a, getText) => a.addEventListener('click', () => {
     const pattern = a.dataset.open, text = getText();
     if (pattern.includes('{q}') && encodeURIComponent(text).length < 6000) { a.href = pattern.replace('{q}', encodeURIComponent(text)); return; }
@@ -125,11 +133,12 @@ document.documentElement.setAttribute('data-theme', 'light');
   });
 
   /* ---------- news ticker under the top bar ---------- */
-  const ticks = $$('[data-tick]');
-  if (ticks.length > 1 && !calm) {
+  FRESH_READY.then(() => {
+    const ticks = $$('[data-tick]');
+    if (ticks.length < 2 || calm) return;
     let cur = 0;
     setInterval(() => { ticks[cur].hidden = true; cur = (cur + 1) % ticks.length; ticks[cur].hidden = false; }, 5200);
-  }
+  });
 
   /* ---------- instant search in the top bar ("/" focuses it) ---------- */
   const sForm = $('[data-side-search]'), drop = $('[data-search-drop]');
