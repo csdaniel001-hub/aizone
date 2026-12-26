@@ -1,0 +1,17 @@
+title: "Szezonális ajánló, főoldal: újévi promptok (jan. 20-ig)"
+active: true
+slot: home_mid
+type: banner
+pages: [home]
+categories: []
+weight: 6
+start: "2026-12-26"
+end: "2027-01-20"
+label: Újévi ajánló
+headline: "Újévi promptok: terv, költségvetés, karrier"
+text: "Betartható terv a fogadalomból, éves visszatekintés és havi költségvetés."
+url: /gyujtemenyek/uj-ev/
+cta: "Megnézem"
+image: "/assets/topics/unnepek.png"
+html: ""
+requires_consent: false
